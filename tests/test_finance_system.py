@@ -118,6 +118,7 @@ def test_payment_compliance_block() -> None:
         source="w1",
         target="w2",
     )
+    payment = payment_engine.route_payment(payment, wallets)
     with pytest.raises(ValueError, match="compliance risk"):
         payment_engine.settle_payment(payment, wallets)
 

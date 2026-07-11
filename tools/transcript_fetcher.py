@@ -59,6 +59,7 @@ def get_transcript(video_url: str, output_path: str = "video_input_raw.txt") -> 
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:
-        get_transcript(sys.argv[1])
+        output = sys.argv[2] if len(sys.argv) > 2 else "video_input_raw.txt"
+        get_transcript(sys.argv[1], output)
     else:
         print("Bitte eine YouTube-URL angeben.")

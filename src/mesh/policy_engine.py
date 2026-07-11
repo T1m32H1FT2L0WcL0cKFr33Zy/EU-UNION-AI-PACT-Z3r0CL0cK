@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from enum import Enum
 from typing import Any
 
+RISK_ORDER = {"low": 1, "medium": 2, "high": 3, "critical": 4}
+
 
 class RiskTier(str, Enum):
     LOW = "low"
@@ -50,7 +52,7 @@ class PolicyEngine:
 
         for rule in self.rules:
             if rule["condition"](context):
-                if rule["risk_tier"].value > max_risk.value:
+                if RISK_ORDER[rule["risk_tier"].value] > RISK_ORDER[max_risk.value]:
                     max_risk = rule["risk_tier"]
                 if rule["requires_approval"]:
                     requires_approval = True

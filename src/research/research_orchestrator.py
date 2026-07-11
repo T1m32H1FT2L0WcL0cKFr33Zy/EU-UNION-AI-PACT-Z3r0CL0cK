@@ -41,6 +41,7 @@ class ResearchOrchestrator:
             capture_output=True,
             text=True,
             check=True,
+            timeout=120,
         )
         if "Fehler" in result.stdout:
             raise RuntimeError(result.stdout)
