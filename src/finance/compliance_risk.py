@@ -28,7 +28,7 @@ def screen_entity(user_id: str, payment_id: str) -> ScreenResult:
         risk_score = 0.95
         flags.append("RISK keyword in payment_id")
     if "flag" in payment_id.lower():
-        risk_score = 0.85
+        risk_score = max(risk_score, 0.85)
         flags.append("FLAG keyword in payment_id")
 
     return {

@@ -167,9 +167,7 @@ def cumulative_return_from_returns(returns: Sequence[float]) -> float:
     return gross - 1.0
 
 
-def annualized_return(
-    total_return: float, days: int, trading_days: int = 365
-) -> float:
+def annualized_return(total_return: float, days: int, trading_days: int = 365) -> float:
     """Annualisiert eine kumulative Rendite über eine Anzahl Tage."""
     if days <= 0:
         raise ValueError("days muss positiv sein.")

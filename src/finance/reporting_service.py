@@ -41,12 +41,13 @@ def kpi_dashboard(
 ) -> dict[str, object]:
     """Generate a KPI dashboard."""
     payment_list = list(payments)
+    wallet_list = list(wallets)
     total_volume = sum(payment.amount for payment in payment_list)
     return {
         "users": sum(1 for _ in users),
         "partners": sum(1 for _ in partners),
         "payments": len(payment_list),
         "total_volume": total_volume,
-        "wallets": sum(1 for _ in wallets),
-        "currencies": len({wallet.currency for wallet in wallets}),
+        "wallets": len(wallet_list),
+        "currencies": len({wallet.currency for wallet in wallet_list}),
     }

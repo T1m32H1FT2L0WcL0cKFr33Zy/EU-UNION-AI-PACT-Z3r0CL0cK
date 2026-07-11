@@ -27,6 +27,8 @@ def create_payment(
     reference: str = "",
 ) -> Payment:
     """Create a new payment in CREATED status."""
+    if amount <= 0:
+        raise ValueError("amount must be positive")
     return Payment(
         payment_id=payment_id,
         type=type,
@@ -44,6 +46,8 @@ def route_payment(payment: Payment, wallets: Mapping[str, Wallet]) -> Payment:
     target_wallet = wallets.get(payment.target)
     if source_wallet is None or target_wallet is None:
         raise ValueError("Source or target wallet not found")
+    if payment.amount <= 0:
+        raise ValueError("amount must be positive")
     if source_wallet.status != WalletStatus.ACTIVE:
         raise ValueError("Source wallet is not active")
     if source_wallet.balance < payment.amount:
@@ -62,12 +66,12 @@ def settle_payment(payment: Payment, wallets: Mapping[str, Wallet]) -> Payment:
     target_wallet = wallets.get(payment.target)
     if source_wallet is None or target_wallet is None:
         raise ValueError("Source or target wallet not found")
+    if payment.amount <= 0:
+        raise ValueError("amount must be positive")
     if source_wallet.balance < payment.amount:
         raise ValueError("Insufficient balance in source wallet")
 
-    screen = compliance_risk.screen_entity(
-        source_wallet.owner_id, payment.payment_id
-    )
+    screen = compliance_risk.screen_entity(source_wallet.owner_id, payment.payment_id)
     if screen.get("risk_score", 0.0) > 0.8:
         raise ValueError("Payment blocked by compliance risk")
 
