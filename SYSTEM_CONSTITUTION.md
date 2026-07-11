@@ -35,3 +35,9 @@ Vor jedem Commit und vor jeder Integration wird `.eu_act.check_sovereignty` ausg
 ## 5. Notfall-Protokoll
 
 Wird `compliance_alert.py` getriggert, tritt der **Read-Only-Mode** ein. Schreibzugriffe auf das Dateisystem sind bis zur manuellen Freigabe durch den Operator untersagt.
+
+## 6. Quellen- und Transparenzpflicht
+
+- Jede externe Quelle ist in `docs/source_manifest.md` zu inventarisieren und in `logs/decision_log.md` mit URL und Zeitstempel zu referenzieren.
+- `tools/extract_sources.py` ist das vorgesehene Werkzeug zur Entpackung von HTML/PDF/TXT-Anhängen.
+- Es ist untersagt, fiktive Quellen, Dateien oder Inhalte zu generieren.

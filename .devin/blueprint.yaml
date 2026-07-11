@@ -1,0 +1,20 @@
+# https://docs.devin.ai/onboard-devin/environment-yaml
+# Repo-level blueprint for Finance Systems Compliance.
+
+initialize: |
+  python3 -m venv .venv --upgrade-deps
+
+maintenance: |
+  .venv/bin/pip install -e .[dev]
+
+knowledge:
+  - name: lint
+    contents: |
+      ruff check src tests tools
+      mypy src
+  - name: test
+    contents: |
+      python -m pytest -v
+  - name: compliance
+    contents: |
+      python src/compliance/eu_act_check.py .
