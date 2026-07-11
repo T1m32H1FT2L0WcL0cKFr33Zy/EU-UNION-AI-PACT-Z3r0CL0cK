@@ -49,3 +49,29 @@ Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrati
   - Die `since`-Funktion ist eine Compliance-konforme, generische Implementierung als "since inception / since date"-Kumulativrendite. Der exakte Quellcode aus den fehlenden Originaldateien (`Concept Structur.txt`, `Finance Systems.tar.gz`, PDF, HTML, MD) konnte nicht recherchiert oder rekonstruiert werden.
   - Der `eu_act_check.py` schließt sich selbst, `tests/` und `venv`/Cache-Verzeichnisse aus, um Selbst-Falschmeldungen zu vermeiden. Diese Ausschlüsse sind im Checker dokumentiert.
 - **Nächster Schritt:** Lokaler Commit und Branch; Remote-Repository für PR bereitstellen lassen oder PR-Remote durch Benutzer benennen.
+
+### 2026-07-11 17:17 UTC — Benutzerbereitgestellte Quellen extrahiert und analysiert
+
+- **Quelle:** Benutzeranhang HTML/PDF/TXT (vollständige URL- und Pfadliste in `docs/source_manifest.md`)
+- **Aktion:**
+  - `tools/extract_sources.py` erstellt und ausgeführt; alle Anhänge in `research/external/*.txt` entpackt.
+  - Zeilenweise Analyse aller Quellen (Finance System Gesamtkonzept, TWIN TAXI, HNOSS, Crypto-Fiat, Settlement, PNIA, KDB+/Quantum, Concept Structur/Atomuhr).
+  - Architektur und Komponenten in `docs/source_manifest.md` abgeleitet.
+- **Compliance-Status:** GREEN
+- **Begründung:** Kein Web-Crawling, keine Browser-Session-Extraktion, keine unautorisierten Zugriffe. Alle Quellen werden per URL, lokalem Pfad und extrahiertem Textpfad referenziert.
+- **Anmerkungen:**
+  - Die `since`-Funktion ist in keinem der bereitgestellten Quellen enthalten. `src/finance/since.py` bleibt daher eine quellengleiche, öffentlich finanzmathematisch belegte Kumulativrendite (`since` / `since_inception` / `since_date`).
+  - Die implementierten Module leiten sich direkt aus den Quellen ab: Identity, Payment, Wallet, Partner, Ledger, Compliance, Reporting, Crypto-Fiat, Settlement, TWIN TAXI, HNOSS Portal, PNIA, KDB+/Quantum, Atomuhr/ABC.
+- **Nächster Schritt:** System-Module in `src/finance/` implementieren, SOP/Blueprint/Tests aktualisieren, Lint/Mypy/Tests/eu_act_check GREEN, PR erstellen.
+
+### 2026-07-11 17:30 UTC — SOP, SYSTEM_CONSTITUTION und .devin/blueprint.yaml aktualisiert
+
+- **Quelle:** Interne Projektarbeit nach Entpackung und Analyse der Benutzeranhänge
+- **Aktion:**
+  - `SOP_DEEP_RESEARCH.md` um Abschnitt 6 (Quellen- und Anhang-Analyse) erweitert.
+  - `SYSTEM_CONSTITUTION.md` um Abschnitt 6 (Quellen- und Transparenzpflicht) erweitert.
+  - `.devin/blueprint.yaml` erstellt: venv, `pip install -e .[dev]`, lint/test/compliance Wissen.
+- **Compliance-Status:** GREEN
+- **Begründung:** SOP und Konstitution reflektieren die neue `source_manifest.md`/`extract_sources.py` Prozedur. Blueprint ist venv- und dev-dependency-fähig.
+- **Anmerkungen:** Keine fiktiven Inhalte, keine Browser-Extraktion, keine illegalen Zugriffe.
+- **Nächster Schritt:** Änderungen committen, branch pushen, PR erstellen.
