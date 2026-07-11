@@ -62,6 +62,8 @@ def clear_payment(payment: Payment) -> Payment:
 
 def settle_payment(payment: Payment, wallets: Mapping[str, Wallet]) -> Payment:
     """Settle a payment, move balances, post ledger and audit."""
+    if payment.status not in (PaymentStatus.VALIDATED, PaymentStatus.CLEARED):
+        raise ValueError("Only validated or cleared payments can be settled")
     source_wallet = wallets.get(payment.source)
     target_wallet = wallets.get(payment.target)
     if source_wallet is None or target_wallet is None:

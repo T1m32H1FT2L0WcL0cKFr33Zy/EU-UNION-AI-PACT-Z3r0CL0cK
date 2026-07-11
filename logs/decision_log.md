@@ -91,3 +91,18 @@ Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrati
 - **Begründung:** Alle Findings sind defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Autonomie-/Grundrechts-Änderungen. Keine Secrets oder Session-Daten extrahiert.
 - **Anmerkungen:** Die Fixes sind minimal und auf die in Devin Review benannten Dateien/Mechanismen beschränkt.
 - **Nächster Schritt:** Commit pushen und PR-Status verifizieren.
+
+### 2026-07-11 21:13 UTC — Weitere Devin Review-Funde abgearbeitet (PR #2 & PR #1)
+
+- **Quelle:** Devin Review auf PR #2 und PR #1 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2, /pull/1)
+- **Aktion:**
+  - `src/finance/payment_engine.py`: `settle_payment` prüft jetzt, dass der Zahlungsstatus `VALIDATED` oder `CLEARED` ist, bevor Gelder bewegt werden (Schutz gegen mehrfache Settlement-Ausführung).
+  - `src/mesh/policy_engine.py`: Risiko-Vergleich erfolgt über `RISK_ORDER`-Numerik statt alphabetischer String-Vergleiche, damit `CRITICAL` korrekt als höchstes Risiko behandelt wird.
+  - `tools/transcript_fetcher.py`: `__main__` übernimmt `sys.argv[2]` als `output_path` (Synchronisation mit `ResearchOrchestrator.fetch`).
+  - `src/research/research_orchestrator.py`: `subprocess.run` erhält `timeout=120` gegen Hänger.
+  - `tests/test_finance_system.py`: `test_payment_compliance_block` ruft jetzt `route_payment` vor `settle_payment` auf, um den neuen Status-Guard korrekt zu testen.
+  - Tests (52 passed), `ruff check`, `ruff format --check`, `mypy src` und `eu_act_check` erneut GREEN.
+- **Compliance-Status:** GREEN
+- **Begründung:** Weitere defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Rechte-/Autonomie-Änderungen. Keine Secrets oder Session-Daten extrahiert.
+- **Anmerkungen:** PR #1 ist bereits gemerged; die Fixes der dort gefundenen Punkte werden in den offenen Follow-up-Branch `devin/finance-systems-compliance-2026-07-11-followup` (PR #2) übernommen.
+- **Nächster Schritt:** Commit pushen und PR-Status verifizieren.
