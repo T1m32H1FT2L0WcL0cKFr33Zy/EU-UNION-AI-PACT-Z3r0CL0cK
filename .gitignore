@@ -1,0 +1,16 @@
+.venv
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+logs/*.jsonl
+logs/*.txt
+research/external/*.pdf
+research/external/*.txt
+video_input_raw.txt
+video_temp_transcript.txt
+.read_only_mode
+.DS_Store
