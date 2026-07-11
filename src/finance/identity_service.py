@@ -6,6 +6,7 @@ KYC, authenticate, authorize, reset password.
 
 from __future__ import annotations
 
+import secrets
 from dataclasses import replace
 from datetime import datetime
 
@@ -38,7 +39,7 @@ def verify_kyc(user: User, kyc_level: KycLevel) -> User:
 
 def authenticate(user: User, password_hash: str) -> bool:
     """Verify the user's password hash without any plaintext handling."""
-    return user.password_hash == password_hash
+    return secrets.compare_digest(user.password_hash, password_hash)
 
 
 def authorize(user: User, required_level: KycLevel) -> bool:

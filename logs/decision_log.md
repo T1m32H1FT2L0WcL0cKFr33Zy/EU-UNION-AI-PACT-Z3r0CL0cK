@@ -75,3 +75,19 @@ Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrati
 - **Begründung:** SOP und Konstitution reflektieren die neue `source_manifest.md`/`extract_sources.py` Prozedur. Blueprint ist venv- und dev-dependency-fähig.
 - **Anmerkungen:** Keine fiktiven Inhalte, keine Browser-Extraktion, keine illegalen Zugriffe.
 - **Nächster Schritt:** Änderungen committen, branch pushen, PR erstellen.
+
+### 2026-07-11 18:23 UTC — Devin Review-Funde abgearbeitet
+
+- **Quelle:** Devin Review auf PR #2 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2)
+- **Aktion:**
+  - `src/finance/reporting_service.py`: `wallets`-Iterable in `kpi_dashboard` materialisieren, bevor es zweimal iteriert wird.
+  - `src/finance/wallet_service.py`: `confirm_pos_payment` validiert, dass der geparste QR-Betrag positiv ist.
+  - `src/finance/payment_engine.py`: `create_payment`, `route_payment` und `settle_payment` lehnen nicht-positive Beträge ab.
+  - `src/finance/compliance_risk.py`: Mehrfach-Match in `screen_entity` erhöht den Risiko-Score nicht mehr (Verwendung von `max`).
+  - `src/finance/identity_service.py`: `authenticate` verwendet jetzt `secrets.compare_digest` für zeitlich konstante Hash-Vergleiche.
+  - `ruff format` auf betroffene Dateien angewendet.
+  - Tests (52 passed), `ruff check`, `ruff format --check`, `mypy src` und `eu_act_check` erneut GREEN.
+- **Compliance-Status:** GREEN
+- **Begründung:** Alle Findings sind defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Autonomie-/Grundrechts-Änderungen. Keine Secrets oder Session-Daten extrahiert.
+- **Anmerkungen:** Die Fixes sind minimal und auf die in Devin Review benannten Dateien/Mechanismen beschränkt.
+- **Nächster Schritt:** Commit pushen und PR-Status verifizieren.

@@ -45,9 +45,7 @@ def post_payment(
     previous_hash: str = "",
 ) -> list[LedgerEntry]:
     """Post a debit and a credit ledger entry for a payment."""
-    debit_code, credit_code = ACCOUNT_MAP.get(
-        payment.type, ("1000", "2000")
-    )
+    debit_code, credit_code = ACCOUNT_MAP.get(payment.type, ("1000", "2000"))
 
     source_entry = post_entry(
         LedgerEntry(
@@ -80,9 +78,7 @@ def reverse_payment(
     previous_hash: str = "",
 ) -> list[LedgerEntry]:
     """Post reversing entries for a settled payment."""
-    debit_code, credit_code = ACCOUNT_MAP.get(
-        payment.type, ("1000", "2000")
-    )
+    debit_code, credit_code = ACCOUNT_MAP.get(payment.type, ("1000", "2000"))
 
     source_reverse = post_entry(
         LedgerEntry(

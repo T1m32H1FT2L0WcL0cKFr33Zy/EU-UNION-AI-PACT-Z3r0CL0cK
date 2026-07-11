@@ -32,6 +32,7 @@ from finance import (
 # Identity & Access
 # ---------------------------------------------------------------------------
 
+
 def test_register_user_and_kyc() -> None:
     user = identity_service.register_user(
         "u-1", "alice@example.com", "+491234", "hash-1"
@@ -65,6 +66,7 @@ def test_reset_password() -> None:
 # ---------------------------------------------------------------------------
 # Payment Engine
 # ---------------------------------------------------------------------------
+
 
 def _wallets() -> Mapping[str, models.Wallet]:
     return {
@@ -124,6 +126,7 @@ def test_payment_compliance_block() -> None:
 # Wallet & POS
 # ---------------------------------------------------------------------------
 
+
 def test_wallet_internal_transfer_and_pos() -> None:
     wallets = dict(_wallets())
     source, target, payment = wallet_service.internal_transfer(
@@ -134,9 +137,7 @@ def test_wallet_internal_transfer_and_pos() -> None:
     assert target.balance == pytest.approx(70.0)
 
     qr = wallet_service.generate_pos_qr("w2", 15.0, "EUR")
-    pos_payment = wallet_service.confirm_pos_payment(
-        "w1", qr, wallets, "p-3"
-    )
+    pos_payment = wallet_service.confirm_pos_payment("w1", qr, wallets, "p-3")
     assert pos_payment.status == models.PaymentStatus.SETTLED
     assert wallets["w1"].balance == pytest.approx(65.0)
     assert wallets["w2"].balance == pytest.approx(85.0)
@@ -144,9 +145,7 @@ def test_wallet_internal_transfer_and_pos() -> None:
 
 def test_wallet_withdraw() -> None:
     wallets = dict(_wallets())
-    wallet, payment = wallet_service.withdraw(
-        "w1", "w2", 10.0, "EUR", wallets, "p-4"
-    )
+    wallet, payment = wallet_service.withdraw("w1", "w2", 10.0, "EUR", wallets, "p-4")
     assert payment.status == models.PaymentStatus.SETTLED
     assert wallet.balance == pytest.approx(90.0)
 
@@ -154,6 +153,7 @@ def test_wallet_withdraw() -> None:
 # ---------------------------------------------------------------------------
 # Partner & Contract
 # ---------------------------------------------------------------------------
+
 
 def test_partner_lifecycle() -> None:
     partner = partner_service.submit_partner(
@@ -179,6 +179,7 @@ def test_partner_lifecycle() -> None:
 # ---------------------------------------------------------------------------
 # Ledger
 # ---------------------------------------------------------------------------
+
 
 def test_ledger_post_payment() -> None:
     payment = payment_engine.create_payment(
@@ -213,6 +214,7 @@ def test_ledger_reverse_payment() -> None:
 # Compliance & Risk
 # ---------------------------------------------------------------------------
 
+
 def test_screen_entity() -> None:
     result = compliance_risk.screen_entity("u-1", "p-1")
     assert result["risk_score"] == 0.0
@@ -223,26 +225,20 @@ def test_screen_entity() -> None:
 
 
 def test_compliance_case_and_freeze() -> None:
-    case = compliance_risk.create_case(
-        "case-1", "AML", "p-1", "u-1", "large tx"
-    )
+    case = compliance_risk.create_case("case-1", "AML", "p-1", "u-1", "large tx")
     assert case.status == "OPEN"
 
     reviewed = compliance_risk.review_case(case, "rev-1")
     assert reviewed.status == "REVIEWED"
 
-    wallet = models.Wallet(
-        wallet_id="w1", owner_id="u-1", currency="EUR", balance=10.0
-    )
+    wallet = models.Wallet(wallet_id="w1", owner_id="u-1", currency="EUR", balance=10.0)
     frozen_case, frozen_wallet = compliance_risk.freeze(reviewed, wallet)
     assert frozen_case.status == "FROZEN"
     assert frozen_wallet.status == models.WalletStatus.FROZEN
 
 
 def test_regulatory_report() -> None:
-    case = compliance_risk.create_case(
-        "case-1", "AML", "p-1", "u-1", "large tx"
-    )
+    case = compliance_risk.create_case("case-1", "AML", "p-1", "u-1", "large tx")
     report = compliance_risk.regulatory_report([case], "2026-01-01", "2026-12-31")
     assert report["total_cases"] == 1
     assert report["open_cases"] == 1
@@ -251,6 +247,7 @@ def test_regulatory_report() -> None:
 # ---------------------------------------------------------------------------
 # Reporting & Analytics
 # ---------------------------------------------------------------------------
+
 
 def test_liquidity_report() -> None:
     wallets = [
@@ -307,6 +304,7 @@ def test_kpi_dashboard() -> None:
 # Metrics & Valuation
 # ---------------------------------------------------------------------------
 
+
 def test_asset_return_since() -> None:
     series = [
         ("2024-01-01", 100.0),
@@ -335,6 +333,7 @@ def test_valuation_methods() -> None:
 # ---------------------------------------------------------------------------
 # Crypto-Fiat & Settlement
 # ---------------------------------------------------------------------------
+
 
 def test_crypto_fiat_transform() -> None:
     result = crypto_fiat.transform_crypto_to_fiat(
@@ -381,6 +380,7 @@ def test_settlement_pipeline() -> None:
 # TWIN TAXI
 # ---------------------------------------------------------------------------
 
+
 def test_twin_taxi_valuation() -> None:
     asset = twin_taxi.Asset(asset_id="a-1", price=10.0, shares=1000.0, premium=0.1)
     metrics = twin_taxi.evaluate_asset(asset)
@@ -415,6 +415,7 @@ def test_twin_taxi_audit() -> None:
 # KDB+ / Quantum
 # ---------------------------------------------------------------------------
 
+
 def test_kdb_audit_table() -> None:
     table = kdb.AuditTable()
     row = table.append({"event": "tick", "price": 100.0})
@@ -442,6 +443,7 @@ def test_native_quantum_project() -> None:
 # ---------------------------------------------------------------------------
 # Infrastructure & Portal
 # ---------------------------------------------------------------------------
+
 
 def test_pnia_registry() -> None:
     registry = infrastructure.PniaRegistry()
@@ -475,6 +477,7 @@ def test_hnoss_portal_flow() -> None:
 # ---------------------------------------------------------------------------
 # Atomuhr / ABC
 # ---------------------------------------------------------------------------
+
 
 def test_abc_constellation() -> None:
     assert atomuhr.ABC_CONSTELLATION[3]["letter"] == "C"
