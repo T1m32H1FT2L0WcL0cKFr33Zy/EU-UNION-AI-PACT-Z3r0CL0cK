@@ -33,3 +33,11 @@ Sollte `src/compliance/compliance_alert.py` getriggert werden, tritt sofort der 
 ## 5. SOP AKTIVIERUNG
 
 Diese SOP ist bindend, sobald sie in `docs/pasted-1783785433385.md` und `SOP_DEEP_RESEARCH.md` vorliegt und von Devin eingelesen wurde. Abweichungen dürfen nur nach schriftlicher Freigabe erfolgen.
+
+## 6. QUELL- UND ANHANG-ANALYSE
+
+1. **Entpacken:** Bereitgestellte HTML/PDF/TXT-Dateien müssen mit `python tools/extract_sources.py` in `research/external/*.txt` entpackt werden.
+2. **Inventarisierung:** `docs/source_manifest.md` enthält das vollständige Quelleninventar (URL, lokaler Pfad, extrahierter Textpfad, abgeleitete Komponenten).
+3. **Zeilenweise Analyse:** Jede Quelle ist in `docs/source_manifest.md` auf die abgeleiteten `src/finance/`-Module abzubilden (z. B. `payment_engine`, `wallet_service`, `crypto_fiat`, `settlement`, `twin_taxi`, `portal`, `kdb`, `quantum`, `infrastructure`, `atomuhr`).
+4. **Keine Fiktion:** Es dürfen keine fiktiven Quellen, Dateien oder Inhalte generiert werden. Fehlende Dateien werden dokumentiert und dem Benutzer mitgeteilt.
+5. **Dokumentation:** Jede Quelle wird in `logs/decision_log.md` mit URL und Zeitstempel referenziert.
