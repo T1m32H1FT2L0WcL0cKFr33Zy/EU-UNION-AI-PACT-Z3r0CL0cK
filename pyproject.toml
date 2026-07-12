@@ -30,7 +30,11 @@ dev = [
     "pytest>=7.4",
     "ruff>=0.6.0",
     "mypy>=1.7",
+    "tomli>=2.0.0",
 ]
+
+[project.scripts]
+finance-systems-compliance-check = "compliance.eu_act_check:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -40,6 +44,7 @@ line-length = 88
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W", "N", "UP", "B", "C4", "SIM"]
+per-file-ignores = { "tools/audit_report.py" = ["E501"] }
 
 [tool.mypy]
 python_version = "3.10"
