@@ -49,3 +49,60 @@ Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrati
   - Die `since`-Funktion ist eine Compliance-konforme, generische Implementierung als "since inception / since date"-Kumulativrendite. Der exakte Quellcode aus den fehlenden Originaldateien (`Concept Structur.txt`, `Finance Systems.tar.gz`, PDF, HTML, MD) konnte nicht recherchiert oder rekonstruiert werden.
   - Der `eu_act_check.py` schließt sich selbst, `tests/` und `venv`/Cache-Verzeichnisse aus, um Selbst-Falschmeldungen zu vermeiden. Diese Ausschlüsse sind im Checker dokumentiert.
 - **Nächster Schritt:** Lokaler Commit und Branch; Remote-Repository für PR bereitstellen lassen oder PR-Remote durch Benutzer benennen.
+
+### 2026-07-11 17:17 UTC — Benutzerbereitgestellte Quellen extrahiert und analysiert
+
+- **Quelle:** Benutzeranhang HTML/PDF/TXT (vollständige URL- und Pfadliste in `docs/source_manifest.md`)
+- **Aktion:**
+  - `tools/extract_sources.py` erstellt und ausgeführt; alle Anhänge in `research/external/*.txt` entpackt.
+  - Zeilenweise Analyse aller Quellen (Finance System Gesamtkonzept, TWIN TAXI, HNOSS, Crypto-Fiat, Settlement, PNIA, KDB+/Quantum, Concept Structur/Atomuhr).
+  - Architektur und Komponenten in `docs/source_manifest.md` abgeleitet.
+- **Compliance-Status:** GREEN
+- **Begründung:** Kein Web-Crawling, keine Browser-Session-Extraktion, keine unautorisierten Zugriffe. Alle Quellen werden per URL, lokalem Pfad und extrahiertem Textpfad referenziert.
+- **Anmerkungen:**
+  - Die `since`-Funktion ist in keinem der bereitgestellten Quellen enthalten. `src/finance/since.py` bleibt daher eine quellengleiche, öffentlich finanzmathematisch belegte Kumulativrendite (`since` / `since_inception` / `since_date`).
+  - Die implementierten Module leiten sich direkt aus den Quellen ab: Identity, Payment, Wallet, Partner, Ledger, Compliance, Reporting, Crypto-Fiat, Settlement, TWIN TAXI, HNOSS Portal, PNIA, KDB+/Quantum, Atomuhr/ABC.
+- **Nächster Schritt:** System-Module in `src/finance/` implementieren, SOP/Blueprint/Tests aktualisieren, Lint/Mypy/Tests/eu_act_check GREEN, PR erstellen.
+
+### 2026-07-11 17:30 UTC — SOP, SYSTEM_CONSTITUTION und .devin/blueprint.yaml aktualisiert
+
+- **Quelle:** Interne Projektarbeit nach Entpackung und Analyse der Benutzeranhänge
+- **Aktion:**
+  - `SOP_DEEP_RESEARCH.md` um Abschnitt 6 (Quellen- und Anhang-Analyse) erweitert.
+  - `SYSTEM_CONSTITUTION.md` um Abschnitt 6 (Quellen- und Transparenzpflicht) erweitert.
+  - `.devin/blueprint.yaml` erstellt: venv, `pip install -e .[dev]`, lint/test/compliance Wissen.
+- **Compliance-Status:** GREEN
+- **Begründung:** SOP und Konstitution reflektieren die neue `source_manifest.md`/`extract_sources.py` Prozedur. Blueprint ist venv- und dev-dependency-fähig.
+- **Anmerkungen:** Keine fiktiven Inhalte, keine Browser-Extraktion, keine illegalen Zugriffe.
+- **Nächster Schritt:** Änderungen committen, branch pushen, PR erstellen.
+
+### 2026-07-11 18:23 UTC — Devin Review-Funde abgearbeitet
+
+- **Quelle:** Devin Review auf PR #2 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2)
+- **Aktion:**
+  - `src/finance/reporting_service.py`: `wallets`-Iterable in `kpi_dashboard` materialisieren, bevor es zweimal iteriert wird.
+  - `src/finance/wallet_service.py`: `confirm_pos_payment` validiert, dass der geparste QR-Betrag positiv ist.
+  - `src/finance/payment_engine.py`: `create_payment`, `route_payment` und `settle_payment` lehnen nicht-positive Beträge ab.
+  - `src/finance/compliance_risk.py`: Mehrfach-Match in `screen_entity` erhöht den Risiko-Score nicht mehr (Verwendung von `max`).
+  - `src/finance/identity_service.py`: `authenticate` verwendet jetzt `secrets.compare_digest` für zeitlich konstante Hash-Vergleiche.
+  - `ruff format` auf betroffene Dateien angewendet.
+  - Tests (52 passed), `ruff check`, `ruff format --check`, `mypy src` und `eu_act_check` erneut GREEN.
+- **Compliance-Status:** GREEN
+- **Begründung:** Alle Findings sind defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Autonomie-/Grundrechts-Änderungen. Keine Secrets oder Session-Daten extrahiert.
+- **Anmerkungen:** Die Fixes sind minimal und auf die in Devin Review benannten Dateien/Mechanismen beschränkt.
+- **Nächster Schritt:** Commit pushen und PR-Status verifizieren.
+
+### 2026-07-11 21:13 UTC — Weitere Devin Review-Funde abgearbeitet (PR #2 & PR #1)
+
+- **Quelle:** Devin Review auf PR #2 und PR #1 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2, /pull/1)
+- **Aktion:**
+  - `src/finance/payment_engine.py`: `settle_payment` prüft jetzt, dass der Zahlungsstatus `VALIDATED` oder `CLEARED` ist, bevor Gelder bewegt werden (Schutz gegen mehrfache Settlement-Ausführung).
+  - `src/mesh/policy_engine.py`: Risiko-Vergleich erfolgt über `RISK_ORDER`-Numerik statt alphabetischer String-Vergleiche, damit `CRITICAL` korrekt als höchstes Risiko behandelt wird.
+  - `tools/transcript_fetcher.py`: `__main__` übernimmt `sys.argv[2]` als `output_path` (Synchronisation mit `ResearchOrchestrator.fetch`).
+  - `src/research/research_orchestrator.py`: `subprocess.run` erhält `timeout=120` gegen Hänger.
+  - `tests/test_finance_system.py`: `test_payment_compliance_block` ruft jetzt `route_payment` vor `settle_payment` auf, um den neuen Status-Guard korrekt zu testen.
+  - Tests (52 passed), `ruff check`, `ruff format --check`, `mypy src` und `eu_act_check` erneut GREEN.
+- **Compliance-Status:** GREEN
+- **Begründung:** Weitere defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Rechte-/Autonomie-Änderungen. Keine Secrets oder Session-Daten extrahiert.
+- **Anmerkungen:** PR #1 ist bereits gemerged; die Fixes der dort gefundenen Punkte werden in den offenen Follow-up-Branch `devin/finance-systems-compliance-2026-07-11-followup` (PR #2) übernommen.
+- **Nächster Schritt:** Commit pushen und PR-Status verifizieren.
