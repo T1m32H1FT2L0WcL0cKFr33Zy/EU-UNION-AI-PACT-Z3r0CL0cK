@@ -106,3 +106,21 @@ Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrati
 - **Begründung:** Weitere defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Rechte-/Autonomie-Änderungen. Keine Secrets oder Session-Daten extrahiert.
 - **Anmerkungen:** PR #1 ist bereits gemerged; die Fixes der dort gefundenen Punkte werden in den offenen Follow-up-Branch `devin/finance-systems-compliance-2026-07-11-followup` (PR #2) übernommen.
 - **Nächster Schritt:** Commit pushen und PR-Status verifizieren.
+
+### 2026-07-12 15:31 UTC — System-Audit, Connectoren und Tool-Erweiterungen
+
+- **Quelle:** Benutzeranweisung nach Merge von PR #1 und PR #2, tiefen Code-Scan und System-Audit
+- **Aktion:**
+  - `src/finance/connectors.py` hinzugefügt: `BaseConnector`, `MockExchangeConnector`, `MockBankConnector`, `MockIdentityConnector`, `MockComplianceConnector`, `MockAuditConnector` und `ConnectorRegistry`.
+  - `tests/test_connectors.py` hinzugefügt: 7 Tests für Registry, Exchange, Bank, Identity, Compliance und Audit.
+  - `tools/health_check.py` hinzugefügt: Einheitliche CLI/JSON-Health-Checks für pytest, ruff, mypy und `eu_act_check`.
+  - `tools/audit_report.py` hinzugefügt: Generiert `docs/audit.html` mit Projekt-Metadaten, Governance-Dokumenten, Modul-Referenz, Tool-Katalog, Integrations-Diagramm, Source Manifest und Decision Log.
+  - `docs/audit.html` generiert: ausführliche, responsiv gestylte HTML-System-Audit.
+  - `__all__`-Exports in `src/finance/__init__.py`, `src/mesh/__init__.py`, `src/compliance/__init__.py`, `src/research/__init__.py` ergänzt.
+  - `src/finance/wallet_service.py`: Leeres `if TYPE_CHECKING: pass` entfernt.
+  - `pyproject.toml`: `tomli` in Dev-Dependencies und `finance-systems-compliance-check` Console-Script hinzugefügt.
+  - Tests (60 passed), `ruff check`, `ruff format --check`, `mypy src` und `eu_act_check` GREEN.
+- **Compliance-Status:** GREEN
+- **Begründung:** Alle Änderungen erweitern das System defensiv um externe System-Schnittstellen, Transparenz und Qualitäts-Tooling. Keine Hardcoded Secrets, keine Browser-Extraktion, keine autonome Transaktionsausführung.
+- **Anmerkungen:** Die HTML-System-Audit ist ein zusätzliches Artefakt, das jederzeit mit `python tools/audit_report.py` neu generiert werden kann.
+- **Nächster Schritt:** Änderungen in neuem Branch committen, pushen und PR erstellen.
