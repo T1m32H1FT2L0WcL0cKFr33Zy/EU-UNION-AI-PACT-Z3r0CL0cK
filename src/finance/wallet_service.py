@@ -7,13 +7,9 @@ transfer, generate POS QR, confirm POS payment, withdraw.
 from __future__ import annotations
 
 from collections.abc import Mapping
-from typing import TYPE_CHECKING
 
 from finance import payment_engine
 from finance.models import Payment, PaymentType, Wallet
-
-if TYPE_CHECKING:
-    pass
 
 
 def create_wallet(
