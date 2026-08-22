@@ -54,3 +54,29 @@ pytest
 ruff check src tests tools
 mypy src
 ```
+
+
+## AI Skill Fabric
+
+The repository now includes a network-accessible skill-generation pipeline:
+
+- `src/ai_skill_fabric/` — Python package (server, math engine, CLI, API client, codec).
+- `.devin/skills/ai-skill-fabric/SKILL.md` — Devin skill for operating the fabric.
+- `deploy/helm/ai-skill-fabric/` — Helm chart for multi-tenant kiosk deployment.
+- `deploy/install.sh` — systemd installer for EndeavourOS/Arch.
+- `mcp/mcp_server.py` + `mcp/mcp-tool.json` — MCP server/tool manifest.
+- `docs/AI_SKILL_FABRIC_MASTERPLAN.md` — architecture and mathematical model.
+- `docs/CONVERGENCE_INDEX.md` — indexed attachment data.
+
+### Quick start
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e .[dev]
+.venv/bin/ai-skill-fabric-server
+# in another terminal:
+.venv/bin/skillctl health
+.venv/bin/skillctl generate-masterplans 6
+```
+
+See `docs/AI_SKILL_FABRIC_MASTERPLAN.md` for the full model.

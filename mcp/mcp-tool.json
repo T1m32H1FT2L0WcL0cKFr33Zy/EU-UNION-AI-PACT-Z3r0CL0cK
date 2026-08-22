@@ -1,0 +1,12 @@
+{
+  "name": "ai-skill-fabric",
+  "version": "1.0.0",
+  "description": "AI Skill Fabric MCP server for skill and masterplan generation.",
+  "command": "python3",
+  "args": ["mcp/mcp_server.py"],
+  "env": {
+    "AI_SKILL_FABRIC_HOST": "127.0.0.1",
+    "AI_SKILL_FABRIC_PORT": "8787",
+    "AI_SKILL_FABRIC_API_TOKEN": ""
+  }
+}
