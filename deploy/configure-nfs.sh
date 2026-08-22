@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+SERVER="${1:?Usage: $0 SERVER EXPORT [MOUNTPOINT]}"
+EXPORT="${2:?Usage: $0 SERVER EXPORT [MOUNTPOINT]}"
+MOUNTPOINT="${3:-/mnt/ai-skill-fabric}"
+
+mkdir -p "$MOUNTPOINT"
+ENTRY="$SERVER:$EXPORT $MOUNTPOINT nfs defaults,_netdev,nofail 0 0"
+if ! grep -qF "$ENTRY" /etc/fstab; then
+    echo "$ENTRY" >> /etc/fstab
+fi
+mount "$MOUNTPOINT" || true
+mkdir -p "$MOUNTPOINT/skills" "$MOUNTPOINT/plans" "$MOUNTPOINT/pipelines" "$MOUNTPOINT/artifacts"
+echo "NFS $SERVER:$EXPORT -> $MOUNTPOINT configured."
