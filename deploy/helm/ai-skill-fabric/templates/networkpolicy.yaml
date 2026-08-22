@@ -1,0 +1,30 @@
+{{- if .Values.networkPolicy.enabled }}
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ include "ai-skill-fabric.name" . }}
+  labels:
+    {{- include "ai-skill-fabric.labels" . | nindent 4 }}
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: {{ include "ai-skill-fabric.name" . }}
+      app.kubernetes.io/instance: {{ .Release.Name }}
+  policyTypes:
+    - Ingress
+    - Egress
+  ingress:
+    - from: []
+      ports:
+        - protocol: TCP
+          port: 8787
+  egress:
+    - to: []
+      ports:
+        - protocol: TCP
+          port: 53
+    - to: []
+      ports:
+        - protocol: UDP
+          port: 53
+{{- end }}

@@ -23,6 +23,9 @@ dependencies = [
     "youtube-transcript-api>=0.6.2",
     "pypdf>=5.0.0",
     "requests>=2.31.0",
+    "pyarrow>=15.0.0",
+    "pandas>=2.0.0",
+    "base91>=1.0.1",
 ]
 
 [project.optional-dependencies]
@@ -32,9 +35,16 @@ dev = [
     "mypy>=1.7",
     "tomli>=2.0.0",
 ]
+pipeline = [
+    "pyarrow>=15.0.0",
+    "pandas>=2.0.0",
+    "base91>=1.0.1",
+]
 
 [project.scripts]
 finance-systems-compliance-check = "compliance.eu_act_check:main"
+ai-skill-fabric-server = "ai_skill_fabric.server:main"
+skillctl = "ai_skill_fabric.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -44,7 +54,7 @@ line-length = 88
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W", "N", "UP", "B", "C4", "SIM"]
-per-file-ignores = { "tools/audit_report.py" = ["E501"] }
+per-file-ignores = { "tools/audit_report.py" = ["E501"], "src/ai_skill_fabric/server.py" = ["E501"] }
 
 [tool.mypy]
 python_version = "3.10"
