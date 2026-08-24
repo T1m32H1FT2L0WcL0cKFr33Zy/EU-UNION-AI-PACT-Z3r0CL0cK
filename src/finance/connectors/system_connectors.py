@@ -108,7 +108,7 @@ class MockExchangeConnector(BaseConnector):
 
 
 class MockBankConnector(BaseConnector):
-    """Mock connector for a SEPA/TARGET2 bank."""
+    """Mock connector for a SEPA and Eurosystem settlement bank."""
 
     def __init__(self, name: str = "mock_bank") -> None:
         super().__init__(name)
@@ -235,9 +235,7 @@ class MockAuditConnector(BaseConnector):
 
     def send(self, payload: dict[str, Any]) -> ConnectorResult:
         self._events.append(payload)
-        return ConnectorResult(
-            status=ConnectorStatus.OK, data={"events": len(self._events)}
-        )
+        return ConnectorResult(status=ConnectorStatus.OK, data={"events": len(self._events)})
 
     def receive(self, query: dict[str, Any]) -> ConnectorResult:
         return ConnectorResult(

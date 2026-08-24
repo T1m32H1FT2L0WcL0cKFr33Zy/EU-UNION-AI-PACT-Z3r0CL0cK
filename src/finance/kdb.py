@@ -31,9 +31,7 @@ class AuditTable:
         self.rows: list[dict[str, object]] = []
 
     def _hash(self, payload: dict[str, object], previous_hash: str) -> str:
-        data = json.dumps(
-            {"payload": payload, "previous_hash": previous_hash}, sort_keys=True
-        )
+        data = json.dumps({"payload": payload, "previous_hash": previous_hash}, sort_keys=True)
         return hashlib.sha256(data.encode("utf-8")).hexdigest()
 
     def append(self, payload: dict[str, object]) -> dict[str, object]:

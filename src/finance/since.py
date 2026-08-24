@@ -104,9 +104,7 @@ def since(
         )
         ref = next((item for item in series if item[0] == reference_date), None)
         if not ref:
-            raise ValueError(
-                f"Referenzdatum {reference_date} nicht in der Zeitreihe gefunden."
-            )
+            raise ValueError(f"Referenzdatum {reference_date} nicht in der Zeitreihe gefunden.")
         ref_value = float(ref[1])
         current = series[-1]
 
@@ -148,9 +146,7 @@ def since(
     )
 
 
-def since_inception(
-    series: Sequence[tuple[str, float]], *, kind: str = "price"
-) -> SinceResult:
+def since_inception(series: Sequence[tuple[str, float]], *, kind: str = "price") -> SinceResult:
     """Kumulative Rendite seit dem ersten Datenpunkt."""
     if not series:
         raise ValueError("Zeitreihe darf nicht leer sein.")

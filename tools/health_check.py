@@ -1,18 +1,4 @@
-#!/usr/bin/env python3
-"""health_check.py
-
-Run the full quality & compliance suite and return a compact report.
-
-Usage:
-    python3 tools/health_check.py [--json] [--project-root ROOT]
-
-Checks:
-    - pytest
-    - ruff check
-    - ruff format --check
-    - mypy src
-    - python src/compliance/eu_act_check.py .
-"""
+"""Run the unified repository quality gate."""
 
 from __future__ import annotations
 
@@ -20,117 +6,104 @@ import argparse
 import json
 import subprocess
 import sys
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass
 from pathlib import Path
 
 
-@dataclass
+@dataclass(frozen=True)
 class CheckResult:
     name: str
     passed: bool
-    details: str = ""
-    command: str = ""
+    details: str
+    command: str
 
 
-@dataclass
+@dataclass(frozen=True)
 class HealthReport:
     status: str
-    checks: list[CheckResult] = field(default_factory=list)
+    checks: list[CheckResult]
 
 
-def run_command(
-    cmd: list[str], project_root: Path, timeout: int = 120
-) -> tuple[bool, str, str]:
-    try:
-        result = subprocess.run(
-            cmd,
-            cwd=project_root,
-            capture_output=True,
-            text=True,
-            timeout=timeout,
-        )
-    except subprocess.TimeoutExpired:
-        return False, "", f"Command timed out after {timeout}s"
-    except FileNotFoundError as exc:
-        return False, "", str(exc)
-
-    passed = result.returncode == 0
-    output = result.stdout
-    if result.stderr:
-        output += "\n" + result.stderr
-    return passed, output.strip(), ""
+def run_command(command: list[str], root: Path) -> tuple[bool, str]:
+    result = subprocess.run(
+        command,
+        cwd=root,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    output = "\n".join(part for part in (result.stdout, result.stderr) if part).strip()
+    no_python_files = "No Python files found under the given path(s)" in output
+    return result.returncode == 0 and not no_python_files, output
 
 
 def health_check(project_root: Path) -> HealthReport:
-    checks: list[CheckResult] = []
-    python = sys.executable
-
-    commands: list[tuple[str, list[str]]] = [
-        ("pytest", [python, "-m", "pytest", "-v", "--tb=short"]),
-        ("ruff check", [python, "-m", "ruff", "check", "src", "tests", "tools"]),
+    root = project_root.resolve()
+    python = str(Path(sys.executable).resolve())
+    commands = [
+        ("pytest", [python, "-m", "pytest", "-q"]),
+        (
+            "ruff check",
+            [
+                python,
+                "-m",
+                "ruff",
+                "check",
+                *(str(root / part) for part in ("src", "tests", "tools")),
+            ],
+        ),
         (
             "ruff format",
-            [python, "-m", "ruff", "format", "--check", "src", "tests", "tools"],
+            [
+                python,
+                "-m",
+                "ruff",
+                "format",
+                "--check",
+                *(str(root / part) for part in ("src", "tests", "tools")),
+            ],
         ),
-        ("mypy", [python, "-m", "mypy", "src"]),
+        ("mypy", [python, "-m", "mypy", str(root / "src")]),
         (
             "eu_act_check",
-            [python, "src/compliance/eu_act_check.py", "."],
+            [python, str(root / "src/compliance/eu_act_check.py"), str(root)],
         ),
+        ("decouple_check", [python, str(root / "tools/decouple_check.py"), str(root)]),
+        ("index_builder", [python, str(root / "tools/index_builder.py"), "--check"]),
+        ("provenance", [python, str(root / "tools/provenance.py"), "--verify"]),
     ]
-
-    for name, cmd in commands:
-        passed, output, error = run_command(cmd, project_root)
-        details = error if error else output
+    checks: list[CheckResult] = []
+    for name, command in commands:
+        passed, details = run_command(command, root)
         checks.append(
             CheckResult(
                 name=name,
                 passed=passed,
                 details=details,
-                command=" ".join(cmd),
+                command=" ".join(command),
             )
         )
+    status = "GREEN" if all(check.passed for check in checks) else "RED"
+    return HealthReport(status=status, checks=checks)
 
-    overall = "GREEN" if all(c.passed for c in checks) else "RED"
-    return HealthReport(status=overall, checks=checks)
 
-
-def main() -> None:
-    parser = argparse.ArgumentParser(
-        description="Health check for Finance Systems Compliance."
-    )
-    parser.add_argument(
-        "--project-root",
-        type=Path,
-        default=Path(__file__).resolve().parent.parent,
-        help="Project root directory.",
-    )
-    parser.add_argument(
-        "--json",
-        action="store_true",
-        help="Output JSON instead of human-readable text.",
-    )
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Run the unified repository health gate.")
+    parser.add_argument("--project-root", type=Path, default=Path(__file__).resolve().parent.parent)
+    parser.add_argument("--json", action="store_true")
     args = parser.parse_args()
-
     report = health_check(args.project_root)
-
+    payload = asdict(report)
     if args.json:
-        print(json.dumps(asdict(report), indent=2, ensure_ascii=False))
-        if report.status == "RED":
-            sys.exit(1)
-        return
-
-    print(f"Status: {report.status}")
-    for check in report.checks:
-        status = "PASS" if check.passed else "FAIL"
-        print(f"[{status}] {check.name}")
-        if check.details:
-            print(check.details)
-        print()
-
-    if report.status == "RED":
-        sys.exit(1)
+        print(json.dumps(payload, indent=2, ensure_ascii=False))
+    else:
+        print(f"Health check: {report.status}")
+        for check in report.checks:
+            print(f"{'PASS' if check.passed else 'FAIL'} {check.name}")
+            if check.details:
+                print(check.details)
+    return 0 if report.status == "GREEN" else 1
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
