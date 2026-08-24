@@ -53,14 +53,10 @@ class AgentOrchestrator:
                     step.state = WorkflowState.APPROVAL_REQUIRED
                 else:
                     step.state = WorkflowState.COMPLETED
-                results.append(
-                    {"step": step.name, "status": step.state.value, "result": result}
-                )
+                results.append({"step": step.name, "status": step.state.value, "result": result})
             except Exception as exc:
                 step.state = WorkflowState.FAILED
-                results.append(
-                    {"step": step.name, "status": "failed", "error": str(exc)}
-                )
+                results.append({"step": step.name, "status": "failed", "error": str(exc)})
                 break
         return {"workflow": "finished", "steps": results}
 

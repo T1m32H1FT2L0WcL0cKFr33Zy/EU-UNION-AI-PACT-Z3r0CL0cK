@@ -56,9 +56,7 @@ class PolicyEngine:
                     max_risk = rule["risk_tier"]
                 if rule["requires_approval"]:
                     requires_approval = True
-                reasons.append(
-                    f"Regel '{rule['name']}' erfüllt: {rule['risk_tier'].value}"
-                )
+                reasons.append(f"Regel '{rule['name']}' erfüllt: {rule['risk_tier'].value}")
 
         allowed = max_risk not in (RiskTier.CRITICAL,)
 

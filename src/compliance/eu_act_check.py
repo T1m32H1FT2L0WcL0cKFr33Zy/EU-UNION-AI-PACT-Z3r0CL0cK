@@ -57,8 +57,7 @@ class EUActSovereigntyCheck:
         for name, pattern in self.PROHIBITED_PATTERNS.items():
             if re.search(pattern, code):
                 violations.append(
-                    f"Verbotenes Muster '{name}' erkannt. "
-                    f"Verstößt gegen EU AI Act / Grundrechte."
+                    f"Verbotenes Muster '{name}' erkannt. Verstößt gegen EU AI Act / Grundrechte."
                 )
             else:
                 checks.append(f"Prüfung '{name}': OK")

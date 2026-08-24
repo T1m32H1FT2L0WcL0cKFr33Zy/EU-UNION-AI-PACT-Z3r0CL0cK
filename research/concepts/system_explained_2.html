@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang='de'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Finance Systems Compliance – Erklärt für alle</title>
+    <script src='https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js'></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --fg: #1e293b;
+            --muted: #64748b;
+            --card: #ffffff;
+            --accent: #0369a1;
+            --accent-light: #e0f2fe;
+            --accent2: #4f46e5;
+            --accent2-light: #eef2ff;
+            --green: #15803d;
+            --green-light: #dcfce7;
+            --red: #b91c1c;
+            --red-light: #fee2e2;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            --radius: 0.75rem;
+            --max-width: 900px;
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--fg);
+            line-height: 1.7;
+        }
+        header {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent2) 100%);
+            color: white;
+            padding: 3rem 1.5rem 4rem;
+            text-align: center;
+            position: relative;
+        }
+        header h1 { margin: 0; font-size: 2.25rem; font-weight: 800; }
+        header p { margin: 1rem auto 0; max-width: var(--max-width); font-size: 1.15rem; opacity: 0.95; }
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--border);
+            z-index: 10;
+            padding: 0.75rem 1rem;
+            overflow-x: auto;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0 auto;
+            padding: 0;
+            display: flex;
+            gap: 0.5rem;
+            justify-content: center;
+            flex-wrap: nowrap;
+            max-width: var(--max-width);
+        }
+        nav a {
+            display: inline-block;
+            padding: 0.35rem 0.75rem;
+            border-radius: 9999px;
+            color: var(--fg);
+            text-decoration: none;
+            font-size: 0.9rem;
+            white-space: nowrap;
+            border: 1px solid transparent;
+        }
+        nav a:hover { background: var(--accent-light); color: var(--accent); }
+        main { max-width: var(--max-width); margin: -2rem auto 3rem; padding: 0 1.5rem; }
+        section {
+            background: var(--card);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            scroll-margin-top: 5rem;
+        }
+        h2 { color: var(--accent); font-size: 1.75rem; margin-top: 0; }
+        h3 { color: var(--accent2); font-size: 1.25rem; margin-top: 1.5rem; }
+        h4 { color: var(--fg); font-size: 1.1rem; margin: 1.25rem 0 0.5rem; }
+        p { margin: 0.75rem 0; }
+        a { color: var(--accent); }
+        .lead { font-size: 1.1rem; color: var(--muted); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0; }
+        .card {
+            background: #fafafa;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+            transition: transform 0.15s, box-shadow 0.15s;
+        }
+        .card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+        .card h4 { margin-top: 0; color: var(--accent); }
+        .badge {
+            display: inline-block;
+            padding: 0.2rem 0.6rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-right: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .badge-green { background: var(--green-light); color: var(--green); }
+        .badge-blue { background: var(--accent-light); color: var(--accent); }
+        .badge-violet { background: var(--accent2-light); color: var(--accent2); }
+        .badge-red { background: var(--red-light); color: var(--red); }
+        .info-box {
+            background: var(--accent-light);
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.25rem;
+            border-radius: var(--radius);
+            margin: 1rem 0;
+        }
+        .info-box strong { color: var(--accent); }
+        .example {
+            background: #f1f5f9;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1rem 1.25rem;
+            margin: 1rem 0;
+        }
+        .example summary { font-weight: 700; cursor: pointer; color: var(--accent); }
+        pre {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 1rem;
+            border-radius: var(--radius);
+            overflow-x: auto;
+            font-size: 0.9rem;
+        }
+        code { font-family: 'Fira Code', 'Consolas', monospace; }
+        .mermaid { background: #ffffff; border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem; margin: 1rem 0; }
+        ul, ol { padding-left: 1.25rem; }
+        li { margin: 0.4rem 0; }
+        .glossary dt { font-weight: 700; color: var(--accent); margin-top: 1rem; }
+        .glossary dd { margin-left: 0; color: var(--muted); }
+        footer { text-align: center; color: var(--muted); font-size: 0.9rem; padding: 2rem 1rem; border-top: 1px solid var(--border); }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.6rem; }
+            section { padding: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Finance Systems Compliance</h1>
+        <p>Ein Governance-first Software-System für Finanz-Anwendungen – erklärt in einfacher Sprache. Ausgerichtet an EU AI Act, Digital Services Act (DSA) und HNOSS-Sicherheitskonstitution.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href='#was'>Was ist das?</a></li>
+            <li><a href='#warum'>Warum?</a></li>
+            <li><a href='#ideen'>3 Grundideen</a></li>
+            <li><a href='#architektur'>Architektur</a></li>
+            <li><a href='#bausteine'>Bausteine</a></li>
+            <li><a href='#tools'>Tools</a></li>
+            <li><a href='#connectoren'>Connectoren</a></li>
+            <li><a href='#ablauf'>Ablauf</a></li>
+            <li><a href='#sicherheit'>Sicherheit</a></li>
+            <li><a href='#glossar'>Glossar</a></li>
+            <li><a href='#nutzung'>Nutzung</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id='was'>
+            <h2>Was ist das System?</h2>
+            <p class='lead'>Stellen Sie sich ein digitales Kontrollzentrum für Finanz-Software vor. Dort laufen nicht Zahlen wild durcheinander, sondern jeder Schritt wird geprüft, dokumentiert und auf Regeln getestet – bevor er ausgeführt wird.</p>
+            <p><strong>Finance Systems Compliance</strong> ist ein modellhafter Software-Stack. Er zeigt, wie man Finanz-Workflows (Zahlungen, Wallets, Partner, Risiko-Prüfungen, Berichte) so baut, dass sie von vornherein:</p>
+            <ul>
+                <li><strong>regelkonform</strong> sind (EU AI Act, DSA),</li>
+                <li><strong>nachvollziehbar</strong> (jede Entscheidung wird protokolliert),</li>
+                <li><strong>sicher</strong> (keine hartcodierten Passwörter, keine unsichere Kryptographie),</li>
+                <li>und <strong>menschlich kontrollierbar</strong> (Not-Aus, menschliche Freigaben).</li>
+            </ul>
+            <div class='info-box'>
+                <strong>Analogie:</strong> Wie ein Verkehrsleitsystem, das nicht nur Ampeln schaltet, sondern auch jeden Unfall, jede Streckenänderung und jeden Fahrerlaubnis-Check aufzeichnet und vorher auf Sicherheit prüft.
+            </div>
+        </section>
+
+        <section id='warum'>
+            <h2>Warum brauchen wir das?</h2>
+            <p>KI-Systeme und automatisierte Finanz-Software dürfen nicht einfach tun, was sie wollen. Die Europäische Union hat dafür Regeln geschaffen:</p>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>EU AI Act</h4>
+                    <p>Regelt Künstliche Intelligenz nach Risikostufen. Hochriskante KI (z.B. im Finanzbereich) muss transparent, prüfbar und mit Mensch-im-Loop ausgestattet sein.</p>
+                </div>
+                <div class='card'>
+                    <h4>Digital Services Act (DSA)</h4>
+                    <p>Fordert mehr Transparenz und Verantwortlichkeit für digitale Dienste, insbesondere beim Umgang mit Daten, Algorithmen und Nutzerrechten.</p>
+                </div>
+                <div class='card'>
+                    <h4>HNOSS</h4>
+                    <p>Die interne Sicherheitskonstitution des Projekts: Grundrechte schützen, keine illegalen Aktionen, keine Browser-Daten auslesen, immer auditieren.</p>
+                </div>
+            </div>
+            <p>Wer Finanz-Software betreibt, muss also beweisen können:</p>
+            <ul>
+                <li>Woher kommen Daten und Entscheidungen?</li>
+                <li>Wer darf welches Werkzeug nutzen?</li>
+                <li>Welche Risiken wurden geprüft?</li>
+                <li>Wer kann im Notfall alles stoppen?</li>
+            </ul>
+        </section>
+
+        <section id='ideen'>
+            <h2>Die drei Grundprinzipien</h2>
+            <p>Das gesamte System baut auf drei Ideen auf:</p>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>1. Governance</h4>
+                    <p>Bevor etwas gebaut wird, gibt es Regeln. Diese Regeln stehen in <code>SOP_DEEP_RESEARCH.md</code> und <code>SYSTEM_CONSTITUTION.md</code>. Jeder Agent, jedes Tool und jede Datenquelle hat klare Erlaubnisse.</p>
+                </div>
+                <div class='card'>
+                    <h4>2. Compliance</h4>
+                    <p>Jede Information, die ins System kommt (z.B. aus einem YouTube-Video, PDF oder HTML), wird automatisch auf Sicherheit und Rechtmäßigkeit geprüft. Nur wenn alles <span class='badge badge-green'>GREEN</span> ist, darf sie verwendet werden.</p>
+                </div>
+                <div class='card'>
+                    <h4>3. Explainability</h4>
+                    <p>Jede Entscheidung wird protokolliert. Das <code>decision_log.md</code> und das <code>Explainability Ledger</code> zeigen nach Jahren noch: Wer hat was, wann und warum getan?</p>
+                </div>
+            </div>
+        </section>
+
+        <section id='architektur'>
+            <h2>Architektur im Überblick</h2>
+            <p class='lead'>Das System besteht aus drei großen Ebenen: Recherche & Compliance, Agenten-Mesh und Finanz-Kern. Dazwischen sitzen Connectoren, die nach außen kommunizieren.</p>
+            <div class='mermaid'>
+graph TD
+    A[Benutzer stellt Frage / URL] --> B[Research Orchestrator]
+    B --> C[Compliance Gateway]
+    C -->|GREEN| D[Agent Mesh Fabric]
+    C -->|RED| E[Ablehnung & Audit-Log]
+    D --> F[Finance System Core]
+    F --> G[Connectoren]
+    G --> H[Bank, Börse, Identity, Compliance, Audit]
+    F --> I[Explainability Ledger]
+    I --> J[Audit-Log & Reports]
+            </div>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>Recherche-Ebene</h4>
+                    <p>Holt Wissen aus externen Quellen (z.B. YouTube-Transkripte, PDFs, HTMLs) und wandelt es in Text um.</p>
+                </div>
+                <div class='card'>
+                    <h4>Compliance-Gateway</h4>
+                    <p>Prüft, ob der Inhalt sicher ist: Keine hartcodierten Passwörter, keine unsichere Kryptographie, keine Verletzung der Sicherheitskonstitution.</p>
+                </div>
+                <div class='card'>
+                    <h4>Agent Mesh Fabric</h4>
+                    <p>Ein Netzwerk aus Agenten, die jeweils bestimmte Rollen und Erlaubnisse haben. Der Control Plane koordiniert sie.</p>
+                </div>
+                <div class='card'>
+                    <h4>Finance System Core</h4>
+                    <p>Modelliert reale Finanz-Vorgänge: Identität, Zahlungen, Wallets, Partner, Buchhaltung, Risiko, Berichte.</p>
+                </div>
+                <div class='card'>
+                    <h4>Connectoren</h4>
+                    <p>Abstrakte Schnittstellen zu externen Systemen wie Banken, Börsen, Identitätsdiensten oder Audit-Instanzen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Explainability Ledger</h4>
+                    <p>Ein unveränderliches Protokoll, in dem jede Entscheidung mit Zeitstempel, Quelle und Begründung steht.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id='bausteine'>
+            <h2>Die Bausteine erklärt</h2>
+            <p class='lead'>Der Finanz-Kern enthält viele Module. Hier sind sie in Alltagssprache erklärt.</p>
+
+            <h3>1. Agent Mesh Fabric</h3>
+            <p>Denken Sie an ein Orchester: Jeder Musiker (Agent) hat eine Rolle (z.B. Violine, Trompete) und ein Blatt (Erlaubnis, welche Töne spielen). Der Dirigent (Control Plane) startet und stoppt das Spiel. Der Orchestrator legt die Reihenfolge fest.</p>
+            <ul>
+                <li><strong>Identity:</strong> Jeder Agent bekommt eine ID und eine Rolle. Ohne Erlaubnis darf er kein Werkzeug nutzen.</li>
+                <li><strong>Tool Registry:</strong> Eine Art Werkzeugkasten-Verzeichnis: Welches Tool darf wer wann nutzen?</li>
+                <li><strong>Policy Engine:</strong> Bewertet Risiken nach Stufen (niedrig, mittel, hoch, kritisch) und entscheidet, ob ein Schritt erlaubt ist.</li>
+                <li><strong>Control Plane:</strong> Die zentrale Schaltstelle mit Not-Aus-Schalter (Kill Switch).</li>
+                <li><strong>Explainability Ledger:</strong> Ein unveränderliches Tagebuch aller Aktionen.</li>
+            </ul>
+
+            <h3>2. Identity Service</h3>
+            <p>Bevor jemand Zahlungen auslösen darf, muss er bekannt sein. Der Identity Service bietet Registrierung, KYC (Know Your Customer), Authentifizierung und Autorisierung. Passwörter werden sicher gehasht und zeitlich konstant verglichen, um Timing-Angriffe zu verhindern.</p>
+
+            <h3>3. Payment Engine</h3>
+            <p>Das Herzstück des Zahlungsverkehrs. Eine Zahlung durchläuft mehrere Stufen:</p>
+            <ol>
+                <li><strong>Erstellen</strong> – Ein Zahlungsauftrag wird angelegt.</li>
+                <li><strong>Routen</strong> – Das System sucht den richtigen Weg.</li>
+                <li><strong>Clearing</strong> – Die Zahlung wird geprüft und freigegeben.</li>
+                <li><strong>Settlement</strong> – Das Geld wird endgültig transferiert.</li>
+                <li><strong>Reversal</strong> – Falls nötig, kann eine Zahlung storniert werden.</li>
+            </ol>
+
+            <h3>4. Wallet Service</h3>
+            <p>Wie ein digitales Portemonnaie: Jeder Nutzer hat Wallets für verschiedene Währungen. Der Service erlaubt interne Umbuchungen, POS-QR-Zahlungen im Geschäft und Auszahlungen. Negative Beträge werden abgelehnt.</p>
+
+            <h3>5. Partner Service</h3>
+            <p>Wenn externe Firmen ins System kommen (Zahlungsdienstleister, Händler, Banken), werden sie zunächst als Partner eingereicht, geprüft und freigegeben. Verträge werden versioniert und API-Schlüssel regelmäßig erneuert.</p>
+
+            <h3>6. Ledger Service</h3>
+            <p>Das digitale Hauptbuch. Jede Buchung hängt mit einem Hash an der vorherigen Buchung, wie eine Kette aus versiegelten Umschlägen. Dadurch ist nachträgliches Verändern nahezu unmöglich.</p>
+
+            <h3>7. Compliance & Risk</h3>
+            <p>Der Sicherheitsfilter. Jede Person, jede Zahlung oder jeder Partner wird auf Risiken geprüft. Wenn ein Treffer gefunden wird, wird ein Fall angelegt, eingefroren und für Regulatoren berichtet.</p>
+
+            <h3>8. Reporting Service</h3>
+            <p>Erzeugt Übersichten: Liquidität, Transaktionen, KPI-Dashboards, Audit-Exporte. Wichtig: Wenn mehrfach über die gleichen Wallets iteriert wird, werden sie zuerst in eine Liste umgewandelt, damit keine Daten verloren gehen.</p>
+
+            <h3>9. Crypto-Fiat Transformation</h3>
+            <p>Eine modellhafte Brücke zwischen Krypto- und traditionellen Währungen. Der Ablauf: Deposit → Tokenisieren → Zustand sperren → Oracle-Preis abfragen → Compliance prüfen → LTV (Loan-to-Value) berechnen → Settlement → Fiat-Auszahlung → Audit.</p>
+
+            <h3>10. Settlement</h3>
+            <p>Die letzte Abrechnung. Eine ISO-20022-Nachricht wird erzeugt und validiert, Beträge und Währungen werden geprüft, ein Hash bildet den endgültigen Beleg.</p>
+
+            <h3>11. TWIN TAXI Asset Engine</h3>
+            <p>Bewertet Vermögenswerte anhand von Marktkapitalisierung, aktuellem Marktwert und einem zusätzlichen Synergiefaktor. Kann Trigger prüfen, Vermögenswerte einfrieren und quersystemverbinden.</p>
+
+            <h3>12. HNOSS Portal</h3>
+            <p>Ein modellhafter Zugangsprozess: Anfrage → Token → Bestätigung → Admin-Prüfung → Rückfragen → Export → Löschung → Audit-Export. Damit werden Datenschutz- und Zugriffsrechte abgebildet.</p>
+
+            <h3>13. KDB+ / Quantum</h3>
+            <p>Modelliert Hochgeschwindigkeitsdaten und quantenartige Berechnungen. <code>kdb.py</code> führt zeitgestempelte Ticks mit hash-verketteten Audit-Zeilen. <code>quantum.py</code> bietet Amplituden-Kodierung – rein in Python, ohne externe Quanten-Bibliotheken.</p>
+
+            <h3>14. Atomuhr / ABC Konstellation</h3>
+            <p>Eine symbolische Zeit- und Harmonisierungskomponente. Jeder Buchstabe A–Z bekommt eine Bedeutung (z.B. A=Amen, Z=Zusammenarbeit) und bildet einen „Harmonie-Impuls“ für Compliance-Momente.</p>
+
+            <h3>15. Metrics & Valuation</h3>
+            <p>Berechnet Renditen seit Start oder einem bestimmten Datum, kumulierte und annualisierte Werte, Marktkapitalisierung und Nettorenditen. So entsteht eine transparente Finanzanalyse.</p>
+
+            <h3>16. POS System – die Kasse als Blockchain-Notar</h3>
+            <p>Jeder Kassenbeleg wird in einen SHA-256-Hash umgewandelt und kann als QR-Code an der Kasse bezahlt werden. So entsteht ein lückenloser, manipulationssicherer Nachweis für jeden Einkauf.</p>
+
+            <h3>17. Adressable Notebank</h3>
+            <p>Jedes reale Objekt (Möbel, Auto, Luxusgut) bekommt eine eigene Blockchain-Adresse – wie ein eigenes Bankkonto. Ein „Blackbook“ entscheidet, welche Objekte für Sponsoring oder Kredite freigegeben sind.</p>
+
+            <h3>18. Circular Economy</h3>
+            <p>Realwirtschaftliche Werte treiben die Liquidität. Sponsor-Gelder fließen über Credit-Notizen in den Kreislauf und werden automatisch getilgt und „verbrannt“, sobald der reale Wert erbracht ist.</p>
+
+            <h3>19. Emergency Orchestrator (112)</h3>
+            <p>Wenn ein Vermögenswert beschädigt wird oder die Qualität sinkt, sperrt das System automatisch weitere Transaktionen, leitet Reserve-Mittel um und fordert eine erneute Prüfung an.</p>
+
+            <h3>20. HPS Architecture</h3>
+            <p>„High Potential Scale“ hält das System stabil: ein 8-Schichten-Modell, ein dynamischer Rückkaufmechanismus (DCBM), ein Wert-Scorecard (IGOS) und ein Zero-Prompt-KI-Ansatz, der autonom passende Aktionen vorschlägt.</p>
+
+            <h3>21. Stablecoin Gateway</h3>
+            <p>Verbindet Euro/IBAN mit tokenisiertem Geld. Ein Treuhand-Vertrag (Escrow) hält Gelder zurück, bis eine Bedingung erfüllt ist. Ein Zahlungs-Listener zeichnet alle Ein- und Auszahlungen indexiert auf.</p>
+
+            <h3>22. Blockchain Stack</h3>
+            <p>Mehrere Blockchain-Ebenen (Layer 0–3) werden registriert. Über eine Brücke können Werte zwischen den Ebenen sicher übertragen werden; der Payment-Hub leitet Mikrozahlungen wie ein Schnellzahlungsnetz.</p>
+
+            <h3>23. Chat Orchestrator</h3>
+            <p>Ein textbasierter Portal-Assistent: Er versteht Befehle wie „Liste Möbel-Kategorie“, „Fordere Liquidität für Asset X“ oder „Löse 112-Notfall aus“ und leitet sie an die passenden Module weiter.</p>
+
+            <h3>24. Asset Taxonomy</h3>
+            <p>Ordnet Vermögenswerte in 347 Klassen (Asset Taxis) ein – vom realen Sachwert über geistiges Eigentum bis zu DeFi-Positionen.</p>
+
+            <h3>25. Provenance Ledger</h3>
+            <p>Eine unveränderliche Herkunftskette. Jede Änderung an einem Vermögenswert wird mit einem Hash und dem vorherigen Hash verbunden, sodass jeder Prüfer die Historie nachvollziehen kann.</p>
+        </section>
+
+        <section id='tools'>
+            <h2>Die wichtigsten Werkzeuge (Tools)</h2>
+            <p class='lead'>Das Projekt bringt eigene Hilfsprogramme mit. Sie sind alle über die Kommandozeile aufrufbar und liefern einheitliche Ergebnisse.</p>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>transcript_fetcher.py</h4>
+                    <p>Lädt YouTube-Transkripte herunter und speichert sie als <code>video_input_raw.txt</code> oder wahlweise in eine andere Datei. Unterstützt Deutsch und Englisch.</p>
+                    <pre><code>python3 tools/transcript_fetcher.py 'https://youtu.be/VIDEO_ID' output.txt</code></pre>
+                </div>
+                <div class='card'>
+                    <h4>extract_sources.py</h4>
+                    <p>Entpackt HTML-, PDF- und TXT-Dateien aus einem Ordner und wandelt sie in lesbare Textdateien um. Damit können externe Quellen in die Recherche-Pipeline fließen.</p>
+                    <pre><code>python3 tools/extract_sources.py quellen/ research/external/</code></pre>
+                </div>
+                <div class='card'>
+                    <h4>health_check.py</h4>
+                    <p>Führt alle Qualitätschecks auf einmal aus: pytest, ruff, ruff format, mypy und <code>eu_act_check.py</code>. Gibt das Ergebnis als lesbaren Text oder JSON aus.</p>
+                    <pre><code>python3 tools/health_check.py --json</code></pre>
+                </div>
+                <div class='card'>
+                    <h4>audit_report.py</h4>
+                    <p>Erzeugt die technische HTML-System-Audit <code>docs/audit.html</code> mit allen Modulen, Tools, Connectoren, Quellen und dem Entscheidungs-Log.</p>
+                    <pre><code>python3 tools/audit_report.py --output docs/audit.html</code></pre>
+                </div>
+                <div class='card'>
+                    <h4>eu_act_check.py</h4>
+                    <p>Prüft das Projekt auf Compliance-Probleme: hartcodierte Geheimnisse, unsichere Kryptographie, HTTP- statt HTTPS-Verbindungen, verbotene Strings. Gibt <span class='badge badge-green'>GREEN</span> oder <span class='badge badge-red'>RED</span> aus.</p>
+                    <pre><code>python src/compliance/eu_act_check.py .</code></pre>
+                </div>
+                <div class='card'>
+                    <h4>compliance_alert.py</h4>
+                    <p>Schaltet im Ernstfall den Read-Only-Modus ein: Keine weiteren Schreibzugriffe, bis ein Mensch freigibt.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id='connectoren'>
+            <h2>Connectoren – die Brücken nach außen</h2>
+            <p class='lead'>Ein Connector ist eine abstrakte Schnittstelle zu einem externen Dienst. Im echten Betrieb würden hier echte Banken, Börsen oder Identitätsanbieter angebunden werden. Im Projekt sind sie als Mock-Versionen vorhanden, damit man sie gefahrlos testen kann.</p>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>Exchange Connector</h4>
+                    <p>Simuliert eine Börse: Kurse abfragen, Orders aufgeben, Order-Status prüfen, Verbindung schließen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Bank Connector</h4>
+                    <p>Simuliert eine Bank: Saldo abfragen, Überweisungen vorbereiten, Transaktionshistorie abrufen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Identity Connector</h4>
+                    <p>Simuliert einen Identitätsdienst: Nutzer-Profil prüfen, KYC-Status abfragen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Compliance Connector</h4>
+                    <p>Simuliert eine Compliance-Instanz: Entitäten prüfen, Sanktionslisten abfragen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Audit Connector</h4>
+                    <p>Simuliert eine Audit-Instanz: Protokolle ablegen und abrufen.</p>
+                </div>
+            </div>
+            <p>Alle Connectoren melden einen einheitlichen Status: <span class='badge badge-green'>OK</span>, <span class='badge badge-red'>ERROR</span> oder <span class='badge badge-violet'>DISCONNECTED</span>. Sie werden in einer zentralen <code>ConnectorRegistry</code> verwaltet.</p>
+        </section>
+
+        <section id='ablauf'>
+            <h2>So funktioniert eine Recherche-Aufgabe</h2>
+            <p class='lead'>Wenn ein neues Video, PDF oder HTML in das System kommen soll, läuft immer derselbe, dokumentierte Ablauf ab:</p>
+            <ol>
+                <li><strong>FETCH:</strong> Das Material wird geholt (z.B. mit <code>transcript_fetcher.py</code>).</li>
+                <li><strong>EXTRACT:</strong> Der Inhalt wird in reinen Text umgewandelt (mit <code>extract_sources.py</code>).</li>
+                <li><strong>ANALYSE:</strong> Nur architektonisch relevante Informationen werden herausgefiltert.</li>
+                <li><strong>SEMANTIC HARDENING:</strong> Gefundene Logik wird auf Sicherheitslücken geprüft.</li>
+                <li><strong>COMPLIANCE GATEWAY:</strong> Die Compliance-Engine prüft gegen die Sicherheitskonstitution.</li>
+                <li><strong>INTEGRATION:</strong> Nur bei <span class='badge badge-green'>GREEN</span> wird der Code übernommen.</li>
+                <li><strong>AUDIT:</strong> Quelle, Zeitstempel und Entscheidung werden in <code>logs/decision_log.md</code> festgehalten.</li>
+            </ol>
+            <div class='info-box'>
+                <strong>Beispiel:</strong> Aus einem YouTube-Video über ein neues Settlement-Verfahren wird das Transkript gezogen. Die Compliance-Engine erkennt, dass das Video eine unsichere HTTP-URL empfiehlt. Das wird korrigiert zu HTTPS, bevor der Code in <code>src/finance/settlement.py</code> aufgenommen wird.
+            </div>
+        </section>
+
+        <section id='sicherheit'>
+            <h2>Sicherheit und Mensch im Loop</h2>
+            <p class='lead'>Sicherheit ist kein Nachtrag, sondern die Basis.</p>
+            <div class='grid'>
+                <div class='card'>
+                    <h4>Keine hartcodierten Geheimnisse</h4>
+                    <p>Passwörter, API-Keys oder Tokens dürfen niemals direkt im Code stehen. Sie werden über Vaults oder Umgebungsvariablen geladen.</p>
+                </div>
+                <div class='card'>
+                    <h4>Keine unsichere Kryptographie</h4>
+                    <p>Der <code>eu_act_check.py</code> sucht nach veralteten Algorithmen, leeren Schlüsseln oder unsicheren Zufallszahlengeneratoren.</p>
+                </div>
+                <div class='card'>
+                    <h4>Keine Browser-Daten extrahieren</h4>
+                    <p>Lokale Cookies, Caches oder Session-Dateien dürfen nicht ausgelesen werden, um API-Zugriffe zu simulieren.</p>
+                </div>
+                <div class='card'>
+                    <h4>Human-in-the-Loop</h4>
+                    <p>Kritische Entscheidungen können an einen Menschen weitergeleitet werden. Der Not-Aus (Kill Switch) stoppt alle Agenten.</p>
+                </div>
+                <div class='card'>
+                    <h4>Grundrechte</h4>
+                    <p>Das System darf keine illegalen Aktionen ausführen und muss die Menschenwürde sowie Datenschutz gewährleisten.</p>
+                </div>
+                <div class='card'>
+                    <h4>Audit-Log</h4>
+                    <p>Jede Aktion, jede Quelle und jede Korrektur wird in <code>logs/decision_log.md</code> und dem Explainability Ledger dokumentiert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id='glossar'>
+            <h2>Glossar</h2>
+            <dl class='glossary'>
+                <dt>Agent Mesh Fabric</dt>
+                <dd>Ein Netzwerk aus Software-Agenten, die gemeinsam Aufgaben erledigen und dabei über eine zentrale Steuerung koordiniert werden.</dd>
+                <dt>Audit-Log / Entscheidungs-Log</dt>
+                <dd>Ein Protokoll, das alle wichtigen Ereignisse, Quellen und Entscheidungen nachvollziehbar dokumentiert.</dd>
+                <dt>Compliance</dt>
+                <dd>Die Einhaltung von Regeln, Gesetzen und internen Richtlinien.</dd>
+                <dt>Connector</dt>
+                <dd>Eine abstrakte Schnittstelle zu einem externen System (Bank, Börse, Identitätsdienst).</dd>
+                <dt>DSA</dt>
+                <dd>Digital Services Act – EU-Verordnung für mehr Transparenz und Verantwortung digitaler Dienste.</dd>
+                <dt>EU AI Act</dt>
+                <dd>EU-Verordnung zur Regulierung Künstlicher Intelligenz nach Risikostufen.</dd>
+                <dt>HNOSS</dt>
+                <dd>Die interne Sicherheitskonstitution des Projekts (Humanitarian / Normative Open Sovereign Standard).</dd>
+                <dt>KYC</dt>
+                <dd>Know Your Customer – Prozess zur Identitätsprüfung von Kunden.</dd>
+                <dt>LTV</dt>
+                <dd>Loan-to-Value – Verhältnis von Kredit zu Sicherheitenwert.</dd>
+                <dt>Mock</dt>
+                <dd>Eine simulierte Version eines externen Dienstes, die zum Testen verwendet wird.</dd>
+                <dt>Policy Engine</dt>
+                <dd>Automatische Regelauswertung, die anhand von Risikostufen Entscheidungen trifft.</dd>
+                <dt>SOP</dt>
+                <dd>Standard Operating Procedure – die standardisierte Arbeitsanweisung.</dd>
+            </dl>
+        </section>
+
+        <section id='nutzung'>
+            <h2>Wie kann ich das System nutzen?</h2>
+            <p class='lead'>Das Projekt ist in Python geschrieben und mit <code>pyproject.toml</code> verwaltet. So starten Sie:</p>
+            <ol>
+                <li>Wechseln Sie in das Projektverzeichnis.</li>
+                <li>Erstellen Sie eine virtuelle Umgebung und installieren Sie das Projekt:</li>
+            </ol>
+            <pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -e '.[dev]'</code></pre>
+            <p>Führen Sie die Qualitätschecks aus:</p>
+            <pre><code>pytest
+ruff check src tests tools
+ruff format --check src tests tools
+mypy src
+python src/compliance/eu_act_check.py .</code></pre>
+            <p>Erzeugen Sie die technische und die laiengerechte HTML-Dokumentation:</p>
+            <pre><code>python3 tools/audit_report.py --output docs/audit.html</code></pre>
+            <p>Die Datei <code>docs/system_explained.html</code> (diese Seite) ist ebenfalls im Projekt enthalten und kann direkt im Browser geöffnet werden.</p>
+            <div class='info-box'>
+                <strong>Hinweis:</strong> Diese Systembeschreibung ist eine erklärende Begleit-Datei. Für die technische Tiefe und alle Details nutzen Sie <code>docs/audit.html</code> sowie <code>SUMMARY.md</code>.
+            </div>
+        </section>
+
+        <section id='nextcloud'>
+            <h2>Neu: Nextcloud-Anbindung und T2/HNOSS-Konzepte</h2>
+            <p class='lead'>Über WebDAV werden die Finanz-Archive aus der Nextcloud automatisch synchronisiert, entpackt und ausgelesen. Daraus entstehen zusätzliche Module, die echte Marktinfrastrukturen nur modellhaft abbilden.</p>
+            <ul>
+                <li><strong>EU Settlement Engines:</strong> 12 souveräne Abrechnungs-Motoren (SMACE, PESCE, FAN, SDACE, W3B, MAICE, TMSE, RTMCS, UCMACE, OSCE, Compliance Trigger, Sovereign Compliance Ledger) plus Orchestrator.</li>
+                <li><strong>ISO 20022:</strong> Generatoren für pacs.008 und pacs.009 XML-Zahlungsnachrichten.</li>
+                <li><strong>wCBDC Gateway:</strong> drei Eurosystem-Settlement-Spuren: Bundesbank Trigger/T2, TIPS Hash-Link (HTLC) und Banque de France DL3S.</li>
+                <li><strong>[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]:</strong> Modellhafter [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]-Settlement-, EOD-, SecLend-, A7-, Prisma-Margin-, [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]- und Repo-Service.</li>
+                <li><strong>HNOSS Compliance Bridge:</strong> 11 Durchlauf-Instanzen (Email-Gatekeeper, Signatur, Token-Mail, Admin-Gate, Review, Fragemodul, Audit-Log, Compliance-Checks, Integration-Bus, Export, Deletion) mit eIDAS-, BaFin-, BSI- und XÖV-Connectoren.</li>
+                <li><strong>Notification &amp; Admin Config:</strong> Benachrichtigungs-Kanäle und Konfiguration von Feature-Flags sowie Gebührenmodellen.</li>
+                <li><strong>API Gateway &amp; SAGA-Orchestrator:</strong> Routing, Auth, Rate-Limit, WAF, Cache und Event-Driven-SAGA für Zahlungen mit Kompensation.</li>
+                <li><strong>Seed-Daten:</strong> Währungen, Zahlungstypen, Beispiel-Konten, Partner und Produkte aus dem Finance-System-Datenmodell.</li>
+                <li><strong>Resonance Contract:</strong> Smart-Contract-Validierungslayer aus dem Nextcloud-Source: Resonanz-Feld (Merkle-Root), EIP-712-Attestation, Rollentrennung und Anti-Replay.</li>
+                <li><strong>Web3/EVM Settlement Gateway:</strong> On-Chain-Settlement-Flow: MiCAR-Asset-Registrierung, Country-Clearance, DL3S-Lock, HTLC-Zahlungsinstruktion, T2-Trigger, Gebühren- und State-Chain.</li>
+                <li><strong>Settlement API:</strong> Mock der REST-API für Health, Settlement-Pipeline, Engine-Status und Audit-Export.</li>
+                <li><strong>Twin Taxi Asset System Audit Engine:</strong> Twin-TAXI-Gesamtwerte, Database-Registry, Settlement-/IPO-Totals und deflationärer Burn aus den Nextcloud-Audit-Registern.</li>
+            </ul>
+            <p>Alles bleibt Mock-only: Es werden keine echten Banken-, Börse- oder Zentralbank-Systeme aufgerufen und keine Geheimnisse gespeichert.</p>
+        </section>
+
+        <section id='zusammenfassung'>
+            <h2>Zusammenfassung</h2>
+            <p><strong>Finance Systems Compliance</strong> ist ein modellhafter, aber vollständig funktionsfähiger Software-Stack, der zeigt, wie man Finanz-Software so baut, dass sie von Anfang an regelkonform, transparent und überprüfbar ist.</p>
+            <p>Die wichtigsten Merkmale auf einen Blick:</p>
+            <ul>
+                <li>Governance-first: Regeln stehen vor Code.</li>
+                <li>EU AI Act / DSA / HNOSS ausgerichtet.</li>
+                <li>Recherche-Workflow mit automatischer Compliance-Prüfung.</li>
+                <li>Agent Mesh Fabric mit Rollen, Policies und Kill Switch.</li>
+                <li>Finance Core mit Payment, Wallet, Partner, Ledger, Compliance, Reporting, POS, Notebank, Stablecoin-Gateway und mehr.</li>
+                <li>Settlement-Engines und ISO-20022-Generatoren für EU-wCBDC-Abwicklung.</li>
+                <li>[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]- und HNOSS-Compliance-Module.</li>
+                <li>Connectoren für Bank, Börse, Identity, Compliance, Audit, eIDAS, BaFin, BSI und XÖV.</li>
+                <li>Unveränderliches Explainability Ledger und Audit-Log.</li>
+                <li>Keine hartcodierten Geheimnisse, keine unsichere Kryptographie, kein Browser-Daten-Auslesen.</li>
+            </ul>
+            <p>Damit eignet sich das Projekt als Demonstrator, Lernvorlage und Ausgangspunkt für regulierte Finanz-Anwendungen, die von Menschen verstanden, geprüft und kontrolliert werden können.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Erstellt für das Projekt EU-UNION-AI-PACT-Z3r0CL0cK — Finance Systems Compliance.</p>
+        <p>Weitere Details: <a href='audit.html'>Technische System-Audit (audit.html)</a> · <a href='source_manifest.md'>Quellen-Manifest</a> · <code>logs/decision_log.md</code></p>
+    </footer>
+
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'default' });
+    </script>
+</body>
+</html>

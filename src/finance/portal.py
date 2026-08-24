@@ -69,9 +69,7 @@ class HnossPortal:
         self._log("ADMIN_REVIEWED", access_id)
         return request
 
-    def add_question_response(
-        self, access_id: str, question: str, answer: str
-    ) -> AccessRequest:
+    def add_question_response(self, access_id: str, question: str, answer: str) -> AccessRequest:
         request = self.requests[access_id]
         request.questions[question] = answer
         self._log("QUESTION_ANSWERED", access_id)

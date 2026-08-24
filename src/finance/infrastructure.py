@@ -25,9 +25,7 @@ class PniaRegistry:
     def __init__(self) -> None:
         self.databases: dict[str, PniaDatabase] = {}
 
-    def register(
-        self, pnia_id: str, db_type: str, port: int, db_name: str
-    ) -> PniaDatabase:
+    def register(self, pnia_id: str, db_type: str, port: int, db_name: str) -> PniaDatabase:
         db = PniaDatabase(pnia_id=pnia_id, db_type=db_type, port=port, db_name=db_name)
         self.databases[pnia_id] = db
         return db
