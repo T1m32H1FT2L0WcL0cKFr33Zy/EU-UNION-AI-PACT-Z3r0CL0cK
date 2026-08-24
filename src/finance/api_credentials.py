@@ -21,31 +21,28 @@ __all__ = [
 ]
 
 _KNOWN_SERVICES = (
+    "API_FINANCE_OMWAY",
     "API_HUB_Session_and_Connection_Download_API",
     "ANTHROPIC_API_KEY",
     "HolySacredSeeNextcloud",
+    "Nextcloud_URL",
     "IONOS_Trusted_Orbits_Codex_MaiL",
     "nextcloud_dav",
-    "INFISICAL_APIS",
-    "SALTEDGE_API_TOKEN",
-    "DFNS_API_TOKEN",
-    "TURNKEY_API_TOKEN",
-    "PLAID_API_TOKEN",
-    "SWAN_API_TOKEN",
-    "RAPYD_API_TOKEN",
-    "DOCKER_HUB_TOKEN",
+    "Nexcloud_HolyThreeKings",
+    "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs",
+    "infisical_APIs",
+    "SNAPSHOT_SCRIPT",
+    "SNAPSHOT_SYNC_SCRIPT",
 )
-_DECOUPLED_MARKERS = (
+_DECOUPLED_NAME_MARKERS = (
     "deutsche boerse",
     "deutsche-boerse",
     "deutsche börse",
     "eurex",
     "clearstream",
     "xetra",
-    "t2s",
-    "t7",
-    "d7",
 )
+_DECOUPLED_SHORT_CODES = re.compile(r"(?<![A-Za-z0-9_])(?:T2S|T7|D7)(?![A-Za-z0-9_])")
 
 
 def _project_root() -> Path:
@@ -66,7 +63,9 @@ def _load_dotenv(path: Path) -> None:
 def _is_decoupled(name: str) -> bool:
     lowered = name.casefold()
     normalized = re.sub(r"[_-]+", " ", lowered)
-    return any(marker in lowered or marker in normalized for marker in _DECOUPLED_MARKERS)
+    if any(marker in lowered or marker in normalized for marker in _DECOUPLED_NAME_MARKERS):
+        return True
+    return bool(_DECOUPLED_SHORT_CODES.search(name))
 
 
 @dataclass
@@ -137,7 +136,7 @@ def decode_omway_bundle(
                 for info in archive.infolist():
                     if info.is_dir():
                         continue
-                    if _is_decoupled(info.filename):
+                    if _is_decoupled(Path(info.filename).name):
                         result["skipped_count"] += 1
                         continue
                     target = output_dir / Path(info.filename).name

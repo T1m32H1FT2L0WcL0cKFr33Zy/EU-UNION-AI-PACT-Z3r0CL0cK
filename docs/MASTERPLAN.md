@@ -77,7 +77,7 @@ Abweichung genau die geänderten Dateien.
 
 ### Phase 1 — abgeschlossen mit dieser Änderung
 * Zusammenführung beider Repositories, Kollisionen aufgelöst.
-* [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]-Daten deaktiviert, API abgekoppelt, Rückfall-Check verdrahtet.
+* Deutsche-Börse-Daten deaktiviert, API abgekoppelt, Rückfall-Check verdrahtet.
 * Partner-Registry, Index, Produktions-ID/Provenance, Masterplan, Session-Analyse.
 
 ### Phase 2 — als Nächstes empfohlen

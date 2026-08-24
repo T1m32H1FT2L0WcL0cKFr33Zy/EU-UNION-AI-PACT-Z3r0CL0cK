@@ -37,7 +37,7 @@ Repositories und die als Attachment gelieferten Bundles.
   als Attachment-ZIP und nicht als Commit — diese wurden hier gegen den
   Repo-Stand abgeglichen (Bundle: 158 Dateien, Repo: 156 relevante Dateien;
   Differenz nur generiertes `egg-info` und ein Testing-Skill).
-* **Partnerkopplung querschnittlich.** [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]-Bezüge lagen nicht an einer
+* **Partnerkopplung querschnittlich.** Deutsche-Börse-Bezüge lagen nicht an einer
   Stelle, sondern in Connector, Gateway, Build, Health-Check, Credential-Bundle,
   Nextcloud-Index, Konzepttexten und generierten Seiten. Siehe
   `docs/PARTNER_DECOUPLING.md`.
