@@ -90,7 +90,7 @@ def init_database() -> None:
     con.close()
 
 
-def audit(event: str, object_id: str = "", payload: dict = None) -> None:
+def audit(event: str, object_id: str = "", payload: dict | None = None) -> None:
     con = database()
     con.execute(
         "INSERT INTO audit(event, object_id, payload, created_at) VALUES (?, ?, ?, ?)",
@@ -165,7 +165,10 @@ def generate_masterplans(count: int):
         pipeline_id = "PIPE-" + uuid.uuid4().hex[:16]
         skill_ids = [r["skill_id"] for r in selected]
         score = sum(float(r["score"]) for r in selected) / len(selected)
-        graph = {"nodes": skill_ids, "edges": [[skill_ids[0], skill_ids[1]], [skill_ids[1], skill_ids[2]]]}
+        graph = {
+            "nodes": skill_ids,
+            "edges": [[skill_ids[0], skill_ids[1]], [skill_ids[1], skill_ids[2]]],
+        }
 
         con.execute(
             "INSERT INTO masterplans (master_id, title, skill_ids, graph, score, status, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)",
@@ -192,7 +195,14 @@ def generate_masterplans(count: int):
             "INSERT INTO pipelines (pipeline_id, master_id, definition, status, created_at) VALUES (?, ?, ?, ?, ?)",
             (pipeline_id, master_id, json.dumps(definition), "draft", timestamp()),
         )
-        result.append({"master_id": master_id, "pipeline_id": pipeline_id, "skill_ids": skill_ids, "score": score})
+        result.append(
+            {
+                "master_id": master_id,
+                "pipeline_id": pipeline_id,
+                "skill_ids": skill_ids,
+                "score": score,
+            }
+        )
 
     con.commit()
     con.close()
@@ -231,24 +241,41 @@ class API(BaseHTTPRequestHandler):
                 "base_variants": BASE_VARIANTS,
                 "processing_stages": PROCESSING_STAGES,
                 "master_configs": MASTER_CONFIGS,
-                "logical_configurations": logical_count(BASE_VARIANTS, PROCESSING_STAGES, MASTER_CONFIGS),
+                "logical_configurations": logical_count(
+                    BASE_VARIANTS, PROCESSING_STAGES, MASTER_CONFIGS
+                ),
                 "model": f"{BASE_VARIANTS} × {PROCESSING_STAGES} × {MASTER_CONFIGS}",
             }
             con.close()
             return self.response(200, result)
 
         if self.path == "/api/v1/skills":
-            rows = [dict(r) for r in con.execute("SELECT * FROM skills ORDER BY created_at DESC LIMIT 100").fetchall()]
+            rows = [
+                dict(r)
+                for r in con.execute(
+                    "SELECT * FROM skills ORDER BY created_at DESC LIMIT 100"
+                ).fetchall()
+            ]
             con.close()
             return self.response(200, {"skills": rows})
 
         if self.path == "/api/v1/masterplans":
-            rows = [dict(r) for r in con.execute("SELECT * FROM masterplans ORDER BY created_at DESC LIMIT 100").fetchall()]
+            rows = [
+                dict(r)
+                for r in con.execute(
+                    "SELECT * FROM masterplans ORDER BY created_at DESC LIMIT 100"
+                ).fetchall()
+            ]
             con.close()
             return self.response(200, {"masterplans": rows})
 
         if self.path == "/api/v1/pipelines":
-            rows = [dict(r) for r in con.execute("SELECT * FROM pipelines ORDER BY created_at DESC LIMIT 100").fetchall()]
+            rows = [
+                dict(r)
+                for r in con.execute(
+                    "SELECT * FROM pipelines ORDER BY created_at DESC LIMIT 100"
+                ).fetchall()
+            ]
             con.close()
             return self.response(200, {"pipelines": rows})
 

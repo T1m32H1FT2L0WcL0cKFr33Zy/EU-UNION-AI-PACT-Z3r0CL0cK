@@ -26,8 +26,7 @@ class ToolRegistry:
     def register(self, tool: Tool) -> None:
         if tool.risk_tier in ("critical", "high") and not tool.requires_approval:
             raise ValueError(
-                f"Tool '{tool.name}' hat Risk-Tier '{tool.risk_tier}' und muss "
-                "Freigabe erfordern."
+                f"Tool '{tool.name}' hat Risk-Tier '{tool.risk_tier}' und muss Freigabe erfordern."
             )
         self._tools[tool.name] = tool
 

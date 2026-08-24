@@ -27,9 +27,7 @@ def call(method: str, path: str, payload: dict | None = None) -> str:
     if payload is not None:
         data = json.dumps(payload).encode()
         headers["Content-Type"] = "application/json"
-    request = urllib.request.Request(
-        base + path, headers=headers, data=data, method=method
-    )
+    request = urllib.request.Request(base + path, headers=headers, data=data, method=method)
     with urllib.request.urlopen(request) as response:
         return response.read().decode()
 

@@ -65,8 +65,7 @@ class ComplianceEngine:
                 else:
                     reasons.append(f"Kritisches Muster '{name}' erkannt.")
                     hardening_actions.append(
-                        f"Entferne oder externalisiere Muster '{name}' "
-                        f"(z. B. Secrets in Vault)."
+                        f"Entferne oder externalisiere Muster '{name}' (z. B. Secrets in Vault)."
                     )
 
         for name, pattern in self.WARNING_PATTERNS.items():
@@ -83,9 +82,7 @@ class ComplianceEngine:
         else:
             status = ComplianceStatus.RED
 
-        return ComplianceResult(
-            status=status, reasons=reasons, hardening_actions=hardening_actions
-        )
+        return ComplianceResult(status=status, reasons=reasons, hardening_actions=hardening_actions)
 
 
 def main() -> None:

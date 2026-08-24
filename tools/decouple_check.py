@@ -1,0 +1,77 @@
+"""Scan the repository for retired-partner references."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+
+# Historical decoupling policy and audit trail remain intentionally visible.
+ALLOWLISTED_PATHS = frozenset(
+    {
+        "docs/PARTNER_DECOUPLING.md",  # Authored policy record.
+        "docs/SESSION_ANALYSIS.md",  # Authored session analysis.
+        "docs/MASTERPLAN.md",  # Authored project plan.
+        "docs/INDEX.md",  # Generated index may echo headings.
+        "docs/index.json",  # Generated index may echo paths.
+        "docs/provenance_manifest.json",  # Generated provenance may echo paths.
+        "logs/decision_log.md",  # Append-only audit trail.
+        "tools/decouple_check.py",  # Scanner contains its own policy terms.
+        "tools/redact_decoupled_partner.py",  # Redactor contains its own terms.
+        "src/finance/partners.py",  # Partner registry of record.
+        "src/finance/api_credentials.py",  # Decoupling filter term list.
+    }
+)
+QUARANTINE_DIR = ".decoupled_quarantine"
+BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}
+PARTNER_PATTERN = re.compile(
+    r"(?<![A-Za-z0-9_])(?:Deutsche[ -](?:Börse|Boerse)|Eurex|Clearstream|Xetra)"
+    r"(?![A-Za-z0-9_])",
+    re.IGNORECASE,
+)
+SHORT_CODE_PATTERN = re.compile(r"(?<![A-Za-z0-9_])(?:T2S|T7|D7)(?![A-Za-z0-9_])")
+
+
+def findings(root: Path) -> list[dict[str, object]]:
+    result: list[dict[str, object]] = []
+    for path in sorted(root.rglob("*")):
+        if not path.is_file():
+            continue
+        relative = path.relative_to(root).as_posix()
+        if relative in ALLOWLISTED_PATHS or ".git" in path.parts:
+            continue
+        if QUARANTINE_DIR in path.parts:
+            continue
+        if path.suffix.lower() in BINARY_SUFFIXES:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (OSError, UnicodeDecodeError):
+            continue
+        for pattern in (PARTNER_PATTERN, SHORT_CODE_PATTERN):
+            for match in pattern.finditer(text):
+                line = text.count("\n", 0, match.start()) + 1
+                result.append({"path": relative, "line": line, "term": match.group(0)})
+    return result
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("root", nargs="?", default=".")
+    parser.add_argument("--json", action="store_true")
+    args = parser.parse_args()
+    result = findings(Path(args.root).resolve())
+    if args.json:
+        print(json.dumps({"status": "FAIL" if result else "PASS", "findings": result}))
+    elif result:
+        print("Decoupling check: FAIL")
+        for item in result:
+            print(f"{item['path']}:{item['line']}: {item['term']}")
+    else:
+        print("Decoupling check: PASS")
+    return 1 if result else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

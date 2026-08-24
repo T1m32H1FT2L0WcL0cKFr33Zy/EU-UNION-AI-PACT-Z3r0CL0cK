@@ -62,9 +62,7 @@ class ResearchOrchestrator:
             integrated=integrated,
         )
 
-    def run(
-        self, video_url: str, output_path: str = "video_input_raw.txt"
-    ) -> ResearchResult:
+    def run(self, video_url: str, output_path: str = "video_input_raw.txt") -> ResearchResult:
         """End-to-end Deep-Research-Workflow."""
         transcript_path = self.fetch(video_url, output_path)
         return self.analyze(transcript_path, video_url)

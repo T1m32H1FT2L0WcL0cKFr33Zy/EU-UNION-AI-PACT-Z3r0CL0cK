@@ -43,9 +43,7 @@ def get_transcript(video_url: str, output_path: str = "video_input_raw.txt") -> 
     video_id = extract_video_id(video_url)
     try:
         # youtube-transcript-api >= 1.0 verwendet `fetch` als Instanzmethode.
-        transcript = (
-            YouTubeTranscriptApi().fetch(video_id, languages=["de", "en"]).to_raw_data()
-        )
+        transcript = YouTubeTranscriptApi().fetch(video_id, languages=["de", "en"]).to_raw_data()
     except Exception as exc:
         print(f"Fehler beim Abrufen des Transkripts: {exc}")
         raise

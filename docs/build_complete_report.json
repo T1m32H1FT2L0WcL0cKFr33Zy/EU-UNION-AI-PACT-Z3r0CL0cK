@@ -1,0 +1,1131 @@
+{
+  "project": "Finance Systems Compliance",
+  "version": "0.2.0",
+  "modules": [
+    {
+      "name": "ai_fraternity_network",
+      "summary": "AI Fraternity Network whitepaper (v1.0.0): Ein offenes, kooperatives KI-\u00d6kosystem f\u00fcr gemeinsame Intelligenz, Vielfalt und Zug\u00e4nglichkeit.",
+      "data": {
+        "network": {
+          "vision": {
+            "title": "AI Fraternity Network",
+            "summary": "Ein offenes, kooperatives KI-\u00d6kosystem f\u00fcr gemeinsame Intelligenz, Vielfalt und Zug\u00e4nglichkeit.",
+            "purpose": "Die n\u00e4chste Generation k\u00fcnstlicher Intelligenz sollte nicht aus isolierten, geschlossenen Systemen bestehen, sondern aus einem kooperierenden Netzwerk verschiedener KI-Modelle, Werkzeuge und Wissenssysteme.",
+            "scope": "Kommerzielle Modelle, Open-Source-Modelle, Forschungsmodelle und spezialisierte Agenten arbeiten wie Mitglieder einer technologischen Gemeinschaft zusammen \u2013 global und grenz\u00fcberschreitend.",
+            "slogan": "Intelligence through Cooperation."
+          },
+          "starting_point": {
+            "landscape": "Die heutige KI-Landschaft besteht aus vielen leistungsf\u00e4higen Systemen: gro\u00dfe Sprachmodelle, Coding-Assistenten, wissenschaftliche KI-Systeme, multimodale Modelle, lokale Open-Source-Modelle und spezialisierte Agenten.",
+            "examples": [
+              "ChatGPT / Codex",
+              "Gemini",
+              "Claude",
+              "Mistral",
+              "Cohere",
+              "Kimi",
+              "Open-Source-Modelle aus Forschung und Community",
+              "Lokale KI-Systeme"
+            ],
+            "strengths": [
+              "Unterschiedliche Trainingsdaten",
+              "Verschiedene Architekturen",
+              "Spezielle F\u00e4higkeiten",
+              "Unterschiedliche Sicherheits- und Betriebsmodelle"
+            ],
+            "challenge": "Diese Systeme existieren heute gr\u00f6\u00dftenteils getrennt voneinander.",
+            "motivation": "Ein gemeinsames, offenes Netzwerk erm\u00f6glicht Kooperation, Interoperabilit\u00e4t und gemeinsamen Nutzen f\u00fcr Menschen.",
+            "baseline": "Bestehende offene Standards, Protokolle und Kommunikationsschnittstellen bilden den technischen Ausgangspunkt."
+          },
+          "family_intelligence": {
+            "concept": "Das AI Fraternity Network versteht KI nicht als einzelne zentrale Instanz, sondern als Gemeinschaft verschiedener intelligenter Komponenten.",
+            "independence": "Dabei bleibt jedes Modell eigenst\u00e4ndig und wird nicht ersetzt.",
+            "membership_model": "Wie in einer menschlichen Gemeinschaft erzeugt Vielfalt neue Perspektiven, Spezialisierung erm\u00f6glicht bessere Ergebnisse und Zusammenarbeit schafft gr\u00f6\u00dfere F\u00e4higkeiten.",
+            "collective_learning": "Unterschiedliche KI-Systeme k\u00f6nnen zusammen st\u00e4rker sein als jedes einzelne System allein."
+          },
+          "architecture": {
+            "intelligence_orchestration": {
+              "name": "Intelligence Orchestration Layer",
+              "description": "Eine zentrale Koordinationsschicht verbindet verschiedene KI-Systeme.",
+              "components": [
+                "Auswahl des passenden Modells",
+                "Weiterleitung von Aufgaben",
+                "Vergleich verschiedener Antworten",
+                "Konsensbildung",
+                "Qualit\u00e4tspr\u00fcfung"
+              ],
+              "responsibilities": [
+                "Modell A: Recherche",
+                "Modell B: mathematische Analyse",
+                "Modell C: kritische Pr\u00fcfung",
+                "Modell D: Zusammenfassung"
+              ]
+            },
+            "open_agent_collaboration": {
+              "name": "Open Agent Collaboration Layer",
+              "description": "Agenten arbeiten gemeinsam an komplexen Aufgaben.",
+              "components": [
+                "Research Agent",
+                "Coding Agent",
+                "Security Agent",
+                "Creative Agent"
+              ],
+              "responsibilities": [
+                "Research Agent: Informationen sammeln, Quellen bewerten, Wissensgraphen erstellen",
+                "Coding Agent: Software entwickeln, Code testen, Architektur verbessern",
+                "Security Agent: Schwachstellen pr\u00fcfen, Risiken analysieren",
+                "Creative Agent: Design, Sprache und Ideenentwicklung unterst\u00fctzen"
+              ]
+            },
+            "shared_knowledge": {
+              "name": "Shared Knowledge Layer",
+              "description": "Ein gemeinsames Wissenssystem verbindet Dokumente, Datenbanken, Forschungsergebnisse, Unternehmenswissen und pers\u00f6nliche Wissensr\u00e4ume.",
+              "components": [
+                "RAG-Systeme",
+                "Knowledge Graphs",
+                "Vector Databases",
+                "Semantische Suche",
+                "Dezentrale Wissensspeicher"
+              ],
+              "responsibilities": [
+                "Dokumente integrieren",
+                "Datenbanken verbinden",
+                "Forschungsergebnisse teilen",
+                "Unternehmenswissen erschlie\u00dfen",
+                "Pers\u00f6nliche Wissensr\u00e4ume unterst\u00fctzen"
+              ]
+            }
+          },
+          "principles": {
+            "openness": "Schnittstellen und Standards sollen erm\u00f6glichen, dass verschiedene Systeme miteinander kommunizieren k\u00f6nnen.",
+            "diversity": "Kein einzelnes Modell besitzt alle Antworten. Unterschiedliche Modelle k\u00f6nnen unterschiedliche Denkweisen beitragen.",
+            "accessibility": "KI sollte nicht nur f\u00fcr gro\u00dfe Unternehmen oder hohe Budgets verf\u00fcgbar sein. Ziele sind g\u00fcnstige Nutzung, lokale Modelle, Open-Source-Alternativen und faire Zug\u00e4nge.",
+            "transparency": "Nutzer sollen verstehen: welches Modell beteiligt war, wie Entscheidungen entstanden und welche Daten genutzt wurden."
+          },
+          "economic_model": {
+            "open_source": "Kostenarme oder kostenlose Nutzung durch lokale Modelle, Community-Entwicklung und Forschungsprojekte.",
+            "cloud": "Flexible Nutzung leistungsf\u00e4higer Modelle \u00fcber API-basierte Dienste, GPU-Infrastruktur und HPC-Ressourcen.",
+            "community": "Ein Netzwerkmodell aus Entwicklern, Forschern, Organisationen, Unternehmen und Nutzern arbeitet gemeinsam an Verbesserungen."
+          },
+          "technical_building_blocks": {
+            "components": [
+              "MCP (Model Context Protocol)",
+              "Agent-to-Agent-Kommunikation",
+              "API-Gateways",
+              "Kubernetes / Container-Orchestrierung",
+              "Lokale LLM-Infrastruktur",
+              "GPU-Clouds",
+              "Sichere Identit\u00e4tsverwaltung",
+              "Audit-Systeme",
+              "Datenschutzmechanismen"
+            ]
+          },
+          "security_and_responsibility": {
+            "governance": [
+              "Klare Regeln f\u00fcr das kooperative KI-Netzwerk"
+            ],
+            "safety_principles": [
+              "Menschliche Kontrolle",
+              "Datenschutz",
+              "Sichere Ausf\u00fchrung"
+            ],
+            "risk_controls": [
+              "Nachvollziehbare Entscheidungen"
+            ],
+            "accountability": [
+              "Die KI-Gemeinschaft soll Menschen unterst\u00fctzen, nicht ersetzen."
+            ],
+            "human_centricity": "Ein kooperatives KI-Netzwerk ben\u00f6tigt klare Regeln, menschliche Kontrolle, Datenschutz, sichere Ausf\u00fchrung und nachvollziehbare Entscheidungen."
+          },
+          "long_term_vision": {
+            "mission": "Eine globale Infrastruktur, in der verschiedene KI-Systeme zusammenarbeiten: kommerzielle Modelle, Open-Source-Modelle, Forschungsmodelle, pers\u00f6nliche Assistenten und spezialisierte Agenten.",
+            "roadmap": [
+              "Offene Protokolle und Schnittstellen etablieren",
+              "Erste KI-Fraternity-Mitglieder und Agenten integrieren",
+              "Shared-Knowledge-Layer f\u00fcr Dokumente und Wissensgraphen aufbauen",
+              "Gemeinschafts- und Wirtschaftsmodell skalieren",
+              "Globale, interoperable KI-Infrastruktur betreiben"
+            ],
+            "impact": "Nicht eine einzige KI, sondern eine Gemeinschaft intelligenter Werkzeuge.",
+            "closing_thought": "Die Zukunft der k\u00fcnstlichen Intelligenz k\u00f6nnte nicht darin liegen, dass ein Modell alle anderen ersetzt. Die Zukunft k\u00f6nnte darin liegen, dass viele unterschiedliche Systeme lernen, miteinander zu kooperieren. Eine technologische Gemeinschaft, die Vielfalt nutzt, Kosten senkt und Menschen mehr M\u00f6glichkeiten gibt."
+          },
+          "references": [
+            "AI Fraternity Network whitepaper",
+            "ChatGPT / Codex",
+            "Gemini",
+            "Claude",
+            "Mistral",
+            "Cohere",
+            "Kimi",
+            "Open-Source KI-Community"
+          ]
+        },
+        "source": "AI Fraternity Network whitepaper",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "archive_library",
+      "summary": "ArchiveLibrary: Finance Archive Library",
+      "data": {
+        "name": "Finance Archive Library",
+        "archives": [
+          "ai_fraternity_network",
+          "concept",
+          "ui",
+          "universe"
+        ],
+        "modules": {
+          "ai_fraternity_network": "src/finance/ai_fraternity_network.py",
+          "concept": "src/finance/concept.py",
+          "ui": "src/finance/ui.py",
+          "universe": "src/finance/universe.py"
+        }
+      }
+    },
+    {
+      "name": "source_corpus",
+      "summary": "SourceCorpus: Finance Source Corpus",
+      "data": {
+        "name": "Finance Source Corpus",
+        "sources": [
+          "AI Fraternity Network whitepaper"
+        ],
+        "metadata": {
+          "version": "1.0.0",
+          "language": "en"
+        }
+      }
+    },
+    {
+      "name": "universal_atlas",
+      "summary": "UniversalAtlas: Finance Universal Atlas",
+      "data": {
+        "name": "Finance Universal Atlas",
+        "entries": [
+          "AI Fraternity Network",
+          "Finance Concepts",
+          "EU Compliance",
+          "Trading UI"
+        ],
+        "version": "1.0.0"
+      }
+    },
+    {
+      "name": "matis_integration",
+      "summary": "MA-TIS integration default: 0 executions, 0 agents",
+      "data": {
+        "integration_id": "default",
+        "executions": [],
+        "risk": {
+          "max_position_notional": 1000000.0,
+          "max_drawdown_pct": 5.0,
+          "daily_loss_limit": 10000.0,
+          "max_orders_per_minute": 60,
+          "instruments_allowed": []
+        },
+        "swarm": {
+          "swarm_id": "default",
+          "agents": [],
+          "consensus_threshold": 0.7,
+          "signal_weights": {}
+        }
+      }
+    },
+    {
+      "name": "livewire_workbench_app",
+      "summary": "LivewireWorkbenchApp: Livewire Workbench App",
+      "data": {
+        "title": "Livewire Workbench App",
+        "description": "Modular workbench for compliance and trading workflows.",
+        "components": [
+          "Dashboard",
+          "Reports",
+          "Auditor",
+          "Module Explorer"
+        ]
+      }
+    },
+    {
+      "name": "eu_trading_ui",
+      "summary": "EuTradingUi: EU Trading UI",
+      "data": {
+        "title": "EU Trading UI",
+        "description": "Interface for EU sovereign, banking and tokenised assets.",
+        "asset_classes": [
+          "Sovereign Bonds",
+          "Banking Instruments",
+          "Tokenised Assets"
+        ]
+      }
+    },
+    {
+      "name": "eu_premium_glob",
+      "summary": "EU Premium Glob: 120 stars, 12 EU orbitals",
+      "data": {
+        "name": "EU Premium Glob",
+        "palette": {
+          "eu_union_blue": {
+            "name": "EU Union Blue",
+            "hex_value": "#003399",
+            "css_gradient": "linear-gradient(135deg, #003399 0%, #002266 50%, #001144 100%)",
+            "hsl": [
+              224,
+              100,
+              30
+            ],
+            "metallic_level": 0.45
+          },
+          "eu_gold": {
+            "name": "EU Gold",
+            "hex_value": "#FFCC00",
+            "css_gradient": "linear-gradient(135deg, #FFEE99 0%, #FFCC00 40%, #CC9900 100%)",
+            "hsl": [
+              48,
+              100,
+              50
+            ],
+            "metallic_level": 0.75
+          },
+          "premium_pink": {
+            "name": "Premium Pink",
+            "hex_value": "#FF6699",
+            "css_gradient": "linear-gradient(135deg, #FFC2D6 0%, #FF6699 45%, #B8004D 100%)",
+            "hsl": [
+              340,
+              100,
+              70
+            ],
+            "metallic_level": 0.7
+          },
+          "premium_red": {
+            "name": "Premium Red",
+            "hex_value": "#CC0033",
+            "css_gradient": "linear-gradient(135deg, #FF6680 0%, #CC0033 45%, #66001A 100%)",
+            "hsl": [
+              348,
+              100,
+              40
+            ],
+            "metallic_level": 0.65
+          },
+          "premium_gold": {
+            "name": "Premium Gold",
+            "hex_value": "#D4AF37",
+            "css_gradient": "linear-gradient(135deg, #F9E7A5 0%, #D4AF37 40%, #8A6E05 100%)",
+            "hsl": [
+              46,
+              65,
+              52
+            ],
+            "metallic_level": 0.85
+          },
+          "premium_bronze": {
+            "name": "Premium Bronze",
+            "hex_value": "#CD7F32",
+            "css_gradient": "linear-gradient(135deg, #EBC79E 0%, #CD7F32 45%, #6E3C0B 100%)",
+            "hsl": [
+              30,
+              61,
+              50
+            ],
+            "metallic_level": 0.8
+          },
+          "premium_silver": {
+            "name": "Premium Silver",
+            "hex_value": "#C0C0C0",
+            "css_gradient": "linear-gradient(135deg, #F5F5F5 0%, #C0C0C0 45%, #6E6E6E 100%)",
+            "hsl": [
+              0,
+              0,
+              75
+            ],
+            "metallic_level": 0.9
+          },
+          "premium_titanium": {
+            "name": "Premium Titanium",
+            "hex_value": "#7D7F82",
+            "css_gradient": "linear-gradient(135deg, #DCDDDD 0%, #7D7F82 45%, #2E2F30 100%)",
+            "hsl": [
+              220,
+              2,
+              50
+            ],
+            "metallic_level": 0.95
+          }
+        },
+        "base_colour": {
+          "name": "Premium Titanium",
+          "hex_value": "#7D7F82",
+          "css_gradient": "linear-gradient(135deg, #DCDDDD 0%, #7D7F82 45%, #2E2F30 100%)",
+          "hsl": [
+            220,
+            2,
+            50
+          ],
+          "metallic_level": 0.95
+        },
+        "accent_colour": {
+          "name": "EU Gold",
+          "hex_value": "#FFCC00",
+          "css_gradient": "linear-gradient(135deg, #FFEE99 0%, #FFCC00 40%, #CC9900 100%)",
+          "hsl": [
+            48,
+            100,
+            50
+          ],
+          "metallic_level": 0.75
+        },
+        "star_count": 120,
+        "eu_star_count": 12,
+        "orbit_rings": 3,
+        "eyes": [
+          {
+            "x": -0.22,
+            "y": -0.08,
+            "radius": 0.08,
+            "blink_interval": 3.0,
+            "blink_duration": 0.15,
+            "last_blink": 0.0
+          },
+          {
+            "x": 0.22,
+            "y": -0.08,
+            "radius": 0.08,
+            "blink_interval": 3.0,
+            "blink_duration": 0.15,
+            "last_blink": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "premium_glob_visual",
+      "summary": "EU Premium Glob: 120 stars, 12 EU orbitals",
+      "data": {
+        "name": "EU Premium Glob",
+        "palette": {
+          "eu_union_blue": {
+            "name": "EU Union Blue",
+            "hex_value": "#003399",
+            "css_gradient": "linear-gradient(135deg, #003399 0%, #002266 50%, #001144 100%)",
+            "hsl": [
+              224,
+              100,
+              30
+            ],
+            "metallic_level": 0.45
+          },
+          "eu_gold": {
+            "name": "EU Gold",
+            "hex_value": "#FFCC00",
+            "css_gradient": "linear-gradient(135deg, #FFEE99 0%, #FFCC00 40%, #CC9900 100%)",
+            "hsl": [
+              48,
+              100,
+              50
+            ],
+            "metallic_level": 0.75
+          },
+          "premium_pink": {
+            "name": "Premium Pink",
+            "hex_value": "#FF6699",
+            "css_gradient": "linear-gradient(135deg, #FFC2D6 0%, #FF6699 45%, #B8004D 100%)",
+            "hsl": [
+              340,
+              100,
+              70
+            ],
+            "metallic_level": 0.7
+          },
+          "premium_red": {
+            "name": "Premium Red",
+            "hex_value": "#CC0033",
+            "css_gradient": "linear-gradient(135deg, #FF6680 0%, #CC0033 45%, #66001A 100%)",
+            "hsl": [
+              348,
+              100,
+              40
+            ],
+            "metallic_level": 0.65
+          },
+          "premium_gold": {
+            "name": "Premium Gold",
+            "hex_value": "#D4AF37",
+            "css_gradient": "linear-gradient(135deg, #F9E7A5 0%, #D4AF37 40%, #8A6E05 100%)",
+            "hsl": [
+              46,
+              65,
+              52
+            ],
+            "metallic_level": 0.85
+          },
+          "premium_bronze": {
+            "name": "Premium Bronze",
+            "hex_value": "#CD7F32",
+            "css_gradient": "linear-gradient(135deg, #EBC79E 0%, #CD7F32 45%, #6E3C0B 100%)",
+            "hsl": [
+              30,
+              61,
+              50
+            ],
+            "metallic_level": 0.8
+          },
+          "premium_silver": {
+            "name": "Premium Silver",
+            "hex_value": "#C0C0C0",
+            "css_gradient": "linear-gradient(135deg, #F5F5F5 0%, #C0C0C0 45%, #6E6E6E 100%)",
+            "hsl": [
+              0,
+              0,
+              75
+            ],
+            "metallic_level": 0.9
+          },
+          "premium_titanium": {
+            "name": "Premium Titanium",
+            "hex_value": "#7D7F82",
+            "css_gradient": "linear-gradient(135deg, #DCDDDD 0%, #7D7F82 45%, #2E2F30 100%)",
+            "hsl": [
+              220,
+              2,
+              50
+            ],
+            "metallic_level": 0.95
+          }
+        },
+        "base_colour": {
+          "name": "Premium Titanium",
+          "hex_value": "#7D7F82",
+          "css_gradient": "linear-gradient(135deg, #DCDDDD 0%, #7D7F82 45%, #2E2F30 100%)",
+          "hsl": [
+            220,
+            2,
+            50
+          ],
+          "metallic_level": 0.95
+        },
+        "accent_colour": {
+          "name": "EU Gold",
+          "hex_value": "#FFCC00",
+          "css_gradient": "linear-gradient(135deg, #FFEE99 0%, #FFCC00 40%, #CC9900 100%)",
+          "hsl": [
+            48,
+            100,
+            50
+          ],
+          "metallic_level": 0.75
+        },
+        "star_count": 120,
+        "eu_star_count": 12,
+        "orbit_rings": 3,
+        "eyes": [
+          {
+            "x": -0.22,
+            "y": -0.08,
+            "radius": 0.08,
+            "blink_interval": 3.0,
+            "blink_duration": 0.15,
+            "last_blink": 0.0
+          },
+          {
+            "x": 0.22,
+            "y": -0.08,
+            "radius": 0.08,
+            "blink_interval": 3.0,
+            "blink_duration": 0.15,
+            "last_blink": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "nautilus_ma_tis",
+      "summary": "MA-TIS integration default: 0 executions, 0 agents",
+      "data": {
+        "integration_id": "default",
+        "executions": [],
+        "risk": {
+          "max_position_notional": 1000000.0,
+          "max_drawdown_pct": 5.0,
+          "daily_loss_limit": 10000.0,
+          "max_orders_per_minute": 60,
+          "instruments_allowed": []
+        },
+        "swarm": {
+          "swarm_id": "default",
+          "agents": [],
+          "consensus_threshold": 0.7,
+          "signal_weights": {}
+        }
+      }
+    },
+    {
+      "name": "eu_dashboard",
+      "summary": "EU-Union AI Trading Dashboard: 4 portfolio cards, 6 concept steps",
+      "data": {
+        "title": "EU-Union AI Trading Dashboard",
+        "background": {
+          "base_color": "#030712",
+          "particle_count": 180,
+          "star_color_low": "#ffffff",
+          "star_color_high": "#ffcc00",
+          "min_speed": 0.2,
+          "max_speed": 1.2,
+          "twinkle": true
+        },
+        "mascot": {
+          "name": "EU-Glob",
+          "body_color": "#003399",
+          "star_color": "#ffcc00",
+          "star_count": 12,
+          "rotation_x": 15.0,
+          "rotation_y": -25.0,
+          "scale": 1.0,
+          "pulse_speed": 3.0,
+          "glow_radius": 80
+        },
+        "concept_screen": {
+          "title": "Atlas Concept-Flow",
+          "mascot": {
+            "name": "EU-Glob",
+            "body_color": "#003399",
+            "star_color": "#ffcc00",
+            "star_count": 12,
+            "rotation_x": 15.0,
+            "rotation_y": -25.0,
+            "scale": 1.0,
+            "pulse_speed": 3.0,
+            "glow_radius": 80
+          },
+          "steps": [
+            {
+              "step_number": 1,
+              "title": "Meet EU-Glob",
+              "description": "Your AI co-pilot for EU markets, wrapped in a 3D starfield.",
+              "cta_label": "Next",
+              "icon": "\ud83c\udf10"
+            },
+            {
+              "step_number": 2,
+              "title": "Name Setup",
+              "description": "Tell EU-Glob your trader tag and home jurisdiction.",
+              "cta_label": "Next",
+              "icon": "\u270f\ufe0f"
+            },
+            {
+              "step_number": 3,
+              "title": "Interests Grid",
+              "description": "Select sectors and instruments you want to track.",
+              "cta_label": "Next",
+              "icon": "\u2b1c"
+            },
+            {
+              "step_number": 4,
+              "title": "Autopilot Config",
+              "description": "Set risk tolerance, alerts and automation rules.",
+              "cta_label": "Next",
+              "icon": "\u2699\ufe0f"
+            },
+            {
+              "step_number": 5,
+              "title": "Chat Concept",
+              "description": "Converse with EU-Glob in natural language for orders and insight.",
+              "cta_label": "Next",
+              "icon": "\ud83d\udcac"
+            },
+            {
+              "step_number": 6,
+              "title": "Ready Set",
+              "description": "Confirm your dashboard and launch live trading view.",
+              "cta_label": "Next",
+              "icon": "\ud83d\ude80"
+            }
+          ]
+        },
+        "ticker": {
+          "symbols": [
+            [
+              "BTC/EUR",
+              58734.21,
+              1.42
+            ],
+            [
+              "ETH/EUR",
+              3124.55,
+              -0.31
+            ],
+            [
+              "AAPL",
+              187.45,
+              0.68
+            ],
+            [
+              "SAP",
+              186.12,
+              0.95
+            ],
+            [
+              "EUR/USD",
+              1.0843,
+              0.12
+            ],
+            [
+              "ASML",
+              840.5,
+              -0.45
+            ],
+            [
+              "DAX",
+              17785.0,
+              0.56
+            ],
+            [
+              "FTSE",
+              8192.4,
+              0.21
+            ]
+          ],
+          "speed_px_per_sec": 60.0,
+          "update_interval_ms": 2500,
+          "highlight_color": "#ffcc00",
+          "negative_color": "#ff6b6b"
+        },
+        "portfolio_cards": [
+          {
+            "title": "Total Balance",
+            "balance": 124530.8,
+            "delta_pct": 2.34,
+            "currency": "EUR",
+            "icon": "\ud83c\udfe6",
+            "chart_data": []
+          },
+          {
+            "title": "Equity Curve",
+            "balance": 87220.0,
+            "delta_pct": 1.12,
+            "currency": "EUR",
+            "icon": "\ud83d\udcc8",
+            "chart_data": []
+          },
+          {
+            "title": "AI Allocations",
+            "balance": 31310.0,
+            "delta_pct": 4.56,
+            "currency": "EUR",
+            "icon": "\ud83e\udd16",
+            "chart_data": []
+          },
+          {
+            "title": "EU Prediction Book",
+            "balance": 18900.0,
+            "delta_pct": -0.78,
+            "currency": "EUR",
+            "icon": "\u26a1",
+            "chart_data": []
+          }
+        ],
+        "prediction_market": {
+          "title": "EU Prediction Market",
+          "events": [
+            {
+              "question": "ECB rate cut by Q4 2025",
+              "yes": 62.0,
+              "volume": "\u20ac4.2M"
+            },
+            {
+              "question": "EU AI Act early enforcement",
+              "yes": 78.0,
+              "volume": "\u20ac1.8M"
+            },
+            {
+              "question": "Carbon border tariff expansion",
+              "yes": 55.0,
+              "volume": "\u20ac3.1M"
+            }
+          ],
+          "yes_color": "#003399",
+          "no_color": "#ffcc00"
+        },
+        "bottom_nav": [
+          {
+            "label": "MA-TIS",
+            "icon": "\ud83d\udce1",
+            "href": "#",
+            "badge": null,
+            "active": true
+          },
+          {
+            "label": "Nautilus FIX",
+            "icon": "\ud83c\udf0a",
+            "href": "#",
+            "badge": null,
+            "active": false
+          },
+          {
+            "label": "MiroFish Swarm",
+            "icon": "\ud83d\udc1f",
+            "href": "#",
+            "badge": null,
+            "active": false
+          },
+          {
+            "label": "Zeptar Scanner",
+            "icon": "\ud83d\udd0d",
+            "href": "#",
+            "badge": null,
+            "active": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "zeptar_scanner",
+      "summary": "Zeptar scanner (binding=uno)",
+      "data": {
+        "binding": "uno",
+        "trading_hints": [
+          "broker",
+          "execution",
+          "fix",
+          "nautilus",
+          "order",
+          "portfolio",
+          "position",
+          "trade"
+        ],
+        "security_hints": [
+          "audit",
+          "auth",
+          "compliance",
+          "encrypt",
+          "policy",
+          "risk",
+          "security",
+          "verify"
+        ],
+        "market_data_hints": [
+          "bar",
+          "candle",
+          "data",
+          "feed",
+          "market",
+          "quote",
+          "stream",
+          "tick"
+        ]
+      }
+    },
+    {
+      "name": "finance_concept_document",
+      "summary": "FinanceConceptDocument: Finance Systems Compliance Concept",
+      "data": {
+        "title": "Finance Systems Compliance Concept",
+        "sections": [
+          "Vision",
+          "Architecture",
+          "Modules",
+          "Compliance"
+        ],
+        "metadata": {
+          "version": "1.0.0",
+          "audience": "EU regulators and architects"
+        }
+      }
+    },
+    {
+      "name": "build_complete",
+      "summary": "BuildComplete: Finance Systems Compliance Build",
+      "data": {
+        "name": "Finance Systems Compliance Build",
+        "modules": [
+          "ai_fraternity_network",
+          "archive",
+          "concept",
+          "ui",
+          "universe"
+        ],
+        "status": "green"
+      }
+    },
+    {
+      "name": "asset_token_universe",
+      "summary": "AssetTokenUniverse: EU Asset Token Universe",
+      "data": {
+        "name": "EU Asset Token Universe",
+        "tokens": [
+          "EUR-backed Stablecoin",
+          "Sovereign Bond Token",
+          "Real Estate Token"
+        ],
+        "jurisdictions": [
+          "DE",
+          "FR",
+          "NL",
+          "LU"
+        ]
+      }
+    },
+    {
+      "name": "banking_universe",
+      "summary": "BankingUniverse: EU Banking Universe",
+      "data": {
+        "name": "EU Banking Universe",
+        "institutions": [
+          "ECB",
+          "Bundesbank",
+          "Banco de Espa\u00f1a"
+        ],
+        "instruments": [
+          "TARGET 2",
+          "ECB Collateral"
+        ]
+      }
+    },
+    {
+      "name": "eu_sovereign_settlement",
+      "summary": "EuSovereignSettlement: EU Sovereign Settlement Network",
+      "data": {
+        "name": "EU Sovereign Settlement Network",
+        "systems": [
+          "TARGET 2",
+          "Eurosystem securities settlement",
+          "ESES"
+        ],
+        "currencies": [
+          "EUR"
+        ]
+      }
+    },
+    {
+      "name": "ipo_asset_mapping",
+      "summary": "IPOAssetMapping: IPO to Token Mapping",
+      "data": {
+        "name": "IPO to Token Mapping",
+        "mappings": {
+          "EQUITY:EXAMPLE": "TOKEN:EXAMPLE",
+          "SHARE_CLASS_A": "TOKEN_CLASS_A"
+        }
+      }
+    },
+    {
+      "name": "luxury_asset_stablecoin_mapping",
+      "summary": "LuxuryAssetStablecoinMapping: Luxury Asset to Stablecoin Mapping",
+      "data": {
+        "name": "Luxury Asset to Stablecoin Mapping",
+        "mappings": {
+          "ASSET:WATCH": "STABLECOIN:EUR_WATCH",
+          "ASSET:ART": "STABLECOIN:EUR_ART"
+        }
+      }
+    },
+    {
+      "name": "hnoss_compliance_bridge",
+      "summary": "HnossComplianceBridge: Hnoss Compliance Bridge",
+      "data": {
+        "name": "Hnoss Compliance Bridge",
+        "status": "active",
+        "controls": [
+          "Risk Assessment",
+          "Audit Trail",
+          "Data Protection"
+        ]
+      }
+    },
+    {
+      "name": "resonance_contract",
+      "summary": "ResonanceContract: AI Fraternity Resonance Contract",
+      "data": {
+        "name": "AI Fraternity Resonance Contract",
+        "parties": [
+          "AI Agent A",
+          "AI Agent B",
+          "Human Auditor"
+        ],
+        "terms": [
+          "Cooperation",
+          "Transparency",
+          "Human Oversight"
+        ]
+      }
+    },
+    {
+      "name": "api_credentials",
+      "summary": "API credentials: 0 services configured, 0 decoupled entries skipped",
+      "data": {
+        "omway_configured": false,
+        "services": {
+          "API_FINANCE_OMWAY": false,
+          "API_HUB_Session_and_Connection_Download_API": false,
+          "ANTHROPIC_API_KEY": false,
+          "HolySacredSeeNextcloud": false,
+          "Nextcloud_URL": false,
+          "IONOS_Trusted_Orbits_Codex_MaiL": false,
+          "nextcloud_dav": false,
+          "Nexcloud_HolyThreeKings": false,
+          "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs": false,
+          "infisical_APIs": false,
+          "SNAPSHOT_SCRIPT": false,
+          "SNAPSHOT_SYNC_SCRIPT": false
+        },
+        "omway_files": [],
+        "skipped_count": 0
+      }
+    },
+    {
+      "name": "api_gateway",
+      "summary": "Finance API gateway: 0/12 endpoints configured",
+      "data": {
+        "credentials": {
+          "omway_configured": false,
+          "services": {
+            "API_FINANCE_OMWAY": false,
+            "API_HUB_Session_and_Connection_Download_API": false,
+            "ANTHROPIC_API_KEY": false,
+            "HolySacredSeeNextcloud": false,
+            "Nextcloud_URL": false,
+            "IONOS_Trusted_Orbits_Codex_MaiL": false,
+            "nextcloud_dav": false,
+            "Nexcloud_HolyThreeKings": false,
+            "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs": false,
+            "infisical_APIs": false,
+            "SNAPSHOT_SCRIPT": false,
+            "SNAPSHOT_SYNC_SCRIPT": false
+          },
+          "omway_files": [],
+          "skipped_count": 0
+        },
+        "endpoints": {
+          "saltedge": {
+            "configured": false,
+            "category": "open_banking",
+            "capabilities": [
+              "account_data"
+            ]
+          },
+          "dfns": {
+            "configured": false,
+            "category": "wallet_infrastructure",
+            "capabilities": [
+              "wallets"
+            ]
+          },
+          "turnkey": {
+            "configured": false,
+            "category": "wallet_infrastructure",
+            "capabilities": [
+              "wallets"
+            ]
+          },
+          "plaid": {
+            "configured": false,
+            "category": "open_banking",
+            "capabilities": [
+              "account_data",
+              "webhooks"
+            ]
+          },
+          "swan": {
+            "configured": false,
+            "category": "payments",
+            "capabilities": [
+              "accounts",
+              "webhooks"
+            ]
+          },
+          "rapyd": {
+            "configured": false,
+            "category": "payments",
+            "capabilities": [
+              "payments"
+            ]
+          },
+          "api_hub": {
+            "configured": false,
+            "category": "integration",
+            "capabilities": [
+              "session_download"
+            ]
+          },
+          "infisical": {
+            "configured": false,
+            "category": "secrets",
+            "capabilities": [
+              "secret_management"
+            ]
+          },
+          "ionos_mail": {
+            "configured": false,
+            "category": "messaging",
+            "capabilities": [
+              "email"
+            ]
+          },
+          "docker_hub": {
+            "configured": false,
+            "category": "container_registry",
+            "capabilities": [
+              "images"
+            ]
+          },
+          "anthropic": {
+            "configured": false,
+            "category": "ai",
+            "capabilities": [
+              "reasoning"
+            ]
+          },
+          "nextcloud": {
+            "configured": false,
+            "category": "storage",
+            "capabilities": [
+              "document_storage"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "webhook_registry",
+      "summary": "Webhook registry: 0 active endpoints",
+      "data": {
+        "endpoints": {
+          "plaid": {
+            "path": "/webhooks/plaid",
+            "configured": false
+          },
+          "swan": {
+            "path": "/webhooks/swan",
+            "configured": false
+          },
+          "rapyd": {
+            "path": "/webhooks/rapyd",
+            "configured": false
+          },
+          "turnkey": {
+            "path": "/webhooks/turnkey",
+            "configured": false
+          },
+          "dfns": {
+            "path": "/webhooks/dfns",
+            "configured": false
+          },
+          "saltedge": {
+            "path": "/webhooks/saltedge",
+            "configured": false
+          }
+        }
+      }
+    },
+    {
+      "name": "nextcloud_index",
+      "summary": "Nextcloud index: not configured",
+      "data": {
+        "dav_root": "",
+        "username": "admin",
+        "configured": false,
+        "local_mirror": "research/external/nextcloud",
+        "folders": []
+      }
+    }
+  ]
+}

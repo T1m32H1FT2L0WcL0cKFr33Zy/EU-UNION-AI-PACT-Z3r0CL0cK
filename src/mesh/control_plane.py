@@ -28,9 +28,7 @@ class ControlPlane:
         source_timestamp: str = "",
     ) -> dict[str, Any]:
         if not self.identity.approved:
-            raise PermissionError(
-                f"Agent {self.identity.agent_id} ist nicht freigegeben."
-            )
+            raise PermissionError(f"Agent {self.identity.agent_id} ist nicht freigegeben.")
 
         if not self.identity.can_use_tool(tool_name):
             raise PermissionError(
@@ -44,8 +42,7 @@ class ControlPlane:
         policy_result = self.policy.evaluate(context)
         if not policy_result.allowed:
             raise RuntimeError(
-                f"Policy blockiert Aktion '{action}' für Tool {tool_name}: "
-                f"{policy_result.reasons}"
+                f"Policy blockiert Aktion '{action}' für Tool {tool_name}: {policy_result.reasons}"
             )
 
         human_approval = policy_result.requires_human_approval

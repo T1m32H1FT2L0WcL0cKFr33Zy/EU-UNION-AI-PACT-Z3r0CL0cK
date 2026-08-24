@@ -8,9 +8,7 @@ try:
     import pyarrow as pa
     import pyarrow.parquet as pq
 except ImportError as exc:  # pragma: no cover
-    raise ImportError(
-        "Install pipeline extras: pip install -e .[pipeline]"
-    ) from exc
+    raise ImportError("Install pipeline extras: pip install -e .[pipeline]") from exc
 
 
 def compress_parquet_to_base91(df: pd.DataFrame, zstd_level: int = 9) -> str:
