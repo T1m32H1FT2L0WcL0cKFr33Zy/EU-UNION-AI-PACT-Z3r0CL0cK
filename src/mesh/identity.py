@@ -22,9 +22,7 @@ class AgentIdentity:
     role: AgentRole = AgentRole.READ_ONLY
     owner: str = "unknown"
     approved: bool = False
-    created_at: str = field(
-        default_factory=lambda: datetime.now(timezone.utc).isoformat()
-    )
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     allowed_tool_patterns: list[str] = field(default_factory=list)
 
     def can_use_tool(self, tool_name: str) -> bool:

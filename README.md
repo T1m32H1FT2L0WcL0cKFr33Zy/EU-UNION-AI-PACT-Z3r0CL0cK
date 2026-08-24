@@ -1,82 +1,41 @@
-# EU-UNION-AI-PACT-Z3r0CL0cK — Finance Systems Compliance
+# EU Union AI Pact — Unified AI Skill Fabric & Finance Systems Compliance
 
-EU-UNION-AI-PACT Z3r0CL0cK
+This repository unifies two complementary halves:
 
-Governance-first Enterprise Agent Mesh Fabric für Financial Services, ausgerichtet an EU AI Act, Digital Services Act (DSA) und HNOSS-Sicherheitskonstitution.
+* **AI Skill Fabric** — a mesh of reusable skills, research orchestration,
+  pipeline tooling, and network-facing deployment assets.
+* **Finance Systems Compliance** — a partner-independent model of finance
+  controls, EU Act checks, API capability summaries, settlement abstractions,
+  research archives, and reproducible build reports.
 
-## Ausgangslage
+## Layout
 
-Das Projekt wurde aus der Anweisung `docs/pasted-1783785433385.md` aufgebaut. Ziel ist ein Compliance-orientiertes Finanz-System mit:
+* `src/` — production Python packages (`finance`, `compliance`, and the
+  AI-fabric modules).
+* `tools/` — quality gates, reports, complete-build orchestration, and
+  decoupling hygiene checks.
+* `tests/` — tests for both project halves.
+* `research/`, `archives/`, `deploy_complete/` — source research, sibling
+  deliverables, and generated deployment pages.
 
-- Deep-Research-Workflow für externe Wissensquellen (YouTube, PDF, Web).
-- Governance-First-Architektur für Agenten-Meshes.
-- `since`-Funktion für Finanz-Zeitreihen.
-- Audit- und Explainability-Log.
-
-## Architektur
-
-Basierend auf dem Zenodo-Whitepaper *Enterprise Agent Mesh Fabric for Financial Services* (Ganesh Prasad Bhandari, 2026) und `anthropics/financial-services`.
-
-Vier Schichten:
-
-1. **Agent Reasoning & Orchestration** (`src/mesh/orchestrator.py`)
-2. **Agent-to-Agent Communication** (strukturierte Messages im Control Plane)
-3. **Governed Capability Access** (`src/mesh/tool_registry.py`)
-4. **Mesh Control Plane** (`src/mesh/control_plane.py`)
-
-## Komponenten
-
-- `SOP_DEEP_RESEARCH.md` — Standard-Prozedur für Recherche und Compliance.
-- `SYSTEM_CONSTITUTION.md` — Sicherheitskonstitution.
-- `tools/transcript_fetcher.py` — YouTube-Transkript-Downloader.
-- `src/compliance/` — Compliance-Engine und EU-Act-Souveränitäts-Check.
-- `src/mesh/` — Enterprise Agent Mesh Fabric.
-- `src/finance/since.py` — `since` / `since_inception` Funktion.
-- `src/research/` — Research Orchestrator.
-- `logs/decision_log.md` — Audit-Log.
-
-## Hinweis zur "real since function"
-
-Die in der Anfrage genannten Originalquellen (`Concept Structur.txt`, `Finance Systems.tar.gz`, PDF, HTML, MD) waren nicht im Dateisystem vorhanden und konnten nicht öffentlich recherchiert werden. Die `src/finance/since.py` ist daher eine sichere, erklärbare, generische Interpretation als "since inception / since date"-Kumulativrendite. Für eine quellengleiche Implementierung müssen die Originaldateien bereitgestellt werden.
-
-## Installation
+## Quality gate
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -e .[dev]
+python -m pytest -q
+python -m ruff check src tests tools
+python -m ruff format --check src tests tools
+python -m mypy src
+python src/compliance/eu_act_check.py .
+python tools/health_check.py --json
+python tools/decouple_check.py
+python tools/build_complete.py
 ```
 
-## Tests
+Run the gate in this order: redaction, complete build, index generation and
+fixed-point check, provenance generation and verification, then the tests,
+static checks, EU Act check, decoupling scan, and health check.
 
-```bash
-pytest
-ruff check src tests tools
-mypy src
-```
-
-
-## AI Skill Fabric
-
-The repository now includes a network-accessible skill-generation pipeline:
-
-- `src/ai_skill_fabric/` — Python package (server, math engine, CLI, API client, codec).
-- `.devin/skills/ai-skill-fabric/SKILL.md` — Devin skill for operating the fabric.
-- `deploy/helm/ai-skill-fabric/` — Helm chart for multi-tenant kiosk deployment.
-- `deploy/install.sh` — systemd installer for EndeavourOS/Arch.
-- `mcp/mcp_server.py` + `mcp/mcp-tool.json` — MCP server/tool manifest.
-- `docs/AI_SKILL_FABRIC_MASTERPLAN.md` — architecture and mathematical model.
-- `docs/CONVERGENCE_INDEX.md` — indexed attachment data.
-
-### Quick start
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install -e .[dev]
-.venv/bin/ai-skill-fabric-server
-# in another terminal:
-.venv/bin/skillctl health
-.venv/bin/skillctl generate-masterplans 6
-```
-
-See `docs/AI_SKILL_FABRIC_MASTERPLAN.md` for the full model.
+Runtime credentials are read from the environment and never serialized into
+reports. The provider registry exposes active capabilities only; retired
+partners are represented as historical metadata and cannot produce runtime
+endpoints.

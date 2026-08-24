@@ -58,7 +58,7 @@ attachments supplied to this session.
 - `7394f043-b1e6-455b-8a3d-9da5d47e9d56/install-agentic-token-vault-endeavouros.sh`
 - `efbf0ecb-4430-4fe1-88e6-a52df9e5fc02/install-master-clone-vault-fabric.sh`
 - `195201b0-08bf-4125-b070-e60fc69b53fa/Ja_als_Architekturkonzept_ist_das_zi.txt`
-- `2c5645d5-d73c-4f2b-a3d0-0befbd8266e2/Ja_als_Architekturkonzept_ist_das_ri.txt`
+- `2c5645d5-[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]3c-4f2b-a3d0-0befbd8266e2/Ja_als_Architekturkonzept_ist_das_ri.txt`
 - `54cb9b27-b13b-4e80-9c54-6024a026962d/Ja_als_technisches_Konzept_finde_ich_d.txt`
 - `51e7e6d6-eb42-4aee-83b3-d2c6018a2581/install-agentic-token-vault-endeavouros.sh`
 - `d99d163f-d642-47e8-8e66-37b5d8f70c63/install-ai-skill-fabric-complete_1.sh`
@@ -83,7 +83,7 @@ attachments supplied to this session.
 | `7394f043-b1e6-455b-8a3d-9da5d47e9d56/install-agentic-token-vault-endeavouros.sh` | 440 | 1171 | 94 |
 | `efbf0ecb-4430-4fe1-88e6-a52df9e5fc02/install-master-clone-vault-fabric.sh` | 1125 | 3542 | 194 |
 | `195201b0-08bf-4125-b070-e60fc69b53fa/Ja_als_Architekturkonzept_ist_das_zi.txt` | 276 | 417 | 51 |
-| `2c5645d5-d73c-4f2b-a3d0-0befbd8266e2/Ja_als_Architekturkonzept_ist_das_ri.txt` | 179 | 393 | 27 |
+| `2c5645d5-[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]3c-4f2b-a3d0-0befbd8266e2/Ja_als_Architekturkonzept_ist_das_ri.txt` | 179 | 393 | 27 |
 | `54cb9b27-b13b-4e80-9c54-6024a026962d/Ja_als_technisches_Konzept_finde_ich_d.txt` | 718 | 1751 | 162 |
 | `51e7e6d6-eb42-4aee-83b3-d2c6018a2581/install-agentic-token-vault-endeavouros.sh` | 440 | 1171 | 94 |
 | `d99d163f-d642-47e8-8e66-37b5d8f70c63/install-ai-skill-fabric-complete_1.sh` | 109 | 1015 | 1 |
@@ -91,14 +91,14 @@ attachments supplied to this session.
 | `cbcef095-c5c6-48bb-ba0f-f722fe501305/install-99x64tb-virtual-storage-security-inner-case.sh` | 656 | 1778 | 135 |
 | `fa55198d-60a2-4600-b8d1-53a94006dc7d/create-64tb-paired-security-storage_1.sh` | 421 | 1158 | 88 |
 | `a1504763-c7f6-47ed-b2b1-ed13543781f2/install-unified-ram-gpu-disk-fabric.sh` | 1388 | 4956 | 204 |
-| `6a14b208-faa7-46f9-abc5-1d7324a84f38/Sharing_context_from_1_existing_session_.txt` | 2 | 402 | 1 |
-| `fe899081-05d7-4c4f-92b6-48c5f6e79068/install-ai-skill-fabric-complete.sh` | 109 | 1015 | 1 |
+| `6a14b208-faa7-46f9-abc5-1[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]324a84f38/Sharing_context_from_1_existing_session_.txt` | 2 | 402 | 1 |
+| `fe899081-05[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]-4c4f-92b6-48c5f6e79068/install-ai-skill-fabric-complete.sh` | 109 | 1015 | 1 |
 | `2b168918-aca0-4a5a-8f8a-661fadb1ed1b/install-ai-skill-fabric-network-pipeline.sh` | 1072 | 2438 | 183 |
-| `65c43cc3-78da-4438-9efb-d9af6353dd76/Ja_als_technisches_Konzept_finde_ich.txt` | 718 | 1751 | 162 |
+| `65c43cc3-78da-4438-9efb-d9af6353d[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]6/Ja_als_technisches_Konzept_finde_ich.txt` | 718 | 1751 | 162 |
 | `fdaf3652-4ba6-434a-b1ae-60e1d6811ae1/install-security-inner-case-333x64tb-ip-policy.sh` | 798 | 2005 | 137 |
-| `ed776f63-7376-4b74-81bb-a6986961af76/install-unified-ram-gpu-disk-fabric.sh` | 1388 | 4956 | 204 |
+| `e[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]76f63-7376-4b74-81bb-a6986961af76/install-unified-ram-gpu-disk-fabric.sh` | 1388 | 4956 | 204 |
 | `1491d49f-67fa-43e3-93ec-9d450f7277a1/security-inner-case-install-qcow2.sh` | 806 | 1895 | 190 |
-| `cad70ae6-16f6-4acf-9824-2944805719a1/install-333x64tb-vault-security-inner-case.sh` | 1525 | 4522 | 274 |
+| `ca[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]0ae6-16f6-4acf-9824-2944805719a1/install-333x64tb-vault-security-inner-case.sh` | 1525 | 4522 | 274 |
 | `52081cb5-5852-47c4-9642-e149101e01a7/Sharing_context_from_1_existing_session_.txt` | 2 | 402 | 1 |
 | `87c07ca7-322b-4209-930b-56fc66646a53/install-master-clone-vault-fabric.sh` | 1125 | 3542 | 194 |
 | `04e69b27-fda3-4e82-b10a-579e7f1cf1cd/create-64tb-paired-security-storage.sh` | 421 | 1158 | 88 |

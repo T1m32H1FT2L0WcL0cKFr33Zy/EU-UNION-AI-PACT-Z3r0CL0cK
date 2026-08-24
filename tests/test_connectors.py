@@ -30,9 +30,7 @@ def test_exchange_quote_and_order() -> None:
     assert quote.status == connectors.ConnectorStatus.OK
     assert quote.data["symbol"] == "BTC-EUR"
 
-    order = exchange.place_order(
-        {"order_id": "o-1", "symbol": "BTC-EUR", "amount": 1.0}
-    )
+    order = exchange.place_order({"order_id": "o-1", "symbol": "BTC-EUR", "amount": 1.0})
     assert order.status == connectors.ConnectorStatus.OK
     assert order.data["order_id"] == "o-1"
 

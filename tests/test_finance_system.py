@@ -34,9 +34,7 @@ from finance import (
 
 
 def test_register_user_and_kyc() -> None:
-    user = identity_service.register_user(
-        "u-1", "alice@example.com", "+491234", "hash-1"
-    )
+    user = identity_service.register_user("u-1", "alice@example.com", "+491234", "hash-1")
     assert user.user_id == "u-1"
     assert user.kyc_level == models.KycLevel.LEVEL_1
 
@@ -45,9 +43,7 @@ def test_register_user_and_kyc() -> None:
 
 
 def test_authenticate_and_authorize() -> None:
-    user = identity_service.register_user(
-        "u-1", "alice@example.com", "+491234", "hash-1"
-    )
+    user = identity_service.register_user("u-1", "alice@example.com", "+491234", "hash-1")
     assert identity_service.authenticate(user, "hash-1") is True
     assert identity_service.authenticate(user, "wrong") is False
 
@@ -56,9 +52,7 @@ def test_authenticate_and_authorize() -> None:
 
 
 def test_reset_password() -> None:
-    user = identity_service.register_user(
-        "u-1", "alice@example.com", "+491234", "hash-1"
-    )
+    user = identity_service.register_user("u-1", "alice@example.com", "+491234", "hash-1")
     updated = identity_service.reset_password(user, "hash-2")
     assert updated.password_hash == "hash-2"
 
@@ -70,12 +64,8 @@ def test_reset_password() -> None:
 
 def _wallets() -> Mapping[str, models.Wallet]:
     return {
-        "w1": models.Wallet(
-            wallet_id="w1", owner_id="u-1", currency="EUR", balance=100.0
-        ),
-        "w2": models.Wallet(
-            wallet_id="w2", owner_id="u-2", currency="EUR", balance=50.0
-        ),
+        "w1": models.Wallet(wallet_id="w1", owner_id="u-1", currency="EUR", balance=100.0),
+        "w2": models.Wallet(wallet_id="w2", owner_id="u-2", currency="EUR", balance=50.0),
     }
 
 
@@ -157,17 +147,13 @@ def test_wallet_withdraw() -> None:
 
 
 def test_partner_lifecycle() -> None:
-    partner = partner_service.submit_partner(
-        "p-1", "Bank A", "DE123", models.PartnerType.BANK
-    )
+    partner = partner_service.submit_partner("p-1", "Bank A", "DE123", models.PartnerType.BANK)
     assert partner.status == "PENDING"
 
     approved = partner_service.approve_partner(partner)
     assert approved.status == "ACTIVE"
 
-    contract = partner_service.create_contract(
-        "c-1", "p-1", "SERVICE", "2026-01-01", "2027-01-01"
-    )
+    contract = partner_service.create_contract("c-1", "p-1", "SERVICE", "2026-01-01", "2027-01-01")
     assert contract.contract_id == "c-1"
 
     rotated = partner_service.rotate_api_key(approved, "secret-key")
@@ -263,12 +249,8 @@ def test_liquidity_report() -> None:
 
 def test_transaction_report() -> None:
     payments = [
-        payment_engine.create_payment(
-            "p1", models.PaymentType.INTERNAL, 10.0, "EUR", "w1", "w2"
-        ),
-        payment_engine.create_payment(
-            "p2", models.PaymentType.INTERNAL, 20.0, "EUR", "w1", "w2"
-        ),
+        payment_engine.create_payment("p1", models.PaymentType.INTERNAL, 10.0, "EUR", "w1", "w2"),
+        payment_engine.create_payment("p2", models.PaymentType.INTERNAL, 20.0, "EUR", "w1", "w2"),
     ]
     payments[1] = payment_engine.clear_payment(payments[1])
     counts = reporting_service.transaction_report(payments)
@@ -290,9 +272,7 @@ def test_kpi_dashboard() -> None:
     users = [models.User(user_id="u1", email="a@b", phone="1", password_hash="h")]
     partners = [object()]
     payments = [
-        payment_engine.create_payment(
-            "p1", models.PaymentType.INTERNAL, 10.0, "EUR", "w1", "w2"
-        )
+        payment_engine.create_payment("p1", models.PaymentType.INTERNAL, 10.0, "EUR", "w1", "w2")
     ]
     wallets = [models.Wallet(wallet_id="w1", owner_id="u1", currency="EUR")]
     kpi = reporting_service.kpi_dashboard(users, partners, payments, wallets)
