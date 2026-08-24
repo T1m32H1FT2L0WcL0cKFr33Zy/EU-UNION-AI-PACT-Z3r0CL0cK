@@ -1,0 +1,24 @@
+{
+  "production_id": "EUU-DP-20260824-7D71B3359B8F",
+  "production_uuid": "35225e0b-1938-55ce-9cbf-9aa1e35dbe8d",
+  "merkle_root": "7d71b3359b8f811ca426af8d1d6c0a886809199e5de34cab61d386e94ba7aa19",
+  "merkle_algorithm": "sha256/domain-separated-binary-merkle",
+  "file_count": 240,
+  "total_bytes": 9131161,
+  "produced_on": "2026-08-24",
+  "origin": {
+    "author": "Daniel Pohl",
+    "role": "Author and originator, part of the EU-Union Commission context",
+    "organisation": "EU-UNION-AI-PACT",
+    "contact": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "repository": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+    "regulatory_frame": [
+      "EU AI Act",
+      "EU Digital Services Act",
+      "GDPR"
+    ],
+    "declaration": "This tree is the original work of Daniel Pohl. The Merkle root below binds every indexed file to this production identifier; any later modification produces a different identifier.",
+    "independence": "Partner-neutral: no single market-infrastructure partner is required to operate this system. Decoupled partners are listed in src/finance/partners.py."
+  },
+  "verify": "python tools/provenance.py --verify"
+}
