@@ -1,0 +1,2301 @@
+{
+  "source_path": "/home/ubuntu/Finance_Systems_Compliance",
+  "metadata": {
+    "binding": "uno",
+    "scanned_files": 69,
+    "skipped_files": []
+  },
+  "findings_count": 229,
+  "findings": [
+    {
+      "name": "ensure_directories",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::ensure_directories",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 19
+    },
+    {
+      "name": "check_project",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::check_project",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 30
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 44
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/_base.py",
+      "line_no": 12
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/_base.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 135
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 378
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 391
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 395
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 43
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 61
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/bridge.py",
+      "line_no": 19
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 42
+    },
+    {
+      "name": "run",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::run",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 19
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 33
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 37
+    },
+    {
+      "name": "_default_factories",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_default_factories",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 25
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 65
+    },
+    {
+      "name": "build_report",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::build_report",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 75
+    },
+    {
+      "name": "build_and_save",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::build_and_save",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 93
+    },
+    {
+      "name": "add_module",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::add_module",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 108
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/concept.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/concept.py",
+      "line_no": 38
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/contract.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/mappings.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/mappings.py",
+      "line_no": 38
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/matis.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ui.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ui.py",
+      "line_no": 37
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/ui.py",
+      "line_no": 55
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 37
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 55
+    },
+    {
+      "name": "test_complete_build_summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_complete_build_summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 32
+    },
+    {
+      "name": "test_complete_build_report",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_complete_build_report",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 39
+    },
+    {
+      "name": "test_all_public_classes_importable",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_all_public_classes_importable",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 51
+    },
+    {
+      "name": "test_archive_module_map",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_archive_module_map",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 81
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 19
+    },
+    {
+      "name": "_write_audit_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::_write_audit_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 24
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 62
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 24
+    },
+    {
+      "name": "_write_complete_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_complete_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 29
+    },
+    {
+      "name": "_write_audit_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::_write_audit_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 63
+    },
+    {
+      "name": "_write_source_manifest",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_source_manifest",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 100
+    },
+    {
+      "name": "_write_decision_log",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_decision_log",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 127
+    },
+    {
+      "name": "_sync_deploy_index",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_sync_deploy_index",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 156
+    },
+    {
+      "name": "generate_docs",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::generate_docs",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 166
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 180
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 18
+    },
+    {
+      "name": "_write_complete_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_complete_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 23
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 58
+    },
+    {
+      "name": "_check_imports",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_imports",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 17
+    },
+    {
+      "name": "_check_complete_build",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_complete_build",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 42
+    },
+    {
+      "name": "_check_artefacts",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_artefacts",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 57
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 80
+    },
+    {
+      "name": "_health_response",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_health_response",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 26
+    },
+    {
+      "name": "_sample_intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_sample_intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 34
+    },
+    {
+      "name": "_scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 58
+    },
+    {
+      "name": "health",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::health",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 84
+    },
+    {
+      "name": "intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 88
+    },
+    {
+      "name": "scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 92
+    },
+    {
+      "name": "health",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::health",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 101
+    },
+    {
+      "name": "intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 105
+    },
+    {
+      "name": "scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/api.py",
+      "line_no": 109
+    },
+    {
+      "name": "scan_for_high_risk",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::scan_for_high_risk",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/compliance/eu_act_check.py",
+      "line_no": 22
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/compliance/eu_act_check.py",
+      "line_no": 63
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/ma_tis.py",
+      "line_no": 37
+    },
+    {
+      "name": "validate_order",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::validate_order",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/ma_tis.py",
+      "line_no": 62
+    },
+    {
+      "name": "consensus_signal",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::consensus_signal",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/ma_tis.py",
+      "line_no": 80
+    },
+    {
+      "name": "add_execution",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::add_execution",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/ma_tis.py",
+      "line_no": 104
+    },
+    {
+      "name": "summarize",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summarize",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/ma_tis.py",
+      "line_no": 107
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 172
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 39
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 60
+    },
+    {
+      "name": "to_json",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_json",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 68
+    },
+    {
+      "name": "__init__",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::__init__",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 106
+    },
+    {
+      "name": "_classify_name",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_classify_name",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 110
+    },
+    {
+      "name": "_trigger_for",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_trigger_for",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 120
+    },
+    {
+      "name": "scan_source",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan_source",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 124
+    },
+    {
+      "name": "scan_path",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan_path",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 150
+    },
+    {
+      "name": "get_registry",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::get_registry",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/src/zeptar_semantic_scanner.py",
+      "line_no": 168
+    },
+    {
+      "name": "test_fix_execution_to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::test_fix_execution_to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_ma_tis.py",
+      "line_no": 13
+    },
+    {
+      "name": "test_risk_management",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::test_risk_management",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_ma_tis.py",
+      "line_no": 29
+    },
+    {
+      "name": "test_swarm_consensus",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_swarm_consensus",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_ma_tis.py",
+      "line_no": 55
+    },
+    {
+      "name": "test_ma_tis_integration",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_ma_tis_integration",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_ma_tis.py",
+      "line_no": 70
+    },
+    {
+      "name": "test_scanner_finds_functions",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_finds_functions",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_zeptar.py",
+      "line_no": 17
+    },
+    {
+      "name": "test_scanner_categorizes_and_triggers",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_categorizes_and_triggers",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_zeptar.py",
+      "line_no": 24
+    },
+    {
+      "name": "test_scanner_registry",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_registry",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_zeptar.py",
+      "line_no": 44
+    },
+    {
+      "name": "test_scanner_cli",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_cli",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tests/test_zeptar.py",
+      "line_no": 57
+    },
+    {
+      "name": "check_service",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::check_service",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tools/health_check.py",
+      "line_no": 18
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tools/health_check.py",
+      "line_no": 31
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/ma_tis_zeptar/tools/run_scan.py",
+      "line_no": 15
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/server.py",
+      "line_no": 24
+    },
+    {
+      "name": "end_headers",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::end_headers",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/server.py",
+      "line_no": 19
+    },
+    {
+      "name": "generate_html_data",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "market_data_stream",
+      "zeptar_trigger": "zeptar::market_data_stream::sync::generate_html_data",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 250
+    },
+    {
+      "name": "all_colours",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::all_colours",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 114
+    },
+    {
+      "name": "metallic_colours",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::metallic_colours",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 128
+    },
+    {
+      "name": "__post_init__",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::__post_init__",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 194
+    },
+    {
+      "name": "default_starfield",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default_starfield",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 202
+    },
+    {
+      "name": "default_orbital_stars",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default_orbital_stars",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 228
+    },
+    {
+      "name": "colour_to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::colour_to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/archives/sibling_zips/premium_glob_concept/premium_glob_concept/src/premium_glob.py",
+      "line_no": 259
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/server.py",
+      "line_no": 34
+    },
+    {
+      "name": "translate_path",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::translate_path",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/server.py",
+      "line_no": 22
+    },
+    {
+      "name": "end_headers",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::end_headers",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/server.py",
+      "line_no": 29
+    },
+    {
+      "name": "ensure_directories",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::ensure_directories",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 19
+    },
+    {
+      "name": "check_project",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::check_project",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 30
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/compliance/eu_act_check.py",
+      "line_no": 44
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/_base.py",
+      "line_no": 12
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/_base.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 135
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 378
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 391
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ai_fraternity_network.py",
+      "line_no": 395
+    },
+    {
+      "name": "_health_response",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_health_response",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 29
+    },
+    {
+      "name": "_sample_intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_sample_intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 38
+    },
+    {
+      "name": "_scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 62
+    },
+    {
+      "name": "_register_routes",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_register_routes",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 85
+    },
+    {
+      "name": "health",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::health",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 90
+    },
+    {
+      "name": "intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 94
+    },
+    {
+      "name": "scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 98
+    },
+    {
+      "name": "health",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::health",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 107
+    },
+    {
+      "name": "intents",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::intents",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 111
+    },
+    {
+      "name": "scan",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api.py",
+      "line_no": 115
+    },
+    {
+      "name": "_project_root",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_project_root",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 44
+    },
+    {
+      "name": "_load_dotenv",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_load_dotenv",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 48
+    },
+    {
+      "name": "load_credentials",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::load_credentials",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 61
+    },
+    {
+      "name": "get_credential",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::get_credential",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 70
+    },
+    {
+      "name": "configured_services",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::configured_services",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 114
+    },
+    {
+      "name": "decode_omway_bundle",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::decode_omway_bundle",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 119
+    },
+    {
+      "name": "from_environment",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::from_environment",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 85
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 102
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_credentials.py",
+      "line_no": 108
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_gateway.py",
+      "line_no": 25
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/api_gateway.py",
+      "line_no": 66
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 43
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/archive.py",
+      "line_no": 61
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/bridge.py",
+      "line_no": 19
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 42
+    },
+    {
+      "name": "run",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::run",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 19
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 33
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/build_complete.py",
+      "line_no": 37
+    },
+    {
+      "name": "_data_for",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "market_data_stream",
+      "zeptar_trigger": "zeptar::market_data_stream::sync::_data_for",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 34
+    },
+    {
+      "name": "_default_factories",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_default_factories",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 47
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 97
+    },
+    {
+      "name": "build_report",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::build_report",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 107
+    },
+    {
+      "name": "build_and_save",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::build_and_save",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 125
+    },
+    {
+      "name": "add_module",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::add_module",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/complete_universe.py",
+      "line_no": 140
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/concept.py",
+      "line_no": 20
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/concept.py",
+      "line_no": 38
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/connectors/deutsche_boerse.py",
+      "line_no": 27
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/connectors/deutsche_boerse.py",
+      "line_no": 36
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/contract.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/eu_dashboard.py",
+      "line_no": 179
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/eu_dashboard.py",
+      "line_no": 183
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 37
+    },
+    {
+      "name": "validate_order",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::validate_order",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 62
+    },
+    {
+      "name": "consensus_signal",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::consensus_signal",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 80
+    },
+    {
+      "name": "add_execution",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::add_execution",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 104
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 108
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 112
+    },
+    {
+      "name": "summarize",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summarize",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ma_tis.py",
+      "line_no": 119
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/mappings.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/mappings.py",
+      "line_no": 38
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/nextcloud_index.py",
+      "line_no": 27
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/nextcloud_index.py",
+      "line_no": 43
+    },
+    {
+      "name": "generate_html_data",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "market_data_stream",
+      "zeptar_trigger": "zeptar::market_data_stream::sync::generate_html_data",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 261
+    },
+    {
+      "name": "all_colours",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::all_colours",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 114
+    },
+    {
+      "name": "metallic_colours",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::metallic_colours",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 128
+    },
+    {
+      "name": "__post_init__",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::__post_init__",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 194
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 202
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 206
+    },
+    {
+      "name": "default_starfield",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default_starfield",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 213
+    },
+    {
+      "name": "default_orbital_stars",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default_orbital_stars",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 239
+    },
+    {
+      "name": "colour_to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::colour_to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/premium_glob.py",
+      "line_no": 270
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ui.py",
+      "line_no": 21
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/ui.py",
+      "line_no": 39
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 19
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 37
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/universe.py",
+      "line_no": 55
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/webhooks.py",
+      "line_no": 23
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/webhooks.py",
+      "line_no": 37
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 190
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 39
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 60
+    },
+    {
+      "name": "to_json",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_json",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 68
+    },
+    {
+      "name": "__init__",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::__init__",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 106
+    },
+    {
+      "name": "_classify_name",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_classify_name",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 110
+    },
+    {
+      "name": "_trigger_for",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_trigger_for",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 120
+    },
+    {
+      "name": "scan_source",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan_source",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 124
+    },
+    {
+      "name": "scan_path",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::scan_path",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 150
+    },
+    {
+      "name": "get_registry",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::get_registry",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 168
+    },
+    {
+      "name": "default",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::default",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 173
+    },
+    {
+      "name": "summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 177
+    },
+    {
+      "name": "to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/src/finance/zeptar_semantic_scanner.py",
+      "line_no": 181
+    },
+    {
+      "name": "test_complete_build_summary",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_complete_build_summary",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 32
+    },
+    {
+      "name": "test_complete_build_report",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_complete_build_report",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 39
+    },
+    {
+      "name": "test_all_public_classes_importable",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_all_public_classes_importable",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 51
+    },
+    {
+      "name": "test_archive_module_map",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_archive_module_map",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_complete.py",
+      "line_no": 81
+    },
+    {
+      "name": "test_fix_execution_to_dict",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "financial_trading_execution",
+      "zeptar_trigger": "zeptar::financial_trading_execution::sync::test_fix_execution_to_dict",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_ma_tis.py",
+      "line_no": 13
+    },
+    {
+      "name": "test_risk_management",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::test_risk_management",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_ma_tis.py",
+      "line_no": 29
+    },
+    {
+      "name": "test_swarm_consensus",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_swarm_consensus",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_ma_tis.py",
+      "line_no": 55
+    },
+    {
+      "name": "test_ma_tis_integration",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_ma_tis_integration",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_ma_tis.py",
+      "line_no": 70
+    },
+    {
+      "name": "test_scanner_finds_functions",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_finds_functions",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_zeptar.py",
+      "line_no": 17
+    },
+    {
+      "name": "test_scanner_categorizes_and_triggers",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_categorizes_and_triggers",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_zeptar.py",
+      "line_no": 24
+    },
+    {
+      "name": "test_scanner_registry",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_registry",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_zeptar.py",
+      "line_no": 44
+    },
+    {
+      "name": "test_scanner_cli",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::test_scanner_cli",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tests/test_zeptar.py",
+      "line_no": 57
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 19
+    },
+    {
+      "name": "_write_audit_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::_write_audit_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 24
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/audit_report.py",
+      "line_no": 62
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 24
+    },
+    {
+      "name": "_write_complete_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_complete_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 29
+    },
+    {
+      "name": "_write_audit_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "security_and_compliance",
+      "zeptar_trigger": "zeptar::security_and_compliance::sync::_write_audit_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 63
+    },
+    {
+      "name": "_write_source_manifest",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_source_manifest",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 100
+    },
+    {
+      "name": "_write_decision_log",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_decision_log",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 146
+    },
+    {
+      "name": "_sync_deploy_index",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_sync_deploy_index",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 185
+    },
+    {
+      "name": "generate_docs",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::generate_docs",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 195
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/build_complete.py",
+      "line_no": 209
+    },
+    {
+      "name": "_now",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_now",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 18
+    },
+    {
+      "name": "_write_complete_html",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_write_complete_html",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 23
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/complete_html_report.py",
+      "line_no": 58
+    },
+    {
+      "name": "decode_to_file",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::decode_to_file",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/decode_snapshot_scripts.py",
+      "line_no": 10
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/decode_snapshot_scripts.py",
+      "line_no": 32
+    },
+    {
+      "name": "_check_imports",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_imports",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 16
+    },
+    {
+      "name": "_check_complete_build",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_complete_build",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 52
+    },
+    {
+      "name": "_check_artefacts",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::_check_artefacts",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 67
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/health_check.py",
+      "line_no": 90
+    },
+    {
+      "name": "main",
+      "node_type": "FunctionDef",
+      "is_async": false,
+      "semantic_category": "general_system_utility",
+      "zeptar_trigger": "zeptar::general_system_utility::sync::main",
+      "architectural_binding": "uno",
+      "source_file": "/home/ubuntu/Finance_Systems_Compliance/tools/run_scan.py",
+      "line_no": 15
+    }
+  ]
+}
