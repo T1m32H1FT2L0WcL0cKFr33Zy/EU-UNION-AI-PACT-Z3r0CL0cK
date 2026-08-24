@@ -21,7 +21,7 @@ class FinanceApiGateway:
         credentials = ApiCredentials.default()
         endpoints = {
             partner.id: {
-                "configured": cls._configured(partner.env_var, credentials),
+                "configured": cls._configured(partner.env_vars, credentials),
                 "category": partner.category,
                 "capabilities": partner.capabilities,
             }
@@ -30,10 +30,8 @@ class FinanceApiGateway:
         return cls(credentials=credentials, endpoints=endpoints)
 
     @staticmethod
-    def _configured(env_var: str | None, credentials: ApiCredentials) -> bool:
-        if not env_var:
-            return False
-        return credentials.services.get(env_var, False)
+    def _configured(env_vars: tuple[str, ...], credentials: ApiCredentials) -> bool:
+        return bool(env_vars) and all(credentials.services.get(name, False) for name in env_vars)
 
     def summary(self) -> str:
         """Return a status summary without revealing credential values."""

@@ -954,19 +954,18 @@
       "data": {
         "omway_configured": false,
         "services": {
+          "API_FINANCE_OMWAY": false,
           "API_HUB_Session_and_Connection_Download_API": false,
           "ANTHROPIC_API_KEY": false,
           "HolySacredSeeNextcloud": false,
+          "Nextcloud_URL": false,
           "IONOS_Trusted_Orbits_Codex_MaiL": false,
           "nextcloud_dav": false,
-          "INFISICAL_APIS": false,
-          "SALTEDGE_API_TOKEN": false,
-          "DFNS_API_TOKEN": false,
-          "TURNKEY_API_TOKEN": false,
-          "PLAID_API_TOKEN": false,
-          "SWAN_API_TOKEN": false,
-          "RAPYD_API_TOKEN": false,
-          "DOCKER_HUB_TOKEN": false
+          "Nexcloud_HolyThreeKings": false,
+          "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs": false,
+          "infisical_APIs": false,
+          "SNAPSHOT_SCRIPT": false,
+          "SNAPSHOT_SYNC_SCRIPT": false
         },
         "omway_files": [],
         "skipped_count": 0
@@ -979,19 +978,18 @@
         "credentials": {
           "omway_configured": false,
           "services": {
+            "API_FINANCE_OMWAY": false,
             "API_HUB_Session_and_Connection_Download_API": false,
             "ANTHROPIC_API_KEY": false,
             "HolySacredSeeNextcloud": false,
+            "Nextcloud_URL": false,
             "IONOS_Trusted_Orbits_Codex_MaiL": false,
             "nextcloud_dav": false,
-            "INFISICAL_APIS": false,
-            "SALTEDGE_API_TOKEN": false,
-            "DFNS_API_TOKEN": false,
-            "TURNKEY_API_TOKEN": false,
-            "PLAID_API_TOKEN": false,
-            "SWAN_API_TOKEN": false,
-            "RAPYD_API_TOKEN": false,
-            "DOCKER_HUB_TOKEN": false
+            "Nexcloud_HolyThreeKings": false,
+            "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs": false,
+            "infisical_APIs": false,
+            "SNAPSHOT_SCRIPT": false,
+            "SNAPSHOT_SYNC_SCRIPT": false
           },
           "omway_files": [],
           "skipped_count": 0

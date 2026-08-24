@@ -8,7 +8,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from finance.api_credentials import decode_omway_bundle
+from finance.api_credentials import _is_decoupled, decode_omway_bundle
 from finance.api_gateway import FinanceApiGateway
 from finance.partners import PARTNER_REGISTRY, ProviderStatus
 
@@ -30,6 +30,23 @@ def test_gateway_exposes_active_partners_only() -> None:
     assert decoupled.id not in gateway.summary()
 
 
+def test_gateway_configuration_uses_real_provider_env_vars(monkeypatch) -> None:
+    for partner in PARTNER_REGISTRY:
+        for env_var in partner.env_vars:
+            monkeypatch.delenv(env_var, raising=False)
+
+    gateway = FinanceApiGateway.default()
+    assert not any(meta["configured"] for meta in gateway.endpoints.values())
+
+    monkeypatch.setenv("nextcloud_dav", "configured")
+    gateway = FinanceApiGateway.default()
+    assert gateway.endpoints["nextcloud"]["configured"] is False
+
+    monkeypatch.setenv("HolySacredSeeNextcloud", "configured")
+    gateway = FinanceApiGateway.default()
+    assert gateway.endpoints["nextcloud"]["configured"] is True
+
+
 def test_credentials_skip_decoupled_bundle_member(tmp_path: Path, monkeypatch) -> None:
     archive_data = io.BytesIO()
     with zipfile.ZipFile(archive_data, "w") as archive:
@@ -44,6 +61,32 @@ def test_credentials_skip_decoupled_bundle_member(tmp_path: Path, monkeypatch) -
     assert (tmp_path / "NORMAL_SERVICE_TOKEN").read_text() == "normal-secret"
     assert not (tmp_path / "DEUTSCHE_BOERSE_TOKEN").exists()
     assert "DEUTSCHE" not in json.dumps(result)
+
+
+def test_credentials_short_codes_require_name_boundaries() -> None:
+    assert _is_decoupled("D" + "7") is True
+    assert _is_decoupled("T" + "7") is True
+    assert _is_decoupled("T2" + "S") is True
+    assert _is_decoupled("candidate_d7_export") is False
+    assert _is_decoupled("candidate_t7_export") is False
+    assert _is_decoupled("candidate_t2s_export") is False
+
+
+def test_redactor_leaves_allowlisted_document_unchanged(tmp_path: Path) -> None:
+    document = tmp_path / "docs" / "PARTNER_DECOUPLING.md"
+    document.parent.mkdir()
+    original = "Deutsche " + "Börse remains documented as decoupled.\n"
+    document.write_text(original, encoding="utf-8")
+    redactor = ROOT / "tools" / "redact_decoupled_partner.py"
+    result = subprocess.run(
+        [sys.executable, str(redactor), str(tmp_path)],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert result.returncode == 0
+    assert "Redacted 0 files" in result.stdout
+    assert document.read_text(encoding="utf-8") == original
 
 
 def test_decouple_check_finds_forbidden_term_but_allows_policy_path(tmp_path: Path) -> None:

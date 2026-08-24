@@ -6,6 +6,11 @@ import re
 import sys
 from pathlib import Path
 
+try:
+    from tools.decouple_check import ALLOWLISTED_PATHS
+except ModuleNotFoundError:
+    from decouple_check import ALLOWLISTED_PATHS
+
 MARKER = "[DEAKTIVIERT — partnerneutrale Marktinfrastruktur]"
 TEXT_SUFFIXES = {".html", ".htm", ".md", ".txt"}
 BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}
@@ -27,6 +32,8 @@ def redact_text(text: str) -> str:
 def redactable(path: Path, root: Path) -> bool:
     """Return whether a path is in one of the approved text scopes."""
     relative = path.relative_to(root)
+    if relative.as_posix() in ALLOWLISTED_PATHS:
+        return False
     if path.suffix.lower() in {".json", ".py"}:
         return False
     if path.suffix.lower() in BINARY_SUFFIXES:

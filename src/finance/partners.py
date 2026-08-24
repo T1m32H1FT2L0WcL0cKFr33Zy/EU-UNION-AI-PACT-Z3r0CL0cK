@@ -18,44 +18,56 @@ class Partner:
     display_name: str
     category: str
     capabilities: tuple[str, ...]
-    env_var: str | None = None
+    env_vars: tuple[str, ...] = ()
     status: ProviderStatus = ProviderStatus.ACTIVE
     decoupled_reason: str | None = None
     decoupled_at: date | None = None
 
 
 PARTNER_REGISTRY: tuple[Partner, ...] = (
-    Partner("saltedge", "Salt Edge", "open_banking", ("account_data",), "SALTEDGE_API_TOKEN"),
-    Partner("dfns", "DFNS", "wallet_infrastructure", ("wallets",), "DFNS_API_TOKEN"),
-    Partner("turnkey", "Turnkey", "wallet_infrastructure", ("wallets",), "TURNKEY_API_TOKEN"),
-    Partner("plaid", "Plaid", "open_banking", ("account_data", "webhooks"), "PLAID_API_TOKEN"),
-    Partner("swan", "Swan", "payments", ("accounts", "webhooks"), "SWAN_API_TOKEN"),
-    Partner("rapyd", "Rapyd", "payments", ("payments",), "RAPYD_API_TOKEN"),
+    Partner("saltedge", "Salt Edge", "open_banking", ("account_data",), ("API_FINANCE_OMWAY",)),
+    Partner("dfns", "DFNS", "wallet_infrastructure", ("wallets",), ("API_FINANCE_OMWAY",)),
+    Partner("turnkey", "Turnkey", "wallet_infrastructure", ("wallets",), ("API_FINANCE_OMWAY",)),
+    Partner("plaid", "Plaid", "open_banking", ("account_data", "webhooks"), ("API_FINANCE_OMWAY",)),
+    Partner("swan", "Swan", "payments", ("accounts", "webhooks"), ("API_FINANCE_OMWAY",)),
+    Partner("rapyd", "Rapyd", "payments", ("payments",), ("API_FINANCE_OMWAY",)),
     Partner(
         "api_hub",
         "API Hub",
         "integration",
         ("session_download",),
-        "API_HUB_Session_and_Connection_Download_API",
+        ("API_HUB_Session_and_Connection_Download_API",),
     ),
-    Partner("infisical", "Infisical", "secrets", ("secret_management",), "INFISICAL_APIS"),
+    Partner("infisical", "Infisical", "secrets", ("secret_management",), ("infisical_APIs",)),
     Partner(
         "ionos_mail",
         "IONOS Trusted Orbits Codex Mail",
         "messaging",
         ("email",),
-        "IONOS_Trusted_Orbits_Codex_MaiL",
+        ("IONOS_Trusted_Orbits_Codex_MaiL",),
     ),
-    Partner("docker_hub", "Docker Hub", "container_registry", ("images",), "DOCKER_HUB_TOKEN"),
-    Partner("anthropic", "Anthropic", "ai", ("reasoning",), "ANTHROPIC_API_KEY"),
-    Partner("nextcloud", "Nextcloud", "storage", ("document_storage",), "nextcloud_dav"),
+    Partner(
+        "docker_hub",
+        "Docker Hub",
+        "container_registry",
+        ("images",),
+        ("dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs",),
+    ),
+    Partner("anthropic", "Anthropic", "ai", ("reasoning",), ("ANTHROPIC_API_KEY",)),
+    Partner(
+        "nextcloud",
+        "Nextcloud",
+        "storage",
+        ("document_storage",),
+        ("nextcloud_dav", "HolySacredSeeNextcloud"),
+    ),
     Partner(
         "deutsche_boerse",
         "Legacy market infrastructure provider",
         "market_infrastructure",
         ("settlement", "trading"),
         status=ProviderStatus.DECOUPLED,
-        decoupled_reason="ISV partnership ended  data and API decoupled on request of Daniel Pohl",
+        decoupled_reason="ISV partnership ended — data and API decoupled on request of Daniel Pohl",
         decoupled_at=date(2026, 8, 24),
     ),
 )
