@@ -1,0 +1,59 @@
+services:
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:9
+    restart: unless-stopped
+    ports:
+      - "3002:3000"
+      - "2222:22"
+    volumes:
+      - forgejo:/data
+  dokploy:
+    image: dokploy/dokploy:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - dokploy:/etc/dokploy
+      - /var/run/docker.sock:/var/run/docker.sock
+  agent-zero:
+    image: agent0ai/agent-zero:latest
+    restart: unless-stopped
+    ports:
+      - "50001:80"
+    volumes:
+      - a0_usr:/a0/usr
+  minio:
+    image: minio/minio:latest
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    command: server /data --console-address ':9001'
+    volumes:
+      - minio:/data
+  dashy:
+    image: lissy93/dashy:latest
+    restart: unless-stopped
+    ports:
+      - "4000:8080"
+  arize-phoenix:
+    image: arizephoenix/phoenix:latest
+    restart: unless-stopped
+    ports:
+      - "6006:6006"
+  otel-collector:
+    image: otel/opentelemetry-collector-contrib:latest
+    restart: unless-stopped
+    ports:
+      - "4317:4317"
+      - "4318:4318"
+  browserless:
+    image: ghcr.io/browserless/chromium:latest
+    restart: unless-stopped
+    ports:
+      - "3001:3000"
+volumes:
+  forgejo: {}
+  minio: {}
+  a0_usr: {}
+  dokploy: {}
