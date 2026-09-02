@@ -1,7 +1,17 @@
 {
-  "production_id": "EUU-DP-20260824-C5C3BC6AAA6E",
-  "merkle_root": "c5c3bc6aaa6ed6c9f682b6843521f50879c54a059586be79b021859b1815ee87",
+  "production_id": "EUU-DP-20260902-5D67CFD0C3E7",
+  "merkle_root": "5d67cfd0c3e7ea94ff6862a929698bb09638e32522b3228191aa9aa7ef2d7337",
   "files": [
+    {
+      "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
+      "bytes": 2966,
+      "sha256": "3f89e083a8148c670e5d352fd6eeebcd0421c6ca88defb32dc8a30bff8b7b8ac"
+    },
+    {
+      "path": ".agents/skills/agentic-grid-orchestration/SKILL.md",
+      "bytes": 3002,
+      "sha256": "4fef8e4e6535b6d3c781afdf1cbe828b7011b8dca4001c1da1541e8dde4fc0c2"
+    },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
       "bytes": 2253,
@@ -39,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1592,
-      "sha256": "82954a1b614c2006502a2cc4527f5fd50f68ade0565422926cb1701f68a1192c"
+      "bytes": 2460,
+      "sha256": "430b193f9e595296c0c37c76430b7fac4e2b59577bd7810bc8a134c482577bc8"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -293,6 +303,471 @@
       "sha256": "bec57df6dc36ed9846e8d8e8537ec587fbd95d02742df4e600f201c5234637c8"
     },
     {
+      "path": "deploy/agentic_grid/deploy_all.sh",
+      "bytes": 2657,
+      "sha256": "1f6068079c80399beb8bda6e6cb80ab1273dd9a2a71722e23a99c8a436a6800e"
+    },
+    {
+      "path": "deploy/agentic_grid/docker-compose.grid.yml",
+      "bytes": 1270,
+      "sha256": "0d2e13be4451e9689bdef11a44a0ad6052c64f6532da65d0c0150f6b4a7564d1"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/agent-zero.sh",
+      "bytes": 931,
+      "sha256": "a2679daab37b692cfb1d79c0815c8eb1f5b4a82e913a11f92540252338010d6b"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/aider.sh",
+      "bytes": 875,
+      "sha256": "388e34116922022e045acd00c74f3c8d6e2aff8149ff92aa9d9b236d3ef45e1d"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/apiiro.sh",
+      "bytes": 858,
+      "sha256": "776d48038457a2f958b07b80b4ed7a291da1bb6fd0c1a3f90a4a7761fd5f7f8e"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/arize-phoenix.sh",
+      "bytes": 1120,
+      "sha256": "f95107501092b965da1e299dd6bc24a96798b04f41d8907a8b921891084df5d3"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/autogen.sh",
+      "bytes": 916,
+      "sha256": "6a249cd093dec0e9195491f379d7731eb6ca5e21a6e6f29fbbd68104c916f9da"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/autogpt.sh",
+      "bytes": 1729,
+      "sha256": "f8ffc9e5b0b296396b72e628b8aad2a1dc6e10920a0a99cf2fdc478a11d9332c"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/bap.sh",
+      "bytes": 747,
+      "sha256": "75b09cf718f68469f456bc120dcb10f23994f1ed79c26b79a3fc8d8c04f7c639"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/blackbox.sh",
+      "bytes": 833,
+      "sha256": "8feec515ef89afe51240d9915ea90ad6e4d7c613f5595128c31056cba684a894"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/browser-use.sh",
+      "bytes": 892,
+      "sha256": "0357d4ea2122366a72f02d9995f08d75bc91e2f25e6e50ff21a3ed0df0ec0e10"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/browserable.sh",
+      "bytes": 755,
+      "sha256": "fe4375f9062df70f406c010f0e5ae7c60bb8dd4ee41a858438a61fe239ba5853"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/browserless.sh",
+      "bytes": 953,
+      "sha256": "77df15f326f3a3bb767ab75e95bc0310df8a3934fdc8b2ad01e9951087c91302"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/bytebot.sh",
+      "bytes": 1099,
+      "sha256": "2d54d8402e88ae7943f9a021837b0c33747f2bd8ef243a7eda9e311be5f16537"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/camel-ai.sh",
+      "bytes": 840,
+      "sha256": "70d2e99d22c6f09f8201d0094eb4b3c2d947ba82dcc562cb337207a9d636ee02"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/clawbridge.sh",
+      "bytes": 735,
+      "sha256": "d19024884183237fe64e22048d1041fb99a89a0e2636f6d7ca38b45e2348f882"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/cline.sh",
+      "bytes": 724,
+      "sha256": "1e8922ccddf9722739f687511510997c7b0afebb6cda45b2c1002961a82dea65"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/coder.sh",
+      "bytes": 1003,
+      "sha256": "bbc652659f4d5b35b28d7875f91b0e74d20c1c0670b98d730aaf28c2c86eb89f"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/cody.sh",
+      "bytes": 959,
+      "sha256": "ed267ad9b3103738904ae85b0a5ab7180bd15943c44a9c6b353f4c5f3f32a81a"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/coolify.sh",
+      "bytes": 1053,
+      "sha256": "1489a122627386800417d61ec9b6767dfe58bc58016005e93d77888cf19724c0"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/crewai.sh",
+      "bytes": 821,
+      "sha256": "09a001cd5248cb4bc4dcfbbb1c293c8ce15413347d5a0a6254349f0ced3115ef"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/dash0.sh",
+      "bytes": 909,
+      "sha256": "a0e7aa315541759712aa0bd6384b16a7069fd4c220a13d53f2113bc9ec055889"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/dashy.sh",
+      "bytes": 872,
+      "sha256": "bb547e4a857d4d7955c3f07c6c8e937b183d9a657472aa5cb1f506e6591e1afa"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/datacamp-datalab.sh",
+      "bytes": 872,
+      "sha256": "98bbdae7bba5913de163535bf9b55855eb3114485c635c0b1c3050a4bf883e35"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/deepseek-v3.sh",
+      "bytes": 1305,
+      "sha256": "ea089e33fa034ae806d2ab31c87c0a665eaa04f6183713e66bddaef09c0ee6d7"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/dify.sh",
+      "bytes": 1363,
+      "sha256": "ecd50a90b61852fe53f893b6bba2c87ce55e0d9616c35f60e6cde1447eddb1d5"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/dokploy.sh",
+      "bytes": 1002,
+      "sha256": "eb0cf6c0c74982d74d9c7ba12e37a7b63f50370ce6ef5a7efe1727e59030a495"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/e2b-surf.sh",
+      "bytes": 721,
+      "sha256": "6633421f1292a06fddb78b2b38c8768a5c31fa3b0750e65ae2650d038431fd8a"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-agentic-workers.sh",
+      "bytes": 1028,
+      "sha256": "95c2da2136c96587e90400d08ce7e818b0b9401e69ab48a31c33c92de9b5e2b1"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-answerai.sh",
+      "bytes": 1014,
+      "sha256": "0643f59213104d76c9c99b49fcbe70148987086c67663c00f7d2e453f9ea0d37"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-bardeen.sh",
+      "bytes": 1012,
+      "sha256": "5ac085df6fe1cf910305a6bfa80916e6f0c7dc5e2242af79475b67ffa8f0b58d"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-browseragent.sh",
+      "bytes": 1022,
+      "sha256": "31f4351bbcf59b26c6acafb0fa442b0442b2cdbbcb2f2fce5db1e82f49ab99ff"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-compose-ai.sh",
+      "bytes": 1018,
+      "sha256": "8439844104fccb5437ddc0d8f4e8503f149be0ba220de92aaca653073fcc5d7a"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-harpa.sh",
+      "bytes": 1011,
+      "sha256": "441beb209e6126a877234c41ebfd32c32cf174bab0c0525d95fd43feea1e7af4"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-liminary.sh",
+      "bytes": 1014,
+      "sha256": "1e0dcc5b18f29509fcab1b7892874ba5c1c9edfed5b3b7a296e1bb2a8b8cd013"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-magical.sh",
+      "bytes": 1026,
+      "sha256": "4813352369a4920168319cc7864165eb835dd627a5b7fc1b5bd4da67e0d58628"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-merlin.sh",
+      "bytes": 1013,
+      "sha256": "81d0bdb57f1c653e58f1f28ca3975f63382177f41df235b1a0c24b39935ef21d"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-perplexity.sh",
+      "bytes": 1031,
+      "sha256": "a17648bd5cf9b40c153ef3c26688df5f7a52b207720af4626825c14137d932fc"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-recall.sh",
+      "bytes": 1021,
+      "sha256": "7d16230d27dc9c10d0a8eb8be4e4b57e605aa4fcb14885e2df26ffbbaa6a4c72"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-sider.sh",
+      "bytes": 1008,
+      "sha256": "7fa16a5fbc743d04dd91ad85bd4d720a3c600766c48e174a8250bcdfe521be5b"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-true-ai.sh",
+      "bytes": 1012,
+      "sha256": "58aa48c4fa2fe7d0dc36f850918ede67f99e6a91cdd67dfcac8c9a8d006c84db"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ext-zapier-agents.sh",
+      "bytes": 1024,
+      "sha256": "4d6e201b6b8c1be58282e1832e10338ac306132b632f4011510df3dea97e5d44"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/firebase.sh",
+      "bytes": 1114,
+      "sha256": "5d539f503b04c135cefee668b70b42580b2a6ede1feba3832f313898a5441b87"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/forgejo.sh",
+      "bytes": 1317,
+      "sha256": "52f63ad54b91091b4f320c19b07beb30f866efc130da2bacaa491fbdc7e7684c"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/getunblocked.sh",
+      "bytes": 842,
+      "sha256": "041638b49d09a3f35c498efe22fc84c2e48f39f76ae5957b315d80d9d756689b"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/gitagent.sh",
+      "bytes": 830,
+      "sha256": "9c1374de0a0d75ef6bd7677337eeb63a51deb8cac39ef19674300aa15bc3119a"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/gitbook.sh",
+      "bytes": 954,
+      "sha256": "bd7a8b71adf5a3fe621752f47efa8ac7dd583dfe7d90582704c5d743f8fd8aa7"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/goose.sh",
+      "bytes": 904,
+      "sha256": "084e27c82accdd9c55e280c964bbe65a0b8d6b608afd130f3f314b4cfe1d6762"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/hermes-agent.sh",
+      "bytes": 757,
+      "sha256": "8027414e3922712cf1aef73d1ac5715f1a7995706549323ac6dadae476a6b041"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/kiro.sh",
+      "bytes": 823,
+      "sha256": "c866dce1a3a7152d2f933389aaaac5ff2b89a4af14a02297383d882aaa527861"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/langfuse.sh",
+      "bytes": 1169,
+      "sha256": "2f5aaddfac3c93dd83e4181b1dfe84cb18bf6568c3c54f6ec77da82e2306ad0f"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/langgraph.sh",
+      "bytes": 871,
+      "sha256": "c2374fb855d961eb34f21c1f864fb76911e05132f63119302c640a7e63fe8398"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/linux-computer-use.sh",
+      "bytes": 769,
+      "sha256": "bd75e83ba29c6c8fc83212a6bcd8a049190cadc7884f013d970b3549f12208a1"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/llama-index.sh",
+      "bytes": 877,
+      "sha256": "23877005b1b762557a1dbcc070ac4ad900bdcb2f27814ad7adf3e3fdafe2facb"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/mcpmarket-zen.sh",
+      "bytes": 1056,
+      "sha256": "078ee5337f7feb4dc053d5b123b6ae4b99185a6ea8a54577d406f320c0588f15"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/metagpt.sh",
+      "bytes": 828,
+      "sha256": "63990b4d41617dba78900e4e1ec28c89187b8f8992ea5dfa4d22f38f07f99ab6"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/minio.sh",
+      "bytes": 1050,
+      "sha256": "c2077dc0fbcc5e45d16ff855d3f28b8d5ee7bcadaa7f9f0e258adb39dbb0440f"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/nanobrowser.sh",
+      "bytes": 749,
+      "sha256": "41ecf1e707dcd005f3eac57639f64d0522c5e4c2e36e2f80f4ebc64504ce9001"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/open-browser-use.sh",
+      "bytes": 748,
+      "sha256": "24a686f9d8786417a92a52ff01124b9fc444f41ac28ab5d2bfd9cba35403264e"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/open-computer-use.sh",
+      "bytes": 757,
+      "sha256": "a1705a3cd18d20323e661943e57c789eda3e2ed381ded05239d82df5853136b3"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/opencode.sh",
+      "bytes": 872,
+      "sha256": "bba8a9588f591233f9f4e0cc09df4ef631063bf557917f70ab0f1354e0b8b834"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/openhands.sh",
+      "bytes": 1220,
+      "sha256": "cf5aeb085a431ecf14b9caf35ea7082da177a55515019247a75876f1710f303d"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/opennebula.sh",
+      "bytes": 963,
+      "sha256": "64f6976357d378cdf6c03844bfc02b06909fee20ba00ef5ee922f46eafd8bb3a"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/opik.sh",
+      "bytes": 901,
+      "sha256": "6446225758aee71ffe39bd16e43cb84f7c9069c696545e79f7a03ecbcfabc49d"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/otel-collector.sh",
+      "bytes": 1145,
+      "sha256": "cb3f71ad78a35a1c3bb7f3a3ce9db8d483fd42dd6874fb566269f341d4ee4196"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/palmai.sh",
+      "bytes": 833,
+      "sha256": "68f921ca396db76281512748d9bbfc7d8131a05f6fff0b2214efe4df5ca1ccfb"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/pearai.sh",
+      "bytes": 944,
+      "sha256": "717965a5542e2913c4f32b5f53df216b562f248a19e80dcf3b3b13f8d436c421"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/phoenix-new.sh",
+      "bytes": 838,
+      "sha256": "1ee3ce59d8a420fad5ba69f38faf6fad757b9b79769025b04688d1ac53323283"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/playwright-mcp.sh",
+      "bytes": 820,
+      "sha256": "f0097273fcb4a6087bb85e11c4475bddabe78612e8ace65d2ecf5d86e46e11bc"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/polyteia.sh",
+      "bytes": 835,
+      "sha256": "5f1d8636ca498a92d05502d2b30e7da03e3a314eda95f5fcdfeee199336d0e55"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/portainer.sh",
+      "bytes": 1001,
+      "sha256": "f87523f3373aa5a44d06efc37df314f45126e732eeb32c9a9fcf7467110c9986"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/qoder.sh",
+      "bytes": 822,
+      "sha256": "02611c429cf94ba7942c57cc669d446dffa550f342086e16e166eae21ab88747"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/qodo.sh",
+      "bytes": 1087,
+      "sha256": "605e14b7d5caba2a923b169c68fdf9712ad46fa2a9b18736da28739bbe9c818b"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/qwenpaw.sh",
+      "bytes": 915,
+      "sha256": "ed4f38c571414033bf684d63671f0e613d15fcbd72884a0891a0eeb86a176365"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ragflow.sh",
+      "bytes": 1518,
+      "sha256": "58e5e4ab6d4bd40ae8f0ce5c2b1233462b6908ee5364e9f07cca5fda3f42fccb"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/railway-cli.sh",
+      "bytes": 1075,
+      "sha256": "0aebec02b1bf3b7a36f4f6ba91be3a35a58b3deb891e24c69eb1211f4cdabd16"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/rocket-new.sh",
+      "bytes": 833,
+      "sha256": "f6564e8742af328fc807212cb5853dd8633849defd9d90a82b9e5c94381b9b1e"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/roomote.sh",
+      "bytes": 816,
+      "sha256": "7032756ee8b45ab58feaa4b660b95f37c3f6ff556d5f46c08d4c5b23b2cd18f8"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/serpapi.sh",
+      "bytes": 937,
+      "sha256": "99c87673ae5a4d48cee87d9bdb0164cd1ab95b367fb491c82bf274372e0bfa0c"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/sidebutton.sh",
+      "bytes": 727,
+      "sha256": "0c049beaf632cad8605672bbc71fde4fae447afde37a09b63a79bd95f34fe3e9"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/signoz.sh",
+      "bytes": 1005,
+      "sha256": "c80c1220ec5c0c06ddd1ece8a572ad799e312df8ddeaf9f0de18405491551b7f"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/skyvern.sh",
+      "bytes": 859,
+      "sha256": "23ec4618db01e69351d91ae1803ea0d35f18c4ea6e5677ff6de50e8d3050ef6b"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/smolagents.sh",
+      "bytes": 899,
+      "sha256": "d64635df126b19a09ac0fb7fcef7721f3f5bd7a93f9fbf07ef45a18a58c4e187"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/stagehand.sh",
+      "bytes": 813,
+      "sha256": "48b90fb9ea5f90e2d072ef17843fbeeddca7a9a133eb926757da6724678bb404"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/steel-browser.sh",
+      "bytes": 1352,
+      "sha256": "bb370fb1ba8f6ac45b075c262e64dafb1922ca9fd3ec6a84f121b569cddf57ee"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/tabby.sh",
+      "bytes": 971,
+      "sha256": "92393ae8f7b412e97092ad6b0ee13e7cfa9ed942260dd7492df62f2f69b7b815"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/tabnine.sh",
+      "bytes": 860,
+      "sha256": "6797e883f433d0f68446c5d5eb6435814076817717deaca3a61f30f150035f58"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/theia.sh",
+      "bytes": 780,
+      "sha256": "10fae49eb872ec96d0e5c60aa25fd14aa31b3a352cbb15e34501531786b72492"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/trae.sh",
+      "bytes": 826,
+      "sha256": "4b733c58bb42f6925879af6f82eddec10b8df82aabd0870b776c45758bd5cb43"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/ui-tars.sh",
+      "bytes": 740,
+      "sha256": "f75a27811fb9b7e8ce30e86757285fa84bf2fe6dd1334c4130b8b64ca760afdc"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/voltagent.sh",
+      "bytes": 768,
+      "sha256": "c10323fe3f385da7d8d1ee0f9aad60bbfe47dff77321ac26372f8aa574eff38c"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/zed.sh",
+      "bytes": 818,
+      "sha256": "7c51dec7c1fb6d82cc3c58253ba065a662c48b5fa9f56b11a65ca7bbd14b2a45"
+    },
+    {
+      "path": "deploy/agentic_grid/tools/zencoder.sh",
+      "bytes": 827,
+      "sha256": "8bc2b2daaa8d77b6231947642949924c5bf114536c9b71110614f41dc68d3f6a"
+    },
+    {
       "path": "deploy/configure-nfs.sh",
       "bytes": 530,
       "sha256": "d4b763d459328b6eab4ed9ac8ea2a0fe4d4fcafe153d3733e19168f571032ac5"
@@ -375,7 +850,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3257,
-      "sha256": "0f7e717ed8e7575c2c96193fd06fe2112d4fcce27767b8cc87b29d1f5768b0e6"
+      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -404,8 +879,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 26871,
-      "sha256": "d41284fa4d1e8d2c71c50057b0cd6c042ff0c2dc06879221157adeba60d5cca9"
+      "bytes": 38042,
+      "sha256": "1d040965b9aef9d59b5c006492f358abf21560a01085272d836caa92d7555e66"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -423,6 +898,51 @@
       "sha256": "1511ef6e0aed9840a4d497619cafb8163afe59ee46db71be988024a3e0b90006"
     },
     {
+      "path": "docs/agentic_grid/AGENTS.md",
+      "bytes": 461,
+      "sha256": "71f80f65aa0a8e4f338ca952bed132221bda657625539c5cdf6e1f61e62a9354"
+    },
+    {
+      "path": "docs/agentic_grid/ARCHITECTURE.md",
+      "bytes": 3905,
+      "sha256": "128ed752d1695b8f25482471349dc355a753758d82045a96722e00731c20ac27"
+    },
+    {
+      "path": "docs/agentic_grid/CODE_INDEX.md",
+      "bytes": 13847,
+      "sha256": "2339ad46e985ac67c38439d3ad05cfcfe9d177db25eb6a0808b20f04601f6f8f"
+    },
+    {
+      "path": "docs/agentic_grid/DISCOVERY.md",
+      "bytes": 5566,
+      "sha256": "0c6c7bd757300ff0aa394bda6ec4ba97d3262b810dd4ca8ce349d8885397366c"
+    },
+    {
+      "path": "docs/agentic_grid/EVIDENCE.md",
+      "bytes": 18926,
+      "sha256": "e4791451878f413698ac3f1a1de77cdbc63fc2df181e7bdabd2d87c2f0c1fcfa"
+    },
+    {
+      "path": "docs/agentic_grid/MASTERPLAN.md",
+      "bytes": 5491,
+      "sha256": "2ea7268dc20931637acc45534bbb816694f1f3f7c7e5d01ba778601988f9b54f"
+    },
+    {
+      "path": "docs/agentic_grid/TOOLS.md",
+      "bytes": 16393,
+      "sha256": "c77b03653b6e7c3e2a60db76865d0ccabcacb682508e6a6d498ae5114ca9f6a9"
+    },
+    {
+      "path": "docs/agentic_grid/evidence/checks.jsonl",
+      "bytes": 124119,
+      "sha256": "828cd4591b33356d7e547122c0f730d33f5903804642a2b1287f2d055a51f7c6"
+    },
+    {
+      "path": "docs/agentic_grid/evidence/run.json",
+      "bytes": 324523,
+      "sha256": "dd405fc58063702c838c5464c99e9518988ba6e6156be314a82869c67a23cebc"
+    },
+    {
       "path": "docs/analysis_report.json",
       "bytes": 22389,
       "sha256": "0feeb93e2f3233d75059f4aa2b7a10361794c80bb4af893f23dbcf810687853f"
@@ -430,7 +950,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 3498,
-      "sha256": "82692a675d67ed30ed65b51c480d44270be7a5cf13dd1e792cf84a6a0e8d17b1"
+      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b"
     },
     {
       "path": "docs/build_complete_report.json",
@@ -440,7 +960,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3257,
-      "sha256": "0f7e717ed8e7575c2c96193fd06fe2112d4fcce27767b8cc87b29d1f5768b0e6"
+      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
     },
     {
       "path": "docs/convergence_index.json",
@@ -449,8 +969,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2242885,
-      "sha256": "7c102d289f30b0ffdada79aa6270311b2f30bbdd113d6b6ead1bc58c0e9c6c33"
+      "bytes": 2826795,
+      "sha256": "104a36a09fdc7119ddf025e45c965a934b6d34a713cdcde201cbb30d8cc08f87"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -470,7 +990,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2105,
-      "sha256": "a1dc3288174b4bb833555ec6a4c7a2b8401eda187e231d12381138edbfd269c5"
+      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -480,7 +1000,12 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1375,
-      "sha256": "c1f76aa58325ef7bb24f858480469b73c2e2d23885fd7b0c6f9032a444000a07"
+      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2"
+    },
+    {
+      "path": "logs/grid_run_final.log",
+      "bytes": 971,
+      "sha256": "4f613319f866d78b6ccfd515d5f3aca275de7a2259aab37ad437c28027d115f3"
     },
     {
       "path": "mcp/mcp-tool.json",
@@ -494,8 +1019,13 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1064,
-      "sha256": "b31b6d1ac6b24fc1d70a9862ee7a434d8008192eacf15beef19b1eec9c05fb1c"
+      "bytes": 1120,
+      "sha256": "407150df64489b8963932aa0c7fcf6e9a5156191916a63ad918d9fc61913081e"
+    },
+    {
+      "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
+      "bytes": 359667,
+      "sha256": "fe0ec4515d072e3b16fbfb9feb24747dfaa47e817fc9fcf7a9e4d46c6db475c7"
     },
     {
       "path": "research/concepts/1Unbenannt.jpg",
@@ -756,6 +1286,71 @@
       "path": "server.py",
       "bytes": 1744,
       "sha256": "5173ac6d67261101cdb32337b9f8e4227a8b0ae1d4d606c7580595207fc82d1b"
+    },
+    {
+      "path": "src/agentic_grid/__init__.py",
+      "bytes": 563,
+      "sha256": "d64d21569c0c96213b18074bc3fec75fdcbc92e4f269f7f0dec5b73617bb91c2"
+    },
+    {
+      "path": "src/agentic_grid/__main__.py",
+      "bytes": 3523,
+      "sha256": "49566032b14be8bdffdb45c1294d5edb013637c68c105fd8397e1074f48aad15"
+    },
+    {
+      "path": "src/agentic_grid/agents.py",
+      "bytes": 3273,
+      "sha256": "286dfeef929c637b01b70232a3f4439817162f266398fd3fab6b36f44f939cce"
+    },
+    {
+      "path": "src/agentic_grid/assistant.py",
+      "bytes": 11775,
+      "sha256": "1b2a2651ad9e75e3359276bde5159001fbe4dd994369f552cc6dc37b85e30945"
+    },
+    {
+      "path": "src/agentic_grid/checks.py",
+      "bytes": 12389,
+      "sha256": "c06fbb3d43bf6ea08ab92e8cf7e97869e8c195f9db303b872a62097c9e130dac"
+    },
+    {
+      "path": "src/agentic_grid/deploygen.py",
+      "bytes": 5317,
+      "sha256": "306e2ac8c4fe7e92d542406c9c4e6db54e720161329c562b173a3d9f0f06c040"
+    },
+    {
+      "path": "src/agentic_grid/discovery.py",
+      "bytes": 1269,
+      "sha256": "4a3e7a6c262470bacc5718d57b853a2da55897ea9c0ab9ba83da6cf40bef22bc"
+    },
+    {
+      "path": "src/agentic_grid/indexer.py",
+      "bytes": 2669,
+      "sha256": "4328aae35836efc5f05e788edca53adb855ddfbb53ecb42190f3aa32fad0e7d6"
+    },
+    {
+      "path": "src/agentic_grid/orchestrator.py",
+      "bytes": 20083,
+      "sha256": "8c450ff864aaee39a6ca39ea4e60cc4ded217b0167c93dff5f0fb2e294c4072a"
+    },
+    {
+      "path": "src/agentic_grid/registry/tools.json",
+      "bytes": 40391,
+      "sha256": "96dbf1fd1a5c20bea88687cc445f7dbb8ef64d9dbc45df1c92a581698bc7b348"
+    },
+    {
+      "path": "src/agentic_grid/registry.py",
+      "bytes": 4625,
+      "sha256": "2569e818a9c398f070530a26a4027e55ac02059fc7a4b60c1cc336418bf53ccb"
+    },
+    {
+      "path": "src/agentic_grid/server.py",
+      "bytes": 2944,
+      "sha256": "10ca6aa959853ee14fd6722c038e408b0a267a053793a0076aba353f036d2656"
+    },
+    {
+      "path": "src/agentic_grid/stubs.py",
+      "bytes": 5706,
+      "sha256": "43f1f11f987fd38ce8766e75d1856aa6d304817228333e803881f02bc8e9296a"
     },
     {
       "path": "src/ai_skill_fabric/__init__.py",
@@ -1096,6 +1691,11 @@
       "path": "tests/conftest.py",
       "bytes": 541,
       "sha256": "35750333cdf67abbc9a6840206c3616cf8a5a9424be27f4c5e88f2e04105a17c"
+    },
+    {
+      "path": "tests/test_agentic_grid.py",
+      "bytes": 4869,
+      "sha256": "6e8a4142abfc2f591815b3e8f19d07187540b3c5e2674a198365f1f1a469beab"
     },
     {
       "path": "tests/test_complete.py",
