@@ -18,6 +18,24 @@ This repository unifies two complementary halves:
 * `research/`, `archives/`, `deploy_complete/` — source research, sibling
   deliverables, and generated deployment pages.
 
+## Agentic Execution Grid
+
+`src/agentic_grid` catalogues the agent / browser / computer-use / workspace /
+deployment / observability tools from the research file, generates one deploy
+script per tool plus a bundled `deploy/agentic_grid/deploy_all.sh`, verifies
+every tool with real commands via 6 × 111 agents (stub, test, fix, flow,
+discovery, index) and exposes everything through an assistant chat.
+
+```bash
+PYTHONPATH=src python -m agentic_grid run       # full masterplan + evidence reports
+PYTHONPATH=src python -m agentic_grid verify openhands
+PYTHONPATH=src python -m agentic_grid chat      # or: serve --port 8090
+```
+
+Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
+`EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
+Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
+
 ## Quality gate
 
 ```bash

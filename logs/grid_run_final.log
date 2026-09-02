@@ -1,0 +1,20 @@
+{
+  "checks_total": 155,
+  "checks_passed_first_run": 155,
+  "fix_attempts": 0,
+  "fixes_succeeded": 0,
+  "flow_reverifications": 40,
+  "flow_disagreements": 0,
+  "tools_total": 91,
+  "tools_failing_after_fix": [],
+  "discovery_verified": 55,
+  "discovery_rejected": 12,
+  "files_indexed": 118
+}
+wrote run.json: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/evidence/run.json
+wrote checks.jsonl: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/evidence/checks.jsonl
+wrote EVIDENCE.md: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/EVIDENCE.md
+wrote TOOLS.md: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/TOOLS.md
+wrote DISCOVERY.md: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/DISCOVERY.md
+wrote CODE_INDEX.md: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/CODE_INDEX.md
+wrote AGENTS.md: /home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK/docs/agentic_grid/AGENTS.md
