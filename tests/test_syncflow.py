@@ -6,7 +6,7 @@ from fastapi.testclient import TestClient
 
 from syncflow.agent.daemon import SyncFlowAgent
 from syncflow.agent.gatekeeper import Gatekeeper, PinStore
-from syncflow.api import create_app
+from syncflow.api import create_app, resolve_user
 from syncflow.models import SyncFlowEvent, User
 from syncflow.realtime import EventBus, sse_stream
 from syncflow.security import AuditLog
@@ -35,6 +35,31 @@ def test_health_auth_and_tenant_isolation(setup):
     assert response.status_code == 403
     assert any(item["event"] == "policy.denied" for item in audit.list_for("acme"))
     assert store.get_task("globex-task-1").status == "todo"
+
+
+def test_role_matrix_unknown_task_and_audit_contents(setup):
+    _, _, audit, client = setup
+    guest = {"Authorization": "Bearer tok-acme-guest"}
+    owner = {"Authorization": "Bearer tok-acme-owner"}
+    assert client.get("/v1/tasks", headers=guest).status_code == 200
+    assert client.get("/v1/audit", headers=guest).status_code == 403
+    assert (
+        client.patch(
+            "/v1/tasks/missing",
+            headers=owner,
+            json={"patch": {"status": "done"}, "expected_version": 1},
+        ).status_code
+        == 404
+    )
+    assert (
+        client.patch(
+            "/v1/tasks/globex-task-1",
+            headers={"Authorization": "Bearer tok-acme-member"},
+            json={"patch": {"status": "done"}, "expected_version": 1},
+        ).status_code
+        == 403
+    )
+    assert any(item["event"] == "policy.denied" for item in audit.list_for("acme"))
 
 
 def test_role_matrix_and_optimistic_conflict(setup):
@@ -82,6 +107,52 @@ def test_favorite_idempotency_event_and_pip_audit(setup):
     assert set(pip.json()["projection"]) == {"task_id", "title", "status", "short_text"}
     events = [item["event"] for item in audit.list_for("acme")]
     assert "pin.created" in events and "pip.activated" in events
+    assert (
+        client.get(
+            "/v1/preferences/favorites",
+            headers={"Authorization": "Bearer tok-acme-member"},
+        ).json()[0]["pinned"]
+        is True
+    )
+    assert "pip.activated" in events
+
+
+def test_sse_patch_tenant_filtering(setup):
+    _, bus, _, client = setup
+    response = client.patch(
+        "/v1/tasks/acme-task-1",
+        headers={"Authorization": "Bearer tok-acme-member"},
+        json={"patch": {"status": "doing"}, "expected_version": 1},
+    )
+    assert response.status_code == 200
+    event = SyncFlowEvent(
+        id="patch-event",
+        tenantId="acme",
+        actorId="acme-member",
+        resource="task",
+        resourceId="acme-task-1",
+        version=2,
+        type="task.updated",
+        payload=response.json(),
+        occurredAt="now",
+    )
+
+    async def exercise():
+        acme_stream = sse_stream(bus, "acme", User(id="a", tenant_id="acme", role="member"))
+        globex_stream = sse_stream(bus, "globex", User(id="g", tenant_id="globex", role="member"))
+        acme_next = asyncio.create_task(acme_stream.__anext__())
+        globex_next = asyncio.create_task(globex_stream.__anext__())
+        await asyncio.sleep(0)
+        await bus.publish(event)
+        received = await asyncio.wait_for(acme_next, timeout=0.3)
+        with pytest.raises(asyncio.TimeoutError):
+            await asyncio.wait_for(globex_next, timeout=0.3)
+        assert '"task.updated"' in received
+        globex_next.cancel()
+        await acme_stream.aclose()
+        await globex_stream.aclose()
+
+    asyncio.run(exercise())
 
 
 def test_sse_tenant_filtering():
@@ -145,10 +216,21 @@ def test_agent_socket_status_snooze_stop(tmp_path):
             return result
 
         before = await call({"command": "status"})
-        after = await call({"command": "snooze", "seconds": 10})
+        await call({"command": "snooze", "seconds": 10})
+        await asyncio.sleep(0.2)
+        after = await call({"command": "status"})
         assert after["telemetry_ticks"] > before["telemetry_ticks"]
+        assert after["snoozed"] is True
         assert not (await call({"command": "stop", "pin": "wrong"}))["ok"]
-        assert (await call({"command": "stop", "pin": "2468"}))["ok"]
+        for _ in range(4):
+            await call({"command": "stop", "pin": "wrong"})
+        locked = await call({"command": "stop", "pin": "2468"})
+        assert locked["error"] == "locked"
+        agent.request_shutdown("test")
         await asyncio.wait_for(task, timeout=2)
+        assert "agent.signal.shutdown" in agent.audit_events
 
-    asyncio.run(exercise())
+
+def test_sse_query_token_auth(setup):
+    store, _, _, _ = setup
+    assert resolve_user(store, query_token="tok-acme-owner").id == "acme-owner"

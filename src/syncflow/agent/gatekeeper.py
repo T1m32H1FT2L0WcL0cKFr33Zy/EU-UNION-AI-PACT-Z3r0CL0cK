@@ -45,6 +45,10 @@ class Gatekeeper:
             self.attempts = 0
         return time.monotonic() < self.locked_until
 
+    @property
+    def retry_after(self) -> int:
+        return max(0, int(self.locked_until - time.monotonic()))
+
     def authorize_stop(self, pin: str) -> bool:
         if self.locked:
             return False
