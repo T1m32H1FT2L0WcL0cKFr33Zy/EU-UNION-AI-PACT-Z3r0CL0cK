@@ -1,3 +1,4 @@
+import argparse
 import asyncio
 import json
 import logging
@@ -81,3 +82,17 @@ class SyncFlowAgent:
 
 async def run_agent(socket_path: str, gatekeeper: Gatekeeper) -> None:
     await SyncFlowAgent(socket_path, gatekeeper).run()
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--socket", default="/run/syncflow-agent.sock")
+    parser.add_argument("--pin-store", default="/var/lib/syncflow-agent/pin.json")
+    args = parser.parse_args()
+    from .gatekeeper import PinStore
+
+    asyncio.run(run_agent(args.socket, Gatekeeper(PinStore(args.pin_store))))
+
+
+if __name__ == "__main__":
+    main()
