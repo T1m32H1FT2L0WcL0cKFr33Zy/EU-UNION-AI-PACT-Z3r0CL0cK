@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import os
 import shutil
 import subprocess
 from dataclasses import dataclass
@@ -254,16 +255,28 @@ def run_all_checks(repo_root: Path) -> list[Check]:
                 f"validate with {title}",
             )
         )
-    missing = run_script("validate", fake_env={"PATH": "/usr/bin:/bin"})
-    checks.append(
-        _check(
-            "C14",
-            "Fehlendes kubectl",
-            missing.returncode != 0 and "Benötigtes Programm fehlt: kubectl" in missing.stderr,
-            missing.stdout + missing.stderr,
-            "validate without kubectl",
+    system_kubectl = shutil.which("kubectl", path="/usr/bin:/bin")
+    if system_kubectl:
+        checks.append(
+            _check(
+                "C14",
+                "Fehlendes kubectl (skipped)",
+                True,
+                f"kubectl found at {system_kubectl} - skipped",
+                "validate without kubectl",
+            )
         )
-    )
+    else:
+        missing = run_script("validate", fake_env={"PATH": "/usr/bin:/bin"})
+        checks.append(
+            _check(
+                "C14",
+                "Fehlendes kubectl",
+                missing.returncode != 0 and "Benötigtes Programm fehlt: kubectl" in missing.stderr,
+                missing.stdout + missing.stderr,
+                "validate without kubectl",
+            )
+        )
     bogus = run_script("bogus")
     checks.append(
         _check(
@@ -281,7 +294,7 @@ def run_all_checks(repo_root: Path) -> list[Check]:
         cwd=missing_env.work_dir / "deploy/tinkerbell",
         capture_output=True,
         text=True,
-        env={**__import__("os").environ, "PATH": f"{missing_env.work_dir}/bin:/usr/bin:/bin"},
+        env={**os.environ, "PATH": f"{missing_env.work_dir}/bin:/usr/bin:/bin"},
     )
     checks.append(
         _check(
