@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -24,7 +25,7 @@ def _record(state: Path, args: list[str], mutating: bool) -> None:
     with (state / "calls.jsonl").open("a", encoding="utf-8") as handle:
         handle.write(
             json.dumps(
-                {"ts": __import__("time").time(), "args": args, "mutating": mutating},
+                {"ts": time.time(), "args": args, "mutating": mutating},
                 sort_keys=True,
             )
             + "\n"
