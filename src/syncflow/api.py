@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Literal
 
-from fastapi import Depends, FastAPI, Header, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -26,16 +26,32 @@ class FavoriteRequest(BaseModel):
     model_config = ConfigDict(populate_by_name=True)
 
 
+def resolve_user(
+    store: Store,
+    authorization: str | None = None,
+    query_token: str | None = None,
+) -> User:
+    header = authorization
+    if not header and query_token:
+        header = f"Bearer {query_token}"
+    if not header or not header.lower().startswith("bearer "):
+        raise HTTPException(status_code=401, detail="Bearer token required")
+    user = store.user_by_token(header[7:].strip())
+    if user is None:
+        raise HTTPException(status_code=401, detail="invalid token")
+    return user
+
+
 def create_app(store: Store, bus: EventBus, audit: AuditLog) -> FastAPI:
     app = FastAPI(title="SyncFlow")
 
     def current_user(authorization: str | None = Header(default=None)) -> User:
-        if not authorization or not authorization.lower().startswith("bearer "):
-            raise HTTPException(status_code=401, detail="Bearer token required")
-        user = store.user_by_token(authorization[7:].strip())
-        if user is None:
-            raise HTTPException(status_code=401, detail="invalid token")
-        return user
+        return resolve_user(store, authorization)
+
+    def current_user_sse(
+        request: Request, authorization: str | None = Header(default=None)
+    ) -> User:
+        return resolve_user(store, authorization, request.query_params.get("token"))
 
     def denied(user: User, detail: str = "policy denied") -> HTTPException:
         audit.record(user.tenant_id, user.id, "policy.denied", False, detail)
@@ -123,6 +139,22 @@ def create_app(store: Store, bus: EventBus, audit: AuditLog) -> FastAPI:
             )
         return {"favorite": pin.model_dump(), "changed": changed}
 
+    @app.get("/v1/preferences/favorites")
+    def favorites(user: User = Depends(current_user)) -> list[dict[str, Any]]:  # noqa: B008
+        rows = store.connection.execute(
+            "SELECT task_id,pinned,target FROM preferences WHERE user_id=? ORDER BY task_id",
+            (user.id,),
+        ).fetchall()
+        return [
+            {
+                "user_id": user.id,
+                "task_id": row["task_id"],
+                "pinned": bool(row["pinned"]),
+                "target": row["target"],
+            }
+            for row in rows
+        ]
+
     async def pip_change(task_id: str, user: User, active: bool) -> dict[str, Any]:
         task = store.get_task(task_id)
         if task is None:
@@ -154,7 +186,9 @@ def create_app(store: Store, bus: EventBus, audit: AuditLog) -> FastAPI:
         return await pip_change(task_id, user, False)
 
     @app.get("/v1/events/stream")
-    async def stream(user: User = Depends(current_user)) -> StreamingResponse:  # noqa: B008
+    async def stream(
+        user: User = Depends(current_user_sse),  # noqa: B008
+    ) -> StreamingResponse:
         return StreamingResponse(
             sse_stream(bus, user.tenant_id, user),
             media_type="text/event-stream",
