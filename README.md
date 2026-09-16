@@ -36,6 +36,23 @@ Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
 `EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
 Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
 
+## Tinkerbell Function-Proof Tool
+
+`src/tinkerbell_proof` turns the Gemini Tinkerbell chat log into tested
+code: it generates and validates the hardware definition, iPXE/rufio
+workflow templates, the docker-compose stack and the Rufio Machine CR,
+dry-runs the `tink` CLI and writes a `PROOF.md` / `proof.json` evidence
+report (committed under `deploy/tinkerbell/evidence/`).
+
+```bash
+bash deploy/tinkerbell/proof.sh                              # full proof + evidence
+PYTHONPATH=src python -m tinkerbell_proof proof --out DIR
+PYTHONPATH=src python -m tinkerbell_proof diagnose 192.168.1.200
+```
+
+Docs: `docs/tinkerbell/README.md`. Notification sinks:
+`TINKERBELL_NOTIFY_WEBHOOK`, `TINKERBELL_NOTIFY_FILE`.
+
 ## Quality gate
 
 ```bash

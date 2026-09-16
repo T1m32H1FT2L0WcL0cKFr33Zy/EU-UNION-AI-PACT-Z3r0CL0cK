@@ -26,6 +26,7 @@ dev = ["pytest>=7.4", "ruff>=0.6.0", "mypy>=1.7", "tomli>=2.0.0"]
 [project.scripts]
 finance-compliance-build = "tools.build_complete:main"
 finance-health-check = "tools.health_check:main"
+tinkerbell-proof = "tinkerbell_proof.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
