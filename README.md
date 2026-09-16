@@ -36,6 +36,17 @@ Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
 `EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
 Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
 
+## Tinkerbell Provisioning Proof
+
+Run the offline end-to-end proof tool with:
+
+```bash
+PYTHONPATH=src python -m tinkerbell_proof run
+```
+
+The reference implementation is in `deploy/tinkerbell/`; the generated proof
+report and supporting papers are in `docs/tinkerbell/`.
+
 ## Quality gate
 
 ```bash
