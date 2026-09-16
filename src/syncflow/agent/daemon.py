@@ -6,13 +6,18 @@ import signal
 import time
 from pathlib import Path
 
-from .gatekeeper import Gatekeeper
+from .gatekeeper import Gatekeeper, PinStore
 
 log = logging.getLogger(__name__)
 
 
 class SyncFlowAgent:
-    def __init__(self, socket_path: str | Path, gatekeeper: Gatekeeper):
+    def __init__(
+        self,
+        socket_path: str | Path,
+        gatekeeper: Gatekeeper,
+        tick_interval: float = 0.05,
+    ):
         self.socket_path = Path(socket_path)
         self.gatekeeper = gatekeeper
         self.started = time.monotonic()
@@ -21,9 +26,16 @@ class SyncFlowAgent:
         self.running = True
         self.audit_events: list[str] = []
         self.shutdown_event: asyncio.Event | None = None
+        self.tick_interval = tick_interval
+
+    def request_shutdown(self, reason: str) -> None:
+        self.running = False
+        self.audit_events.append("agent.signal.shutdown")
+        log.info("orderly shutdown requested: %s", reason)
+        if self.shutdown_event is not None:
+            self.shutdown_event.set()
 
     def status(self) -> dict[str, object]:
-        self.telemetry_ticks += 1
         return {
             "running": self.running,
             "snoozed": time.monotonic() < self.snooze_until,
@@ -41,7 +53,13 @@ class SyncFlowAgent:
                 self.snooze_until = time.monotonic() + seconds
                 response = {"ok": True, **self.status()}
             elif command == "stop":
-                if self.gatekeeper.authorize_stop(str(request.get("pin", ""))):
+                if self.gatekeeper.locked:
+                    response = {
+                        "ok": False,
+                        "error": "locked",
+                        "retry_after": self.gatekeeper.retry_after,
+                    }
+                elif self.gatekeeper.authorize_stop(str(request.get("pin", ""))):
                     self.running = False
                     self.audit_events.append("agent.stopped")
                     if self.shutdown_event is not None:
@@ -65,18 +83,26 @@ class SyncFlowAgent:
         self.shutdown_event = stop_event
 
         def signal_handler() -> None:
-            log.info("shutdown signal received; performing orderly shutdown")
-            self.audit_events.append("agent.signal.shutdown")
-            self.running = False
-            stop_event.set()
+            self.request_shutdown("signal")
 
         for sig in (signal.SIGINT, signal.SIGTERM):
             try:
                 loop.add_signal_handler(sig, signal_handler)
             except (NotImplementedError, RuntimeError):
                 pass
-        async with server:
-            await stop_event.wait()
+
+        async def ticker() -> None:
+            while self.running:
+                await asyncio.sleep(self.tick_interval)
+                self.telemetry_ticks += 1
+
+        ticker_task = asyncio.create_task(ticker())
+        try:
+            async with server:
+                await stop_event.wait()
+        finally:
+            ticker_task.cancel()
+            await asyncio.gather(ticker_task, return_exceptions=True)
         self.socket_path.unlink(missing_ok=True)
 
 
@@ -89,8 +115,6 @@ def main() -> None:
     parser.add_argument("--socket", default="/run/syncflow-agent.sock")
     parser.add_argument("--pin-store", default="/var/lib/syncflow-agent/pin.json")
     args = parser.parse_args()
-    from .gatekeeper import PinStore
-
     asyncio.run(run_agent(args.socket, Gatekeeper(PinStore(args.pin_store))))
 
 
