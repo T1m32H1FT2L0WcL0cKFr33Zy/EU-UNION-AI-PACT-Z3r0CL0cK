@@ -38,6 +38,15 @@ Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-gri
 
 ## Quality gate
 
+## SyncFlow Proof-of-Function Tool
+
+Run the seeded SyncFlow API with `PYTHONPATH=src python -m syncflow serve --port 8080`.
+Generate the complete in-process proof report with
+`PYTHONPATH=src python -m syncflow proof --out docs/syncflow/PROOF.md`.
+The protected background agent can be controlled with
+`PYTHONPATH=src python -m syncflow.agent.client status`,
+`snooze N`, or `stop` (the PIN is read via `getpass`, never from argv).
+
 ```bash
 python -m pytest -q
 python -m ruff check src tests tools

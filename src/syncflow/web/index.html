@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+<head><meta charset="utf-8"><title>SyncFlow</title>
+<style>body{font:16px system-ui;margin:2rem;background:#17112b;color:#f5f3ff}button{margin:.25rem;padding:.5rem}li{margin:.5rem}.pip{position:fixed;right:2rem;bottom:2rem;background:#30235a;padding:1rem;border:1px solid #8168db}</style>
+</head>
+<body>
+<h1>Projekte, die im Fluss bleiben.</h1>
+<label>Token <input id="token" value="tok-acme-owner"></label>
+<button onclick="loadTasks()">Aufgaben laden</button>
+<button onclick="openPip()">PIP-Fokusfenster</button>
+<button onclick="loadAudit()">Audit anzeigen</button>
+<ul id="tasks"></ul><pre id="audit"></pre><div id="pip" class="pip" hidden>PIP-Fokusfenster</div>
+<script>
+const auth=()=>({Authorization:`Bearer ${document.querySelector('#token').value}`});
+async function loadTasks(){const r=await fetch('/v1/tasks',{headers:auth()});const tasks=await r.json();
+document.querySelector('#tasks').innerHTML=tasks.map(t=>`<li>${t.title} — <select onchange="status('${t.id}',this.value,${t.version})"><option>${t.status}</option><option>doing</option><option>done</option></select>
+<button onclick="favorite('${t.id}')">Favorite Task Pin</button></li>`).join('');}
+async function status(id,status,version){await fetch('/v1/tasks/'+id,{method:'PATCH',headers:{...auth(),'Content-Type':'application/json'},body:JSON.stringify({patch:{status},expected_version:version})});loadTasks();}
+async function favorite(taskId){await fetch('/v1/preferences/favorite-task',{method:'PUT',headers:{...auth(),'Content-Type':'application/json'},body:JSON.stringify({taskId,pinned:true,target:'app'})});}
+async function loadAudit(){const r=await fetch('/v1/audit',{headers:auth()});document.querySelector('#audit').textContent=JSON.stringify(await r.json(),null,2);}
+function openPip(){const p=document.querySelector('#pip');p.hidden=false;if(documentPictureInPicture?.requestWindow){documentPictureInPicture.requestWindow({width:300,height:150}).then(w=>w.document.body.innerHTML=p.outerHTML).catch(()=>{});}}
+new EventSource('/v1/events/stream').onmessage=()=>loadTasks();
+</script>
+</body></html>
