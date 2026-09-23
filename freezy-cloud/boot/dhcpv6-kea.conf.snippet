@@ -1,0 +1,30 @@
+# Kea DHCPv6 snippet — RFC 5970 network-boot options.
+# Advertise the boot-file URL so UEFI HTTP Boot / iPXE can chainload.
+{
+  "option-data": [
+    {
+      "name": "bootfile-url",
+      "code": 59,
+      "space": "dhcp6",
+      "data": "https://netboot.freezy.local/ipxe.efi"
+    },
+    {
+      "name": "bootfile-param",
+      "code": 60,
+      "space": "dhcp6",
+      "data": "freezy.ipxe"
+    }
+  ],
+  "client-classes": [
+    {
+      "name": "uefi-http-x64",
+      "test": "option[16].exists and substring(option[16].text,0,10) == 'HTTPClient'",
+      "option-data": [
+        {
+          "name": "bootfile-url",
+          "data": "https://netboot.freezy.local/ipxe.efi"
+        }
+      ]
+    }
+  ]
+}

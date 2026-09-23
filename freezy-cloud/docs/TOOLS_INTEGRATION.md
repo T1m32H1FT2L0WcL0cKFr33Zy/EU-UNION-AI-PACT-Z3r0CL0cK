@@ -1,0 +1,53 @@
+# FreeZy Cloud — Tools-Integrations-Paper
+
+Stand 2026-09-23. Rollen entsprechen dem kanonischen Kern
+(Identity/Resource/Capability/Interface/Assembly/Function/Path/Dock/Loop).
+
+## 1. Integrationsmodell
+
+Jedes Tool wird nicht als Silo, sondern als **Resource mit Capabilities**
+in den Meta-Graphen eingehängt:
+
+| Schicht | Tool (primär) | Rolle im Graphen | Interface/Contract |
+|---|---|---|---|
+| Registry | Artifact Keeper v1.2.5 | Resource (Artifacts), Capability (proxy/scan) | REST + natives Format-Protokoll (Maven, PyPI, OCI, Helm, HuggingFace, Generic) |
+| Git Forge | Forgejo 12 | Resource (Source), Dock (git push/pull) | Git/HTTPS/SSH, REST API |
+| Boot | iPXE + UEFI HTTP Boot | Path-Realisierung | `ipxe.efi`, Skripte, Menüs, Signaturen |
+| Netzwerk-Boot | Kea DHCPv6 | Dock (Bootfile-URL) | RFC 5970 Optionen 59/60 |
+| Bare Metal | Tinkerbell / Ironic | Assembly (Re-Provisioning) | Workflow-API, Redfish/IPMI |
+| API-Gateway | Kong oder Traefik | Dock extern | OpenAPI, Rate-Limit, Auth |
+| AI-Router | LiteLLM | Capability (model-route) | OpenAI-kompatible API, MCP-fähig |
+| MCP | mcp_server.py (repo-eigen) | Interface | JSON-RPC über stdio/SSE |
+| Telemetry | Prometheus + OTel | Loop | Metrics/Traces, Alerting |
+| Auth | OIDC (Keycloak/Authentik) | Identity-Verankerung | OIDC/JWT |
+
+## 2. Verbindungsnachweise (Connect-Provenance)
+
+Jede Verbindung zwischen zwei Nodes erhält einen Nachweis-Eintrag:
+
+```
+{ "edge": "forgejo -> artifact-keeper",
+  "protocol": "oci+https",
+  "verified_at": "<RFC3339 timestamp>",
+  "evidence": ["healthcheck 200", "tls handshake", "signed artifact sha256"] }
+```
+
+Umsetzung: `freezy_cloud.registry` speichert `loop_event`-Einträge mit
+Timestamp; der Compose-Stack nutzt Healthchecks als Verbindungsprobe.
+
+## 3. Ports & Endpunkte (Default)
+
+| Dienst | Port | Zweck |
+|---|---|---|
+| Artifact Keeper (Caddy) | 30080/30443 | Web UI + API |
+| PostgreSQL | 30432 | Metadaten |
+| Forgejo | 3300 / 2222 | Web / Git-SSH |
+| Netboot (Caddy file-server) | 8081 | iPXE-Skripte, Manifeste |
+| LiteLLM (Stage 2) | 4000 | AI-Routing |
+| Prometheus (Stage 2) | 9090 | Loop-Metriken |
+
+## 4. Build-Reihenfolge
+
+`manifest.json` → `python -m freezy_cloud planner manifest.json` erzeugt
+die Stages: 1) artifact-keeper, 2) forgejo, 3) ipxe-boot-artifacts,
+4) mcp-gateway, 5) telemetry, 6) ai-router, 7) datasets, 8) docs.
