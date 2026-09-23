@@ -16,7 +16,7 @@ import time
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS identity (
     id TEXT PRIMARY KEY, kind TEXT NOT NULL, name TEXT NOT NULL,
-    provenance TEXT, created REAL NOT NULL);
+    provenance TEXT, hw TEXT, created REAL NOT NULL);
 CREATE TABLE IF NOT EXISTS resource (
     id TEXT PRIMARY KEY, identity_id TEXT REFERENCES identity(id),
     uri TEXT NOT NULL, format TEXT, sha256 TEXT, created REAL NOT NULL);
@@ -42,11 +42,36 @@ class Registry:
         self.db.executescript(SCHEMA)
 
     def register_identity(self, id: str, kind: str, name: str,
-                          provenance: str | None = None) -> None:
+                          provenance: str | None = None,
+                          hw: dict | None = None) -> None:
         self.db.execute(
-            "INSERT OR REPLACE INTO identity VALUES (?,?,?,?,?)",
-            (id, kind, name, provenance, time.time()))
+            "INSERT OR REPLACE INTO identity VALUES (?,?,?,?,?,?)",
+            (id, kind, name, provenance,
+             json.dumps(hw) if hw else None, time.time()))
         self.db.commit()
+
+    def attest(self, identity_id: str, hw: dict) -> bool:
+        """Hardware attestation (Close Single Sign Connect, pre-OS).
+
+        Compares presented firmware attributes (system_uuid, mac, duid,
+        tpm_devid) with the registered identity's stored `hw` block.
+        On match, a `loop_event` is recorded and True returned — the
+        machine is authenticated without any password exchange.
+        """
+        row = self.db.execute(
+            "SELECT hw FROM identity WHERE id=?", (identity_id,)
+        ).fetchone()
+        stored = json.loads(row[0]) if row and row[0] else {}
+        match = bool(stored) and all(
+            stored.get(k) == v for k, v in hw.items()
+        )
+        self.db.execute(
+            "INSERT INTO loop_event(path_id,event,ts) VALUES (?,?,?)",
+            (None,
+             f"attestation:{identity_id}:{'granted' if match else 'denied'}",
+             time.time()))
+        self.db.commit()
+        return match
 
     def register_resource(self, id: str, identity_id: str, uri: str,
                           fmt: str, sha256: str | None = None) -> None:
@@ -105,7 +130,12 @@ def main() -> int:
     reg = Registry(args.db)
     if args.cmd == "seed":
         reg.register_identity("node-001", "bare-metal", "homeserver-01",
-                              provenance="local")
+                              provenance="local",
+                              hw={"system_uuid": "4c4c4544-0000-2010-8020-80c04f202020",
+                                  "mac": "aa:bb:cc:dd:ee:ff"})
+        granted = reg.attest("node-001",
+                             {"system_uuid": "4c4c4544-0000-2010-8020-80c04f202020"})
+        print("attestation:", "granted" if granted else "denied")
         reg.register_resource("res-boot-001", "node-001",
                               "https://registry.local/manifests/node-001.json",
                               "ipxe-manifest")

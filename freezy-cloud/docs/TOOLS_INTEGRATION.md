@@ -60,6 +60,16 @@ Internet-Gateway:
 - Der UEFI/BIOS-Netzwerkstack adressiert Boot-Clients über IPv4 **und**
   IPv6 intern (RFC-5970-Kette bleibt ein interner Pfad — kein externer
   Port nötig).
+- **Pre-OS-Ebene (Hardware-Attestation):** Bereits im BIOS/UEFI-
+  Netzwerkstack authentifiziert sich ein Knoten ohne Passwort — über
+  Firmware-Merkmale (System-UUID, MAC, IPv6-DUID, TPM-DevID). Der
+  Boot-Dock (`boot/dnsmasq-closed-connect.conf.snippet`) antwortet nur
+  registrierten Identitäten (`dhcp-ignore=tag:!known`); der Meta-Graph
+  hält den `hw`-Block pro Identity und `Registry.attest()` protokolliert
+  jeden granted/denied-Versuch als `loop_event`. IPv4 via statischem
+  DHCP, IPv6 via ULA `fd00:77::/64` + SLAAC/DHCPv6 auf dem isolierten
+  DEV-Segment; die ausgehandelte Session wird per kexec/OS-Handover
+  nahtlos an das laufende System übergeben — kein zweiter Login.
 - Browserseitig gibt es **genau eine** Anmeldeverbindung: Keycloak
   (OIDC, Realm `freezy`). Traefik hängt `forwardAuth` vor alle
   nutzerseitigen Routen (`git.`, `grafana.`, `llm.`, `netboot.`); der

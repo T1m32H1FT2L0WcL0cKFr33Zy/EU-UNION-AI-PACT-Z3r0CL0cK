@@ -28,6 +28,15 @@ def test_registry_seed(tmp_path):
     assert g["nodes"][0]["state"] == "validated"
 
 
+def test_hardware_attestation(tmp_path):
+    reg = Registry(str(tmp_path / "t.db"))
+    reg.register_identity("n1", "bare-metal", "node",
+                          hw={"system_uuid": "u-1", "mac": "aa:bb"})
+    assert reg.attest("n1", {"system_uuid": "u-1"}) is True
+    assert reg.attest("n1", {"system_uuid": "wrong"}) is False
+    assert reg.attest("n1", {}) is False
+
+
 def test_planner_orders_modules():
     m = {"modules": [
         {"name": "docs", "type": "docs"},
@@ -66,6 +75,7 @@ if __name__ == "__main__":
     test_index_counts()
     import tempfile
     test_registry_seed(Path(tempfile.mkdtemp()))
+    test_hardware_attestation(Path(tempfile.mkdtemp()))
     test_planner_orders_modules()
     test_planner_respects_dependencies_over_priority()
     test_planner_rejects_unknown_and_cycles()
