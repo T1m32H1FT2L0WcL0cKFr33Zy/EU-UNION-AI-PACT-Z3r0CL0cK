@@ -140,6 +140,17 @@ async def verified(request: Request):
     return HTMLResponse(_PAGE.replace("{body}", body))
 
 
+@app.get("/install.sh")
+async def install_script():
+    """Serve the one-command installer: curl -fsSL <host>/install.sh | bash"""
+    path = "/app/install.sh"
+    try:
+        body = open(path).read()
+    except FileNotFoundError:
+        return HTMLResponse("install.sh not bundled", status_code=404)
+    return HTMLResponse(body, media_type="application/x-sh")
+
+
 @app.get("/healthz")
 async def healthz():
     return {"ok": True}
