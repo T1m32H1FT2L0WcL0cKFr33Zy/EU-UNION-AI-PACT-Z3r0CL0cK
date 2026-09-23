@@ -217,6 +217,48 @@
           "forgejo",
           "litellm"
         ]
+      },
+      {
+        "id": "dbhub-mcp",
+        "name": "DBHub (universal DB MCP)",
+        "uri": "https://github.com/bytebase/dbhub",
+        "kind": "mcp-server",
+        "priority": 2,
+        "capabilities": [
+          "multi-db-gateway",
+          "postgres",
+          "mysql",
+          "sqlite",
+          "mariadb",
+          "oracle"
+        ],
+        "cross_enable": [
+          "postgres",
+          "sqlite-meta",
+          "duckdb",
+          "mcp-hub-gateway"
+        ]
+      },
+      {
+        "id": "sql-mcp",
+        "name": "sql-mcp (8-DB gateway)",
+        "uri": "https://github.com/wejendorp/sql-mcp",
+        "kind": "mcp-server",
+        "priority": 2,
+        "capabilities": [
+          "multi-conn",
+          "postgres",
+          "mysql",
+          "mariadb",
+          "sqlite",
+          "mongodb",
+          "databricks",
+          "fabric"
+        ],
+        "cross_enable": [
+          "dbhub-mcp",
+          "mcp-hub-gateway"
+        ]
       }
     ],
     "api-portals": [
@@ -1281,6 +1323,75 @@
           "zot",
           "repo-forgejo",
           "repo-artifact-keeper"
+        ]
+      }
+    ],
+    "data-center-assembly": [
+      {
+        "id": "ocp-open-compute",
+        "name": "Open Compute Project (OCP)",
+        "uri": "https://www.opencompute.org/",
+        "kind": "dc-standard",
+        "priority": 2,
+        "capabilities": [
+          "server-chassis",
+          "sleds",
+          "manageability",
+          "test-debug-ifaces"
+        ],
+        "cross_enable": [
+          "redfish-api",
+          "bare-metal-pool"
+        ]
+      },
+      {
+        "id": "ocp-rack-power",
+        "name": "OCP Rack & Power",
+        "uri": "https://www.opencompute.org/projects/rack-and-power",
+        "kind": "dc-standard",
+        "priority": 2,
+        "capabilities": [
+          "open-rack",
+          "power-shelf",
+          "busbar",
+          "rack-management"
+        ],
+        "cross_enable": [
+          "ocp-open-compute"
+        ]
+      },
+      {
+        "id": "facility-ops",
+        "name": "Facility (Power/Cooling/Monitoring)",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "dc-facility",
+        "priority": 3,
+        "capabilities": [
+          "power",
+          "cooling",
+          "energy-storage",
+          "monitoring"
+        ],
+        "cross_enable": [
+          "hardware-plane"
+        ]
+      },
+      {
+        "id": "server-sled",
+        "name": "OCP Server Sled (Compute/Storage/GPU/NIC)",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "dc-server",
+        "priority": 2,
+        "capabilities": [
+          "compute",
+          "storage",
+          "gpu-accel",
+          "nic",
+          "security-firmware"
+        ],
+        "cross_enable": [
+          "redfish-api",
+          "zfs"
         ]
       }
     ]
