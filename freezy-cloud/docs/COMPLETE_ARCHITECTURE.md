@@ -111,3 +111,19 @@ Pipeline).
 Implementiert als `src/freezy_cloud/preflight.py`:
 `python -m freezy_cloud preflight config/boot-contract.example.json` —
 Beispiel-Contract `config/boot-contract.example.json`.
+
+## Environment Provisioning & Validation Pipeline
+
+Zweite Preflight-Ebene: „kann ich diese Umgebung bereitstellen?" statt nur
+„kann ich booten?". ENVIRONMENT REQUEST → RESOURCE CONTRACT (vCPU, vRAM,
+vGPU-Modi dedicated/passthrough/partitioned/vgpu/shared, Storage-Klasse
+TB/IOPS/Protocol, Database, MCP, Access-Pfad) → RESOURCE RESOLVER gegen
+Pool → stage-weise VALIDATION (compute/memory/gpu/storage/network/
+database/mcp/identity/policy/health) → COMMIT oder NOT_COMMITTED mit
+Remediation (retry/alternative_resource/smaller_profile/rollback) — kein
+halbfertiges Environment wird registriert.
+
+Implementiert als `src/freezy_cloud/provision.py` —
+`python -m freezy_cloud provision config/environment-contract.example.json
+--pool config/resource-pool.example.json` → Verdict COMMIT.
+Grundregel: Variiere den Realisierungspfad – nicht die Funktion.

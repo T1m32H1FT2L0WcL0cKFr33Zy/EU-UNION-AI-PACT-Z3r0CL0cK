@@ -115,3 +115,15 @@ def test_preflight_boot_contract(tmp_path):
                for r in out["matrix"])
     bad = preflight.validate({"name": "x"}, repo_root=".")
     assert bad["verdict"] == "FAIL"
+
+
+def test_provision_commit_and_fail():
+    base = Path(__file__).parents[1] / "config"
+    env = json.loads((base / "environment-contract.example.json").read_text())
+    pool = json.loads((base / "resource-pool.example.json").read_text())
+    out = provision.resolve(env, pool)
+    assert out["verdict"] == "COMMIT"
+    small = dict(pool); small["storage_tb"] = 0
+    out2 = provision.resolve(env, small)
+    assert out2["verdict"] == "NOT_COMMITTED"
+    assert "storage" in out2["remediation"]["failed_stages"]
