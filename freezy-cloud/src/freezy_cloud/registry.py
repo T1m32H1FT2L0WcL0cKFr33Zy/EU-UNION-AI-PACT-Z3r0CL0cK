@@ -62,7 +62,7 @@ class Registry:
             "SELECT hw FROM identity WHERE id=?", (identity_id,)
         ).fetchone()
         stored = json.loads(row[0]) if row and row[0] else {}
-        match = bool(stored) and all(
+        match = bool(stored) and bool(hw) and all(
             stored.get(k) == v for k, v in hw.items()
         )
         self.db.execute(
