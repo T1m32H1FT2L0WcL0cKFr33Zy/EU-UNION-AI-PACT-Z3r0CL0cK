@@ -1,7 +1,6 @@
 import sys
 
-from . import (bootctl, catalog, connect, index, planner,
-               noknows, preflight, provision, registry)
+from . import bootctl, catalog, connect, index, noknows, planner, preflight, provision, registry
 
 COMMANDS = {"index": index.main, "planner": planner.main,
             "registry": registry.main, "catalog": catalog.main,

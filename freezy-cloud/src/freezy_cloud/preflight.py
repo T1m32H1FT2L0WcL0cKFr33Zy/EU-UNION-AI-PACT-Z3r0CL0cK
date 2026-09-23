@@ -17,9 +17,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import sys
-
-from .registry import Registry
 
 REQUIRED_FIELDS = ["architecture", "firmware", "boot", "manifest"]
 

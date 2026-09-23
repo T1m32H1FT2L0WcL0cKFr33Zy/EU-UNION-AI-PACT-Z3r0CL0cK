@@ -4,6 +4,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
+from freezy_cloud import catalog, connect, noknows, preflight, provision
+from freezy_cloud import catalog as cat
+from freezy_cloud import registry as reg
 from freezy_cloud.index import build_index
 from freezy_cloud.planner import plan
 from freezy_cloud.registry import Registry
@@ -83,18 +86,6 @@ def test_planner_rejects_unknown_and_cycles():
         raise AssertionError(f"expected ValueError for {bad}")
 
 
-if __name__ == "__main__":
-    test_index_counts()
-    import tempfile
-    test_registry_seed(Path(tempfile.mkdtemp()))
-    test_hardware_attestation(Path(tempfile.mkdtemp()))
-    test_catalog_seed(Path(tempfile.mkdtemp()))
-    test_planner_orders_modules()
-    test_planner_respects_dependencies_over_priority()
-    test_planner_rejects_unknown_and_cycles()
-    print("all tests passed")
-
-
 def test_connect_resolves_validated_paths(tmp_path):
     db = str(tmp_path / "f.db")
     cat.seed(reg.Registry(db), catalog.load_catalog())
@@ -123,7 +114,8 @@ def test_provision_commit_and_fail():
     pool = json.loads((base / "resource-pool.example.json").read_text())
     out = provision.resolve(env, pool)
     assert out["verdict"] == "COMMIT"
-    small = dict(pool); small["storage_tb"] = 0
+    small = dict(pool)
+    small["storage_tb"] = 0
     out2 = provision.resolve(env, small)
     assert out2["verdict"] == "NOT_COMMITTED"
     assert "storage" in out2["remediation"]["failed_stages"]
@@ -140,3 +132,19 @@ def test_noknows_anonymous_canary(tmp_path):
     assert stats["anonymous_sessions"] >= 1
     planted = noknows.plant_canaries(tmp_path)
     assert len(planted) == 3
+
+
+if __name__ == "__main__":
+    test_index_counts()
+    import tempfile
+    test_registry_seed(Path(tempfile.mkdtemp()))
+    test_hardware_attestation(Path(tempfile.mkdtemp()))
+    test_catalog_seed(Path(tempfile.mkdtemp()))
+    test_planner_orders_modules()
+    test_planner_respects_dependencies_over_priority()
+    test_planner_rejects_unknown_and_cycles()
+    test_connect_resolves_validated_paths(Path(tempfile.mkdtemp()))
+    test_preflight_boot_contract(Path(tempfile.mkdtemp()))
+    test_provision_commit_and_fail()
+    test_noknows_anonymous_canary(Path(tempfile.mkdtemp()))
+    print("all tests passed")
