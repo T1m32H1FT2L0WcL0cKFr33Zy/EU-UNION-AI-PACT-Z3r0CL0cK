@@ -1,0 +1,29 @@
+# Building Up Complete — Build-Report
+
+Vollständige Orchestrierung aller Ebenen, verifiziert 2026-09-23.
+
+## Module (Connect-Ebenen)
+
+| Ebene | Module | Verifikation |
+|---|---|---|
+| Registry L1/L2 | Zot v2.1.5, Artifact-Keeper (Source-Build) | Images manifest-verifiziert |
+| Core | Forgejo 12, Postgres 16, netboot | compose config OK |
+| Connect | LiteLLM, MCP-Bridge, MCPJungle-Hub, Assembly-Scopes | laufen |
+| Observability | Prometheus 3.5, Grafana 12.1 | Targets konfiguriert |
+| Data-Engines | ClickHouse 24.8, TimescaleDB, ScyllaDB | Ports nur 127.0.0.1 |
+| Security-Close | Keycloak 26.2, oauth2-proxy, Traefik TLS, Caddy | forwardAuth-SSO |
+| Connect Portal | auth-portal (TOTP QR-Ersthandshake) | live getestet: /=200, /healthz=200, falscher Code=401 |
+
+## Verifikationsergebnisse
+
+- `docker compose config`: valide (alle Layer-Dateien per include gestapelt)
+- Testsuite: alle Tests bestanden (Index, Registry, Attestation, Katalog, Planner, Connect, Preflight)
+- Katalog-Seed: 100 Identitäten, 198 Capabilities, 404 Cross-Enable-Kanten (406 Knoten)
+- Planner: topologische Stage-Sortierung (artifact-keeper → forgejo → …)
+- Preflight: `boot-contract.example.json` → PASS
+- Image-Builds: freezy-auth-portal:local, freezy-infra-mcp:local gebaut; auth-portal Runtime-Smoke bestanden
+
+## Funktionspfade
+
+CLI: `python -m freezy_cloud {index|planner|registry|catalog|connect|preflight}`
+Deploy: `scripts/deploy-dev-home.sh` (Env-Validierung → Build → Stack-Up)

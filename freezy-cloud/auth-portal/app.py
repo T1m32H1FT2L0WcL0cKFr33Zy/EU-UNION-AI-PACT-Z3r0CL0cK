@@ -112,7 +112,7 @@ async def portal(request: Request):
             "<input name=\"auth_code\" placeholder=\"000000\" maxlength=\"6\" "
             "autocomplete=\"off\" required><br>"
             "<button type=\"submit\">Freischalten</button></form>")
-    return HTMLResponse(_PAGE.format(body=body))
+    return HTMLResponse(_PAGE.replace("{body}", body))
 
 
 @app.post("/verify", response_class=HTMLResponse)
@@ -122,7 +122,7 @@ async def verify(auth_code: str = Form(...)):
         body = ("<h1 class=\"err\">Ungültiger Code</h1>"
                 "<p>Authentifizierung fehlgeschlagen.</p>"
                 "<a href=\"/\" style=\"color:#58a6ff\">Zurück</a>")
-        return HTMLResponse(_PAGE.format(body=body), status_code=401)
+        return HTMLResponse(_PAGE.replace("{body}", body), status_code=401)
     resp = RedirectResponse("/verified", status_code=303)
     resp.set_cookie("freezy_session", _make_session_cookie(),
                     max_age=SESSION_MAX_AGE, httponly=True, secure=True,
@@ -137,7 +137,7 @@ async def verified(request: Request):
     body = ("<h1 style=\"color:#3fb950\">Authentifiziert</h1>"
             "<p>Erster Connector validiert — die interne Funktionsebene ist "
             "für diese Session freigeschaltet (Policy gilt pro Route).</p>")
-    return HTMLResponse(_PAGE.format(body=body))
+    return HTMLResponse(_PAGE.replace("{body}", body))
 
 
 @app.get("/healthz")
