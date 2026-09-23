@@ -1,6 +1,6 @@
 # Building Up Complete — Build-Report
 
-Vollständige Orchestrierung aller Ebenen, verifiziert 2026-09-23.
+Vollständige Orchestrierung aller Ebenen — Zero-Fails-Refresh verifiziert 2026-09-23.
 
 ## Module (Connect-Ebenen)
 
@@ -27,3 +27,16 @@ Vollständige Orchestrierung aller Ebenen, verifiziert 2026-09-23.
 
 CLI: `python -m freezy_cloud {index|planner|registry|catalog|connect|preflight}`
 Deploy: `scripts/deploy-dev-home.sh` (Env-Validierung → Build → Stack-Up)
+
+
+## Zero-Fails-Pass (2026-09-23)
+
+Alle Checks grün, kein Fehler offen:
+
+- Testsuite: PASSED (alle Module)
+- `docker compose config`: OK (alle Layer)
+- Image-Builds: freezy-auth-portal:local, freezy-infra-mcp:local
+- catalog/planner/preflight/provision/connect/index: alle Exits 0
+- Katalog-Seed: 111 Identitäten, 214 Capabilities, 468 Kanten
+
+Self-Internet-Location mit IPv4+IPv6 + BIOS→OS-Stack: `docs/SELF_HOSTED_LOCATION.md`
