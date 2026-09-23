@@ -184,6 +184,21 @@ for _route in ALIAS_ROUTES:
         _install(), media_type="application/x-sh"))
 
 
+@app.get("/admin/stats", response_class=HTMLResponse)
+async def admin_stats(request: Request):
+    """Anonymous view statistics — requires TOTP session; no PII shown."""
+    if not _valid_session(request.cookies.get("freezy_session")):
+        return RedirectResponse("/")
+    db = _db()
+    users = db.execute("SELECT COUNT(*) FROM users").fetchone()[0]
+    active = len(_attempts)
+    body = (f"<h1>Admin View-Statistik</h1>"
+            f"<p>Registrierte anonyme Accounts: {users}</p>"
+            f"<p>Aktive Session-Versuche: {active}</p>"
+            "<p>Canary-Status: ARMED — alle IDs anonym (UUIDv4).</p>")
+    return HTMLResponse(_page(body))
+
+
 @app.get("/healthz")
 async def healthz():
     return {"ok": True}
