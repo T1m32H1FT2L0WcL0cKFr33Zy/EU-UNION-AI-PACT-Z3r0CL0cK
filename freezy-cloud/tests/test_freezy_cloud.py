@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from freezy_cloud import catalog, connect, noknows, preflight, provision
+from freezy_cloud import catalog, connect, dockstation, noknows, preflight, provision
 from freezy_cloud import catalog as cat
 from freezy_cloud import registry as reg
 from freezy_cloud.index import build_index
@@ -148,3 +148,13 @@ if __name__ == "__main__":
     test_provision_commit_and_fail()
     test_noknows_anonymous_canary(Path(tempfile.mkdtemp()))
     print("all tests passed")
+
+
+def test_dockstation_cycle(tmp_path):
+    ds = dockstation.Dockstation(str(tmp_path / "f.db"))
+    out = ds.dock("t1", "http://127.0.0.1:9/none", "probe")
+    assert out["sequence"]["close"] == "ok"
+    cyc = ds.cycle()
+    assert cyc["docks"][0]["dock"] == "t1"
+    docks = ds.list_docks()
+    assert docks[0]["name"] == "t1"
