@@ -13,6 +13,7 @@ import argparse
 import json
 
 PRIORITY = {
+    "bare-metal-control": -1,
     "registry": 0, "git-forge": 1, "boot-chain": 2,
     "mcp-gateway": 3, "observability": 4, "ai-router": 5,
     "data-engines": 5, "agent-layer": 6, "datasets": 6, "docs": 7,
