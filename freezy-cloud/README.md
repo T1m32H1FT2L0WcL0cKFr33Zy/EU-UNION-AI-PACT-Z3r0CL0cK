@@ -29,3 +29,4 @@ python3 tests/test_freezy_cloud.py
 | BARE_METAL_SELF_ENVIRONMENT.md | EndeavourOS Multi-OS Bare-Metal-Umgebung |
 | RESEARCH_DATASETS.md | Installskripte & Datensätze (GitHub/Docker/HF), Sicherheitscheck |
 | INDEX_PROOF_OF_CONCEPT.md | Wort-/Zeilen-/Buchstaben-/Leitsatz-Index |
+| CATALOG.md | Unified Catalog: 51 Entitäten, Cross-Enable-Kanten, Prioritäten |
