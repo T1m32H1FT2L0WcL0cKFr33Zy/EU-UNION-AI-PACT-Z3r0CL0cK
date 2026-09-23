@@ -20,10 +20,23 @@ PRIORITY = {
 
 
 def plan(manifest: dict) -> dict:
-    modules = sorted(
-        manifest.get("modules", []),
-        key=lambda m: (PRIORITY.get(m.get("type", "docs"), 99), m["name"]),
-    )
+    modules = {m["name"]: m for m in manifest.get("modules", [])}
+    for m in modules.values():
+        unknown = set(m.get("depends_on", [])) - set(modules)
+        if unknown:
+            raise ValueError(f"{m['name']}: unknown dependencies {sorted(unknown)}")
+
+    ordered: list[dict] = []
+    pending = dict(modules)
+    while pending:
+        ready = [m for m in pending.values()
+                 if all(d in {s["name"] for s in ordered} for d in m.get("depends_on", []))]
+        if not ready:
+            raise ValueError(f"dependency cycle among {sorted(pending)}")
+        ready.sort(key=lambda m: (PRIORITY.get(m.get("type", "docs"), 99), m["name"]))
+        ordered.append(ready[0])
+        del pending[ready[0]["name"]]
+
     return {
         "stages": [
             {
@@ -33,7 +46,7 @@ def plan(manifest: dict) -> dict:
                 "action": m.get("action", "deploy"),
                 "depends_on": m.get("depends_on", []),
             }
-            for i, m in enumerate(modules)
+            for i, m in enumerate(ordered)
         ]
     }
 

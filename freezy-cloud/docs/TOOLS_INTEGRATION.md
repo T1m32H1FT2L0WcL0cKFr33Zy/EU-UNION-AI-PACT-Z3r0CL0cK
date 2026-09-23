@@ -10,7 +10,8 @@ in den Meta-Graphen eingehängt:
 
 | Schicht | Tool (primär) | Rolle im Graphen | Interface/Contract |
 |---|---|---|---|
-| Registry | Artifact Keeper v1.2.5 | Resource (Artifacts), Capability (proxy/scan) | REST + natives Format-Protokoll (Maven, PyPI, OCI, Helm, HuggingFace, Generic) |
+| Registry L1 | Zot v2.1.5 | Resource (OCI-Artifacts) | OCI Distribution API :5000 |
+| Registry L2 | Artifact Keeper v1.2.5 (Source-Build, Profil `registry`) | Resource (Artifacts), Capability (proxy/scan) | REST + natives Format-Protokoll (Maven, PyPI, OCI, Helm, HuggingFace, Generic) |
 | Git Forge | Forgejo 12 | Resource (Source), Dock (git push/pull) | Git/HTTPS/SSH, REST API |
 | Boot | iPXE + UEFI HTTP Boot | Path-Realisierung | `ipxe.efi`, Skripte, Menüs, Signaturen |
 | Netzwerk-Boot | Kea DHCPv6 | Dock (Bootfile-URL) | RFC 5970 Optionen 59/60 |
@@ -39,7 +40,8 @@ Timestamp; der Compose-Stack nutzt Healthchecks als Verbindungsprobe.
 
 | Dienst | Port | Zweck |
 |---|---|---|
-| Artifact Keeper (Caddy) | 30080/30443 | Web UI + API |
+| Zot | 5000 | OCI push/pull (Registry L1) |
+| Artifact Keeper Web | 30080 | Web UI + API (Registry L2, Profil `registry`) |
 | PostgreSQL | 30432 | Metadaten |
 | Forgejo | 3300 / 2222 | Web / Git-SSH |
 | Netboot (Caddy file-server) | 8081 | iPXE-Skripte, Manifeste |

@@ -39,9 +39,34 @@ def test_planner_orders_modules():
     assert p["stages"][1]["module"] == "forgejo"
 
 
+def test_planner_respects_dependencies_over_priority():
+    m = {"modules": [
+        {"name": "reg", "type": "registry", "depends_on": ["docs"]},
+        {"name": "docs", "type": "docs"},
+    ]}
+    p = plan(m)
+    assert p["stages"][0]["module"] == "docs"
+    assert p["stages"][1]["module"] == "reg"
+
+
+def test_planner_rejects_unknown_and_cycles():
+    for bad in (
+        {"modules": [{"name": "a", "depends_on": ["ghost"]}]},
+        {"modules": [{"name": "a", "depends_on": ["b"]},
+                     {"name": "b", "depends_on": ["a"]}]},
+    ):
+        try:
+            plan(bad)
+        except ValueError:
+            continue
+        raise AssertionError(f"expected ValueError for {bad}")
+
+
 if __name__ == "__main__":
     test_index_counts()
     import tempfile
     test_registry_seed(Path(tempfile.mkdtemp()))
     test_planner_orders_modules()
+    test_planner_respects_dependencies_over_priority()
+    test_planner_rejects_unknown_and_cycles()
     print("all tests passed")

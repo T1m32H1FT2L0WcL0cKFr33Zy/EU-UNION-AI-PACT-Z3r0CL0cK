@@ -7,11 +7,16 @@ name: freezy-cloud
 
 services:
   # artifact-keeper is behind the "registry" profile: its ghcr/Docker Hub
-  # images were not publicly pullable as of 2026-09-23 (manifest unknown).
-  # Enable with: docker compose --profile registry up -d
-  # (once upstream publishes images or you build from source).
+  # images were not publicly pullable as of 2026-09-23 (manifest unknown),
+  # so the service builds the backend from source (docker/artifact-keeper.Dockerfile,
+  # release tag v1.2.5). Enable with: docker compose --profile registry up -d --build
   artifact-keeper-backend:
     profiles: ["registry"]
+    build:
+      context: .
+      dockerfile: docker/artifact-keeper.Dockerfile
+      args:
+        AK_REF: v1.2.5
     image: ghcr.io/artifact-keeper/artifact-keeper-backend:v1.2.5
     environment:
       DATABASE_URL: postgres://artifactkeeper:${AK_DB_PASSWORD:?set in .env}@postgres:5432/artifactkeeper
@@ -29,6 +34,8 @@ services:
     image: ghcr.io/artifact-keeper/artifact-keeper-web:v1.2.5
     environment:
       API_URL: http://artifact-keeper-backend:8080
+    ports:
+      - "127.0.0.1:30080:3000"  # web UI + API gateway (upstream default)
     depends_on:
       - artifact-keeper-backend
     restart: unless-stopped
@@ -55,23 +62,41 @@ services:
       FORGEJO__server__ROOT_URL: ${FORGEJO_ROOT_URL:-http://localhost:3300/}
     volumes:
       - forgejo-data:/data
+    # Localhost-only by default: a fresh Forgejo lets the first visitor
+    # create the admin account, so never expose it before provisioning.
+    # Widen the bind address deliberately after setup (or front with TLS).
     ports:
-      - "3300:3000"   # web
-      - "2222:22"     # ssh
+      - "127.0.0.1:3300:3000"   # web
+      - "127.0.0.1:2222:22"     # ssh
+    restart: unless-stopped
+
+  # Primary registry layer (stage 1): zot, a minimal OCI registry.
+  # Serves Docker/OCI push+pull today; artifact-keeper (profile registry,
+  # built from source) adds the other 44 formats as the second layer.
+  zot:
+    image: ghcr.io/project-zot/zot:v2.1.5
+    volumes:
+      - zot-data:/var/lib/registry
+    ports:
+      - "127.0.0.1:5000:5000"   # OCI distribution API
     restart: unless-stopped
 
   # iPXE / network-boot artifact host: serves boot/*.ipxe and manifests.
-  # In production front this with HTTPS; UEFI HTTP Boot needs the boot URL.
+  # Dev convenience only: plain HTTP on localhost. For real network boot
+  # you MUST terminate HTTPS in front of it (UEFI HTTP Boot refuses
+  # cleartext in production; the Kea snippet expects an HTTPS URL on the
+  # netboot hostname serving a built ipxe.efi — see INSTALLATION.md §4).
   netboot:
     image: caddy:2-alpine
     command: ["caddy", "file-server", "--root", "/srv", "--listen", ":8081"]
     volumes:
       - ./boot:/srv:ro
     ports:
-      - "8081:8081"
+      - "127.0.0.1:8081:8081"
     restart: unless-stopped
 
 volumes:
   ak-data:
   pg-data:
   forgejo-data:
+  zot-data:
