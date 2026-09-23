@@ -1,5 +1,8 @@
 # Andock-Paket — FreeZy Connect Ebene (BIOS → Server → Verifikation)
 
+**Ein-Befehl-Installation:** `bash scripts/install.sh`
+(remote: `curl -fsSL <raw-install.sh-URL> | bash`)
+
 Alles an einem Ort: von der BIOS-Einstellung bis zum validierten Boot
 der DEV-Familie. Reihenfolge: Server vorbereiten → BIOS einstellen →
 booten → validieren.
