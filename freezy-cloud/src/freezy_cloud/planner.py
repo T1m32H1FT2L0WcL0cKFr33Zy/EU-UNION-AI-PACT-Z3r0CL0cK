@@ -15,7 +15,7 @@ import json
 PRIORITY = {
     "registry": 0, "git-forge": 1, "boot-chain": 2,
     "mcp-gateway": 3, "observability": 4, "ai-router": 5,
-    "datasets": 6, "docs": 7,
+    "data-engines": 5, "agent-layer": 6, "datasets": 6, "docs": 7,
 }
 
 

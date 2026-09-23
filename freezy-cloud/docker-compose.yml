@@ -10,6 +10,7 @@ include:
   - layers/connect.compose.yml    # LiteLLM router + MCP bridge
   - layers/observe.compose.yml    # Prometheus + Grafana (Loop)
   - layers/secure.compose.yml     # Keycloak OIDC + Traefik TLS front door
+  - layers/devhome.compose.yml    # DEV Home: ClickHouse/Timescale/Scylla + infra MCP
 
 services:
   # artifact-keeper is behind the "registry" profile: its ghcr/Docker Hub
