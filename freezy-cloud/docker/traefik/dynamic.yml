@@ -3,16 +3,41 @@
 tls:
   certificates: []
 http:
+  # Close Single Sign Connect: internal DEV-family services sit behind
+  # one OIDC sign-on (Keycloak forwardAuth). Internal traffic between
+  # services — e.g. UEFI network-stack boot clients reaching the netboot
+  # host over IPv4/IPv6 — does not cross this gate; only browser-facing
+  # entry points do.
+  middlewares:
+    keycloak-auth:
+      forwardAuth:
+        address: "http://keycloak:8080/realms/freezy/protocol/openid-connect/auth"
+        trustForwardHeader: true
+        authResponseHeaders: ["X-Auth-User", "X-Auth-Groups"]
   routers:
     netboot-secure:
       rule: "Host(`netboot.freezy.local`)"
       entryPoints: [websecure]
       service: netboot
+      middlewares: [keycloak-auth]
       tls: {}
     forgejo-secure:
       rule: "Host(`git.freezy.local`)"
       entryPoints: [websecure]
       service: forgejo
+      middlewares: [keycloak-auth]
+      tls: {}
+    grafana-secure:
+      rule: "Host(`grafana.freezy.local`)"
+      entryPoints: [websecure]
+      service: grafana
+      middlewares: [keycloak-auth]
+      tls: {}
+    litellm-secure:
+      rule: "Host(`llm.freezy.local`)"
+      entryPoints: [websecure]
+      service: litellm
+      middlewares: [keycloak-auth]
       tls: {}
   services:
     netboot:
@@ -23,3 +48,11 @@ http:
       loadBalancer:
         servers:
           - url: "http://forgejo:3000"
+    grafana:
+      loadBalancer:
+        servers:
+          - url: "http://grafana:3000"
+    litellm:
+      loadBalancer:
+        servers:
+          - url: "http://litellm:4000"
