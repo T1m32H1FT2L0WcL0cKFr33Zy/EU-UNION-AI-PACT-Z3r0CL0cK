@@ -1,0 +1,39 @@
+# Security close layer: identity (OIDC) + edge TLS + policy anchor.
+# Included from ../docker-compose.yml. Best-practice defaults:
+# - everything localhost-only (widen deliberately behind TLS)
+# - admin password from .env only
+# - services in this layer are the Dock for every external connection.
+
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.2
+    command: ["start-dev", "--http-enabled=true", "--hostname=http://localhost:8080"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_ADMIN_PASSWORD:?set in .env}
+      KC_HEALTH_ENABLED: "true"
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+
+  # Edge proxy: single TLS-terminated front door for the whole stack.
+  # Route hostnames to services via ../docker/traefik/dynamic.yml;
+  # add certs for the netboot HTTPS endpoint the boot chain needs.
+  traefik:
+    image: traefik:v3.4
+    command:
+      - "--api.dashboard=true"
+      - "--providers.docker=true"
+      - "--providers.docker.exposedbydefault=false"
+      - "--providers.file.filename=/etc/traefik/dynamic.yml"
+      - "--entrypoints.web.address=:80"
+      - "--entrypoints.websecure.address=:443"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ../docker/traefik/dynamic.yml:/etc/traefik/dynamic.yml:ro
+      - ../docker/traefik/certs:/etc/traefik/certs:ro
+    ports:
+      - "127.0.0.1:443:443"
+      - "127.0.0.1:80:80"
+      - "127.0.0.1:8888:8080"  # dashboard (localhost only)
+    restart: unless-stopped

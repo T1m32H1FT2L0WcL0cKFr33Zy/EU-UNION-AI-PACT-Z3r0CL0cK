@@ -11,9 +11,16 @@ cp .env.example .env          # Passwörter setzen (niemals committen)
 docker compose up -d
 ```
 
-Damit laufen: **Zot** (primäre OCI-Registry-Ebene, :5000), Forgejo (Git,
-:3300), PostgreSQL und der Netboot-Fileserver (`boot/` →
-http://localhost:8081). Alle Dienste binden nur `127.0.0.1`.
+Damit läuft der komplette Connect-Stack — separate Layer-Dateien unter
+`layers/`, per `include:` gestapelt:
+
+| Ebene | Dienste (alle auf `127.0.0.1`) |
+|---|---|
+| Registry L1 | Zot OCI-Registry :5000 |
+| Core | Forgejo :3300, PostgreSQL, Netboot :8081 |
+| Connect | LiteLLM :4000, MCP-Bridge (stdio) |
+| Observability | Prometheus :9090, Grafana :3001 |
+| Security-Close | Keycloak OIDC :8080, Traefik TLS :443/:80 |
 
 Zweite Registry-Ebene — Artifact Keeper aus Source (die ghcr.io/Docker-Hub-
 Images waren am 2026-09-23 nicht öffentlich pullbar, `manifest unknown`):
@@ -58,7 +65,8 @@ Docker + diesem Repo → Compose-Stack als Selfhosting-Basis.
 
 ## 5. Persistenz & Offline-Betrieb
 
-- Volumes `ak-data`, `pg-data`, `forgejo-data` überleben Restarts.
+- Volumes `ak-data`, `pg-data`, `forgejo-data`, `zot-data`, `prom-data`,
+  `grafana-data` überleben Restarts.
 - Borg-Replication (Artifact Keeper) erlaubt Peer-Mesh für Mirror/Offline.
 - Fallback-Stufen L0–L6: siehe CONCEPT_PAPER.md §1.
 

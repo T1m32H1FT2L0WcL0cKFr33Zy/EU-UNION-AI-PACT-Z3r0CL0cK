@@ -1,0 +1,25 @@
+# Traefik dynamic config — security close layer front door.
+# Fill in certs/ (tls.crt/tls.key) before enabling websecure routes.
+tls:
+  certificates: []
+http:
+  routers:
+    netboot-secure:
+      rule: "Host(`netboot.freezy.local`)"
+      entryPoints: [websecure]
+      service: netboot
+      tls: {}
+    forgejo-secure:
+      rule: "Host(`git.freezy.local`)"
+      entryPoints: [websecure]
+      service: forgejo
+      tls: {}
+  services:
+    netboot:
+      loadBalancer:
+        servers:
+          - url: "http://netboot:8081"
+    forgejo:
+      loadBalancer:
+        servers:
+          - url: "http://forgejo:3000"
