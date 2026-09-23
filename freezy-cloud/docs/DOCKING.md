@@ -72,3 +72,18 @@ curl -s http://127.0.0.1:8081/freezy.ipxe    # Boot-Artefakt
 | OS startet ohne Connect | Portal-Session vorhanden? TOTP-Handshake durchgeführt? |
 
 Im OS danach: Connect-Portal (TOTP) → Policy → interne Funktionsebenen — Close Loop.
+
+## F. BIOS-Connect per Befehl (statt GUI) — Vendor-Support
+
+`bootctl` erkennt den BMC-Vendor automatisch (ServiceRoot/OEM) und löst
+die richtigen Redfish-Pfade für **Dell iDRAC, HPE iLO, Lenovo XClarity,
+Supermicro, OpenBMC**:
+
+```bash
+scripts/apply-bios-connect.sh check   # aktuelle BIOS-Connect-Werte lesen
+scripts/apply-bios-connect.sh apply   # Connect-Layer setzen (OnReset)
+```
+
+Credentials in `.env`: `REDFISH_HOST`, `REDFISH_USER`, `REDFISH_PASS`,
+optional `TLS_VERIFY`. Wirkt ab dem nächsten Reset. Maschinen ohne BMC
+brauchen genau einen manuellen Toggle (siehe Tabelle B).

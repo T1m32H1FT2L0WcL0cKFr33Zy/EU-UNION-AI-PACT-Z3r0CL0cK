@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Optionaler BIOS-Schritt (BMC vorhanden): scripts/apply-bios-connect.sh apply
+# Vendor-Auto-Detect: iDRAC/iLO/XClarity/Supermicro/OpenBMC via bootctl
 # DEV Home Service — master deployment & bootstrap script.
 # Validates environment, fills required .env placeholders, builds the
 # infra MCP worker image and brings up the layered stack.
