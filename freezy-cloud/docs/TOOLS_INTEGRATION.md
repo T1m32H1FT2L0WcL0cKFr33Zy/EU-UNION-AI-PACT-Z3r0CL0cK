@@ -45,8 +45,12 @@ Timestamp; der Compose-Stack nutzt Healthchecks als Verbindungsprobe.
 | PostgreSQL | 30432 | Metadaten |
 | Forgejo | 3300 / 2222 | Web / Git-SSH |
 | Netboot (Caddy file-server) | 8081 | iPXE-Skripte, Manifeste |
-| LiteLLM (Stage 2) | 4000 | AI-Routing |
-| Prometheus (Stage 2) | 9090 | Loop-Metriken |
+| LiteLLM | 4000 | AI-Routing (Connect-Ebene) |
+| MCP-Bridge | stdio | JSON-RPC (kein TCP; via `docker compose exec`) |
+| Prometheus | 9090 | Loop-Metriken |
+| Grafana | 3001 | Dashboards |
+| Keycloak | 8080 | OIDC (Security-Close-Ebene) |
+| Traefik | 443/80, 8888 | TLS-Frontdoor / Dashboard |
 
 ## 4. Build-Reihenfolge
 
