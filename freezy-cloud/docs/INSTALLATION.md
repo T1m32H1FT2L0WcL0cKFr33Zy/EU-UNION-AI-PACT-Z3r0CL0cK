@@ -11,9 +11,13 @@ cp .env.example .env          # Passwörter setzen (niemals committen)
 docker compose up -d
 ```
 
-Damit laufen: Artifact Keeper (Registry, 45+ Formate, eingebautes
-Trivy/Grype-Scanning), Forgejo (Git), PostgreSQL und der Netboot-Fileserver
-(`boot/` → http://localhost:8081).
+Damit laufen: Forgejo (Git, :3300), PostgreSQL und der Netboot-Fileserver
+(`boot/` → http://localhost:8081). Artifact Keeper ist hinter dem
+Compose-Profil `registry` geparkt — die ghcr.io/Docker-Hub-Images waren am
+2026-09-23 nicht öffentlich pullbar (`manifest unknown`); sobald Upstream
+sie veröffentlicht (oder aus Source gebaut wird):
+`docker compose --profile registry up -d`. Alternativen bis dahin:
+Zot (`ghcr.io/project-zot/zot`, OCI-only) oder Harbor.
 
 Admin-Passwort von Artifact Keeper: via `ADMIN_PASSWORD` in `.env` oder
 `docker exec artifact-keeper-backend cat /data/storage/admin.password`.

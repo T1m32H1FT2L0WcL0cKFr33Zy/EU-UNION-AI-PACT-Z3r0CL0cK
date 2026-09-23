@@ -30,6 +30,11 @@ Stand 2026-09-23. Quellen: GitHub, Docker (Hub/GHCR), Hugging Face.
 
 ## 3. Schadsoftware-/Integritäts-Check (durchgeführter Stand)
 
+- **Befund (E2E-Test 2026-09-23):** `ghcr.io/artifact-keeper/*:v1.2.5`
+  und `artifactkeeper/*` auf Docker Hub liefern `manifest unknown` —
+  Images sind aktuell nicht öffentlich pullbar. Compose legt den Dienst
+  deshalb hinter Profil `registry`; bis Upstream veröffentlicht, Zot
+  oder Harbor als Registry-Alternative nutzen.
 - **Direkte Prüfung in dieser Session:** Shell/Docker-Exec war
   eingeschränkt; Images wurden deshalb **auf Release-Tags gepinnt**
   statt `latest` (sha256-Pinning als nächster Schritt empfohlen).
