@@ -1,0 +1,32 @@
+# DEV Home Service — Zero-Trust Dual-Stack Ingress (Caddy)
+# Adapted from the concept text: local_certs CA, internal-net allowlist
+# (IPv4 private + IPv6 ULA/Link-Local), external requests get 403.
+{
+	admin off
+	local_certs
+}
+
+# Pre-OS boot & hardware attestation endpoint
+boot.dev-service.home.internal {
+	@internal_net {
+		remote_ip 192.168.0.0/16 10.0.0.0/8 fd00::/8 fe80::/10 127.0.0.0/8
+	}
+	handle @internal_net {
+		reverse_proxy netboot:8081 {
+			header_up X-Real-IP {remote_host}
+			header_up X-Forwarded-Proto https
+		}
+	}
+	respond "Forbidden - External Access Blocked" 403
+}
+
+# MCP registry & tool routing gateway
+mcp.dev-service.home.internal {
+	@internal_net {
+		remote_ip 192.168.0.0/16 10.0.0.0/8 fd00::/8 fe80::/10 127.0.0.0/8
+	}
+	handle @internal_net {
+		reverse_proxy mcp-hub-gateway:8080
+	}
+	respond "Forbidden - External Access Blocked" 403
+}
