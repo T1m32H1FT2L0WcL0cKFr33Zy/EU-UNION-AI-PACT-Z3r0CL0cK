@@ -1,0 +1,68 @@
+# FreeZy Cloud — Canonical Complete Architecture
+
+Stand 2026-09-23. Kondensierte Gesamtarchitektur aus dem vierten
+Konzept-Dokument (pasted-1790129342532.txt), ohne Wiederholungen —
+abgebildet auf die implementierten Connect-Ebenen.
+
+## Schichten (top → bottom)
+
+```
+USER / EXPERIENCE        Browser · Mobile · Desktop · Chat · Agent · MCP · API
+        │
+UNIVERSAL SELF-HOSTING   Chat/AI/Agents · API Gateway · Identity/AuthZ ·
+        │                Service Discovery          →  Keycloak + oauth2-proxy + Traefik
+        ▼
+RUNTIME                  Linux/VM/Container/K8s · Apps · DBs · AI Runtime
+                         →  docker-compose Layer-Stack (connect/observe/secure/devhome)
+
+═════════════ PERSISTENT CONTROL PLANE ═════════════
+        │
+   ┌────┴────────┐──────────┐
+   ▼             ▼          ▼
+HARDWARE      NETWORK     SOFTWARE
+PLANE         PLANE       PLANE
+BMC/Redfish   iPXE/PXE    Matchbox/dnsmasq
+TPM/DevID     IPv4+IPv6   Registry/Manifeste
+   │             │          │
+   └─────────────┼──────────┘
+                 ▼
+        BOOT MENU (system detect → boot select → manifest → trust verify)
+        ┌────────┼────────┐
+        ▼        ▼        ▼
+     LOCAL    NETWORK   REMOTE
+     NVMe/USB  PXE/iPXE  HTTP(S) Registry
+        │
+        ▼
+BOOT BROKER   Endpoint · Hardware matching · Arch matching ·
+              System/Recovery selection · Policy enforcement
+              →  boot/freezy.ipxe + dnsmasq-closed-connect + attest()
+        ▼
+RECOVERY REGISTRY   machine-identity · hw/system/boot/recovery profile ·
+              version · config · deps · hashes · signatures · SBOM · provenance
+              →  src/freezy_cloud/registry.py + catalog.json
+        ▼
+MASTER REGISTRY   Source (Git/Forgejo/LFS) · Artifact (ISO/OCI/APT/Helm)
+              · Knowledge (Docs/SDKs/Benchmarks/Tech-Intelligence)
+              →  zot + artifact-keeper + forgejo + docs/
+        ▼
+AGENTS & CONTROL   MCP tools · agent frameworks · planner · audit loop
+              →  infra-mcp + mcpjungle + planner.py + ClickHouse audit
+```
+
+## Iron Router (Funktionsebene über 160+ Gateways)
+
+Das „Iron Router"-Prinzip aus dem dritten Dokument: statt einzelner
+Gateways eine Orchestrierungsschicht, die viele spezialisierte Router als
+standardisierte Funktionsmodule behandelt — Gateway + Adapter +
+Tool-Anbindung + Routing-Logik als ein installierbares Modul.
+
+Umsetzung im Stack:
+
+| Konzept | Implementierung |
+|---|---|
+| Gateway-Katalog (160+) | `awesome-ai-gateway`-Index im Catalog (`mcp-registries`/`ingress-ai-gateways` Gruppen) |
+| Scope-Segmentierung | `config/mcp-assembly.json` (baremetal_control / database_telemetry / devsecops_compliance) |
+| Smart Routing + Fallback | LiteLLM (primär) + OmniRoute (Katalog, optional) mit `routing_policy` im Assembly-Manifest |
+| Dynamisches Mounting | MCP-Hub (MCPJungle) lädt je Scope nur die definierten MCP-Server |
+| Ein Sign-On-Dock | Traefik → oauth2-proxy → Keycloak (`freezy-sso` Realm-Client) |
+| Auditierbare Variation | ClickHouse-Audit + `loop_event` im Meta-Graph |
