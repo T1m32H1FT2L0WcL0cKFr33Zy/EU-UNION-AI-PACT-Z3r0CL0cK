@@ -75,6 +75,25 @@ from finance.datapipe import run_demo
 report = run_demo().to_dict()
 ```
 
+## Universal Compliance Orchestrator
+
+`src/arch_pipeline` turns the architecture catalog into an auditable data
+pipeline: `catalog/architecture_catalog.yaml` is the single source of truth
+declaring each data stream's classification, regulatory frame
+(PSD2/MiCA/eIDAS2/AI Act/DORA/GDPR), and identity mapping; the orchestrator
+then runs the six-layer chain — connection, zero-trust connectivity,
+schema/policy validation, immutable production IDs, WORM archive + registry,
+and audited MCP exposure — and writes a verifiable hash chain plus an
+evidence report.
+
+```bash
+PYTHONPATH=src python -m arch_pipeline run     # catalog -> chain + archive + manifest
+PYTHONPATH=src python -m arch_pipeline verify  # re-verify chain & WORM archive
+```
+
+Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`
+(deterministic extract of the Data Center Watch dataset).
+
 ## Quality gate
 
 ```bash
