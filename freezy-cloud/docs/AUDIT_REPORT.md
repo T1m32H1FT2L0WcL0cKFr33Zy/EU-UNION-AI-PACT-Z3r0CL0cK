@@ -26,12 +26,12 @@ aufgeführt.
 
 ## 2. Bestandsaufnahme — Deliverables
 
-### 2.1 Dokumente (18 Papers/Reports)
+### 2.1 Dokumente (19 Papers/Reports)
 CONCEPT_PAPER, TOOLS_INTEGRATION, INSTALLATION, WHITEPAPER, ONE_PAGER,
 LINKS, RESEARCH_DATASETS, BEST_PRACTICE_REVIEW, INDEX_PROOF_OF_CONCEPT,
 CATALOG, COMPLETE_ARCHITECTURE, BARE_METAL_SELF_ENVIRONMENT, DOCKING,
 SELF_HOSTED_LOCATION, TOOL_INSTALLATIONS_CONVENTION, BUILD_COMPLETE,
-RECOVERY_PLAYBOOK, plus dieser AUDIT_REPORT.
+RECOVERY_PLAYBOOK, INSTALLATION_SCRIPTS, plus dieser AUDIT_REPORT.
 
 ### 2.2 Lauffähige Module (9 CLI-Befehle)
 `index` (Wort/Zeilen/Buchstaben/Leitsatz-Index als Proof-of-Concept),
@@ -186,7 +186,7 @@ Verbleibende offene Punkte:
 
 Der FreeZy-Cloud-Stand auf PR #11 ist ein sauberer, getesteter,
 zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 9 CLI-
-Module, 7 Ebenen, 18 Dokumente, ein konsistentes Sicherheitsmodell ohne
+Module, 7 Ebenen, 19 Dokumente, ein konsistentes Sicherheitsmodell ohne
 Secrets im Repo — inklusive Multi-User-TOTP mit Rate-Limiting, anonymem
 No-Knows-Canary/Telemetrie-Modul, QEMU+OVMF-Virtual-Preboot und einem
 Recovery-Playbook — sowie ein kompletter Andock-/Installationspfad von
