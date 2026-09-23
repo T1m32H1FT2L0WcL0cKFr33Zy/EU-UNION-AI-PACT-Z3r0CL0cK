@@ -23,3 +23,14 @@ curl -fsSL http://<host>:8000/Bart_Shorts | bash
 Regel: neue symbolische Aliase werden als `@app.get("/<Alias>")` über
 dieselbe `install_script()`-Funktion gelegt — nie dupliziert, immer auf
 denselben kanonischen Pfad zurückgeführt (Wave-Mosaic-Prinzip).
+
+## Host-lose Nutzung (Konsole, kein URL-Teil)
+
+Nach `sudo bash scripts/register-aliases.sh` reicht der Name allein:
+
+```bash
+Bart_Shorts        # oder WooMz, Woodstock, AtomicTurtle, Knows, ...
+```
+
+Jeder Name ist ein Kommando in `/usr/local/bin` → `bash <(curl -fsSL
+$FREEZY_HOST/<name>)`. `FREEZY_HOST` default: `http://localhost:8000`.
