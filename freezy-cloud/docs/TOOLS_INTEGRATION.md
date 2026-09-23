@@ -52,7 +52,24 @@ Timestamp; der Compose-Stack nutzt Healthchecks als Verbindungsprobe.
 | Keycloak | 8080 | OIDC (Security-Close-Ebene) |
 | Traefik | 443/80, 8888 | TLS-Frontdoor / Dashboard |
 
-## 4. Build-Reihenfolge
+## 4. Close Single Sign Connect (interne DEV-Familie)
+
+Der Stack ist als **interne Anwendung** gedacht — nicht als offenes
+Internet-Gateway:
+
+- Der UEFI/BIOS-Netzwerkstack adressiert Boot-Clients über IPv4 **und**
+  IPv6 intern (RFC-5970-Kette bleibt ein interner Pfad — kein externer
+  Port nötig).
+- Browserseitig gibt es **genau eine** Anmeldeverbindung: Keycloak
+  (OIDC, Realm `freezy`). Traefik hängt `forwardAuth` vor alle
+  nutzerseitigen Routen (`git.`, `grafana.`, `llm.`, `netboot.`); der
+  Login fließt über einen einzigen Dock, die Identität über
+  `X-Auth-User`-Header in die interne Familie.
+- Dienst-zu-Dienst-Verkehr bleibt im Compose-Netz (`127.0.0.1`-Bindings
+  nach außen); externe Erreichbarkeit ist bewusst geschlossen, bis sie
+  über die Secure-Ebene (TLS + OIDC) explizit geöffnet wird.
+
+## 5. Build-Reihenfolge
 
 `manifest.json` → `python -m freezy_cloud planner manifest.json` erzeugt
 die Stages: 1) artifact-keeper, 2) forgejo, 3) ipxe-boot-artifacts,
