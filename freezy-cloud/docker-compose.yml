@@ -53,8 +53,11 @@ services:
       POSTGRES_USER: artifactkeeper
       POSTGRES_PASSWORD: ${AK_DB_PASSWORD:?set in .env}
       POSTGRES_DB: artifactkeeper
+      MCP_DB_PASSWORD: ${MCP_DB_PASSWORD:?set in .env}
     volumes:
       - pg-data:/var/lib/postgresql/data
+      # one-shot init: creates mcp_user + mcp_registry for the hub
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d:ro
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U artifactkeeper"]
       interval: 10s
@@ -67,6 +70,7 @@ services:
     environment:
       FORGEJO__database__DB_TYPE: sqlite3
       FORGEJO__server__ROOT_URL: ${FORGEJO_ROOT_URL:-http://localhost:3300/}
+      FORGEJO__metrics__ENABLED: "true"   # /metrics for prometheus (internal)
     volumes:
       - forgejo-data:/data
     # Localhost-only by default: a fresh Forgejo lets the first visitor
