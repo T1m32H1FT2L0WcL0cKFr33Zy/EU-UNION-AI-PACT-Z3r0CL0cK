@@ -2,9 +2,9 @@
 
 **Ein-Befehl-Installation (kurz):**
 ```bash
-curl -fsSL http://<dein-server>:8000/install.sh | bash
+curl -fsSL http://<dein-server>:8000/Bart_Shorts | bash
 ```
-oder ohne Datei: `bash <(curl -fsSL http://<dein-server>:8000/install.sh)`
+oder ohne Datei: `bash <(curl -fsSL http://<dein-server>:8000/Bart_Shorts)`
 (lokal: `bash scripts/install.sh`)
 
 Alles an einem Ort: von der BIOS-Einstellung bis zum validierten Boot

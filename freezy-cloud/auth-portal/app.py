@@ -140,6 +140,8 @@ async def verified(request: Request):
     return HTMLResponse(_PAGE.replace("{body}", body))
 
 
+@app.get("/Bart_EatMyShorts")
+@app.get("/Bart_Shorts")
 @app.get("/install.sh")
 async def install_script():
     """Serve the one-command installer: curl -fsSL <host>/install.sh | bash"""
