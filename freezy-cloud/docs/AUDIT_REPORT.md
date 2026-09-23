@@ -193,11 +193,43 @@ Verbleibende offene Punkte:
 
 ---
 
-## 7. Fazit
+## 7. Vertikale Systemachse & Lifecycle (zweite Projektion)
+
+Dieselbe Architektur — als durchgängige Systemkette gelesen. Die
+Compose-/Service-Layer (7 Container-Schichten) sind die horizontale
+Bereitstellung; L0–L8 ist die vertikale logische Achse.
+
+| Layer | Bedeutung | Umsetzung im Build |
+|---|---|---|
+| L0 Physical | Bare Metal, TPM, NIC, BMC | Redfish/`bootctl`, TPM-Attestation |
+| L1 Self-Environment | OS-Basis (z.B. EndeavourOS) | Installer + ISO-Artefakte in der Registry |
+| L2 Network | IPv4 + IPv6 Dual-Stack | dnsmasq/Kea, ULA fd00:77::/64, BIRD2/IXP |
+| L3 Pre-Boot | UEFI→iPXE→HTTP-Boot | `freezy.ipxe`, virt-preboot (QEMU/OVMF) |
+| L4 Trust | Hardware-Identität & Attestation | UUID/MAC/DUID-Vollabgleich, TOTP, OIDC |
+| L5 Registry | Quelle/Version/Hash/Provenance | Zot + artifact-keeper, `catalog` (111/214/468) |
+| L6 Artifact | Image, Package, Modul, Loader | Manifest, signed loader, kexec-Handover |
+| L7 Resource/Capability | vCPU/vRAM/vGPU/Storage/DB/MCP | `provision`-Contract + `connect`-Resolver |
+| L8 Connect/Service | Connect Core, Funktionsebenen | Portal, Policy, Router, MCP-Layers |
+
+Lifecycle-Achse (legt sich über L0–L8):
+
+DISCOVER → IDENTIFY → ATTEST → REGISTER → RESOLVE → CONTRACT →
+PREFLIGHT → PROVISION → BOOT → CONNECT → DOCK → OPERATE → OBSERVE →
+VERIFY → VARIATE → RECOVER
+
+Kurzform der Kette: **Bare Metal → Self-Environment → IPv4/IPv6 →
+Pre-Boot → Trust → Registry/Manifest → Ressourcen/Capabilities →
+FreeZy-Environment** — jede Stufe validiert, jede Verbindung
+varierbar ohne Funktionsklon.
+
+---
+
+## 8. Fazit
 
 Der FreeZy-Cloud-Stand auf PR #11 ist ein sauberer, getesteter,
 zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 11 CLI-
-Module, 7 Ebenen, 20 Dokumente, ein konsistentes Sicherheitsmodell ohne
+Module, 9 logische Architektur-Layer (L0–L8) über 7 Compose-Layer,
+20 Dokumente, ein konsistentes Sicherheitsmodell ohne
 Secrets im Repo — inklusive Multi-User-TOTP mit Rate-Limiting, anonymem
 No-Knows-Canary/Telemetrie-Modul, persistentem Dockstation-Daemon,
 RFC-8620-JMAP-Client, Secure-Boot-Signaturpfad, kexec-Handover,
