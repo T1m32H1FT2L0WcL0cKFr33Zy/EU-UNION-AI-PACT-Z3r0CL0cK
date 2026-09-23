@@ -1,8 +1,9 @@
 import sys
 
-from . import index, planner, registry
+from . import catalog, index, planner, registry
 
-COMMANDS = {"index": index.main, "planner": planner.main, "registry": registry.main}
+COMMANDS = {"index": index.main, "planner": planner.main,
+            "registry": registry.main, "catalog": catalog.main}
 
 
 def main() -> int:
@@ -11,7 +12,7 @@ def main() -> int:
         return 2
     cmd = sys.argv.pop(1)
     fn = COMMANDS[cmd]
-    return fn() if cmd == "registry" else fn(sys.argv[1:])
+    return fn() if cmd in ("registry", "catalog") else fn(sys.argv[1:])
 
 
 if __name__ == "__main__":

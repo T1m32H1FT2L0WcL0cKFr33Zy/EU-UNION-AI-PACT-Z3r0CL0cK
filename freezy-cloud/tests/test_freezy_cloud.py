@@ -37,6 +37,17 @@ def test_hardware_attestation(tmp_path):
     assert reg.attest("n1", {}) is False
 
 
+def test_catalog_seed(tmp_path):
+    from freezy_cloud.catalog import load_catalog, seed
+    reg = Registry(str(tmp_path / "t.db"))
+    stats = seed(reg, load_catalog())
+    assert stats["identities"] >= 50
+    assert stats["cross_edges"] > stats["capabilities"] * 0.5
+    nodes = reg.graph()["nodes"]
+    ak = [n for n in nodes if n["identity"] == "repo-artifact-keeper"]
+    assert any(n["capability_name"] == "universal-artifact-registry" for n in ak)
+
+
 def test_planner_orders_modules():
     m = {"modules": [
         {"name": "docs", "type": "docs"},
@@ -76,6 +87,7 @@ if __name__ == "__main__":
     import tempfile
     test_registry_seed(Path(tempfile.mkdtemp()))
     test_hardware_attestation(Path(tempfile.mkdtemp()))
+    test_catalog_seed(Path(tempfile.mkdtemp()))
     test_planner_orders_modules()
     test_planner_respects_dependencies_over_priority()
     test_planner_rejects_unknown_and_cycles()
