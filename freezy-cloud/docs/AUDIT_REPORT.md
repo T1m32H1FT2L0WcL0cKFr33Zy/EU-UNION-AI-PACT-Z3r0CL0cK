@@ -26,14 +26,15 @@ aufgeführt.
 
 ## 2. Bestandsaufnahme — Deliverables
 
-### 2.1 Dokumente (19 Papers/Reports)
+### 2.1 Dokumente (20 Papers/Reports)
 CONCEPT_PAPER, TOOLS_INTEGRATION, INSTALLATION, WHITEPAPER, ONE_PAGER,
 LINKS, RESEARCH_DATASETS, BEST_PRACTICE_REVIEW, INDEX_PROOF_OF_CONCEPT,
 CATALOG, COMPLETE_ARCHITECTURE, BARE_METAL_SELF_ENVIRONMENT, DOCKING,
 SELF_HOSTED_LOCATION, TOOL_INSTALLATIONS_CONVENTION, BUILD_COMPLETE,
-RECOVERY_PLAYBOOK, INSTALLATION_SCRIPTS, plus dieser AUDIT_REPORT.
+RECOVERY_PLAYBOOK, INSTALLATION_SCRIPTS, CONCEPT_COVERAGE,
+plus dieser AUDIT_REPORT.
 
-### 2.2 Lauffähige Module (9 CLI-Befehle)
+### 2.2 Lauffähige Module (11 CLI-Befehle)
 `index` (Wort/Zeilen/Buchstaben/Leitsatz-Index als Proof-of-Concept),
 `registry` (Meta-Graph: Identity/Resource/Capability/Path/loop_event,
 Hardware-Attestation via UUID/MAC/DUID), `catalog` (Seed: 111 Entitäten,
@@ -45,15 +46,20 @@ COMMIT/NOT_COMMITTED), `bootctl` (Redfish BIOS-Connect-Layer,
 Vendor-Auto-Detect iDRAC/iLO/XClarity/Supermicro/OpenBMC),
 `noknows` (anonyme Canary-/Telemetrie-Engine: UUIDv4-Sessions,
 JMAP-Posteingangssegmentierung, Tripwire-Decoys, View-Statistik —
-keine PII).
+keine PII), `dockstation` (Dock-Sequenz DOCK→…→CLOSE plus
+Delta-Zyklus CLOSED→DELTA→VARIATION→VERIFY→UPDATE als persistenter
+Daemon mit `dock_events`-Audit-Tabelle), `jmap` (echter
+RFC-8620-Client: Session-Discovery + Email/query, Ergebnis durch
+No-Knows-Segmentierung).
 
 ### 2.3 Testabdeckung
-13 Testfälle: Index, Registry-Seed, Hardware-Attestation (inkl.
+14 Testfälle: Index, Registry-Seed, Hardware-Attestation (inkl.
 Teilmengen-Bypass-Verweigerung), Katalog-Seed, Planner (Reihenfolge,
 depends_on, Unknown-/Cycle-Ablehnung), Connect-Resolver, Preflight
 (PASS/FAIL-Pfade), Provisioning (COMMIT/NOT_COMMITTED mit
 failed_stages), No-Knows-Canary (Trap-Trigger, anonyme Stats,
-Decoy-Pflanzung). Alle bestanden.
+Decoy-Pflanzung), Dockstation (Dock-Sequenz, Zyklus, Liste).
+Alle bestanden.
 
 ### 2.4 Container-Stack (Compose, 6 Layer-Dateien per include)
 - **Registry:** Zot v2.1.5 + Artifact-Keeper (Source-Build)
@@ -74,7 +80,10 @@ Decoy-Pflanzung). Alle bestanden.
 `deploy-dev-home.sh` (Env-Validierung, Build, Stack-Up),
 `apply-bios-connect.sh` (Redfish BIOS-Apply), `register-aliases.sh`
 (host-lose Kommandos in /usr/local/bin), `Bart_Shorts` (Kurzbefehl),
-`virt-preboot.sh` (QEMU+OVMF Virtual-Preboot gegen netboot).
+`virt-preboot.sh` (QEMU+OVMF Virtual-Preboot gegen netboot),
+`sign-loader.sh` (Secure-Boot-Signatur via sbctl/sbsign+MOK),
+`kexec-handover.sh` (Kernel+Initrd kexec-Load aus der Registry),
+`config/ixp-peering.conf.snippet` (BIRD2 Dual-Stack-Peering).
 
 ---
 
@@ -124,7 +133,7 @@ Decoy-Pflanzung). Alle bestanden.
 
 | Prüfung | Ergebnis |
 |---|---|
-| Test-Suite (13 Fälle) | BESTANDEN |
+| Test-Suite (14 Fälle) | BESTANDEN |
 | `docker compose config` (alle Layer) | VALIDE |
 | Image-Builds (auth-portal, infra-mcp) | ERFOLGREICH |
 | auth-portal Runtime (`/`,`/healthz`,401 bei falsch. TOTP) | BESTANDEN |
@@ -172,23 +181,28 @@ Verbleibende offene Punkte:
 
 1. **PoC vs. Produktion:** Architektur ausgereift; für Produktion fehlen
    verteilte Identity (LDAP/SCIM), Key-Rotation, HA — nächste Stufe.
-2. **QEMU-Preboot:** Skript vorhanden; CI-Automatisierung noch ausstehend
-   (braucht KVM-fähigen Runner).
+2. **Hardware-Abhängigkeiten:** kexec-Live-Jump, echte Secure-Boot-
+   Signierung, Redfish-BIOS-Apply und KVM-QEMU brauchen echte Hardware
+   — Skripte vorhanden, auf dieser VM nur eingeschränkt testbar.
 3. **zot-Metrics:** kein natives Prometheus-Target — dokumentiert, kein
    Exporter gebündelt.
 4. **nip.io:** Namensmechanismus, kein Schutz — Sicherung via
    Firewall/internem Netz/mTLS/Policy.
-5. **Secure Boot:** erst nach Loader-Signierung aktivierbar (DOCKING.md B).
+5. **JMAP-Client:** implementiert, aber gegen keinen realen JMAP-Server
+   getestet (braucht `JMAP_BASE`+Credentials eines Mail-Servers).
 
 ---
 
 ## 7. Fazit
 
 Der FreeZy-Cloud-Stand auf PR #11 ist ein sauberer, getesteter,
-zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 9 CLI-
-Module, 7 Ebenen, 19 Dokumente, ein konsistentes Sicherheitsmodell ohne
+zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 11 CLI-
+Module, 7 Ebenen, 20 Dokumente, ein konsistentes Sicherheitsmodell ohne
 Secrets im Repo — inklusive Multi-User-TOTP mit Rate-Limiting, anonymem
-No-Knows-Canary/Telemetrie-Modul, QEMU+OVMF-Virtual-Preboot und einem
-Recovery-Playbook — sowie ein kompletter Andock-/Installationspfad von
-der BIOS-Einstellung bis zum TOTP-Ersthandshake, exakt nach dem
-konzipierten Close-Single-Sign-Connect-Modell.
+No-Knows-Canary/Telemetrie-Modul, persistentem Dockstation-Daemon,
+RFC-8620-JMAP-Client, Secure-Boot-Signaturpfad, kexec-Handover,
+IXP-Peering-Config, QEMU+OVMF-Virtual-Preboot und Recovery-Playbook —
+plus ein kompletter Andock-/Installationspfad von der BIOS-Einstellung
+bis zum TOTP-Ersthandshake. Alle ~30 Kernkonzepte des
+Ausgangstranskripts sind realisiert oder äquivalent gelöst
+(siehe CONCEPT_COVERAGE.md).
