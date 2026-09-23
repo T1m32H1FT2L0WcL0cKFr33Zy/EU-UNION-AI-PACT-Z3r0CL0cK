@@ -98,3 +98,16 @@ Implementiert als `freezy_cloud connect <capability>`: der Resolver
 mit geordneten Realisierungspfaden (validated > enabled > external),
 transportagnostisch — Tailscale-Exit, Privacy-VPN, Local, Offline sind
 austauschbare Connectivity-Assemblies, nicht Bestandteile der App.
+
+## Pre-Boot Validation Pipeline — "No-Boot-Until-Validated"
+
+Vor jedem echten BIOS/UEFI-Start läuft ein Boot-Contract durch die
+Validation-Matrix: EXPECTED → OBSERVED → COMPARE → PASS/FAIL. IPv4 und
+IPv6 werden getrennt als eigene Network-Contracts geprüft
+(Link/DHCP|SLAAC|DHCPv6/Gateway/DNS/HTTP[S]) — ein Contract, zwei
+Execution-Targets (virtuell QEMU+OVMF und echte Hardware laufen dieselbe
+Pipeline).
+
+Implementiert als `src/freezy_cloud/preflight.py`:
+`python -m freezy_cloud preflight config/boot-contract.example.json` —
+Beispiel-Contract `config/boot-contract.example.json`.
