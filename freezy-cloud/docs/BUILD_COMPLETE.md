@@ -40,3 +40,18 @@ Alle Checks grün, kein Fehler offen:
 - Katalog-Seed: 111 Identitäten, 214 Capabilities, 468 Kanten
 
 Self-Internet-Location mit IPv4+IPv6 + BIOS→OS-Stack: `docs/SELF_HOSTED_LOCATION.md`
+
+## Refresh — No-Knows / Multi-User-TOTP (latest commit)
+
+Zusätzlich realisiert: `noknows` anonymes Canary-/Telemetrie-Modul,
+`/admin/stats` hinter TOTP-Session, Multi-User-TOTP (SQLite),
+Rate-Limiting, `scripts/virt-preboot.sh` (QEMU+OVMF),
+ClickHouse-Prometheus-Target, RECOVERY_PLAYBOOK.md.
+
+**Verifikation (Zero Fails):**
+- Testsuite: alle Tests bestanden (inkl. `test_noknows_anonymous_canary`)
+- `compileall` über src/ + auth-portal/ + mcp/: OK
+- `docker compose config`: OK · Image-Build `auth-portal`: OK
+- `/admin/stats` ohne Session: Redirect (307) — korrekt
+- Alle CLI-Module Exit 0 (catalog/connect/planner/preflight/provision/noknows)
+- Shell-Syntax aller Skripte: OK · JSON-Validität aller Configs: OK
