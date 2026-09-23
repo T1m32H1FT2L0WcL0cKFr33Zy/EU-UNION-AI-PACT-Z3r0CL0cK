@@ -1036,6 +1036,37 @@
           "mcpjungle",
           "netboot"
         ]
+      },
+      {
+        "id": "awesome-ai-gateway-index",
+        "name": "awesome-ai-gateway (160+ Gateways)",
+        "uri": "https://github.com/shinokada/awesome-ai-gateway",
+        "kind": "gateway-index",
+        "priority": 3,
+        "capabilities": [
+          "gateway-catalog",
+          "adapter-index"
+        ],
+        "cross_enable": [
+          "omniroute",
+          "litellm",
+          "mcpjungle"
+        ]
+      },
+      {
+        "id": "oauth2-proxy",
+        "name": "oauth2-proxy",
+        "uri": "https://github.com/oauth2-proxy/oauth2-proxy",
+        "kind": "auth-proxy",
+        "priority": 1,
+        "capabilities": [
+          "oidc-forwardauth",
+          "session-cookie"
+        ],
+        "cross_enable": [
+          "keycloak-svc",
+          "traefik"
+        ]
       }
     ],
     "mcp-registries": [
@@ -1126,6 +1157,130 @@
         "cross_enable": [
           "mcpjungle",
           "infra-mcp-server"
+        ]
+      }
+    ],
+    "architecture-planes": [
+      {
+        "id": "user-experience-plane",
+        "name": "User/Experience Plane",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "plane",
+        "priority": 3,
+        "capabilities": [
+          "browser-ui",
+          "chat",
+          "agent",
+          "mcp-api"
+        ],
+        "cross_enable": [
+          "keycloak-svc",
+          "oauth2-proxy"
+        ]
+      },
+      {
+        "id": "hardware-plane",
+        "name": "Hardware Plane",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "plane",
+        "priority": 1,
+        "capabilities": [
+          "bmc",
+          "tpm-devid",
+          "hw-attestation"
+        ],
+        "cross_enable": [
+          "redfish-api",
+          "dnsmasq-dock"
+        ]
+      },
+      {
+        "id": "network-plane",
+        "name": "Network Plane",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "plane",
+        "priority": 1,
+        "capabilities": [
+          "ipv4",
+          "ipv6-ula",
+          "pxe-ipxe"
+        ],
+        "cross_enable": [
+          "dnsmasq-dock",
+          "kea-dhcpv6",
+          "netboot"
+        ]
+      },
+      {
+        "id": "software-plane",
+        "name": "Software Plane",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "plane",
+        "priority": 2,
+        "capabilities": [
+          "containers",
+          "runtime",
+          "services"
+        ],
+        "cross_enable": [
+          "docker-compose",
+          "litellm"
+        ]
+      },
+      {
+        "id": "boot-broker",
+        "name": "Boot Broker",
+        "uri": "boot/freezy.ipxe",
+        "kind": "boot-broker",
+        "priority": 1,
+        "capabilities": [
+          "hw-matching",
+          "arch-matching",
+          "recovery-selection",
+          "policy-enforcement"
+        ],
+        "cross_enable": [
+          "network-plane",
+          "recovery-registry",
+          "netboot"
+        ]
+      },
+      {
+        "id": "recovery-registry",
+        "name": "Recovery Registry",
+        "uri": "src/freezy_cloud/registry.py",
+        "kind": "registry",
+        "priority": 1,
+        "capabilities": [
+          "machine-identity",
+          "profiles",
+          "sbom",
+          "provenance",
+          "signatures"
+        ],
+        "cross_enable": [
+          "bare-metal-pool",
+          "zot",
+          "repo-artifact-keeper"
+        ]
+      },
+      {
+        "id": "master-registry",
+        "name": "Master Registry (Source/Artifact/Knowledge)",
+        "uri": "docker-compose.yml",
+        "kind": "registry",
+        "priority": 1,
+        "capabilities": [
+          "git",
+          "oci",
+          "apt",
+          "helm",
+          "knowledge"
+        ],
+        "cross_enable": [
+          "zot",
+          "repo-forgejo",
+          "repo-artifact-keeper"
         ]
       }
     ]

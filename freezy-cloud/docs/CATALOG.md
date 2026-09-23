@@ -3,7 +3,7 @@
 Stand 2026-09-23. Gemeinsames Einpflegen aller Quellen aus dem Konzept-Text
 plus kuratierter Ergänzungen in den Meta-Graphen.
 
-## Gruppen (`src/freezy_cloud/data/catalog.json`, 78 Entitäten, 13 Gruppen)
+## Gruppen (`src/freezy_cloud/data/catalog.json`, 87 Entitäten, 14 Gruppen)
 
 | Gruppe | Inhalt | Beispiele |
 |---|---|---|
@@ -29,10 +29,12 @@ plus kuratierter Ergänzungen in den Meta-Graphen.
   (`<source>:<capability> -> <target>`); interne Ziele werden
   `validated`, externe als `external` markiert.
 - Seeding: `PYTHONPATH=src python3 -m freezy_cloud catalog --db freezy.db`
-  → 78 Identitäten, 119 Capabilities, 216 Cross-Enable-Kanten.
+  → 87 Identitäten, ~140 Capabilities, ~250 Cross-Enable-Kanten.
 
 ## Bare-Metal-Priorisierung
 
 `priority` 1 = kritisch (Boot-Dock, Registry, HW-Attestation, TLS-Dock),
 2 = wichtig (Forgejo, Proxmox, Talos, DuckDB), 3 = optional/ergänzend.
 Der Planner (`manifest.json` → Stages) respektiert dieselbe Ordnung.
+
+| `architecture-planes` | Kanonische Planes aus Doc 4 | User/Experience-, Hardware-, Network-, Software-Plane, Boot-Broker, Recovery/Master-Registry |
