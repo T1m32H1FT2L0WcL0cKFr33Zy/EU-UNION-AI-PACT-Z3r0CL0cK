@@ -1,0 +1,47 @@
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from freezy_cloud.index import build_index
+from freezy_cloud.planner import plan
+from freezy_cloud.registry import Registry
+
+
+def test_index_counts():
+    idx = build_index("Hallo Welt\nHallo Registry\n")
+    assert idx["stats"]["lines"] == 2
+    assert idx["stats"]["words"] == 4
+    assert idx["letter_frequencies"]["h"] == 2
+    assert len(idx["line_hashes"]) == 2
+
+
+def test_registry_seed(tmp_path):
+    reg = Registry(str(tmp_path / "t.db"))
+    reg.register_identity("n1", "bare-metal", "node")
+    reg.register_resource("r1", "n1", "https://x/m.json", "ipxe-manifest")
+    reg.add_capability("c1", "r1", "uefi-https-boot")
+    reg.add_path("p1", "c1", "UEFI->IPv6->DHCPv6->HTTPS->iPXE")
+    reg.validate_path("p1")
+    g = reg.graph()
+    assert g["nodes"][0]["state"] == "validated"
+
+
+def test_planner_orders_modules():
+    m = {"modules": [
+        {"name": "docs", "type": "docs"},
+        {"name": "ak", "type": "registry"},
+        {"name": "forgejo", "type": "git-forge"},
+    ]}
+    p = plan(m)
+    assert p["stages"][0]["module"] == "ak"
+    assert p["stages"][1]["module"] == "forgejo"
+
+
+if __name__ == "__main__":
+    test_index_counts()
+    import tempfile
+    test_registry_seed(Path(tempfile.mkdtemp()))
+    test_planner_orders_modules()
+    print("all tests passed")

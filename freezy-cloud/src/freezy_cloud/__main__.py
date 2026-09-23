@@ -1,0 +1,18 @@
+import sys
+
+from . import index, planner, registry
+
+COMMANDS = {"index": index.main, "planner": planner.main, "registry": registry.main}
+
+
+def main() -> int:
+    if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
+        print("usage: python -m freezy_cloud {index|planner|registry} ...")
+        return 2
+    cmd = sys.argv.pop(1)
+    fn = COMMANDS[cmd]
+    return fn() if cmd == "registry" else fn(sys.argv[1:])
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
