@@ -1,15 +1,15 @@
 import sys
 
-from . import catalog, connect, index, planner, preflight, registry
+from . import catalog, connect, index, planner, preflight, provision, registry
 
 COMMANDS = {"index": index.main, "planner": planner.main,
             "registry": registry.main, "catalog": catalog.main,
-            "connect": connect.main, "preflight": preflight.main}
+            "connect": connect.main, "preflight": preflight.main, "provision": provision.main}
 
 
 def main() -> int:
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
-        print("usage: python -m freezy_cloud {index|planner|registry|catalog|connect|preflight} ...")
+        print("usage: python -m freezy_cloud {index|planner|registry|catalog|connect|preflight|provision} ...")
         return 2
     cmd = sys.argv.pop(1)
     fn = COMMANDS[cmd]
