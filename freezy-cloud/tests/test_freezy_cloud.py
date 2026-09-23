@@ -104,3 +104,14 @@ def test_connect_resolves_validated_paths(tmp_path):
     first = out["resolved"][0]
     assert first["paths"][0]["state"] in ("validated", "enabled")
     assert connect.resolve(r, "nonexistent")["resolved"] == []
+
+
+def test_preflight_boot_contract(tmp_path):
+    contract = json.loads((Path(__file__).parents[1]
+        / "config/boot-contract.example.json").read_text())
+    out = preflight.validate(contract, repo_root=str(Path(__file__).parents[1]))
+    assert out["verdict"] in ("PASS", "WARN")
+    assert any(r["check"] == "manifest.exists" and r["status"] == "PASS"
+               for r in out["matrix"])
+    bad = preflight.validate({"name": "x"}, repo_root=".")
+    assert bad["verdict"] == "FAIL"
