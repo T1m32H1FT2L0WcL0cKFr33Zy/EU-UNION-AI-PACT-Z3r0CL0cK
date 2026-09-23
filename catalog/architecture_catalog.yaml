@@ -1,0 +1,406 @@
+# Architektur-Katalog — Compliance-Manifest / Single Source of Truth
+#
+# Jeder Eintrag beschreibt einen Datenstrom mit seinem vollstaendigen
+# regulatorischen Profil. Das universelle Orchestrierungsskript
+# (src/arch_pipeline) liest ausschliesslich diesen Katalog und erzeugt daraus
+# auditierbare, kryptografisch abgesicherte Datenstroeme.
+#
+# Dimensionen je Datenstrom:
+#   connection          Quell-/Zielbindung und Isolierungszone
+#   data_classification oeffentlich | intern | vertraulich | streng_vertraulich
+#   regulatory_framework  PSD2 | MiCA | eIDAS2 | AI_ACT | DORA | GDPR | DSA
+#   identity_mapping    Akteur (mensch|maschine|institution) + Beweismittel
+#   connectivity        Zero-Trust-Transport, Zertifikatsklasse, DORA-Resilienz
+#   validation          Schema- und Policy-Regeln am Eingangspunkt
+#   production_id       Vergabe unveraenderlicher PIDs
+#   archive             WORM-Speicherung, Aufbewahrungsfrist, Registry
+#   mcp                 Agenten-Zugriff unter Audit-Traceability
+
+catalog_version: "1.0"
+catalog_id: "eu-union-ai-pact-architecture"
+issued_by: "EU-UNION-AI-PACT / Daniel Pohl"
+
+defaults:
+  isolation_zone: z1_public
+  connectivity:
+    transport: tls
+    certificate: none
+    resilience:
+      circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+      failover_routes: []
+  archive:
+    write_once: true
+    retention_years: 5
+    registry_directory: true
+  mcp:
+    expose: false
+    allowed_roles: [read_only]
+
+streams:
+  # ------------------------------------------------------------------
+  # Lokale, dateibasierte Datenstroeme (Data Center Watch Voll-Datensatz)
+  # ------------------------------------------------------------------
+  - id: facilities
+    title: Weltweites Data-Center-Register
+    connection:
+      source: {protocol: file, location: catalog/sample_data/facilities.jsonl, format: jsonl}
+      isolation_zone: z2_internal
+    data_classification: internal
+    regulatory_framework: [DORA]
+    identity_mapping: {actor: machine, proof: api_key, credential_ref: "env:DATACENTR_WATCH_API_KEY"}
+    connectivity:
+      transport: tls
+      certificate: internal_ca
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+        failover_routes: [primary, mirror]
+    validation:
+      schema:
+        - {field: facility, type: string, required: true}
+        - {field: operator, type: string, required: false}
+        - {field: country, type: string, required: true}
+        - {field: lifecycle, type: string, required: false}
+        - {field: mw_gross, type: number, required: false}
+        - {field: source_url, type: url, required: true}
+        - {field: license, type: string, required: false}
+      policies: [require_source_url, require_https_url, require_license]
+    production_id: {prefix: FAC, key_fields: [facility, country, source_url]}
+    archive: {write_once: true, retention_years: 10, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_facilities, allowed_roles: [analyst, operator]}
+
+  - id: country_capacity
+    title: Kapazitaet nach Land
+    connection:
+      source: {protocol: file, location: catalog/sample_data/country_capacity.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: []
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    validation:
+      schema:
+        - {field: country, type: string, required: true}
+        - {field: facilities, type: number, required: true}
+        - {field: disclosed_mw, type: number, required: false}
+        - {field: operators, type: number, required: false}
+      policies: [require_region]
+    production_id: {prefix: CAP, key_fields: [country]}
+    archive: {write_once: true, retention_years: 5, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_country_capacity, allowed_roles: [read_only, analyst]}
+
+  - id: grid_demand
+    title: Netzauslastung nach Region (EIA 930)
+    connection:
+      source: {protocol: file, location: catalog/sample_data/grid_demand.jsonl, format: jsonl}
+      isolation_zone: z2_internal
+    data_classification: internal
+    regulatory_framework: [DORA]
+    identity_mapping: {actor: machine, proof: api_key, credential_ref: "env:EIA_API_KEY"}
+    connectivity:
+      transport: tls
+      certificate: internal_ca
+      resilience:
+        circuit_breaker: {failure_threshold: 2, reset_timeout_s: 60}
+        failover_routes: [primary, eia_fallback]
+    validation:
+      schema:
+        - {field: region, type: string, required: true}
+        - {field: hours, type: number, required: true}
+        - {field: peak_mw, type: number, required: false}
+        - {field: avg_mw, type: number, required: false}
+        - {field: latest_hour, type: string, required: true}
+      policies: [require_region, dora_resilience_required]
+    production_id: {prefix: GRD, key_fields: [region, latest_hour]}
+    archive: {write_once: true, retention_years: 8, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_grid_demand, allowed_roles: [analyst]}
+
+  - id: generation_capacity
+    title: Erzeugungskapazitaet nach Energietraeger (EIA 860)
+    connection:
+      source: {protocol: file, location: catalog/sample_data/generation_capacity.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: [DORA]
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    connectivity:
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+        failover_routes: [primary]
+    validation:
+      schema:
+        - {field: region, type: string, required: true}
+        - {field: fuel, type: string, required: true}
+        - {field: nameplate_mw, type: number, required: true}
+      policies: [require_region, dora_resilience_required]
+    production_id: {prefix: GEN, key_fields: [region, fuel]}
+    archive: {write_once: true, retention_years: 8, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_generation_capacity, allowed_roles: [read_only, analyst]}
+
+  - id: hpc_systems
+    title: HPC-/Supercomputer-Liste
+    connection:
+      source: {protocol: file, location: catalog/sample_data/hpc_systems.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: []
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    validation:
+      schema:
+        - {field: system, type: string, required: true}
+        - {field: site, type: string, required: true}
+        - {field: country, type: string, required: true}
+        - {field: rmax_tflop_s, type: number, required: false}
+        - {field: source_url, type: url, required: true}
+      policies: [require_source_url]
+    production_id: {prefix: HPC, key_fields: [system, list]}
+    archive: {write_once: true, retention_years: 5, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_hpc_systems, allowed_roles: [read_only, analyst]}
+
+  - id: space_compute
+    title: Compute in Orbit- und Extremumgebungen
+    connection:
+      source: {protocol: file, location: catalog/sample_data/space_compute.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: [AI_ACT]
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    validation:
+      schema:
+        - {field: environment, type: string, required: true}
+        - {field: program, type: string, required: true}
+        - {field: operator, type: string, required: false}
+        - {field: status, type: string, required: false}
+        - {field: source_url, type: url, required: false}
+      policies: [require_region]
+    production_id: {prefix: SPC, key_fields: [program, environment]}
+    archive: {write_once: true, retention_years: 5, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_space_compute, allowed_roles: [read_only, analyst]}
+
+  - id: permits
+    title: Genehmigungsregister (County Permits)
+    connection:
+      source: {protocol: file, location: catalog/sample_data/permits.jsonl, format: jsonl}
+      isolation_zone: z2_internal
+    data_classification: internal
+    regulatory_framework: [GDPR, eIDAS2]
+    identity_mapping: {actor: institution, proof: eidas_seal}
+    connectivity:
+      transport: tls
+      certificate: eidas_seal
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+        failover_routes: [primary]
+    validation:
+      schema:
+        - {field: region, type: string, required: true}
+        - {field: date, type: date, required: true}
+        - {field: applicant, type: string, required: false}
+        - {field: project, type: string, required: true}
+        - {field: status, type: string, required: true}
+        - {field: source_url, type: url, required: true}
+      policies: [require_source_url, pii_minimization]
+    production_id: {prefix: PRM, key_fields: [project, date]}
+    archive: {write_once: true, retention_years: 10, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_permits, allowed_roles: [analyst, operator]}
+
+  - id: watch_feed
+    title: Beobachtungs-Feed (regulatorische Meilensteine)
+    connection:
+      source: {protocol: file, location: catalog/sample_data/watch_feed.jsonl, format: jsonl}
+      isolation_zone: z2_internal
+    data_classification: internal
+    regulatory_framework: [DORA]
+    identity_mapping: {actor: machine, proof: api_key}
+    connectivity:
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+        failover_routes: [primary]
+    validation:
+      schema:
+        - {field: date, type: date, required: true}
+        - {field: region, type: string, required: true}
+        - {field: category, type: string, required: true}
+        - {field: title, type: string, required: true}
+        - {field: source_url, type: url, required: true}
+      policies: [require_source_url, require_https_url, dora_resilience_required]
+    production_id: {prefix: WTF, key_fields: [title, date]}
+    archive: {write_once: true, retention_years: 8, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_watch_feed, allowed_roles: [analyst]}
+
+  - id: news_feed
+    title: Nachrichten-Feed
+    connection:
+      source: {protocol: file, location: catalog/sample_data/news_feed.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: [DSA]
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    validation:
+      schema:
+        - {field: published, type: datetime, required: true}
+        - {field: source, type: string, required: true}
+        - {field: headline, type: string, required: true}
+        - {field: source_url, type: url, required: true}
+      policies: [require_source_url]
+    production_id: {prefix: NWS, key_fields: [headline, published]}
+    archive: {write_once: true, retention_years: 3, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_news_feed, allowed_roles: [read_only, analyst]}
+
+  - id: job_board
+    title: Stellenboerse Data Center
+    connection:
+      source: {protocol: file, location: catalog/sample_data/job_board.jsonl, format: jsonl}
+      isolation_zone: z3_confidential
+    data_classification: confidential
+    regulatory_framework: [GDPR]
+    identity_mapping: {actor: human, proof: eudi_wallet}
+    connectivity:
+      transport: tls
+      certificate: internal_ca
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 30}
+        failover_routes: [primary]
+    validation:
+      schema:
+        - {field: company, type: string, required: true}
+        - {field: title, type: string, required: true}
+        - {field: location, type: string, required: false}
+        - {field: posted, type: date, required: false}
+        - {field: apply_url, type: url, required: true}
+      policies: [require_source_url, pii_minimization]
+    production_id: {prefix: JOB, key_fields: [company, title, location]}
+    archive: {write_once: true, retention_years: 2, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_job_board, allowed_roles: [operator]}
+
+  - id: data_sources
+    title: Register oeffentlicher Datenquellen
+    connection:
+      source: {protocol: file, location: catalog/sample_data/data_sources.jsonl, format: jsonl}
+      isolation_zone: z1_public
+    data_classification: public
+    regulatory_framework: [eIDAS2]
+    identity_mapping: {actor: institution, proof: public_unsigned}
+    validation:
+      schema:
+        - {field: name, type: string, required: true}
+        - {field: publisher, type: string, required: true}
+        - {field: category, type: string, required: false}
+        - {field: access, type: string, required: true}
+        - {field: url, type: url, required: true}
+      policies: [require_https_url]
+    production_id: {prefix: DSR, key_fields: [name, publisher]}
+    archive: {write_once: true, retention_years: 5, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_data_sources, allowed_roles: [read_only, analyst]}
+
+  - id: ripe_anchors
+    title: RIPE-Atlas-Messanker
+    connection:
+      source: {protocol: file, location: catalog/sample_data/ripe_anchors.jsonl, format: jsonl}
+      isolation_zone: z2_internal
+    data_classification: internal
+    regulatory_framework: [DORA]
+    identity_mapping: {actor: machine, proof: api_key, credential_ref: "env:RIPE_ATLAS_API_KEY"}
+    connectivity:
+      resilience:
+        circuit_breaker: {failure_threshold: 2, reset_timeout_s: 45}
+        failover_routes: [primary]
+    validation:
+      schema:
+        - {field: fqdn, type: string, required: true}
+        - {field: city, type: string, required: false}
+        - {field: country, type: string, required: true}
+        - {field: asn, type: number, required: true}
+        - {field: ipv4, type: ipv4, required: false}
+      policies: [require_region, dora_resilience_required]
+    production_id: {prefix: RPA, key_fields: [fqdn]}
+    archive: {write_once: true, retention_years: 5, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_ripe_anchors, allowed_roles: [analyst]}
+
+  # ------------------------------------------------------------------
+  # Deklarierte externe Datenstroeme (stark regulierte Anbindungen)
+  # Diese Endpunkte werden nicht automatisch aufgerufen; der Katalog
+  # beschreibt Bindung, Transport-Profil und Identity-Mapping.
+  # ------------------------------------------------------------------
+  - id: open_banking_psd2
+    title: Open-Banking-Kontoinformationen (PSD2 XS2A)
+    connection:
+      source:
+        protocol: rest
+        endpoint: "https://api.bank.example/psd2/v2/accounts"
+        format: json
+        credential_ref: "env:PSD2_QWAC_CLIENT_CERT"
+      isolation_zone: z4_strict
+    data_classification: strictly_confidential
+    regulatory_framework: [PSD2, GDPR, DORA]
+    identity_mapping: {actor: institution, proof: qwac, credential_ref: "env:PSD2_QWAC_CLIENT_CERT"}
+    connectivity:
+      transport: mtls
+      certificate: qwac
+      resilience:
+        circuit_breaker: {failure_threshold: 2, reset_timeout_s: 60}
+        failover_routes: [primary, secondary_a, secondary_b]
+    validation:
+      schema:
+        - {field: iban, type: string, required: true}
+        - {field: currency, type: string, required: true}
+        - {field: consent_id, type: string, required: true}
+      policies: [require_https_url, pii_minimization, dora_resilience_required]
+    production_id: {prefix: PSP, key_fields: [iban, consent_id]}
+    archive: {write_once: true, retention_years: 10, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_psd2_accounts, allowed_roles: [operator]}
+
+  - id: casp_mica_registry
+    title: CASP-Register nach MiCA
+    connection:
+      source:
+        protocol: rest
+        endpoint: "https://casp-node.example/mica/v1/registry"
+        format: json
+        credential_ref: "env:MICA_CASP_API_KEY"
+      isolation_zone: z3_confidential
+    data_classification: confidential
+    regulatory_framework: [MiCA, GDPR]
+    identity_mapping: {actor: institution, proof: qwac, credential_ref: "env:MICA_CASP_API_KEY"}
+    connectivity:
+      transport: mtls
+      certificate: qwac
+      resilience:
+        circuit_breaker: {failure_threshold: 3, reset_timeout_s: 45}
+        failover_routes: [primary, secondary_a]
+    validation:
+      schema:
+        - {field: casp_id, type: string, required: true}
+        - {field: licence_status, type: string, required: true}
+        - {field: jurisdiction, type: string, required: true}
+      policies: [require_https_url]
+    production_id: {prefix: CASP, key_fields: [casp_id]}
+    archive: {write_once: true, retention_years: 10, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_mica_registry, allowed_roles: [analyst, operator]}
+
+  - id: settlement_iso20022
+    title: Zahlungsverkehr-Settlement (ISO 20022)
+    connection:
+      source:
+        protocol: iso20022
+        endpoint: "iso20022://clearing.example/pacs.008"
+        format: xml
+        credential_ref: "env:ISO20022_CLEARING_ID"
+      isolation_zone: z4_strict
+    data_classification: strictly_confidential
+    regulatory_framework: [PSD2, DORA]
+    identity_mapping: {actor: institution, proof: iso20022_clearing_id, credential_ref: "env:ISO20022_CLEARING_ID"}
+    connectivity:
+      transport: mtls
+      certificate: qwac
+      resilience:
+        circuit_breaker: {failure_threshold: 1, reset_timeout_s: 120}
+        failover_routes: [primary, secondary_a, secondary_b]
+    validation:
+      schema:
+        - {field: msg_id, type: string, required: true}
+        - {field: end_to_end_id, type: string, required: true}
+        - {field: amount, type: number, required: true}
+        - {field: currency, type: string, required: true}
+      policies: [dora_resilience_required]
+    production_id: {prefix: STL, key_fields: [msg_id, end_to_end_id]}
+    archive: {write_once: true, retention_years: 10, registry_directory: true}
+    mcp: {expose: true, tool_name: catalog_query_settlement, allowed_roles: [operator]}

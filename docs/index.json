@@ -1,15 +1,15 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 358,
+  "files": 390,
   "binary_files": 16,
-  "lines": 101885,
-  "code_lines": 89039,
-  "blank_lines": 12846,
-  "blocks": 11903,
-  "words": 480135,
-  "characters": 5094173,
-  "bytes": 7952915,
+  "lines": 104724,
+  "code_lines": 91495,
+  "blank_lines": 13229,
+  "blocks": 12229,
+  "words": 492554,
+  "characters": 5230402,
+  "bytes": 8089280,
   "by_category": {
     "concept-corpus": {
       "files": 51,
@@ -19,18 +19,18 @@
       "bytes": 5322298
     },
     "documentation": {
-      "files": 24,
-      "lines": 34598,
-      "blocks": 306,
-      "words": 91664,
-      "bytes": 1499286
+      "files": 25,
+      "lines": 34724,
+      "blocks": 336,
+      "words": 92174,
+      "bytes": 1504850
     },
     "root": {
-      "files": 24,
-      "lines": 11948,
-      "blocks": 2276,
-      "words": 49574,
-      "bytes": 518383
+      "files": 54,
+      "lines": 14362,
+      "blocks": 2535,
+      "words": 60612,
+      "bytes": 638533
     },
     "session-archives": {
       "files": 47,
@@ -55,10 +55,17 @@
     },
     "tooling": {
       "files": 12,
-      "lines": 1642,
+      "lines": 1658,
       "blocks": 189,
-      "words": 5555,
-      "bytes": 53437
+      "words": 5591,
+      "bytes": 53842
+    },
+    "tests": {
+      "files": 13,
+      "lines": 1623,
+      "blocks": 221,
+      "words": 4555,
+      "bytes": 54758
     },
     "deploy-pages": {
       "files": 6,
@@ -66,13 +73,6 @@
       "blocks": 99,
       "words": 4067,
       "bytes": 47009
-    },
-    "tests": {
-      "files": 12,
-      "lines": 1340,
-      "blocks": 184,
-      "words": 3720,
-      "bytes": 44512
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -140,11 +140,11 @@
       "bytes": 1295366
     },
     ".txt": {
-      "files": 7,
-      "lines": 25632,
-      "blocks": 6692,
-      "words": 135092,
-      "bytes": 1320500
+      "files": 12,
+      "lines": 25754,
+      "blocks": 6697,
+      "words": 135499,
+      "bytes": 1323608
     },
     ".html": {
       "files": 32,
@@ -154,18 +154,18 @@
       "bytes": 1525926
     },
     ".py": {
-      "files": 141,
-      "lines": 14473,
-      "blocks": 1948,
-      "words": 44041,
-      "bytes": 482932
+      "files": 153,
+      "lines": 16522,
+      "blocks": 2204,
+      "words": 50390,
+      "bytes": 552930
     },
     ".md": {
-      "files": 38,
-      "lines": 3873,
-      "blocks": 781,
-      "words": 24983,
-      "bytes": 256403
+      "files": 39,
+      "lines": 4018,
+      "blocks": 815,
+      "words": 25601,
+      "bytes": 262848
     },
     ".sh": {
       "files": 95,
@@ -174,26 +174,26 @@
       "words": 10620,
       "bytes": 92471
     },
-    "<none>": {
-      "files": 3,
-      "lines": 643,
-      "blocks": 212,
-      "words": 3716,
-      "bytes": 36219
-    },
     ".yaml": {
-      "files": 11,
-      "lines": 277,
-      "blocks": 25,
-      "words": 596,
-      "bytes": 7045
+      "files": 12,
+      "lines": 683,
+      "blocks": 43,
+      "words": 2070,
+      "bytes": 25297
+    },
+    "<none>": {
+      "files": 4,
+      "lines": 664,
+      "blocks": 213,
+      "words": 3768,
+      "bytes": 36862
     },
     ".jsonl": {
-      "files": 1,
-      "lines": 195,
-      "blocks": 1,
-      "words": 9547,
-      "bytes": 124119
+      "files": 13,
+      "lines": 291,
+      "blocks": 13,
+      "words": 13066,
+      "bytes": 162038
     },
     ".toml": {
       "files": 3,
@@ -263,7 +263,7 @@
     ],
     [
       "class",
-      3771
+      3802
     ],
     [
       "div",
@@ -271,63 +271,67 @@
     ],
     [
       "https",
-      2604
+      2672
     ],
     [
       "com",
-      2309
+      2353
     ],
     [
       "finance",
-      2146
+      2194
     ],
     [
       "github",
       2085
     ],
     [
+      "src",
+      2054
+    ],
+    [
       "für",
       2020
     ],
     [
-      "src",
-      1952
+      "str",
+      1826
     ],
     [
       "ist",
-      1778
-    ],
-    [
-      "str",
-      1623
+      1790
     ],
     [
       "agent",
       1493
     ],
     [
+      "true",
+      1474
+    ],
+    [
       "name",
-      1417
+      1457
+    ],
+    [
+      "import",
+      1419
     ],
     [
       "ein",
-      1377
+      1386
     ],
     [
       "deploy",
       1325
     ],
     [
-      "import",
-      1324
-    ],
-    [
-      "true",
-      1321
-    ],
-    [
       "mit",
-      1308
+      1315
+    ],
+    [
+      "return",
+      1236
     ],
     [
       "log",
@@ -335,31 +339,31 @@
     ],
     [
       "eine",
-      1160
+      1170
     ],
     [
       "als",
-      1153
-    ],
-    [
-      "return",
-      1153
-    ],
-    [
-      "tools",
-      1103
+      1165
     ],
     [
       "def",
-      1086
+      1160
+    ],
+    [
+      "tools",
+      1106
     ],
     [
       "system",
-      1004
+      1018
     ],
     [
       "auf",
-      988
+      998
+    ],
+    [
+      "json",
+      975
     ],
     [
       "echo",
@@ -367,35 +371,31 @@
     ],
     [
       "oder",
-      945
-    ],
-    [
-      "json",
-      924
-    ],
-    [
-      "text",
-      916
-    ],
-    [
-      "html",
-      905
-    ],
-    [
-      "health",
-      901
-    ],
-    [
-      "compliance",
-      895
-    ],
-    [
-      "data",
-      862
+      953
     ],
     [
       "path",
-      840
+      949
+    ],
+    [
+      "data",
+      928
+    ],
+    [
+      "text",
+      925
+    ],
+    [
+      "html",
+      908
+    ],
+    [
+      "compliance",
+      904
+    ],
+    [
+      "health",
+      902
     ],
     [
       "quot",
@@ -411,7 +411,7 @@
     ],
     [
       "dev",
-      748
+      754
     ],
     [
       "rem",
@@ -419,23 +419,27 @@
     ],
     [
       "von",
-      730
+      731
     ],
     [
       "section",
       719
     ],
     [
+      "nicht",
+      702
+    ],
+    [
       "null",
       701
     ],
     [
-      "nicht",
-      687
-    ],
-    [
       "failures",
       685
+    ],
+    [
+      "false",
+      682
     ],
     [
       "tasks_done",
@@ -446,12 +450,12 @@
       682
     ],
     [
-      "busy_s",
-      672
+      "wird",
+      674
     ],
     [
-      "wird",
-      667
+      "busy_s",
+      672
     ],
     [
       "asset",
@@ -466,32 +470,28 @@
       644
     ],
     [
-      "false",
-      638
+      "aus",
+      637
     ],
     [
-      "aus",
-      630
+      "werden",
+      633
+    ],
+    [
+      "status",
+      625
+    ],
+    [
+      "keine",
+      623
     ],
     [
       "var",
       622
     ],
     [
-      "keine",
-      617
-    ],
-    [
       "api",
-      615
-    ],
-    [
-      "werden",
-      615
-    ],
-    [
-      "txt",
-      596
+      620
     ]
   ],
   "file_index": [
@@ -1088,23 +1088,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 317,
-      "lines": 27,
-      "code_lines": 27,
+      "bytes": 323,
+      "lines": 28,
+      "code_lines": 28,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 36,
-      "unique_words": 30,
-      "characters": 317,
-      "sha256": "62f0fea0be97993618c8e3e0cfbfbffbe6d0b2f7ac0ccb56a1d8cb38d0522739",
+      "words": 37,
+      "unique_words": 31,
+      "characters": 323,
+      "sha256": "194b6fee09bac35fff207a723bcd079f619295f3a7d8ba881b20113607e24fac",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 27,
-          "lines": 27,
-          "words": 36,
+          "end_line": 28,
+          "lines": 28,
+          "words": 37,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -2203,15 +2203,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 2460,
-      "lines": 59,
-      "code_lines": 47,
-      "blank_lines": 12,
-      "blocks": 13,
-      "words": 293,
-      "unique_words": 160,
-      "characters": 2445,
-      "sha256": "430b193f9e595296c0c37c76430b7fac4e2b59577bd7810bc8a134c482577bc8",
+      "bytes": 3341,
+      "lines": 78,
+      "code_lines": 62,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 401,
+      "unique_words": 213,
+      "characters": 3322,
+      "sha256": "e435d6c54bbb0f6452b17a814393d09faf2526f4fb648b458775e638ec502f0a",
       "binary": false,
       "block_index": [
         {
@@ -2291,29 +2291,61 @@
           "start_line": 39,
           "end_line": 39,
           "lines": 1,
-          "words": 2,
-          "heading": "## Quality gate"
+          "words": 3,
+          "heading": "## Universal Compliance Orchestrator"
         },
         {
           "index": 11,
           "start_line": 41,
-          "end_line": 50,
+          "end_line": 48,
+          "lines": 8,
+          "words": 69,
+          "heading": "`src/arch_pipeline` turns the architecture catalog into an auditable data"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 53,
+          "lines": 4,
+          "words": 19,
+          "heading": "```bash"
+        },
+        {
+          "index": 13,
+          "start_line": 55,
+          "end_line": 56,
+          "lines": 2,
+          "words": 17,
+          "heading": "Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`"
+        },
+        {
+          "index": 14,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Quality gate"
+        },
+        {
+          "index": 15,
+          "start_line": 60,
+          "end_line": 69,
           "lines": 10,
           "words": 37,
           "heading": "```bash"
         },
         {
-          "index": 12,
-          "start_line": 52,
-          "end_line": 54,
+          "index": 16,
+          "start_line": 71,
+          "end_line": 73,
           "lines": 3,
           "words": 31,
           "heading": "Run the gate in this order: redaction, complete build, index generation and"
         },
         {
-          "index": 13,
-          "start_line": 56,
-          "end_line": 59,
+          "index": 17,
+          "start_line": 75,
+          "end_line": 78,
           "lines": 4,
           "words": 31,
           "heading": "Runtime credentials are read from the environment and never serialized into"
@@ -8143,6 +8175,467 @@
           "lines": 3,
           "words": 10,
           "heading": "glob = EuPremiumGlob()"
+        }
+      ]
+    },
+    {
+      "path": "catalog/architecture_catalog.yaml",
+      "category": "root",
+      "suffix": ".yaml",
+      "bytes": 18252,
+      "lines": 406,
+      "code_lines": 389,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 1474,
+      "unique_words": 318,
+      "characters": 18250,
+      "sha256": "521119e80d850af5bd584773d1db6d98a62a0ac445214adcbaa3383eebb04d71",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 17,
+          "lines": 17,
+          "words": 81,
+          "heading": "# Architektur-Katalog — Compliance-Manifest / Single Source of Truth"
+        },
+        {
+          "index": 2,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 7,
+          "heading": "catalog_version: \"1.0\""
+        },
+        {
+          "index": 3,
+          "start_line": 23,
+          "end_line": 37,
+          "lines": 15,
+          "words": 24,
+          "heading": "defaults:"
+        },
+        {
+          "index": 4,
+          "start_line": 39,
+          "end_line": 69,
+          "lines": 31,
+          "words": 119,
+          "heading": "streams:"
+        },
+        {
+          "index": 5,
+          "start_line": 71,
+          "end_line": 88,
+          "lines": 18,
+          "words": 74,
+          "heading": "- id: country_capacity"
+        },
+        {
+          "index": 6,
+          "start_line": 90,
+          "end_line": 114,
+          "lines": 25,
+          "words": 98,
+          "heading": "- id: grid_demand"
+        },
+        {
+          "index": 7,
+          "start_line": 116,
+          "end_line": 136,
+          "lines": 21,
+          "words": 79,
+          "heading": "- id: generation_capacity"
+        },
+        {
+          "index": 8,
+          "start_line": 138,
+          "end_line": 156,
+          "lines": 19,
+          "words": 80,
+          "heading": "- id: hpc_systems"
+        },
+        {
+          "index": 9,
+          "start_line": 158,
+          "end_line": 176,
+          "lines": 19,
+          "words": 84,
+          "heading": "- id: space_compute"
+        },
+        {
+          "index": 10,
+          "start_line": 178,
+          "end_line": 203,
+          "lines": 26,
+          "words": 101,
+          "heading": "- id: permits"
+        },
+        {
+          "index": 11,
+          "start_line": 205,
+          "end_line": 227,
+          "lines": 23,
+          "words": 90,
+          "heading": "- id: watch_feed"
+        },
+        {
+          "index": 12,
+          "start_line": 229,
+          "end_line": 246,
+          "lines": 18,
+          "words": 74,
+          "heading": "- id: news_feed"
+        },
+        {
+          "index": 13,
+          "start_line": 248,
+          "end_line": 272,
+          "lines": 25,
+          "words": 94,
+          "heading": "- id: job_board"
+        },
+        {
+          "index": 14,
+          "start_line": 274,
+          "end_line": 292,
+          "lines": 19,
+          "words": 82,
+          "heading": "- id: data_sources"
+        },
+        {
+          "index": 15,
+          "start_line": 294,
+          "end_line": 316,
+          "lines": 23,
+          "words": 89,
+          "heading": "- id: ripe_anchors"
+        },
+        {
+          "index": 16,
+          "start_line": 318,
+          "end_line": 349,
+          "lines": 32,
+          "words": 114,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 17,
+          "start_line": 351,
+          "end_line": 377,
+          "lines": 27,
+          "words": 90,
+          "heading": "- id: casp_mica_registry"
+        },
+        {
+          "index": 18,
+          "start_line": 379,
+          "end_line": 406,
+          "lines": 28,
+          "words": 94,
+          "heading": "- id: settlement_iso20022"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/country_capacity.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 867,
+      "lines": 10,
+      "code_lines": 10,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 52,
+      "unique_words": 15,
+      "characters": 867,
+      "sha256": "1792b44506cd9bd5f3f3ea25cf820584b12f5d1a049f711a257566f28f9b22a8",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 10,
+          "lines": 10,
+          "words": 52,
+          "heading": "{\"country\": \"United States\", \"facilities\": \"11135\", \"disclosed_mw\": \"247423\", \"operators\": \"2230\"}"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/data_sources.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 3135,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 335,
+      "unique_words": 161,
+      "characters": 3133,
+      "sha256": "dba69bc2d5a13c3cdcc9169ff16b1061de8c4eeba7ec1fe53d4408a12fc5ed5f",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 335,
+          "heading": "{\"name\": \"Virginia DEQ issued air permits for data centers\", \"publisher\": \"Virginia Department of Environmental Quality\""
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/facilities.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 10212,
+      "lines": 12,
+      "code_lines": 12,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 907,
+      "unique_words": 233,
+      "characters": 10186,
+      "sha256": "3ef7d3d63fe09a2fe4e9cee51570fed8428152e85a053b1b3f62165e8421f37b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 12,
+          "lines": 12,
+          "words": 907,
+          "heading": "{\"facility\": \"Project Tembo\", \"operator\": \"Crusoe\", \"owner\": \"Crusoe\", \"raw_status\": \"suspended\", \"lifecycle\": \"Cancelle"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/generation_capacity.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 504,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 43,
+      "unique_words": 11,
+      "characters": 504,
+      "sha256": "8cf218486af4c60aa43d3a31a40cd4d24ec4eeae83f1530b406c18de2b971737",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 43,
+          "heading": "{\"region\": \"PJM\", \"fuel\": \"Natural Gas\", \"nameplate_mw\": \"104210\"}"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/grid_demand.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 972,
+      "lines": 7,
+      "code_lines": 7,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 63,
+      "unique_words": 18,
+      "characters": 972,
+      "sha256": "a8c6746577c0a9f702f5b0aed2e780d20e17fb00564e63b9b4c65d6c931b6488",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 7,
+          "lines": 7,
+          "words": 63,
+          "heading": "{\"region\": \"PJM\", \"hours\": \"1301\", \"peak_mw\": \"159046\", \"avg_mw\": \"110844\", \"first_hour\": \"2026-07-08T01\", \"latest_hour\""
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/hpc_systems.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 1853,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 172,
+      "unique_words": 43,
+      "characters": 1853,
+      "sha256": "9107ff10643d3ce502864f820a486e270c324eb5259ca103f3fe6a003478bb05",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 172,
+          "heading": "{\"list\": \"2008-06\", \"rank\": \"1\", \"system\": \"Roadrunner\", \"site\": \"DOE/NNSA/LANL\", \"country\": \"United States\", \"rmax_tflo"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/job_board.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 2271,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 221,
+      "unique_words": 63,
+      "characters": 2271,
+      "sha256": "93805d890da1984391c7300e220a0a365c8b08d20fc91ee18d47c7264ce6e81d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 221,
+          "heading": "{\"company\": \"Salute Inc.\", \"title\": \"Site Director | Data Center | Relocation Assistance Available\", \"location\": \"Grand "
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/news_feed.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 3924,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 255,
+      "unique_words": 87,
+      "characters": 3908,
+      "sha256": "865f7c3aa0bfe231a734acddb4cf2e9e2b22f225000d77df228a2e80454fb7a5",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 255,
+          "heading": "{\"published\": \"2026-08-31T10:28:57+00:00\", \"source\": \"simplywall.st\", \"headline\": \"The Bull Case For Caterpillar (CAT) C"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/permits.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 1011,
+      "lines": 3,
+      "code_lines": 3,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 79,
+      "unique_words": 45,
+      "characters": 1011,
+      "sha256": "ad8c5179de28938d45076d457f7eb26e0fa6e30df98e3b7bb3ab393a333c00f2",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 79,
+          "heading": "{\"region\": \"ERCOT\", \"county\": \"Armstrong\", \"date\": \"2026-06-26\", \"applicant\": \"Ensign Infrastructure\", \"project\": \"Cruso"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/ripe_anchors.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 1764,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 147,
+      "unique_words": 39,
+      "characters": 1764,
+      "sha256": "62d5c47bfbc9b0734b4ff9fb2fc6eeb5e7b69e5e2e0676850a69ab883207be23",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 147,
+          "heading": "{\"fqdn\": \"ae-dxb-as15412-client.anchors.atlas.ripe.net\", \"city\": \"Dubai\", \"country\": \"AE\", \"network_as_holder\": \"Emirate"
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/space_compute.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 4737,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 513,
+      "unique_words": 237,
+      "characters": 4730,
+      "sha256": "3244350f566735288003177b130d2e81bfbfc549b606e712fcc5ad675b78545d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 513,
+          "heading": "{\"environment\": \"orbit\", \"program\": \"AWS Snowcone on Ax-1\", \"operator\": \"Axiom Space\", \"location\": \"International Space "
+        }
+      ]
+    },
+    {
+      "path": "catalog/sample_data/watch_feed.jsonl",
+      "category": "root",
+      "suffix": ".jsonl",
+      "bytes": 6669,
+      "lines": 8,
+      "code_lines": 8,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 732,
+      "unique_words": 375,
+      "characters": 6659,
+      "sha256": "1620b081731b7b0a769ded38791165cea24bf981b5d8ea9e9d4ca5e0099e9c1b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 732,
+          "heading": "{\"date\": \"2027-03-01\", \"region\": \"ERCOT\", \"category\": \"batch_zero_deadline\", \"title\": \"Batch Zero interconnection-agreem"
         }
       ]
     },
@@ -14379,7 +14872,7 @@
       "words": 329,
       "unique_words": 147,
       "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "sha256": "147799186b9d6e115c537a79672091a6f54b3ea50ba592409396a1d1c3a99e34",
       "binary": false,
       "block_index": [
         {
@@ -16667,6 +17160,263 @@
       ]
     },
     {
+      "path": "docs/arch_pipeline/ARCHITECTURE.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 5564,
+      "lines": 126,
+      "code_lines": 97,
+      "blank_lines": 29,
+      "blocks": 30,
+      "words": 510,
+      "unique_words": 330,
+      "characters": 5542,
+      "sha256": "8653905e667e65e9124f44e282eca8e932ed4e8131420d718c3ea40286027311",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Universeller Compliance-Orchestrierer (`src/arch_pipeline`)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 51,
+          "heading": "Die Uebertragung einer offenen Architektur auf stark regulierte Bereiche"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Der Architektur-Katalog als Compliance-Manifest"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 14,
+          "heading": "`catalog/architecture_catalog.yaml` beschreibt jeden Datenstrom vor seiner"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 26,
+          "lines": 11,
+          "words": 65,
+          "heading": "| Dimension | Inhalt |"
+        },
+        {
+          "index": 6,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Sechs-Schichten-Kette (Chain of Custody)"
+        },
+        {
+          "index": 7,
+          "start_line": 30,
+          "end_line": 38,
+          "lines": 9,
+          "words": 32,
+          "heading": "```"
+        },
+        {
+          "index": 8,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Schicht 1 — Connection (`connection.py`)"
+        },
+        {
+          "index": 9,
+          "start_line": 42,
+          "end_line": 46,
+          "lines": 5,
+          "words": 37,
+          "heading": "Lokale Quellen (`file`, `xlsx`) werden gelesen, gehasht und in eine"
+        },
+        {
+          "index": 10,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Schicht 2 — Connectivity (`connectivity.py`)"
+        },
+        {
+          "index": 11,
+          "start_line": 50,
+          "end_line": 51,
+          "lines": 2,
+          "words": 8,
+          "heading": "Erzeugt das Zero-Trust-Transportprofil und prueft die regulatorische"
+        },
+        {
+          "index": 12,
+          "start_line": 53,
+          "end_line": 58,
+          "lines": 6,
+          "words": 30,
+          "heading": "- `strictly_confidential` erzwingt `mtls` + qualifiziertes Zertifikat"
+        },
+        {
+          "index": 13,
+          "start_line": 60,
+          "end_line": 61,
+          "lines": 2,
+          "words": 13,
+          "heading": "Credential-Referenzen (`env:NAME`) werden auf Praesenz geprueft; Werte"
+        },
+        {
+          "index": 14,
+          "start_line": 63,
+          "end_line": 63,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Schicht 3 — Validation (`validation.py`)"
+        },
+        {
+          "index": 15,
+          "start_line": 65,
+          "end_line": 67,
+          "lines": 3,
+          "words": 21,
+          "heading": "Jeder Datensatz wird gegen das katalogisierte Schema (Pflichtfelder,"
+        },
+        {
+          "index": 16,
+          "start_line": 69,
+          "end_line": 70,
+          "lines": 2,
+          "words": 6,
+          "heading": "- `require_source_url`, `require_https_url`, `require_license`,"
+        },
+        {
+          "index": 17,
+          "start_line": 72,
+          "end_line": 73,
+          "lines": 2,
+          "words": 11,
+          "heading": "Verstoesse quarantaenisieren den einzelnen Datensatz (`quarantine/<id>.json`),"
+        },
+        {
+          "index": 18,
+          "start_line": 75,
+          "end_line": 75,
+          "lines": 1,
+          "words": 5,
+          "heading": "### Schicht 4 — Production ID (`production_id.py`)"
+        },
+        {
+          "index": 19,
+          "start_line": 77,
+          "end_line": 78,
+          "lines": 2,
+          "words": 16,
+          "heading": "`EUU-<PREFIX>-<YYYYMMDD>-<SHA256[:12]>` plus `uuid5` — deterministisch,"
+        },
+        {
+          "index": 20,
+          "start_line": 80,
+          "end_line": 80,
+          "lines": 1,
+          "words": 7,
+          "heading": "### Schicht 5 — Archive & Registry (`archive.py`, `chain.py`)"
+        },
+        {
+          "index": 21,
+          "start_line": 82,
+          "end_line": 87,
+          "lines": 6,
+          "words": 38,
+          "heading": "Bestandene Datensaetze gehen schreibgeschuetzt (WORM, `FileExistsError`"
+        },
+        {
+          "index": 22,
+          "start_line": 89,
+          "end_line": 89,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Schicht 6 — MCP-Exposition (`mcp_exposure.py`)"
+        },
+        {
+          "index": 23,
+          "start_line": 91,
+          "end_line": 94,
+          "lines": 4,
+          "words": 29,
+          "heading": "Pro exponiertem Strom wird ein Tool-Vertrag (`mcp_manifest.json`)"
+        },
+        {
+          "index": 24,
+          "start_line": 96,
+          "end_line": 96,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Aufruf"
+        },
+        {
+          "index": 25,
+          "start_line": 98,
+          "end_line": 102,
+          "lines": 5,
+          "words": 18,
+          "heading": "```bash"
+        },
+        {
+          "index": 26,
+          "start_line": 104,
+          "end_line": 106,
+          "lines": 3,
+          "words": 13,
+          "heading": "# Rueckverifikation von Kette und WORM-Archiv"
+        },
+        {
+          "index": 27,
+          "start_line": 108,
+          "end_line": 108,
+          "lines": 1,
+          "words": 3,
+          "heading": "Ergebnis-Artefakte je Lauf:"
+        },
+        {
+          "index": 28,
+          "start_line": 110,
+          "end_line": 118,
+          "lines": 9,
+          "words": 38,
+          "heading": "| Datei | Inhalt |"
+        },
+        {
+          "index": 29,
+          "start_line": 120,
+          "end_line": 120,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Statusmodell"
+        },
+        {
+          "index": 30,
+          "start_line": 122,
+          "end_line": 126,
+          "lines": 5,
+          "words": 25,
+          "heading": "- `GREEN` — alle Stroeme konform, Kette verifiziert."
+        }
+      ]
+    },
+    {
       "path": "docs/audit.html",
       "category": "documentation",
       "suffix": ".html",
@@ -16678,7 +17428,7 @@
       "words": 472,
       "unique_words": 159,
       "characters": 3491,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b",
+      "sha256": "f8c94134079fb852fbdef156c01805cd7107fd5a40de9f34b2c02ed7dea4dcc8",
       "binary": false,
       "block_index": [
         {
@@ -16728,7 +17478,7 @@
       "words": 329,
       "unique_words": 147,
       "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "sha256": "147799186b9d6e115c537a79672091a6f54b3ea50ba592409396a1d1c3a99e34",
       "binary": false,
       "block_index": [
         {
@@ -17677,7 +18427,7 @@
       "words": 247,
       "unique_words": 118,
       "characters": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e",
+      "sha256": "15ada9b7d5ac7663780d3e1125b67e4f220e0a93557129856ec70467ab02ad7c",
       "binary": false,
       "block_index": [
         {
@@ -17694,7 +18444,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-09-02T09:31:23.903161+00:00."
+          "heading": "Generated at 2026-09-23T08:56:17.562281+00:00."
         },
         {
           "index": 3,
@@ -17783,7 +18533,7 @@
       "words": 153,
       "unique_words": 93,
       "characters": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2",
+      "sha256": "d9402e72b216e724d12529523837d769b78dab873af6fb97fe91d08a79c10d8f",
       "binary": false,
       "block_index": [
         {
@@ -17800,7 +18550,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-09-02T09:31:23.903195+00:00."
+          "heading": "Last updated: 2026-09-23T08:56:17.562317+00:00."
         },
         {
           "index": 3,
@@ -91075,6 +91825,1945 @@
       ]
     },
     {
+      "path": "src/arch_pipeline/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 867,
+      "lines": 25,
+      "code_lines": 20,
+      "blank_lines": 5,
+      "blocks": 6,
+      "words": 76,
+      "unique_words": 60,
+      "characters": 867,
+      "sha256": "6603824e2cae5336531273115915ddb69042a8e56fbcbf438eb9b766d6b1d069",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Universeller Orchestrierer fuer regulierte Datenstroeme."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 21,
+          "heading": "Liest den Architektur-Katalog (``catalog/architecture_catalog.yaml``) als"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 8,
+          "lines": 2,
+          "words": 8,
+          "heading": "Connection -> Connectivity -> Validation -> Production ID"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 23,
+          "heading": "Sicherheitsprofil: lokal und nicht-destruktiv. Externe Endpunkte werden"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 12,
+          "heading": "from .catalog import ArchitectureCatalog, CatalogError, DataStream, load_catalog"
+        },
+        {
+          "index": 6,
+          "start_line": 18,
+          "end_line": 25,
+          "lines": 8,
+          "words": 7,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/__main__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3797,
+      "lines": 120,
+      "code_lines": 102,
+      "blank_lines": 18,
+      "blocks": 15,
+      "words": 336,
+      "unique_words": 142,
+      "characters": 3797,
+      "sha256": "d02a9c364b94b269dc0340f399376aca888a0d81f9f340f3e5cf62cb435ce7a4",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Kommandozeile des universellen Orchestrierers."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 12,
+          "heading": "python -m arch_pipeline run    [--catalog PATH] [--out DIR]"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 8,
+          "lines": 3,
+          "words": 7,
+          "heading": "Standard-Katalog: ``catalog/architecture_catalog.yaml`` relativ zum"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 10,
+          "heading": "import argparse"
+        },
+        {
+          "index": 6,
+          "start_line": 17,
+          "end_line": 19,
+          "lines": 3,
+          "words": 13,
+          "heading": "from .archive import WriteOnceArchive"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 5,
+          "heading": "REPO_ROOT = Path(__file__).resolve().parents[2]"
+        },
+        {
+          "index": 8,
+          "start_line": 24,
+          "end_line": 31,
+          "lines": 8,
+          "words": 37,
+          "heading": "def _cmd_run(args: argparse.Namespace) -> int:"
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 50,
+          "lines": 18,
+          "words": 45,
+          "heading": "orchestrator = PipelineOrchestrator(catalog, args.out, args.repo_root)"
+        },
+        {
+          "index": 10,
+          "start_line": 53,
+          "end_line": 79,
+          "lines": 27,
+          "words": 86,
+          "heading": "def _cmd_verify(args: argparse.Namespace) -> int:"
+        },
+        {
+          "index": 11,
+          "start_line": 82,
+          "end_line": 87,
+          "lines": 6,
+          "words": 21,
+          "heading": "def main() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 89,
+          "end_line": 105,
+          "lines": 17,
+          "words": 54,
+          "heading": "run = sub.add_parser(\"run\", help=\"Sechs-Schichten-Kette ausfuehren\")"
+        },
+        {
+          "index": 13,
+          "start_line": 107,
+          "end_line": 113,
+          "lines": 7,
+          "words": 26,
+          "heading": "ver = sub.add_parser(\"verify\", help=\"Kette und Write-Once-Archiv verifizieren\")"
+        },
+        {
+          "index": 14,
+          "start_line": 115,
+          "end_line": 116,
+          "lines": 2,
+          "words": 8,
+          "heading": "args = parser.parse_args()"
+        },
+        {
+          "index": 15,
+          "start_line": 119,
+          "end_line": 120,
+          "lines": 2,
+          "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/archive.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5114,
+      "lines": 156,
+      "code_lines": 132,
+      "blank_lines": 24,
+      "blocks": 21,
+      "words": 503,
+      "unique_words": 176,
+      "characters": 5110,
+      "sha256": "574af044dc0c4775534e548c2eb6368b306b875e08c9c78b8f442a9f614b3617",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Schicht 5: Archive & Registry — Write-Once-Speicherung und Directory-Anmeldung."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 44,
+          "heading": "Bestandene Datensaetze werden schreibgeschuetzt (Write Once, Read Many) im"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 18,
+          "lines": 6,
+          "words": 22,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 5,
+          "start_line": 20,
+          "end_line": 22,
+          "lines": 3,
+          "words": 13,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 6,
+          "start_line": 24,
+          "end_line": 24,
+          "lines": 1,
+          "words": 4,
+          "heading": "__all__ = [\"ArchiveEntry\", \"Registry\", \"WriteOnceArchive\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 5,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 40,
+          "lines": 10,
+          "words": 23,
+          "heading": "pid: str"
+        },
+        {
+          "index": 9,
+          "start_line": 43,
+          "end_line": 45,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 47,
+          "end_line": 55,
+          "lines": 9,
+          "words": 18,
+          "heading": "pid: str"
+        },
+        {
+          "index": 11,
+          "start_line": 58,
+          "end_line": 59,
+          "lines": 2,
+          "words": 8,
+          "heading": "class WriteOnceArchive:"
+        },
+        {
+          "index": 12,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 17,
+          "heading": "def __init__(self, root: str | Path):"
+        },
+        {
+          "index": 13,
+          "start_line": 65,
+          "end_line": 68,
+          "lines": 4,
+          "words": 22,
+          "heading": "def _entry_path(self, stream_id: str, pid: str) -> Path:"
+        },
+        {
+          "index": 14,
+          "start_line": 70,
+          "end_line": 97,
+          "lines": 28,
+          "words": 91,
+          "heading": "def store("
+        },
+        {
+          "index": 15,
+          "start_line": 99,
+          "end_line": 108,
+          "lines": 10,
+          "words": 61,
+          "heading": "def verify_entry(self, stream_id: str, pid: str) -> dict[str, Any]:"
+        },
+        {
+          "index": 16,
+          "start_line": 111,
+          "end_line": 112,
+          "lines": 2,
+          "words": 8,
+          "heading": "class Registry:"
+        },
+        {
+          "index": 17,
+          "start_line": 114,
+          "end_line": 121,
+          "lines": 8,
+          "words": 45,
+          "heading": "def __init__(self, path: str | Path):"
+        },
+        {
+          "index": 18,
+          "start_line": 123,
+          "end_line": 143,
+          "lines": 21,
+          "words": 57,
+          "heading": "def register("
+        },
+        {
+          "index": 19,
+          "start_line": 145,
+          "end_line": 149,
+          "lines": 5,
+          "words": 26,
+          "heading": "def flush(self) -> None:"
+        },
+        {
+          "index": 20,
+          "start_line": 151,
+          "end_line": 152,
+          "lines": 2,
+          "words": 12,
+          "heading": "def lookup(self, pid: str) -> RegistryRecord | None:"
+        },
+        {
+          "index": 21,
+          "start_line": 154,
+          "end_line": 156,
+          "lines": 3,
+          "words": 9,
+          "heading": "@property"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/catalog.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 11925,
+      "lines": 382,
+      "code_lines": 316,
+      "blank_lines": 66,
+      "blocks": 49,
+      "words": 1085,
+      "unique_words": 271,
+      "characters": 11925,
+      "sha256": "b1417273b4edc1c98843caa89a842121d7f115f122d3d5a4ce1b333c91a38368",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Architektur-Katalog: Parser und Validierung des Compliance-Manifests."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 24,
+          "heading": "Der Katalog ist die Single Source of Truth. Jeder Datenstrom traegt sein"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 13,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 2,
+          "heading": "import yaml"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 35,
+          "lines": 20,
+          "words": 19,
+          "heading": "__all__ = ["
+        },
+        {
+          "index": 7,
+          "start_line": 37,
+          "end_line": 54,
+          "lines": 18,
+          "words": 48,
+          "heading": "ALLOWED_CLASSIFICATIONS = frozenset({\"public\", \"internal\", \"confidential\", \"strictly_confidential\"})"
+        },
+        {
+          "index": 8,
+          "start_line": 57,
+          "end_line": 58,
+          "lines": 2,
+          "words": 10,
+          "heading": "class CatalogError(ValueError):"
+        },
+        {
+          "index": 9,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 10,
+          "start_line": 65,
+          "end_line": 70,
+          "lines": 6,
+          "words": 13,
+          "heading": "protocol: str"
+        },
+        {
+          "index": 11,
+          "start_line": 73,
+          "end_line": 75,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 12,
+          "start_line": 77,
+          "end_line": 78,
+          "lines": 2,
+          "words": 5,
+          "heading": "source: SourceSpec"
+        },
+        {
+          "index": 13,
+          "start_line": 81,
+          "end_line": 83,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 14,
+          "start_line": 85,
+          "end_line": 87,
+          "lines": 3,
+          "words": 7,
+          "heading": "failure_threshold: int = 3"
+        },
+        {
+          "index": 15,
+          "start_line": 90,
+          "end_line": 92,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 16,
+          "start_line": 94,
+          "end_line": 96,
+          "lines": 3,
+          "words": 11,
+          "heading": "transport: str = \"tls\""
+        },
+        {
+          "index": 17,
+          "start_line": 99,
+          "end_line": 101,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 18,
+          "start_line": 103,
+          "end_line": 105,
+          "lines": 3,
+          "words": 8,
+          "heading": "field: str"
+        },
+        {
+          "index": 19,
+          "start_line": 108,
+          "end_line": 110,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 20,
+          "start_line": 112,
+          "end_line": 113,
+          "lines": 2,
+          "words": 6,
+          "heading": "schema: tuple[SchemaField, ...] = ()"
+        },
+        {
+          "index": 21,
+          "start_line": 116,
+          "end_line": 118,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 22,
+          "start_line": 120,
+          "end_line": 122,
+          "lines": 3,
+          "words": 8,
+          "heading": "actor: str = \"machine\""
+        },
+        {
+          "index": 23,
+          "start_line": 125,
+          "end_line": 127,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 24,
+          "start_line": 129,
+          "end_line": 130,
+          "lines": 2,
+          "words": 6,
+          "heading": "prefix: str = \"GEN\""
+        },
+        {
+          "index": 25,
+          "start_line": 133,
+          "end_line": 135,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 26,
+          "start_line": 137,
+          "end_line": 139,
+          "lines": 3,
+          "words": 8,
+          "heading": "write_once: bool = True"
+        },
+        {
+          "index": 27,
+          "start_line": 142,
+          "end_line": 144,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 28,
+          "start_line": 146,
+          "end_line": 148,
+          "lines": 3,
+          "words": 9,
+          "heading": "expose: bool = False"
+        },
+        {
+          "index": 29,
+          "start_line": 151,
+          "end_line": 153,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 30,
+          "start_line": 155,
+          "end_line": 165,
+          "lines": 11,
+          "words": 23,
+          "heading": "id: str"
+        },
+        {
+          "index": 31,
+          "start_line": 167,
+          "end_line": 169,
+          "lines": 3,
+          "words": 12,
+          "heading": "@property"
+        },
+        {
+          "index": 32,
+          "start_line": 172,
+          "end_line": 174,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 33,
+          "start_line": 176,
+          "end_line": 180,
+          "lines": 5,
+          "words": 11,
+          "heading": "catalog_id: str"
+        },
+        {
+          "index": 34,
+          "start_line": 182,
+          "end_line": 186,
+          "lines": 5,
+          "words": 21,
+          "heading": "def stream(self, stream_id: str) -> DataStream:"
+        },
+        {
+          "index": 35,
+          "start_line": 189,
+          "end_line": 191,
+          "lines": 3,
+          "words": 16,
+          "heading": "def _expect(condition: bool, where: str, message: str) -> None:"
+        },
+        {
+          "index": 36,
+          "start_line": 194,
+          "end_line": 198,
+          "lines": 5,
+          "words": 31,
+          "heading": "def _str(value: Any, where: str, name: str, default: str = \"\") -> str:"
+        },
+        {
+          "index": 37,
+          "start_line": 201,
+          "end_line": 208,
+          "lines": 8,
+          "words": 36,
+          "heading": "def _resilience(raw: Any, where: str) -> ResilienceSpec:"
+        },
+        {
+          "index": 38,
+          "start_line": 211,
+          "end_line": 213,
+          "lines": 3,
+          "words": 30,
+          "heading": "def _parse_stream(raw: dict[str, Any], defaults: dict[str, Any]) -> DataStream:"
+        },
+        {
+          "index": 39,
+          "start_line": 215,
+          "end_line": 251,
+          "lines": 37,
+          "words": 120,
+          "heading": "conn_raw = raw.get(\"connection\", {}) or {}"
+        },
+        {
+          "index": 40,
+          "start_line": 253,
+          "end_line": 258,
+          "lines": 6,
+          "words": 15,
+          "heading": "classification = _str(raw.get(\"data_classification\"), where, \"data_classification\")"
+        },
+        {
+          "index": 41,
+          "start_line": 260,
+          "end_line": 262,
+          "lines": 3,
+          "words": 21,
+          "heading": "frameworks = tuple(str(f) for f in (raw.get(\"regulatory_framework\") or []))"
+        },
+        {
+          "index": 42,
+          "start_line": 264,
+          "end_line": 273,
+          "lines": 10,
+          "words": 43,
+          "heading": "ident_raw = raw.get(\"identity_mapping\", {}) or {}"
+        },
+        {
+          "index": 43,
+          "start_line": 275,
+          "end_line": 293,
+          "lines": 19,
+          "words": 57,
+          "heading": "conn_defaults = defaults.get(\"connectivity\", {}) or {}"
+        },
+        {
+          "index": 44,
+          "start_line": 295,
+          "end_line": 307,
+          "lines": 13,
+          "words": 47,
+          "heading": "val_raw = raw.get(\"validation\", {}) or {}"
+        },
+        {
+          "index": 45,
+          "start_line": 309,
+          "end_line": 313,
+          "lines": 5,
+          "words": 25,
+          "heading": "pid_raw = raw.get(\"production_id\", {}) or {}"
+        },
+        {
+          "index": 46,
+          "start_line": 315,
+          "end_line": 325,
+          "lines": 11,
+          "words": 38,
+          "heading": "arch_defaults = defaults.get(\"archive\", {}) or {}"
+        },
+        {
+          "index": 47,
+          "start_line": 327,
+          "end_line": 346,
+          "lines": 20,
+          "words": 71,
+          "heading": "mcp_defaults = defaults.get(\"mcp\", {}) or {}"
+        },
+        {
+          "index": 48,
+          "start_line": 348,
+          "end_line": 360,
+          "lines": 13,
+          "words": 34,
+          "heading": "return DataStream("
+        },
+        {
+          "index": 49,
+          "start_line": 363,
+          "end_line": 382,
+          "lines": 20,
+          "words": 116,
+          "heading": "def load_catalog(path: str | Path) -> ArchitectureCatalog:"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/chain.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4749,
+      "lines": 165,
+      "code_lines": 137,
+      "blank_lines": 28,
+      "blocks": 22,
+      "words": 458,
+      "unique_words": 146,
+      "characters": 4749,
+      "sha256": "5d89250e849029d9f7d45f3909bf7cf71484d5aee421257a81369a770e37b8cc",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Hash-verkettete Validierungskette (Chain of Custody)."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 18,
+          "heading": "Jeder Verarbeitungsschritt eines Datensatzes wird als Eintrag an die Kette"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 6,
+          "heading": "entry_hash = sha256(CHAIN_NODE_PREFIX + prev_hash + canon(entry))"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 10,
+          "lines": 3,
+          "words": 16,
+          "heading": "Die Domaenen-Trennung folgt dem Muster aus ``tools/provenance.py``; die"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 19,
+          "lines": 6,
+          "words": 22,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 28,
+          "lines": 8,
+          "words": 7,
+          "heading": "__all__ = ["
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 3,
+          "heading": "CHAIN_NODE_PREFIX = b\"eu-union-ai-pact:chain-node:\""
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 37,
+          "lines": 5,
+          "words": 23,
+          "heading": "def canonical(payload: dict[str, Any]) -> bytes:"
+        },
+        {
+          "index": 10,
+          "start_line": 40,
+          "end_line": 41,
+          "lines": 2,
+          "words": 10,
+          "heading": "def _digest(data: bytes) -> str:"
+        },
+        {
+          "index": 11,
+          "start_line": 44,
+          "end_line": 45,
+          "lines": 2,
+          "words": 7,
+          "heading": "def _genesis() -> str:"
+        },
+        {
+          "index": 12,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 2,
+          "heading": "GENESIS_HASH = _genesis()"
+        },
+        {
+          "index": 13,
+          "start_line": 51,
+          "end_line": 53,
+          "lines": 3,
+          "words": 7,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 14,
+          "start_line": 55,
+          "end_line": 64,
+          "lines": 10,
+          "words": 20,
+          "heading": "seq: int"
+        },
+        {
+          "index": 15,
+          "start_line": 66,
+          "end_line": 67,
+          "lines": 2,
+          "words": 14,
+          "heading": "def payload(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 16,
+          "start_line": 70,
+          "end_line": 71,
+          "lines": 2,
+          "words": 6,
+          "heading": "class ValidationChain:"
+        },
+        {
+          "index": 17,
+          "start_line": 73,
+          "end_line": 83,
+          "lines": 11,
+          "words": 53,
+          "heading": "def __init__(self, path: str | Path):"
+        },
+        {
+          "index": 18,
+          "start_line": 85,
+          "end_line": 87,
+          "lines": 3,
+          "words": 8,
+          "heading": "@property"
+        },
+        {
+          "index": 19,
+          "start_line": 89,
+          "end_line": 91,
+          "lines": 3,
+          "words": 8,
+          "heading": "@property"
+        },
+        {
+          "index": 20,
+          "start_line": 93,
+          "end_line": 120,
+          "lines": 28,
+          "words": 75,
+          "heading": "def append("
+        },
+        {
+          "index": 21,
+          "start_line": 122,
+          "end_line": 129,
+          "lines": 8,
+          "words": 29,
+          "heading": "def read_all(self) -> list[dict[str, Any]]:"
+        },
+        {
+          "index": 22,
+          "start_line": 132,
+          "end_line": 165,
+          "lines": 34,
+          "words": 115,
+          "heading": "def verify_chain(path: str | Path) -> dict[str, Any]:"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/connection.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4598,
+      "lines": 134,
+      "code_lines": 114,
+      "blank_lines": 20,
+      "blocks": 16,
+      "words": 481,
+      "unique_words": 194,
+      "characters": 4594,
+      "sha256": "d2caf7f528aabad074685b8f9599235b6b3f946540bd00468dc7fd9350eb35e8",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Schicht 1: Connection — Quell- und Zielbindung."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 37,
+          "heading": "Das Skript liest die im Katalog deklarierten Systemquellen aus und bindet"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 16,
+          "lines": 5,
+          "words": 17,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 5,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 4,
+          "heading": "__all__ = [\"ConnectionBinding\", \"bind_stream\", \"sha256_file\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "MAX_SOURCE_BYTES = 512 * 1024 * 1024"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 30,
+          "lines": 6,
+          "words": 22,
+          "heading": "def sha256_file(path: Path) -> str:"
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 35,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 37,
+          "end_line": 43,
+          "lines": 7,
+          "words": 23,
+          "heading": "stream_id: str"
+        },
+        {
+          "index": 11,
+          "start_line": 46,
+          "end_line": 49,
+          "lines": 4,
+          "words": 23,
+          "heading": "def _read_jsonl(path: Path) -> list[dict[str, Any]]:"
+        },
+        {
+          "index": 12,
+          "start_line": 52,
+          "end_line": 80,
+          "lines": 29,
+          "words": 126,
+          "heading": "def _read_xlsx(path: Path, sheet: str) -> list[dict[str, Any]]:"
+        },
+        {
+          "index": 13,
+          "start_line": 83,
+          "end_line": 84,
+          "lines": 2,
+          "words": 15,
+          "heading": "def bind_stream(stream: DataStream, workdir: Path, repo_root: Path) -> ConnectionBinding:"
+        },
+        {
+          "index": 14,
+          "start_line": 86,
+          "end_line": 99,
+          "lines": 14,
+          "words": 57,
+          "heading": "Erzeugt einen isolierten Arbeitsbereich ``workdir/streams/<id>``."
+        },
+        {
+          "index": 15,
+          "start_line": 101,
+          "end_line": 108,
+          "lines": 8,
+          "words": 33,
+          "heading": "if src.protocol not in (\"file\", \"xlsx\"):"
+        },
+        {
+          "index": 16,
+          "start_line": 110,
+          "end_line": 134,
+          "lines": 25,
+          "words": 101,
+          "heading": "source_path = (repo_root / src.location).resolve()"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/connectivity.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5094,
+      "lines": 131,
+      "code_lines": 113,
+      "blank_lines": 18,
+      "blocks": 16,
+      "words": 454,
+      "unique_words": 193,
+      "characters": 5090,
+      "sha256": "ec74909a9658dd51c6a250cc7e79cce89edc9d3c9587be8b2f86e7a3c96bbfb3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Schicht 2: Connectivity — Transport und Zero-Trust-Authentifizierung."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 33,
+          "heading": "Fuer regulierte Sektoren erzwingt der Katalog Mutual TLS (mTLS) mit"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 14,
+          "lines": 6,
+          "words": 35,
+          "heading": "Diese Schicht erzeugt das Transport-Profil und prueft die regulatorische"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 18,
+          "end_line": 19,
+          "lines": 2,
+          "words": 7,
+          "heading": "import os"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 3,
+          "heading": "__all__ = [\"TransportProfile\", \"establish_transport\"]"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 33,
+          "lines": 9,
+          "words": 19,
+          "heading": "_CLASSIFICATION_RANK = {"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 38,
+          "lines": 3,
+          "words": 7,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 40,
+          "end_line": 50,
+          "lines": 11,
+          "words": 37,
+          "heading": "stream_id: str"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 54,
+          "lines": 3,
+          "words": 9,
+          "heading": "@property"
+        },
+        {
+          "index": 12,
+          "start_line": 57,
+          "end_line": 61,
+          "lines": 5,
+          "words": 26,
+          "heading": "def _credential_ref_present(ref: str) -> bool:"
+        },
+        {
+          "index": 13,
+          "start_line": 64,
+          "end_line": 83,
+          "lines": 20,
+          "words": 56,
+          "heading": "def establish_transport(stream: DataStream) -> TransportProfile:"
+        },
+        {
+          "index": 14,
+          "start_line": 85,
+          "end_line": 94,
+          "lines": 10,
+          "words": 53,
+          "heading": "# Credential-Referenzen sammeln (Quelle + Identity-Mapping)."
+        },
+        {
+          "index": 15,
+          "start_line": 96,
+          "end_line": 96,
+          "lines": 1,
+          "words": 5,
+          "heading": "level = _CLASSIFICATION_RANK.get(stream.data_classification, 0)"
+        },
+        {
+          "index": 16,
+          "start_line": 98,
+          "end_line": 131,
+          "lines": 34,
+          "words": 151,
+          "heading": "# Regulatorische Mindestanforderungen an die Sicherungsklasse."
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/mcp_exposure.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3584,
+      "lines": 105,
+      "code_lines": 89,
+      "blank_lines": 16,
+      "blocks": 13,
+      "words": 323,
+      "unique_words": 164,
+      "characters": 3580,
+      "sha256": "5647a4a29305cc203f752bf3e3e571e33443481455064d051f40c1e039eff2f0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Schicht 6: MCP-Exposition — Agenten-Zugriff unter Audit-Traceability."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 51,
+          "heading": "Fuer jeden freigegebenen Datenstrom wird ein gepruefter MCP-Tool-Vertrag"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 17,
+          "lines": 5,
+          "words": 19,
+          "heading": "import json"
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 5,
+          "heading": "__all__ = [\"McpAuditLog\", \"McpToolContract\", \"build_manifest\", \"grant_check\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 26,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 28,
+          "end_line": 35,
+          "lines": 8,
+          "words": 20,
+          "heading": "name: str"
+        },
+        {
+          "index": 9,
+          "start_line": 38,
+          "end_line": 39,
+          "lines": 2,
+          "words": 8,
+          "heading": "class McpAuditLog:"
+        },
+        {
+          "index": 10,
+          "start_line": 41,
+          "end_line": 43,
+          "lines": 3,
+          "words": 18,
+          "heading": "def __init__(self, path: str | Path):"
+        },
+        {
+          "index": 11,
+          "start_line": 45,
+          "end_line": 55,
+          "lines": 11,
+          "words": 44,
+          "heading": "def record(self, event: str, stream: str, actor: str, detail: str) -> dict[str, Any]:"
+        },
+        {
+          "index": 12,
+          "start_line": 58,
+          "end_line": 89,
+          "lines": 32,
+          "words": 84,
+          "heading": "def build_manifest("
+        },
+        {
+          "index": 13,
+          "start_line": 92,
+          "end_line": 105,
+          "lines": 14,
+          "words": 53,
+          "heading": "def grant_check(contract: McpToolContract, role: str) -> dict[str, Any]:"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/orchestrator.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 11977,
+      "lines": 315,
+      "code_lines": 286,
+      "blank_lines": 29,
+      "blocks": 27,
+      "words": 973,
+      "unique_words": 290,
+      "characters": 11954,
+      "sha256": "8dcfd50ec9edcee777afa7b2337a9ebaffe9896c4efacf011c9baf7b27c63419",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Universeller Orchestrierer — Sechs-Schichten-Kette je Datenstrom."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 25,
+          "heading": "Der Orchestrator liest ausschliesslich den Architektur-Katalog und arbeitet"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 12,
+          "lines": 6,
+          "words": 24,
+          "heading": "1. Connection          Systembindung & Datenstrom-Isolierung"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 17,
+          "lines": 4,
+          "words": 23,
+          "heading": "Sicherer Fehlerzustand: Fehler in einer Schicht fuehren weder zu"
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 25,
+          "lines": 5,
+          "words": 21,
+          "heading": "import json"
+        },
+        {
+          "index": 7,
+          "start_line": 27,
+          "end_line": 34,
+          "lines": 8,
+          "words": 40,
+          "heading": "from .archive import Registry, WriteOnceArchive"
+        },
+        {
+          "index": 8,
+          "start_line": 36,
+          "end_line": 36,
+          "lines": 1,
+          "words": 4,
+          "heading": "__all__ = [\"PipelineOrchestrator\", \"RunReport\", \"StreamReport\"]"
+        },
+        {
+          "index": 9,
+          "start_line": 38,
+          "end_line": 45,
+          "lines": 8,
+          "words": 7,
+          "heading": "LAYERS = ("
+        },
+        {
+          "index": 10,
+          "start_line": 48,
+          "end_line": 50,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 63,
+          "lines": 12,
+          "words": 33,
+          "heading": "stream_id: str"
+        },
+        {
+          "index": 12,
+          "start_line": 66,
+          "end_line": 68,
+          "lines": 3,
+          "words": 6,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 13,
+          "start_line": 70,
+          "end_line": 80,
+          "lines": 11,
+          "words": 28,
+          "heading": "catalog_id: str"
+        },
+        {
+          "index": 14,
+          "start_line": 83,
+          "end_line": 84,
+          "lines": 2,
+          "words": 9,
+          "heading": "class PipelineOrchestrator:"
+        },
+        {
+          "index": 15,
+          "start_line": 86,
+          "end_line": 96,
+          "lines": 11,
+          "words": 65,
+          "heading": "def __init__(self, catalog: ArchitectureCatalog, out_dir: str | Path, repo_root: Path):"
+        },
+        {
+          "index": 16,
+          "start_line": 98,
+          "end_line": 99,
+          "lines": 2,
+          "words": 15,
+          "heading": "def _run_stream(self, stream: DataStream) -> StreamReport:"
+        },
+        {
+          "index": 17,
+          "start_line": 101,
+          "end_line": 115,
+          "lines": 15,
+          "words": 46,
+          "heading": "# Schicht 1 — Connection"
+        },
+        {
+          "index": 18,
+          "start_line": 117,
+          "end_line": 137,
+          "lines": 21,
+          "words": 67,
+          "heading": "# Schicht 2 — Connectivity"
+        },
+        {
+          "index": 19,
+          "start_line": 139,
+          "end_line": 153,
+          "lines": 15,
+          "words": 51,
+          "heading": "# Schicht 3 — Validation"
+        },
+        {
+          "index": 20,
+          "start_line": 155,
+          "end_line": 177,
+          "lines": 23,
+          "words": 81,
+          "heading": "# Schicht 4 + 5 — Production ID, Archive & Registry"
+        },
+        {
+          "index": 21,
+          "start_line": 179,
+          "end_line": 197,
+          "lines": 19,
+          "words": 44,
+          "heading": "# Schicht 6 — MCP-Exposition"
+        },
+        {
+          "index": 22,
+          "start_line": 199,
+          "end_line": 215,
+          "lines": 17,
+          "words": 42,
+          "heading": "def _write_quarantine("
+        },
+        {
+          "index": 23,
+          "start_line": 217,
+          "end_line": 233,
+          "lines": 17,
+          "words": 70,
+          "heading": "def run(self) -> RunReport:"
+        },
+        {
+          "index": 24,
+          "start_line": 235,
+          "end_line": 242,
+          "lines": 8,
+          "words": 35,
+          "heading": "self.registry.flush()"
+        },
+        {
+          "index": 25,
+          "start_line": 244,
+          "end_line": 258,
+          "lines": 15,
+          "words": 61,
+          "heading": "verification = verify_chain(self.chain.path)"
+        },
+        {
+          "index": 26,
+          "start_line": 260,
+          "end_line": 267,
+          "lines": 8,
+          "words": 28,
+          "heading": "(self.out_dir / \"report.json\").write_text("
+        },
+        {
+          "index": 27,
+          "start_line": 269,
+          "end_line": 315,
+          "lines": 47,
+          "words": 131,
+          "heading": "def _evidence("
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/production_id.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1991,
+      "lines": 60,
+      "code_lines": 44,
+      "blank_lines": 16,
+      "blocks": 14,
+      "words": 221,
+      "unique_words": 111,
+      "characters": 1987,
+      "sha256": "434343e58cf24faad3d2c8aa249302e680d98230c561159df965a49a06535cef",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Schicht 4: Vergabe unveraenderlicher Production IDs (PID)."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 9,
+          "heading": "Jeder Datensatz erhaelt eine global eindeutige, kryptografisch"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 7,
+          "lines": 2,
+          "words": 11,
+          "heading": "pid  = EUU-<prefix>-<YYYYMMDD>-<sha256(key_fields|record)[:12]>"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 28,
+          "heading": "Die ID ist deterministisch: gleiche Schluesselfelder ergeben dieselbe PID,"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 20,
+          "lines": 5,
+          "words": 16,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 23,
+          "lines": 2,
+          "words": 8,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 25,
+          "lines": 1,
+          "words": 5,
+          "heading": "__all__ = [\"PID_NAMESPACE\", \"ProductionId\", \"issue_pid\", \"record_hash\"]"
+        },
+        {
+          "index": 9,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 9,
+          "heading": "PID_NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, \"https://eu-union-ai-pact.eu/production-id\")"
+        },
+        {
+          "index": 10,
+          "start_line": 30,
+          "end_line": 32,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 11,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 6,
+          "heading": "pid: str"
+        },
+        {
+          "index": 12,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 17,
+          "heading": "def record_hash(record: dict[str, Any]) -> str:"
+        },
+        {
+          "index": 13,
+          "start_line": 44,
+          "end_line": 47,
+          "lines": 4,
+          "words": 19,
+          "heading": "def issue_pid("
+        },
+        {
+          "index": 14,
+          "start_line": 49,
+          "end_line": 60,
+          "lines": 12,
+          "words": 73,
+          "heading": "Schluesselbildung: die im Katalog deklarierten ``key_fields`` plus der"
+        }
+      ]
+    },
+    {
+      "path": "src/arch_pipeline/validation.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5651,
+      "lines": 157,
+      "code_lines": 132,
+      "blank_lines": 25,
+      "blocks": 20,
+      "words": 568,
+      "unique_words": 185,
+      "characters": 5647,
+      "sha256": "b14ac0a08bdf7d349a0604ea246bb3559b20ea7913b84886535420117ef9e924",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Schicht 3: Validation — Schema- und Policy-Pruefung."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 36,
+          "heading": "Eingehende Payloads werden am Eingangspunkt gegen das im Katalog definierte"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 13,
+          "lines": 3,
+          "words": 11,
+          "heading": "import re"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 8,
+          "heading": "from .catalog import DataStream"
+        },
+        {
+          "index": 6,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 4,
+          "heading": "__all__ = [\"RecordVerdict\", \"ValidationReport\", \"validate_records\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 24,
+          "lines": 5,
+          "words": 19,
+          "heading": "_EMAIL_RE = re.compile(r\"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\")"
+        },
+        {
+          "index": 8,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 7,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 31,
+          "end_line": 33,
+          "lines": 3,
+          "words": 12,
+          "heading": "index: int"
+        },
+        {
+          "index": 10,
+          "start_line": 36,
+          "end_line": 38,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 40,
+          "end_line": 42,
+          "lines": 3,
+          "words": 14,
+          "heading": "stream_id: str"
+        },
+        {
+          "index": 12,
+          "start_line": 44,
+          "end_line": 46,
+          "lines": 3,
+          "words": 15,
+          "heading": "@property"
+        },
+        {
+          "index": 13,
+          "start_line": 48,
+          "end_line": 50,
+          "lines": 3,
+          "words": 15,
+          "heading": "@property"
+        },
+        {
+          "index": 14,
+          "start_line": 53,
+          "end_line": 75,
+          "lines": 23,
+          "words": 92,
+          "heading": "def _check_type(value: Any, type_name: str) -> bool:"
+        },
+        {
+          "index": 15,
+          "start_line": 78,
+          "end_line": 83,
+          "lines": 6,
+          "words": 27,
+          "heading": "def _first_nonempty(record: dict[str, Any], keys: tuple[str, ...]) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 86,
+          "end_line": 121,
+          "lines": 36,
+          "words": 153,
+          "heading": "def _policy_failures("
+        },
+        {
+          "index": 17,
+          "start_line": 124,
+          "end_line": 130,
+          "lines": 7,
+          "words": 28,
+          "heading": "def validate_records("
+        },
+        {
+          "index": 18,
+          "start_line": 132,
+          "end_line": 134,
+          "lines": 3,
+          "words": 15,
+          "heading": "# Stromweite Regulatory-Pruefung (Transport-Profil aus Schicht 2)."
+        },
+        {
+          "index": 19,
+          "start_line": 136,
+          "end_line": 148,
+          "lines": 13,
+          "words": 79,
+          "heading": "for index, record in enumerate(records):"
+        },
+        {
+          "index": 20,
+          "start_line": 150,
+          "end_line": 157,
+          "lines": 8,
+          "words": 16,
+          "heading": "report.verdicts.append("
+        }
+      ]
+    },
+    {
       "path": "src/compliance/__init__.py",
       "category": "compliance",
       "suffix": ".py",
@@ -91587,6 +94276,155 @@
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/PKG-INFO",
+      "category": "root",
+      "suffix": "<none>",
+      "bytes": 637,
+      "lines": 20,
+      "code_lines": 20,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 51,
+      "unique_words": 30,
+      "characters": 637,
+      "sha256": "2a81daac95e72853fdb353691d8c7fc4c6841d74c58e030319e998798e327b72",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 20,
+          "lines": 20,
+          "words": 51,
+          "heading": "Metadata-Version: 2.4"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/SOURCES.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 2717,
+      "lines": 96,
+      "code_lines": 96,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 377,
+      "unique_words": 100,
+      "characters": 2717,
+      "sha256": "34a94e6e32ddd38d2dccf6a62ac5de9b89536c8b7d6c4688c952acfe42caa74a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 96,
+          "lines": 96,
+          "words": 377,
+          "heading": "README.md"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/dependency_links.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 1,
+      "lines": 1,
+      "code_lines": 0,
+      "blank_lines": 1,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "binary": false,
+      "block_index": []
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/entry_points.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 118,
+      "lines": 3,
+      "code_lines": 3,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 9,
+      "unique_words": 7,
+      "characters": 118,
+      "sha256": "83aa7f5006adecc8cfa0aa258ca60628ce08d319977b18ab55e85e9f36e406cb",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 9,
+          "heading": "[console_scripts]"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/requires.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 210,
+      "lines": 16,
+      "code_lines": 15,
+      "blank_lines": 1,
+      "blocks": 2,
+      "words": 15,
+      "unique_words": 15,
+      "characters": 210,
+      "sha256": "abdd0d1fa9b945772f309290c634790da2cf0b1047aa234166f0e36935ce4bc6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 10,
+          "lines": 10,
+          "words": 10,
+          "heading": "fastapi>=0.100.0"
+        },
+        {
+          "index": 2,
+          "start_line": 12,
+          "end_line": 16,
+          "lines": 5,
+          "words": 5,
+          "heading": "[dev]"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/top_level.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 62,
+      "lines": 6,
+      "code_lines": 6,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 6,
+      "unique_words": 6,
+      "characters": 62,
+      "sha256": "034f53030060ad602b436e1f78f759f7f42b4392a8bfcb78e4ef7ddaf0513453",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 6,
+          "lines": 6,
+          "words": 6,
+          "heading": "agentic_grid"
         }
       ]
     },
@@ -98633,6 +101471,319 @@
       ]
     },
     {
+      "path": "tests/test_arch_pipeline.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 10246,
+      "lines": 283,
+      "code_lines": 217,
+      "blank_lines": 66,
+      "blocks": 37,
+      "words": 835,
+      "unique_words": 225,
+      "characters": 10246,
+      "sha256": "367769b18b2deb1aeee375e3375d515cb48782158f924ccc2b0ff4d55c44b2a7",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "\"\"\"Tests fuer den universellen Compliance-Orchestrierer.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 6,
+          "lines": 2,
+          "words": 6,
+          "heading": "import json"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 9,
+          "lines": 2,
+          "words": 4,
+          "heading": "import pytest"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 19,
+          "lines": 9,
+          "words": 49,
+          "heading": "from arch_pipeline.archive import Registry, WriteOnceArchive"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 11,
+          "heading": "REPO_ROOT = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 55,
+          "lines": 31,
+          "words": 88,
+          "heading": "def _mini_catalog(tmp_path: Path, **overrides) -> Path:"
+        },
+        {
+          "index": 8,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 1,
+          "heading": "# --- Katalog -------------------------------------------------------------"
+        },
+        {
+          "index": 9,
+          "start_line": 61,
+          "end_line": 68,
+          "lines": 8,
+          "words": 32,
+          "heading": "def test_load_repository_catalog():"
+        },
+        {
+          "index": 10,
+          "start_line": 71,
+          "end_line": 74,
+          "lines": 4,
+          "words": 14,
+          "heading": "def test_catalog_rejects_unknown_framework(tmp_path):"
+        },
+        {
+          "index": 11,
+          "start_line": 77,
+          "end_line": 82,
+          "lines": 6,
+          "words": 18,
+          "heading": "def test_catalog_rejects_missing_location(tmp_path):"
+        },
+        {
+          "index": 12,
+          "start_line": 85,
+          "end_line": 88,
+          "lines": 4,
+          "words": 14,
+          "heading": "def test_catalog_rejects_unknown_classification(tmp_path):"
+        },
+        {
+          "index": 13,
+          "start_line": 91,
+          "end_line": 91,
+          "lines": 1,
+          "words": 2,
+          "heading": "# --- Schicht 1: Connection -------------------------------------------------"
+        },
+        {
+          "index": 14,
+          "start_line": 94,
+          "end_line": 99,
+          "lines": 6,
+          "words": 25,
+          "heading": "def test_connection_binds_local_source(tmp_path):"
+        },
+        {
+          "index": 15,
+          "start_line": 102,
+          "end_line": 107,
+          "lines": 6,
+          "words": 23,
+          "heading": "def test_connection_declares_external_source(tmp_path):"
+        },
+        {
+          "index": 16,
+          "start_line": 110,
+          "end_line": 115,
+          "lines": 6,
+          "words": 24,
+          "heading": "def test_connection_missing_file_is_error(tmp_path):"
+        },
+        {
+          "index": 17,
+          "start_line": 118,
+          "end_line": 118,
+          "lines": 1,
+          "words": 2,
+          "heading": "# --- Schicht 2: Connectivity ------------------------------------------------"
+        },
+        {
+          "index": 18,
+          "start_line": 121,
+          "end_line": 127,
+          "lines": 7,
+          "words": 22,
+          "heading": "def test_connectivity_strict_requires_mtls(tmp_path):"
+        },
+        {
+          "index": 19,
+          "start_line": 130,
+          "end_line": 135,
+          "lines": 6,
+          "words": 25,
+          "heading": "def test_connectivity_flags_missing_credentials(tmp_path):"
+        },
+        {
+          "index": 20,
+          "start_line": 138,
+          "end_line": 147,
+          "lines": 10,
+          "words": 32,
+          "heading": "def test_connectivity_dora_requires_failover(tmp_path):"
+        },
+        {
+          "index": 21,
+          "start_line": 150,
+          "end_line": 150,
+          "lines": 1,
+          "words": 2,
+          "heading": "# --- Schicht 3: Validation ---------------------------------------------------"
+        },
+        {
+          "index": 22,
+          "start_line": 153,
+          "end_line": 160,
+          "lines": 8,
+          "words": 33,
+          "heading": "def test_validation_quarantines_invalid_records(tmp_path):"
+        },
+        {
+          "index": 23,
+          "start_line": 163,
+          "end_line": 175,
+          "lines": 13,
+          "words": 35,
+          "heading": "def test_validation_type_check(tmp_path):"
+        },
+        {
+          "index": 24,
+          "start_line": 178,
+          "end_line": 178,
+          "lines": 1,
+          "words": 3,
+          "heading": "# --- Schicht 4: Production ID ------------------------------------------------"
+        },
+        {
+          "index": 25,
+          "start_line": 181,
+          "end_line": 189,
+          "lines": 9,
+          "words": 41,
+          "heading": "def test_pid_deterministic_and_bound_to_record(tmp_path):"
+        },
+        {
+          "index": 26,
+          "start_line": 192,
+          "end_line": 192,
+          "lines": 1,
+          "words": 3,
+          "heading": "# --- Schicht 5: Archive & Registry -------------------------------------------"
+        },
+        {
+          "index": 27,
+          "start_line": 195,
+          "end_line": 202,
+          "lines": 8,
+          "words": 35,
+          "heading": "def test_worm_archive_rejects_overwrite(tmp_path):"
+        },
+        {
+          "index": 28,
+          "start_line": 205,
+          "end_line": 215,
+          "lines": 11,
+          "words": 56,
+          "heading": "def test_worm_archive_detects_tamper(tmp_path):"
+        },
+        {
+          "index": 29,
+          "start_line": 218,
+          "end_line": 226,
+          "lines": 9,
+          "words": 41,
+          "heading": "def test_registry_roundtrip(tmp_path):"
+        },
+        {
+          "index": 30,
+          "start_line": 229,
+          "end_line": 229,
+          "lines": 1,
+          "words": 1,
+          "heading": "# --- Hash-Kette --------------------------------------------------------------"
+        },
+        {
+          "index": 31,
+          "start_line": 232,
+          "end_line": 237,
+          "lines": 6,
+          "words": 33,
+          "heading": "def test_chain_verifies_and_detects_tamper(tmp_path):"
+        },
+        {
+          "index": 32,
+          "start_line": 239,
+          "end_line": 245,
+          "lines": 7,
+          "words": 32,
+          "heading": "lines = (tmp_path / \"chain.jsonl\").read_text().splitlines()"
+        },
+        {
+          "index": 33,
+          "start_line": 248,
+          "end_line": 248,
+          "lines": 1,
+          "words": 2,
+          "heading": "# --- Schicht 6: MCP-Exposition -------------------------------------------------"
+        },
+        {
+          "index": 34,
+          "start_line": 251,
+          "end_line": 258,
+          "lines": 8,
+          "words": 34,
+          "heading": "def test_mcp_manifest_and_grants(tmp_path):"
+        },
+        {
+          "index": 35,
+          "start_line": 261,
+          "end_line": 261,
+          "lines": 1,
+          "words": 1,
+          "heading": "# --- End-to-End ----------------------------------------------------------------"
+        },
+        {
+          "index": 36,
+          "start_line": 264,
+          "end_line": 273,
+          "lines": 10,
+          "words": 45,
+          "heading": "def test_orchestrator_end_to_end(tmp_path):"
+        },
+        {
+          "index": 37,
+          "start_line": 276,
+          "end_line": 283,
+          "lines": 8,
+          "words": 37,
+          "heading": "def test_repository_catalog_end_to_end(tmp_path):"
+        }
+      ]
+    },
+    {
       "path": "tests/test_complete.py",
       "category": "tests",
       "suffix": ".py",
@@ -100585,15 +103736,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 2904,
-      "lines": 77,
-      "code_lines": 68,
+      "bytes": 3161,
+      "lines": 90,
+      "code_lines": 81,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 302,
-      "unique_words": 146,
-      "characters": 2903,
-      "sha256": "64bba167a5994cf426e09d756228281e5747598a822d518e80e43c7cb704e78e",
+      "words": 317,
+      "unique_words": 155,
+      "characters": 3160,
+      "sha256": "e5c1f0fc755c8afb054c14106d010f20dc78ce601d1ab39c9c156c0997f0e50a",
       "binary": false,
       "block_index": [
         {
@@ -100623,31 +103774,31 @@
         {
           "index": 4,
           "start_line": 10,
-          "end_line": 33,
-          "lines": 24,
-          "words": 122,
+          "end_line": 44,
+          "lines": 35,
+          "words": 131,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 36,
-          "end_line": 56,
-          "lines": 21,
-          "words": 89,
+          "start_line": 47,
+          "end_line": 69,
+          "lines": 23,
+          "words": 95,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 59,
-          "end_line": 73,
+          "start_line": 72,
+          "end_line": 86,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 76,
-          "end_line": 77,
+          "start_line": 89,
+          "end_line": 90,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -100827,15 +103978,15 @@
       "path": "tools/health_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 3285,
-      "lines": 109,
-      "code_lines": 95,
+      "bytes": 3417,
+      "lines": 111,
+      "code_lines": 97,
       "blank_lines": 14,
       "blocks": 9,
-      "words": 321,
-      "unique_words": 111,
-      "characters": 3285,
-      "sha256": "33478cb4e5ab4ed49e30d859729b51c73fada864bf0b21d9dfadc31c4e0cda8c",
+      "words": 341,
+      "unique_words": 122,
+      "characters": 3417,
+      "sha256": "3294527d01586623a63c74c4f0584734642f2577fe6ee6857d918e8d2c54ab1e",
       "binary": false,
       "block_index": [
         {
@@ -100889,23 +104040,23 @@
         {
           "index": 7,
           "start_line": 40,
-          "end_line": 87,
-          "lines": 48,
-          "words": 131,
+          "end_line": 89,
+          "lines": 50,
+          "words": 151,
           "heading": "def health_check(project_root: Path) -> HealthReport:"
         },
         {
           "index": 8,
-          "start_line": 90,
-          "end_line": 105,
+          "start_line": 92,
+          "end_line": 107,
           "lines": 16,
           "words": 81,
           "heading": "def main() -> int:"
         },
         {
           "index": 9,
-          "start_line": 108,
-          "end_line": 109,
+          "start_line": 110,
+          "end_line": 111,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -101213,15 +104364,15 @@
       "path": "tools/provenance.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 11110,
-      "lines": 326,
-      "code_lines": 280,
+      "bytes": 11126,
+      "lines": 327,
+      "code_lines": 281,
       "blank_lines": 46,
       "blocks": 34,
-      "words": 1107,
+      "words": 1108,
       "unique_words": 311,
-      "characters": 11103,
-      "sha256": "fd2ad03b3f503f6818a15be4cc930b19e5dcb119a4939d80f15b2b25785cea5c",
+      "characters": 11119,
+      "sha256": "6eb2c5f3b38288c30971d183f16ba6850334e0836054272a90276a152076e841",
       "binary": false,
       "block_index": [
         {
@@ -101299,199 +104450,199 @@
         {
           "index": 10,
           "start_line": 42,
-          "end_line": 53,
-          "lines": 12,
-          "words": 10,
+          "end_line": 54,
+          "lines": 13,
+          "words": 11,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 11,
-          "start_line": 55,
-          "end_line": 63,
+          "start_line": 56,
+          "end_line": 64,
           "lines": 9,
           "words": 32,
           "heading": "# Generated artefacts that embed the result of this tool are excluded from the"
         },
         {
           "index": 12,
-          "start_line": 65,
-          "end_line": 67,
+          "start_line": 66,
+          "end_line": 68,
           "lines": 3,
           "words": 15,
           "heading": "UUID_NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, \"https://eu-union-ai-pact.eu/provenance\")"
         },
         {
           "index": 13,
-          "start_line": 70,
-          "end_line": 72,
+          "start_line": 71,
+          "end_line": 73,
           "lines": 3,
           "words": 14,
           "heading": "@dataclass(frozen=True)"
         },
         {
           "index": 14,
-          "start_line": 74,
-          "end_line": 93,
+          "start_line": 75,
+          "end_line": 94,
           "lines": 20,
           "words": 90,
           "heading": "author: str = \"Daniel Pohl\""
         },
         {
           "index": 15,
-          "start_line": 96,
-          "end_line": 98,
+          "start_line": 97,
+          "end_line": 99,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 16,
-          "start_line": 100,
-          "end_line": 102,
+          "start_line": 101,
+          "end_line": 103,
           "lines": 3,
           "words": 6,
           "heading": "path: str"
         },
         {
           "index": 17,
-          "start_line": 105,
-          "end_line": 107,
+          "start_line": 106,
+          "end_line": 108,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 18,
-          "start_line": 109,
-          "end_line": 117,
+          "start_line": 110,
+          "end_line": 118,
           "lines": 9,
           "words": 22,
           "heading": "production_id: str"
         },
         {
           "index": 19,
-          "start_line": 120,
-          "end_line": 131,
+          "start_line": 121,
+          "end_line": 132,
           "lines": 12,
           "words": 44,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 20,
-          "start_line": 134,
-          "end_line": 140,
+          "start_line": 135,
+          "end_line": 141,
           "lines": 7,
           "words": 27,
           "heading": "def _leaf(path: str, payload: bytes) -> bytes:"
         },
         {
           "index": 21,
-          "start_line": 143,
-          "end_line": 159,
+          "start_line": 144,
+          "end_line": 160,
           "lines": 17,
           "words": 70,
           "heading": "def merkle_root(leaves: list[bytes]) -> str:"
         },
         {
           "index": 22,
-          "start_line": 162,
-          "end_line": 177,
+          "start_line": 163,
+          "end_line": 178,
           "lines": 16,
           "words": 61,
           "heading": "def build_provenance(root: Path, produced_on: date | None = None) -> Provenance:"
         },
         {
           "index": 23,
-          "start_line": 179,
-          "end_line": 191,
+          "start_line": 180,
+          "end_line": 192,
           "lines": 13,
           "words": 43,
           "heading": "root_hash = merkle_root(leaves)"
         },
         {
           "index": 24,
-          "start_line": 194,
-          "end_line": 206,
+          "start_line": 195,
+          "end_line": 207,
           "lines": 13,
           "words": 44,
           "heading": "def _identity_payload(record: Provenance) -> str:"
         },
         {
           "index": 25,
-          "start_line": 209,
-          "end_line": 215,
+          "start_line": 210,
+          "end_line": 216,
           "lines": 7,
           "words": 27,
           "heading": "def _manifest_payload(record: Provenance) -> str:"
         },
         {
           "index": 26,
-          "start_line": 218,
-          "end_line": 258,
+          "start_line": 219,
+          "end_line": 259,
           "lines": 41,
           "words": 166,
           "heading": "def _markdown(record: Provenance) -> str:"
         },
         {
           "index": 27,
-          "start_line": 261,
-          "end_line": 266,
+          "start_line": 262,
+          "end_line": 267,
           "lines": 6,
           "words": 32,
           "heading": "def _verify(root: Path) -> int:"
         },
         {
           "index": 28,
-          "start_line": 268,
-          "end_line": 270,
+          "start_line": 269,
+          "end_line": 271,
           "lines": 3,
           "words": 18,
           "heading": "committed = json.loads(identity_path.read_text(encoding=\"utf-8\"))"
         },
         {
           "index": 29,
-          "start_line": 272,
-          "end_line": 289,
+          "start_line": 273,
+          "end_line": 290,
           "lines": 18,
           "words": 80,
           "heading": "if current.merkle_root != committed[\"merkle_root\"]:"
         },
         {
           "index": 30,
-          "start_line": 291,
-          "end_line": 293,
+          "start_line": 292,
+          "end_line": 294,
           "lines": 3,
           "words": 13,
           "heading": "print(\"provenance verified: {}\".format(current.production_id))"
         },
         {
           "index": 31,
-          "start_line": 296,
-          "end_line": 307,
+          "start_line": 297,
+          "end_line": 308,
           "lines": 12,
           "words": 55,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 32,
-          "start_line": 309,
-          "end_line": 310,
+          "start_line": 310,
+          "end_line": 311,
           "lines": 2,
           "words": 6,
           "heading": "if args.verify:"
         },
         {
           "index": 33,
-          "start_line": 312,
-          "end_line": 322,
+          "start_line": 313,
+          "end_line": 323,
           "lines": 11,
           "words": 67,
           "heading": "produced_on = date.fromisoformat(args.date) if args.date else None"
         },
         {
           "index": 34,
-          "start_line": 325,
-          "end_line": 326,
+          "start_line": 326,
+          "end_line": 327,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

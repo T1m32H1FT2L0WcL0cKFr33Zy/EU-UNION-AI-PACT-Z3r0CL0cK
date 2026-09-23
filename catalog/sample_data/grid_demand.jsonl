@@ -1,0 +1,7 @@
+{"region": "PJM", "hours": "1301", "peak_mw": "159046", "avg_mw": "110844", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-31T05"}
+{"region": "MISO", "hours": "1305", "peak_mw": "118325", "avg_mw": "90696", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-31T09"}
+{"region": "ERCOT", "hours": "2087", "peak_mw": "91075", "avg_mw": "69610", "first_hour": "2026-06-05T07", "latest_hour": "2026-08-31T05"}
+{"region": "SPP", "hours": "1055", "peak_mw": "57964", "avg_mw": "43230", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-29T23"}
+{"region": "CAISO", "hours": "1305", "peak_mw": "46832", "avg_mw": "33428", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-31T09"}
+{"region": "NYISO", "hours": "1248", "peak_mw": "28697", "avg_mw": "19551", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-31T09"}
+{"region": "ISO-NE", "hours": "1245", "peak_mw": "23677", "avg_mw": "14661", "first_hour": "2026-07-08T01", "latest_hour": "2026-08-31T05"}
