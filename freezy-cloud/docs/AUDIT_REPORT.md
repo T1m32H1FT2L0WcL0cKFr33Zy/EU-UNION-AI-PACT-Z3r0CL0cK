@@ -26,14 +26,14 @@ aufgeführt.
 
 ## 2. Bestandsaufnahme — Deliverables
 
-### 2.1 Dokumente (16 Papers/Reports)
+### 2.1 Dokumente (18 Papers/Reports)
 CONCEPT_PAPER, TOOLS_INTEGRATION, INSTALLATION, WHITEPAPER, ONE_PAGER,
 LINKS, RESEARCH_DATASETS, BEST_PRACTICE_REVIEW, INDEX_PROOF_OF_CONCEPT,
 CATALOG, COMPLETE_ARCHITECTURE, BARE_METAL_SELF_ENVIRONMENT, DOCKING,
 SELF_HOSTED_LOCATION, TOOL_INSTALLATIONS_CONVENTION, BUILD_COMPLETE,
-plus dieser AUDIT_REPORT.
+RECOVERY_PLAYBOOK, plus dieser AUDIT_REPORT.
 
-### 2.2 Lauffähige Module (8 CLI-Befehle)
+### 2.2 Lauffähige Module (9 CLI-Befehle)
 `index` (Wort/Zeilen/Buchstaben/Leitsatz-Index als Proof-of-Concept),
 `registry` (Meta-Graph: Identity/Resource/Capability/Path/loop_event,
 Hardware-Attestation via UUID/MAC/DUID), `catalog` (Seed: 111 Entitäten,
@@ -42,14 +42,18 @@ Hardware-Attestation via UUID/MAC/DUID), `catalog` (Seed: 111 Entitäten,
 validated > enabled > external), `preflight` (Boot-Contract-Matrix),
 `provision` (Ressourcen-Contract-Resolver mit Error-Pipeline
 COMMIT/NOT_COMMITTED), `bootctl` (Redfish BIOS-Connect-Layer,
-Vendor-Auto-Detect iDRAC/iLO/XClarity/Supermicro/OpenBMC).
+Vendor-Auto-Detect iDRAC/iLO/XClarity/Supermicro/OpenBMC),
+`noknows` (anonyme Canary-/Telemetrie-Engine: UUIDv4-Sessions,
+JMAP-Posteingangssegmentierung, Tripwire-Decoys, View-Statistik —
+keine PII).
 
 ### 2.3 Testabdeckung
-12 Testfälle: Index, Registry-Seed, Hardware-Attestation (inkl.
+13 Testfälle: Index, Registry-Seed, Hardware-Attestation (inkl.
 Teilmengen-Bypass-Verweigerung), Katalog-Seed, Planner (Reihenfolge,
 depends_on, Unknown-/Cycle-Ablehnung), Connect-Resolver, Preflight
 (PASS/FAIL-Pfade), Provisioning (COMMIT/NOT_COMMITTED mit
-failed_stages). Alle bestanden.
+failed_stages), No-Knows-Canary (Trap-Trigger, anonyme Stats,
+Decoy-Pflanzung). Alle bestanden.
 
 ### 2.4 Container-Stack (Compose, 6 Layer-Dateien per include)
 - **Registry:** Zot v2.1.5 + Artifact-Keeper (Source-Build)
@@ -59,14 +63,18 @@ failed_stages). Alle bestanden.
 - **Data-Engines:** ClickHouse 24.8, TimescaleDB, ScyllaDB, infra-MCP-Worker
 - **Security-Close:** Keycloak 26.2 (Realm `freezy`), oauth2-proxy,
   Traefik TLS, Caddy Dual-Stack-Ingress
-- **Connect-Portal:** FastAPI-TOTP-Ersthandshake, QR-Provisioning,
-  HMAC-signierte Sessions, Installations-Aliase
+- **Connect-Portal:** FastAPI-Multi-User-TOTP (SQLite-Backend
+  `/data/portal.db`, per-User-Secret + QR), Rate-Limiting auf
+  `/verify` (5 Versuche/60 s → 429), HMAC-signierte Sessions,
+  `/admin/stats` anonyme View-Statistik (hinter Session),
+  Installations-Aliase
 
 ### 2.5 Skripte & Installationspfade
 `install.sh` (Ein-Befehl: Clone→Env→Deploy→BIOS→Verify),
 `deploy-dev-home.sh` (Env-Validierung, Build, Stack-Up),
 `apply-bios-connect.sh` (Redfish BIOS-Apply), `register-aliases.sh`
-(host-lose Kommandos in /usr/local/bin), `Bart_Shorts` (Kurzbefehl).
+(host-lose Kommandos in /usr/local/bin), `Bart_Shorts` (Kurzbefehl),
+`virt-preboot.sh` (QEMU+OVMF Virtual-Preboot gegen netboot).
 
 ---
 
@@ -84,8 +92,12 @@ failed_stages). Alle bestanden.
   ausschließlich leere Pflichtwerte — Compose bricht mit
   `:?required`-Fehlern ab, wenn Werte fehlen.
 - Deploy-Skript prüft alle Pflichtvariablen vor dem Start.
-- TOTP-Secret des Portals liegt im Volume (`/data`, chmod 600), nicht
-  im Quellcode; `SESSION_SECRET` ist Pflicht-Env.
+- TOTP-Secrets liegen im Volume (`/data/portal.db`, SQLite), nicht im
+  Quellcode; `SESSION_SECRET` ist Pflicht-Env.
+- `/verify` ist rate-limitiert (5 Versuche/60 s pro IP → HTTP 429),
+  Portal-Sessions HMAC-signiert mit Ablauf.
+- No-Knows-Telemetrie speichert ausschließlich anonyme UUIDv4-IDs —
+  keine Klarnamen, keine E-Mail-Adressen (Privacy-by-Design).
 - MCP-/Redfish-/Proxmox-Credentials ausschließlich via Env.
 
 ### 3.3 Identität & Autorisierung
@@ -112,7 +124,7 @@ failed_stages). Alle bestanden.
 
 | Prüfung | Ergebnis |
 |---|---|
-| Test-Suite (12 Fälle) | BESTANDEN |
+| Test-Suite (13 Fälle) | BESTANDEN |
 | `docker compose config` (alle Layer) | VALIDE |
 | Image-Builds (auth-portal, infra-mcp) | ERFOLGREICH |
 | auth-portal Runtime (`/`,`/healthz`,401 bei falsch. TOTP) | BESTANDEN |
@@ -121,7 +133,10 @@ failed_stages). Alle bestanden.
 | Preflight-Contract | PASS |
 | Provision-Contract | COMMIT (Fail-Pfad: NOT_COMMITTED korrekt) |
 | Connect-Resolver | liefert geordnete Realisierungspfade |
-| Shell-Skripte (`bash -n`, 5 Stück) | OK |
+| Shell-Skripte (`bash -n`, 6 Stück) | OK |
+| `/admin/stats` ohne Session | Redirect 307 — korrekt |
+| `/verify` Rate-Limit | 429 nach 5 Fehlversuchen |
+| noknows Canary-Engine | ARMED, Trap löst aus |
 | Alle JSON-Artefakte | VALIDE |
 
 Smoke-Test (früherer Durchlauf): 13/15 Container live, 3 gefundene
@@ -153,12 +168,6 @@ Devin-Review: 3 Runden, sämtliche Findings gefixt & resolved.
 
 ## 6. Grenzen & Empfehlungen (ehrlicher Befund)
 
-Umgesetzt seit diesem Bericht: Multi-User-TOTP (SQLite `/data/portal.db`),
-Rate-Limiting auf `/verify` (5/60s → 429), Vendor-Attribut-Tabellen in
-`bootctl` (iDRAC/iLO/XClarity/Supermicro/OpenBMC-Aliase), ClickHouse-Target
-in Prometheus, `scripts/virt-preboot.sh` (QEMU+OVMF Virtual-Preboot),
-`docs/RECOVERY_PLAYBOOK.md` (L0–L6-Kaskade mit Diagnosetabelle).
-
 Verbleibende offene Punkte:
 
 1. **PoC vs. Produktion:** Architektur ausgereift; für Produktion fehlen
@@ -176,8 +185,10 @@ Verbleibende offene Punkte:
 ## 7. Fazit
 
 Der FreeZy-Cloud-Stand auf PR #11 ist ein sauberer, getesteter,
-zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 8 CLI-Module,
-7 Ebenen, 17 Dokumente, ein konsistentes Sicherheitsmodell ohne Secrets im
-Repo und ein kompletter Andock-/Installationspfad von der BIOS-Einstellung
-bis zum TOTP-Ersthandshake — als interne Anwendung exakt nach dem
+zero-fails-verifizierter Gesamt-Build: 111 Katalog-Entitäten, 9 CLI-
+Module, 7 Ebenen, 18 Dokumente, ein konsistentes Sicherheitsmodell ohne
+Secrets im Repo — inklusive Multi-User-TOTP mit Rate-Limiting, anonymem
+No-Knows-Canary/Telemetrie-Modul, QEMU+OVMF-Virtual-Preboot und einem
+Recovery-Playbook — sowie ein kompletter Andock-/Installationspfad von
+der BIOS-Einstellung bis zum TOTP-Ersthandshake, exakt nach dem
 konzipierten Close-Single-Sign-Connect-Modell.
