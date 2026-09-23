@@ -10,6 +10,7 @@ Install-Pfad auf (eine Funktion, viele validierte Realisierungsnamen).
 | `/Bart_Shorts` | Kurzform |
 | `/AtomicTurtle` | FlyBoomBasTicAtomicFartTurtle — Kreativ-Linie |
 | `/FireballingWalls` | Confiscation-Withholding-Mechanism (Edge/443) |
+| `/WooMz` | Installations-Alias (WooMz) |
 | `/Knows` | „Knows"-Protokoll — Withholding-Kurzform |
 | `/install.sh` | Klassischer technischer Pfad |
 
