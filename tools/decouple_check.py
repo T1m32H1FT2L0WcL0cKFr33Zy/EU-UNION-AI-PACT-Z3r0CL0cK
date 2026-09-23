@@ -34,6 +34,17 @@ ALLOWLISTED_DIRS = frozenset(
         }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
+EXCLUDED_DIRS = frozenset(
+    {
+        ".venv",
+        "__pycache__",
+        ".mypy_cache",
+        ".pytest_cache",
+        ".ruff_cache",
+        "node_modules",
+        "work",
+    }
+)
 BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}
 PARTNER_PATTERN = re.compile(
     r"(?<![A-Za-z0-9_])(?:Deutsche[ -](?:Börse|Boerse)|Eurex|Clearstream|Xetra)"
@@ -54,6 +65,8 @@ def findings(root: Path) -> list[dict[str, object]]:
         if any(relative.startswith(d + "/") for d in ALLOWLISTED_DIRS):
             continue
         if QUARANTINE_DIR in path.parts:
+            continue
+        if set(path.parts) & EXCLUDED_DIRS:
             continue
         if path.suffix.lower() in BINARY_SUFFIXES:
             continue
