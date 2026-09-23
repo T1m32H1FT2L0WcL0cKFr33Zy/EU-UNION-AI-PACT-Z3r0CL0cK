@@ -140,6 +140,9 @@ async def verified(request: Request):
     return HTMLResponse(_PAGE.replace("{body}", body))
 
 
+@app.get("/Knows")
+@app.get("/FireballingWalls")
+@app.get("/AtomicTurtle")
 @app.get("/Bart_EatMyShorts")
 @app.get("/Bart_Shorts")
 @app.get("/install.sh")
