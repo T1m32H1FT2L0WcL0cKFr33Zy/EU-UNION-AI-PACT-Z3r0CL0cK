@@ -84,3 +84,17 @@ Auth-Gate. TOTP bestätigt Identität; die Policy entscheidet pro Route/Funktion
 Multi-Working-Bus (PWA-Control-Surface): Internal Route, Tailscale-Exit-Node,
 Privacy-VPN, Cloud-Egress, Offline/Local, Recovery-Netzwerk — als adressierbare
 `connectivity-resource`-Entitäten im Katalog (`connectivity-paths`).
+
+## PWA Instance Layer — Non-Rollout / Capability Projection
+
+„Ausgeräumt statt ausgefächert": die PWA installiert kein neues System —
+sie projiziert benötigte Fähigkeiten aus dem bestehenden Funktionsraum.
+Abstraktionsleiter: PWA (Was?) → Capability (Welche?) → Connect Core
+(Welche autorisierten Ressourcen?) → Multi-Working-Bus (Über welchen
+validierten Pfad?) → Dockstation (Wo dockt?) → Function → Close Loop.
+
+Implementiert als `freezy_cloud connect <capability>`: der Resolver
+(`src/freezy_cloud/connect.py`) beantwortet „Ich brauche Capability X"
+mit geordneten Realisierungspfaden (validated > enabled > external),
+transportagnostisch — Tailscale-Exit, Privacy-VPN, Local, Offline sind
+austauschbare Connectivity-Assemblies, nicht Bestandteile der App.
