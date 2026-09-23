@@ -52,6 +52,10 @@ PYTHONPATH=src python -m arch_pipeline run     # catalog -> chain + archive + ma
 PYTHONPATH=src python -m arch_pipeline verify  # re-verify chain & WORM archive
 ```
 
+A run is not idempotent: the write-once archive refuses to overwrite stored
+production IDs, so a second `run` on the same `--out` dir reports streams as
+RED. Use a fresh `--out` dir or `rm -rf work/arch_pipeline` before re-running.
+
 Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`
 (deterministic extract of the Data Center Watch dataset).
 

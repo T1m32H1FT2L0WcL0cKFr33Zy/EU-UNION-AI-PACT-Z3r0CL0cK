@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260923-843B30A18DCB",
-  "merkle_root": "843b30a18dcbe8d2e1b955f749b0f2251dd486c27ae51d28d078fc5b734e8d2c",
+  "production_id": "EUU-DP-20260923-E5F88F5C323D",
+  "merkle_root": "e5f88f5c323da890c08aba5b228e09b43207513936bb7da24a23f0b595b9541f",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -11,6 +11,11 @@
       "path": ".agents/skills/agentic-grid-orchestration/SKILL.md",
       "bytes": 3002,
       "sha256": "4fef8e4e6535b6d3c781afdf1cbe828b7011b8dca4001c1da1541e8dde4fc0c2"
+    },
+    {
+      "path": ".agents/skills/testing-arch-pipeline/SKILL.md",
+      "bytes": 2308,
+      "sha256": "82f3d0d032b2f32398bb622a91a64a74180e1c9780e15280865316fec3238bf1"
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3341,
-      "sha256": "e435d6c54bbb0f6452b17a814393d09faf2526f4fb648b458775e638ec502f0a"
+      "bytes": 3574,
+      "sha256": "dd29f2595392c7a019ec5fdef271f5eb0dab6fbd7c8f7c9bfbe0d2126ade039d"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -944,8 +949,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 40801,
-      "sha256": "a6d3ef7c6ebd6fab44c1d1851ebaffe5266543b66fa91a289d4c118eaa428264"
+      "bytes": 40898,
+      "sha256": "02361efcaed14bbf348442af57f6782d66e091bf0f4d7a74cab57d73737fba13"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1039,8 +1044,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2909544,
-      "sha256": "02d91fd087d33edc9a5ccc8592b9a5c52e86284d73738596e90149dd7890b9f2"
+      "bytes": 2911625,
+      "sha256": "1391abe548403f8368842da0e48de0e6f06a55686c85ea8c85f2c7ab96ea224d"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1939,8 +1944,8 @@
     },
     {
       "path": "tools/index_builder.py",
-      "bytes": 13095,
-      "sha256": "c2f8c3e47e3fcfa3c021301e172bec59d8fcc82a83d08bd33636ca3a1a40aa3a"
+      "bytes": 13111,
+      "sha256": "64cdd50e74a0a5fa75b1481e43b591211d0560421b2fdd5c2752332edbc3dc03"
     },
     {
       "path": "tools/provenance.py",
