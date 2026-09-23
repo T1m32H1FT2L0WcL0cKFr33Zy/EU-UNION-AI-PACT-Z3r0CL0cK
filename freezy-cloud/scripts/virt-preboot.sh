@@ -15,11 +15,19 @@ command -v qemu-system-x86_64 >/dev/null || {
 [ -f "$OVMF" ] || { echo "OVMF missing at $OVMF (OVMF_PATH=...)"; exit 1; }
 [ -f "$DISK_IMG" ] || qemu-img create -f qcow2 "$DISK_IMG" 2G >/dev/null
 
+KVM=""
+if [ -w /dev/kvm ]; then KVM="-enable-kvm"; else
+  echo "[virt-preboot] kein KVM-Zugriff — TCG-Modus (langsamer, ok)"
+fi
 echo "[virt-preboot] UEFI HTTP boot test -> $BOOT_URL"
+# Hinweis: QEMU-slirp kann den NBP nicht per HTTP laden (PXE erwartet
+# TFTP). Erfolgskriterium hier: UEFI startet PXE, bekommt DHCP-Lease,
+# löst den bootfile-Fetch aus. Voller Fetch-Test braucht echtes
+# dnsmasq/Kea im DEV-Segment (siehe RECOVERY_PLAYBOOK L0).
 exec qemu-system-x86_64 \
   -bios "$OVMF" \
-  -m 2048 -enable-kvm \
-  -netdev user,id=n1,tftp=/dev/null,bootfile="$BOOT_URL" \
+  -m 2048 $KVM \
+  -netdev user,id=n1,bootfile="$BOOT_URL" \
   -device virtio-net-pci,netdev=n1 \
   -drive file="$DISK_IMG",format=qcow2,if=virtio \
   -boot order=n \

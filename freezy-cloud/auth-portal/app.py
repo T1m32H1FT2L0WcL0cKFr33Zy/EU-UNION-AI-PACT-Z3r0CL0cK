@@ -12,13 +12,12 @@ Observe -> Validate -> Close -> Reconcile.
 """
 
 import base64
+import hashlib
+import hmac
 import io
-import json
 import os
 import sqlite3
 import time
-import hmac
-import hashlib
 from collections import defaultdict
 
 import pyotp

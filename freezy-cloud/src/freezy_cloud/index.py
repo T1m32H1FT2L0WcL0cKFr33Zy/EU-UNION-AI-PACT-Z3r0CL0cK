@@ -36,7 +36,7 @@ def build_index(text: str) -> dict:
     )
     word_freq = collections.Counter(words)
     leitsaetze = {
-        pat: [i + 1 for i, l in enumerate(lines) if pat.lower() in l.lower()]
+        pat: [i + 1 for i, ln in enumerate(lines) if pat.lower() in ln.lower()]
         for pat in LEITSATZ_PATTERNS
     }
     digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -52,7 +52,7 @@ def build_index(text: str) -> dict:
         "top_words": dict(word_freq.most_common(100)),
         "leitsaetze": leitsaetze,
         "line_hashes": [
-            hashlib.sha256(l.encode("utf-8")).hexdigest()[:16] for l in lines
+            hashlib.sha256(ln.encode("utf-8")).hexdigest()[:16] for ln in lines
         ],
     }
 

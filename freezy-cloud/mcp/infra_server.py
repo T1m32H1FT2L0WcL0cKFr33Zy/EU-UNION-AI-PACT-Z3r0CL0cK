@@ -13,8 +13,8 @@ Adapted from the user's concept text (attachment pasted-1790126968007.txt).
 import json
 import os
 
-import urllib3
 import requests
+import urllib3
 
 try:
     from mcp.server.fastmcp import FastMCP
