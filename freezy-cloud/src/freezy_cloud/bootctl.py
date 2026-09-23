@@ -50,6 +50,15 @@ UEFI_BOOT_ATTRIBUTES = {
     "TpmSecurity": "On",
 }
 
+# Vendor-specific attribute spellings: first alias wins per vendor.
+ATTR_ALIASES = {
+    "dell": {"NetworkStack": "UEFINetworkStack", "PxeDev1EnDis": "PxeDev1EnDis"},
+    "hpe": {"NetworkStack": "NetworkBootRetry", "TpmSecurity": "TpmState"},
+    "lenovo": {"NetworkStack": "UEFI_PxeBoot"},
+    "supermicro": {},
+    "openbmc": {},
+}
+
 
 def _session():
     if requests is None:
@@ -123,7 +132,12 @@ def apply() -> dict:
     vendor = _detect_vendor(host, auth, verify)
     sys_uri = _system_uri(host, auth, verify, vendor)
     url = f"{host}{sys_uri}/Bios/Settings"
-    body = {"Attributes": UEFI_BOOT_ATTRIBUTES,
+    aliases = ATTR_ALIASES.get(vendor, {})
+    attrs = dict(UEFI_BOOT_ATTRIBUTES)
+    for canonical, alias in aliases.items():
+        if canonical in attrs:
+            attrs[alias] = attrs.pop(canonical)
+    body = {"Attributes": attrs,
             "@Redfish.SettingsApplyTime": {"ApplyTime": "OnReset"}}
     r = requests.patch(url, json=body, auth=auth, verify=verify,
                        timeout=15)

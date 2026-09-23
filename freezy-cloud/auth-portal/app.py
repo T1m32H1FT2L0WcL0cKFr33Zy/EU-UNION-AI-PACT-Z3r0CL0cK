@@ -1,29 +1,25 @@
 #!/usr/bin/env python3
-"""FreeZy Connect Portal — TOTP first-handshake for the close layer.
+"""FreeZy Connect Portal — multi-user TOTP first-handshake (SQLite backend).
 
 Connect lifecycle: Connect -> Authenticate -> Authorize -> Route ->
 Observe -> Validate -> Close -> Reconcile.
 
-This portal is the single entry Dock: it issues a TOTP secret on first
-call (persisted to /data, not re-generated), renders the QR code for an
-authenticator app, and on successful verification sets a signed session
-cookie that Traefik's forwardAuth (or any gatekeeper) can check.
-
-Security notes (best-practice adaptation of the concept draft):
-- TOTP secret lives in the PORTAL_DATA volume, never in the repo.
-- Session cookie is HMAC-signed (SESSION_SECRET from env, required).
-- nip.io-style names are a naming convenience only — real isolation is
-  firewall + internal network + this auth gate.
+- Per-user TOTP secrets persisted in SQLite (/data/portal.db), never in repo.
+- Simple rate limiting on /verify (5 attempts / 60s per IP -> 429).
+- Signed session cookie (SESSION_SECRET from env, required).
+- Serves install.sh at /install.sh and the symbolic aliases
+  (Tool Installations Convention).
 """
 
 import base64
 import io
 import json
 import os
-import secrets
+import sqlite3
 import time
 import hmac
 import hashlib
+from collections import defaultdict
 
 import pyotp
 import qrcode
@@ -33,21 +29,38 @@ from fastapi.responses import HTMLResponse, RedirectResponse
 app = FastAPI(title="FreeZy Connect Portal")
 
 DATA_DIR = os.getenv("PORTAL_DATA", "/data")
-SECRET_PATH = os.path.join(DATA_DIR, "totp_secret.json")
+DB_PATH = os.path.join(DATA_DIR, "portal.db")
 SESSION_SECRET = os.getenv("SESSION_SECRET")
 if not SESSION_SECRET:
     raise SystemExit("SESSION_SECRET env var required")
-SESSION_MAX_AGE = 8 * 3600  # 8h
+SESSION_MAX_AGE = 8 * 3600
+RATE_LIMIT, RATE_WINDOW = 5, 60
+_attempts: dict[str, list[float]] = defaultdict(list)
+
+ALIAS_ROUTES = ["/install.sh", "/Bart_EatMyShorts", "/Bart_Shorts",
+                "/WooMz", "/Woodstock", "/AtomicTurtle",
+                "/FireballingWalls", "/Knows"]
 
 
-def _load_secret() -> str:
+def _db() -> sqlite3.Connection:
     os.makedirs(DATA_DIR, exist_ok=True)
-    if os.path.exists(SECRET_PATH):
-        return json.load(open(SECRET_PATH))["totp_secret"]
+    db = sqlite3.connect(DB_PATH)
+    db.execute("""CREATE TABLE IF NOT EXISTS users(
+        name TEXT PRIMARY KEY, totp_secret TEXT NOT NULL,
+        created REAL NOT NULL)""")
+    return db
+
+
+def _user_secret(name: str) -> str:
+    db = _db()
+    row = db.execute("SELECT totp_secret FROM users WHERE name=?",
+                     (name,)).fetchone()
+    if row:
+        return row[0]
     secret = pyotp.random_base32()
-    with open(SECRET_PATH, "w") as f:
-        json.dump({"totp_secret": secret}, f)
-    os.chmod(SECRET_PATH, 0o600)
+    db.execute("INSERT INTO users VALUES(?,?,?)",
+               (name, secret, time.time()))
+    db.commit()
     return secret
 
 
@@ -56,7 +69,7 @@ def _sign(value: str) -> str:
                     hashlib.sha256).hexdigest()
 
 
-def _make_session_cookie() -> str:
+def _session_cookie() -> str:
     ts = str(int(time.time()))
     return f"{ts}.{_sign(ts)}"
 
@@ -65,9 +78,17 @@ def _valid_session(cookie: str | None) -> bool:
     if not cookie or "." not in cookie:
         return False
     ts, sig = cookie.rsplit(".", 1)
-    if not hmac.compare_digest(sig, _sign(ts)):
+    return hmac.compare_digest(sig, _sign(ts)) and \
+        time.time() - int(ts) < SESSION_MAX_AGE
+
+
+def _rate_ok(ip: str) -> bool:
+    now = time.time()
+    _attempts[ip] = [t for t in _attempts[ip] if now - t < RATE_WINDOW]
+    if len(_attempts[ip]) >= RATE_LIMIT:
         return False
-    return time.time() - int(ts) < SESSION_MAX_AGE
+    _attempts[ip].append(now)
+    return True
 
 
 def _qr_b64(uri: str) -> str:
@@ -90,41 +111,52 @@ text-align:center;max-width:420px}
 h1{color:#58a6ff;font-size:22px}p{font-size:14px;color:#8b949e}
 img{border-radius:5px;margin:16px 0;border:4px solid #fff}
 input{padding:10px;width:80%;border-radius:5px;border:1px solid #30363d;
-background:#0d1117;color:#fff;text-align:center;font-size:18px;
-letter-spacing:2px;margin-bottom:16px}
+background:#0d1117;color:#fff;text-align:center;font-size:16px;
+margin-bottom:12px}
 button{background:#238636;color:#fff;border:none;padding:10px 20px;
 border-radius:5px;font-weight:700;cursor:pointer;width:85%;font-size:16px}
 .err{color:#ff7b72}
-</style></head><body><div class="c">{body}</div></body></html>"""
+</style></head><body><div class="c">__BODY__</div></body></html>"""
+
+
+def _page(body: str) -> str:
+    return _PAGE.replace("__BODY__", body)
 
 
 @app.get("/", response_class=HTMLResponse)
-async def portal(request: Request):
+async def portal(request: Request, u: str = "admin"):
     if _valid_session(request.cookies.get("freezy_session")):
         return RedirectResponse("/verified")
-    secret = _load_secret()
+    secret = _user_secret(u)
     uri = pyotp.TOTP(secret).provisioning_uri(
-        name="dev@freezy.internal", issuer_name="FreeZy-Connect")
-    body = ("<h1>Portal Registrierung</h1><p>Scanne den QR-Code mit deiner "
-            "Authenticator-App, um den ersten Connector zu verknüpfen.</p>"
+        name=f"{u}@freezy.internal", issuer_name="FreeZy-Connect")
+    body = ("<h1>Portal Registrierung</h1>"
+            f"<p>Account <b>{u}</b>: QR mit Authenticator-App scannen, "
+            "dann Code eingeben.</p>"
             f"<img src=\"{_qr_b64(uri)}\" alt=\"TOTP QR\">"
             "<form action=\"/verify\" method=\"post\">"
+            f"<input type=\"hidden\" name=\"user\" value=\"{u}\">"
             "<input name=\"auth_code\" placeholder=\"000000\" maxlength=\"6\" "
-            "autocomplete=\"off\" required><br>"
+            "autocomplete=\"off\" required>"
             "<button type=\"submit\">Freischalten</button></form>")
-    return HTMLResponse(_PAGE.replace("{body}", body))
+    return HTMLResponse(_page(body))
 
 
 @app.post("/verify", response_class=HTMLResponse)
-async def verify(auth_code: str = Form(...)):
-    totp = pyotp.TOTP(_load_secret())
+async def verify(request: Request, user: str = Form("admin"),
+                 auth_code: str = Form(...)):
+    ip = request.client.host if request.client else "local"
+    if not _rate_ok(ip):
+        return HTMLResponse(_page("<h1 class=\"err\">Zu viele Versuche</h1>"),
+                            status_code=429)
+    totp = pyotp.TOTP(_user_secret(user))
     if not totp.verify(auth_code):
         body = ("<h1 class=\"err\">Ungültiger Code</h1>"
                 "<p>Authentifizierung fehlgeschlagen.</p>"
-                "<a href=\"/\" style=\"color:#58a6ff\">Zurück</a>")
-        return HTMLResponse(_PAGE.replace("{body}", body), status_code=401)
+                f"<a href=\"/?u={user}\" style=\"color:#58a6ff\">Zurück</a>")
+        return HTMLResponse(_page(body), status_code=401)
     resp = RedirectResponse("/verified", status_code=303)
-    resp.set_cookie("freezy_session", _make_session_cookie(),
+    resp.set_cookie("freezy_session", _session_cookie(),
                     max_age=SESSION_MAX_AGE, httponly=True, secure=True,
                     samesite="lax")
     return resp
@@ -135,27 +167,21 @@ async def verified(request: Request):
     if not _valid_session(request.cookies.get("freezy_session")):
         return RedirectResponse("/")
     body = ("<h1 style=\"color:#3fb950\">Authentifiziert</h1>"
-            "<p>Erster Connector validiert — die interne Funktionsebene ist "
-            "für diese Session freigeschaltet (Policy gilt pro Route).</p>")
-    return HTMLResponse(_PAGE.replace("{body}", body))
+            "<p>Connector validiert — interne Funktionsebene freigeschaltet "
+            "(Policy gilt pro Route).</p>")
+    return HTMLResponse(_page(body))
 
 
-@app.get("/Woodstock")
-@app.get("/WooMz")
-@app.get("/Knows")
-@app.get("/FireballingWalls")
-@app.get("/AtomicTurtle")
-@app.get("/Bart_EatMyShorts")
-@app.get("/Bart_Shorts")
-@app.get("/install.sh")
-async def install_script():
-    """Serve the one-command installer: curl -fsSL <host>/install.sh | bash"""
-    path = "/app/install.sh"
+def _install():
     try:
-        body = open(path).read()
+        return open("/app/install.sh").read()
     except FileNotFoundError:
         return HTMLResponse("install.sh not bundled", status_code=404)
-    return HTMLResponse(body, media_type="application/x-sh")
+
+
+for _route in ALIAS_ROUTES:
+    app.get(_route)(lambda _route=_route: HTMLResponse(
+        _install(), media_type="application/x-sh"))
 
 
 @app.get("/healthz")

@@ -23,3 +23,7 @@ scrape_configs:
   # NOTE: zot/clickhouse/scylla expose metrics only with extra config
   # (zot extensions.metrics, ClickHouse <prometheus> XML) — add their
   # jobs here once those endpoints are provisioned.
+  # ClickHouse metrics exporter (native /metrics on :9363)
+  - job_name: clickhouse
+    static_configs:
+      - targets: ["clickhouse:9363"]
