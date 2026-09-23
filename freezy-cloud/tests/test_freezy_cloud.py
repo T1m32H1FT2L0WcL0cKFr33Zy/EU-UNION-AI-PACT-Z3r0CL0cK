@@ -93,3 +93,14 @@ if __name__ == "__main__":
     test_planner_respects_dependencies_over_priority()
     test_planner_rejects_unknown_and_cycles()
     print("all tests passed")
+
+
+def test_connect_resolves_validated_paths(tmp_path):
+    db = str(tmp_path / "f.db")
+    cat.seed(reg.Registry(db), catalog.load_catalog())
+    r = reg.Registry(db)
+    out = connect.resolve(r, "oci")
+    assert out["resolved"], "connect must resolve known capability"
+    first = out["resolved"][0]
+    assert first["paths"][0]["state"] in ("validated", "enabled")
+    assert connect.resolve(r, "nonexistent")["resolved"] == []
