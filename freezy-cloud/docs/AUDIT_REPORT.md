@@ -153,24 +153,23 @@ Devin-Review: 3 Runden, sämtliche Findings gefixt & resolved.
 
 ## 6. Grenzen & Empfehlungen (ehrlicher Befund)
 
-1. **PoC vs. Produktion:** Architektur ausgereift; für Produktion fehlen
-   persistente Identity, Rate-Limiting, Audit-Backend, Key-Rotation,
-   Recovery-Playbooks — im Paper als nächste Stufe benannt.
-2. **Simulierte Komponenten:** install.sh-Remote-Pfad, TOTP-Portal (Vol.-Persistenz
-   statt DB), einige Prometheus-Targets (zot/clickhouse ohne Exporter),
-   QEMU-OVMF-Virtual-Boot-Test (dokumentiert, noch nicht automatisiert).
-3. **Vendor-Attribute:** bootctl verwendet gängige Redfish-Attributnamen;
-   OEM-spezifische Bezeichner können je nach BMC variieren — bei MISS
-   sind `check`-Werte `n/a`.
-4. **nip.io:** Namensmechanismus, kein Schutz — Sicherung erfolgt über
-   Firewall/internes Netz/mTLS/Policy (dokumentiert).
-5. **Secure Boot:** erst nach Loader-Signierung aktivierbar (DOCKING.md B).
-6. **Single-User-TOTP:** Portal speichert ein Secret pro Instanz; Multi-User
-   benötigt DB-Backend (Roadmap-Punkt).
+Umgesetzt seit diesem Bericht: Multi-User-TOTP (SQLite `/data/portal.db`),
+Rate-Limiting auf `/verify` (5/60s → 429), Vendor-Attribut-Tabellen in
+`bootctl` (iDRAC/iLO/XClarity/Supermicro/OpenBMC-Aliase), ClickHouse-Target
+in Prometheus, `scripts/virt-preboot.sh` (QEMU+OVMF Virtual-Preboot),
+`docs/RECOVERY_PLAYBOOK.md` (L0–L6-Kaskade mit Diagnosetabelle).
 
-Empfohlene nächste Schritte (Priorität): QEMU+OVMF-Preflight automatisieren,
-Multi-User-TOTP mit DB, Audit-Backend in ClickHouse, echte
-Firmware-Attribut-Tabellen pro Vendor hinterlegen.
+Verbleibende offene Punkte:
+
+1. **PoC vs. Produktion:** Architektur ausgereift; für Produktion fehlen
+   verteilte Identity (LDAP/SCIM), Key-Rotation, HA — nächste Stufe.
+2. **QEMU-Preboot:** Skript vorhanden; CI-Automatisierung noch ausstehend
+   (braucht KVM-fähigen Runner).
+3. **zot-Metrics:** kein natives Prometheus-Target — dokumentiert, kein
+   Exporter gebündelt.
+4. **nip.io:** Namensmechanismus, kein Schutz — Sicherung via
+   Firewall/internem Netz/mTLS/Policy.
+5. **Secure Boot:** erst nach Loader-Signierung aktivierbar (DOCKING.md B).
 
 ---
 
