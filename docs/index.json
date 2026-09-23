@@ -1,15 +1,15 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 390,
+  "files": 391,
   "binary_files": 16,
-  "lines": 104724,
-  "code_lines": 91495,
-  "blank_lines": 13229,
-  "blocks": 12229,
-  "words": 492554,
-  "characters": 5230402,
-  "bytes": 8089280,
+  "lines": 104760,
+  "code_lines": 91524,
+  "blank_lines": 13236,
+  "blocks": 12237,
+  "words": 492902,
+  "characters": 5232949,
+  "bytes": 8091837,
   "by_category": {
     "concept-corpus": {
       "files": 51,
@@ -27,10 +27,10 @@
     },
     "root": {
       "files": 54,
-      "lines": 14362,
-      "blocks": 2535,
-      "words": 60612,
-      "bytes": 638533
+      "lines": 14366,
+      "blocks": 2536,
+      "words": 60648,
+      "bytes": 638766
     },
     "session-archives": {
       "files": 47,
@@ -55,10 +55,10 @@
     },
     "tooling": {
       "files": 12,
-      "lines": 1658,
+      "lines": 1659,
       "blocks": 189,
-      "words": 5591,
-      "bytes": 53842
+      "words": 5592,
+      "bytes": 53858
     },
     "tests": {
       "files": 13,
@@ -96,11 +96,11 @@
       "bytes": 10273
     },
     "skills": {
-      "files": 3,
-      "lines": 155,
-      "blocks": 37,
-      "words": 1020,
-      "bytes": 8221
+      "files": 4,
+      "lines": 186,
+      "blocks": 44,
+      "words": 1331,
+      "bytes": 10529
     },
     "mcp-integration": {
       "files": 2,
@@ -155,17 +155,17 @@
     },
     ".py": {
       "files": 153,
-      "lines": 16522,
+      "lines": 16523,
       "blocks": 2204,
-      "words": 50390,
-      "bytes": 552930
+      "words": 50391,
+      "bytes": 552946
     },
     ".md": {
-      "files": 39,
-      "lines": 4018,
-      "blocks": 815,
-      "words": 25601,
-      "bytes": 262848
+      "files": 40,
+      "lines": 4053,
+      "blocks": 823,
+      "words": 25948,
+      "bytes": 265389
     },
     ".sh": {
       "files": 95,
@@ -287,7 +287,7 @@
     ],
     [
       "src",
-      2054
+      2058
     ],
     [
       "für",
@@ -311,7 +311,7 @@
     ],
     [
       "name",
-      1457
+      1458
     ],
     [
       "import",
@@ -351,7 +351,7 @@
     ],
     [
       "tools",
-      1106
+      1108
     ],
     [
       "system",
@@ -363,7 +363,7 @@
     ],
     [
       "json",
-      975
+      977
     ],
     [
       "echo",
@@ -375,7 +375,7 @@
     ],
     [
       "path",
-      949
+      950
     ],
     [
       "data",
@@ -391,7 +391,7 @@
     ],
     [
       "compliance",
-      904
+      905
     ],
     [
       "health",
@@ -411,7 +411,7 @@
     ],
     [
       "dev",
-      754
+      755
     ],
     [
       "rem",
@@ -426,16 +426,16 @@
       719
     ],
     [
+      "null",
+      702
+    ],
+    [
       "nicht",
       702
     ],
     [
-      "null",
-      701
-    ],
-    [
       "failures",
-      685
+      686
     ],
     [
       "false",
@@ -479,7 +479,7 @@
     ],
     [
       "status",
-      625
+      628
     ],
     [
       "keine",
@@ -758,6 +758,79 @@
           "lines": 6,
           "words": 23,
           "heading": "```"
+        }
+      ]
+    },
+    {
+      "path": ".agents/skills/testing-arch-pipeline/SKILL.md",
+      "category": "skills",
+      "suffix": ".md",
+      "bytes": 2308,
+      "lines": 31,
+      "code_lines": 25,
+      "blank_lines": 6,
+      "blocks": 7,
+      "words": 311,
+      "unique_words": 177,
+      "characters": 2298,
+      "sha256": "82f3d0d032b2f32398bb622a91a64a74180e1c9780e15280865316fec3238bf1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 4,
+          "lines": 4,
+          "words": 30,
+          "heading": "---"
+        },
+        {
+          "index": 2,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Testing arch_pipeline (CLI orchestrator) in EU-UNION-AI-PACT-Z3r0CL0cK"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 14,
+          "lines": 7,
+          "words": 94,
+          "heading": "## Broken session environment (E2BIG)"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 20,
+          "lines": 5,
+          "words": 44,
+          "heading": "## Commands (repo root, .venv exists, PYTHONPATH=src required)"
+        },
+        {
+          "index": 5,
+          "start_line": 22,
+          "end_line": 23,
+          "lines": 2,
+          "words": 31,
+          "heading": "## Expected evidence-run values"
+        },
+        {
+          "index": 6,
+          "start_line": 25,
+          "end_line": 28,
+          "lines": 4,
+          "words": 82,
+          "heading": "## Gotchas"
+        },
+        {
+          "index": 7,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 24,
+          "heading": "## Devin Secrets Needed"
         }
       ]
     },
@@ -2203,15 +2276,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 3341,
-      "lines": 78,
-      "code_lines": 62,
-      "blank_lines": 16,
-      "blocks": 17,
-      "words": 401,
-      "unique_words": 213,
-      "characters": 3322,
-      "sha256": "e435d6c54bbb0f6452b17a814393d09faf2526f4fb648b458775e638ec502f0a",
+      "bytes": 3574,
+      "lines": 82,
+      "code_lines": 65,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 437,
+      "unique_words": 230,
+      "characters": 3555,
+      "sha256": "dd29f2595392c7a019ec5fdef271f5eb0dab6fbd7c8f7c9bfbe0d2126ade039d",
       "binary": false,
       "block_index": [
         {
@@ -2313,39 +2386,47 @@
         {
           "index": 13,
           "start_line": 55,
-          "end_line": 56,
+          "end_line": 57,
+          "lines": 3,
+          "words": 36,
+          "heading": "A run is not idempotent: the write-once archive refuses to overwrite stored"
+        },
+        {
+          "index": 14,
+          "start_line": 59,
+          "end_line": 60,
           "lines": 2,
           "words": 17,
           "heading": "Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`"
         },
         {
-          "index": 14,
-          "start_line": 58,
-          "end_line": 58,
+          "index": 15,
+          "start_line": 62,
+          "end_line": 62,
           "lines": 1,
           "words": 2,
           "heading": "## Quality gate"
         },
         {
-          "index": 15,
-          "start_line": 60,
-          "end_line": 69,
+          "index": 16,
+          "start_line": 64,
+          "end_line": 73,
           "lines": 10,
           "words": 37,
           "heading": "```bash"
         },
         {
-          "index": 16,
-          "start_line": 71,
-          "end_line": 73,
+          "index": 17,
+          "start_line": 75,
+          "end_line": 77,
           "lines": 3,
           "words": 31,
           "heading": "Run the gate in this order: redaction, complete build, index generation and"
         },
         {
-          "index": 17,
-          "start_line": 75,
-          "end_line": 78,
+          "index": 18,
+          "start_line": 79,
+          "end_line": 82,
           "lines": 4,
           "words": 31,
           "heading": "Runtime credentials are read from the environment and never serialized into"
@@ -104067,15 +104148,15 @@
       "path": "tools/index_builder.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 13095,
-      "lines": 453,
-      "code_lines": 407,
+      "bytes": 13111,
+      "lines": 454,
+      "code_lines": 408,
       "blank_lines": 46,
       "blocks": 35,
-      "words": 1290,
-      "unique_words": 339,
-      "characters": 13067,
-      "sha256": "c2f8c3e47e3fcfa3c021301e172bec59d8fcc82a83d08bd33636ca3a1a40aa3a",
+      "words": 1291,
+      "unique_words": 340,
+      "characters": 13083,
+      "sha256": "64cdd50e74a0a5fa75b1481e43b591211d0560421b2fdd5c2752332edbc3dc03",
       "binary": false,
       "block_index": [
         {
@@ -104145,215 +104226,215 @@
         {
           "index": 9,
           "start_line": 38,
-          "end_line": 49,
-          "lines": 12,
-          "words": 10,
+          "end_line": 50,
+          "lines": 13,
+          "words": 11,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 10,
-          "start_line": 51,
-          "end_line": 62,
+          "start_line": 52,
+          "end_line": 63,
           "lines": 12,
           "words": 47,
           "heading": "# Artefacts derived from this index are excluded, otherwise indexing its own"
         },
         {
           "index": 11,
-          "start_line": 64,
-          "end_line": 83,
+          "start_line": 65,
+          "end_line": 84,
           "lines": 20,
           "words": 17,
           "heading": "TEXT_SUFFIXES = frozenset("
         },
         {
           "index": 12,
-          "start_line": 85,
-          "end_line": 102,
+          "start_line": 86,
+          "end_line": 103,
           "lines": 18,
           "words": 43,
           "heading": "CATEGORIES: tuple[tuple[str, str], ...] = ("
         },
         {
           "index": 13,
-          "start_line": 104,
-          "end_line": 124,
+          "start_line": 105,
+          "end_line": 125,
           "lines": 21,
           "words": 23,
           "heading": "WORD_RE = re.compile(r\"[A-Za-zÄÖÜäöüß_][A-Za-zÄÖÜäöüß0-9_\\-]+\")"
         },
         {
           "index": 14,
-          "start_line": 127,
-          "end_line": 129,
+          "start_line": 128,
+          "end_line": 130,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 15,
-          "start_line": 131,
-          "end_line": 136,
+          "start_line": 132,
+          "end_line": 137,
           "lines": 6,
           "words": 12,
           "heading": "index: int"
         },
         {
           "index": 16,
-          "start_line": 139,
-          "end_line": 141,
+          "start_line": 140,
+          "end_line": 142,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 17,
-          "start_line": 143,
-          "end_line": 156,
+          "start_line": 144,
+          "end_line": 157,
           "lines": 14,
           "words": 32,
           "heading": "path: str"
         },
         {
           "index": 18,
-          "start_line": 159,
-          "end_line": 161,
+          "start_line": 160,
+          "end_line": 162,
           "lines": 3,
           "words": 6,
           "heading": "@dataclass"
         },
         {
           "index": 19,
-          "start_line": 163,
-          "end_line": 177,
+          "start_line": 164,
+          "end_line": 178,
           "lines": 15,
           "words": 41,
           "heading": "root: str"
         },
         {
           "index": 20,
-          "start_line": 180,
-          "end_line": 184,
+          "start_line": 181,
+          "end_line": 185,
           "lines": 5,
           "words": 27,
           "heading": "def _category(relative: str) -> str:"
         },
         {
           "index": 21,
-          "start_line": 187,
-          "end_line": 198,
+          "start_line": 188,
+          "end_line": 199,
           "lines": 12,
           "words": 44,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 22,
-          "start_line": 201,
-          "end_line": 204,
+          "start_line": 202,
+          "end_line": 205,
           "lines": 4,
           "words": 17,
           "heading": "def _blocks(lines: list[str]) -> list[BlockEntry]:"
         },
         {
           "index": 23,
-          "start_line": 206,
-          "end_line": 220,
+          "start_line": 207,
+          "end_line": 221,
           "lines": 15,
           "words": 39,
           "heading": "def flush(end_line: int) -> None:"
         },
         {
           "index": 24,
-          "start_line": 222,
-          "end_line": 234,
+          "start_line": 223,
+          "end_line": 235,
           "lines": 13,
           "words": 40,
           "heading": "for number, line in enumerate(lines, start=1):"
         },
         {
           "index": 25,
-          "start_line": 237,
-          "end_line": 250,
+          "start_line": 238,
+          "end_line": 251,
           "lines": 14,
           "words": 45,
           "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
         },
         {
           "index": 26,
-          "start_line": 252,
-          "end_line": 267,
+          "start_line": 253,
+          "end_line": 268,
           "lines": 16,
           "words": 28,
           "heading": "if not is_text:"
         },
         {
           "index": 27,
-          "start_line": 269,
-          "end_line": 290,
+          "start_line": 270,
+          "end_line": 291,
           "lines": 22,
           "words": 84,
           "heading": "lines = text.splitlines()"
         },
         {
           "index": 28,
-          "start_line": 293,
-          "end_line": 305,
+          "start_line": 294,
+          "end_line": 306,
           "lines": 13,
           "words": 62,
           "heading": "def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:"
         },
         {
           "index": 29,
-          "start_line": 308,
-          "end_line": 328,
+          "start_line": 309,
+          "end_line": 329,
           "lines": 21,
           "words": 128,
           "heading": "def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:"
         },
         {
           "index": 30,
-          "start_line": 331,
-          "end_line": 407,
+          "start_line": 332,
+          "end_line": 408,
           "lines": 77,
           "words": 239,
           "heading": "def _markdown(index: RepositoryIndex) -> str:"
         },
         {
           "index": 31,
-          "start_line": 410,
-          "end_line": 420,
+          "start_line": 411,
+          "end_line": 421,
           "lines": 11,
           "words": 52,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 32,
-          "start_line": 422,
-          "end_line": 425,
+          "start_line": 423,
+          "end_line": 426,
           "lines": 4,
           "words": 22,
           "heading": "root = Path(args.root).resolve()"
         },
         {
           "index": 33,
-          "start_line": 427,
-          "end_line": 439,
+          "start_line": 428,
+          "end_line": 440,
           "lines": 13,
           "words": 51,
           "heading": "json_path = root / \"docs\" / \"index.json\""
         },
         {
           "index": 34,
-          "start_line": 441,
-          "end_line": 449,
+          "start_line": 442,
+          "end_line": 450,
           "lines": 9,
           "words": 33,
           "heading": "json_path.parent.mkdir(parents=True, exist_ok=True)"
         },
         {
           "index": 35,
-          "start_line": 452,
-          "end_line": 453,
+          "start_line": 453,
+          "end_line": 454,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
