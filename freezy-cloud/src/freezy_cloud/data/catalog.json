@@ -354,6 +354,22 @@
         "cross_enable": [
           "keycloak"
         ]
+      },
+      {
+        "id": "minio",
+        "name": "MinIO",
+        "uri": "https://github.com/minio/minio",
+        "kind": "object-storage",
+        "priority": 2,
+        "capabilities": [
+          "s3-api",
+          "backup-target"
+        ],
+        "cross_enable": [
+          "kopia",
+          "zot",
+          "clickhouse"
+        ]
       }
     ],
     "devsecops": [
@@ -1004,9 +1020,42 @@
           "postgres",
           "redis"
         ]
+      },
+      {
+        "id": "caddyfile-zero-trust",
+        "name": "Caddy Zero-Trust Ingress",
+        "uri": "docker/caddy/Caddyfile",
+        "kind": "ingress-config",
+        "priority": 1,
+        "capabilities": [
+          "local-certs",
+          "internal-net-allowlist",
+          "dual-stack-bind"
+        ],
+        "cross_enable": [
+          "mcpjungle",
+          "netboot"
+        ]
       }
     ],
     "mcp-registries": [
+      {
+        "id": "mcpjungle",
+        "name": "MCPJungle Hub",
+        "uri": "https://github.com/mcpjungle/MCPJungle",
+        "kind": "mcp-hub",
+        "priority": 1,
+        "capabilities": [
+          "enterprise-mcp-registry",
+          "scope-routing",
+          "audit"
+        ],
+        "cross_enable": [
+          "mcp-official-registry",
+          "clickhouse",
+          "infra-mcp-server"
+        ]
+      },
       {
         "id": "mcp-official-registry",
         "name": "modelcontextprotocol/registry",
@@ -1062,6 +1111,21 @@
         "cross_enable": [
           "infra-mcp-server",
           "clickhouse"
+        ]
+      },
+      {
+        "id": "mcp-assembly-manifest",
+        "name": "FreeZy MCP Assembly Manifest",
+        "uri": "config/mcp-assembly.json",
+        "kind": "assembly-manifest",
+        "priority": 1,
+        "capabilities": [
+          "scope-segmentation",
+          "dynamic-mounting"
+        ],
+        "cross_enable": [
+          "mcpjungle",
+          "infra-mcp-server"
         ]
       }
     ]

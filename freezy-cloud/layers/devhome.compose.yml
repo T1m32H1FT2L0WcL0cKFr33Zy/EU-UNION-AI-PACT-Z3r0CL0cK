@@ -23,15 +23,15 @@ services:
     ports: ["127.0.0.1:9042:9042"]
     volumes: ["scylla-data:/var/lib/scylla"]
 
-  # Unified Infrastructure MCP server (stdio; agents attach via MCP client)
+  # Unified Infrastructure MCP server (stdio; agents attach via MCP client).
+  # Built once from ../docker/Dockerfile.worker with pinned deps — the code
+  # is baked in, nothing installs at container start.
   infra-mcp:
-    image: python:3.12-slim
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.worker
+    image: freezy-infra-mcp:local
     working_dir: /app
-    volumes: ["../..:/app:ro"]
-    # Pinned deps (published >7 days before commit) — no floating installs.
-    command: >
-      sh -c "pip install --quiet 'mcp[cli]==1.30.0' requests==2.32.5 urllib3==2.5.0 &&
-             python freezy-cloud/mcp/infra_server.py"
     environment:
       PROXMOX_HOST: ${PROXMOX_HOST:-https://proxmox.home.internal:8006}
       PROXMOX_TOKEN_ID: ${PROXMOX_TOKEN_ID:-}
@@ -45,6 +45,18 @@ services:
     stdin_open: true
     tty: true
     # stdio only — no ports; MCP clients exec/attach into this container
+
+  # Self-hosted MCP registry & assembly hub (scope-mounted tool routing).
+  mcp-hub-gateway:
+    image: ghcr.io/mcpjungle/mcpjungle:latest
+    environment:
+      MCPJUNGLE_MODE: enterprise
+      DATABASE_URL: postgres://mcp_user:${MCP_DB_PASSWORD:?required}@postgres:5432/mcp_registry
+      CLICKHOUSE_AUDIT_URL: http://clickhouse:8123
+      MCP_ASSEMBLY_PATH: /config/mcp-assembly.json
+    volumes: ["../config/mcp-assembly.json:/config/mcp-assembly.json:ro"]
+    ports: ["127.0.0.1:8088:8080"]
+    depends_on: [clickhouse]
 
 volumes:
   clickhouse-data:
