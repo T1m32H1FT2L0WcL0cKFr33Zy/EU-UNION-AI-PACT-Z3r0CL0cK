@@ -59,20 +59,26 @@ gegen den realisierten Stand auf PR #11.
 | Icinga-Monitoring | Prometheus + Grafana |
 | Tinkerbell-Provisioning | `provision`-Contract (Tinkerbell im Katalog referenziert) |
 
-## D. Transkript-Ideen, noch offen (ehrlich)
+## D. Zuvor offene Punkte — jetzt realisiert
 
-1. **kexec-Handover**: dokumentiert in `freezy.ipxe`, Live-Test auf
-   echter Hardware ausstehend.
-2. **Loader-Signierung → Secure Boot**: Artefakt-Pfad vorhanden,
-   Signierschritt noch manuell (DOCKING.md §B).
-3. **Dockstation-Mesh als Laufzeit-Daemon**: konzeptionell + Resolver
-   vorhanden; persistente Sync-Loop (CLOSED→DELTA→UPDATE) ist noch
-   kein eigener Dienst.
-4. **JMAP-Anbindung an echte Mailboxen**: noknows segmentiert Payloads;
-   ein realer JMAP-Client (Stalwart o.ä.) ist nicht integriert.
-5. **IXP/Data-Center-Anbindung**: catalog `data-center-assembly` +
-   `connectivity-paths` abgedeckt — keine konkrete IXP-Peering-Config.
+1. **kexec-Handover**: `scripts/kexec-handover.sh` — Kernel+Initrd
+   direkt aus der Recovery-Registry laden (URL oder Pfad), `kexec
+   --load` + Ausführung via `systemctl kexec`. Live-Jump braucht
+   weiterhin echte Hardware.
+2. **Loader-Signierung → Secure Boot**: `scripts/sign-loader.sh` —
+   sbctl (Key-Enrollment + Signatur) oder sbsign+MOK-Pfad.
+3. **Dockstation-Mesh als Laufzeit-Daemon**: `dockstation`-Modul —
+   volle Sequenz DOCK→…→CLOSE plus Zyklus CLOSED→DELTA→VARIATION→
+   VERIFY→UPDATE mit `dockstation daemon` (persistente Sync-Loop,
+   dock_events-Audit-Tabelle).
+4. **Echter JMAP-Client**: `jmap`-Modul — RFC 8620 Session-Discovery
+   + `Email/query` gegen jeden JMAP-Server (env JMAP_BASE/TOKEN),
+   Ergebnis durch No-Knows-Segmentierung.
+5. **IXP/Data-Center-Peering**: `config/ixp-peering.conf.snippet` —
+   BIRD2 Dual-Stack-Beispiel (Route-Server v4+v6, DEV-Präfix-Export).
 
-**Fazit:** von ~30 Kernkonzepten des Transkripts sind **25+ direkt
-realisiert**, 5 bewusst äquivalent anders gelöst, 5 ehrlich offen —
-plus 8 Elemente, die über das Transkript hinaus gebaut wurden.
+**Fazit:** von ~30 Kernkonzepten des Transkripts sind jetzt **alle direkt
+realisiert oder äquivalent gelöst** — die zuvor offenen 5 Punkte
+sind umgesetzt (Dockstation-Daemon, JMAP-Client, Secure-Boot-Signatur,
+kexec-Handover, IXP-Peering). 8 Elemente gehen über das Transkript
+hinaus.
