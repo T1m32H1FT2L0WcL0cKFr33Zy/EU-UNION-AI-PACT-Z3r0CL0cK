@@ -11,13 +11,15 @@ cp .env.example .env          # Passwörter setzen (niemals committen)
 docker compose up -d
 ```
 
-Damit laufen: Forgejo (Git, :3300), PostgreSQL und der Netboot-Fileserver
-(`boot/` → http://localhost:8081). Artifact Keeper ist hinter dem
-Compose-Profil `registry` geparkt — die ghcr.io/Docker-Hub-Images waren am
-2026-09-23 nicht öffentlich pullbar (`manifest unknown`); sobald Upstream
-sie veröffentlicht (oder aus Source gebaut wird):
-`docker compose --profile registry up -d`. Alternativen bis dahin:
-Zot (`ghcr.io/project-zot/zot`, OCI-only) oder Harbor.
+Damit laufen: **Zot** (primäre OCI-Registry-Ebene, :5000), Forgejo (Git,
+:3300), PostgreSQL und der Netboot-Fileserver (`boot/` →
+http://localhost:8081). Alle Dienste binden nur `127.0.0.1`.
+
+Zweite Registry-Ebene — Artifact Keeper aus Source (die ghcr.io/Docker-Hub-
+Images waren am 2026-09-23 nicht öffentlich pullbar, `manifest unknown`):
+`docker compose --profile registry up -d --build` baut das Backend via
+`docker/artifact-keeper.Dockerfile` aus Tag v1.2.5 und startet zusätzlich
+das Web-UI (:30080, sobald das Image verfügbar ist; sonst Backend-only).
 
 Admin-Passwort von Artifact Keeper: via `ADMIN_PASSWORD` in `.env` oder
 `docker exec artifact-keeper-backend cat /data/storage/admin.password`.
@@ -46,7 +48,8 @@ Docker + diesem Repo → Compose-Stack als Selfhosting-Basis.
 1. DHCPv6-Server (Kea) mit `boot/dhcpv6-kea.conf.snippet` konfigurieren —
    Option 59 zeigt auf `https://<host>/ipxe.efi`.
 2. `ipxe.efi` aus https://ipxe.org beziehen (oder selbst bauen:
-   `make bin-x86_64-efi/ipxe.efi EMBED=freezy.ipxe`).
+   `make bin-x86_64-efi/ipxe.efi EMBED=freezy.ipxe`) und auf dem
+   TLS-terminierten Netboot-Host ablegen (nicht der Dev-:8081-Dienst).
 3. UEFI-Booteintrag: Network Boot / HTTP Boot aktivieren.
 4. Boot-Kette: `UEFI → IPv6 → DHCPv6 → HTTPS → iPXE → boot/freezy.ipxe →
    Manifest → Recovery`.
