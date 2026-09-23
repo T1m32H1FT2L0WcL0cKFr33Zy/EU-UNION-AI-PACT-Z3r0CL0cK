@@ -3,7 +3,7 @@
 Stand 2026-09-23. Gemeinsames Einpflegen aller Quellen aus dem Konzept-Text
 plus kuratierter Ergänzungen in den Meta-Graphen.
 
-## Gruppen (`src/freezy_cloud/data/catalog.json`, 51 Entitäten)
+## Gruppen (`src/freezy_cloud/data/catalog.json`, 74 Entitäten, 13 Gruppen)
 
 | Gruppe | Inhalt | Beispiele |
 |---|---|---|
@@ -15,6 +15,11 @@ plus kuratierter Ergänzungen in den Meta-Graphen.
 | `databases` | Datenspeicher/Datenbanken | PostgreSQL, SQLite (Meta-Graph), DuckDB, Valkey, Qdrant, OpenSearch |
 | `virtual-bare-metal` | Virtuelle + physische Ressourcen mit Priorität | Bare-Metal-Pool (hw-attested), matchbox, Ironic, MAAS, Talos, k3s, Incus, KVM/QEMU |
 | `boot-network` | Boot-/Netzwerk-Docks | dnsmasq closed-connect, Kea, netboot, Traefik, Prometheus, Grafana |
+| `oob-management` | Out-of-Band/BMC aus dem neuen Text | Redfish API, ipmitool, libvirt, ZFS, Kopia |
+| `data-engines` | High-Throughput-Datenbanken | ClickHouse (MCP-Audit-Log), TimescaleDB, ScyllaDB, q/kdb+, Ollama |
+| `agent-frameworks` | KI-Agenten-Orchestrierung | Agent Zero, Dify, FlowiseAI, Langflow, CrewAI, DSPy |
+| `ingress-ai-gateways` | Zero-Trust-Ingress + AI-Gateways | Caddy (Auto-TLS/HTTP3), OmniRoute |
+| `mcp-registries` | MCP-Registries & Hubs | modelcontextprotocol/registry, awesome-mcp-servers, mcp-servers-hub, mcp-hub-gateway, infra-mcp-server |
 
 ## Nachvollziehbarkeit
 
@@ -24,7 +29,7 @@ plus kuratierter Ergänzungen in den Meta-Graphen.
   (`<source>:<capability> -> <target>`); interne Ziele werden
   `validated`, externe als `external` markiert.
 - Seeding: `PYTHONPATH=src python3 -m freezy_cloud catalog --db freezy.db`
-  → 51 Identitäten, 63 Capabilities, 103 Cross-Enable-Kanten.
+  → 74 Identitäten, 109 Capabilities, 191 Cross-Enable-Kanten.
 
 ## Bare-Metal-Priorisierung
 

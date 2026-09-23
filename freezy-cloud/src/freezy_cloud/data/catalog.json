@@ -3,71 +3,1067 @@
   "generated": "2026-09-23",
   "groups": {
     "github-repos-from-text": [
-      {"id": "repo-artifact-keeper", "name": "artifact-keeper/artifact-keeper", "uri": "https://github.com/artifact-keeper/artifact-keeper", "kind": "git", "priority": 1, "capabilities": ["universal-artifact-registry", "trivy-grype-scan", "borg-replication"], "cross_enable": ["zot", "forgejo", "huggingface-datasets"]},
-      {"id": "repo-ipxe", "name": "ipxe/ipxe", "uri": "https://github.com/ipxe/ipxe", "kind": "git", "priority": 1, "capabilities": ["uefi-http-boot", "chainload", "signed-scripts"], "cross_enable": ["kea-dhcpv6", "netboot", "matchbox"]},
-      {"id": "repo-netbootxyz", "name": "netbootxyz/netboot.xyz", "uri": "https://github.com/netbootxyz/netboot.xyz", "kind": "git", "priority": 2, "capabilities": ["ipxe-menu-os-images"], "cross_enable": ["netboot"]},
-      {"id": "repo-tinkerbell", "name": "tinkerbell/tink", "uri": "https://github.com/tinkerbell/tink", "kind": "git", "priority": 2, "capabilities": ["bare-metal-workflow-provisioning"], "cross_enable": ["ironic", "matchbox"]},
-      {"id": "repo-forgejo", "name": "forgejo/forgejo", "uri": "https://codeberg.org/forgejo/forgejo", "kind": "git", "priority": 1, "capabilities": ["git-forge", "rest-api", "actions"], "cross_enable": ["artifact-keeper", "litellm"]},
-      {"id": "repo-kea", "name": "isc-projects/kea", "uri": "https://github.com/isc-projects/kea", "kind": "git", "priority": 1, "capabilities": ["dhcpv6-boot-options-rfc5970"], "cross_enable": ["ipxe", "dnsmasq-dock"]},
-      {"id": "repo-ventoy", "name": "ventoy/Ventoy", "uri": "https://github.com/ventoy/Ventoy", "kind": "git", "priority": 2, "capabilities": ["multi-iso-usb-boot"], "cross_enable": ["endeavouros-iso"]},
-      {"id": "repo-zot", "name": "project-zot/zot", "uri": "https://github.com/project-zot/zot", "kind": "git", "priority": 1, "capabilities": ["oci-registry"], "cross_enable": ["artifact-keeper"]},
-      {"id": "repo-litellm", "name": "BerriAI/litellm", "uri": "https://github.com/BerriAI/litellm", "kind": "git", "priority": 2, "capabilities": ["ai-model-router", "openai-compatible-api", "mcp-bridge"], "cross_enable": ["keycloak", "mcp-servers"]},
-      {"id": "repo-9router-ref", "name": "9router (reference)", "uri": "https://9router.com/", "kind": "portal", "priority": 3, "capabilities": ["api-routing-reference"], "cross_enable": ["litellm"]}
+      {
+        "id": "repo-artifact-keeper",
+        "name": "artifact-keeper/artifact-keeper",
+        "uri": "https://github.com/artifact-keeper/artifact-keeper",
+        "kind": "git",
+        "priority": 1,
+        "capabilities": [
+          "universal-artifact-registry",
+          "trivy-grype-scan",
+          "borg-replication"
+        ],
+        "cross_enable": [
+          "zot",
+          "forgejo",
+          "huggingface-datasets"
+        ]
+      },
+      {
+        "id": "repo-ipxe",
+        "name": "ipxe/ipxe",
+        "uri": "https://github.com/ipxe/ipxe",
+        "kind": "git",
+        "priority": 1,
+        "capabilities": [
+          "uefi-http-boot",
+          "chainload",
+          "signed-scripts"
+        ],
+        "cross_enable": [
+          "kea-dhcpv6",
+          "netboot",
+          "matchbox"
+        ]
+      },
+      {
+        "id": "repo-netbootxyz",
+        "name": "netbootxyz/netboot.xyz",
+        "uri": "https://github.com/netbootxyz/netboot.xyz",
+        "kind": "git",
+        "priority": 2,
+        "capabilities": [
+          "ipxe-menu-os-images"
+        ],
+        "cross_enable": [
+          "netboot"
+        ]
+      },
+      {
+        "id": "repo-tinkerbell",
+        "name": "tinkerbell/tink",
+        "uri": "https://github.com/tinkerbell/tink",
+        "kind": "git",
+        "priority": 2,
+        "capabilities": [
+          "bare-metal-workflow-provisioning"
+        ],
+        "cross_enable": [
+          "ironic",
+          "matchbox"
+        ]
+      },
+      {
+        "id": "repo-forgejo",
+        "name": "forgejo/forgejo",
+        "uri": "https://codeberg.org/forgejo/forgejo",
+        "kind": "git",
+        "priority": 1,
+        "capabilities": [
+          "git-forge",
+          "rest-api",
+          "actions"
+        ],
+        "cross_enable": [
+          "artifact-keeper",
+          "litellm"
+        ]
+      },
+      {
+        "id": "repo-kea",
+        "name": "isc-projects/kea",
+        "uri": "https://github.com/isc-projects/kea",
+        "kind": "git",
+        "priority": 1,
+        "capabilities": [
+          "dhcpv6-boot-options-rfc5970"
+        ],
+        "cross_enable": [
+          "ipxe",
+          "dnsmasq-dock"
+        ]
+      },
+      {
+        "id": "repo-ventoy",
+        "name": "ventoy/Ventoy",
+        "uri": "https://github.com/ventoy/Ventoy",
+        "kind": "git",
+        "priority": 2,
+        "capabilities": [
+          "multi-iso-usb-boot"
+        ],
+        "cross_enable": [
+          "endeavouros-iso"
+        ]
+      },
+      {
+        "id": "repo-zot",
+        "name": "project-zot/zot",
+        "uri": "https://github.com/project-zot/zot",
+        "kind": "git",
+        "priority": 1,
+        "capabilities": [
+          "oci-registry"
+        ],
+        "cross_enable": [
+          "artifact-keeper"
+        ]
+      },
+      {
+        "id": "repo-litellm",
+        "name": "BerriAI/litellm",
+        "uri": "https://github.com/BerriAI/litellm",
+        "kind": "git",
+        "priority": 2,
+        "capabilities": [
+          "ai-model-router",
+          "openai-compatible-api",
+          "mcp-bridge"
+        ],
+        "cross_enable": [
+          "keycloak",
+          "mcp-servers"
+        ]
+      },
+      {
+        "id": "repo-9router-ref",
+        "name": "9router (reference)",
+        "uri": "https://9router.com/",
+        "kind": "portal",
+        "priority": 3,
+        "capabilities": [
+          "api-routing-reference"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      }
     ],
     "mcp-servers-tools": [
-      {"id": "mcp-github", "name": "MCP github server", "uri": "https://github.com/modelcontextprotocol/servers", "kind": "mcp", "priority": 2, "capabilities": ["repo/issues/pr-tools"], "cross_enable": ["forgejo", "litellm"]},
-      {"id": "mcp-postgres", "name": "MCP postgres server", "uri": "https://github.com/modelcontextprotocol/servers", "kind": "mcp", "priority": 2, "capabilities": ["sql-query-tool"], "cross_enable": ["postgres"]},
-      {"id": "mcp-filesystem", "name": "MCP filesystem server", "uri": "https://github.com/modelcontextprotocol/servers", "kind": "mcp", "priority": 3, "capabilities": ["fs-read-write-tool"], "cross_enable": []},
-      {"id": "mcp-fetch", "name": "MCP fetch server", "uri": "https://github.com/modelcontextprotocol/servers", "kind": "mcp", "priority": 3, "capabilities": ["http-fetch-tool"], "cross_enable": ["peeringdb-api", "ripe-atlas-api"]},
-      {"id": "mcp-repo-local", "name": "repo mcp_server.py (ai-skill-fabric)", "uri": "mcp/mcp_server.py", "kind": "mcp", "priority": 1, "capabilities": ["create_skill", "generate_masterplans"], "cross_enable": ["forgejo", "litellm"]}
+      {
+        "id": "mcp-github",
+        "name": "MCP github server",
+        "uri": "https://github.com/modelcontextprotocol/servers",
+        "kind": "mcp",
+        "priority": 2,
+        "capabilities": [
+          "repo/issues/pr-tools"
+        ],
+        "cross_enable": [
+          "forgejo",
+          "litellm"
+        ]
+      },
+      {
+        "id": "mcp-postgres",
+        "name": "MCP postgres server",
+        "uri": "https://github.com/modelcontextprotocol/servers",
+        "kind": "mcp",
+        "priority": 2,
+        "capabilities": [
+          "sql-query-tool"
+        ],
+        "cross_enable": [
+          "postgres"
+        ]
+      },
+      {
+        "id": "mcp-filesystem",
+        "name": "MCP filesystem server",
+        "uri": "https://github.com/modelcontextprotocol/servers",
+        "kind": "mcp",
+        "priority": 3,
+        "capabilities": [
+          "fs-read-write-tool"
+        ],
+        "cross_enable": []
+      },
+      {
+        "id": "mcp-fetch",
+        "name": "MCP fetch server",
+        "uri": "https://github.com/modelcontextprotocol/servers",
+        "kind": "mcp",
+        "priority": 3,
+        "capabilities": [
+          "http-fetch-tool"
+        ],
+        "cross_enable": [
+          "peeringdb-api",
+          "ripe-atlas-api"
+        ]
+      },
+      {
+        "id": "mcp-repo-local",
+        "name": "repo mcp_server.py (ai-skill-fabric)",
+        "uri": "mcp/mcp_server.py",
+        "kind": "mcp",
+        "priority": 1,
+        "capabilities": [
+          "create_skill",
+          "generate_masterplans"
+        ],
+        "cross_enable": [
+          "forgejo",
+          "litellm"
+        ]
+      }
     ],
     "api-portals": [
-      {"id": "peeringdb-api", "name": "PeeringDB API", "uri": "https://www.peeringdb.com/apidocs/", "kind": "api", "priority": 2, "capabilities": ["facility-ix-network-data"], "cross_enable": ["mcp-fetch", "duckdb"]},
-      {"id": "ripe-atlas-api", "name": "RIPE Atlas API", "uri": "https://atlas.ripe.net/docs/apis/", "kind": "api", "priority": 3, "capabilities": ["measurement-data"], "cross_enable": ["prometheus"]},
-      {"id": "ixf-ixpdb", "name": "IX-F IXPDB", "uri": "https://ix-f.org/ixp-database/", "kind": "api", "priority": 3, "capabilities": ["ixp-data-model"], "cross_enable": ["peeringdb-api"]},
-      {"id": "caida-topology", "name": "CAIDA datasets", "uri": "https://www.caida.org/catalog/datasets/", "kind": "api", "priority": 3, "capabilities": ["internet-topology-ground-truth"], "cross_enable": ["duckdb"]},
-      {"id": "huggingface-datasets", "name": "Hugging Face Hub", "uri": "https://huggingface.co/datasets", "kind": "api", "priority": 2, "capabilities": ["models-datasets-hub"], "cross_enable": ["artifact-keeper", "litellm"]}
+      {
+        "id": "peeringdb-api",
+        "name": "PeeringDB API",
+        "uri": "https://www.peeringdb.com/apidocs/",
+        "kind": "api",
+        "priority": 2,
+        "capabilities": [
+          "facility-ix-network-data"
+        ],
+        "cross_enable": [
+          "mcp-fetch",
+          "duckdb"
+        ]
+      },
+      {
+        "id": "ripe-atlas-api",
+        "name": "RIPE Atlas API",
+        "uri": "https://atlas.ripe.net/docs/apis/",
+        "kind": "api",
+        "priority": 3,
+        "capabilities": [
+          "measurement-data"
+        ],
+        "cross_enable": [
+          "prometheus"
+        ]
+      },
+      {
+        "id": "ixf-ixpdb",
+        "name": "IX-F IXPDB",
+        "uri": "https://ix-f.org/ixp-database/",
+        "kind": "api",
+        "priority": 3,
+        "capabilities": [
+          "ixp-data-model"
+        ],
+        "cross_enable": [
+          "peeringdb-api"
+        ]
+      },
+      {
+        "id": "caida-topology",
+        "name": "CAIDA datasets",
+        "uri": "https://www.caida.org/catalog/datasets/",
+        "kind": "api",
+        "priority": 3,
+        "capabilities": [
+          "internet-topology-ground-truth"
+        ],
+        "cross_enable": [
+          "duckdb"
+        ]
+      },
+      {
+        "id": "huggingface-datasets",
+        "name": "Hugging Face Hub",
+        "uri": "https://huggingface.co/datasets",
+        "kind": "api",
+        "priority": 2,
+        "capabilities": [
+          "models-datasets-hub"
+        ],
+        "cross_enable": [
+          "artifact-keeper",
+          "litellm"
+        ]
+      }
     ],
     "self-hosting-home-server": [
-      {"id": "endeavouros-iso", "name": "EndeavourOS Titan-Nova", "uri": "https://ftp.belnet.be/mirror/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso", "kind": "iso", "priority": 1, "capabilities": ["devserver-base-os"], "cross_enable": ["ventoy", "docker"]},
-      {"id": "proxmox", "name": "Proxmox VE", "uri": "https://www.proxmox.com", "kind": "hypervisor", "priority": 2, "capabilities": ["vm-lxc-virtualization"], "cross_enable": ["bare-metal-pool"]},
-      {"id": "truenas", "name": "TrueNAS", "uri": "https://www.truenas.com", "kind": "storage", "priority": 3, "capabilities": ["nas-zfs"], "cross_enable": ["zot-data"]},
-      {"id": "portainer", "name": "Portainer", "uri": "https://www.portainer.io", "kind": "mgmt", "priority": 3, "capabilities": ["docker-management-ui"], "cross_enable": ["docker"]},
-      {"id": "netbird", "name": "NetBird", "uri": "https://netbird.io", "kind": "overlay", "priority": 2, "capabilities": ["wireguard-mesh-overlay"], "cross_enable": ["keycloak"]}
+      {
+        "id": "endeavouros-iso",
+        "name": "EndeavourOS Titan-Nova",
+        "uri": "https://ftp.belnet.be/mirror/endeavouros/iso/EndeavourOS_Titan-Nova-2026.08.15.iso",
+        "kind": "iso",
+        "priority": 1,
+        "capabilities": [
+          "devserver-base-os"
+        ],
+        "cross_enable": [
+          "ventoy",
+          "docker"
+        ]
+      },
+      {
+        "id": "proxmox",
+        "name": "Proxmox VE",
+        "uri": "https://www.proxmox.com",
+        "kind": "hypervisor",
+        "priority": 2,
+        "capabilities": [
+          "vm-lxc-virtualization"
+        ],
+        "cross_enable": [
+          "bare-metal-pool"
+        ]
+      },
+      {
+        "id": "truenas",
+        "name": "TrueNAS",
+        "uri": "https://www.truenas.com",
+        "kind": "storage",
+        "priority": 3,
+        "capabilities": [
+          "nas-zfs"
+        ],
+        "cross_enable": [
+          "zot-data"
+        ]
+      },
+      {
+        "id": "portainer",
+        "name": "Portainer",
+        "uri": "https://www.portainer.io",
+        "kind": "mgmt",
+        "priority": 3,
+        "capabilities": [
+          "docker-management-ui"
+        ],
+        "cross_enable": [
+          "docker"
+        ]
+      },
+      {
+        "id": "netbird",
+        "name": "NetBird",
+        "uri": "https://netbird.io",
+        "kind": "overlay",
+        "priority": 2,
+        "capabilities": [
+          "wireguard-mesh-overlay"
+        ],
+        "cross_enable": [
+          "keycloak"
+        ]
+      }
     ],
     "devsecops": [
-      {"id": "trivy", "name": "aquasec/trivy", "uri": "https://github.com/aquasecurity/trivy", "kind": "scanner", "priority": 1, "capabilities": ["fs-container-vuln-scan"], "cross_enable": ["zot", "artifact-keeper"]},
-      {"id": "grype", "name": "anchore/grype", "uri": "https://github.com/anchore/grype", "kind": "scanner", "priority": 2, "capabilities": ["dependency-vuln-scan"], "cross_enable": ["artifact-keeper"]},
-      {"id": "cosign", "name": "sigstore/cosign", "uri": "https://github.com/sigstore/cosign", "kind": "signing", "priority": 1, "capabilities": ["image-artifact-signing"], "cross_enable": ["zot", "ipxe"]},
-      {"id": "opa", "name": "open-policy-agent/opa", "uri": "https://github.com/open-policy-agent/opa", "kind": "policy", "priority": 2, "capabilities": ["policy-engine"], "cross_enable": ["keycloak", "traefik"]},
-      {"id": "keycloak-svc", "name": "Keycloak", "uri": "https://www.keycloak.org", "kind": "idp", "priority": 1, "capabilities": ["oidc-sso-forwardauth"], "cross_enable": ["traefik", "netbird"]},
-      {"id": "falco", "name": "falcosecurity/falco", "uri": "https://github.com/falcosecurity/falco", "kind": "runtime-sec", "priority": 3, "capabilities": ["runtime-threat-detection"], "cross_enable": ["prometheus"]}
+      {
+        "id": "trivy",
+        "name": "aquasec/trivy",
+        "uri": "https://github.com/aquasecurity/trivy",
+        "kind": "scanner",
+        "priority": 1,
+        "capabilities": [
+          "fs-container-vuln-scan"
+        ],
+        "cross_enable": [
+          "zot",
+          "artifact-keeper"
+        ]
+      },
+      {
+        "id": "grype",
+        "name": "anchore/grype",
+        "uri": "https://github.com/anchore/grype",
+        "kind": "scanner",
+        "priority": 2,
+        "capabilities": [
+          "dependency-vuln-scan"
+        ],
+        "cross_enable": [
+          "artifact-keeper"
+        ]
+      },
+      {
+        "id": "cosign",
+        "name": "sigstore/cosign",
+        "uri": "https://github.com/sigstore/cosign",
+        "kind": "signing",
+        "priority": 1,
+        "capabilities": [
+          "image-artifact-signing"
+        ],
+        "cross_enable": [
+          "zot",
+          "ipxe"
+        ]
+      },
+      {
+        "id": "opa",
+        "name": "open-policy-agent/opa",
+        "uri": "https://github.com/open-policy-agent/opa",
+        "kind": "policy",
+        "priority": 2,
+        "capabilities": [
+          "policy-engine"
+        ],
+        "cross_enable": [
+          "keycloak",
+          "traefik"
+        ]
+      },
+      {
+        "id": "keycloak-svc",
+        "name": "Keycloak",
+        "uri": "https://www.keycloak.org",
+        "kind": "idp",
+        "priority": 1,
+        "capabilities": [
+          "oidc-sso-forwardauth"
+        ],
+        "cross_enable": [
+          "traefik",
+          "netbird"
+        ]
+      },
+      {
+        "id": "falco",
+        "name": "falcosecurity/falco",
+        "uri": "https://github.com/falcosecurity/falco",
+        "kind": "runtime-sec",
+        "priority": 3,
+        "capabilities": [
+          "runtime-threat-detection"
+        ],
+        "cross_enable": [
+          "prometheus"
+        ]
+      }
     ],
     "databases": [
-      {"id": "postgres", "name": "PostgreSQL 16", "uri": "https://www.postgresql.org", "kind": "rdbms", "priority": 1, "capabilities": ["metadata-store"], "cross_enable": ["litellm", "artifact-keeper", "mcp-postgres"]},
-      {"id": "sqlite-meta", "name": "SQLite meta-graph", "uri": "freezy_cloud/registry.py", "kind": "rdbms", "priority": 1, "capabilities": ["canonical-object-store"], "cross_enable": ["catalog-seed"]},
-      {"id": "duckdb", "name": "DuckDB", "uri": "https://duckdb.org", "kind": "olap", "priority": 2, "capabilities": ["parquet-analysis-pipeline"], "cross_enable": ["caida-topology", "peeringdb-api"]},
-      {"id": "redis", "name": "Redis/Valkey", "uri": "https://valkey.io", "kind": "cache", "priority": 3, "capabilities": ["session-cache-queue"], "cross_enable": ["litellm"]},
-      {"id": "qdrant", "name": "Qdrant", "uri": "https://qdrant.tech", "kind": "vector", "priority": 3, "capabilities": ["vector-search"], "cross_enable": ["litellm"]},
-      {"id": "meilisearch", "name": "Meilisearch/OpenSearch", "uri": "https://opensearch.org", "kind": "search", "priority": 3, "capabilities": ["fulltext-artifact-search"], "cross_enable": ["artifact-keeper"]}
+      {
+        "id": "postgres",
+        "name": "PostgreSQL 16",
+        "uri": "https://www.postgresql.org",
+        "kind": "rdbms",
+        "priority": 1,
+        "capabilities": [
+          "metadata-store"
+        ],
+        "cross_enable": [
+          "litellm",
+          "artifact-keeper",
+          "mcp-postgres"
+        ]
+      },
+      {
+        "id": "sqlite-meta",
+        "name": "SQLite meta-graph",
+        "uri": "freezy_cloud/registry.py",
+        "kind": "rdbms",
+        "priority": 1,
+        "capabilities": [
+          "canonical-object-store"
+        ],
+        "cross_enable": [
+          "catalog-seed"
+        ]
+      },
+      {
+        "id": "duckdb",
+        "name": "DuckDB",
+        "uri": "https://duckdb.org",
+        "kind": "olap",
+        "priority": 2,
+        "capabilities": [
+          "parquet-analysis-pipeline"
+        ],
+        "cross_enable": [
+          "caida-topology",
+          "peeringdb-api"
+        ]
+      },
+      {
+        "id": "redis",
+        "name": "Redis/Valkey",
+        "uri": "https://valkey.io",
+        "kind": "cache",
+        "priority": 3,
+        "capabilities": [
+          "session-cache-queue"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      },
+      {
+        "id": "qdrant",
+        "name": "Qdrant",
+        "uri": "https://qdrant.tech",
+        "kind": "vector",
+        "priority": 3,
+        "capabilities": [
+          "vector-search"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      },
+      {
+        "id": "meilisearch",
+        "name": "Meilisearch/OpenSearch",
+        "uri": "https://opensearch.org",
+        "kind": "search",
+        "priority": 3,
+        "capabilities": [
+          "fulltext-artifact-search"
+        ],
+        "cross_enable": [
+          "artifact-keeper"
+        ]
+      }
     ],
     "virtual-bare-metal": [
-      {"id": "bare-metal-pool", "name": "Bare-metal node pool", "uri": "dnsmasq-closed-connect.conf.snippet", "kind": "bare-metal", "priority": 1, "capabilities": ["hw-attested-provisioning", "l0-l6-recovery"], "cross_enable": ["matchbox", "tinkerbell", "ipxe"]},
-      {"id": "matchbox", "name": "poseidon/matchbox", "uri": "https://github.com/poseidon/matchbox", "kind": "bare-metal", "priority": 2, "capabilities": ["network-boot-config-service"], "cross_enable": ["dnsmasq-dock", "ipxe"]},
-      {"id": "ironic", "name": "OpenStack Ironic", "uri": "https://docs.openstack.org/ironic/", "kind": "bare-metal", "priority": 3, "capabilities": ["redfish-ipmi-management"], "cross_enable": ["tinkerbell"]},
-      {"id": "maas", "name": "Canonical MAAS", "uri": "https://maas.io", "kind": "bare-metal", "priority": 3, "capabilities": ["bare-metal-cloud"], "cross_enable": []},
-      {"id": "talos", "name": "Talos Linux", "uri": "https://www.talos.dev", "kind": "os", "priority": 2, "capabilities": ["immutable-k8s-os"], "cross_enable": ["matchbox"]},
-      {"id": "k3s", "name": "k3s", "uri": "https://k3s.io", "kind": "orchestrator", "priority": 2, "capabilities": ["lightweight-kubernetes"], "cross_enable": ["talos"]},
-      {"id": "incus", "name": "LXD/Incus", "uri": "https://linuxcontainers.org/incus/", "kind": "virtualization", "priority": 3, "capabilities": ["system-containers-vms"], "cross_enable": ["proxmox"]},
-      {"id": "kvm-qemu", "name": "KVM/QEMU", "uri": "https://www.qemu.org", "kind": "virtualization", "priority": 2, "capabilities": ["hardware-virtualization"], "cross_enable": ["endeavouros-iso"]}
+      {
+        "id": "bare-metal-pool",
+        "name": "Bare-metal node pool",
+        "uri": "dnsmasq-closed-connect.conf.snippet",
+        "kind": "bare-metal",
+        "priority": 1,
+        "capabilities": [
+          "hw-attested-provisioning",
+          "l0-l6-recovery"
+        ],
+        "cross_enable": [
+          "matchbox",
+          "tinkerbell",
+          "ipxe"
+        ]
+      },
+      {
+        "id": "matchbox",
+        "name": "poseidon/matchbox",
+        "uri": "https://github.com/poseidon/matchbox",
+        "kind": "bare-metal",
+        "priority": 2,
+        "capabilities": [
+          "network-boot-config-service"
+        ],
+        "cross_enable": [
+          "dnsmasq-dock",
+          "ipxe"
+        ]
+      },
+      {
+        "id": "ironic",
+        "name": "OpenStack Ironic",
+        "uri": "https://docs.openstack.org/ironic/",
+        "kind": "bare-metal",
+        "priority": 3,
+        "capabilities": [
+          "redfish-ipmi-management"
+        ],
+        "cross_enable": [
+          "tinkerbell"
+        ]
+      },
+      {
+        "id": "maas",
+        "name": "Canonical MAAS",
+        "uri": "https://maas.io",
+        "kind": "bare-metal",
+        "priority": 3,
+        "capabilities": [
+          "bare-metal-cloud"
+        ],
+        "cross_enable": []
+      },
+      {
+        "id": "talos",
+        "name": "Talos Linux",
+        "uri": "https://www.talos.dev",
+        "kind": "os",
+        "priority": 2,
+        "capabilities": [
+          "immutable-k8s-os"
+        ],
+        "cross_enable": [
+          "matchbox"
+        ]
+      },
+      {
+        "id": "k3s",
+        "name": "k3s",
+        "uri": "https://k3s.io",
+        "kind": "orchestrator",
+        "priority": 2,
+        "capabilities": [
+          "lightweight-kubernetes"
+        ],
+        "cross_enable": [
+          "talos"
+        ]
+      },
+      {
+        "id": "incus",
+        "name": "LXD/Incus",
+        "uri": "https://linuxcontainers.org/incus/",
+        "kind": "virtualization",
+        "priority": 3,
+        "capabilities": [
+          "system-containers-vms"
+        ],
+        "cross_enable": [
+          "proxmox"
+        ]
+      },
+      {
+        "id": "kvm-qemu",
+        "name": "KVM/QEMU",
+        "uri": "https://www.qemu.org",
+        "kind": "virtualization",
+        "priority": 2,
+        "capabilities": [
+          "hardware-virtualization"
+        ],
+        "cross_enable": [
+          "endeavouros-iso"
+        ]
+      }
     ],
     "boot-network": [
-      {"id": "dnsmasq-dock", "name": "dnsmasq closed-connect dock", "uri": "boot/dnsmasq-closed-connect.conf.snippet", "kind": "boot-dock", "priority": 1, "capabilities": ["hw-keyed-dhcp-ipv4-ipv6", "dhcp-ignore-unknown"], "cross_enable": ["bare-metal-pool", "kea-dhcpv6"]},
-      {"id": "kea-dhcpv6", "name": "Kea DHCPv6", "uri": "boot/dhcpv6-kea.conf.snippet", "kind": "boot-dock", "priority": 1, "capabilities": ["rfc5970-bootfile-url"], "cross_enable": ["ipxe"]},
-      {"id": "netboot", "name": "netboot file-server", "uri": "docker-compose.yml#netboot", "kind": "boot-dock", "priority": 1, "capabilities": ["ipxe-artifact-host"], "cross_enable": ["traefik"]},
-      {"id": "traefik", "name": "Traefik TLS front door", "uri": "layers/secure.compose.yml", "kind": "edge", "priority": 1, "capabilities": ["tls-termination", "forwardauth"], "cross_enable": ["keycloak-svc"]},
-      {"id": "prometheus", "name": "Prometheus", "uri": "layers/observe.compose.yml", "kind": "telemetry", "priority": 2, "capabilities": ["loop-metrics"], "cross_enable": ["grafana", "falco"]},
-      {"id": "grafana", "name": "Grafana", "uri": "layers/observe.compose.yml", "kind": "telemetry", "priority": 2, "capabilities": ["dashboards"], "cross_enable": ["prometheus"]}
+      {
+        "id": "dnsmasq-dock",
+        "name": "dnsmasq closed-connect dock",
+        "uri": "boot/dnsmasq-closed-connect.conf.snippet",
+        "kind": "boot-dock",
+        "priority": 1,
+        "capabilities": [
+          "hw-keyed-dhcp-ipv4-ipv6",
+          "dhcp-ignore-unknown"
+        ],
+        "cross_enable": [
+          "bare-metal-pool",
+          "kea-dhcpv6"
+        ]
+      },
+      {
+        "id": "kea-dhcpv6",
+        "name": "Kea DHCPv6",
+        "uri": "boot/dhcpv6-kea.conf.snippet",
+        "kind": "boot-dock",
+        "priority": 1,
+        "capabilities": [
+          "rfc5970-bootfile-url"
+        ],
+        "cross_enable": [
+          "ipxe"
+        ]
+      },
+      {
+        "id": "netboot",
+        "name": "netboot file-server",
+        "uri": "docker-compose.yml#netboot",
+        "kind": "boot-dock",
+        "priority": 1,
+        "capabilities": [
+          "ipxe-artifact-host"
+        ],
+        "cross_enable": [
+          "traefik"
+        ]
+      },
+      {
+        "id": "traefik",
+        "name": "Traefik TLS front door",
+        "uri": "layers/secure.compose.yml",
+        "kind": "edge",
+        "priority": 1,
+        "capabilities": [
+          "tls-termination",
+          "forwardauth"
+        ],
+        "cross_enable": [
+          "keycloak-svc"
+        ]
+      },
+      {
+        "id": "prometheus",
+        "name": "Prometheus",
+        "uri": "layers/observe.compose.yml",
+        "kind": "telemetry",
+        "priority": 2,
+        "capabilities": [
+          "loop-metrics"
+        ],
+        "cross_enable": [
+          "grafana",
+          "falco"
+        ]
+      },
+      {
+        "id": "grafana",
+        "name": "Grafana",
+        "uri": "layers/observe.compose.yml",
+        "kind": "telemetry",
+        "priority": 2,
+        "capabilities": [
+          "dashboards"
+        ],
+        "cross_enable": [
+          "prometheus"
+        ]
+      }
+    ],
+    "oob-management": [
+      {
+        "id": "redfish-api",
+        "name": "Redfish API (BMC)",
+        "uri": "https://www.dmtf.org/standards/redfish",
+        "kind": "oob-api",
+        "priority": 1,
+        "capabilities": [
+          "power-control",
+          "hardware-inventory"
+        ],
+        "cross_enable": [
+          "bare-metal-pool",
+          "infra-mcp-server"
+        ]
+      },
+      {
+        "id": "ipmitool",
+        "name": "ipmitool (IPMI 2.0)",
+        "uri": "https://github.com/ipmitool/ipmitool",
+        "kind": "oob-cli",
+        "priority": 2,
+        "capabilities": [
+          "ipmi-power",
+          "sdr-sensors"
+        ],
+        "cross_enable": [
+          "redfish-api"
+        ]
+      },
+      {
+        "id": "libvirt",
+        "name": "libvirt",
+        "uri": "https://libvirt.org/",
+        "kind": "virt-api",
+        "priority": 2,
+        "capabilities": [
+          "vm-lifecycle-api"
+        ],
+        "cross_enable": [
+          "kvm-qemu",
+          "proxmox"
+        ]
+      },
+      {
+        "id": "kopia",
+        "name": "Kopia",
+        "uri": "https://github.com/kopia/kopia",
+        "kind": "backup",
+        "priority": 3,
+        "capabilities": [
+          "dedup-backup",
+          "encrypted-snapshots"
+        ],
+        "cross_enable": [
+          "truenas",
+          "zfs"
+        ]
+      },
+      {
+        "id": "zfs",
+        "name": "OpenZFS",
+        "uri": "https://github.com/openzfs/zfs",
+        "kind": "storage",
+        "priority": 1,
+        "capabilities": [
+          "pooled-storage",
+          "snapshots",
+          "checksums"
+        ],
+        "cross_enable": [
+          "proxmox",
+          "truenas",
+          "kopia"
+        ]
+      }
+    ],
+    "data-engines": [
+      {
+        "id": "clickhouse",
+        "name": "ClickHouse",
+        "uri": "https://github.com/ClickHouse/ClickHouse",
+        "kind": "db-columnar",
+        "priority": 1,
+        "capabilities": [
+          "olap-analytics",
+          "immutable-audit-log"
+        ],
+        "cross_enable": [
+          "mcp-audit-clickhouse",
+          "timescaledb"
+        ]
+      },
+      {
+        "id": "timescaledb",
+        "name": "TimescaleDB",
+        "uri": "https://github.com/timescale/timescaledb",
+        "kind": "db-timeseries",
+        "priority": 2,
+        "capabilities": [
+          "hypertables",
+          "continuous-aggregates"
+        ],
+        "cross_enable": [
+          "postgres",
+          "grafana"
+        ]
+      },
+      {
+        "id": "scylladb",
+        "name": "ScyllaDB",
+        "uri": "https://github.com/scylladb/scylladb",
+        "kind": "db-nosql",
+        "priority": 2,
+        "capabilities": [
+          "high-throughput",
+          "shard-per-core"
+        ],
+        "cross_enable": [
+          "clickhouse"
+        ]
+      },
+      {
+        "id": "kdb-plus",
+        "name": "q/kdb+",
+        "uri": "https://code.kx.com/",
+        "kind": "db-timeseries-prop",
+        "priority": 3,
+        "capabilities": [
+          "ipc",
+          "q-rest-gateway",
+          "tick-analytics"
+        ],
+        "cross_enable": [
+          "mcp-hub-gateway"
+        ]
+      },
+      {
+        "id": "ollama",
+        "name": "Ollama",
+        "uri": "https://github.com/ollama/ollama",
+        "kind": "local-inference",
+        "priority": 2,
+        "capabilities": [
+          "local-models",
+          "openai-compat-api"
+        ],
+        "cross_enable": [
+          "litellm",
+          "agent-zero"
+        ]
+      }
+    ],
+    "agent-frameworks": [
+      {
+        "id": "agent-zero",
+        "name": "Agent Zero",
+        "uri": "https://github.com/agent0ai/agent-zero",
+        "kind": "agent-framework",
+        "priority": 2,
+        "capabilities": [
+          "autonomous-agent",
+          "tool-use"
+        ],
+        "cross_enable": [
+          "mcp-hub-gateway",
+          "litellm"
+        ]
+      },
+      {
+        "id": "dify",
+        "name": "Dify",
+        "uri": "https://github.com/langgenius/dify",
+        "kind": "agent-platform",
+        "priority": 3,
+        "capabilities": [
+          "llmops-workflows",
+          "rag"
+        ],
+        "cross_enable": [
+          "litellm",
+          "postgres"
+        ]
+      },
+      {
+        "id": "flowiseai",
+        "name": "FlowiseAI",
+        "uri": "https://github.com/FlowiseAI/Flowise",
+        "kind": "agent-builder",
+        "priority": 3,
+        "capabilities": [
+          "drag-drop-chains",
+          "tools"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      },
+      {
+        "id": "langflow",
+        "name": "Langflow",
+        "uri": "https://github.com/langflow-ai/langflow",
+        "kind": "agent-builder",
+        "priority": 3,
+        "capabilities": [
+          "visual-flows"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      },
+      {
+        "id": "crewai",
+        "name": "CrewAI",
+        "uri": "https://github.com/crewAIInc/crewAI",
+        "kind": "agent-orchestration",
+        "priority": 2,
+        "capabilities": [
+          "multi-agent-crews",
+          "process-flows"
+        ],
+        "cross_enable": [
+          "litellm",
+          "infra-mcp-server"
+        ]
+      },
+      {
+        "id": "dspy",
+        "name": "DSPy",
+        "uri": "https://github.com/stanfordnlp/dspy",
+        "kind": "agent-optimization",
+        "priority": 3,
+        "capabilities": [
+          "prompt-optimization",
+          "programmatic-llm"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      }
+    ],
+    "ingress-ai-gateways": [
+      {
+        "id": "caddy",
+        "name": "Caddy",
+        "uri": "https://github.com/caddyserver/caddy",
+        "kind": "ingress",
+        "priority": 1,
+        "capabilities": [
+          "auto-tls",
+          "http3",
+          "reverse-proxy"
+        ],
+        "cross_enable": [
+          "traefik",
+          "keycloak-svc"
+        ]
+      },
+      {
+        "id": "omniroute",
+        "name": "OmniRoute",
+        "uri": "https://github.com/omniroute/omniroute",
+        "kind": "ai-gateway",
+        "priority": 3,
+        "capabilities": [
+          "multi-provider-routing"
+        ],
+        "cross_enable": [
+          "litellm"
+        ]
+      },
+      {
+        "id": "infra-mcp-server",
+        "name": "FreeZy Infra MCP Server",
+        "uri": "mcp/infra_server.py",
+        "kind": "mcp-server",
+        "priority": 1,
+        "capabilities": [
+          "control_bare_metal_power",
+          "get_vm_cluster_status",
+          "check_database_stack_health"
+        ],
+        "cross_enable": [
+          "redfish-api",
+          "proxmox",
+          "clickhouse",
+          "postgres",
+          "redis"
+        ]
+      }
+    ],
+    "mcp-registries": [
+      {
+        "id": "mcp-official-registry",
+        "name": "modelcontextprotocol/registry",
+        "uri": "https://github.com/modelcontextprotocol/registry",
+        "kind": "mcp-registry",
+        "priority": 1,
+        "capabilities": [
+          "server-discovery",
+          "assembly-manifests"
+        ],
+        "cross_enable": [
+          "infra-mcp-server",
+          "mcp-hub-gateway"
+        ]
+      },
+      {
+        "id": "awesome-mcp-servers",
+        "name": "awesome-mcp-servers",
+        "uri": "https://github.com/appcypher/awesome-mcp-servers",
+        "kind": "mcp-index",
+        "priority": 3,
+        "capabilities": [
+          "curated-list"
+        ],
+        "cross_enable": [
+          "mcp-official-registry"
+        ]
+      },
+      {
+        "id": "mcp-servers-hub",
+        "name": "apappascs/mcp-servers-hub",
+        "uri": "https://github.com/apappascs/mcp-servers-hub",
+        "kind": "mcp-hub",
+        "priority": 2,
+        "capabilities": [
+          "aggregated-index",
+          "ssum-lists"
+        ],
+        "cross_enable": [
+          "mcp-official-registry"
+        ]
+      },
+      {
+        "id": "mcp-hub-gateway",
+        "name": "MCP Hub Gateway",
+        "uri": "layers/devhome.compose.yml",
+        "kind": "mcp-gateway",
+        "priority": 1,
+        "capabilities": [
+          "tool-routing",
+          "audit-proxy"
+        ],
+        "cross_enable": [
+          "infra-mcp-server",
+          "clickhouse"
+        ]
+      }
     ]
   }
 }

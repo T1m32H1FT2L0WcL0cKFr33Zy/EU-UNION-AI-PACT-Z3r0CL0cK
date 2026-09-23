@@ -1,0 +1,51 @@
+# DEV Home Service layer — high-throughput data engines + infra MCP hub.
+# Authark Connect Tools Hub: all binds on 127.0.0.1; secrets via .env.
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:24.8
+    environment:
+      CLICKHOUSE_DB: mcp_audit
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:?required}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?required}
+    ports: ["127.0.0.1:8123:8123", "127.0.0.1:9000:9000"]
+    volumes: ["clickhouse-data:/var/lib/clickhouse"]
+
+  timescaledb:
+    image: timescale/timescaledb:2.15.1-pg16
+    environment:
+      POSTGRES_PASSWORD: ${TIMESCALE_PASSWORD:?required}
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["timescale-data:/var/lib/postgresql/data"]
+
+  scylladb:
+    image: scylladb/scylla:6.2
+    command: ["--smp", "1", "--memory", "1G", "--overprovisioned", "1"]
+    ports: ["127.0.0.1:9042:9042"]
+    volumes: ["scylla-data:/var/lib/scylla"]
+
+  # Unified Infrastructure MCP server (stdio; agents attach via MCP client)
+  infra-mcp:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes: ["../..:/app:ro"]
+    command: >
+      sh -c "pip install --quiet 'mcp[cli]' requests urllib3 &&
+             python mcp/infra_server.py"
+    environment:
+      PROXMOX_HOST: ${PROXMOX_HOST:-https://proxmox.home.internal:8006}
+      PROXMOX_TOKEN_ID: ${PROXMOX_TOKEN_ID:-}
+      PROXMOX_SECRET: ${PROXMOX_SECRET:-}
+      REDFISH_HOST: ${REDFISH_HOST:-https://bmc.home.internal}
+      REDFISH_USER: ${REDFISH_USER:-}
+      REDFISH_PASS: ${REDFISH_PASS:-}
+      CLICKHOUSE_URL: http://clickhouse:8123/ping
+      POSTGRES_CHECK_URL: http://postgres:5432
+    depends_on: [clickhouse]
+    stdin_open: true
+    tty: true
+    # stdio only — no ports; MCP clients exec/attach into this container
+
+volumes:
+  clickhouse-data:
+  timescale-data:
+  scylla-data:
