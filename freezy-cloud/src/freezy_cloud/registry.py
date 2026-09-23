@@ -63,7 +63,7 @@ class Registry:
         ).fetchone()
         stored = json.loads(row[0]) if row and row[0] else {}
         match = bool(stored) and bool(hw) and all(
-            stored.get(k) == v for k, v in hw.items()
+            k in hw and hw[k] == v for k, v in stored.items()
         )
         self.db.execute(
             "INSERT INTO loop_event(path_id,event,ts) VALUES (?,?,?)",
