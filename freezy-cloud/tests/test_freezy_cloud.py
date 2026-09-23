@@ -127,3 +127,16 @@ def test_provision_commit_and_fail():
     out2 = provision.resolve(env, small)
     assert out2["verdict"] == "NOT_COMMITTED"
     assert "storage" in out2["remediation"]["failed_stages"]
+
+
+def test_noknows_anonymous_canary(tmp_path):
+    db = str(tmp_path / "f.db")
+    eng = noknows.AnonymousCanaryEngine(db)
+    seg = eng.jmap_inbox_segmentation(
+        [{"id": 1, "is_canary_trap": True}])
+    assert seg["canary_alerts"], "trap must trigger"
+    stats = eng.view_stats()
+    assert stats["canary_status"] == "ARMED"
+    assert stats["anonymous_sessions"] >= 1
+    planted = noknows.plant_canaries(tmp_path)
+    assert len(planted) == 3
