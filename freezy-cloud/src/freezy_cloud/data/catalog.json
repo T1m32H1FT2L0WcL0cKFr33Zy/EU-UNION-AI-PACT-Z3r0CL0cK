@@ -1505,6 +1505,193 @@
           "auth-portal"
         ]
       }
+    ],
+    "source-attachments": [
+      {
+        "id": "doc-ventoy-fuer-repos-pdf",
+        "name": "Ventoy für Repos (PDF)",
+        "uri": "attachments/Ventoy_für_Repos.pdf",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "concept-source",
+          "registry-meta"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-testpiloten-phase",
+        "name": "Testpiloten Phase — Check-Ups",
+        "uri": "attachments/Testpiloten_0001_Wellen_Mosaik.pdf",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "check-up-phase",
+          "wave-mosaic"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-system-access-points",
+        "name": "System Access Points",
+        "uri": "attachments/System_Access_Points.pdf",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "access-points"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-ventory-multi-repos-md",
+        "name": "Testpiloten Ventory Multi-Stagniert Repos",
+        "uri": "attachments/Testpiloten_Phase_...md",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "check-up-phase"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-ventoy-spektrum-html",
+        "name": "Ventoy für Repos Spektrum (HTML)",
+        "uri": "attachments/Ventoy_für_Repos_-_Spektrum.html",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "concept-source"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-bios-app-networking",
+        "name": "BIOS App Networking IPv6 HomeServer",
+        "uri": "attachments/BIOS_App_Networking_..._Port_Freischalten.pdf",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "pre-os-networking",
+          "port-freischaltung"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "doc-provisioning-pipeline",
+        "name": "Environment Provisioning Pipeline",
+        "uri": "attachments/pasted-1790132264646.txt",
+        "kind": "source-doc",
+        "priority": 1,
+        "capabilities": [
+          "resource-contract",
+          "error-pipeline"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "artifact-caddy-linux",
+        "name": "Caddy binary linux/amd64 v2.11.4",
+        "uri": "attachments/caddy_linux_amd64",
+        "kind": "binary-artifact",
+        "priority": 2,
+        "capabilities": [
+          "ingress",
+          "tls-termination"
+        ],
+        "provenance": "sha256=0bbba458f2c30afea549848522686c2ae5f24213ae01b3033342b844855d3b88;ver=v2.11.4",
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "artifact-caddy-openbsd",
+        "name": "Caddy binary openbsd/amd64",
+        "uri": "attachments/caddy_openbsd_amd64",
+        "kind": "binary-artifact",
+        "priority": 3,
+        "capabilities": [
+          "ingress"
+        ],
+        "provenance": "sha256=d396ad2fdeb4e15ca803adf8adccbd801236644694dd803dacdb67614bc32a45",
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "artifact-caddy-freebsd",
+        "name": "Caddy binary freebsd/amd64",
+        "uri": "attachments/caddy_freebsd_amd64",
+        "kind": "binary-artifact",
+        "priority": 3,
+        "capabilities": [
+          "ingress"
+        ],
+        "provenance": "sha256=8c66bf8b760d416e501c5c69ebaaf84ff6098525f43f49b809262423522f750d",
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      },
+      {
+        "id": "artifact-datasets-zip",
+        "name": "HF datasets-2.8.0 source archive",
+        "uri": "attachments/datasets-2.8.0.zip",
+        "kind": "source-archive",
+        "priority": 3,
+        "capabilities": [
+          "dataset-loader"
+        ],
+        "provenance": "sha256=d7f8085d98bca1942a32498621e7c5e0a959f6050d73834a5d7420250c0eea03",
+        "cross_enable": [
+          "master-registry",
+          "working-bus",
+          "caddyfile-zero-trust",
+          "vps-instance-collector"
+        ]
+      }
     ]
   }
 }
