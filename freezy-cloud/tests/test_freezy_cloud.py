@@ -32,8 +32,9 @@ def test_hardware_attestation(tmp_path):
     reg = Registry(str(tmp_path / "t.db"))
     reg.register_identity("n1", "bare-metal", "node",
                           hw={"system_uuid": "u-1", "mac": "aa:bb"})
-    assert reg.attest("n1", {"system_uuid": "u-1"}) is True
-    assert reg.attest("n1", {"system_uuid": "wrong"}) is False
+    assert reg.attest("n1", {"system_uuid": "u-1", "mac": "aa:bb"}) is True
+    assert reg.attest("n1", {"system_uuid": "u-1"}) is False  # subset
+    assert reg.attest("n1", {"system_uuid": "wrong", "mac": "aa:bb"}) is False
     assert reg.attest("n1", {}) is False
 
 

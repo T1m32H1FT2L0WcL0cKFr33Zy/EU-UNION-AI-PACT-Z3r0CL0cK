@@ -26,7 +26,14 @@ except ImportError:  # mcp SDK optional for offline dev
         def run(self):
             raise SystemExit("mcp SDK not installed: pip install 'mcp[cli]'")
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+# TLS verification is on by default. Set TLS_VERIFY=false for dev
+# self-signed endpoints, or TLS_VERIFY=/path/to/ca-bundle.crt for an
+# internal CA. Never disable in production.
+_tls = os.getenv("TLS_VERIFY", "true").strip().lower()
+VERIFY: bool | str = True if _tls == "true" else (
+    False if _tls == "false" else _tls)
+if VERIFY is False:
+    urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 mcp = FastMCP("freezy-infra-control")
 
@@ -52,7 +59,7 @@ def control_bare_metal_power(action: str) -> str:
            "ComputerSystem.Reset")
     try:
         r = requests.post(url, auth=(REDFISH_USER, REDFISH_PASS),
-                          json={"ResetType": action}, verify=False,
+                          json={"ResetType": action}, verify=VERIFY,
                           timeout=10)
         if r.status_code in (200, 204):
             return f"Successfully executed power action '{action}'."
@@ -68,7 +75,7 @@ def get_vm_cluster_status() -> str:
     headers = {"Authorization":
                f"PVEAPIToken={PROXMOX_TOKEN_ID}={PROXMOX_SECRET}"}
     try:
-        r = requests.get(url, headers=headers, verify=False, timeout=10)
+        r = requests.get(url, headers=headers, verify=VERIFY, timeout=10)
         if r.status_code == 200:
             summary = [{
                 "node": n.get("node"),
@@ -98,7 +105,7 @@ def check_database_stack_health() -> str:
     results = {}
     for name, url in endpoints.items():
         try:
-            r = requests.get(url, timeout=5, verify=False)
+            r = requests.get(url, timeout=5, verify=VERIFY)
             results[name] = {"ok": r.status_code < 400,
                              "status_code": r.status_code}
         except Exception as e:

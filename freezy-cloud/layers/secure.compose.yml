@@ -16,13 +16,35 @@ services:
       - "127.0.0.1:8080:8080"
     restart: unless-stopped
 
+  # OIDC forward-auth proxy between Traefik and Keycloak. Traefik's
+  # forwardAuth hits /oauth2/auth (2xx/401); oauth2-proxy runs the real
+  # authorization-code flow against the `freezy` realm client
+  # (create client `freezy-sso` in Keycloak, redirect URI
+  # https://<host>/oauth2/callback). No public port — internal only.
+  oauth2-proxy:
+    image: quay.io/oauth2-proxy/oauth2-proxy:v7.9.0
+    environment:
+      OAUTH2_PROXY_PROVIDER: oidc
+      OAUTH2_PROXY_OIDC_ISSUER_URL: http://keycloak:8080/realms/freezy
+      OAUTH2_PROXY_CLIENT_ID: ${OAUTH2_CLIENT_ID:?set in .env}
+      OAUTH2_PROXY_CLIENT_SECRET: ${OAUTH2_CLIENT_SECRET:?set in .env}
+      OAUTH2_PROXY_COOKIE_SECRET: ${OAUTH2_COOKIE_SECRET:?set in .env}
+      OAUTH2_PROXY_UPSTREAMS: static://202
+      OAUTH2_PROXY_HTTP_ADDRESS: 0.0.0.0:4180
+      OAUTH2_PROXY_EMAIL_DOMAINS: "*"
+    depends_on: [keycloak]
+    restart: unless-stopped
+
   # Edge proxy: single TLS-terminated front door for the whole stack.
   # Route hostnames to services via ../docker/traefik/dynamic.yml;
   # add certs for the netboot HTTPS endpoint the boot chain needs.
   traefik:
     image: traefik:v3.4
     command:
-      - "--api.dashboard=true"
+      # Dashboard stays off by default — enable deliberately:
+      # --api.dashboard=true --api.insecure=true would expose routing
+      # metadata unauthenticated, so it is not wired here.
+      - "--api.dashboard=false"
       - "--providers.docker=true"
       - "--providers.docker.exposedbydefault=false"
       - "--providers.file.filename=/etc/traefik/dynamic.yml"
@@ -35,5 +57,4 @@ services:
     ports:
       - "127.0.0.1:443:443"
       - "127.0.0.1:80:80"
-      - "127.0.0.1:8888:8080"  # dashboard (localhost only)
     restart: unless-stopped

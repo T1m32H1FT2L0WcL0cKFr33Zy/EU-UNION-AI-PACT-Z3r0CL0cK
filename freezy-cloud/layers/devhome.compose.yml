@@ -28,9 +28,10 @@ services:
     image: python:3.12-slim
     working_dir: /app
     volumes: ["../..:/app:ro"]
+    # Pinned deps (published >7 days before commit) — no floating installs.
     command: >
-      sh -c "pip install --quiet 'mcp[cli]' requests urllib3 &&
-             python mcp/infra_server.py"
+      sh -c "pip install --quiet 'mcp[cli]==1.30.0' requests==2.32.5 urllib3==2.5.0 &&
+             python freezy-cloud/mcp/infra_server.py"
     environment:
       PROXMOX_HOST: ${PROXMOX_HOST:-https://proxmox.home.internal:8006}
       PROXMOX_TOKEN_ID: ${PROXMOX_TOKEN_ID:-}
