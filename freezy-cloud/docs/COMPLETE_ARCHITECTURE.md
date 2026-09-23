@@ -66,3 +66,21 @@ Umsetzung im Stack:
 | Dynamisches Mounting | MCP-Hub (MCPJungle) lädt je Scope nur die definierten MCP-Server |
 | Ein Sign-On-Dock | Traefik → oauth2-proxy → Keycloak (`freezy-sso` Realm-Client) |
 | Auditierbare Variation | ClickHouse-Audit + `loop_event` im Meta-Graph |
+
+## Zero-Trust Connect Pipeline (Eingangsdock)
+
+Internet → Firewall/Security-Group (nur 443 + SSH offen) → Connect Portal
+(TOTP-Ersthandshake, `auth-portal/`) → Policy/Session → Connect Router
+(Traefik/oauth2-proxy/Keycloak) → internes Netz → Services/MCP/DB/Collector.
+
+Verbindungs-Lebenszyklus pro Leitsatz: Connect → Authenticate → Authorize →
+Route → Observe → Validate → Close → Reconcile. Der Verbindungspfad darf sich
+pro Zyklus ändern; die kanonische Funktion bleibt.
+
+Korrektur aus der Analyse: nip.io ist ein Namensmechanismus, kein
+Sicherheitsfundament — echte Isolation = Firewall + internes Netz + mTLS +
+Auth-Gate. TOTP bestätigt Identität; die Policy entscheidet pro Route/Funktion.
+
+Multi-Working-Bus (PWA-Control-Surface): Internal Route, Tailscale-Exit-Node,
+Privacy-VPN, Cloud-Egress, Offline/Local, Recovery-Netzwerk — als adressierbare
+`connectivity-resource`-Entitäten im Katalog (`connectivity-paths`).

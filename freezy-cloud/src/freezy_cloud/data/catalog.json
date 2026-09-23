@@ -1394,6 +1394,117 @@
           "zfs"
         ]
       }
+    ],
+    "connectivity-paths": [
+      {
+        "id": "auth-portal",
+        "name": "FreeZy Connect Portal (TOTP Dock)",
+        "uri": "auth-portal/app.py",
+        "kind": "entry-dock",
+        "priority": 1,
+        "capabilities": [
+          "totp-handshake",
+          "qr-provisioning",
+          "signed-session"
+        ],
+        "cross_enable": [
+          "keycloak-svc",
+          "oauth2-proxy",
+          "traefik"
+        ]
+      },
+      {
+        "id": "tailscale",
+        "name": "Tailscale",
+        "uri": "https://github.com/tailscale/tailscale",
+        "kind": "connectivity-resource",
+        "priority": 2,
+        "capabilities": [
+          "mesh-vpn",
+          "exit-node",
+          "acl"
+        ],
+        "cross_enable": [
+          "working-bus",
+          "auth-portal"
+        ]
+      },
+      {
+        "id": "wireguard",
+        "name": "WireGuard",
+        "uri": "https://www.wireguard.com/",
+        "kind": "connectivity-resource",
+        "priority": 2,
+        "capabilities": [
+          "kernel-vpn",
+          "site-to-site"
+        ],
+        "cross_enable": [
+          "tailscale",
+          "network-plane"
+        ]
+      },
+      {
+        "id": "privacy-vpn",
+        "name": "Privacy VPN Egress",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "connectivity-resource",
+        "priority": 3,
+        "capabilities": [
+          "vpn-egress"
+        ],
+        "cross_enable": [
+          "working-bus"
+        ]
+      },
+      {
+        "id": "working-bus",
+        "name": "PWA Working Bus / Multi-Working-Bus",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "control-surface",
+        "priority": 2,
+        "capabilities": [
+          "path-selection",
+          "capability-routing",
+          "fallback"
+        ],
+        "cross_enable": [
+          "tailscale",
+          "privacy-vpn",
+          "netboot",
+          "mcp-hub-gateway"
+        ]
+      },
+      {
+        "id": "nip-io",
+        "name": "nip.io (naming mechanism only)",
+        "uri": "https://nip.io/",
+        "kind": "naming",
+        "priority": 3,
+        "capabilities": [
+          "ip-mapped-dns"
+        ],
+        "cross_enable": [
+          "caddyfile-zero-trust"
+        ]
+      },
+      {
+        "id": "vps-instance-collector",
+        "name": "VPS / Instance Collector (Docking Point)",
+        "uri": "docs/COMPLETE_ARCHITECTURE.md",
+        "kind": "docking-point",
+        "priority": 1,
+        "capabilities": [
+          "source-dock",
+          "projector",
+          "assembly",
+          "internal-route"
+        ],
+        "cross_enable": [
+          "master-registry",
+          "auth-portal"
+        ]
+      }
     ]
   }
 }
