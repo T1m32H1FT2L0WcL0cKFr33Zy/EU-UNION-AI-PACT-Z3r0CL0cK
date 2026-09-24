@@ -1,6 +1,6 @@
 # Decision Log
 
-Last updated: 2026-09-02T09:31:23.903195+00:00.
+Last updated: 2026-09-24T00:10:33.676665+00:00.
 
 1. **Consolidate child deliverables**
    - Merged `premium_glob_concept`, `eu_trading_dashboard` and `ma_tis_zeptar`
@@ -18,11 +18,22 @@ Last updated: 2026-09-02T09:31:23.903195+00:00.
      gateway, connector, webhook, Nextcloud, MA-TIS, premium glob, EU dashboard
      and Zeptar scanner modules.
 
-4. **Regenerate build artefacts**
+4. **Add the Finance Datapipe (Atomic Code Projector)**
+   - New `src/finance/datapipe/` package: registry-driven ingestion with a
+     source policy, atomic code inspector with ping-resonance scoring,
+     hash-chained resonance ledger, twin assets with a simulated financial
+     matrix and entity identifiers (LEI/DUNS/PIC), and declarative
+     Caddy/wildcard-DNS edge routing plans.
+   - Source: user-provided "FinanceDr.Strange New Structur" concept PDF
+     (2026-09-24); hardened per SYSTEM_CONSTITUTION section 3 — no
+     container execution, no network access, bounded multipliers,
+     simulated ledger only.
+
+5. **Regenerate build artefacts**
    - Ran `tools/build_complete.py` and `src/finance/build_complete.py`.
    - Produced `docs/build_complete_report.json`, `docs/complete.html`,
      `docs/audit.html`, `docs/source_manifest.md` and `logs/decision_log.md`.
 
-5. **Validation**
+6. **Validation**
    - `pytest`, `ruff check/format`, `mypy src`, `eu_act_check.py` and
      `tools/health_check.py --json` executed.

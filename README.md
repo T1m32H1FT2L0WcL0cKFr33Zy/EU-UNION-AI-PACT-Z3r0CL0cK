@@ -36,6 +36,28 @@ Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
 `EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
 Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
 
+## Finance Datapipe (Atomic Code Projector)
+
+`src/finance/datapipe` implements the five modules of the Finance Datapipe
+concept document under the EU AI Act / DSA framing:
+
+* `registry` — ingestion of repositories from a Markdown registry file
+  (`repositories.md`) or API calls, gated by an explicit source policy
+  (GitHub, GitLab, Hugging Face, Radicle, self-hosted suffixes).
+* `inspector` — atomic code decomposition (characters, spaces, punctuation,
+  words, sentences, blocks) and a deterministic ping-resonance score.
+* `resonance` — append-only, hash-chained ledger of timestamped pulses.
+* `twin_asset` — twin assets with a simulated financial matrix
+  (Tages-/Monats-/Jahresumsatz, Plusgewinnungssatz) and entity identifiers
+  (LEI/DUNS/PIC); all figures are bounded simulations, no real transactions.
+* `edge` — declarative deployment plans: deterministic ports, container
+  slots and Caddy-style wildcard-DNS routes (`sslip.io`/`nip.io`).
+
+```python
+from finance.datapipe import run_demo
+report = run_demo().to_dict()
+```
+
 ## Quality gate
 
 ```bash
