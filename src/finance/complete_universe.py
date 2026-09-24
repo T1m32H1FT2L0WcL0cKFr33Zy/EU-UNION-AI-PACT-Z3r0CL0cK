@@ -19,6 +19,7 @@ from .archive import ArchiveLibrary, SourceCorpus, UniversalAtlas
 from .bridge import HnossComplianceBridge
 from .concept import BuildComplete, FinanceConceptDocument
 from .contract import ResonanceContract
+from .datapipe import FinanceDatapipe
 from .mappings import IPOAssetMapping, LuxuryAssetStablecoinMapping
 from .matis import MaTisIntegration
 from .nextcloud_index import NextcloudIndex
@@ -75,6 +76,7 @@ def _default_factories() -> list[tuple[str, Callable[[], Any], Callable[[Any], s
             lambda m: m.summary(),
         ),
         ("hnoss_compliance_bridge", HnossComplianceBridge.default, lambda m: m.summary()),
+        ("finance_datapipe", FinanceDatapipe.default, lambda m: m.summary()),
         ("resonance_contract", ResonanceContract.default, lambda m: m.summary()),
         ("api_credentials", ApiCredentials.default, lambda m: m.summary()),
         ("api_gateway", FinanceApiGateway.default, lambda m: m.summary()),

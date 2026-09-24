@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260902-5D67CFD0C3E7",
-  "merkle_root": "5d67cfd0c3e7ea94ff6862a929698bb09638e32522b3228191aa9aa7ef2d7337",
+  "production_id": "EUU-DP-20260924-35F543FA4681",
+  "merkle_root": "35f543fa468135541c5dc907d48cbe283ea7521cfb8a05496e1e3cd1640b93d6",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -849,8 +849,8 @@
     },
     {
       "path": "deploy_complete/index.html",
-      "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "bytes": 3354,
+      "sha256": "a86d9642f4d4075e2b2d8a980f43efd698fe47609dfa6bf0918f63dd26b2fdf7"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -879,8 +879,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 38042,
-      "sha256": "1d040965b9aef9d59b5c006492f358abf21560a01085272d836caa92d7555e66"
+      "bytes": 38754,
+      "sha256": "ef7fd0d708455f2eae3deda199e402dc396de5002a6c923952f71f60373665a8"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -949,18 +949,18 @@
     },
     {
       "path": "docs/audit.html",
-      "bytes": 3498,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b"
+      "bytes": 3601,
+      "sha256": "fd0cdf00a104381976af84d47ec95785abb1a14263b2ced007de4119eb3341fb"
     },
     {
       "path": "docs/build_complete_report.json",
-      "bytes": 35407,
-      "sha256": "8fa3887b1fe4eaf41580aed055f811c2e9f20d72e9855473df69a39b3975468a"
+      "bytes": 35728,
+      "sha256": "8993516bd6fd06f2e9f099007a83d4c9bdbd8a3102f7ae8affee22605d92c1a3"
     },
     {
       "path": "docs/complete.html",
-      "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "bytes": 3354,
+      "sha256": "a86d9642f4d4075e2b2d8a980f43efd698fe47609dfa6bf0918f63dd26b2fdf7"
     },
     {
       "path": "docs/convergence_index.json",
@@ -969,8 +969,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2826795,
-      "sha256": "104a36a09fdc7119ddf025e45c965a934b6d34a713cdcde201cbb30d8cc08f87"
+      "bytes": 2848010,
+      "sha256": "652d0afcd259794731beabf8d5da2c862f0ec9eb672ab4abb0d36f096f304fa3"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -990,7 +990,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e"
+      "sha256": "c99f01d78128d127c4acb3ab705abd49674ff35bc77e6fd6443546e14fba3c2e"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -1000,7 +1000,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2"
+      "sha256": "f9c7802902b9efde5acc49ea0dce461bcc24b19a25ea9a7411b6984c5ff3e474"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1408,9 +1408,39 @@
       "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
     },
     {
+      "path": "src/eu_union_ai_pact.egg-info/PKG-INFO",
+      "bytes": 637,
+      "sha256": "2a81daac95e72853fdb353691d8c7fc4c6841d74c58e030319e998798e327b72"
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/SOURCES.txt",
+      "bytes": 2764,
+      "sha256": "cc3dacecd83cf61e684bf05ba84896a7294ff33f9aaa03183efe87bcba4e6445"
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/dependency_links.txt",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/entry_points.txt",
+      "bytes": 118,
+      "sha256": "83aa7f5006adecc8cfa0aa258ca60628ce08d319977b18ab55e85e9f36e406cb"
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/requires.txt",
+      "bytes": 210,
+      "sha256": "abdd0d1fa9b945772f309290c634790da2cf0b1047aa234166f0e36935ce4bc6"
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/top_level.txt",
+      "bytes": 62,
+      "sha256": "034f53030060ad602b436e1f78f759f7f42b4392a8bfcb78e4ef7ddaf0513453"
+    },
+    {
       "path": "src/finance/__init__.py",
-      "bytes": 1751,
-      "sha256": "78e6a28df4a35853a4fa686ac3e3b3bc3a129d9dced2b0195aefa82985922274"
+      "bytes": 1767,
+      "sha256": "4e28ed34e7abf30040c8d9e8ccaff83be3cc6f2b237254f117fd799921918da5"
     },
     {
       "path": "src/finance/_base.py",
@@ -1469,8 +1499,8 @@
     },
     {
       "path": "src/finance/complete_universe.py",
-      "bytes": 6286,
-      "sha256": "776b0e163ca2219151b307dd4669de1b48f83df0629f34c53cd0edc568e61c17"
+      "bytes": 6402,
+      "sha256": "32690ed14c9a802c1310633aa4152d6f280a7d657e8da24a4ebcbabf2c2248c0"
     },
     {
       "path": "src/finance/compliance_risk.py",
@@ -1501,6 +1531,11 @@
       "path": "src/finance/crypto_fiat.py",
       "bytes": 2372,
       "sha256": "fbaa14e5e74e492f9e04b19f82b3ef77c3d6e0e284588c3f57d446f7a63f1e9f"
+    },
+    {
+      "path": "src/finance/datapipe.py",
+      "bytes": 17674,
+      "sha256": "caa0e6d9035029167cd75964ecf67ea8820b9b8d0fb471d3bac3b183b05de959"
     },
     {
       "path": "src/finance/eu_dashboard.py",
@@ -1711,6 +1746,11 @@
       "path": "tests/test_connectors.py",
       "bytes": 2934,
       "sha256": "b7eb83a5c3b3b0daf3309843a91f44e50a0af905f0b3b2941a496e8b708a5a59"
+    },
+    {
+      "path": "tests/test_datapipe.py",
+      "bytes": 4054,
+      "sha256": "1eee42d4d727058630e9798ba74a74971f929c34712215779fad381c5c4753b3"
     },
     {
       "path": "tests/test_finance_system.py",

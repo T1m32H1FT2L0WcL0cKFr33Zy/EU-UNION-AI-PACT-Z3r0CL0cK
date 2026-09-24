@@ -25,6 +25,7 @@ __all__ = [
     "compliance_risk",
     "connectors",
     "crypto_fiat",
+    "datapipe",
     "identity_service",
     "infrastructure",
     "kdb",
