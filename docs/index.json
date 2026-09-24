@@ -1,15 +1,15 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 366,
+  "files": 367,
   "binary_files": 16,
-  "lines": 103238,
-  "code_lines": 90144,
-  "blank_lines": 13094,
-  "blocks": 12091,
-  "words": 484320,
-  "characters": 5140314,
-  "bytes": 7999118,
+  "lines": 103735,
+  "code_lines": 90610,
+  "blank_lines": 13125,
+  "blocks": 12123,
+  "words": 486006,
+  "characters": 5159149,
+  "bytes": 8018006,
   "by_category": {
     "concept-corpus": {
       "files": 51,
@@ -27,10 +27,10 @@
     },
     "root": {
       "files": 24,
-      "lines": 11970,
+      "lines": 11971,
       "blocks": 2280,
-      "words": 49696,
-      "bytes": 519429
+      "words": 49699,
+      "bytes": 519467
     },
     "finance-core": {
       "files": 53,
@@ -53,6 +53,13 @@
       "words": 11376,
       "bytes": 101417
     },
+    "deploy-pages": {
+      "files": 7,
+      "lines": 1835,
+      "blocks": 130,
+      "words": 5608,
+      "bytes": 64925
+    },
     "tooling": {
       "files": 12,
       "lines": 1656,
@@ -66,13 +73,6 @@
       "blocks": 222,
       "words": 4456,
       "bytes": 53753
-    },
-    "deploy-pages": {
-      "files": 6,
-      "lines": 1354,
-      "blocks": 99,
-      "words": 4075,
-      "bytes": 47094
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -97,10 +97,10 @@
     },
     "skills": {
       "files": 3,
-      "lines": 155,
-      "blocks": 37,
-      "words": 1020,
-      "bytes": 8221
+      "lines": 170,
+      "blocks": 38,
+      "words": 1170,
+      "bytes": 9240
     },
     "mcp-integration": {
       "files": 2,
@@ -147,25 +147,25 @@
       "bytes": 1320500
     },
     ".html": {
-      "files": 32,
-      "lines": 20735,
-      "blocks": 1726,
-      "words": 177218,
-      "bytes": 1526187
+      "files": 33,
+      "lines": 21216,
+      "blocks": 1757,
+      "words": 178751,
+      "bytes": 1544018
     },
     ".py": {
       "files": 149,
-      "lines": 15745,
+      "lines": 15746,
       "blocks": 2131,
-      "words": 47911,
-      "bytes": 525772
+      "words": 47914,
+      "bytes": 525810
     },
     ".md": {
       "files": 38,
-      "lines": 3909,
-      "blocks": 786,
-      "words": 25202,
-      "bytes": 258319
+      "lines": 3924,
+      "blocks": 787,
+      "words": 25352,
+      "bytes": 259338
     },
     ".sh": {
       "files": 95,
@@ -255,7 +255,7 @@
   "top_words": [
     [
       "code",
-      9665
+      9677
     ],
     [
       "strong",
@@ -263,27 +263,27 @@
     ],
     [
       "class",
-      3796
+      3844
     ],
     [
       "div",
-      3080
+      3135
     ],
     [
       "https",
-      2622
+      2626
     ],
     [
       "com",
-      2330
+      2332
     ],
     [
       "finance",
-      2201
+      2204
     ],
     [
       "github",
-      2107
+      2109
     ],
     [
       "für",
@@ -307,7 +307,7 @@
     ],
     [
       "name",
-      1449
+      1450
     ],
     [
       "ein",
@@ -319,7 +319,7 @@
     ],
     [
       "true",
-      1344
+      1346
     ],
     [
       "deploy",
@@ -331,7 +331,7 @@
     ],
     [
       "return",
-      1231
+      1232
     ],
     [
       "log",
@@ -363,7 +363,7 @@
     ],
     [
       "echo",
-      964
+      965
     ],
     [
       "oder",
@@ -371,7 +371,7 @@
     ],
     [
       "text",
-      937
+      939
     ],
     [
       "json",
@@ -379,7 +379,7 @@
     ],
     [
       "html",
-      905
+      910
     ],
     [
       "health",
@@ -398,6 +398,10 @@
       840
     ],
     [
+      "rem",
+      820
+    ],
+    [
       "quot",
       818
     ],
@@ -414,24 +418,20 @@
       748
     ],
     [
-      "rem",
-      742
+      "section",
+      735
     ],
     [
       "von",
       730
     ],
     [
-      "section",
-      725
+      "asset",
+      701
     ],
     [
       "null",
       701
-    ],
-    [
-      "asset",
-      700
     ],
     [
       "nicht",
@@ -450,6 +450,10 @@
       682
     ],
     [
+      "color",
+      676
+    ],
+    [
       "busy_s",
       672
     ],
@@ -458,8 +462,8 @@
       667
     ],
     [
-      "color",
-      648
+      "var",
+      659
     ],
     [
       "false",
@@ -474,10 +478,6 @@
       630
     ],
     [
-      "var",
-      622
-    ],
-    [
       "api",
       617
     ],
@@ -490,8 +490,8 @@
       615
     ],
     [
-      "txt",
-      596
+      "span",
+      614
     ]
   ],
   "file_index": [
@@ -765,15 +765,15 @@
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
       "category": "skills",
       "suffix": ".md",
-      "bytes": 2253,
-      "lines": 37,
-      "code_lines": 30,
-      "blank_lines": 7,
-      "blocks": 8,
-      "words": 281,
-      "unique_words": 151,
-      "characters": 2215,
-      "sha256": "6293688618872b61d291fbf127d123e2948531d698df115628eb04517f19728a",
+      "bytes": 3272,
+      "lines": 52,
+      "code_lines": 44,
+      "blank_lines": 8,
+      "blocks": 9,
+      "words": 431,
+      "unique_words": 233,
+      "characters": 3226,
+      "sha256": "df609627831957e925d29238e7d7bc892c405c4ecc17f3c75761eeb267ac8abb",
       "binary": false,
       "block_index": [
         {
@@ -835,7 +835,15 @@
         {
           "index": 8,
           "start_line": 36,
-          "end_line": 37,
+          "end_line": 49,
+          "lines": 14,
+          "words": 150,
+          "heading": "## Broken shell / \"Argument list too long\" workaround"
+        },
+        {
+          "index": 9,
+          "start_line": 51,
+          "end_line": 52,
           "lines": 2,
           "words": 9,
           "heading": "## Devin Secrets Needed"
@@ -14050,6 +14058,271 @@
           "lines": 2,
           "words": 14,
           "heading": "echo \"Installed. API token in $CONF/environment\""
+        }
+      ]
+    },
+    {
+      "path": "deploy_complete/datapipe.html",
+      "category": "deploy-pages",
+      "suffix": ".html",
+      "bytes": 17831,
+      "lines": 481,
+      "code_lines": 451,
+      "blank_lines": 30,
+      "blocks": 31,
+      "words": 1533,
+      "unique_words": 382,
+      "characters": 17786,
+      "sha256": "2d625784c809b98a04a588928ce8efe70ab5a0e4a7d7b2e17b979842d2078742",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 19,
+          "lines": 19,
+          "words": 43,
+          "heading": "<!DOCTYPE html>"
+        },
+        {
+          "index": 2,
+          "start_line": 21,
+          "end_line": 29,
+          "lines": 9,
+          "words": 23,
+          "heading": "* { box-sizing: border-box; }"
+        },
+        {
+          "index": 3,
+          "start_line": 31,
+          "end_line": 38,
+          "lines": 8,
+          "words": 11,
+          "heading": "#starfield {"
+        },
+        {
+          "index": 4,
+          "start_line": 40,
+          "end_line": 46,
+          "lines": 7,
+          "words": 9,
+          "heading": ".app {"
+        },
+        {
+          "index": 5,
+          "start_line": 48,
+          "end_line": 72,
+          "lines": 25,
+          "words": 60,
+          "heading": ".ticker {"
+        },
+        {
+          "index": 6,
+          "start_line": 74,
+          "end_line": 78,
+          "lines": 5,
+          "words": 8,
+          "heading": ".main {"
+        },
+        {
+          "index": 7,
+          "start_line": 80,
+          "end_line": 112,
+          "lines": 33,
+          "words": 71,
+          "heading": ".hero {"
+        },
+        {
+          "index": 8,
+          "start_line": 114,
+          "end_line": 125,
+          "lines": 12,
+          "words": 20,
+          "heading": ".grid {"
+        },
+        {
+          "index": 9,
+          "start_line": 127,
+          "end_line": 152,
+          "lines": 26,
+          "words": 60,
+          "heading": ".pipeline-flow {"
+        },
+        {
+          "index": 10,
+          "start_line": 154,
+          "end_line": 212,
+          "lines": 59,
+          "words": 134,
+          "heading": ".cards-assets {"
+        },
+        {
+          "index": 11,
+          "start_line": 214,
+          "end_line": 221,
+          "lines": 8,
+          "words": 25,
+          "heading": ".panel {"
+        },
+        {
+          "index": 12,
+          "start_line": 223,
+          "end_line": 235,
+          "lines": 13,
+          "words": 51,
+          "heading": "table.routes {"
+        },
+        {
+          "index": 13,
+          "start_line": 237,
+          "end_line": 263,
+          "lines": 27,
+          "words": 56,
+          "heading": ".ledger-strip {"
+        },
+        {
+          "index": 14,
+          "start_line": 265,
+          "end_line": 272,
+          "lines": 8,
+          "words": 14,
+          "heading": ".disclaimer {"
+        },
+        {
+          "index": 15,
+          "start_line": 274,
+          "end_line": 301,
+          "lines": 28,
+          "words": 59,
+          "heading": ".bottom-nav {"
+        },
+        {
+          "index": 16,
+          "start_line": 303,
+          "end_line": 310,
+          "lines": 8,
+          "words": 17,
+          "heading": "@media (max-width: 640px) {"
+        },
+        {
+          "index": 17,
+          "start_line": 312,
+          "end_line": 315,
+          "lines": 4,
+          "words": 17,
+          "heading": "<div class=\"app\">"
+        },
+        {
+          "index": 18,
+          "start_line": 317,
+          "end_line": 323,
+          "lines": 7,
+          "words": 46,
+          "heading": "<main class=\"main\">"
+        },
+        {
+          "index": 19,
+          "start_line": 325,
+          "end_line": 328,
+          "lines": 4,
+          "words": 19,
+          "heading": "<section class=\"grid\" style=\"margin-bottom:1.5rem;\">"
+        },
+        {
+          "index": 20,
+          "start_line": 330,
+          "end_line": 333,
+          "lines": 4,
+          "words": 22,
+          "heading": "<section class=\"grid\" style=\"margin-bottom:1.5rem;\">"
+        },
+        {
+          "index": 21,
+          "start_line": 335,
+          "end_line": 340,
+          "lines": 6,
+          "words": 27,
+          "heading": "<section class=\"grid\" style=\"margin-bottom:1.5rem;\">"
+        },
+        {
+          "index": 22,
+          "start_line": 342,
+          "end_line": 350,
+          "lines": 9,
+          "words": 46,
+          "heading": "<section class=\"grid\" style=\"margin-bottom:1rem;\">"
+        },
+        {
+          "index": 23,
+          "start_line": 352,
+          "end_line": 358,
+          "lines": 7,
+          "words": 38,
+          "heading": "<p class=\"disclaimer\">"
+        },
+        {
+          "index": 24,
+          "start_line": 360,
+          "end_line": 366,
+          "lines": 7,
+          "words": 45,
+          "heading": "<nav class=\"bottom-nav\" aria-label=\"Primary\">"
+        },
+        {
+          "index": 25,
+          "start_line": 368,
+          "end_line": 393,
+          "lines": 26,
+          "words": 104,
+          "heading": "<script>"
+        },
+        {
+          "index": 26,
+          "start_line": 395,
+          "end_line": 423,
+          "lines": 29,
+          "words": 174,
+          "heading": "/* ---------- Embedded demo report (run_demo(), deterministic) ---------- */"
+        },
+        {
+          "index": 27,
+          "start_line": 425,
+          "end_line": 433,
+          "lines": 9,
+          "words": 51,
+          "heading": "/* ---------- Pulse ticker: ingested / circulation / deployment_planned ---------- */"
+        },
+        {
+          "index": 28,
+          "start_line": 435,
+          "end_line": 445,
+          "lines": 11,
+          "words": 73,
+          "heading": "/* ---------- Pipeline modules ---------- */"
+        },
+        {
+          "index": 29,
+          "start_line": 447,
+          "end_line": 466,
+          "lines": 20,
+          "words": 143,
+          "heading": "/* ---------- Twin asset cards ---------- */"
+        },
+        {
+          "index": 30,
+          "start_line": 468,
+          "end_line": 473,
+          "lines": 6,
+          "words": 32,
+          "heading": "/* ---------- Ledger strip ---------- */"
+        },
+        {
+          "index": 31,
+          "start_line": 475,
+          "end_line": 481,
+          "lines": 7,
+          "words": 35,
+          "heading": "/* ---------- Edge route table ---------- */"
         }
       ]
     },
@@ -88409,15 +88682,15 @@
       "path": "server.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 1744,
-      "lines": 50,
-      "code_lines": 39,
+      "bytes": 1782,
+      "lines": 51,
+      "code_lines": 40,
       "blank_lines": 11,
       "blocks": 9,
-      "words": 174,
-      "unique_words": 83,
-      "characters": 1744,
-      "sha256": "5173ac6d67261101cdb32337b9f8e4227a8b0ae1d4d606c7580595207fc82d1b",
+      "words": 177,
+      "unique_words": 84,
+      "characters": 1782,
+      "sha256": "d9dbeceab28ad7b3be901828bc4faae1514d674c105cfb42602150efeb965bb3",
       "binary": false,
       "block_index": [
         {
@@ -88455,39 +88728,39 @@
         {
           "index": 5,
           "start_line": 13,
-          "end_line": 20,
-          "lines": 8,
-          "words": 18,
+          "end_line": 21,
+          "lines": 9,
+          "words": 21,
           "heading": "ROUTES = {"
         },
         {
           "index": 6,
-          "start_line": 22,
-          "end_line": 27,
+          "start_line": 23,
+          "end_line": 28,
           "lines": 6,
           "words": 34,
           "heading": "def translate_path(self, path: str) -> str:"
         },
         {
           "index": 7,
-          "start_line": 29,
-          "end_line": 31,
+          "start_line": 30,
+          "end_line": 32,
           "lines": 3,
           "words": 9,
           "heading": "def end_headers(self) -> None:"
         },
         {
           "index": 8,
-          "start_line": 34,
-          "end_line": 46,
+          "start_line": 35,
+          "end_line": 47,
           "lines": 13,
           "words": 75,
           "heading": "def main() -> None:"
         },
         {
           "index": 9,
-          "start_line": 49,
-          "end_line": 50,
+          "start_line": 50,
+          "end_line": 51,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
