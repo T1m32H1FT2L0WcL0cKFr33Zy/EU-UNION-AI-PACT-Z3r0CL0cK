@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260902-5D67CFD0C3E7",
-  "merkle_root": "5d67cfd0c3e7ea94ff6862a929698bb09638e32522b3228191aa9aa7ef2d7337",
+  "production_id": "EUU-DP-20260924-BCF7724E5DA8",
+  "merkle_root": "bcf7724e5da896b922aed673136dd0daed0787424dad49cfd758b625cb217836",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2460,
-      "sha256": "430b193f9e595296c0c37c76430b7fac4e2b59577bd7810bc8a134c482577bc8"
+      "bytes": 3506,
+      "sha256": "fb150e6ad68ca5618d3696ac086bbe86b13f6ff8341ba74448931200cdbd08cb"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -849,8 +849,8 @@
     },
     {
       "path": "deploy_complete/index.html",
-      "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "bytes": 3342,
+      "sha256": "2a1866cdba6f1a1858403e03d8d5fde7973346972a55e49dccd3ee33ecab7fa1"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -879,8 +879,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 38042,
-      "sha256": "1d040965b9aef9d59b5c006492f358abf21560a01085272d836caa92d7555e66"
+      "bytes": 38755,
+      "sha256": "4a676e6f1cbf5727bfd17211ad932170285f1105d0fc655011886262ae547af0"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -949,18 +949,18 @@
     },
     {
       "path": "docs/audit.html",
-      "bytes": 3498,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b"
+      "bytes": 3589,
+      "sha256": "87e2379f497b618796f91d9dea12cc25a1bba5e8f892cc16193d4edc0b46a96c"
     },
     {
       "path": "docs/build_complete_report.json",
-      "bytes": 35407,
-      "sha256": "8fa3887b1fe4eaf41580aed055f811c2e9f20d72e9855473df69a39b3975468a"
+      "bytes": 36593,
+      "sha256": "be4bca1b1f5f3185d58bc7231510cdceb7e2aff25ed18089441052a548256e9d"
     },
     {
       "path": "docs/complete.html",
-      "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "bytes": 3342,
+      "sha256": "2a1866cdba6f1a1858403e03d8d5fde7973346972a55e49dccd3ee33ecab7fa1"
     },
     {
       "path": "docs/convergence_index.json",
@@ -969,8 +969,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2826795,
-      "sha256": "104a36a09fdc7119ddf025e45c965a934b6d34a713cdcde201cbb30d8cc08f87"
+      "bytes": 2869292,
+      "sha256": "2f51c96db8677962f1e361e197544573aff90567c99b03d57a596b35e846463c"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -989,8 +989,8 @@
     },
     {
       "path": "docs/source_manifest.md",
-      "bytes": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e"
+      "bytes": 2351,
+      "sha256": "815159896e8cb3d280905855025baf1babf8f1651047719398f687d2cba7b55b"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -999,8 +999,8 @@
     },
     {
       "path": "logs/decision_log.md",
-      "bytes": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2"
+      "bytes": 1999,
+      "sha256": "723339acf0c981b6839a1743da32b989c854807b685dd59cbf97f3ee5360d107"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1409,8 +1409,8 @@
     },
     {
       "path": "src/finance/__init__.py",
-      "bytes": 1751,
-      "sha256": "78e6a28df4a35853a4fa686ac3e3b3bc3a129d9dced2b0195aefa82985922274"
+      "bytes": 1828,
+      "sha256": "c1f4671973ebd12b231c2c1e802af1cab6d10e6e14c245c0e03c108bdbcbdb2d"
     },
     {
       "path": "src/finance/_base.py",
@@ -1469,8 +1469,8 @@
     },
     {
       "path": "src/finance/complete_universe.py",
-      "bytes": 6286,
-      "sha256": "776b0e163ca2219151b307dd4669de1b48f83df0629f34c53cd0edc568e61c17"
+      "bytes": 6407,
+      "sha256": "b2e7ca72ff4018af6b91f63423cf34db52bd80e0349b326dd5f62a3fd0340b60"
     },
     {
       "path": "src/finance/compliance_risk.py",
@@ -1501,6 +1501,41 @@
       "path": "src/finance/crypto_fiat.py",
       "bytes": 2372,
       "sha256": "fbaa14e5e74e492f9e04b19f82b3ef77c3d6e0e284588c3f57d446f7a63f1e9f"
+    },
+    {
+      "path": "src/finance/datapipe/__init__.py",
+      "bytes": 1683,
+      "sha256": "85479653738a2409b355f7b86cb23220826fcb91978a2473ddfeb465607f00ab"
+    },
+    {
+      "path": "src/finance/datapipe/edge.py",
+      "bytes": 4268,
+      "sha256": "09f1a5a11b979dfa943f626533bbc9d92c084a5b2210319bbcc5b381d8355b0d"
+    },
+    {
+      "path": "src/finance/datapipe/inspector.py",
+      "bytes": 3387,
+      "sha256": "af619e6e75d79d2624d76e0b80671eb17ee160b129219ecafaf86e3a20e51a2b"
+    },
+    {
+      "path": "src/finance/datapipe/pipe.py",
+      "bytes": 7730,
+      "sha256": "ddd4a75a2e0b559dc5371cc79f1c77455078c54b384597f350816f7c7126e6d7"
+    },
+    {
+      "path": "src/finance/datapipe/registry.py",
+      "bytes": 6394,
+      "sha256": "4fd1547a29d45a119f1d5ce47d912c8205050e7cca074369743dd373fd55a583"
+    },
+    {
+      "path": "src/finance/datapipe/resonance.py",
+      "bytes": 3217,
+      "sha256": "2eaaf4e24e7c8116ecb8b934f19fc9b5cc07ba60169e87a4ee36571e5578cbe4"
+    },
+    {
+      "path": "src/finance/datapipe/twin_asset.py",
+      "bytes": 5852,
+      "sha256": "8fabf34724be4a91fe4fb4993537ee4512f9740cbd9c483ec1ab981d78b937ab"
     },
     {
       "path": "src/finance/eu_dashboard.py",
@@ -1713,6 +1748,11 @@
       "sha256": "b7eb83a5c3b3b0daf3309843a91f44e50a0af905f0b3b2941a496e8b708a5a59"
     },
     {
+      "path": "tests/test_datapipe.py",
+      "bytes": 9241,
+      "sha256": "1a56dd0520a41eec3609ac4afa7d4d6e2e5b2a6c33a1058767e8ae790993dc55"
+    },
+    {
       "path": "tests/test_finance_system.py",
       "bytes": 15892,
       "sha256": "b2d04f99f5569c76d887b42b74309f35b88e0338cc80cb763e959549e5068f88"
@@ -1749,8 +1789,8 @@
     },
     {
       "path": "tools/build_complete.py",
-      "bytes": 8761,
-      "sha256": "8864408cfc262c31dbbc73b262f5205a08656a2e303cf155cbe1c10406ccd4c3"
+      "bytes": 9631,
+      "sha256": "9480eab42c339379c51eef686601c086ecbc75a8d337df6424910ee6f375f731"
     },
     {
       "path": "tools/complete_html_report.py",
