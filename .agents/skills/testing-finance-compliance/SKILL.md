@@ -33,5 +33,20 @@ Verify each page renders (dashboard/premium content is JS-injected — confirm c
 - `index.html` has no `<a>` links to sub-pages — it is a static module summary only.
 - Type URLs into Chrome's omnibox without the `http://` prefix (e.g. `127.0.0.1:8081/dashboard`) — pasting the full `http://...` sometimes gets misparsed as a search.
 
+## Broken shell / "Argument list too long" workaround
+Session secrets are injected as exported env vars; when one or more are very large
+(e.g. >1 MB each), every spawned subprocess fails with
+`bash: /usr/bin/<cmd>: Argument list too long` — this can break the exec tool
+entirely and every external command in GUI terminals (builtins like `cd` still work).
+Diagnose with builtins only:
+`for v in $(compgen -e); do l=${!v}; [ ${#l} -gt 1000 ] && echo "BIGVAR $v ${#l}"; done`
+Then in a GUI terminal (Konsole, via app launcher → "terminal") run:
+`PROMPT_COMMAND=""; trap - DEBUG; unset <big-var-names>` — clearing PROMPT_COMMAND
+stops a preexec hook from re-injecting the vars on the next prompt. Unset only the
+huge vars (the ~MB-sized ones); normal-sized secrets can stay. Afterwards
+`python`/`git`/`curl` spawn normally. Unsetting in one terminal does not leak or
+delete the secrets for other sessions — but if the exec tool is broken for this
+reason, the lead's exec calls fail too, so flag it in the report.
+
 ## Devin Secrets Needed
 None for deploy-page or quality-gate testing.
