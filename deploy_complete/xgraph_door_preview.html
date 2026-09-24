@@ -111,14 +111,14 @@ function drawFrame(rt) {
     ctx.fillStyle=`rgba(${s.b},${s.b},${Math.min(255,s.b+30)},.9)`;
     ctx.beginPath(); ctx.arc((s.x+px*.4+W)%W,(s.y+py*.4+H)%H,s.r,0,7); ctx.fill();
   }
-  // plasma
-  const pg = ctx.createRadialGradient(CX,CY,0,CX,CY,R*1.35);
+  // plasma — gradient in local coords so the translate doesn't displace it
+  const pg = ctx.createRadialGradient(0,0,0,0,0,R*1.35);
   const gain=.3+.7*door.o;
   pg.addColorStop(0,`rgba(220,245,255,${.95*gain})`);
   pg.addColorStop(.35,`rgba(60,180,255,${.7*gain})`);
   pg.addColorStop(.7,`rgba(120,60,220,${.4*gain})`);
   pg.addColorStop(1,'rgba(0,0,0,0)');
-  ctx.save(); ctx.translate(CX,CY); ctx.rotate(vt*1.2);
+  ctx.save(); ctx.translate(CX,CY);
   ctx.fillStyle=pg; ctx.beginPath(); ctx.arc(0,0,R*1.35,0,7); ctx.fill(); ctx.restore();
   // door leaves (clipped to aperture)
   ctx.save();
