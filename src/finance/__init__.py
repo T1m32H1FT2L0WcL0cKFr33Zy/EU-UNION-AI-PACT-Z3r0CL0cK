@@ -14,6 +14,7 @@ from .build_complete import BuildComplete
 from .complete_universe import CompleteBuild
 from .concept import FinanceConceptDocument
 from .contract import ResonanceContract
+from .datapipe import FinanceDatapipe
 from .mappings import IPOAssetMapping, LuxuryAssetStablecoinMapping
 from .matis import MaTisIntegration
 from .premium_glob import EuPremiumGlob
@@ -25,6 +26,7 @@ __all__ = [
     "compliance_risk",
     "connectors",
     "crypto_fiat",
+    "datapipe",
     "identity_service",
     "infrastructure",
     "kdb",
@@ -52,6 +54,7 @@ __all__ = [
     "BuildComplete",
     "CompleteBuild",
     "FinanceConceptDocument",
+    "FinanceDatapipe",
     "MaTisIntegration",
     "IPOAssetMapping",
     "LuxuryAssetStablecoinMapping",
