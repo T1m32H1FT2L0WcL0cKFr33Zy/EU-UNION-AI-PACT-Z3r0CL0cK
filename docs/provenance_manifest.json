@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260924-F6DF2FB010B2",
-  "merkle_root": "f6df2fb010b2b7b32757c0c06a5d15e3e8090f1ec1a071848cf3dd54099d4f12",
+  "production_id": "EUU-DP-20260924-72C809E21C39",
+  "merkle_root": "72c809e21c39d943a05be0183ff0af28bfa0a87b6ba1d5304a3407445f48aedd",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -11,6 +11,11 @@
       "path": ".agents/skills/agentic-grid-orchestration/SKILL.md",
       "bytes": 3002,
       "sha256": "4fef8e4e6535b6d3c781afdf1cbe828b7011b8dca4001c1da1541e8dde4fc0c2"
+    },
+    {
+      "path": ".agents/skills/testing-eu-union-ai-pact/SKILL.md",
+      "bytes": 3267,
+      "sha256": "fac2646f35d18b59d231046b397cb296693786d03729c976146450375205b79c"
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
@@ -884,8 +889,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 39566,
-      "sha256": "67bc15ed3a960552bc0f82e5888830f8bc375f6fff485427bdcb8b821d7bc079"
+      "bytes": 39861,
+      "sha256": "ed0686359c915d5d4740446db74a0f83b4d33f7af9747594fe462e05d3cfa1c9"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -958,6 +963,16 @@
       "sha256": "8cb292868553140b999f8ef109d6708ad26d55352dbef2ad8a6907052fe5319e"
     },
     {
+      "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
+      "bytes": 4504,
+      "sha256": "639c50551a94d71da26dba7a61576e66f66cc31b2bdd4721bbe84636bc5c6ae2"
+    },
+    {
+      "path": "docs/audit_system/FRAMEWORK.md",
+      "bytes": 3358,
+      "sha256": "1dccc1507b7e9464cafa27a4e1c604204615304a69c8ab5c61c7e7bd8c54ab76"
+    },
+    {
       "path": "docs/build_complete_report.json",
       "bytes": 57905,
       "sha256": "78f28419200f1683f36c1a3dbc70465a0d5aba30a3d77fe4f7942a1efcd32a30"
@@ -979,8 +994,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2907150,
-      "sha256": "abbe5a2cf969576dc0ab7bdca4265b9b252c3e4e7636f1f2cffdc01e31138bd7"
+      "bytes": 2915951,
+      "sha256": "455fdecc40e139a9130ee80b226f2e0f7cf806e265bad6e6663d563d36e3cbe9"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
