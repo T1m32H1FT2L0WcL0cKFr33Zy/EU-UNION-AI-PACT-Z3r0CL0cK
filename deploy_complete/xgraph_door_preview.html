@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X-Graph Door — Realtime Preview</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body { background: #05070f; color: #dde4f0; min-height: 100vh; display: flex;
+         flex-direction: column; align-items: center; justify-content: center; gap: 14px; }
+  #stage { position: relative; border: 1px solid rgba(140,200,255,.25); border-radius: 12px;
+           overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.7), 0 0 40px rgba(0,180,255,.08); }
+  canvas { display: block; }
+  #hud { display: flex; gap: 18px; align-items: center; width: 960px; max-width: 95vw;
+         padding: 10px 16px; background: rgba(16,24,34,.6); border: 1px solid rgba(140,200,255,.18);
+         border-radius: 10px; backdrop-filter: blur(12px); }
+  #hud button { background: linear-gradient(45deg,#ff1e28,#8a0f18); color: #fff; border: 0;
+    padding: 8px 18px; border-radius: 20px; font-weight: 600; cursor: pointer; letter-spacing: 1px; }
+  #hud button:hover { filter: brightness(1.2); }
+  #scrub { flex: 1; accent-color: #ff1e28; }
+  #readout { font-family: ui-monospace, monospace; font-size: 12px; color: #8fb8d8; white-space: nowrap; }
+  #spec { position: absolute; right: 10px; top: 10px; z-index: 5; }
+  #spec label { font-size: 11px; color: #8fb8d8; background: rgba(0,0,0,.5); padding: 4px 8px;
+    border-radius: 6px; cursor: pointer; border: 1px solid rgba(140,200,255,.2); }
+  h1 { font-size: 15px; letter-spacing: 6px; font-weight: 300; color: #aebdd4; }
+  h1 b { color: #ff1e28; font-weight: 700; }
+</style>
+</head>
+<body>
+<h1><b>X-GRAPH</b> VIDEO ENGINE · REALTIME PREVIEW</h1>
+<div id="stage">
+  <div id="spec"><label>Load preview_spec.json <input id="file" type="file" accept=".json" hidden></label></div>
+  <canvas id="cv" width="960" height="540"></canvas>
+</div>
+<div id="hud">
+  <button id="play">PLAY</button>
+  <input id="scrub" type="range" min="0" max="1000" value="0">
+  <span id="readout">t=0.00s vt=0.000 CLOSED</span>
+</div>
+<script>
+/* The same math as src/xgraph_video: X-Graph remap curve + door state machine.
+   Same curve, same thresholds — the offline renderer just draws it prettier. */
+const EASING = {
+  linear: t => t,
+  hold: t => t < 1 ? 0 : 1,
+  ease_in: t => t*t,
+  ease_out: t => 1-(1-t)*(1-t),
+  ease_in_out: t => t*t*(3-2*t),
+  smoothstep: t => t*t*(3-2*t),
+  ease_in_cubic: t => t*t*t,
+  ease_out_cubic: t => 1-Math.pow(1-t,3),
+  ease_in_out_cubic: t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2,
+};
+let SPEC = {
+  duration_s: 10, fps: 60,
+  remap_keys: [
+    {t:0,value:0,easing:'linear'},{t:.1,value:.08},{t:.2,value:.18},{t:.3,value:.35},
+    {t:.4,value:.55},{t:.5,value:.72},{t:.6,value:.84},{t:.7,value:.92},{t:.8,value:.97},
+    {t:.9,value:1,easing:'hold'},{t:1,value:1,easing:'hold'}
+  ],
+  door: {opening_start:.20, open_at:.40, hold_start:.70, hold_until:.85, closed_at:1.0},
+  cues: [
+    {start_s:.4,end_s:2.2,text:'X-Graph Video Engine'},
+    {start_s:2.6,end_s:4.4,text:'Time remapping, not playback'},
+    {start_s:4.8,end_s:6.6,text:'The door is the timeline'},
+    {start_s:7.0,end_s:9.2,text:'Same curve · browser & render'},
+  ],
+};
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const W = cv.width, H = cv.height;
+const CX = W/2, CY = H*0.52, R = H*0.30;
+const stars = Array.from({length:240}, () => ({
+  x: Math.random()*W, y: Math.random()*H, r: .4+Math.random()*1.4, b: 90+Math.random()*165 }));
+const embers = Array.from({length:70}, () => ({
+  x: Math.random()*W, ph: Math.random(), sp: .35+Math.random()*.75,
+  dr: (Math.random()-.5)*80, r: .8+Math.random()*2, warm: Math.random()<.3 }));
+
+function evalCurve(keys, t) {
+  keys = keys.slice().sort((a,b)=>a.t-b.t);
+  if (t <= keys[0].t) return keys[0].value;
+  if (t >= keys[keys.length-1].t) return keys[keys.length-1].value;
+  for (let i=0;i<keys.length-1;i++) {
+    const a=keys[i], b=keys[i+1];
+    if (t>=a.t && t<=b.t) {
+      const local=(t-a.t)/(b.t-a.t||1);
+      const e=(EASING[a.easing||'ease_in_out']||EASING.ease_in_out)(Math.min(1,Math.max(0,local)));
+      return a.value+(b.value-a.value)*e;
+    }
+  }
+  return keys[keys.length-1].value;
+}
+function doorEval(vt) {
+  const d = SPEC.door;
+  const ease = EASING.ease_in_out;
+  if (vt < d.opening_start) return {s:'CLOSED', o:0};
+  if (vt < d.open_at) return {s:'OPENING', o:ease((vt-d.opening_start)/(d.open_at-d.opening_start))};
+  if (vt < d.hold_start) return {s:'OPEN', o:1};
+  if (vt < d.hold_until) return {s:'HOLD', o:1};
+  if (vt < d.closed_at) return {s:'CLOSING', o:1-ease((vt-d.hold_until)/(d.closed_at-d.hold_until))};
+  return {s:'CLOSED', o:0};
+}
+const STATE_COL = {CLOSED:'#ff1e28',OPENING:'#ffb43c',OPEN:'#00dcff',HOLD:'#3cff8c',CLOSING:'#ffb43c'};
+
+function drawFrame(rt) {
+  const vt = evalCurve(SPEC.remap_keys, rt/SPEC.duration_s);
+  const door = doorEval(vt);
+  const px = Math.sin(vt*Math.PI)*8, py = Math.cos(vt*Math.PI*.7)*5;
+  ctx.fillStyle='#05070f'; ctx.fillRect(0,0,W,H);
+  // stars (parallax)
+  for (const s of stars) {
+    ctx.fillStyle=`rgba(${s.b},${s.b},${Math.min(255,s.b+30)},.9)`;
+    ctx.beginPath(); ctx.arc((s.x+px*.4+W)%W,(s.y+py*.4+H)%H,s.r,0,7); ctx.fill();
+  }
+  // plasma
+  const pg = ctx.createRadialGradient(CX,CY,0,CX,CY,R*1.35);
+  const gain=.3+.7*door.o;
+  pg.addColorStop(0,`rgba(220,245,255,${.95*gain})`);
+  pg.addColorStop(.35,`rgba(60,180,255,${.7*gain})`);
+  pg.addColorStop(.7,`rgba(120,60,220,${.4*gain})`);
+  pg.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.save(); ctx.translate(CX,CY); ctx.rotate(vt*1.2);
+  ctx.fillStyle=pg; ctx.beginPath(); ctx.arc(0,0,R*1.35,0,7); ctx.fill(); ctx.restore();
+  // door leaves (clipped to aperture)
+  ctx.save();
+  ctx.beginPath(); ctx.arc(CX,CY,R*1.06,0,7); ctx.clip();
+  const gap = door.o*R;
+  ctx.fillStyle='#262c38';
+  ctx.fillRect(CX-R*1.2-gap,CY-R*1.2,R*1.2,R*2.4);
+  ctx.fillRect(CX+gap,CY-R*1.2,R*1.2,R*2.4);
+  ctx.strokeStyle='rgba(96,110,135,.8)'; ctx.lineWidth=2;
+  for (let y=CY-R;y<CY+R;y+=22){
+    ctx.beginPath();ctx.moveTo(CX-gap-R*1.15,y);ctx.lineTo(CX-gap,y);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(CX+gap,y);ctx.lineTo(CX+gap+R*1.15,y);ctx.stroke();
+  }
+  ctx.strokeStyle='#ff1e28'; ctx.lineWidth=3;
+  ctx.beginPath();ctx.moveTo(CX-gap,CY-R*1.2);ctx.lineTo(CX-gap,CY+R*1.2);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(CX+gap,CY-R*1.2);ctx.lineTo(CX+gap,CY+R*1.2);ctx.stroke();
+  ctx.restore();
+  // ring
+  ctx.lineWidth=R*.10; ctx.strokeStyle='#5a6478';
+  for (let k=0;k<26;k++){
+    const a0=k*Math.PI*2/26+.03, a1=(k+1)*Math.PI*2/26-.03;
+    ctx.beginPath(); ctx.arc(CX,CY,R*1.22,a0,a1); ctx.stroke();
+  }
+  ctx.lineWidth=6; ctx.strokeStyle='#96a0b4';
+  ctx.beginPath(); ctx.arc(CX,CY,R*1.05,0,7); ctx.stroke();
+  ctx.lineWidth=6; ctx.strokeStyle='#ff1e28';
+  ctx.beginPath(); ctx.arc(CX,CY,R*1.13,-Math.PI/2+vt*.7,-Math.PI/2+vt*.7+3.66); ctx.stroke();
+  // embers
+  for (const e of embers) {
+    const rise=(vt*e.sp+e.ph)%1;
+    const x=e.x+e.dr*Math.sin(vt*6.28+e.ph*6.28);
+    const y=H*(1.05-rise*1.15);
+    const a=Math.sin(rise*Math.PI)*.8;
+    ctx.fillStyle=e.warm?`rgba(255,170,90,${a})`:`rgba(0,220,255,${a})`;
+    ctx.beginPath(); ctx.arc(x,y,e.r,0,7); ctx.fill();
+  }
+  // spotlight
+  const sx=W*(.5+.38*Math.sin(vt*Math.PI*2)), sy=H*(.45+.25*Math.cos(vt*Math.PI*1.4));
+  const sg=ctx.createRadialGradient(sx,sy,0,sx,sy,H*.45);
+  sg.addColorStop(0,'rgba(140,210,255,.10)'); sg.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=sg; ctx.fillRect(0,0,W,H);
+  // HUD
+  ctx.fillStyle='rgba(16,24,34,.65)'; ctx.strokeStyle='rgba(140,200,255,.25)';
+  ctx.beginPath(); ctx.roundRect(14,H*.3,150,120,10); ctx.fill(); ctx.stroke();
+  ctx.fillStyle='#8fb8d8'; ctx.font='10px ui-monospace'; ctx.fillText('3D DOOR STATE',24,H*.3+20);
+  ctx.fillStyle=STATE_COL[door.s]; ctx.font='bold 16px system-ui';
+  ctx.fillText(door.s,24,H*.3+46);
+  ctx.strokeStyle='rgba(120,140,160,.6)'; ctx.strokeRect(24,H*.3+62,130,8);
+  ctx.fillStyle=STATE_COL[door.s]; ctx.fillRect(24,H*.3+62,130*door.o,8);
+  ctx.fillStyle='rgba(16,24,34,.65)';
+  ctx.beginPath(); ctx.roundRect(W-164,H*.3,150,120,10); ctx.fill();
+  ctx.strokeStyle='rgba(140,200,255,.25)'; ctx.stroke();
+  ctx.fillStyle='#8fb8d8'; ctx.font='10px ui-monospace'; ctx.fillText('X-GRAPH',W-154,H*.3+20);
+  ctx.fillStyle='#dde4f0'; ctx.fillText(`VT ${vt.toFixed(3)}`,W-154,H*.3+38);
+  ctx.fillStyle='#a0aab9'; ctx.fillText(`RT ${rt.toFixed(2)}s`,W-154,H*.3+54);
+  // brand + captions
+  ctx.textAlign='center';
+  ctx.fillStyle='#ebeff4'; ctx.font='300 26px system-ui';
+  ctx.fillText('F R E E Z Y   C L O U D Y',W/2,H*.09);
+  ctx.fillStyle='#c8d0dc'; ctx.font='9px system-ui';
+  ctx.fillText('VIRTUAL SOVEREIGNTY · REAL IMPACT',W/2,H*.09+18);
+  const cue = SPEC.cues.find(c=>rt>=c.start_s&&rt<c.end_s);
+  if (cue){
+    const prog=(rt-cue.start_s)/(cue.end_s-cue.start_s);
+    const fade=Math.min(1,prog/.14,(1-prog)/.14);
+    ctx.globalAlpha=fade; ctx.fillStyle='#f0f5fc'; ctx.font='bold 24px system-ui';
+    ctx.fillText(cue.text.toUpperCase(),W/2,H*.85); ctx.globalAlpha=1;
+  }
+  ctx.strokeStyle='rgba(120,140,160,.4)';
+  ctx.beginPath();ctx.moveTo(W*.1,H*.93-8);ctx.lineTo(W*.9,H*.93-8);ctx.stroke();
+  ctx.strokeStyle='#ff1e28'; ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(W*.1,H*.93-8);ctx.lineTo(W*(.1+.8*vt),H*.93-8);ctx.stroke();
+  ctx.fillStyle='#aab4c5'; ctx.font='8px system-ui';
+  ctx.fillText('EXIT-NAUT · SYSTEM ONLINE · VAULTS & CLEARING · FOREVER',W/2,H*.93+8);
+  ctx.textAlign='left';
+  return {vt, door};
+}
+// transport
+const scrub=document.getElementById('scrub'), ro=document.getElementById('readout');
+let playing=false, t0=performance.now(), tCur=0;
+function show(rt){
+  const {vt,door}=drawFrame(rt);
+  ro.textContent=`t=${rt.toFixed(2)}s vt=${vt.toFixed(3)} ${door.s}`;
+  scrub.value=rt/SPEC.duration_s*1000;
+}
+document.getElementById('play').onclick=()=>{
+  playing=!playing;
+  document.getElementById('play').textContent=playing?'PAUSE':'PLAY';
+  t0=performance.now()-tCur*1000;
+};
+scrub.oninput=()=>{ tCur=scrub.value/1000*SPEC.duration_s; t0=performance.now()-tCur*1000; show(tCur); };
+document.getElementById('file').onchange=e=>{
+  const f=e.target.files[0]; if(!f) return;
+  f.text().then(t=>{ SPEC=JSON.parse(t); show(tCur); });
+};
+function loop(){
+  if(playing){
+    tCur=(performance.now()-t0)/1000;
+    if(tCur>=SPEC.duration_s){tCur=0;t0=performance.now();}
+    show(tCur);
+  }
+  requestAnimationFrame(loop);
+}
+show(0); loop();
+</script>
+</body>
+</html>
