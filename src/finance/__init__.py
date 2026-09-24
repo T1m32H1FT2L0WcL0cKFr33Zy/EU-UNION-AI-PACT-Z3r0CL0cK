@@ -14,6 +14,8 @@ from .build_complete import BuildComplete
 from .complete_universe import CompleteBuild
 from .concept import FinanceConceptDocument
 from .contract import ResonanceContract
+from .credit_rotation import CreditLine, RotationSimulator
+from .finance_system_konzept import FinanceSystemKonzept
 from .mappings import IPOAssetMapping, LuxuryAssetStablecoinMapping
 from .matis import MaTisIntegration
 from .premium_glob import EuPremiumGlob
@@ -41,6 +43,8 @@ __all__ = [
     "twin_taxi",
     "valuation",
     "wallet_service",
+    "credit_rotation",
+    "finance_system_konzept",
     "ARCHIVE_MODULE_MAP",
     "AIFraternityNetwork",
     "AIFraternityNetworkCorpus",
@@ -51,7 +55,9 @@ __all__ = [
     "HnossComplianceBridge",
     "BuildComplete",
     "CompleteBuild",
+    "CreditLine",
     "FinanceConceptDocument",
+    "FinanceSystemKonzept",
     "MaTisIntegration",
     "IPOAssetMapping",
     "LuxuryAssetStablecoinMapping",
@@ -63,4 +69,5 @@ __all__ = [
     "SourceCorpus",
     "UniversalAtlas",
     "ResonanceContract",
+    "RotationSimulator",
 ]
