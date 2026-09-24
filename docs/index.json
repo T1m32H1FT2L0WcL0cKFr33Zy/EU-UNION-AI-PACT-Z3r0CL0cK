@@ -1,15 +1,15 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 377,
+  "files": 380,
   "binary_files": 16,
-  "lines": 105434,
-  "code_lines": 92171,
-  "blank_lines": 13263,
-  "blocks": 12258,
-  "words": 491858,
-  "characters": 5225703,
-  "bytes": 8084825,
+  "lines": 105579,
+  "code_lines": 92284,
+  "blank_lines": 13295,
+  "blocks": 12293,
+  "words": 493040,
+  "characters": 5236689,
+  "bytes": 8095954,
   "by_category": {
     "concept-corpus": {
       "files": 51,
@@ -19,11 +19,11 @@
       "bytes": 5322298
     },
     "documentation": {
-      "files": 26,
-      "lines": 36068,
-      "blocks": 373,
-      "words": 96591,
-      "bytes": 1558781
+      "files": 28,
+      "lines": 36179,
+      "blocks": 398,
+      "words": 97390,
+      "bytes": 1566643
     },
     "root": {
       "files": 35,
@@ -96,11 +96,11 @@
       "bytes": 10273
     },
     "skills": {
-      "files": 3,
-      "lines": 155,
-      "blocks": 37,
-      "words": 1020,
-      "bytes": 8221
+      "files": 4,
+      "lines": 189,
+      "blocks": 47,
+      "words": 1403,
+      "bytes": 11488
     },
     "mcp-integration": {
       "files": 2,
@@ -161,11 +161,11 @@
       "bytes": 554783
     },
     ".md": {
-      "files": 39,
-      "lines": 3886,
-      "blocks": 785,
-      "words": 25202,
-      "bytes": 258339
+      "files": 42,
+      "lines": 4031,
+      "blocks": 820,
+      "words": 26384,
+      "bytes": 269468
     },
     ".sh": {
       "files": 95,
@@ -255,7 +255,7 @@
   "top_words": [
     [
       "code",
-      9750
+      9753
     ],
     [
       "strong",
@@ -271,7 +271,7 @@
     ],
     [
       "https",
-      2626
+      2627
     ],
     [
       "com",
@@ -279,7 +279,7 @@
     ],
     [
       "finance",
-      2166
+      2175
     ],
     [
       "github",
@@ -287,15 +287,15 @@
     ],
     [
       "für",
-      2040
+      2043
     ],
     [
       "src",
-      1958
+      1973
     ],
     [
       "ist",
-      1780
+      1788
     ],
     [
       "str",
@@ -303,7 +303,7 @@
     ],
     [
       "name",
-      1512
+      1514
     ],
     [
       "agent",
@@ -311,23 +311,23 @@
     ],
     [
       "true",
-      1413
+      1414
     ],
     [
       "import",
-      1411
+      1412
     ],
     [
       "ein",
-      1378
+      1379
     ],
     [
       "deploy",
-      1333
+      1335
     ],
     [
       "mit",
-      1326
+      1329
     ],
     [
       "return",
@@ -335,7 +335,7 @@
     ],
     [
       "log",
-      1219
+      1222
     ],
     [
       "def",
@@ -347,34 +347,38 @@
     ],
     [
       "als",
-      1153
+      1159
     ],
     [
       "tools",
-      1108
+      1115
     ],
     [
       "system",
-      1025
+      1027
     ],
     [
       "auf",
-      993
+      994
     ],
     [
       "echo",
-      964
+      966
     ],
     [
       "oder",
-      946
+      950
     ],
     [
       "json",
-      930
+      940
     ],
     [
       "compliance",
+      933
+    ],
+    [
+      "html",
       926
     ],
     [
@@ -382,16 +386,12 @@
       925
     ],
     [
-      "html",
-      919
-    ],
-    [
       "health",
       901
     ],
     [
       "path",
-      899
+      900
     ],
     [
       "data",
@@ -407,7 +407,7 @@
     ],
     [
       "docker",
-      800
+      801
     ],
     [
       "rem",
@@ -435,7 +435,7 @@
     ],
     [
       "nicht",
-      688
+      692
     ],
     [
       "failures",
@@ -459,7 +459,7 @@
     ],
     [
       "wird",
-      668
+      670
     ],
     [
       "color",
@@ -478,20 +478,20 @@
       632
     ],
     [
+      "keine",
+      627
+    ],
+    [
       "api",
       626
     ],
     [
       "werden",
-      619
-    ],
-    [
-      "keine",
-      618
+      621
     ],
     [
       "none",
-      615
+      616
     ]
   ],
   "file_index": [
@@ -758,6 +758,103 @@
           "lines": 6,
           "words": 23,
           "heading": "```"
+        }
+      ]
+    },
+    {
+      "path": ".agents/skills/testing-eu-union-ai-pact/SKILL.md",
+      "category": "skills",
+      "suffix": ".md",
+      "bytes": 3267,
+      "lines": 34,
+      "code_lines": 25,
+      "blank_lines": 9,
+      "blocks": 10,
+      "words": 383,
+      "unique_words": 235,
+      "characters": 3243,
+      "sha256": "fac2646f35d18b59d231046b397cb296693786d03729c976146450375205b79c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 4,
+          "lines": 4,
+          "words": 40,
+          "heading": "---"
+        },
+        {
+          "index": 2,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 2,
+          "heading": "# Testing EU-UNION-AI-PACT-Z3r0CL0cK"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 9,
+          "lines": 2,
+          "words": 23,
+          "heading": "Repo checkout: `/home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK`"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 14,
+          "lines": 4,
+          "words": 44,
+          "heading": "## Serve the deploy pages"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 18,
+          "lines": 3,
+          "words": 65,
+          "heading": "## Library checks (run from repo root)"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 21,
+          "lines": 2,
+          "words": 49,
+          "heading": "## E2BIG workaround (critical, box-wide)"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 24,
+          "lines": 2,
+          "words": 18,
+          "heading": "Diagnose with builtins only (no execve needed):"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 80,
+          "heading": "A prompt-cycle hook re-exports the vars, so `unset` only holds for the current command line — prefix EVERY line:"
+        },
+        {
+          "index": 9,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 27,
+          "heading": "## Devin Secrets Needed"
+        },
+        {
+          "index": 10,
+          "start_line": 33,
+          "end_line": 34,
+          "lines": 2,
+          "words": 35,
+          "heading": "## Deps"
         }
       ]
     },
@@ -16737,6 +16834,240 @@
           "lines": 54,
           "words": 543,
           "heading": "<!DOCTYPE html>"
+        }
+      ]
+    },
+    {
+      "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4504,
+      "lines": 52,
+      "code_lines": 41,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 460,
+      "unique_words": 267,
+      "characters": 4449,
+      "sha256": "639c50551a94d71da26dba7a61576e66f66cc31b2bdd4721bbe84636bc5c6ae2",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Audit-Report — Build-All-Konzepte (PR #16 Stand)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 19,
+          "heading": "Datum: 2026-09-24 · Branch geprüft: `devin/1790213381-build-all-concepts` · Framework: `docs/audit_system/FRAMEWORK.md` "
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Scope"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 11,
+          "lines": 4,
+          "words": 29,
+          "heading": "Audit der sechs eingebauten Konzept-Dokumente und ihrer Implementierungen:"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Kriterien-Bewertung"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 26,
+          "lines": 12,
+          "words": 151,
+          "heading": "| ID | Ergebnis | Nachweis |"
+        },
+        {
+          "index": 7,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Findings"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 38,
+          "lines": 9,
+          "words": 170,
+          "heading": "| # | Grad | Fundstelle | Beschreibung | Empfehlung |"
+        },
+        {
+          "index": 9,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bewertung nach Schweregrad"
+        },
+        {
+          "index": 10,
+          "start_line": 42,
+          "end_line": 44,
+          "lines": 3,
+          "words": 23,
+          "heading": "- K0/K1: 0 — kein Blocker, keine Compliance- oder Integritätslücke."
+        },
+        {
+          "index": 11,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Evidence-Anhang"
+        },
+        {
+          "index": 12,
+          "start_line": 48,
+          "end_line": 52,
+          "lines": 5,
+          "words": 57,
+          "heading": "- `tools/health_check.py --json` → alle Checks `passed: true` (pytest 127, ruff, ruff format, mypy, eu_act_check GREEN, "
+        }
+      ]
+    },
+    {
+      "path": "docs/audit_system/FRAMEWORK.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3358,
+      "lines": 59,
+      "code_lines": 47,
+      "blank_lines": 12,
+      "blocks": 13,
+      "words": 339,
+      "unique_words": 224,
+      "characters": 3294,
+      "sha256": "1dccc1507b7e9464cafa27a4e1c604204615304a69c8ab5c61c7e7bd8c54ab76",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Audit System — Framework (dokumentarisch, ohne Code)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 6,
+          "heading": "Version 1.0 · 2026-09-24 · Geltungsbereich: EU-UNION-AI-PACT Finance Systems Compliance"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 41,
+          "heading": "Dieses Audit-System ist **rein dokumentarisch**: es definiert Kriterien, Schweregrade,"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Audit-Ziele"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 20,
+          "lines": 9,
+          "words": 64,
+          "heading": "1. **Rückverfolgbarkeit** — jedes Konzept-Dokument ist einer Implementierung zugeordnet,"
+        },
+        {
+          "index": 6,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Kriterien-Katalog"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 35,
+          "lines": 12,
+          "words": 106,
+          "heading": "| ID | Kriterium | Nachweis | Prüfmethode |"
+        },
+        {
+          "index": 8,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Schweregrade"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 44,
+          "lines": 6,
+          "words": 32,
+          "heading": "| Stufe | Bedeutung | Behandlung |"
+        },
+        {
+          "index": 10,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Audit-Prozess"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 53,
+          "lines": 6,
+          "words": 55,
+          "heading": "1. **Scope festlegen** — geprüft wird der Stand des jeweiligen Branches/PRs."
+        },
+        {
+          "index": 12,
+          "start_line": 55,
+          "end_line": 55,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Berichtsformat"
+        },
+        {
+          "index": 13,
+          "start_line": 57,
+          "end_line": 59,
+          "lines": 3,
+          "words": 24,
+          "heading": "Der gefüllte Audit-Report liegt als `AUDIT_REPORT_<datum>.md` neben diesem"
         }
       ]
     },
