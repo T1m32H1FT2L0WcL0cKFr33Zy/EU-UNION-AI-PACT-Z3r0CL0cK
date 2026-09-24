@@ -932,6 +932,19 @@
       }
     },
     {
+      "name": "finance_datapipe",
+      "summary": "Finance Datapipe EU: 0 records piped (active)",
+      "data": {
+        "name": "Finance Datapipe EU",
+        "status": "active",
+        "total": 0,
+        "accepted": 0,
+        "quarantined": 0,
+        "rejected": 0,
+        "chain_root": ""
+      }
+    },
+    {
       "name": "resonance_contract",
       "summary": "ResonanceContract: AI Fraternity Resonance Contract",
       "data": {

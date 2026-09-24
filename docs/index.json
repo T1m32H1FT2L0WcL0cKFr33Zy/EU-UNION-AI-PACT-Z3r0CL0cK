@@ -1,15 +1,15 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 358,
+  "files": 366,
   "binary_files": 16,
-  "lines": 101885,
-  "code_lines": 89039,
-  "blank_lines": 12846,
-  "blocks": 11903,
-  "words": 480135,
-  "characters": 5094173,
-  "bytes": 7952915,
+  "lines": 102708,
+  "code_lines": 89755,
+  "blank_lines": 12953,
+  "blocks": 11989,
+  "words": 482584,
+  "characters": 5120429,
+  "bytes": 7979185,
   "by_category": {
     "concept-corpus": {
       "files": 51,
@@ -20,17 +20,17 @@
     },
     "documentation": {
       "files": 24,
-      "lines": 34598,
+      "lines": 34613,
       "blocks": 306,
-      "words": 91664,
-      "bytes": 1499286
+      "words": 91712,
+      "bytes": 1499807
     },
     "root": {
-      "files": 24,
-      "lines": 11948,
-      "blocks": 2276,
-      "words": 49574,
-      "bytes": 518383
+      "files": 30,
+      "lines": 12092,
+      "blocks": 2282,
+      "words": 50039,
+      "bytes": 522175
     },
     "session-archives": {
       "files": 47,
@@ -40,11 +40,11 @@
       "bytes": 166334
     },
     "finance-core": {
-      "files": 46,
-      "lines": 4295,
-      "blocks": 657,
-      "words": 12233,
-      "bytes": 138221
+      "files": 47,
+      "lines": 4823,
+      "blocks": 722,
+      "words": 13788,
+      "bytes": 156027
     },
     "deployment": {
       "files": 107,
@@ -60,19 +60,19 @@
       "words": 5555,
       "bytes": 53437
     },
+    "tests": {
+      "files": 13,
+      "lines": 1475,
+      "blocks": 199,
+      "words": 4090,
+      "bytes": 48566
+    },
     "deploy-pages": {
       "files": 6,
-      "lines": 1353,
+      "lines": 1354,
       "blocks": 99,
-      "words": 4067,
-      "bytes": 47009
-    },
-    "tests": {
-      "files": 12,
-      "lines": 1340,
-      "blocks": 184,
-      "words": 3720,
-      "bytes": 44512
+      "words": 4078,
+      "bytes": 47106
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -134,31 +134,31 @@
   "by_suffix": {
     ".json": {
       "files": 9,
-      "lines": 33197,
+      "lines": 33210,
       "blocks": 9,
-      "words": 73938,
-      "bytes": 1295366
+      "words": 73959,
+      "bytes": 1295687
     },
     ".txt": {
-      "files": 7,
-      "lines": 25632,
-      "blocks": 6692,
-      "words": 135092,
-      "bytes": 1320500
+      "files": 12,
+      "lines": 25756,
+      "blocks": 6697,
+      "words": 135506,
+      "bytes": 1323655
     },
     ".html": {
       "files": 32,
-      "lines": 20732,
+      "lines": 20735,
       "blocks": 1726,
-      "words": 177189,
-      "bytes": 1525926
+      "words": 177227,
+      "bytes": 1526223
     },
     ".py": {
-      "files": 141,
-      "lines": 14473,
-      "blocks": 1948,
-      "words": 44041,
-      "bytes": 482932
+      "files": 143,
+      "lines": 15136,
+      "blocks": 2028,
+      "words": 45966,
+      "bytes": 504792
     },
     ".md": {
       "files": 38,
@@ -175,11 +175,11 @@
       "bytes": 92471
     },
     "<none>": {
-      "files": 3,
-      "lines": 643,
-      "blocks": 212,
-      "words": 3716,
-      "bytes": 36219
+      "files": 4,
+      "lines": 663,
+      "blocks": 213,
+      "words": 3767,
+      "bytes": 36856
     },
     ".yaml": {
       "files": 11,
@@ -263,7 +263,7 @@
     ],
     [
       "class",
-      3771
+      3782
     ],
     [
       "div",
@@ -279,19 +279,19 @@
     ],
     [
       "finance",
-      2146
+      2212
     ],
     [
       "github",
       2085
     ],
     [
-      "für",
-      2020
+      "src",
+      2037
     ],
     [
-      "src",
-      1952
+      "für",
+      2020
     ],
     [
       "ist",
@@ -299,7 +299,7 @@
     ],
     [
       "str",
-      1623
+      1658
     ],
     [
       "agent",
@@ -307,23 +307,23 @@
     ],
     [
       "name",
-      1417
+      1427
     ],
     [
       "ein",
       1377
     ],
     [
-      "deploy",
-      1325
-    ],
-    [
       "import",
-      1324
+      1345
     ],
     [
       "true",
-      1321
+      1328
+    ],
+    [
+      "deploy",
+      1325
     ],
     [
       "mit",
@@ -334,6 +334,10 @@
       1219
     ],
     [
+      "return",
+      1178
+    ],
+    [
       "eine",
       1160
     ],
@@ -342,20 +346,16 @@
       1153
     ],
     [
-      "return",
-      1153
+      "def",
+      1117
     ],
     [
       "tools",
-      1103
-    ],
-    [
-      "def",
-      1086
+      1105
     ],
     [
       "system",
-      1004
+      1005
     ],
     [
       "auf",
@@ -371,11 +371,15 @@
     ],
     [
       "json",
-      924
+      928
     ],
     [
       "text",
       916
+    ],
+    [
+      "compliance",
+      906
     ],
     [
       "html",
@@ -386,16 +390,12 @@
       901
     ],
     [
-      "compliance",
-      895
-    ],
-    [
       "data",
-      862
+      870
     ],
     [
       "path",
-      840
+      842
     ],
     [
       "quot",
@@ -411,7 +411,7 @@
     ],
     [
       "dev",
-      748
+      754
     ],
     [
       "rem",
@@ -423,7 +423,7 @@
     ],
     [
       "section",
-      719
+      723
     ],
     [
       "null",
@@ -467,31 +467,31 @@
     ],
     [
       "false",
-      638
+      639
     ],
     [
       "aus",
       630
     ],
     [
+      "status",
+      626
+    ],
+    [
       "var",
       622
+    ],
+    [
+      "api",
+      617
     ],
     [
       "keine",
       617
     ],
     [
-      "api",
-      615
-    ],
-    [
       "werden",
       615
-    ],
-    [
-      "txt",
-      596
     ]
   ],
   "file_index": [
@@ -14371,23 +14371,23 @@
       "path": "deploy_complete/index.html",
       "category": "deploy-pages",
       "suffix": ".html",
-      "bytes": 3257,
-      "lines": 46,
-      "code_lines": 46,
+      "bytes": 3354,
+      "lines": 47,
+      "code_lines": 47,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 329,
-      "unique_words": 147,
-      "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "words": 340,
+      "unique_words": 151,
+      "characters": 3347,
+      "sha256": "a86d9642f4d4075e2b2d8a980f43efd698fe47609dfa6bf0918f63dd26b2fdf7",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 46,
-          "lines": 46,
-          "words": 329,
+          "end_line": 47,
+          "lines": 47,
+          "words": 340,
           "heading": "<!DOCTYPE html>"
         }
       ]
@@ -16670,23 +16670,23 @@
       "path": "docs/audit.html",
       "category": "documentation",
       "suffix": ".html",
-      "bytes": 3498,
-      "lines": 49,
-      "code_lines": 49,
+      "bytes": 3601,
+      "lines": 50,
+      "code_lines": 50,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 472,
-      "unique_words": 159,
-      "characters": 3491,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b",
+      "words": 488,
+      "unique_words": 163,
+      "characters": 3594,
+      "sha256": "fd0cdf00a104381976af84d47ec95785abb1a14263b2ced007de4119eb3341fb",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 49,
-          "lines": 49,
-          "words": 472,
+          "end_line": 50,
+          "lines": 50,
+          "words": 488,
           "heading": "<!DOCTYPE html>"
         }
       ]
@@ -16695,23 +16695,23 @@
       "path": "docs/build_complete_report.json",
       "category": "documentation",
       "suffix": ".json",
-      "bytes": 35407,
-      "lines": 1131,
-      "code_lines": 1131,
+      "bytes": 35728,
+      "lines": 1144,
+      "code_lines": 1144,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 1968,
-      "unique_words": 822,
-      "characters": 35407,
-      "sha256": "8fa3887b1fe4eaf41580aed055f811c2e9f20d72e9855473df69a39b3975468a",
+      "words": 1989,
+      "unique_words": 830,
+      "characters": 35728,
+      "sha256": "8993516bd6fd06f2e9f099007a83d4c9bdbd8a3102f7ae8affee22605d92c1a3",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1131,
-          "lines": 1131,
-          "words": 1968,
+          "end_line": 1144,
+          "lines": 1144,
+          "words": 1989,
           "heading": "{"
         }
       ]
@@ -16720,23 +16720,23 @@
       "path": "docs/complete.html",
       "category": "documentation",
       "suffix": ".html",
-      "bytes": 3257,
-      "lines": 46,
-      "code_lines": 46,
+      "bytes": 3354,
+      "lines": 47,
+      "code_lines": 47,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 329,
-      "unique_words": 147,
-      "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "words": 340,
+      "unique_words": 151,
+      "characters": 3347,
+      "sha256": "a86d9642f4d4075e2b2d8a980f43efd698fe47609dfa6bf0918f63dd26b2fdf7",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 46,
-          "lines": 46,
-          "words": 329,
+          "end_line": 47,
+          "lines": 47,
+          "words": 340,
           "heading": "<!DOCTYPE html>"
         }
       ]
@@ -17677,7 +17677,7 @@
       "words": 247,
       "unique_words": 118,
       "characters": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e",
+      "sha256": "c99f01d78128d127c4acb3ab705abd49674ff35bc77e6fd6443546e14fba3c2e",
       "binary": false,
       "block_index": [
         {
@@ -17694,7 +17694,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-09-02T09:31:23.903161+00:00."
+          "heading": "Generated at 2026-09-24T00:32:46.039452+00:00."
         },
         {
           "index": 3,
@@ -17783,7 +17783,7 @@
       "words": 153,
       "unique_words": 93,
       "characters": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2",
+      "sha256": "f9c7802902b9efde5acc49ea0dce461bcc24b19a25ea9a7411b6984c5ff3e474",
       "binary": false,
       "block_index": [
         {
@@ -17800,7 +17800,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-09-02T09:31:23.903195+00:00."
+          "heading": "Last updated: 2026-09-24T00:32:46.039479+00:00."
         },
         {
           "index": 3,
@@ -91591,18 +91591,167 @@
       ]
     },
     {
+      "path": "src/eu_union_ai_pact.egg-info/PKG-INFO",
+      "category": "root",
+      "suffix": "<none>",
+      "bytes": 637,
+      "lines": 20,
+      "code_lines": 20,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 51,
+      "unique_words": 30,
+      "characters": 637,
+      "sha256": "2a81daac95e72853fdb353691d8c7fc4c6841d74c58e030319e998798e327b72",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 20,
+          "lines": 20,
+          "words": 51,
+          "heading": "Metadata-Version: 2.4"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/SOURCES.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 2764,
+      "lines": 98,
+      "code_lines": 98,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 384,
+      "unique_words": 102,
+      "characters": 2764,
+      "sha256": "cc3dacecd83cf61e684bf05ba84896a7294ff33f9aaa03183efe87bcba4e6445",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 98,
+          "lines": 98,
+          "words": 384,
+          "heading": "README.md"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/dependency_links.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 1,
+      "lines": 1,
+      "code_lines": 0,
+      "blank_lines": 1,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "binary": false,
+      "block_index": []
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/entry_points.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 118,
+      "lines": 3,
+      "code_lines": 3,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 9,
+      "unique_words": 7,
+      "characters": 118,
+      "sha256": "83aa7f5006adecc8cfa0aa258ca60628ce08d319977b18ab55e85e9f36e406cb",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 9,
+          "heading": "[console_scripts]"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/requires.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 210,
+      "lines": 16,
+      "code_lines": 15,
+      "blank_lines": 1,
+      "blocks": 2,
+      "words": 15,
+      "unique_words": 15,
+      "characters": 210,
+      "sha256": "abdd0d1fa9b945772f309290c634790da2cf0b1047aa234166f0e36935ce4bc6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 10,
+          "lines": 10,
+          "words": 10,
+          "heading": "fastapi>=0.100.0"
+        },
+        {
+          "index": 2,
+          "start_line": 12,
+          "end_line": 16,
+          "lines": 5,
+          "words": 5,
+          "heading": "[dev]"
+        }
+      ]
+    },
+    {
+      "path": "src/eu_union_ai_pact.egg-info/top_level.txt",
+      "category": "root",
+      "suffix": ".txt",
+      "bytes": 62,
+      "lines": 6,
+      "code_lines": 6,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 6,
+      "unique_words": 6,
+      "characters": 62,
+      "sha256": "034f53030060ad602b436e1f78f759f7f42b4392a8bfcb78e4ef7ddaf0513453",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 6,
+          "lines": 6,
+          "words": 6,
+          "heading": "agentic_grid"
+        }
+      ]
+    },
+    {
       "path": "src/finance/__init__.py",
       "category": "finance-core",
       "suffix": ".py",
-      "bytes": 1751,
-      "lines": 66,
-      "code_lines": 64,
+      "bytes": 1767,
+      "lines": 67,
+      "code_lines": 65,
       "blank_lines": 2,
       "blocks": 3,
-      "words": 115,
-      "unique_words": 66,
-      "characters": 1751,
-      "sha256": "78e6a28df4a35853a4fa686ac3e3b3bc3a129d9dced2b0195aefa82985922274",
+      "words": 116,
+      "unique_words": 67,
+      "characters": 1767,
+      "sha256": "4e28ed34e7abf30040c8d9e8ccaff83be3cc6f2b237254f117fd799921918da5",
       "binary": false,
       "block_index": [
         {
@@ -91624,9 +91773,9 @@
         {
           "index": 3,
           "start_line": 23,
-          "end_line": 66,
-          "lines": 44,
-          "words": 43,
+          "end_line": 67,
+          "lines": 45,
+          "words": 44,
           "heading": "__all__ = ["
         }
       ]
@@ -92918,15 +93067,15 @@
       "path": "src/finance/complete_universe.py",
       "category": "finance-core",
       "suffix": ".py",
-      "bytes": 6286,
-      "lines": 148,
-      "code_lines": 128,
+      "bytes": 6402,
+      "lines": 150,
+      "code_lines": 130,
       "blank_lines": 20,
       "blocks": 17,
-      "words": 525,
-      "unique_words": 180,
-      "characters": 6284,
-      "sha256": "776b0e163ca2219151b307dd4669de1b48f83df0629f34c53cd0edc568e61c17",
+      "words": 534,
+      "unique_words": 183,
+      "characters": 6400,
+      "sha256": "32690ed14c9a802c1310633aa4152d6f280a7d657e8da24a4ebcbabf2c2248c0",
       "binary": false,
       "block_index": [
         {
@@ -92964,103 +93113,103 @@
         {
           "index": 5,
           "start_line": 14,
-          "end_line": 27,
-          "lines": 14,
-          "words": 67,
+          "end_line": 28,
+          "lines": 15,
+          "words": 71,
           "heading": "from . import ai_fraternity_network as aifn"
         },
         {
           "index": 6,
-          "start_line": 30,
-          "end_line": 31,
+          "start_line": 31,
+          "end_line": 32,
           "lines": 2,
           "words": 13,
           "heading": "def _data_for(instance: Any) -> dict[str, Any]:"
         },
         {
           "index": 7,
-          "start_line": 33,
-          "end_line": 40,
+          "start_line": 34,
+          "end_line": 41,
           "lines": 8,
           "words": 36,
           "heading": "Dataclasses are exported with ``asdict``; other objects are expected to"
         },
         {
           "index": 8,
-          "start_line": 43,
-          "end_line": 83,
-          "lines": 41,
-          "words": 151,
+          "start_line": 44,
+          "end_line": 85,
+          "lines": 42,
+          "words": 156,
           "heading": "def _default_factories() -> list[tuple[str, Callable[[], Any], Callable[[Any], str]]]:"
         },
         {
           "index": 9,
-          "start_line": 86,
-          "end_line": 88,
+          "start_line": 88,
+          "end_line": 90,
           "lines": 3,
           "words": 13,
           "heading": "@dataclass"
         },
         {
           "index": 10,
-          "start_line": 90,
-          "end_line": 92,
+          "start_line": 92,
+          "end_line": 94,
           "lines": 3,
           "words": 12,
           "heading": "module_factories: list[tuple[str, Callable[[], Any], Callable[[Any], str]]] = field("
         },
         {
           "index": 11,
-          "start_line": 94,
-          "end_line": 102,
+          "start_line": 96,
+          "end_line": 104,
           "lines": 9,
           "words": 37,
           "heading": "def summary(self) -> str:"
         },
         {
           "index": 12,
-          "start_line": 104,
-          "end_line": 120,
+          "start_line": 106,
+          "end_line": 122,
           "lines": 17,
           "words": 44,
           "heading": "def build_report(self) -> dict[str, Any]:"
         },
         {
           "index": 13,
-          "start_line": 122,
-          "end_line": 123,
+          "start_line": 124,
+          "end_line": 125,
           "lines": 2,
           "words": 22,
           "heading": "def build_and_save(self, project_root: Path | None = None) -> tuple[Path, dict[str, Any]]:"
         },
         {
           "index": 14,
-          "start_line": 125,
-          "end_line": 132,
+          "start_line": 127,
+          "end_line": 134,
           "lines": 8,
           "words": 37,
           "heading": "Returns the path to the generated report and the report dict."
         },
         {
           "index": 15,
-          "start_line": 134,
-          "end_line": 135,
+          "start_line": 136,
+          "end_line": 137,
           "lines": 2,
           "words": 11,
           "heading": "report_path.write_text(json.dumps(report, indent=2), encoding=\"utf-8\")"
         },
         {
           "index": 16,
-          "start_line": 137,
-          "end_line": 145,
+          "start_line": 139,
+          "end_line": 147,
           "lines": 9,
           "words": 29,
           "heading": "def add_module("
         },
         {
           "index": 17,
-          "start_line": 148,
-          "end_line": 148,
+          "start_line": 150,
+          "end_line": 150,
           "lines": 1,
           "words": 2,
           "heading": "__all__ = [\"CompleteBuild\"]"
@@ -94110,6 +94259,543 @@
           "lines": 10,
           "words": 18,
           "heading": "return CryptoFiatResult("
+        }
+      ]
+    },
+    {
+      "path": "src/finance/datapipe.py",
+      "category": "finance-core",
+      "suffix": ".py",
+      "bytes": 17674,
+      "lines": 525,
+      "code_lines": 447,
+      "blank_lines": 78,
+      "blocks": 65,
+      "words": 1545,
+      "unique_words": 381,
+      "characters": 17660,
+      "sha256": "caa0e6d9035029167cd75964ecf67ea8820b9b8d0fb471d3bac3b183b05de959",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\":mod:`finance.datapipe` — EU-regulated finance data pipeline."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 42,
+          "heading": "Implements the *Finance Datapipe*: an ingest → validate → seal pipeline for"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 6,
+          "heading": "Three gates run on every record:"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 19,
+          "lines": 10,
+          "words": 71,
+          "heading": "* **AI-Act gate** — scans the serialised payload for prohibited practices"
+        },
+        {
+          "index": 5,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 21,
+          "heading": "Accepted records are sealed into a SHA-256 hash chain (append-only audit"
+        },
+        {
+          "index": 6,
+          "start_line": 25,
+          "end_line": 25,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 7,
+          "start_line": 27,
+          "end_line": 34,
+          "lines": 8,
+          "words": 28,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 8,
+          "start_line": 36,
+          "end_line": 36,
+          "lines": 1,
+          "words": 6,
+          "heading": "from compliance.eu_act_check import EUActSovereigntyCheck, SovereigntyStatus"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 40,
+          "lines": 2,
+          "words": 8,
+          "heading": "class PipeSource(str, Enum):"
+        },
+        {
+          "index": 10,
+          "start_line": 42,
+          "end_line": 48,
+          "lines": 7,
+          "words": 14,
+          "heading": "PAYMENT = \"PAYMENT\""
+        },
+        {
+          "index": 11,
+          "start_line": 51,
+          "end_line": 52,
+          "lines": 2,
+          "words": 9,
+          "heading": "class GateStatus(str, Enum):"
+        },
+        {
+          "index": 12,
+          "start_line": 54,
+          "end_line": 56,
+          "lines": 3,
+          "words": 6,
+          "heading": "GREEN = \"GREEN\""
+        },
+        {
+          "index": 13,
+          "start_line": 59,
+          "end_line": 60,
+          "lines": 2,
+          "words": 10,
+          "heading": "class PipeStatus(str, Enum):"
+        },
+        {
+          "index": 14,
+          "start_line": 62,
+          "end_line": 64,
+          "lines": 3,
+          "words": 6,
+          "heading": "ACCEPTED = \"ACCEPTED\""
+        },
+        {
+          "index": 15,
+          "start_line": 67,
+          "end_line": 68,
+          "lines": 2,
+          "words": 7,
+          "heading": "class IncidentClass(str, Enum):"
+        },
+        {
+          "index": 16,
+          "start_line": 70,
+          "end_line": 73,
+          "lines": 4,
+          "words": 8,
+          "heading": "NONE = \"none\""
+        },
+        {
+          "index": 17,
+          "start_line": 76,
+          "end_line": 77,
+          "lines": 2,
+          "words": 15,
+          "heading": "# Sources that carry restore obligations under DORA ICT-risk management."
+        },
+        {
+          "index": 18,
+          "start_line": 79,
+          "end_line": 92,
+          "lines": 14,
+          "words": 31,
+          "heading": "# Payload keys treated as personal data (GDPR Art. 4); require consent and"
+        },
+        {
+          "index": 19,
+          "start_line": 94,
+          "end_line": 95,
+          "lines": 2,
+          "words": 14,
+          "heading": "# Payload keys that mark AI-derived scoring; require human oversight."
+        },
+        {
+          "index": 20,
+          "start_line": 97,
+          "end_line": 97,
+          "lines": 1,
+          "words": 8,
+          "heading": "_INCIDENT_CLASSES = frozenset(member.value for member in IncidentClass)"
+        },
+        {
+          "index": 21,
+          "start_line": 100,
+          "end_line": 102,
+          "lines": 3,
+          "words": 14,
+          "heading": "def _utcnow() -> str:"
+        },
+        {
+          "index": 22,
+          "start_line": 105,
+          "end_line": 107,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 23,
+          "start_line": 109,
+          "end_line": 116,
+          "lines": 8,
+          "words": 19,
+          "heading": "record_id: str"
+        },
+        {
+          "index": 24,
+          "start_line": 119,
+          "end_line": 121,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 25,
+          "start_line": 123,
+          "end_line": 126,
+          "lines": 4,
+          "words": 8,
+          "heading": "gate: str"
+        },
+        {
+          "index": 26,
+          "start_line": 129,
+          "end_line": 131,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 27,
+          "start_line": 133,
+          "end_line": 136,
+          "lines": 4,
+          "words": 12,
+          "heading": "record_id: str"
+        },
+        {
+          "index": 28,
+          "start_line": 139,
+          "end_line": 141,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 29,
+          "start_line": 143,
+          "end_line": 148,
+          "lines": 6,
+          "words": 16,
+          "heading": "total: int"
+        },
+        {
+          "index": 30,
+          "start_line": 150,
+          "end_line": 155,
+          "lines": 6,
+          "words": 21,
+          "heading": "def summary(self) -> str:"
+        },
+        {
+          "index": 31,
+          "start_line": 158,
+          "end_line": 159,
+          "lines": 2,
+          "words": 11,
+          "heading": "class FinanceDatapipe:"
+        },
+        {
+          "index": 32,
+          "start_line": 161,
+          "end_line": 164,
+          "lines": 4,
+          "words": 26,
+          "heading": "The pipe is deterministic and performs no network access; it is the"
+        },
+        {
+          "index": 33,
+          "start_line": 166,
+          "end_line": 172,
+          "lines": 7,
+          "words": 35,
+          "heading": "def __init__(self, name: str = \"Finance Datapipe\", status: str = \"active\") -> None:"
+        },
+        {
+          "index": 34,
+          "start_line": 174,
+          "end_line": 177,
+          "lines": 4,
+          "words": 19,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 35,
+          "start_line": 179,
+          "end_line": 181,
+          "lines": 3,
+          "words": 18,
+          "heading": "def summary(self) -> str:"
+        },
+        {
+          "index": 36,
+          "start_line": 183,
+          "end_line": 194,
+          "lines": 12,
+          "words": 38,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 37,
+          "start_line": 196,
+          "end_line": 198,
+          "lines": 3,
+          "words": 1,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 38,
+          "start_line": 200,
+          "end_line": 221,
+          "lines": 22,
+          "words": 66,
+          "heading": "def _ai_act_gate(self, record: DataRecord) -> list[GateFinding]:"
+        },
+        {
+          "index": 39,
+          "start_line": 223,
+          "end_line": 225,
+          "lines": 3,
+          "words": 19,
+          "heading": "def _ethics_gate(self, record: DataRecord) -> list[GateFinding]:"
+        },
+        {
+          "index": 40,
+          "start_line": 227,
+          "end_line": 244,
+          "lines": 18,
+          "words": 37,
+          "heading": "if record.payload.get(\"purpose\"):"
+        },
+        {
+          "index": 41,
+          "start_line": 246,
+          "end_line": 272,
+          "lines": 27,
+          "words": 83,
+          "heading": "pii_keys = [key for key in record.payload if key in _PII_KEYS or key.startswith(\"pii:\")]"
+        },
+        {
+          "index": 42,
+          "start_line": 274,
+          "end_line": 294,
+          "lines": 21,
+          "words": 51,
+          "heading": "has_ai_score = any(key in record.payload for key in _AI_SCORE_KEYS)"
+        },
+        {
+          "index": 43,
+          "start_line": 296,
+          "end_line": 298,
+          "lines": 3,
+          "words": 17,
+          "heading": "def _dora_gate(self, record: DataRecord) -> list[GateFinding]:"
+        },
+        {
+          "index": 44,
+          "start_line": 300,
+          "end_line": 317,
+          "lines": 18,
+          "words": 36,
+          "heading": "if record.trace_id:"
+        },
+        {
+          "index": 45,
+          "start_line": 319,
+          "end_line": 344,
+          "lines": 26,
+          "words": 56,
+          "heading": "if record.region and record.schema_version:"
+        },
+        {
+          "index": 46,
+          "start_line": 346,
+          "end_line": 354,
+          "lines": 9,
+          "words": 28,
+          "heading": "if record.source in _BACKUP_REQUIRED_SOURCES and not record.payload.get(\"backup_ref\"):"
+        },
+        {
+          "index": 47,
+          "start_line": 356,
+          "end_line": 366,
+          "lines": 11,
+          "words": 28,
+          "heading": "incident = record.payload.get(\"incident\", \"none\")"
+        },
+        {
+          "index": 48,
+          "start_line": 368,
+          "end_line": 370,
+          "lines": 3,
+          "words": 1,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 49,
+          "start_line": 372,
+          "end_line": 386,
+          "lines": 15,
+          "words": 41,
+          "heading": "@staticmethod"
+        },
+        {
+          "index": 50,
+          "start_line": 388,
+          "end_line": 395,
+          "lines": 8,
+          "words": 41,
+          "heading": "def _seal(self, record: DataRecord, status: PipeStatus) -> str:"
+        },
+        {
+          "index": 51,
+          "start_line": 397,
+          "end_line": 412,
+          "lines": 16,
+          "words": 61,
+          "heading": "def ingest(self, record: DataRecord) -> PipeResult:"
+        },
+        {
+          "index": 52,
+          "start_line": 414,
+          "end_line": 423,
+          "lines": 10,
+          "words": 32,
+          "heading": "seal_hash = self._seal(record, status) if status == PipeStatus.ACCEPTED else \"\""
+        },
+        {
+          "index": 53,
+          "start_line": 425,
+          "end_line": 427,
+          "lines": 3,
+          "words": 22,
+          "heading": "def batch(self, records: list[DataRecord]) -> list[PipeResult]:"
+        },
+        {
+          "index": 54,
+          "start_line": 429,
+          "end_line": 441,
+          "lines": 13,
+          "words": 47,
+          "heading": "def verify_chain(self) -> bool:"
+        },
+        {
+          "index": 55,
+          "start_line": 443,
+          "end_line": 453,
+          "lines": 11,
+          "words": 69,
+          "heading": "def report(self) -> PipeReport:"
+        },
+        {
+          "index": 56,
+          "start_line": 455,
+          "end_line": 457,
+          "lines": 3,
+          "words": 4,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 57,
+          "start_line": 459,
+          "end_line": 461,
+          "lines": 3,
+          "words": 14,
+          "heading": "def export_dense(self) -> str:"
+        },
+        {
+          "index": 58,
+          "start_line": 463,
+          "end_line": 466,
+          "lines": 4,
+          "words": 15,
+          "heading": "import base91"
+        },
+        {
+          "index": 59,
+          "start_line": 468,
+          "end_line": 483,
+          "lines": 16,
+          "words": 64,
+          "heading": "rows = ["
+        },
+        {
+          "index": 60,
+          "start_line": 485,
+          "end_line": 488,
+          "lines": 4,
+          "words": 19,
+          "heading": "@staticmethod"
+        },
+        {
+          "index": 61,
+          "start_line": 490,
+          "end_line": 491,
+          "lines": 2,
+          "words": 7,
+          "heading": "import base91"
+        },
+        {
+          "index": 62,
+          "start_line": 493,
+          "end_line": 494,
+          "lines": 2,
+          "words": 14,
+          "heading": "table = pq.read_table(io.BytesIO(base91.decode(encoded)))"
+        },
+        {
+          "index": 63,
+          "start_line": 497,
+          "end_line": 505,
+          "lines": 9,
+          "words": 34,
+          "heading": "def make_record("
+        },
+        {
+          "index": 64,
+          "start_line": 508,
+          "end_line": 511,
+          "lines": 4,
+          "words": 29,
+          "heading": "# Guard: the prohibited-pattern scanner relies on raw-string regexes; keep a"
+        },
+        {
+          "index": 65,
+          "start_line": 514,
+          "end_line": 525,
+          "lines": 12,
+          "words": 11,
+          "heading": "__all__ = ["
         }
       ]
     },
@@ -98904,6 +99590,143 @@
           "lines": 7,
           "words": 23,
           "heading": "def test_registry_get_missing() -> None:"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_datapipe.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 4054,
+      "lines": 135,
+      "code_lines": 108,
+      "blank_lines": 27,
+      "blocks": 15,
+      "words": 370,
+      "unique_words": 97,
+      "characters": 4054,
+      "sha256": "1eee42d4d727058630e9798ba74a74971f929c34712215779fad381c5c4753b3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Tests for the EU-regulated Finance Datapipe.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 9,
+          "heading": "from finance.datapipe import ("
+        },
+        {
+          "index": 3,
+          "start_line": 12,
+          "end_line": 20,
+          "lines": 9,
+          "words": 20,
+          "heading": "def _clean_record(record_id: str = \"r-1\"):"
+        },
+        {
+          "index": 4,
+          "start_line": 23,
+          "end_line": 28,
+          "lines": 6,
+          "words": 25,
+          "heading": "def test_clean_record_accepted():"
+        },
+        {
+          "index": 5,
+          "start_line": 31,
+          "end_line": 38,
+          "lines": 8,
+          "words": 32,
+          "heading": "def test_prohibited_pattern_rejected():"
+        },
+        {
+          "index": 6,
+          "start_line": 41,
+          "end_line": 47,
+          "lines": 7,
+          "words": 25,
+          "heading": "def test_missing_trace_id_rejected():"
+        },
+        {
+          "index": 7,
+          "start_line": 50,
+          "end_line": 56,
+          "lines": 7,
+          "words": 27,
+          "heading": "def test_missing_purpose_quarantined():"
+        },
+        {
+          "index": 8,
+          "start_line": 59,
+          "end_line": 65,
+          "lines": 7,
+          "words": 29,
+          "heading": "def test_pii_without_consent_rejected():"
+        },
+        {
+          "index": 9,
+          "start_line": 68,
+          "end_line": 73,
+          "lines": 6,
+          "words": 26,
+          "heading": "def test_pii_with_consent_accepted():"
+        },
+        {
+          "index": 10,
+          "start_line": 76,
+          "end_line": 82,
+          "lines": 7,
+          "words": 26,
+          "heading": "def test_ai_score_without_review_quarantined():"
+        },
+        {
+          "index": 11,
+          "start_line": 85,
+          "end_line": 97,
+          "lines": 13,
+          "words": 35,
+          "heading": "def test_ledger_requires_backup_ref():"
+        },
+        {
+          "index": 12,
+          "start_line": 100,
+          "end_line": 106,
+          "lines": 7,
+          "words": 27,
+          "heading": "def test_invalid_incident_class_rejected():"
+        },
+        {
+          "index": 13,
+          "start_line": 109,
+          "end_line": 116,
+          "lines": 8,
+          "words": 24,
+          "heading": "def test_hash_chain_integrity():"
+        },
+        {
+          "index": 14,
+          "start_line": 119,
+          "end_line": 126,
+          "lines": 8,
+          "words": 36,
+          "heading": "def test_dense_export_roundtrip():"
+        },
+        {
+          "index": 15,
+          "start_line": 129,
+          "end_line": 135,
+          "lines": 7,
+          "words": 23,
+          "heading": "def test_summary_and_to_dict():"
         }
       ]
     },
