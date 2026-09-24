@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260924-F6DF2FB010B2",
-  "merkle_root": "f6df2fb010b2b7b32757c0c06a5d15e3e8090f1ec1a071848cf3dd54099d4f12",
+  "production_id": "EUU-DP-20260924-7F30515BB9FF",
+  "merkle_root": "7f30515bb9ff57e8ae269c2f08b850dd9fb641cc65df82fd0cdd2a4f6b0a44d3",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -11,6 +11,11 @@
       "path": ".agents/skills/agentic-grid-orchestration/SKILL.md",
       "bytes": 3002,
       "sha256": "4fef8e4e6535b6d3c781afdf1cbe828b7011b8dca4001c1da1541e8dde4fc0c2"
+    },
+    {
+      "path": ".agents/skills/testing-eu-union-ai-pact/SKILL.md",
+      "bytes": 3267,
+      "sha256": "fac2646f35d18b59d231046b397cb296693786d03729c976146450375205b79c"
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
@@ -884,8 +889,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 39566,
-      "sha256": "67bc15ed3a960552bc0f82e5888830f8bc375f6fff485427bdcb8b821d7bc079"
+      "bytes": 40097,
+      "sha256": "9ad44cfd8a07790f847ade3e8472e00b63024e93e32df08c437c29a11a0164af"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -979,8 +984,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2907150,
-      "sha256": "abbe5a2cf969576dc0ab7bdca4265b9b252c3e4e7636f1f2cffdc01e31138bd7"
+      "bytes": 2930528,
+      "sha256": "61b514a8f3526e1affcef9c97c522bd34888233dc0dacc84a49fa2ff77747d72"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1398,6 +1403,26 @@
       "sha256": "d7f0a16d913db323d3329e1acf0e05cef58db590a6f0abe22d37983876e7bae0"
     },
     {
+      "path": "src/audit/__init__.py",
+      "bytes": 653,
+      "sha256": "ac90046d42b62f657dce95557cefc6ab898189b063992afb0b91a9c8af0ae6ee"
+    },
+    {
+      "path": "src/audit/engine.py",
+      "bytes": 4957,
+      "sha256": "c0265ae546d9f9f505fd0396c6337e94f6bd1161091efe7c4e850d5717ce80d1"
+    },
+    {
+      "path": "src/audit/findings.py",
+      "bytes": 1359,
+      "sha256": "90be6c97bdb335957c3a54d6e0f261876eaa27c1a003b3a80b52263edc5465cc"
+    },
+    {
+      "path": "src/audit/rules_default.py",
+      "bytes": 11532,
+      "sha256": "abfd5a3c0f53113c33f78cc442fe44055c90307bc801a62ee3808e9748f63e20"
+    },
+    {
       "path": "src/compliance/__init__.py",
       "bytes": 153,
       "sha256": "42590e5e0b2bc2f6a75e82005ee5da380752bdac71c9b608ff95cbc5b2399aab"
@@ -1773,6 +1798,11 @@
       "sha256": "6e8a4142abfc2f591815b3e8f19d07187540b3c5e2674a198365f1f1a469beab"
     },
     {
+      "path": "tests/test_audit.py",
+      "bytes": 3756,
+      "sha256": "247b3cc5346a0d4a1728d64fbb832eb6ce075b6686a5392a906995c7528de973"
+    },
+    {
       "path": "tests/test_complete.py",
       "bytes": 2394,
       "sha256": "231d961e16330e12263bff882dd342c289d310c798d28d91819a5044096dfd27"
@@ -1831,6 +1861,11 @@
       "path": "tests/test_zeptar.py",
       "bytes": 2217,
       "sha256": "add4cc8b7d999ff6cefe60c047a95e71cf7c1c4c5e749da2d84fe6962eeb28d8"
+    },
+    {
+      "path": "tools/audit.py",
+      "bytes": 2058,
+      "sha256": "15ae0e404be4e317d7b7b02def32bbc8d2f861c88a193d2b4adf0a868101cf0c"
     },
     {
       "path": "tools/audit_report.py",
