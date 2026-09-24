@@ -13,6 +13,7 @@ class _RouterHandler(SimpleHTTPRequestHandler):
     ROUTES = {
         "/": "index.html",
         "/dashboard": "eu_dashboard.html",
+        "/datapipe": "datapipe.html",
         "/premium": "premium_glob.html",
         "/financeconcept": "index.html",
         "/zeptar": "zeptar.html",

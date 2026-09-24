@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260924-BCF7724E5DA8",
-  "merkle_root": "bcf7724e5da896b922aed673136dd0daed0787424dad49cfd758b625cb217836",
+  "production_id": "EUU-DP-20260924-5EAFC628DB47",
+  "merkle_root": "5eafc628db4737c1cebf755295cd57cad3ad91ccfe2f9fabf8d0aa2ffd4138df",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
-      "bytes": 2253,
-      "sha256": "6293688618872b61d291fbf127d123e2948531d698df115628eb04517f19728a"
+      "bytes": 3272,
+      "sha256": "df609627831957e925d29238e7d7bc892c405c4ecc17f3c75761eeb267ac8abb"
     },
     {
       "path": ".devin/blueprint.yaml",
@@ -838,6 +838,11 @@
       "sha256": "66a4877b54c8d4bb1b2b18f8239e921549a92f7f02b4229e5b99b10a4ff64be2"
     },
     {
+      "path": "deploy_complete/datapipe.html",
+      "bytes": 17831,
+      "sha256": "2d625784c809b98a04a588928ce8efe70ab5a0e4a7d7b2e17b979842d2078742"
+    },
+    {
       "path": "deploy_complete/eu_dashboard.html",
       "bytes": 18130,
       "sha256": "6b542f54566868287ba23dd2a69ddddfec97a5f1a45053641dd6d2a320ce6fa4"
@@ -879,8 +884,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 38755,
-      "sha256": "4a676e6f1cbf5727bfd17211ad932170285f1105d0fc655011886262ae547af0"
+      "bytes": 38847,
+      "sha256": "e2342960e9bee3539dc4387d96abd7bf77fa7cce4669469bdfd7917053739a5b"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -969,8 +974,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2869292,
-      "sha256": "2f51c96db8677962f1e361e197544573aff90567c99b03d57a596b35e846463c"
+      "bytes": 2876080,
+      "sha256": "78fb402621522a1719de593742dda8f81ff8c8df0115c00752b38a886781b9ef"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1284,8 +1289,8 @@
     },
     {
       "path": "server.py",
-      "bytes": 1744,
-      "sha256": "5173ac6d67261101cdb32337b9f8e4227a8b0ae1d4d606c7580595207fc82d1b"
+      "bytes": 1782,
+      "sha256": "d9dbeceab28ad7b3be901828bc4faae1514d674c105cfb42602150efeb965bb3"
     },
     {
       "path": "src/agentic_grid/__init__.py",
