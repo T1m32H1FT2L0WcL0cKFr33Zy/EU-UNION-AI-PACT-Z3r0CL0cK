@@ -57,3 +57,18 @@ Runtime credentials are read from the environment and never serialized into
 reports. The provider registry exposes active capabilities only; retired
 partners are represented as historical metadata and cannot produce runtime
 endpoints.
+
+## Open Banking Observability
+
+The German-language Open Banking control plane adds a validated 777-record
+provider/API catalog, continuous endpoint monitoring, alert thresholds, signed
+RBAC tokens, OAuth 2.0 PKCE bank connections, AES-256-GCM field encryption,
+risk and settlement views, and an installable mobile PWA.
+
+```bash
+PYTHONPATH=src uvicorn finance.api:app --host 0.0.0.0 --port 8000
+# Dashboard: /open-banking-dashboard/
+# API documentation: /docs
+```
+
+Integration and cloud deployment: `docs/open_banking_platform_de.md`.
