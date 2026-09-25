@@ -1,16 +1,23 @@
 {
   "root": "EU-UNION-AI-PACT-Z3r0CL0cK",
   "generated_by": "tools/index_builder.py",
-  "files": 358,
-  "binary_files": 16,
-  "lines": 101885,
-  "code_lines": 89039,
-  "blank_lines": 12846,
-  "blocks": 11903,
-  "words": 480135,
-  "characters": 5094173,
-  "bytes": 7952915,
+  "files": 372,
+  "binary_files": 18,
+  "lines": 175035,
+  "code_lines": 161869,
+  "blank_lines": 13166,
+  "blocks": 12163,
+  "words": 624801,
+  "characters": 7316846,
+  "bytes": 10179363,
   "by_category": {
+    "root": {
+      "files": 26,
+      "lines": 82391,
+      "blocks": 2282,
+      "words": 185055,
+      "bytes": 2640207
+    },
     "concept-corpus": {
       "files": 51,
       "lines": 37035,
@@ -19,18 +26,18 @@
       "bytes": 5322298
     },
     "documentation": {
-      "files": 24,
-      "lines": 34598,
-      "blocks": 306,
-      "words": 91664,
-      "bytes": 1499286
+      "files": 25,
+      "lines": 34863,
+      "blocks": 361,
+      "words": 92642,
+      "bytes": 1510042
     },
-    "root": {
-      "files": 24,
-      "lines": 11948,
-      "blocks": 2276,
-      "words": 49574,
-      "bytes": 518383
+    "finance-core": {
+      "files": 48,
+      "lines": 5586,
+      "blocks": 756,
+      "words": 16336,
+      "bytes": 185743
     },
     "session-archives": {
       "files": 47,
@@ -39,26 +46,26 @@
       "words": 14377,
       "bytes": 166334
     },
-    "finance-core": {
-      "files": 46,
-      "lines": 4295,
-      "blocks": 657,
-      "words": 12233,
-      "bytes": 138221
-    },
     "deployment": {
-      "files": 107,
-      "lines": 3003,
-      "blocks": 507,
-      "words": 11376,
-      "bytes": 101417
+      "files": 114,
+      "lines": 3616,
+      "blocks": 541,
+      "words": 13840,
+      "bytes": 129260
     },
     "tooling": {
-      "files": 12,
-      "lines": 1642,
-      "blocks": 189,
-      "words": 5555,
-      "bytes": 53437
+      "files": 13,
+      "lines": 1933,
+      "blocks": 211,
+      "words": 6545,
+      "bytes": 63666
+    },
+    "tests": {
+      "files": 13,
+      "lines": 1587,
+      "blocks": 228,
+      "words": 4370,
+      "bytes": 52786
     },
     "deploy-pages": {
       "files": 6,
@@ -66,13 +73,6 @@
       "blocks": 99,
       "words": 4067,
       "bytes": 47009
-    },
-    "tests": {
-      "files": 12,
-      "lines": 1340,
-      "blocks": 184,
-      "words": 3720,
-      "bytes": 44512
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -133,11 +133,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 9,
-      "lines": 33197,
-      "blocks": 9,
-      "words": 73938,
-      "bytes": 1295366
+      "files": 11,
+      "lines": 103623,
+      "blocks": 11,
+      "words": 209356,
+      "bytes": 3416258
     },
     ".txt": {
       "files": 7,
@@ -147,25 +147,25 @@
       "bytes": 1320500
     },
     ".html": {
-      "files": 32,
-      "lines": 20732,
-      "blocks": 1726,
-      "words": 177189,
-      "bytes": 1525926
+      "files": 33,
+      "lines": 21129,
+      "blocks": 1747,
+      "words": 179254,
+      "bytes": 1547471
     },
     ".py": {
-      "files": 141,
-      "lines": 14473,
-      "blocks": 1948,
-      "words": 44041,
-      "bytes": 482932
+      "files": 145,
+      "lines": 16302,
+      "blocks": 2113,
+      "words": 49784,
+      "bytes": 548957
     },
     ".md": {
-      "files": 38,
-      "lines": 3873,
-      "blocks": 781,
-      "words": 24983,
-      "bytes": 256403
+      "files": 39,
+      "lines": 4153,
+      "blocks": 840,
+      "words": 26021,
+      "bytes": 267694
     },
     ".sh": {
       "files": 95,
@@ -175,18 +175,18 @@
       "bytes": 92471
     },
     "<none>": {
-      "files": 3,
-      "lines": 643,
-      "blocks": 212,
-      "words": 3716,
-      "bytes": 36219
+      "files": 4,
+      "lines": 663,
+      "blocks": 219,
+      "words": 3765,
+      "bytes": 36718
     },
     ".yaml": {
-      "files": 11,
-      "lines": 277,
-      "blocks": 25,
-      "words": 596,
-      "bytes": 7045
+      "files": 12,
+      "lines": 412,
+      "blocks": 26,
+      "words": 796,
+      "bytes": 10081
     },
     ".jsonl": {
       "files": 1,
@@ -197,17 +197,17 @@
     },
     ".toml": {
       "files": 3,
-      "lines": 117,
+      "lines": 119,
       "blocks": 23,
-      "words": 206,
-      "bytes": 2456
+      "words": 209,
+      "bytes": 2528
     },
     ".yml": {
-      "files": 1,
-      "lines": 59,
-      "blocks": 1,
-      "words": 99,
-      "bytes": 1270
+      "files": 2,
+      "lines": 84,
+      "blocks": 2,
+      "words": 135,
+      "bytes": 1881
     },
     ".tpl": {
       "files": 1,
@@ -216,12 +216,33 @@
       "words": 108,
       "bytes": 1076
     },
+    ".js": {
+      "files": 1,
+      "lines": 36,
+      "blocks": 4,
+      "words": 114,
+      "bytes": 1072
+    },
     ".example": {
       "files": 1,
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 445
+      "bytes": 770
+    },
+    ".svg": {
+      "files": 1,
+      "lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "bytes": 643
+    },
+    ".webmanifest": {
+      "files": 1,
+      "lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "bytes": 437
     },
     ".log": {
       "files": 1,
@@ -254,244 +275,244 @@
   },
   "top_words": [
     [
-      "code",
-      9635
-    ],
-    [
-      "strong",
-      4752
-    ],
-    [
-      "class",
-      3771
-    ],
-    [
-      "div",
-      3080
-    ],
-    [
       "https",
-      2604
+      10150
+    ],
+    [
+      "code",
+      9656
     ],
     [
       "com",
-      2309
+      6642
     ],
     [
-      "finance",
-      2146
+      "strong",
+      4765
     ],
     [
       "github",
-      2085
+      4420
+    ],
+    [
+      "class",
+      3870
+    ],
+    [
+      "data",
+      3864
+    ],
+    [
+      "url",
+      3639
+    ],
+    [
+      "json",
+      3555
+    ],
+    [
+      "div",
+      3164
+    ],
+    [
+      "null",
+      2880
+    ],
+    [
+      "www",
+      2841
+    ],
+    [
+      "name",
+      2602
+    ],
+    [
+      "type",
+      2524
+    ],
+    [
+      "finance",
+      2199
     ],
     [
       "für",
-      2020
+      2037
     ],
     [
       "src",
-      1952
+      1959
     ],
     [
-      "ist",
-      1778
+      "license",
+      1854
     ],
     [
       "str",
-      1623
+      1816
+    ],
+    [
+      "ist",
+      1786
+    ],
+    [
+      "open-banking",
+      1618
+    ],
+    [
+      "live",
+      1609
+    ],
+    [
+      "account",
+      1589
+    ],
+    [
+      "open-banking-tracker-data",
+      1560
+    ],
+    [
+      "not-a-bank",
+      1557
+    ],
+    [
+      "account-providers",
+      1548
     ],
     [
       "agent",
       1493
     ],
     [
-      "name",
-      1417
-    ],
-    [
-      "ein",
-      1377
-    ],
-    [
-      "deploy",
-      1325
+      "status",
+      1413
     ],
     [
       "import",
-      1324
+      1385
+    ],
+    [
+      "ein",
+      1383
     ],
     [
       "true",
-      1321
+      1361
     ],
     [
       "mit",
-      1308
+      1347
+    ],
+    [
+      "deploy",
+      1333
+    ],
+    [
+      "slice",
+      1255
+    ],
+    [
+      "return",
+      1250
+    ],
+    [
+      "domain",
+      1229
     ],
     [
       "log",
       1219
     ],
     [
-      "eine",
-      1160
+      "evidence",
+      1215
     ],
     [
-      "als",
-      1153
+      "source_file",
+      1200
     ],
     [
-      "return",
-      1153
+      "jurisdiction",
+      1183
     ],
     [
-      "tools",
-      1103
+      "risk_tier",
+      1179
     ],
     [
       "def",
-      1086
+      1178
+    ],
+    [
+      "quality_score",
+      1168
+    ],
+    [
+      "tags",
+      1167
+    ],
+    [
+      "eine",
+      1165
+    ],
+    [
+      "als",
+      1154
+    ],
+    [
+      "data_types",
+      1150
+    ],
+    [
+      "repository_url",
+      1147
+    ],
+    [
+      "last_verified_at",
+      1146
+    ],
+    [
+      "api",
+      1116
+    ],
+    [
+      "tools",
+      1106
+    ],
+    [
+      "html",
+      1068
     ],
     [
       "system",
-      1004
+      1020
+    ],
+    [
+      "t03",
+      997
     ],
     [
       "auf",
       988
     ],
     [
+      "source_url",
+      976
+    ],
+    [
+      "terms",
+      975
+    ],
+    [
       "echo",
       964
     ],
     [
+      "repository",
+      961
+    ],
+    [
       "oder",
-      945
-    ],
-    [
-      "json",
-      924
-    ],
-    [
-      "text",
-      916
-    ],
-    [
-      "html",
-      905
-    ],
-    [
-      "health",
-      901
-    ],
-    [
-      "compliance",
-      895
-    ],
-    [
-      "data",
-      862
-    ],
-    [
-      "path",
-      840
-    ],
-    [
-      "quot",
-      818
-    ],
-    [
-      "docker",
-      789
-    ],
-    [
-      "kind",
-      779
-    ],
-    [
-      "dev",
-      748
-    ],
-    [
-      "rem",
-      742
-    ],
-    [
-      "von",
-      730
-    ],
-    [
-      "section",
-      719
-    ],
-    [
-      "null",
-      701
-    ],
-    [
-      "nicht",
-      687
-    ],
-    [
-      "failures",
-      685
-    ],
-    [
-      "tasks_done",
-      682
-    ],
-    [
-      "x27",
-      682
-    ],
-    [
-      "busy_s",
-      672
-    ],
-    [
-      "wird",
-      667
-    ],
-    [
-      "asset",
-      660
-    ],
-    [
-      "color",
-      648
-    ],
-    [
-      "tool_id",
-      644
-    ],
-    [
-      "false",
-      638
-    ],
-    [
-      "aus",
-      630
-    ],
-    [
-      "var",
-      622
-    ],
-    [
-      "keine",
-      617
-    ],
-    [
-      "api",
-      615
-    ],
-    [
-      "werden",
-      615
-    ],
-    [
-      "txt",
-      596
+      957
     ]
   ],
   "file_index": [
@@ -1072,7 +1093,7 @@
       "path": ".env.example",
       "category": "root",
       "suffix": ".example",
-      "bytes": 445,
+      "bytes": 770,
       "lines": 0,
       "code_lines": 0,
       "blank_lines": 0,
@@ -1080,7 +1101,7 @@
       "words": 0,
       "unique_words": 0,
       "characters": 0,
-      "sha256": "addd3a267591078bb8b3786604448ed200b664570c6caf0175405df0c7b33fac",
+      "sha256": "105a51909da803c11bf6f86464c93b68919496529013cd0a4430126a37ee975d",
       "binary": true,
       "block_index": []
     },
@@ -2203,15 +2224,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 2460,
-      "lines": 59,
-      "code_lines": 47,
-      "blank_lines": 12,
-      "blocks": 13,
-      "words": 293,
-      "unique_words": 160,
-      "characters": 2445,
-      "sha256": "430b193f9e595296c0c37c76430b7fac4e2b59577bd7810bc8a134c482577bc8",
+      "bytes": 2995,
+      "lines": 74,
+      "code_lines": 58,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 353,
+      "unique_words": 198,
+      "characters": 2980,
+      "sha256": "ae11bf0a69a3b283dc5cd5d7ed14972e92cee570dea2587f2d1ad304cd913b48",
       "binary": false,
       "block_index": [
         {
@@ -2317,6 +2338,38 @@
           "lines": 4,
           "words": 31,
           "heading": "Runtime credentials are read from the environment and never serialized into"
+        },
+        {
+          "index": 14,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Open Banking Observability"
+        },
+        {
+          "index": 15,
+          "start_line": 63,
+          "end_line": 66,
+          "lines": 4,
+          "words": 36,
+          "heading": "The German-language Open Banking control plane adds a validated 777-record"
+        },
+        {
+          "index": 16,
+          "start_line": 68,
+          "end_line": 72,
+          "lines": 5,
+          "words": 14,
+          "heading": "```bash"
+        },
+        {
+          "index": 17,
+          "start_line": 74,
+          "end_line": 74,
+          "lines": 1,
+          "words": 7,
+          "heading": "Integration and cloud deployment: `docs/open_banking_platform_de.md`."
         }
       ]
     },
@@ -14022,6 +14075,395 @@
       ]
     },
     {
+      "path": "deploy/open_banking/Dockerfile",
+      "category": "deployment",
+      "suffix": "<none>",
+      "bytes": 499,
+      "lines": 20,
+      "code_lines": 14,
+      "blank_lines": 6,
+      "blocks": 7,
+      "words": 49,
+      "unique_words": 36,
+      "characters": 499,
+      "sha256": "9308c0a0a5423ab72dbbe1e9a5b83ebfb3b8a44258cb72fa308d3513b40b9606",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "FROM python:3.12-slim"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 6,
+          "heading": "ENV PYTHONDONTWRITEBYTECODE=1 \\"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 2,
+          "heading": "WORKDIR /app"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 18,
+          "heading": "COPY pyproject.toml README.md ./"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 15,
+          "lines": 2,
+          "words": 9,
+          "heading": "RUN pip install --no-cache-dir . \\"
+        },
+        {
+          "index": 6,
+          "start_line": 17,
+          "end_line": 18,
+          "lines": 2,
+          "words": 3,
+          "heading": "USER appuser"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 8,
+          "heading": "CMD [\"uvicorn\", \"finance.api:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\", \"--proxy-headers\"]"
+        }
+      ]
+    },
+    {
+      "path": "deploy/open_banking/docker-compose.yml",
+      "category": "deployment",
+      "suffix": ".yml",
+      "bytes": 611,
+      "lines": 25,
+      "code_lines": 25,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 36,
+      "unique_words": 33,
+      "characters": 611,
+      "sha256": "abfbc793e66d8d3f24263d4c53123387556a5e52a8e941d7d7f0022dd0344463",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 25,
+          "lines": 25,
+          "words": 36,
+          "heading": "services:"
+        }
+      ]
+    },
+    {
+      "path": "deploy/open_banking/kubernetes.yaml",
+      "category": "deployment",
+      "suffix": ".yaml",
+      "bytes": 3036,
+      "lines": 135,
+      "code_lines": 135,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 200,
+      "unique_words": 97,
+      "characters": 3036,
+      "sha256": "9d75301ed3597650aa8a2832233412d13b8506fb1fef4419956b79094c04df5a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 135,
+          "lines": 135,
+          "words": 200,
+          "heading": "apiVersion: v1"
+        }
+      ]
+    },
+    {
+      "path": "deploy/open_banking_dashboard/icon.svg",
+      "category": "deployment",
+      "suffix": ".svg",
+      "bytes": 643,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "ea671ebb9aebcbc8ab838ad538074f27469c6f967eb8f417fbc9a33e7a41e1c9",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "deploy/open_banking_dashboard/index.html",
+      "category": "deployment",
+      "suffix": ".html",
+      "bytes": 21545,
+      "lines": 397,
+      "code_lines": 377,
+      "blank_lines": 20,
+      "blocks": 21,
+      "words": 2065,
+      "unique_words": 507,
+      "characters": 21501,
+      "sha256": "c11fc1d9b1d1019ddec2eeb171ebc2a74cf74400fa5921fafb8aa58fe31300b9",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 161,
+          "lines": 161,
+          "words": 809,
+          "heading": "<!doctype html>"
+        },
+        {
+          "index": 2,
+          "start_line": 163,
+          "end_line": 177,
+          "lines": 15,
+          "words": 79,
+          "heading": "<section class=\"hero\">"
+        },
+        {
+          "index": 3,
+          "start_line": 179,
+          "end_line": 183,
+          "lines": 5,
+          "words": 90,
+          "heading": "<section class=\"grid\" aria-label=\"Statuskennzahlen\">"
+        },
+        {
+          "index": 4,
+          "start_line": 185,
+          "end_line": 205,
+          "lines": 21,
+          "words": 89,
+          "heading": "<article class=\"card wide\">"
+        },
+        {
+          "index": 5,
+          "start_line": 207,
+          "end_line": 210,
+          "lines": 4,
+          "words": 37,
+          "heading": "<article class=\"card side\">"
+        },
+        {
+          "index": 6,
+          "start_line": 212,
+          "end_line": 215,
+          "lines": 4,
+          "words": 21,
+          "heading": "<article class=\"card side\">"
+        },
+        {
+          "index": 7,
+          "start_line": 217,
+          "end_line": 222,
+          "lines": 6,
+          "words": 52,
+          "heading": "<article class=\"card wide\">"
+        },
+        {
+          "index": 8,
+          "start_line": 224,
+          "end_line": 228,
+          "lines": 5,
+          "words": 20,
+          "heading": "<footer class=\"footer\">"
+        },
+        {
+          "index": 9,
+          "start_line": 230,
+          "end_line": 237,
+          "lines": 8,
+          "words": 58,
+          "heading": "<dialog id=\"authDialog\">"
+        },
+        {
+          "index": 10,
+          "start_line": 239,
+          "end_line": 250,
+          "lines": 12,
+          "words": 95,
+          "heading": "<dialog id=\"thresholdDialog\">"
+        },
+        {
+          "index": 11,
+          "start_line": 252,
+          "end_line": 257,
+          "lines": 6,
+          "words": 42,
+          "heading": "<script>"
+        },
+        {
+          "index": 12,
+          "start_line": 259,
+          "end_line": 263,
+          "lines": 5,
+          "words": 33,
+          "heading": "async function request(path, options = {}) {"
+        },
+        {
+          "index": 13,
+          "start_line": 265,
+          "end_line": 268,
+          "lines": 4,
+          "words": 16,
+          "heading": "function setConnection(ok, text) {"
+        },
+        {
+          "index": 14,
+          "start_line": 270,
+          "end_line": 287,
+          "lines": 18,
+          "words": 83,
+          "heading": "async function loadStatus() {"
+        },
+        {
+          "index": 15,
+          "start_line": 289,
+          "end_line": 300,
+          "lines": 12,
+          "words": 39,
+          "heading": "async function loadCatalog() {"
+        },
+        {
+          "index": 16,
+          "start_line": 302,
+          "end_line": 313,
+          "lines": 12,
+          "words": 101,
+          "heading": "function renderCatalog(datasets) {"
+        },
+        {
+          "index": 17,
+          "start_line": 315,
+          "end_line": 329,
+          "lines": 15,
+          "words": 62,
+          "heading": "async function runMonitor() {"
+        },
+        {
+          "index": 18,
+          "start_line": 331,
+          "end_line": 341,
+          "lines": 11,
+          "words": 62,
+          "heading": "async function loadAlerts() {"
+        },
+        {
+          "index": 19,
+          "start_line": 343,
+          "end_line": 355,
+          "lines": 13,
+          "words": 80,
+          "heading": "async function loadSettlement() {"
+        },
+        {
+          "index": 20,
+          "start_line": 357,
+          "end_line": 368,
+          "lines": 12,
+          "words": 70,
+          "heading": "function renderOAuth(providers) {"
+        },
+        {
+          "index": 21,
+          "start_line": 370,
+          "end_line": 397,
+          "lines": 28,
+          "words": 127,
+          "heading": "$(\"authButton\").addEventListener(\"click\", () => { $(\"tokenInput\").value = state.token; $(\"authDialog\").showModal(); });"
+        }
+      ]
+    },
+    {
+      "path": "deploy/open_banking_dashboard/manifest.webmanifest",
+      "category": "deployment",
+      "suffix": ".webmanifest",
+      "bytes": 437,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "3cf50a8cd79549dc24b5aeebba8cc865a3d70ccba96f81d1bd18356cde6654d2",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "deploy/open_banking_dashboard/sw.js",
+      "category": "deployment",
+      "suffix": ".js",
+      "bytes": 1072,
+      "lines": 36,
+      "code_lines": 33,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 114,
+      "unique_words": 53,
+      "characters": 1072,
+      "sha256": "c1170f3650d0d0344ec329285689d82666c612622e6a77c7d0f93b95dc9080a1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 25,
+          "heading": "const CACHE = \"eu-open-banking-v2\";"
+        },
+        {
+          "index": 2,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 16,
+          "heading": "self.addEventListener(\"install\", (event) => {"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 17,
+          "lines": 8,
+          "words": 25,
+          "heading": "self.addEventListener(\"activate\", (event) => {"
+        },
+        {
+          "index": 4,
+          "start_line": 19,
+          "end_line": 36,
+          "lines": 18,
+          "words": 48,
+          "heading": "self.addEventListener(\"fetch\", (event) => {"
+        }
+      ]
+    },
+    {
       "path": "deploy_complete/eu_dashboard.html",
       "category": "deploy-pages",
       "suffix": ".html",
@@ -14379,7 +14821,7 @@
       "words": 329,
       "unique_words": 147,
       "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2",
       "binary": false,
       "block_index": [
         {
@@ -16678,7 +17120,7 @@
       "words": 472,
       "unique_words": 159,
       "characters": 3491,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b",
+      "sha256": "0eddae1ba5e55a0cf6339571a349fd59bacf6eb5ad70b6ee2004e3aedabcbec0",
       "binary": false,
       "block_index": [
         {
@@ -16728,7 +17170,7 @@
       "words": 329,
       "unique_words": 147,
       "characters": 3250,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b",
+      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2",
       "binary": false,
       "block_index": [
         {
@@ -17321,6 +17763,463 @@
       ]
     },
     {
+      "path": "docs/open_banking_platform_de.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 10756,
+      "lines": 265,
+      "code_lines": 211,
+      "blank_lines": 54,
+      "blocks": 55,
+      "words": 978,
+      "unique_words": 570,
+      "characters": 10670,
+      "sha256": "9ca3a24b4f92732c804fc42035459893c27c0d173db3c2ef1dada579c20fe862",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Open Banking Observability – Integration und Cloud-Bereitstellung"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Zielbild"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 10,
+          "lines": 6,
+          "words": 39,
+          "heading": "Die Erweiterung ist eine deutschsprachige Kontroll- und Integrationsschicht"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 2,
+          "heading": "Enthalten sind:"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 25,
+          "lines": 12,
+          "words": 57,
+          "heading": "- ein reproduzierbarer Katalog mit 777 Open-Banking-Provider-/API-Datensätzen;"
+        },
+        {
+          "index": 6,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Datenquellen und Provenienz"
+        },
+        {
+          "index": 7,
+          "start_line": 29,
+          "end_line": 34,
+          "lines": 6,
+          "words": 38,
+          "heading": "`research/datasets/open_banking_catalog_777.json` wird aus"
+        },
+        {
+          "index": 8,
+          "start_line": 36,
+          "end_line": 40,
+          "lines": 5,
+          "words": 33,
+          "heading": "`research/datasets/financial_dataset_registry_367.json` enthält 367"
+        },
+        {
+          "index": 9,
+          "start_line": 42,
+          "end_line": 42,
+          "lines": 1,
+          "words": 3,
+          "heading": "Neuaufbau und Validierung:"
+        },
+        {
+          "index": 10,
+          "start_line": 44,
+          "end_line": 48,
+          "lines": 5,
+          "words": 11,
+          "heading": "```bash"
+        },
+        {
+          "index": 11,
+          "start_line": 50,
+          "end_line": 54,
+          "lines": 5,
+          "words": 11,
+          "heading": "python tools/import_open_banking_catalog.py \\"
+        },
+        {
+          "index": 12,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Architektur"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 69,
+          "lines": 12,
+          "words": 64,
+          "heading": "| Baustein | Aufgabe |"
+        },
+        {
+          "index": 14,
+          "start_line": 71,
+          "end_line": 71,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Rollen und Berechtigungen"
+        },
+        {
+          "index": 15,
+          "start_line": 73,
+          "end_line": 78,
+          "lines": 6,
+          "words": 25,
+          "heading": "| Rolle | Rechte |"
+        },
+        {
+          "index": 16,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 18,
+          "heading": "Administrative Endpunkte akzeptieren ausschließlich"
+        },
+        {
+          "index": 17,
+          "start_line": 84,
+          "end_line": 89,
+          "lines": 6,
+          "words": 22,
+          "heading": "```bash"
+        },
+        {
+          "index": 18,
+          "start_line": 91,
+          "end_line": 92,
+          "lines": 2,
+          "words": 16,
+          "heading": "Den zurückgegebenen Wert im Dashboard über **Zugriffstoken setzen** eintragen."
+        },
+        {
+          "index": 19,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Sicherheitskonfiguration"
+        },
+        {
+          "index": 20,
+          "start_line": 96,
+          "end_line": 96,
+          "lines": 1,
+          "words": 6,
+          "heading": "Erzeugen Sie zwei voneinander unabhängige 32-Byte-Schlüssel:"
+        },
+        {
+          "index": 21,
+          "start_line": 98,
+          "end_line": 105,
+          "lines": 8,
+          "words": 25,
+          "heading": "```bash"
+        },
+        {
+          "index": 22,
+          "start_line": 107,
+          "end_line": 108,
+          "lines": 2,
+          "words": 18,
+          "heading": "Die Werte gehören in einen Secret Manager, nicht in Git. In Kubernetes wird"
+        },
+        {
+          "index": 23,
+          "start_line": 110,
+          "end_line": 117,
+          "lines": 8,
+          "words": 21,
+          "heading": "```bash"
+        },
+        {
+          "index": 24,
+          "start_line": 119,
+          "end_line": 119,
+          "lines": 1,
+          "words": 2,
+          "heading": "Mehrschichtiger Schutz:"
+        },
+        {
+          "index": 25,
+          "start_line": 121,
+          "end_line": 128,
+          "lines": 8,
+          "words": 41,
+          "heading": "1. TLS 1.2+ am Ingress/Load Balancer;"
+        },
+        {
+          "index": 26,
+          "start_line": 130,
+          "end_line": 130,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. OAuth-Provider integrieren"
+        },
+        {
+          "index": 27,
+          "start_line": 132,
+          "end_line": 133,
+          "lines": 2,
+          "words": 13,
+          "heading": "`OPEN_BANKING_OAUTH_PROVIDERS` ist ein JSON-Objekt. Secrets werden nur über"
+        },
+        {
+          "index": 28,
+          "start_line": 135,
+          "end_line": 146,
+          "lines": 12,
+          "words": 28,
+          "heading": "```json"
+        },
+        {
+          "index": 29,
+          "start_line": 148,
+          "end_line": 148,
+          "lines": 1,
+          "words": 1,
+          "heading": "Ablauf:"
+        },
+        {
+          "index": 30,
+          "start_line": 150,
+          "end_line": 157,
+          "lines": 8,
+          "words": 59,
+          "heading": "1. `POST /open-banking/oauth/bank-demo/start` mit Operator-Token;"
+        },
+        {
+          "index": 31,
+          "start_line": 159,
+          "end_line": 161,
+          "lines": 3,
+          "words": 19,
+          "heading": "Für PSD2-Produktivbetrieb sind zusätzlich eIDAS-QWAC/QSealC,"
+        },
+        {
+          "index": 32,
+          "start_line": 163,
+          "end_line": 163,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 7. Monitoring und Warnungen"
+        },
+        {
+          "index": 33,
+          "start_line": 165,
+          "end_line": 165,
+          "lines": 1,
+          "words": 3,
+          "heading": "Kontinuierlichen Betrieb aktivieren:"
+        },
+        {
+          "index": 34,
+          "start_line": 167,
+          "end_line": 173,
+          "lines": 7,
+          "words": 19,
+          "heading": "```text"
+        },
+        {
+          "index": 35,
+          "start_line": 175,
+          "end_line": 178,
+          "lines": 4,
+          "words": 29,
+          "heading": "Die Katalog-URLs sind Nachweis-, Dokumentations- oder Entwicklerportal-URLs"
+        },
+        {
+          "index": 36,
+          "start_line": 180,
+          "end_line": 180,
+          "lines": 1,
+          "words": 9,
+          "heading": "Der Scheduler rotiert durch den Katalog. Ein manueller Lauf:"
+        },
+        {
+          "index": 37,
+          "start_line": 182,
+          "end_line": 187,
+          "lines": 6,
+          "words": 19,
+          "heading": "```bash"
+        },
+        {
+          "index": 38,
+          "start_line": 189,
+          "end_line": 190,
+          "lines": 2,
+          "words": 7,
+          "heading": "Prometheus-kompatible Aggregatmetriken stehen unter"
+        },
+        {
+          "index": 39,
+          "start_line": 192,
+          "end_line": 192,
+          "lines": 1,
+          "words": 2,
+          "heading": "Warnschwellen ändern:"
+        },
+        {
+          "index": 40,
+          "start_line": 194,
+          "end_line": 199,
+          "lines": 6,
+          "words": 19,
+          "heading": "```bash"
+        },
+        {
+          "index": 41,
+          "start_line": 201,
+          "end_line": 205,
+          "lines": 5,
+          "words": 34,
+          "heading": "Das mitgelieferte Kubernetes-Manifest verwendet eine Replik, weil Status,"
+        },
+        {
+          "index": 42,
+          "start_line": 207,
+          "end_line": 207,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 8. Lokaler und Docker-Betrieb"
+        },
+        {
+          "index": 43,
+          "start_line": 209,
+          "end_line": 212,
+          "lines": 4,
+          "words": 13,
+          "heading": "```bash"
+        },
+        {
+          "index": 44,
+          "start_line": 214,
+          "end_line": 216,
+          "lines": 3,
+          "words": 14,
+          "heading": "- API: `http://localhost:8000/open-banking/status`"
+        },
+        {
+          "index": 45,
+          "start_line": 218,
+          "end_line": 218,
+          "lines": 1,
+          "words": 2,
+          "heading": "Docker Compose:"
+        },
+        {
+          "index": 46,
+          "start_line": 220,
+          "end_line": 224,
+          "lines": 5,
+          "words": 23,
+          "heading": "```bash"
+        },
+        {
+          "index": 47,
+          "start_line": 226,
+          "end_line": 226,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 9. Kubernetes-/Cloud-Bereitstellung"
+        },
+        {
+          "index": 48,
+          "start_line": 228,
+          "end_line": 233,
+          "lines": 6,
+          "words": 42,
+          "heading": "1. Container aus `deploy/open_banking/Dockerfile` bauen und signieren."
+        },
+        {
+          "index": 49,
+          "start_line": 235,
+          "end_line": 238,
+          "lines": 4,
+          "words": 12,
+          "heading": "```bash"
+        },
+        {
+          "index": 50,
+          "start_line": 240,
+          "end_line": 242,
+          "lines": 3,
+          "words": 21,
+          "heading": "7. `/health`, `/open-banking/status`, Dashboard und OAuth-Redirect prüfen."
+        },
+        {
+          "index": 51,
+          "start_line": 244,
+          "end_line": 248,
+          "lines": 5,
+          "words": 34,
+          "heading": "Geeignete Zielplattformen sind verwaltete Kubernetes-Dienste, Cloud Run,"
+        },
+        {
+          "index": 52,
+          "start_line": 250,
+          "end_line": 250,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 10. Bestehendes System integrieren"
+        },
+        {
+          "index": 53,
+          "start_line": 252,
+          "end_line": 255,
+          "lines": 4,
+          "words": 32,
+          "heading": "Die FastAPI-Routen werden in `finance.api:app` eingebunden und verändern die"
+        },
+        {
+          "index": 54,
+          "start_line": 257,
+          "end_line": 257,
+          "lines": 1,
+          "words": 2,
+          "heading": "Empfohlene Produktionsadapter:"
+        },
+        {
+          "index": 55,
+          "start_line": 259,
+          "end_line": 265,
+          "lines": 7,
+          "words": 42,
+          "heading": "- PostgreSQL für Status, Warnungen, Audit und OAuth-Verbindungsmetadaten;"
+        }
+      ]
+    },
+    {
       "path": "docs/pasted-1783785433385.md",
       "category": "documentation",
       "suffix": ".md",
@@ -17677,7 +18576,7 @@
       "words": 247,
       "unique_words": 118,
       "characters": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e",
+      "sha256": "c392cfbe2ce6fbe312ab2713801e6768eed802a6eb65b6c3de85a0c406c21a7a",
       "binary": false,
       "block_index": [
         {
@@ -17694,7 +18593,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-09-02T09:31:23.903161+00:00."
+          "heading": "Generated at 2026-09-25T03:33:00.576424+00:00."
         },
         {
           "index": 3,
@@ -17783,7 +18682,7 @@
       "words": 153,
       "unique_words": 93,
       "characters": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2",
+      "sha256": "65263a2db82182dfdc90ce73022535227275229fa59ac3603058e73671c4fc08",
       "binary": false,
       "block_index": [
         {
@@ -17800,7 +18699,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-09-02T09:31:23.903195+00:00."
+          "heading": "Last updated: 2026-09-25T03:33:00.576471+00:00."
         },
         {
           "index": 3,
@@ -17970,15 +18869,15 @@
       "path": "pyproject.toml",
       "category": "root",
       "suffix": ".toml",
-      "bytes": 1120,
-      "lines": 50,
-      "code_lines": 42,
+      "bytes": 1192,
+      "lines": 52,
+      "code_lines": 44,
       "blank_lines": 8,
       "blocks": 9,
-      "words": 92,
-      "unique_words": 69,
-      "characters": 1120,
-      "sha256": "407150df64489b8963932aa0c7fcf6e9a5156191916a63ad918d9fc61913081e",
+      "words": 95,
+      "unique_words": 72,
+      "characters": 1192,
+      "sha256": "9dc694c74c05cba7058d687c1aa538e9ae390516dad4b202fb88df3566fde211",
       "binary": false,
       "block_index": [
         {
@@ -17992,63 +18891,63 @@
         {
           "index": 2,
           "start_line": 5,
-          "end_line": 21,
-          "lines": 17,
-          "words": 24,
+          "end_line": 23,
+          "lines": 19,
+          "words": 27,
           "heading": "[project]"
         },
         {
           "index": 3,
-          "start_line": 23,
-          "end_line": 24,
+          "start_line": 25,
+          "end_line": 26,
           "lines": 2,
           "words": 7,
           "heading": "[project.optional-dependencies]"
         },
         {
           "index": 4,
-          "start_line": 26,
-          "end_line": 28,
+          "start_line": 28,
+          "end_line": 30,
           "lines": 3,
           "words": 10,
           "heading": "[project.scripts]"
         },
         {
           "index": 5,
-          "start_line": 30,
-          "end_line": 31,
+          "start_line": 32,
+          "end_line": 33,
           "lines": 2,
           "words": 6,
           "heading": "[tool.setuptools.packages.find]"
         },
         {
           "index": 6,
-          "start_line": 33,
-          "end_line": 36,
+          "start_line": 35,
+          "end_line": 38,
           "lines": 4,
           "words": 14,
           "heading": "[tool.pytest.ini_options]"
         },
         {
           "index": 7,
-          "start_line": 38,
-          "end_line": 40,
+          "start_line": 40,
+          "end_line": 42,
           "lines": 3,
           "words": 5,
           "heading": "[tool.ruff]"
         },
         {
           "index": 8,
-          "start_line": 42,
-          "end_line": 44,
+          "start_line": 44,
+          "end_line": 46,
           "lines": 3,
           "words": 11,
           "heading": "[tool.ruff.lint]"
         },
         {
           "index": 9,
-          "start_line": 46,
-          "end_line": 50,
+          "start_line": 48,
+          "end_line": 52,
           "lines": 5,
           "words": 9,
           "heading": "[tool.mypy]"
@@ -88366,6 +89265,56 @@
       ]
     },
     {
+      "path": "research/datasets/financial_dataset_registry_367.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 854929,
+      "lines": 27610,
+      "code_lines": 27610,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 51560,
+      "unique_words": 2861,
+      "characters": 852925,
+      "sha256": "f9daa30865c24bd33914048a66799758e223df6a92f62357d4a4b44eadc12406",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 27610,
+          "lines": 27610,
+          "words": 51560,
+          "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "research/datasets/open_banking_catalog_777.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 1265963,
+      "lines": 42816,
+      "code_lines": 42816,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 83858,
+      "unique_words": 3665,
+      "characters": 1265742,
+      "sha256": "91f3c0d2a021623f4845d8e5dfaebf6162ddd6f49d5f4f9100e43f0bdede39d3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 42816,
+          "lines": 42816,
+          "words": 83858,
+          "heading": "{"
+        }
+      ]
+    },
+    {
       "path": "server.py",
       "category": "root",
       "suffix": ".py",
@@ -91981,15 +92930,15 @@
       "path": "src/finance/api.py",
       "category": "finance-core",
       "suffix": ".py",
-      "bytes": 3835,
-      "lines": 127,
-      "code_lines": 100,
-      "blank_lines": 27,
-      "blocks": 23,
-      "words": 346,
-      "unique_words": 112,
-      "characters": 3835,
-      "sha256": "6b933705de7e2871684967823a49e318d4d557c70e0edfd96af84fe009e54145",
+      "bytes": 6025,
+      "lines": 177,
+      "code_lines": 145,
+      "blank_lines": 32,
+      "blocks": 28,
+      "words": 514,
+      "unique_words": 179,
+      "characters": 6025,
+      "sha256": "c03e3833fa6172b4b20a832f080b5483118125a66700aebbdb6e60cf632fc9a5",
       "binary": false,
       "block_index": [
         {
@@ -92011,167 +92960,207 @@
         {
           "index": 3,
           "start_line": 5,
-          "end_line": 6,
-          "lines": 2,
-          "words": 10,
-          "heading": "from pathlib import Path"
+          "end_line": 10,
+          "lines": 6,
+          "words": 20,
+          "heading": "import asyncio"
         },
         {
           "index": 4,
-          "start_line": 8,
-          "end_line": 8,
+          "start_line": 12,
+          "end_line": 12,
           "lines": 1,
           "words": 5,
           "heading": "from .zeptar_semantic_scanner import ArchitecturalBinding, ZeptarSemanticScanner"
         },
         {
           "index": 5,
-          "start_line": 10,
-          "end_line": 11,
-          "lines": 2,
-          "words": 4,
+          "start_line": 14,
+          "end_line": 16,
+          "lines": 3,
+          "words": 8,
           "heading": "FASTAPI_AVAILABLE = False"
         },
         {
           "index": 6,
-          "start_line": 13,
-          "end_line": 15,
-          "lines": 3,
-          "words": 11,
+          "start_line": 18,
+          "end_line": 21,
+          "lines": 4,
+          "words": 16,
           "heading": "try:"
         },
         {
           "index": 7,
-          "start_line": 17,
-          "end_line": 22,
+          "start_line": 23,
+          "end_line": 24,
+          "lines": 2,
+          "words": 10,
+          "heading": "from .open_banking_api import get_platform"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 31,
           "lines": 6,
           "words": 21,
           "heading": "app: Any = FastAPI(title=\"MA-TIS & Zeptar API\", version=\"0.1.0\")"
         },
         {
-          "index": 8,
-          "start_line": 24,
-          "end_line": 27,
+          "index": 9,
+          "start_line": 33,
+          "end_line": 36,
           "lines": 4,
           "words": 9,
           "heading": "app = Flask(__name__)"
         },
         {
-          "index": 9,
-          "start_line": 30,
-          "end_line": 36,
+          "index": 10,
+          "start_line": 39,
+          "end_line": 45,
           "lines": 7,
           "words": 22,
           "heading": "def _health_response() -> Dict[str, Any]:"
         },
         {
-          "index": 10,
-          "start_line": 39,
-          "end_line": 60,
+          "index": 11,
+          "start_line": 48,
+          "end_line": 69,
           "lines": 22,
           "words": 48,
           "heading": "def _sample_intents() -> List[Dict[str, Any]]:"
         },
         {
-          "index": 11,
-          "start_line": 63,
-          "end_line": 69,
+          "index": 12,
+          "start_line": 72,
+          "end_line": 78,
           "lines": 7,
           "words": 30,
           "heading": "def _scan(payload: Dict[str, Any]) -> Dict[str, Any]:"
         },
         {
-          "index": 12,
-          "start_line": 71,
-          "end_line": 79,
+          "index": 13,
+          "start_line": 80,
+          "end_line": 88,
           "lines": 9,
           "words": 33,
           "heading": "if \"source\" in payload:"
         },
         {
-          "index": 13,
-          "start_line": 81,
-          "end_line": 83,
+          "index": 14,
+          "start_line": 90,
+          "end_line": 92,
           "lines": 3,
           "words": 12,
           "heading": "path = payload.get(\"path\", \".\")"
         },
         {
-          "index": 14,
-          "start_line": 86,
-          "end_line": 88,
-          "lines": 3,
-          "words": 17,
+          "index": 15,
+          "start_line": 95,
+          "end_line": 105,
+          "lines": 11,
+          "words": 40,
           "heading": "def _register_routes(application: Any) -> Any:"
         },
         {
-          "index": 15,
-          "start_line": 90,
-          "end_line": 92,
+          "index": 16,
+          "start_line": 107,
+          "end_line": 107,
+          "lines": 1,
+          "words": 6,
+          "heading": "monitor_task: asyncio.Task[None] | None = None"
+        },
+        {
+          "index": 17,
+          "start_line": 109,
+          "end_line": 125,
+          "lines": 17,
+          "words": 70,
+          "heading": "async def monitor_loop() -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 127,
+          "end_line": 131,
+          "lines": 5,
+          "words": 20,
+          "heading": "@application.on_event(\"startup\")"
+        },
+        {
+          "index": 19,
+          "start_line": 133,
+          "end_line": 138,
+          "lines": 6,
+          "words": 20,
+          "heading": "@application.on_event(\"shutdown\")"
+        },
+        {
+          "index": 20,
+          "start_line": 140,
+          "end_line": 142,
           "lines": 3,
           "words": 9,
           "heading": "@application.get(\"/health\")"
         },
         {
-          "index": 16,
-          "start_line": 94,
-          "end_line": 96,
+          "index": 21,
+          "start_line": 144,
+          "end_line": 146,
           "lines": 3,
           "words": 10,
           "heading": "@application.get(\"/intents\")"
         },
         {
-          "index": 17,
-          "start_line": 98,
-          "end_line": 103,
+          "index": 22,
+          "start_line": 148,
+          "end_line": 153,
           "lines": 6,
           "words": 28,
           "heading": "@application.post(\"/scan\")"
         },
         {
-          "index": 18,
-          "start_line": 105,
-          "end_line": 105,
+          "index": 23,
+          "start_line": 155,
+          "end_line": 155,
           "lines": 1,
           "words": 2,
           "heading": "elif FLASK_AVAILABLE:"
         },
         {
-          "index": 19,
-          "start_line": 107,
-          "end_line": 109,
+          "index": 24,
+          "start_line": 157,
+          "end_line": 159,
           "lines": 3,
           "words": 11,
           "heading": "@application.route(\"/health\", methods=[\"GET\"])"
         },
         {
-          "index": 20,
-          "start_line": 111,
-          "end_line": 113,
+          "index": 25,
+          "start_line": 161,
+          "end_line": 163,
           "lines": 3,
           "words": 12,
           "heading": "@application.route(\"/intents\", methods=[\"GET\"])"
         },
         {
-          "index": 21,
-          "start_line": 115,
-          "end_line": 121,
+          "index": 26,
+          "start_line": 165,
+          "end_line": 171,
           "lines": 7,
           "words": 29,
           "heading": "@application.route(\"/scan\", methods=[\"POST\"])"
         },
         {
-          "index": 22,
-          "start_line": 123,
-          "end_line": 123,
+          "index": 27,
+          "start_line": 173,
+          "end_line": 173,
           "lines": 1,
           "words": 2,
           "heading": "return application"
         },
         {
-          "index": 23,
-          "start_line": 126,
-          "end_line": 127,
+          "index": 28,
+          "start_line": 176,
+          "end_line": 177,
           "lines": 2,
           "words": 8,
           "heading": "if app is not None:"
@@ -95457,6 +96446,792 @@
           "lines": 7,
           "words": 28,
           "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
+      "path": "src/finance/open_banking_api.py",
+      "category": "finance-core",
+      "suffix": ".py",
+      "bytes": 13459,
+      "lines": 354,
+      "code_lines": 302,
+      "blank_lines": 52,
+      "blocks": 30,
+      "words": 1239,
+      "unique_words": 278,
+      "characters": 13458,
+      "sha256": "9feee7a464d92aa14959a705ff4425ffb781b14f71201c0d74776028ba29b0d6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"FastAPI routes for the Open Banking observability platform.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 10,
+          "lines": 6,
+          "words": 19,
+          "heading": "import hmac"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 16,
+          "lines": 5,
+          "words": 27,
+          "heading": "import httpx"
+        },
+        {
+          "index": 5,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 7,
+          "heading": "from finance.open_banking_platform import OpenBankingPlatform, Principal, Role"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 21,
+          "lines": 2,
+          "words": 11,
+          "heading": "router = APIRouter(prefix=\"/open-banking\", tags=[\"Open Banking\"])"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 27,
+          "lines": 4,
+          "words": 17,
+          "heading": "class TokenRequest(BaseModel):"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 33,
+          "lines": 4,
+          "words": 19,
+          "heading": "class MonitorRequest(BaseModel):"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 40,
+          "lines": 5,
+          "words": 36,
+          "heading": "class ThresholdRequest(BaseModel):"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 45,
+          "lines": 3,
+          "words": 13,
+          "heading": "class OAuthCallbackRequest(BaseModel):"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 50,
+          "lines": 3,
+          "words": 8,
+          "heading": "@lru_cache(maxsize=1)"
+        },
+        {
+          "index": 12,
+          "start_line": 53,
+          "end_line": 68,
+          "lines": 16,
+          "words": 65,
+          "heading": "def require_permission(permission: str) -> Any:"
+        },
+        {
+          "index": 13,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 2,
+          "heading": "return dependency"
+        },
+        {
+          "index": 14,
+          "start_line": 73,
+          "end_line": 75,
+          "lines": 3,
+          "words": 16,
+          "heading": "@router.get(\"/status\")"
+        },
+        {
+          "index": 15,
+          "start_line": 78,
+          "end_line": 99,
+          "lines": 22,
+          "words": 94,
+          "heading": "@router.get(\"/metrics\", response_class=Response)"
+        },
+        {
+          "index": 16,
+          "start_line": 102,
+          "end_line": 117,
+          "lines": 16,
+          "words": 70,
+          "heading": "@router.post(\"/auth/token\")"
+        },
+        {
+          "index": 17,
+          "start_line": 120,
+          "end_line": 139,
+          "lines": 20,
+          "words": 85,
+          "heading": "@router.get(\"/catalog\")"
+        },
+        {
+          "index": 18,
+          "start_line": 142,
+          "end_line": 152,
+          "lines": 11,
+          "words": 52,
+          "heading": "@router.get(\"/catalog/{dataset_id}\")"
+        },
+        {
+          "index": 19,
+          "start_line": 155,
+          "end_line": 170,
+          "lines": 16,
+          "words": 47,
+          "heading": "@router.post(\"/catalog/validate\")"
+        },
+        {
+          "index": 20,
+          "start_line": 173,
+          "end_line": 182,
+          "lines": 10,
+          "words": 39,
+          "heading": "@router.get(\"/monitor\")"
+        },
+        {
+          "index": 21,
+          "start_line": 185,
+          "end_line": 212,
+          "lines": 28,
+          "words": 88,
+          "heading": "@router.post(\"/monitor/run\")"
+        },
+        {
+          "index": 22,
+          "start_line": 215,
+          "end_line": 224,
+          "lines": 10,
+          "words": 44,
+          "heading": "@router.get(\"/alerts\")"
+        },
+        {
+          "index": 23,
+          "start_line": 227,
+          "end_line": 238,
+          "lines": 12,
+          "words": 52,
+          "heading": "@router.post(\"/alerts/{alert_id}/acknowledge\")"
+        },
+        {
+          "index": 24,
+          "start_line": 241,
+          "end_line": 253,
+          "lines": 13,
+          "words": 54,
+          "heading": "@router.put(\"/thresholds\")"
+        },
+        {
+          "index": 25,
+          "start_line": 256,
+          "end_line": 273,
+          "lines": 18,
+          "words": 70,
+          "heading": "@router.get(\"/risk/{dataset_id}\")"
+        },
+        {
+          "index": 26,
+          "start_line": 276,
+          "end_line": 284,
+          "lines": 9,
+          "words": 34,
+          "heading": "@router.get(\"/settlement\")"
+        },
+        {
+          "index": 27,
+          "start_line": 287,
+          "end_line": 298,
+          "lines": 12,
+          "words": 53,
+          "heading": "@router.post(\"/oauth/{provider_id}/start\")"
+        },
+        {
+          "index": 28,
+          "start_line": 301,
+          "end_line": 328,
+          "lines": 28,
+          "words": 105,
+          "heading": "@router.get(\"/oauth/callback\", response_class=HTMLResponse)"
+        },
+        {
+          "index": 29,
+          "start_line": 331,
+          "end_line": 341,
+          "lines": 11,
+          "words": 54,
+          "heading": "@router.post(\"/oauth/callback\")"
+        },
+        {
+          "index": 30,
+          "start_line": 344,
+          "end_line": 354,
+          "lines": 11,
+          "words": 46,
+          "heading": "@router.get(\"/audit\")"
+        }
+      ]
+    },
+    {
+      "path": "src/finance/open_banking_platform.py",
+      "category": "finance-core",
+      "suffix": ".py",
+      "bytes": 31873,
+      "lines": 887,
+      "code_lines": 800,
+      "blank_lines": 87,
+      "blocks": 64,
+      "words": 2696,
+      "unique_words": 561,
+      "characters": 31861,
+      "sha256": "a27af866a487133777758df0aba6e3c9c409370b69b19f7e3a659060c5aab840",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Open Banking dataset quality, observability and connectivity services.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 22,
+          "lines": 18,
+          "words": 56,
+          "heading": "import asyncio"
+        },
+        {
+          "index": 4,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 10,
+          "heading": "import httpx"
+        },
+        {
+          "index": 5,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 16,
+          "heading": "CATALOG_PATH = Path(\"research/datasets/open_banking_catalog_777.json\")"
+        },
+        {
+          "index": 6,
+          "start_line": 32,
+          "end_line": 33,
+          "lines": 2,
+          "words": 11,
+          "heading": "def _utc_now() -> str:"
+        },
+        {
+          "index": 7,
+          "start_line": 36,
+          "end_line": 37,
+          "lines": 2,
+          "words": 12,
+          "heading": "def _b64_encode(value: bytes) -> str:"
+        },
+        {
+          "index": 8,
+          "start_line": 40,
+          "end_line": 41,
+          "lines": 2,
+          "words": 11,
+          "heading": "def _b64_decode(value: str) -> bytes:"
+        },
+        {
+          "index": 9,
+          "start_line": 44,
+          "end_line": 52,
+          "lines": 9,
+          "words": 25,
+          "heading": "def _is_public_address(value: str) -> bool:"
+        },
+        {
+          "index": 10,
+          "start_line": 55,
+          "end_line": 78,
+          "lines": 24,
+          "words": 85,
+          "heading": "async def _is_public_http_url(value: str, *, https_only: bool = False) -> bool:"
+        },
+        {
+          "index": 11,
+          "start_line": 81,
+          "end_line": 85,
+          "lines": 5,
+          "words": 12,
+          "heading": "class Role(str, Enum):"
+        },
+        {
+          "index": 12,
+          "start_line": 88,
+          "end_line": 111,
+          "lines": 24,
+          "words": 49,
+          "heading": "ROLE_PERMISSIONS: dict[Role, frozenset[str]] = {"
+        },
+        {
+          "index": 13,
+          "start_line": 114,
+          "end_line": 118,
+          "lines": 5,
+          "words": 11,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 14,
+          "start_line": 120,
+          "end_line": 122,
+          "lines": 3,
+          "words": 17,
+          "heading": "def can(self, permission: str) -> bool:"
+        },
+        {
+          "index": 15,
+          "start_line": 125,
+          "end_line": 126,
+          "lines": 2,
+          "words": 9,
+          "heading": "class RoleTokenService:"
+        },
+        {
+          "index": 16,
+          "start_line": 128,
+          "end_line": 131,
+          "lines": 4,
+          "words": 22,
+          "heading": "def __init__(self, secret: bytes) -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 133,
+          "end_line": 144,
+          "lines": 12,
+          "words": 49,
+          "heading": "def issue(self, subject: str, role: Role, ttl_seconds: int = 3600) -> str:"
+        },
+        {
+          "index": 18,
+          "start_line": 146,
+          "end_line": 164,
+          "lines": 19,
+          "words": 78,
+          "heading": "def verify(self, token: str) -> Principal:"
+        },
+        {
+          "index": 19,
+          "start_line": 167,
+          "end_line": 168,
+          "lines": 2,
+          "words": 8,
+          "heading": "class EnvelopeCipher:"
+        },
+        {
+          "index": 20,
+          "start_line": 170,
+          "end_line": 173,
+          "lines": 4,
+          "words": 21,
+          "heading": "def __init__(self, key: bytes) -> None:"
+        },
+        {
+          "index": 21,
+          "start_line": 175,
+          "end_line": 177,
+          "lines": 3,
+          "words": 14,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 22,
+          "start_line": 179,
+          "end_line": 182,
+          "lines": 4,
+          "words": 26,
+          "heading": "def encrypt(self, plaintext: str, context: str) -> str:"
+        },
+        {
+          "index": 23,
+          "start_line": 184,
+          "end_line": 193,
+          "lines": 10,
+          "words": 34,
+          "heading": "def decrypt(self, envelope: str, context: str) -> str:"
+        },
+        {
+          "index": 24,
+          "start_line": 196,
+          "end_line": 202,
+          "lines": 7,
+          "words": 18,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 25,
+          "start_line": 205,
+          "end_line": 217,
+          "lines": 13,
+          "words": 12,
+          "heading": "class DatasetCatalog:"
+        },
+        {
+          "index": 26,
+          "start_line": 219,
+          "end_line": 226,
+          "lines": 8,
+          "words": 39,
+          "heading": "def __init__(self, payload: dict[str, Any]) -> None:"
+        },
+        {
+          "index": 27,
+          "start_line": 228,
+          "end_line": 230,
+          "lines": 3,
+          "words": 15,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 28,
+          "start_line": 232,
+          "end_line": 233,
+          "lines": 2,
+          "words": 14,
+          "heading": "def get(self, dataset_id: str) -> dict[str, Any] | None:"
+        },
+        {
+          "index": 29,
+          "start_line": 235,
+          "end_line": 260,
+          "lines": 26,
+          "words": 80,
+          "heading": "def search("
+        },
+        {
+          "index": 30,
+          "start_line": 262,
+          "end_line": 292,
+          "lines": 31,
+          "words": 152,
+          "heading": "def validate(self, expected_count: int | None = None) -> ValidationReport:"
+        },
+        {
+          "index": 31,
+          "start_line": 294,
+          "end_line": 307,
+          "lines": 14,
+          "words": 67,
+          "heading": "def summary(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 32,
+          "start_line": 310,
+          "end_line": 315,
+          "lines": 6,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 33,
+          "start_line": 317,
+          "end_line": 331,
+          "lines": 15,
+          "words": 54,
+          "heading": "def update(self, values: dict[str, int]) -> AlertThresholds:"
+        },
+        {
+          "index": 34,
+          "start_line": 334,
+          "end_line": 342,
+          "lines": 9,
+          "words": 20,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 35,
+          "start_line": 345,
+          "end_line": 355,
+          "lines": 11,
+          "words": 30,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 36,
+          "start_line": 358,
+          "end_line": 362,
+          "lines": 5,
+          "words": 28,
+          "heading": "class AlertManager:"
+        },
+        {
+          "index": 37,
+          "start_line": 364,
+          "end_line": 408,
+          "lines": 45,
+          "words": 139,
+          "heading": "def evaluate(self, dataset: dict[str, Any], status: AvailabilityStatus) -> Alert | None:"
+        },
+        {
+          "index": 38,
+          "start_line": 410,
+          "end_line": 414,
+          "lines": 5,
+          "words": 31,
+          "heading": "def _resolve(self, dataset_id: str, except_condition: str | None = None) -> None:"
+        },
+        {
+          "index": 39,
+          "start_line": 416,
+          "end_line": 421,
+          "lines": 6,
+          "words": 23,
+          "heading": "def acknowledge(self, alert_id: str) -> Alert:"
+        },
+        {
+          "index": 40,
+          "start_line": 424,
+          "end_line": 425,
+          "lines": 2,
+          "words": 12,
+          "heading": "class AlertNotifier:"
+        },
+        {
+          "index": 41,
+          "start_line": 427,
+          "end_line": 429,
+          "lines": 3,
+          "words": 16,
+          "heading": "def __init__(self, webhook_url: str | None = None) -> None:"
+        },
+        {
+          "index": 42,
+          "start_line": 431,
+          "end_line": 461,
+          "lines": 31,
+          "words": 119,
+          "heading": "async def dispatch(self, alerts: list[Alert]) -> dict[str, int]:"
+        },
+        {
+          "index": 43,
+          "start_line": 464,
+          "end_line": 467,
+          "lines": 4,
+          "words": 16,
+          "heading": "class AvailabilityMonitor:"
+        },
+        {
+          "index": 44,
+          "start_line": 469,
+          "end_line": 502,
+          "lines": 34,
+          "words": 98,
+          "heading": "async def check("
+        },
+        {
+          "index": 45,
+          "start_line": 504,
+          "end_line": 547,
+          "lines": 44,
+          "words": 122,
+          "heading": "owns_client = client is None"
+        },
+        {
+          "index": 46,
+          "start_line": 549,
+          "end_line": 560,
+          "lines": 12,
+          "words": 42,
+          "heading": "async def check_many("
+        },
+        {
+          "index": 47,
+          "start_line": 562,
+          "end_line": 571,
+          "lines": 10,
+          "words": 35,
+          "heading": "def summary(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 48,
+          "start_line": 574,
+          "end_line": 582,
+          "lines": 9,
+          "words": 21,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 49,
+          "start_line": 585,
+          "end_line": 586,
+          "lines": 2,
+          "words": 10,
+          "heading": "class OAuthConnectionService:"
+        },
+        {
+          "index": 50,
+          "start_line": 588,
+          "end_line": 596,
+          "lines": 9,
+          "words": 30,
+          "heading": "def __init__("
+        },
+        {
+          "index": 51,
+          "start_line": 598,
+          "end_line": 614,
+          "lines": 17,
+          "words": 57,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 52,
+          "start_line": 616,
+          "end_line": 644,
+          "lines": 29,
+          "words": 78,
+          "heading": "def start(self, provider_id: str, subject: str) -> dict[str, str]:"
+        },
+        {
+          "index": 53,
+          "start_line": 646,
+          "end_line": 666,
+          "lines": 21,
+          "words": 55,
+          "heading": "def store_connection("
+        },
+        {
+          "index": 54,
+          "start_line": 668,
+          "end_line": 704,
+          "lines": 37,
+          "words": 158,
+          "heading": "async def complete(self, state: str, code: str) -> dict[str, str]:"
+        },
+        {
+          "index": 55,
+          "start_line": 707,
+          "end_line": 746,
+          "lines": 40,
+          "words": 90,
+          "heading": "class RiskEngine:"
+        },
+        {
+          "index": 56,
+          "start_line": 749,
+          "end_line": 757,
+          "lines": 9,
+          "words": 22,
+          "heading": "class SettlementService:"
+        },
+        {
+          "index": 57,
+          "start_line": 759,
+          "end_line": 778,
+          "lines": 20,
+          "words": 61,
+          "heading": "def overview(self, datasets: list[dict[str, Any]]) -> dict[str, Any]:"
+        },
+        {
+          "index": 58,
+          "start_line": 781,
+          "end_line": 787,
+          "lines": 7,
+          "words": 18,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 59,
+          "start_line": 790,
+          "end_line": 807,
+          "lines": 18,
+          "words": 52,
+          "heading": "class OpenBankingPlatform:"
+        },
+        {
+          "index": 60,
+          "start_line": 809,
+          "end_line": 841,
+          "lines": 33,
+          "words": 119,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 61,
+          "start_line": 843,
+          "end_line": 847,
+          "lines": 5,
+          "words": 23,
+          "heading": "def authorize(self, token: str, permission: str) -> Principal:"
+        },
+        {
+          "index": 62,
+          "start_line": 849,
+          "end_line": 857,
+          "lines": 9,
+          "words": 27,
+          "heading": "def audit(self, action: str, principal: Principal, details: dict[str, Any]) -> None:"
+        },
+        {
+          "index": 63,
+          "start_line": 859,
+          "end_line": 884,
+          "lines": 26,
+          "words": 78,
+          "heading": "def status(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 64,
+          "start_line": 886,
+          "end_line": 887,
+          "lines": 2,
+          "words": 16,
+          "heading": "async def dispatch_alerts(self) -> dict[str, int]:"
         }
       ]
     },
@@ -99687,6 +101462,375 @@
       ]
     },
     {
+      "path": "tests/test_open_banking_platform.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 8274,
+      "lines": 247,
+      "code_lines": 190,
+      "blank_lines": 57,
+      "blocks": 44,
+      "words": 650,
+      "unique_words": 207,
+      "characters": 8272,
+      "sha256": "59a1c820a1d1408d3988780ed938429a6fb6d5f2a9cd77865c9690ed8466ca64",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Tests for the Open Banking observability platform.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 8,
+          "heading": "import asyncio"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 11,
+          "lines": 3,
+          "words": 9,
+          "heading": "import httpx"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 26,
+          "lines": 14,
+          "words": 20,
+          "heading": "from finance.open_banking_api import router"
+        },
+        {
+          "index": 6,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 5,
+          "heading": "REPOSITORY_ROOT = Path(__file__).resolve().parents[1]"
+        },
+        {
+          "index": 7,
+          "start_line": 31,
+          "end_line": 35,
+          "lines": 5,
+          "words": 15,
+          "heading": "def test_catalog_contains_exactly_777_valid_records() -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 37,
+          "end_line": 39,
+          "lines": 3,
+          "words": 17,
+          "heading": "assert report.valid is True"
+        },
+        {
+          "index": 9,
+          "start_line": 42,
+          "end_line": 45,
+          "lines": 4,
+          "words": 25,
+          "heading": "def test_role_token_enforces_permissions() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 47,
+          "end_line": 49,
+          "lines": 3,
+          "words": 21,
+          "heading": "assert viewer.can(\"catalog:read\") is True"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 54,
+          "lines": 3,
+          "words": 15,
+          "heading": "def test_role_token_rejects_tampering() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 56,
+          "end_line": 57,
+          "lines": 2,
+          "words": 11,
+          "heading": "with pytest.raises(ValueError, match=\"Ungültiges Zugriffstoken\"):"
+        },
+        {
+          "index": 13,
+          "start_line": 60,
+          "end_line": 62,
+          "lines": 3,
+          "words": 15,
+          "heading": "def test_envelope_cipher_round_trip_and_context_binding() -> None:"
+        },
+        {
+          "index": 14,
+          "start_line": 64,
+          "end_line": 67,
+          "lines": 4,
+          "words": 18,
+          "heading": "assert encrypted != \"sensitive-token\""
+        },
+        {
+          "index": 15,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 9,
+          "heading": "def test_alert_threshold_update_is_bounded() -> None:"
+        },
+        {
+          "index": 16,
+          "start_line": 74,
+          "end_line": 77,
+          "lines": 4,
+          "words": 13,
+          "heading": "assert thresholds.failure_count == 2"
+        },
+        {
+          "index": 17,
+          "start_line": 80,
+          "end_line": 88,
+          "lines": 9,
+          "words": 20,
+          "heading": "def test_monitor_blocks_private_targets_and_creates_alert() -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 90,
+          "end_line": 90,
+          "lines": 1,
+          "words": 6,
+          "heading": "status = asyncio.run(monitor.check(dataset))"
+        },
+        {
+          "index": 19,
+          "start_line": 92,
+          "end_line": 95,
+          "lines": 4,
+          "words": 16,
+          "heading": "assert status.state == \"blocked\""
+        },
+        {
+          "index": 20,
+          "start_line": 98,
+          "end_line": 100,
+          "lines": 3,
+          "words": 8,
+          "heading": "def test_monitor_marks_records_without_api_target_unmonitored() -> None:"
+        },
+        {
+          "index": 21,
+          "start_line": 102,
+          "end_line": 111,
+          "lines": 10,
+          "words": 15,
+          "heading": "status = asyncio.run("
+        },
+        {
+          "index": 22,
+          "start_line": 113,
+          "end_line": 114,
+          "lines": 2,
+          "words": 7,
+          "heading": "assert status.state == \"unmonitored\""
+        },
+        {
+          "index": 23,
+          "start_line": 117,
+          "end_line": 118,
+          "lines": 2,
+          "words": 4,
+          "heading": "def test_monitor_does_not_follow_redirects_or_accept_404() -> None:"
+        },
+        {
+          "index": 24,
+          "start_line": 120,
+          "end_line": 125,
+          "lines": 6,
+          "words": 25,
+          "heading": "def handler(request: httpx.Request) -> httpx.Response:"
+        },
+        {
+          "index": 25,
+          "start_line": 127,
+          "end_line": 149,
+          "lines": 23,
+          "words": 54,
+          "heading": "async def run() -> tuple[AvailabilityStatus, AvailabilityStatus]:"
+        },
+        {
+          "index": 26,
+          "start_line": 151,
+          "end_line": 151,
+          "lines": 1,
+          "words": 5,
+          "heading": "redirected, missing = asyncio.run(run())"
+        },
+        {
+          "index": 27,
+          "start_line": 153,
+          "end_line": 155,
+          "lines": 3,
+          "words": 10,
+          "heading": "assert redirected.state == \"degraded\""
+        },
+        {
+          "index": 28,
+          "start_line": 158,
+          "end_line": 161,
+          "lines": 4,
+          "words": 17,
+          "heading": "def test_alert_manager_keeps_one_incident_until_recovery() -> None:"
+        },
+        {
+          "index": 29,
+          "start_line": 163,
+          "end_line": 166,
+          "lines": 4,
+          "words": 19,
+          "heading": "first = manager.evaluate(dataset, failed)"
+        },
+        {
+          "index": 30,
+          "start_line": 168,
+          "end_line": 170,
+          "lines": 3,
+          "words": 13,
+          "heading": "assert repeated is first"
+        },
+        {
+          "index": 31,
+          "start_line": 172,
+          "end_line": 174,
+          "lines": 3,
+          "words": 18,
+          "heading": "recovered = AvailabilityStatus(\"provider\", \"available\", 200, 10, \"later\")"
+        },
+        {
+          "index": 32,
+          "start_line": 177,
+          "end_line": 190,
+          "lines": 14,
+          "words": 38,
+          "heading": "def test_oauth_pkce_start_builds_authorization_url() -> None:"
+        },
+        {
+          "index": 33,
+          "start_line": 192,
+          "end_line": 192,
+          "lines": 1,
+          "words": 5,
+          "heading": "result = service.start(\"bank\", \"user-1\")"
+        },
+        {
+          "index": 34,
+          "start_line": 194,
+          "end_line": 196,
+          "lines": 3,
+          "words": 19,
+          "heading": "assert result[\"state\"] in service.pending"
+        },
+        {
+          "index": 35,
+          "start_line": 199,
+          "end_line": 213,
+          "lines": 15,
+          "words": 43,
+          "heading": "def test_oauth_token_exchange_rejects_private_endpoint() -> None:"
+        },
+        {
+          "index": 36,
+          "start_line": 215,
+          "end_line": 216,
+          "lines": 2,
+          "words": 13,
+          "heading": "with pytest.raises(ValueError, match=\"öffentliche HTTPS-URL\"):"
+        },
+        {
+          "index": 37,
+          "start_line": 219,
+          "end_line": 224,
+          "lines": 6,
+          "words": 9,
+          "heading": "def test_risk_engine_exposes_cross_border_penalty() -> None:"
+        },
+        {
+          "index": 38,
+          "start_line": 226,
+          "end_line": 227,
+          "lines": 2,
+          "words": 14,
+          "heading": "domestic = RiskEngine.assess(dataset, None, cross_border=False)"
+        },
+        {
+          "index": 39,
+          "start_line": 229,
+          "end_line": 230,
+          "lines": 2,
+          "words": 10,
+          "heading": "assert cross_border[\"risk_score\"] == domestic[\"risk_score\"] + 10"
+        },
+        {
+          "index": 40,
+          "start_line": 233,
+          "end_line": 234,
+          "lines": 2,
+          "words": 9,
+          "heading": "def test_risk_engine_uses_configured_critical_threshold() -> None:"
+        },
+        {
+          "index": 41,
+          "start_line": 236,
+          "end_line": 236,
+          "lines": 1,
+          "words": 6,
+          "heading": "assessment = RiskEngine.assess(dataset, None, critical_threshold=30)"
+        },
+        {
+          "index": 42,
+          "start_line": 238,
+          "end_line": 238,
+          "lines": 1,
+          "words": 4,
+          "heading": "assert assessment[\"risk_level\"] == \"critical\""
+        },
+        {
+          "index": 43,
+          "start_line": 241,
+          "end_line": 245,
+          "lines": 5,
+          "words": 27,
+          "heading": "def test_oauth_callback_supports_browser_get_and_api_post() -> None:"
+        },
+        {
+          "index": 44,
+          "start_line": 247,
+          "end_line": 247,
+          "lines": 1,
+          "words": 4,
+          "heading": "assert {\"GET\", \"POST\"} <= methods"
+        }
+      ]
+    },
+    {
       "path": "tests/test_partner_decoupling.py",
       "category": "tests",
       "suffix": ".py",
@@ -100906,6 +103050,199 @@
           "index": 9,
           "start_line": 108,
           "end_line": 109,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/import_open_banking_catalog.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 10229,
+      "lines": 291,
+      "code_lines": 259,
+      "blank_lines": 32,
+      "blocks": 22,
+      "words": 990,
+      "unique_words": 249,
+      "characters": 10229,
+      "sha256": "6cd743dadfe4a10d3c2315288e29ab36b0e08282189f5ad77c7aecca5702f981",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Build a deterministic Open Banking catalog from open-banking-tracker-data.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 12,
+          "lines": 8,
+          "words": 29,
+          "heading": "import argparse"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 35,
+          "lines": 22,
+          "words": 26,
+          "heading": "SOURCE_REPOSITORY = \"https://github.com/not-a-bank/open-banking-tracker-data\""
+        },
+        {
+          "index": 5,
+          "start_line": 38,
+          "end_line": 44,
+          "lines": 7,
+          "words": 33,
+          "heading": "def _valid_url(value: object) -> str | None:"
+        },
+        {
+          "index": 6,
+          "start_line": 47,
+          "end_line": 52,
+          "lines": 6,
+          "words": 28,
+          "heading": "def _strings(value: object) -> list[str]:"
+        },
+        {
+          "index": 7,
+          "start_line": 55,
+          "end_line": 68,
+          "lines": 14,
+          "words": 57,
+          "heading": "def _product_names(value: object) -> list[str]:"
+        },
+        {
+          "index": 8,
+          "start_line": 71,
+          "end_line": 79,
+          "lines": 9,
+          "words": 28,
+          "heading": "def _source_commit(source_root: Path) -> str:"
+        },
+        {
+          "index": 9,
+          "start_line": 82,
+          "end_line": 93,
+          "lines": 12,
+          "words": 82,
+          "heading": "def _quality_score(record: dict[str, Any]) -> int:"
+        },
+        {
+          "index": 10,
+          "start_line": 96,
+          "end_line": 102,
+          "lines": 7,
+          "words": 34,
+          "heading": "def _normalize(path: Path, data_root: Path, verified_at: str) -> dict[str, Any] | None:"
+        },
+        {
+          "index": 11,
+          "start_line": 104,
+          "end_line": 112,
+          "lines": 9,
+          "words": 39,
+          "heading": "provider_id = str(source.get(\"id\", \"\")).strip().lower()"
+        },
+        {
+          "index": 12,
+          "start_line": 114,
+          "end_line": 140,
+          "lines": 27,
+          "words": 103,
+          "heading": "countries = _strings(source.get(\"countries\"))"
+        },
+        {
+          "index": 13,
+          "start_line": 142,
+          "end_line": 179,
+          "lines": 38,
+          "words": 84,
+          "heading": "return {"
+        },
+        {
+          "index": 14,
+          "start_line": 182,
+          "end_line": 187,
+          "lines": 6,
+          "words": 41,
+          "heading": "def _select(records: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:"
+        },
+        {
+          "index": 15,
+          "start_line": 189,
+          "end_line": 195,
+          "lines": 7,
+          "words": 32,
+          "heading": "buckets: dict[str, deque[dict[str, Any]]] = defaultdict(deque)"
+        },
+        {
+          "index": 16,
+          "start_line": 197,
+          "end_line": 208,
+          "lines": 12,
+          "words": 43,
+          "heading": "selected: list[dict[str, Any]] = []"
+        },
+        {
+          "index": 17,
+          "start_line": 211,
+          "end_line": 217,
+          "lines": 7,
+          "words": 46,
+          "heading": "def validate_catalog(payload: dict[str, Any], expected_count: int | None = None) -> list[str]:"
+        },
+        {
+          "index": 18,
+          "start_line": 219,
+          "end_line": 238,
+          "lines": 20,
+          "words": 103,
+          "heading": "seen_ids: set[str] = set()"
+        },
+        {
+          "index": 19,
+          "start_line": 241,
+          "end_line": 263,
+          "lines": 23,
+          "words": 78,
+          "heading": "def build_catalog(source_root: Path, limit: int) -> dict[str, Any]:"
+        },
+        {
+          "index": 20,
+          "start_line": 266,
+          "end_line": 272,
+          "lines": 7,
+          "words": 30,
+          "heading": "def main() -> int:"
+        },
+        {
+          "index": 21,
+          "start_line": 274,
+          "end_line": 287,
+          "lines": 14,
+          "words": 57,
+          "heading": "if args.validate_only:"
+        },
+        {
+          "index": 22,
+          "start_line": 290,
+          "end_line": 291,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
