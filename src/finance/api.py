@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import logging
 import os
 from contextlib import suppress
 from pathlib import Path
@@ -12,6 +13,7 @@ from .zeptar_semantic_scanner import ArchitecturalBinding, ZeptarSemanticScanner
 
 FASTAPI_AVAILABLE = False
 FLASK_AVAILABLE = False
+LOGGER = logging.getLogger(__name__)
 
 try:
     from fastapi import FastAPI, HTTPException
@@ -115,7 +117,10 @@ def _register_routes(application: Any) -> Any:
                     cursor = 0
                     batch = platform.catalog.datasets[:batch_size]
                 await platform.monitor.check_many(batch, batch_size)
-                await platform.dispatch_alerts()
+                try:
+                    await platform.dispatch_alerts()
+                except (ValueError, RuntimeError):
+                    LOGGER.exception("Alert-Zustellung fehlgeschlagen; Monitoring wird fortgesetzt")
                 cursor = (cursor + batch_size) % max(len(platform.catalog.datasets), 1)
                 await asyncio.sleep(interval)
 

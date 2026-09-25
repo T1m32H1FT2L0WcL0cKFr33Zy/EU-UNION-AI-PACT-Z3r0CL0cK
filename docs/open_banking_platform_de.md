@@ -64,7 +64,7 @@ python tools/import_open_banking_catalog.py \
 | `RoleTokenService` | signierte Rollen-Tokens mit Ablaufzeit |
 | `OAuthConnectionService` | PKCE-Link, Code-Austausch und verschlüsselte Tokenablage |
 | `RiskEngine` | nachvollziehbarer 0–100-Risikoscore |
-| `SettlementService` | Abdeckung von SEPA, T2/T2S, ISO 20022, SWIFT und DLT |
+| `SettlementService` | Abdeckung von SEPA, TARGET2-Securities, ISO 20022, SWIFT und DLT |
 | FastAPI-Router | manuelle Steuerung, OpenAPI und Dashboard-Backend |
 | PWA | mobile Echtzeitansicht mit 15-Sekunden-Aktualisierung |
 
@@ -139,7 +139,7 @@ den Namen einer Umgebungsvariable referenziert:
     "token_endpoint": "https://bank.example/token",
     "client_id": "registered-client-id",
     "client_secret_env": "BANK_DEMO_CLIENT_SECRET",
-    "redirect_uri": "https://open-banking.example.eu/oauth/callback",
+    "redirect_uri": "https://open-banking.example.eu/open-banking/oauth/callback",
     "scopes": ["accounts", "balances", "transactions"]
   }
 }
@@ -149,9 +149,10 @@ Ablauf:
 
 1. `POST /open-banking/oauth/bank-demo/start` mit Operator-Token;
 2. Browser zur zurückgegebenen `authorization_url` leiten;
-3. Provider authentifiziert den Kontoinhaber und liefert `code` und `state`;
-4. Frontend oder API-Gateway sendet beides an
-   `POST /open-banking/oauth/callback`;
+3. Provider authentifiziert den Kontoinhaber und leitet den Browser mit
+   `code` und `state` an `GET /open-banking/oauth/callback` zurück;
+4. der Callback verarbeitet die Parameter direkt; für API-Gateways bleibt
+   `POST /open-banking/oauth/callback` verfügbar;
 5. der Server tauscht den Code mit PKCE aus und speichert Access Token und
    Kontoreferenz AES-GCM-verschlüsselt.
 
@@ -168,7 +169,13 @@ FINANCE_MONITOR_ENABLED=true
 FINANCE_MONITOR_INTERVAL_SECONDS=300
 FINANCE_MONITOR_BATCH_SIZE=25
 FINANCE_ALERT_WEBHOOK_URL=https://alerts.example.eu/hooks/finance
+FINANCE_MONITOR_TARGETS={"obt-bank-id":"https://api.bank.example/health"}
 ```
+
+Die Katalog-URLs sind Nachweis-, Dokumentations- oder Entwicklerportal-URLs
+und werden nicht als API-Verfügbarkeitsnachweis missbraucht. Nur explizite
+öffentliche API-/Health-Endpunkte aus `FINANCE_MONITOR_TARGETS` werden geprüft;
+alle anderen Einträge erhalten den Zustand `unmonitored`.
 
 Der Scheduler rotiert durch den Katalog. Ein manueller Lauf:
 
@@ -191,12 +198,11 @@ curl -X PUT https://open-banking.example.eu/open-banking/thresholds \
   -d '{"failure_count":2,"latency_ms":2500,"minimum_quality_score":45,"critical_risk_score":70}'
 ```
 
-Für mehrere Replikate muss der Scheduler nur in **einer** Worker-Instanz aktiv
-sein. Alternativ übernimmt ein Kubernetes CronJob oder ein externer Scheduler
-die Aufrufe an `/monitor/run`. Status, Warnungen und OAuth-Verbindungen sind in
-dieser Referenzimplementierung pro Prozess gespeichert. Für Hochverfügbarkeit
-sind PostgreSQL/Redis oder ein vergleichbarer EU-residenter Datenspeicher als
-persistentes Backend anzuschließen.
+Das mitgelieferte Kubernetes-Manifest verwendet eine Replik, weil Status,
+Warnungen, OAuth-State und Verbindungen in dieser Referenzimplementierung pro
+Prozess gespeichert sind. Für mehrere Replikate sind PostgreSQL/Redis oder ein
+vergleichbarer EU-residenter Datenspeicher sowie eine Scheduler-Lease
+anzuschließen.
 
 ## 8. Lokaler und Docker-Betrieb
 

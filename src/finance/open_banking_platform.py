@@ -2,13 +2,16 @@
 
 from __future__ import annotations
 
+import asyncio
 import base64
 import hashlib
 import hmac
 import ipaddress
 import json
+import logging
 import os
 import secrets
+import socket
 import time
 from collections import Counter, deque
 from dataclasses import asdict, dataclass, field
@@ -23,6 +26,7 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 CATALOG_PATH = Path("research/datasets/open_banking_catalog_777.json")
 FINANCIAL_REGISTRY_PATH = Path("research/datasets/financial_dataset_registry_367.json")
+LOGGER = logging.getLogger(__name__)
 
 
 def _utc_now() -> str:
@@ -35,6 +39,43 @@ def _b64_encode(value: bytes) -> str:
 
 def _b64_decode(value: str) -> bytes:
     return base64.urlsafe_b64decode(value + "=" * (-len(value) % 4))
+
+
+def _is_public_address(value: str) -> bool:
+    address = ipaddress.ip_address(value)
+    return not (
+        address.is_private
+        or address.is_loopback
+        or address.is_link_local
+        or address.is_reserved
+        or address.is_unspecified
+    )
+
+
+async def _is_public_http_url(value: str, *, https_only: bool = False) -> bool:
+    parsed = urlparse(value)
+    schemes = {"https"} if https_only else {"http", "https"}
+    if (
+        parsed.scheme not in schemes
+        or not parsed.hostname
+        or parsed.username
+        or parsed.password
+        or parsed.hostname.lower() == "localhost"
+    ):
+        return False
+    try:
+        return _is_public_address(parsed.hostname)
+    except ValueError:
+        pass
+    try:
+        addresses = await asyncio.get_running_loop().getaddrinfo(
+            parsed.hostname,
+            parsed.port or (443 if parsed.scheme == "https" else 80),
+            type=socket.SOCK_STREAM,
+        )
+    except OSError:
+        return False
+    return bool(addresses) and all(_is_public_address(str(item[4][0])) for item in addresses)
 
 
 class Role(str, Enum):
@@ -307,44 +348,70 @@ class Alert:
     severity: str
     title: str
     dataset_id: str | None
+    condition: str
     details: dict[str, Any]
     created_at: str = field(default_factory=_utc_now)
     acknowledged: bool = False
+    resolved_at: str | None = None
 
 
 class AlertManager:
     def __init__(self, thresholds: AlertThresholds | None = None) -> None:
         self.thresholds = thresholds or AlertThresholds()
         self.alerts: deque[Alert] = deque(maxlen=1000)
+        self.active_incidents: dict[tuple[str, str], Alert] = {}
 
     def evaluate(self, dataset: dict[str, Any], status: AvailabilityStatus) -> Alert | None:
         severity = None
         title = ""
+        condition = ""
         if status.consecutive_failures >= self.thresholds.failure_count:
             severity = "critical"
             title = "API nicht verfügbar"
+            condition = "availability"
         elif status.latency_ms >= self.thresholds.latency_ms:
             severity = "warning"
             title = "API-Latenz überschritten"
+            condition = "latency"
         elif int(dataset.get("quality_score", 0)) < self.thresholds.minimum_quality_score:
             severity = "warning"
             title = "Metadatenqualität unter Schwellwert"
+            condition = "quality"
+        dataset_id = str(dataset.get("id"))
         if severity is None:
+            self._resolve(dataset_id)
             return None
+        self._resolve(dataset_id, except_condition=condition)
+        incident_key = (dataset_id, condition)
+        details = {
+            "state": status.state,
+            "status_code": status.status_code,
+            "latency_ms": status.latency_ms,
+            "consecutive_failures": status.consecutive_failures,
+        }
+        existing = self.active_incidents.get(incident_key)
+        if existing is not None:
+            existing.severity = severity
+            existing.title = title
+            existing.details = details
+            return existing
         alert = Alert(
             alert_id=secrets.token_hex(12),
             severity=severity,
             title=title,
-            dataset_id=str(dataset.get("id")),
-            details={
-                "state": status.state,
-                "status_code": status.status_code,
-                "latency_ms": status.latency_ms,
-                "consecutive_failures": status.consecutive_failures,
-            },
+            dataset_id=dataset_id,
+            condition=condition,
+            details=details,
         )
         self.alerts.appendleft(alert)
+        self.active_incidents[incident_key] = alert
         return alert
+
+    def _resolve(self, dataset_id: str, except_condition: str | None = None) -> None:
+        for key, alert in list(self.active_incidents.items()):
+            if key[0] == dataset_id and key[1] != except_condition:
+                alert.resolved_at = _utc_now()
+                self.active_incidents.pop(key)
 
     def acknowledge(self, alert_id: str) -> Alert:
         for alert in self.alerts:
@@ -365,24 +432,30 @@ class AlertNotifier:
         pending = [
             alert
             for alert in alerts
-            if alert.alert_id not in self.sent_alert_ids and not alert.acknowledged
+            if alert.alert_id not in self.sent_alert_ids
+            and not alert.acknowledged
+            and alert.resolved_at is None
         ]
         if not self.webhook_url or not pending:
             return {"pending": len(pending), "sent": 0}
-        parsed = urlparse(self.webhook_url)
-        if parsed.scheme != "https" or not parsed.netloc:
-            raise ValueError("Alert-Webhook muss eine öffentliche HTTPS-URL sein")
+        if not await _is_public_http_url(self.webhook_url, https_only=True):
+            LOGGER.error("Alert-Webhook ist keine öffentliche HTTPS-URL")
+            return {"pending": len(pending), "sent": 0}
         sent = 0
         async with httpx.AsyncClient(timeout=httpx.Timeout(10.0)) as client:
             for alert in pending:
-                response = await client.post(
-                    self.webhook_url,
-                    json={
-                        "event": "finance.system.alert",
-                        "alert": asdict(alert),
-                    },
-                )
-                response.raise_for_status()
+                try:
+                    response = await client.post(
+                        self.webhook_url,
+                        json={
+                            "event": "finance.system.alert",
+                            "alert": asdict(alert),
+                        },
+                    )
+                    response.raise_for_status()
+                except httpx.HTTPError:
+                    LOGGER.exception("Alert-Webhook konnte nicht zugestellt werden")
+                    continue
                 self.sent_alert_ids.add(alert.alert_id)
                 sent += 1
         return {"pending": len(pending) - sent, "sent": sent}
@@ -393,33 +466,28 @@ class AvailabilityMonitor:
         self.alerts = alerts
         self.statuses: dict[str, AvailabilityStatus] = {}
 
-    @staticmethod
-    def _safe_public_url(value: str) -> bool:
-        parsed = urlparse(value)
-        if parsed.scheme not in {"http", "https"} or not parsed.hostname:
-            return False
-        if parsed.hostname.lower() == "localhost":
-            return False
-        try:
-            address = ipaddress.ip_address(parsed.hostname)
-        except ValueError:
-            return True
-        return not (
-            address.is_private
-            or address.is_loopback
-            or address.is_link_local
-            or address.is_reserved
-        )
-
     async def check(
         self,
         dataset: dict[str, Any],
         client: httpx.AsyncClient | None = None,
     ) -> AvailabilityStatus:
         dataset_id = str(dataset["id"])
-        url = str(dataset["url"])
+        monitor_url = dataset.get("monitor_url")
         previous = self.statuses.get(dataset_id)
-        if not self._safe_public_url(url):
+        if not monitor_url:
+            status = AvailabilityStatus(
+                dataset_id=dataset_id,
+                state="unmonitored",
+                status_code=None,
+                latency_ms=0,
+                checked_at=_utc_now(),
+                error="Kein explizites API-Monitoringziel konfiguriert",
+            )
+            self.statuses[dataset_id] = status
+            self.alerts.evaluate(dataset, status)
+            return status
+        url = str(monitor_url)
+        if not await _is_public_http_url(url):
             status = AvailabilityStatus(
                 dataset_id=dataset_id,
                 state="blocked",
@@ -436,18 +504,26 @@ class AvailabilityMonitor:
         owns_client = client is None
         active_client = client or httpx.AsyncClient(
             timeout=httpx.Timeout(10.0),
-            follow_redirects=True,
+            follow_redirects=False,
             headers={"User-Agent": "EU-Union-AI-Pact-Monitor/1.0"},
         )
         started = time.perf_counter()
         try:
             response = await active_client.get(url)
             latency_ms = int((time.perf_counter() - started) * 1000)
-            healthy = response.status_code < 500
+            if 200 <= response.status_code < 300:
+                state = "available"
+                healthy = True
+            elif response.status_code in {401, 403}:
+                state = "auth_required"
+                healthy = True
+            else:
+                state = "degraded"
+                healthy = False
             failures = 0 if healthy else (previous.consecutive_failures + 1 if previous else 1)
             status = AvailabilityStatus(
                 dataset_id=dataset_id,
-                state="available" if healthy else "degraded",
+                state=state,
                 status_code=response.status_code,
                 latency_ms=latency_ms,
                 checked_at=_utc_now(),
@@ -478,7 +554,7 @@ class AvailabilityMonitor:
         selected = datasets[: min(max(limit, 1), 100)]
         async with httpx.AsyncClient(
             timeout=httpx.Timeout(10.0),
-            follow_redirects=True,
+            follow_redirects=False,
             headers={"User-Agent": "EU-Union-AI-Pact-Monitor/1.0"},
         ) as client:
             return [await self.check(dataset, client) for dataset in selected]
@@ -611,6 +687,8 @@ class OAuthConnectionService:
                     f"OAuth-Secret {provider.client_secret_env} ist nicht konfiguriert"
                 )
             token_request["client_secret"] = client_secret
+        if not await _is_public_http_url(provider.token_endpoint, https_only=True):
+            raise ValueError("OAuth-Token-Endpunkt muss eine öffentliche HTTPS-URL sein")
         async with httpx.AsyncClient(timeout=httpx.Timeout(20.0)) as client:
             response = await client.post(provider.token_endpoint, data=token_request)
             response.raise_for_status()
@@ -632,6 +710,7 @@ class RiskEngine:
         dataset: dict[str, Any],
         status: AvailabilityStatus | None,
         cross_border: bool = False,
+        critical_threshold: int = 75,
     ) -> dict[str, Any]:
         quality_penalty = 100 - int(dataset.get("quality_score", 0))
         availability_penalty = {
@@ -646,7 +725,7 @@ class RiskEngine:
         )
         level = (
             "critical"
-            if score >= 75
+            if score >= critical_threshold
             else "high"
             if score >= 55
             else "medium"
@@ -732,23 +811,30 @@ class OpenBankingPlatform:
         root = repository_root or Path(__file__).resolve().parents[2]
         signing_secret = os.getenv("FINANCE_RBAC_SIGNING_SECRET")
         encryption_key = os.getenv("FINANCE_DATA_ENCRYPTION_KEY")
-        if os.getenv("FINANCE_ENV") == "production" and (not signing_secret or not encryption_key):
+        environment = os.getenv("FINANCE_ENV", "development").lower()
+        if environment not in {"development", "test"} and (
+            not signing_secret or not encryption_key
+        ):
             raise RuntimeError(
                 "FINANCE_RBAC_SIGNING_SECRET and FINANCE_DATA_ENCRYPTION_KEY "
-                "are required in production"
+                "are required outside development and test"
             )
         signing_bytes = (
-            base64.b64decode(signing_secret)
-            if signing_secret
-            else hashlib.sha256(b"development-only-rbac-key").digest()
+            base64.b64decode(signing_secret) if signing_secret else secrets.token_bytes(32)
         )
         cipher = (
             EnvelopeCipher.from_base64(encryption_key)
             if encryption_key
-            else EnvelopeCipher(hashlib.sha256(b"development-only-encryption-key").digest())
+            else EnvelopeCipher(secrets.token_bytes(32))
         )
+        catalog = DatasetCatalog.load(root / CATALOG_PATH)
+        monitor_targets = json.loads(os.getenv("FINANCE_MONITOR_TARGETS", "{}"))
+        for dataset_id, target in monitor_targets.items():
+            dataset = catalog.get(str(dataset_id))
+            if dataset is not None:
+                dataset["monitor_url"] = str(target)
         return cls(
-            catalog=DatasetCatalog.load(root / CATALOG_PATH),
+            catalog=catalog,
             financial_registry=DatasetCatalog.load(root / FINANCIAL_REGISTRY_PATH),
             token_service=RoleTokenService(signing_bytes),
             oauth=OAuthConnectionService.from_environment(cipher),
