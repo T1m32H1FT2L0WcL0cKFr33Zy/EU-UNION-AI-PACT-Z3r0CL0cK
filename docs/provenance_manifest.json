@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260902-5D67CFD0C3E7",
-  "merkle_root": "5d67cfd0c3e7ea94ff6862a929698bb09638e32522b3228191aa9aa7ef2d7337",
+  "production_id": "EUU-DP-20260925-C7322A997120",
+  "merkle_root": "c7322a9971209944ef17853e177a2cc3f0eb0398da4adb309cee3bf1284dc9db",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": ".env.example",
-      "bytes": 445,
-      "sha256": "addd3a267591078bb8b3786604448ed200b664570c6caf0175405df0c7b33fac"
+      "bytes": 770,
+      "sha256": "105a51909da803c11bf6f86464c93b68919496529013cd0a4430126a37ee975d"
     },
     {
       "path": ".gitignore",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2460,
-      "sha256": "430b193f9e595296c0c37c76430b7fac4e2b59577bd7810bc8a134c482577bc8"
+      "bytes": 2995,
+      "sha256": "ae11bf0a69a3b283dc5cd5d7ed14972e92cee570dea2587f2d1ad304cd913b48"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -838,6 +838,41 @@
       "sha256": "66a4877b54c8d4bb1b2b18f8239e921549a92f7f02b4229e5b99b10a4ff64be2"
     },
     {
+      "path": "deploy/open_banking/Dockerfile",
+      "bytes": 499,
+      "sha256": "9308c0a0a5423ab72dbbe1e9a5b83ebfb3b8a44258cb72fa308d3513b40b9606"
+    },
+    {
+      "path": "deploy/open_banking/docker-compose.yml",
+      "bytes": 611,
+      "sha256": "abfbc793e66d8d3f24263d4c53123387556a5e52a8e941d7d7f0022dd0344463"
+    },
+    {
+      "path": "deploy/open_banking/kubernetes.yaml",
+      "bytes": 3036,
+      "sha256": "9d75301ed3597650aa8a2832233412d13b8506fb1fef4419956b79094c04df5a"
+    },
+    {
+      "path": "deploy/open_banking_dashboard/icon.svg",
+      "bytes": 643,
+      "sha256": "ea671ebb9aebcbc8ab838ad538074f27469c6f967eb8f417fbc9a33e7a41e1c9"
+    },
+    {
+      "path": "deploy/open_banking_dashboard/index.html",
+      "bytes": 21545,
+      "sha256": "c11fc1d9b1d1019ddec2eeb171ebc2a74cf74400fa5921fafb8aa58fe31300b9"
+    },
+    {
+      "path": "deploy/open_banking_dashboard/manifest.webmanifest",
+      "bytes": 437,
+      "sha256": "3cf50a8cd79549dc24b5aeebba8cc865a3d70ccba96f81d1bd18356cde6654d2"
+    },
+    {
+      "path": "deploy/open_banking_dashboard/sw.js",
+      "bytes": 1072,
+      "sha256": "c1170f3650d0d0344ec329285689d82666c612622e6a77c7d0f93b95dc9080a1"
+    },
+    {
       "path": "deploy_complete/eu_dashboard.html",
       "bytes": 18130,
       "sha256": "6b542f54566868287ba23dd2a69ddddfec97a5f1a45053641dd6d2a320ce6fa4"
@@ -850,7 +885,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -879,8 +914,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 38042,
-      "sha256": "1d040965b9aef9d59b5c006492f358abf21560a01085272d836caa92d7555e66"
+      "bytes": 39596,
+      "sha256": "74b479dbde885683e5a01a1d91b73e51526d34b9ac26a08871efc8dbd8cb394b"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -950,7 +985,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 3498,
-      "sha256": "8dcb1a3df47d5d235ee1e7bdcb6cdd40b0278647ddc94a5f252568c5ac87cb2b"
+      "sha256": "0eddae1ba5e55a0cf6339571a349fd59bacf6eb5ad70b6ee2004e3aedabcbec0"
     },
     {
       "path": "docs/build_complete_report.json",
@@ -960,7 +995,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3257,
-      "sha256": "2578627824fbb51d859e3741cfb132e0eda496c8faf3e30b98f1c5ae57f3445b"
+      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2"
     },
     {
       "path": "docs/convergence_index.json",
@@ -969,8 +1004,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2826795,
-      "sha256": "104a36a09fdc7119ddf025e45c965a934b6d34a713cdcde201cbb30d8cc08f87"
+      "bytes": 2887672,
+      "sha256": "b83134f32556940a0bb675fb9b5c1f2c77fbff7138989bf31a6116c7a4a2e4ae"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -983,6 +1018,11 @@
       "sha256": "1fef7da80f6e27c04031d2878c363ff06599ab06f835bbc5c989f81e9c0503f7"
     },
     {
+      "path": "docs/open_banking_platform_de.md",
+      "bytes": 10756,
+      "sha256": "9ca3a24b4f92732c804fc42035459893c27c0d173db3c2ef1dada579c20fe862"
+    },
+    {
       "path": "docs/pasted-1783785433385.md",
       "bytes": 7752,
       "sha256": "e9fd41e31970e796051015b7b6b5961cbeba7cd6870d16d748f445cd854caf67"
@@ -990,7 +1030,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2105,
-      "sha256": "f9dc4194b04100e0d7d9bbb0020b0c32c6059f93b9a13c125a5ce3aafed8672e"
+      "sha256": "c392cfbe2ce6fbe312ab2713801e6768eed802a6eb65b6c3de85a0c406c21a7a"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -1000,7 +1040,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1375,
-      "sha256": "eefa4540901ae5a49c5ca3d3cdd3acfd76bd2d0f0fadac6ac0c399e775a244f2"
+      "sha256": "65263a2db82182dfdc90ce73022535227275229fa59ac3603058e73671c4fc08"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1019,8 +1059,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1120,
-      "sha256": "407150df64489b8963932aa0c7fcf6e9a5156191916a63ad918d9fc61913081e"
+      "bytes": 1192,
+      "sha256": "9dc694c74c05cba7058d687c1aa538e9ae390516dad4b202fb88df3566fde211"
     },
     {
       "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
@@ -1283,6 +1323,16 @@
       "sha256": "812e137d40aef35d195bd6e562f1fe0ca2ae311c875e0eadfb2a4ca31e1679a5"
     },
     {
+      "path": "research/datasets/financial_dataset_registry_367.json",
+      "bytes": 854929,
+      "sha256": "f9daa30865c24bd33914048a66799758e223df6a92f62357d4a4b44eadc12406"
+    },
+    {
+      "path": "research/datasets/open_banking_catalog_777.json",
+      "bytes": 1265963,
+      "sha256": "91f3c0d2a021623f4845d8e5dfaebf6162ddd6f49d5f4f9100e43f0bdede39d3"
+    },
+    {
       "path": "server.py",
       "bytes": 1744,
       "sha256": "5173ac6d67261101cdb32337b9f8e4227a8b0ae1d4d606c7580595207fc82d1b"
@@ -1424,8 +1474,8 @@
     },
     {
       "path": "src/finance/api.py",
-      "bytes": 3835,
-      "sha256": "6b933705de7e2871684967823a49e318d4d557c70e0edfd96af84fe009e54145"
+      "bytes": 6025,
+      "sha256": "c03e3833fa6172b4b20a832f080b5483118125a66700aebbdb6e60cf632fc9a5"
     },
     {
       "path": "src/finance/api_credentials.py",
@@ -1556,6 +1606,16 @@
       "path": "src/finance/nextcloud_index.py",
       "bytes": 1423,
       "sha256": "49f7d844cbf2c3eeab9f89152658541e8eeeaed9a49d22c63d20f26a0e7d7058"
+    },
+    {
+      "path": "src/finance/open_banking_api.py",
+      "bytes": 13459,
+      "sha256": "9feee7a464d92aa14959a705ff4425ffb781b14f71201c0d74776028ba29b0d6"
+    },
+    {
+      "path": "src/finance/open_banking_platform.py",
+      "bytes": 31873,
+      "sha256": "a27af866a487133777758df0aba6e3c9c409370b69b19f7e3a659060c5aab840"
     },
     {
       "path": "src/finance/partner_service.py",
@@ -1728,6 +1788,11 @@
       "sha256": "123b513e41c366f3634ac1d04e06bddcaf5359bfdff86ff995e1a01883220954"
     },
     {
+      "path": "tests/test_open_banking_platform.py",
+      "bytes": 8274,
+      "sha256": "59a1c820a1d1408d3988780ed938429a6fb6d5f2a9cd77865c9690ed8466ca64"
+    },
+    {
       "path": "tests/test_partner_decoupling.py",
       "bytes": 6218,
       "sha256": "ca3661854a27bcb4da6408c221d49d4201e829dc9c6acf2ad670c8dc3d01947a"
@@ -1776,6 +1841,11 @@
       "path": "tools/health_check.py",
       "bytes": 3285,
       "sha256": "33478cb4e5ab4ed49e30d859729b51c73fada864bf0b21d9dfadc31c4e0cda8c"
+    },
+    {
+      "path": "tools/import_open_banking_catalog.py",
+      "bytes": 10229,
+      "sha256": "6cd743dadfe4a10d3c2315288e29ab36b0e08282189f5ad77c7aecca5702f981"
     },
     {
       "path": "tools/index_builder.py",
