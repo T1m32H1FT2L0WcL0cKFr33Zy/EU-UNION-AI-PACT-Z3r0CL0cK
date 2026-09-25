@@ -1,0 +1,87 @@
+{
+  "name": "freezy-cloud",
+  "modules": [
+    {
+      "name": "bios-connect",
+      "type": "bare-metal-control",
+      "action": "redfish-apply",
+      "depends_on": []
+    },
+    {
+      "name": "artifact-keeper",
+      "type": "registry",
+      "action": "compose-up",
+      "depends_on": []
+    },
+    {
+      "name": "forgejo",
+      "type": "git-forge",
+      "action": "compose-up",
+      "depends_on": [
+        "artifact-keeper"
+      ]
+    },
+    {
+      "name": "ipxe-boot-artifacts",
+      "type": "boot-chain",
+      "action": "publish",
+      "depends_on": [
+        "artifact-keeper"
+      ]
+    },
+    {
+      "name": "mcp-gateway",
+      "type": "mcp-gateway",
+      "action": "compose-up",
+      "depends_on": [
+        "forgejo"
+      ]
+    },
+    {
+      "name": "telemetry-stack",
+      "type": "observability",
+      "action": "compose-up",
+      "depends_on": [
+        "artifact-keeper"
+      ]
+    },
+    {
+      "name": "ai-router-litellm",
+      "type": "ai-router",
+      "action": "compose-up",
+      "depends_on": [
+        "mcp-gateway"
+      ]
+    },
+    {
+      "name": "research-datasets",
+      "type": "datasets",
+      "action": "fetch",
+      "depends_on": [
+        "artifact-keeper"
+      ]
+    },
+    {
+      "name": "data-engines",
+      "type": "data-engines",
+      "action": "compose-up",
+      "depends_on": [
+        "artifact-keeper"
+      ]
+    },
+    {
+      "name": "infra-mcp-hub",
+      "type": "mcp-gateway",
+      "action": "compose-up",
+      "depends_on": [
+        "data-engines"
+      ]
+    },
+    {
+      "name": "papers-and-index",
+      "type": "docs",
+      "action": "publish",
+      "depends_on": []
+    }
+  ]
+}
