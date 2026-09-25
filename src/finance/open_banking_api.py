@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hmac
+import html
 import os
 from dataclasses import asdict
 from functools import lru_cache
@@ -10,6 +11,7 @@ from typing import Annotated, Any
 
 import httpx
 from fastapi import APIRouter, Depends, Header, HTTPException, Query, Response
+from fastapi.responses import HTMLResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, Field
 
@@ -265,6 +267,7 @@ def risk_assessment(
         dataset,
         platform.monitor.statuses.get(dataset_id),
         cross_border,
+        platform.alerts.thresholds.critical_risk_score,
     )
     platform.audit("RISK_ASSESSED", principal, {"dataset_id": dataset_id})
     return assessment
@@ -293,6 +296,36 @@ def start_oauth(
         raise HTTPException(status_code=404, detail="OAuth-Provider nicht konfiguriert") from exc
     platform.audit("OAUTH_STARTED", principal, {"provider_id": provider_id})
     return connection
+
+
+@router.get("/oauth/callback", response_class=HTMLResponse)
+async def browser_oauth_callback(
+    platform: Annotated[OpenBankingPlatform, Depends(get_platform)],
+    state: str = Query(min_length=16, max_length=512),
+    code: str | None = Query(default=None, min_length=1, max_length=4096),
+    error: str | None = Query(default=None, max_length=512),
+) -> HTMLResponse:
+    if error or not code:
+        return HTMLResponse(
+            "<h1>Bankverbindung abgebrochen</h1>"
+            "<p>Der Provider hat keine Autorisierung erteilt.</p>",
+            status_code=400,
+        )
+    try:
+        connection = await platform.oauth.complete(state, code)
+    except (KeyError, ValueError, RuntimeError, httpx.HTTPError):
+        return HTMLResponse(
+            "<h1>Bankverbindung fehlgeschlagen</h1>"
+            "<p>Die OAuth-Antwort konnte nicht sicher verarbeitet werden.</p>",
+            status_code=400,
+        )
+    connection_id = html.escape(connection["connection_id"])
+    provider_id = html.escape(connection["provider_id"])
+    return HTMLResponse(
+        "<h1>Bankkonto verbunden</h1>"
+        f"<p>Provider: {provider_id}; Verbindung: {connection_id}</p>"
+        '<p><a href="/open-banking-dashboard/">Zum Dashboard</a></p>'
+    )
 
 
 @router.post("/oauth/callback")

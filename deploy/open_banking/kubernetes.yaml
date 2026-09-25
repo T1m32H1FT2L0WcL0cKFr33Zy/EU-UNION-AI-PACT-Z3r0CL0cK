@@ -7,13 +7,14 @@ data:
   FINANCE_MONITOR_ENABLED: "true"
   FINANCE_MONITOR_INTERVAL_SECONDS: "300"
   FINANCE_MONITOR_BATCH_SIZE: "25"
+  FINANCE_MONITOR_TARGETS: "{}"
 ---
 apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: open-banking
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: open-banking
