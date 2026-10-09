@@ -128,3 +128,68 @@ def test_discovery_distinguishes_real_and_fake_repo():
     fake = asyncio.run(verify_repo("https://github.com/OpenHands/this-repo-does-not-exist-111"))
     assert real.exists and len(real.head_sha) == 40
     assert not fake.exists and fake.exit_code != 0
+
+
+# -- S6 / HCR-NIP: grid orchestration governed by the mesh ControlPlane -------
+
+class _Terminated(Exception):
+    """Raised by the test's terminate callback to observe the mandated exit."""
+
+
+def test_governance_authorized_action_is_audited(tmp_path):
+    from agentic_grid.governance import GridGovernance, build_control_plane, default_grid_identity
+
+    ledger = tmp_path / "ledger.jsonl"
+    gov = GridGovernance(
+        control_plane=build_control_plane(default_grid_identity(), ledger_path=str(ledger)),
+        unauthorized_log=tmp_path / "unauthorized.jsonl",
+    )
+    result = gov.execute_action("grid.run_check", "phase_tests", "run checks")
+    assert result["status"] == "completed"
+    # Identity + Policy + Ledger per action: a ledger entry was recorded.
+    entries = ledger.read_text(encoding="utf-8").splitlines()
+    assert len(entries) == 1
+    import json
+
+    record = json.loads(entries[0])
+    assert record["tool"] == "grid.run_check"
+    assert record["action"] == "phase_tests"
+    assert record["policy_result"]["allowed"] is True
+
+
+def test_governance_unauthorized_agent_is_blocked_and_logged(tmp_path):
+    """Negativtest: a non-approved agent is blocked + logged (§2)."""
+    from agentic_grid.governance import GridGovernance, build_control_plane
+    from mesh.identity import AgentIdentity, AgentRole
+
+    unauth_log = tmp_path / "unauthorized.jsonl"
+    intruder = AgentIdentity(name="intruder", role=AgentRole.READ_ONLY, approved=False)
+    gov = GridGovernance(
+        control_plane=build_control_plane(intruder, ledger_path=str(tmp_path / "ledger.jsonl")),
+        unauthorized_log=unauth_log,
+        terminate=lambda msg: (_ for _ in ()).throw(_Terminated(msg)),
+    )
+    with pytest.raises(_Terminated):
+        gov.execute_action("grid.run_check", "phase_tests", "run checks")
+    # The attempt was logged as UNAUTHORIZED_ATTEMPT.
+    import json
+
+    lines = unauth_log.read_text(encoding="utf-8").splitlines()
+    assert len(lines) == 1
+    record = json.loads(lines[0])
+    assert record["event"] == "UNAUTHORIZED_ATTEMPT"
+    assert record["agent_name"] == "intruder"
+    assert record["tool"] == "grid.run_check"
+
+
+def test_orchestrator_routes_phases_through_control_plane(tmp_path):
+    from agentic_grid.orchestrator import Orchestrator
+
+    orch = Orchestrator(
+        registry=load_registry(),
+        evidence_dir=tmp_path / "evidence",
+        deploy_dir=tmp_path / "deploy",
+    )
+    assert orch.governance.control_plane.identity.approved is True
+    # The governance ledger path is wired to the grid ledger.
+    assert orch.governance.control_plane.ledger.path.name == "grid_explainability_ledger.jsonl"

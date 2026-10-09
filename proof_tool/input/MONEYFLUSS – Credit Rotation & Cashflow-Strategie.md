@@ -131,7 +131,7 @@ Die folgende Tabelle enthält alle eindeutig erkannten URLs in der Reihenfolge i
 | 45 | [https://www.munichre.com/corporate](https://www.munichre.com/corporate) | munichre.com | Reinsurance & Risk Solutions Status: Validiert |
 | 46 | [https://www.generali.com/corporate](https://www.generali.com/corporate) | generali.com | European Insurance Group Status: Validiert |
 | 47 | [https://www.hannoverre.com/corporate](https://www.hannoverre.com/corporate) | hannoverre.com | Reinsurance Solutions Status: Validiert |
-| 48 | [https://www.deutsche-boerse.com/corporate](https://www.deutsche-boerse.com/corporate) | deutsche-boerse.com | Exchange & Financial Markets Status: Validiert |
+| 48 | [https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate](https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate) | [DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com | Exchange & Financial Markets Status: Validiert |
 | 49 | [https://www.euronext.com/corporate](https://www.euronext.com/corporate) | euronext.com | European Exchange & Markets Status: Validiert |
 | 50 | [https://www.londonstockexchange.com/corporate](https://www.londonstockexchange.com/corporate) | londonstockexchange.com | UK Financial Markets Status: Validiert |
 | 51 | [https://www.nasdaq.com/corporate](https://www.nasdaq.com/corporate) | nasdaq.com | US Technology & Financial Markets Status: Validiert |
