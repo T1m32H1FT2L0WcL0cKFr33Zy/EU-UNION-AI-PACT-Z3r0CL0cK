@@ -1,22 +1,29 @@
 {
-  "root": "19",
+  "root": "syncflow",
   "generated_by": "tools/index_builder.py",
-  "files": 561,
-  "binary_files": 27,
-  "lines": 228831,
-  "code_lines": 207089,
-  "blank_lines": 21742,
-  "blocks": 20393,
-  "words": 835793,
-  "characters": 9608812,
-  "bytes": 12634455,
+  "files": 582,
+  "binary_files": 29,
+  "lines": 230944,
+  "code_lines": 208870,
+  "blank_lines": 22074,
+  "blocks": 20701,
+  "words": 844455,
+  "characters": 9694549,
+  "bytes": 12721343,
   "by_category": {
     "root": {
-      "files": 180,
-      "lines": 130196,
-      "blocks": 9879,
-      "words": 376163,
-      "bytes": 4872723
+      "files": 194,
+      "lines": 131460,
+      "blocks": 10007,
+      "words": 380618,
+      "bytes": 4918469
+    },
+    "documentation": {
+      "files": 34,
+      "lines": 37265,
+      "blocks": 651,
+      "words": 102678,
+      "bytes": 1618425
     },
     "concept-corpus": {
       "files": 51,
@@ -24,13 +31,6 @@
       "blocks": 6855,
       "words": 281585,
       "bytes": 5322298
-    },
-    "documentation": {
-      "files": 31,
-      "lines": 36678,
-      "blocks": 497,
-      "words": 99320,
-      "bytes": 1587322
     },
     "finance-core": {
       "files": 57,
@@ -47,18 +47,18 @@
       "bytes": 166334
     },
     "deployment": {
-      "files": 122,
+      "files": 124,
       "lines": 3914,
       "blocks": 551,
       "words": 14455,
-      "bytes": 136684
+      "bytes": 137558
     },
     "tests": {
-      "files": 21,
-      "lines": 3220,
-      "blocks": 470,
-      "words": 9266,
-      "bytes": 108965
+      "files": 22,
+      "lines": 3456,
+      "blocks": 488,
+      "words": 10025,
+      "bytes": 117403
     },
     "tooling": {
       "files": 15,
@@ -96,11 +96,11 @@
       "bytes": 10273
     },
     "skills": {
-      "files": 3,
-      "lines": 170,
-      "blocks": 38,
-      "words": 1170,
-      "bytes": 9240
+      "files": 4,
+      "lines": 196,
+      "blocks": 46,
+      "words": 1260,
+      "bytes": 9967
     },
     "mcp-integration": {
       "files": 2,
@@ -140,18 +140,18 @@
       "bytes": 3904509
     },
     ".py": {
-      "files": 234,
-      "lines": 28154,
-      "blocks": 3743,
-      "words": 91551,
-      "bytes": 986873
+      "files": 248,
+      "lines": 29446,
+      "blocks": 3875,
+      "words": 95990,
+      "bytes": 1033053
     },
     ".md": {
-      "files": 72,
-      "lines": 27975,
-      "blocks": 7204,
-      "words": 147078,
-      "bytes": 1488649
+      "files": 76,
+      "lines": 28597,
+      "blocks": 7368,
+      "words": 150585,
+      "bytes": 1520910
     },
     ".txt": {
       "files": 10,
@@ -161,11 +161,11 @@
       "bytes": 1320772
     },
     ".html": {
-      "files": 36,
-      "lines": 22482,
-      "blocks": 1844,
-      "words": 185740,
-      "bytes": 1611781
+      "files": 37,
+      "lines": 22681,
+      "blocks": 1856,
+      "words": 186456,
+      "bytes": 1619354
     },
     ".sh": {
       "files": 105,
@@ -244,6 +244,20 @@
       "words": 0,
       "bytes": 437
     },
+    ".conf": {
+      "files": 1,
+      "lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "bytes": 494
+    },
+    ".service": {
+      "files": 1,
+      "lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "bytes": 380
+    },
     ".snippet": {
       "files": 3,
       "lines": 0,
@@ -311,19 +325,19 @@
   "top_words": [
     [
       "https",
-      15167
+      15176
     ],
     [
       "code",
-      9939
+      9940
     ],
     [
       "com",
-      9813
+      9814
     ],
     [
       "www",
-      5615
+      5620
     ],
     [
       "url",
@@ -331,7 +345,7 @@
     ],
     [
       "strong",
-      4859
+      4865
     ],
     [
       "github",
@@ -339,31 +353,31 @@
     ],
     [
       "class",
-      4151
+      4174
     ],
     [
       "data",
-      3998
+      4007
     ],
     [
       "json",
-      3813
+      3879
     ],
     [
       "div",
-      3275
+      3277
     ],
     [
       "name",
-      3177
+      3199
     ],
     [
       "null",
-      3123
+      3149
     ],
     [
       "für",
-      2954
+      2993
     ],
     [
       "finance",
@@ -371,55 +385,55 @@
     ],
     [
       "type",
-      2739
+      2751
     ],
     [
       "str",
-      2545
+      2643
     ],
     [
       "ist",
-      2432
+      2445
     ],
     [
       "org",
-      2356
-    ],
-    [
-      "return",
-      2277
+      2378
     ],
     [
       "status",
-      2273
+      2338
     ],
     [
-      "src",
-      2081
+      "return",
+      2337
     ],
     [
       "import",
-      1999
+      2091
     ],
     [
-      "ein",
-      1909
+      "src",
+      2089
     ],
     [
       "def",
-      1889
+      1975
+    ],
+    [
+      "ein",
+      1927
+    ],
+    [
+      "true",
+      1898
     ],
     [
       "mit",
-      1876
+      1891
     ],
     [
       "license",
       1868
-    ],
-    [
-      "true",
-      1852
     ],
     [
       "account",
@@ -427,27 +441,31 @@
     ],
     [
       "auf",
-      1739
+      1746
     ],
     [
       "oder",
-      1658
+      1690
+    ],
+    [
+      "eine",
+      1640
+    ],
+    [
+      "als",
+      1626
     ],
     [
       "live",
-      1621
+      1623
     ],
     [
       "open-banking",
       1618
     ],
     [
-      "als",
-      1602
-    ],
-    [
-      "eine",
-      1601
+      "agent",
+      1573
     ],
     [
       "open-banking-tracker-data",
@@ -462,12 +480,8 @@
       1548
     ],
     [
-      "agent",
-      1525
-    ],
-    [
       "von",
-      1412
+      1419
     ],
     [
       "deploy",
@@ -475,23 +489,23 @@
     ],
     [
       "api",
-      1339
+      1356
     ],
     [
       "system",
-      1317
-    ],
-    [
-      "log",
-      1269
+      1330
     ],
     [
       "path",
-      1267
+      1289
+    ],
+    [
+      "log",
+      1272
     ],
     [
       "evidence",
-      1264
+      1266
     ],
     [
       "domain",
@@ -499,11 +513,15 @@
     ],
     [
       "slice",
-      1256
+      1257
     ],
     [
       "html",
-      1250
+      1255
+    ],
+    [
+      "text",
+      1221
     ],
     [
       "jurisdiction",
@@ -514,8 +532,8 @@
       1200
     ],
     [
-      "text",
-      1194
+      "app",
+      1198
     ],
     [
       "portal",
@@ -524,10 +542,6 @@
     [
       "risk_tier",
       1179
-    ],
-    [
-      "app",
-      1173
     ],
     [
       "tags",
@@ -543,7 +557,7 @@
     ],
     [
       "tools",
-      1153
+      1154
     ],
     [
       "data_types",
@@ -814,6 +828,87 @@
           "lines": 6,
           "words": 23,
           "heading": "```"
+        }
+      ]
+    },
+    {
+      "path": ".agents/skills/syncflow-proof/SKILL.md",
+      "category": "skills",
+      "suffix": ".md",
+      "bytes": 727,
+      "lines": 26,
+      "code_lines": 19,
+      "blank_lines": 7,
+      "blocks": 8,
+      "words": 90,
+      "unique_words": 38,
+      "characters": 727,
+      "sha256": "44e85c897b5bb22381d44d72033ff00763f341e6f48f8afcf70fc8da16461d0c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 4,
+          "lines": 4,
+          "words": 13,
+          "heading": "---"
+        },
+        {
+          "index": 2,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 2,
+          "heading": "# SyncFlow Proof-of-Function"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 6,
+          "heading": "Run the seeded FastAPI demo with:"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 7,
+          "heading": "```bash"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 6,
+          "heading": "Generate the in-process proof report with:"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 18,
+          "lines": 3,
+          "words": 11,
+          "heading": "```bash"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 11,
+          "heading": "The protected agent uses a Unix socket and reads stop PINs interactively:"
+        },
+        {
+          "index": 8,
+          "start_line": 22,
+          "end_line": 26,
+          "lines": 5,
+          "words": 34,
+          "heading": "```bash"
         }
       ]
     },
@@ -2267,15 +2362,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 5863,
-      "lines": 136,
-      "code_lines": 107,
-      "blank_lines": 29,
-      "blocks": 30,
-      "words": 699,
-      "unique_words": 367,
-      "characters": 5834,
-      "sha256": "99724ebef05cb7f38c98c2a4bad171f9d5a5032bb2fe27df8f65ba81550d6478",
+      "bytes": 6294,
+      "lines": 145,
+      "code_lines": 114,
+      "blank_lines": 31,
+      "blocks": 32,
+      "words": 758,
+      "unique_words": 383,
+      "characters": 6265,
+      "sha256": "8a5d5de0191a1a2128f05d3b869138268484240daa8479e2d919ca12903ef655",
       "binary": false,
       "block_index": [
         {
@@ -2465,55 +2560,71 @@
         {
           "index": 24,
           "start_line": 103,
-          "end_line": 112,
+          "end_line": 103,
+          "lines": 1,
+          "words": 3,
+          "heading": "## SyncFlow Proof-of-Function Tool"
+        },
+        {
+          "index": 25,
+          "start_line": 105,
+          "end_line": 110,
+          "lines": 6,
+          "words": 56,
+          "heading": "Run the seeded SyncFlow API with `PYTHONPATH=src python -m syncflow serve --port 8080`."
+        },
+        {
+          "index": 26,
+          "start_line": 112,
+          "end_line": 121,
           "lines": 10,
           "words": 37,
           "heading": "```bash"
         },
         {
-          "index": 25,
-          "start_line": 114,
-          "end_line": 116,
+          "index": 27,
+          "start_line": 123,
+          "end_line": 125,
           "lines": 3,
           "words": 31,
           "heading": "Run the gate in this order: redaction, complete build, index generation and"
         },
         {
-          "index": 26,
-          "start_line": 118,
-          "end_line": 121,
+          "index": 28,
+          "start_line": 127,
+          "end_line": 130,
           "lines": 4,
           "words": 31,
           "heading": "Runtime credentials are read from the environment and never serialized into"
         },
         {
-          "index": 27,
-          "start_line": 123,
-          "end_line": 123,
+          "index": 29,
+          "start_line": 132,
+          "end_line": 132,
           "lines": 1,
           "words": 3,
           "heading": "## Open Banking Observability"
         },
         {
-          "index": 28,
-          "start_line": 125,
-          "end_line": 128,
+          "index": 30,
+          "start_line": 134,
+          "end_line": 137,
           "lines": 4,
           "words": 36,
           "heading": "The German-language Open Banking control plane adds a validated 777-record"
         },
         {
-          "index": 29,
-          "start_line": 130,
-          "end_line": 134,
+          "index": 31,
+          "start_line": 139,
+          "end_line": 143,
           "lines": 5,
           "words": 14,
           "heading": "```bash"
         },
         {
-          "index": 30,
-          "start_line": 136,
-          "end_line": 136,
+          "index": 32,
+          "start_line": 145,
+          "end_line": 145,
           "lines": 1,
           "words": 7,
           "heading": "Integration and cloud deployment: `docs/open_banking_platform_de.md`."
@@ -15072,6 +15183,38 @@
       ]
     },
     {
+      "path": "deploy/syncflow/org.syncflow.Agent.conf",
+      "category": "deployment",
+      "suffix": ".conf",
+      "bytes": 494,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "543e6f3d5eab8ef0d20935951e15b7a64257074bc1a6461a125e923fa1530139",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "deploy/syncflow/syncflow-agent.service",
+      "category": "deployment",
+      "suffix": ".service",
+      "bytes": 380,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "5c4f84c07002fc7c3d7a7302977fce4f39c736e053a34dc6c033a5e814950fa9",
+      "binary": true,
+      "block_index": []
+    },
+    {
       "path": "deploy/tinkerbell/evidence/PROOF.md",
       "category": "deployment",
       "suffix": ".md",
@@ -15910,7 +16053,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412",
+      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85",
       "binary": false,
       "block_index": [
         {
@@ -18556,7 +18699,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "74822d42020ba56a8ebe5eaefeab3e3c39e1c248f35f2c9a6ce0c591fafcfb4a",
+      "sha256": "460f777c2eec897d73647cb0cbf5f7991d0de9bba0c7d2ccd355592bfee01a87",
       "binary": false,
       "block_index": [
         {
@@ -18840,7 +18983,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412",
+      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85",
       "binary": false,
       "block_index": [
         {
@@ -20767,7 +20910,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "3be11e3951c951b4b98891b94f9cf82ad5f3cd02f362398459939873a827a4a4",
+      "sha256": "0c8dfeac02303a6338fc6644f151b388983c009ff8ffea7ed4752cc3c8773ab9",
       "binary": false,
       "block_index": [
         {
@@ -20784,7 +20927,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T03:06:08.528807+00:00."
+          "heading": "Generated at 2026-10-09T03:09:35.287078+00:00."
         },
         {
           "index": 3,
@@ -20833,6 +20976,1289 @@
           "lines": 3,
           "words": 28,
           "heading": "- No proprietary or classified material is embedded."
+        }
+      ]
+    },
+    {
+      "path": "docs/syncflow/CONCEPT.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 14523,
+      "lines": 218,
+      "code_lines": 164,
+      "blank_lines": 54,
+      "blocks": 55,
+      "words": 1576,
+      "unique_words": 845,
+      "characters": 14369,
+      "sha256": "09f5128baaf36c811500d2912b71d7db1c7dab06261a86d3ad90c87723ff907b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# SyncFlow: Launch-Set und technisches Gesamtkonzept"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Status und Quellenlage"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 84,
+          "heading": "Dieses Paket enthält drei Launch-Visuals sowie eine technische Konzeptfassung für die von dir genannten Funktionen **Pic"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Launch-Set"
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 31,
+          "heading": "Das Set besteht aus einem Hauptposter, einem Feature-Vergleichsposter und einer Kunden-Feedback-Karte. Die Gestaltung nu"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 13,
+          "lines": 3,
+          "words": 49,
+          "heading": "- **Hauptposter:** Positioniert SyncFlow mit dem Kernversprechen „Projekte, die im Fluss bleiben.“"
+        },
+        {
+          "index": 7,
+          "start_line": 15,
+          "end_line": 15,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Produktkonzept"
+        },
+        {
+          "index": 8,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 29,
+          "heading": "SyncFlow ist als zentraler Projektarbeitsplatz gedacht, in dem Aufgaben, Statusänderungen und Kontextinformationen in Ec"
+        },
+        {
+          "index": 9,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 58,
+          "heading": "Der **PIP-Modus** hält eine kompakte, verschiebbare SyncFlow-Ansicht über anderen Fenstern sichtbar. Er eignet sich für "
+        },
+        {
+          "index": 10,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 55,
+          "heading": "Der **Favorite Task Pin to Taskbar** markiert eine Aufgabe als dauerhaft priorisiert. Die Task-ID wird lokal gecacht und"
+        },
+        {
+          "index": 11,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 4,
+          "heading": "## Hierarchische Modul- und Sicherheitsarchitektur"
+        },
+        {
+          "index": 12,
+          "start_line": 25,
+          "end_line": 25,
+          "lines": 1,
+          "words": 39,
+          "heading": "Die Architektur folgt vier Ebenen. Die Präsentationsebene enthält Web-App, PIP-Overlay und Desktop-Shell. Die Domänenebe"
+        },
+        {
+          "index": 13,
+          "start_line": 27,
+          "end_line": 48,
+          "lines": 22,
+          "words": 71,
+          "heading": "```mermaid"
+        },
+        {
+          "index": 14,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 1,
+          "heading": "### Sicherheitsmodell"
+        },
+        {
+          "index": 15,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 44,
+          "heading": "Jede Anfrage trägt einen Mandantenkontext. Der Policy-Service prüft die Kombination aus Benutzer, Organisation, Rolle, R"
+        },
+        {
+          "index": 16,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 50,
+          "heading": "Ereignisse werden mit einer eindeutigen Event-ID, Mandanten-ID, Ressource, Version und Zeitmarke versehen. Clients akzep"
+        },
+        {
+          "index": 17,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 34,
+          "heading": "PIP-Inhalte dürfen keine vertraulichen Daten in System- oder Browser-Screenshots unkontrolliert vervielfältigen. Deshalb"
+        },
+        {
+          "index": 18,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Empfohlene technische Module"
+        },
+        {
+          "index": 19,
+          "start_line": 60,
+          "end_line": 67,
+          "lines": 8,
+          "words": 60,
+          "heading": "| Modul | Verantwortung | Schnittstelle | Persistenz |"
+        },
+        {
+          "index": 20,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Installationsmodule"
+        },
+        {
+          "index": 21,
+          "start_line": 71,
+          "end_line": 71,
+          "lines": 1,
+          "words": 18,
+          "heading": "Die folgenden Befehle sind ein Referenzgerüst. Sie müssen an die tatsächlich ausgewählten Repositories, Versionen und Li"
+        },
+        {
+          "index": 22,
+          "start_line": 73,
+          "end_line": 75,
+          "lines": 3,
+          "words": 7,
+          "heading": "```bash"
+        },
+        {
+          "index": 23,
+          "start_line": 77,
+          "end_line": 79,
+          "lines": 3,
+          "words": 19,
+          "heading": "# 2. Anwendungsschichten initialisieren"
+        },
+        {
+          "index": 24,
+          "start_line": 81,
+          "end_line": 84,
+          "lines": 4,
+          "words": 15,
+          "heading": "# 3. Gemeinsame Pakete"
+        },
+        {
+          "index": 25,
+          "start_line": 86,
+          "end_line": 102,
+          "lines": 17,
+          "words": 33,
+          "heading": "# 4. Datenbank und lokale Infrastruktur"
+        },
+        {
+          "index": 26,
+          "start_line": 104,
+          "end_line": 104,
+          "lines": 1,
+          "words": 3,
+          "heading": "docker compose up -d"
+        },
+        {
+          "index": 27,
+          "start_line": 106,
+          "end_line": 110,
+          "lines": 5,
+          "words": 18,
+          "heading": "# 5. Schema, Migration und lokale Entwicklung"
+        },
+        {
+          "index": 28,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 3,
+          "heading": "### Beispiel für Domänenereignisse"
+        },
+        {
+          "index": 29,
+          "start_line": 114,
+          "end_line": 126,
+          "lines": 13,
+          "words": 33,
+          "heading": "```ts"
+        },
+        {
+          "index": 30,
+          "start_line": 128,
+          "end_line": 128,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Beispiel für den Favorite-Task-Endpunkt"
+        },
+        {
+          "index": 31,
+          "start_line": 130,
+          "end_line": 133,
+          "lines": 4,
+          "words": 11,
+          "heading": "```http"
+        },
+        {
+          "index": 32,
+          "start_line": 135,
+          "end_line": 140,
+          "lines": 6,
+          "words": 6,
+          "heading": "{"
+        },
+        {
+          "index": 33,
+          "start_line": 142,
+          "end_line": 142,
+          "lines": 1,
+          "words": 39,
+          "heading": "Der Server prüft zuerst den Tenant Scope und die Berechtigung auf die Aufgabe. Danach wird die Präferenz idempotent gesp"
+        },
+        {
+          "index": 34,
+          "start_line": 144,
+          "end_line": 144,
+          "lines": 1,
+          "words": 1,
+          "heading": "## PIP-Funktionsablauf"
+        },
+        {
+          "index": 35,
+          "start_line": 146,
+          "end_line": 151,
+          "lines": 6,
+          "words": 58,
+          "heading": "1. Der Benutzer wählt eine Aufgabe und aktiviert **PIP-Fokusfenster**."
+        },
+        {
+          "index": 36,
+          "start_line": 153,
+          "end_line": 153,
+          "lines": 1,
+          "words": 6,
+          "heading": "## Übernommene Architekturgedanken aus der bereitgestellten Datei"
+        },
+        {
+          "index": 37,
+          "start_line": 155,
+          "end_line": 155,
+          "lines": 1,
+          "words": 20,
+          "heading": "Die bereitgestellte Datei konkretisiert die Sicherheitsarchitektur als ereignisgesteuerte, mehrschichtige Struktur. Für "
+        },
+        {
+          "index": 38,
+          "start_line": 157,
+          "end_line": 162,
+          "lines": 6,
+          "words": 87,
+          "heading": "| Ursprüngliche Ebene | SyncFlow-Übertragung | Produktgrenze |"
+        },
+        {
+          "index": 39,
+          "start_line": 164,
+          "end_line": 164,
+          "lines": 1,
+          "words": 48,
+          "heading": "Die Quelldatei beschreibt außerdem eine **entkoppelte Hintergrundausführung**. Für SyncFlow bedeutet dies: Das Schließen"
+        },
+        {
+          "index": 40,
+          "start_line": 166,
+          "end_line": 166,
+          "lines": 1,
+          "words": 64,
+          "heading": "Wichtig ist die Sicherheitsabgrenzung: Eine PIN darf nicht als Klartext, nicht als fest codierter Standardwert und nicht"
+        },
+        {
+          "index": 41,
+          "start_line": 168,
+          "end_line": 168,
+          "lines": 1,
+          "words": 5,
+          "heading": "### Referenz für einen sicheren Service-Lifecycle"
+        },
+        {
+          "index": 42,
+          "start_line": 170,
+          "end_line": 176,
+          "lines": 7,
+          "words": 35,
+          "heading": "```text"
+        },
+        {
+          "index": 43,
+          "start_line": 178,
+          "end_line": 178,
+          "lines": 1,
+          "words": 69,
+          "heading": "Die Quelldatei enthält ein Python-/D-Bus-/Systemd-Beispiel. Dieses ist als Referenz für das Lifecycle-Muster nützlich, m"
+        },
+        {
+          "index": 44,
+          "start_line": 180,
+          "end_line": 180,
+          "lines": 1,
+          "words": 3,
+          "heading": "### Installationshinweis für Linux-Desktop-Agenten"
+        },
+        {
+          "index": 45,
+          "start_line": 182,
+          "end_line": 185,
+          "lines": 4,
+          "words": 17,
+          "heading": "```bash"
+        },
+        {
+          "index": 46,
+          "start_line": 187,
+          "end_line": 189,
+          "lines": 3,
+          "words": 28,
+          "heading": "# Nicht mit einer Demo-PIN arbeiten. Secret Store und Service-User zuerst anlegen."
+        },
+        {
+          "index": 47,
+          "start_line": 191,
+          "end_line": 195,
+          "lines": 5,
+          "words": 30,
+          "heading": "# Danach Service-Unit und D-Bus-Policy aus dem gehärteten Deployment-Repository installieren."
+        },
+        {
+          "index": 48,
+          "start_line": 197,
+          "end_line": 197,
+          "lines": 1,
+          "words": 51,
+          "heading": "Die XML-Policy aus der Quelldatei darf nicht unverändert übernommen werden, weil die dortige Default-Regel allen Systemb"
+        },
+        {
+          "index": 49,
+          "start_line": 199,
+          "end_line": 199,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Qualitäts- und Betriebsanforderungen"
+        },
+        {
+          "index": 50,
+          "start_line": 201,
+          "end_line": 201,
+          "lines": 1,
+          "words": 35,
+          "heading": "Die erste produktionsnahe Version sollte Mandantentrennung, Rollenprüfung, idempotente Präferenz-Updates, Wiederverbindu"
+        },
+        {
+          "index": 51,
+          "start_line": 203,
+          "end_line": 203,
+          "lines": 1,
+          "words": 38,
+          "heading": "Der Begriff **„Top Repository“** sollte nicht allein über Sterne bewertet werden. Für die Auswahl zählen aktuelle Releas"
+        },
+        {
+          "index": 52,
+          "start_line": 205,
+          "end_line": 205,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Offene Punkte"
+        },
+        {
+          "index": 53,
+          "start_line": 207,
+          "end_line": 207,
+          "lines": 1,
+          "words": 67,
+          "heading": "Der Inhalt der bereitgestellten Datei ist nun inhaltlich und mit klarer Quellenabgrenzung integriert. Eine 1:1-Übernahme"
+        },
+        {
+          "index": 54,
+          "start_line": 209,
+          "end_line": 209,
+          "lines": 1,
+          "words": 1,
+          "heading": "## References"
+        },
+        {
+          "index": 55,
+          "start_line": 211,
+          "end_line": 218,
+          "lines": 8,
+          "words": 76,
+          "heading": "[1]: https://share.gemini.google/RqKPFmW27Ugx \"Bereitgestellter Gemini-Share-Link\""
+        }
+      ]
+    },
+    {
+      "path": "docs/syncflow/PROOF.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 1748,
+      "lines": 30,
+      "code_lines": 28,
+      "blank_lines": 2,
+      "blocks": 3,
+      "words": 193,
+      "unique_words": 101,
+      "characters": 1734,
+      "sha256": "2152b5cc7b038d243f38feee021f9c3e0a98eb0758717e514da7b0ee89046ee5",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "# SyncFlow Proof-of-Function"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 11,
+          "heading": "- Generated (UTC): `2026-09-16T04:08:15.611498+00:00`"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 30,
+          "lines": 23,
+          "words": 180,
+          "heading": "| Check | Result | Evidence |"
+        }
+      ]
+    },
+    {
+      "path": "docs/syncflow/SOURCE_SECURITY_ARCHITECTURE.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 14832,
+      "lines": 339,
+      "code_lines": 244,
+      "blank_lines": 95,
+      "blocks": 96,
+      "words": 1589,
+      "unique_words": 663,
+      "characters": 14738,
+      "sha256": "44268e4bff2a30ff9762ba4b8aba60fdfbfe03e63d87ae464baec00c2a171ead",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "> From: https://gemini.google.com/app/a68109eee5011b28"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 2,
+          "heading": "# you asked"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 2,
+          "heading": "message time: 2026-09-16 04:11:28"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 155,
+          "heading": "Die Modul-Funktionalitätsebene, zum Beispiel wenn man ankommt oder sowas als Begrüßungsmodul angesehen wird oder als ein"
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 2,
+          "heading": "# gemini response"
+        },
+        {
+          "index": 7,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 20,
+          "heading": "Das beschriebene Konzept entspricht einer **ereignisgesteuerten, mehrschichtigen Modul-Architektur**, bei der Sicherheit"
+        },
+        {
+          "index": 8,
+          "start_line": 15,
+          "end_line": 17,
+          "lines": 3,
+          "words": 36,
+          "heading": "**1. Access & Proximity Layer (Zugangs- und Interaktionsmodul)**"
+        },
+        {
+          "index": 9,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 36,
+          "heading": "**2. Contextual Risk & Environment Layer (Umwelt- und Warnmodul)**"
+        },
+        {
+          "index": 10,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 39,
+          "heading": "**3. State & Telemetry Layer (Positions- und Statusmodul)**"
+        },
+        {
+          "index": 11,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 62,
+          "heading": "**4. Ultra-Low-Power Security Reserve Layer (Sicherheits- & Notstrom-Reservenmodul)**"
+        },
+        {
+          "index": 12,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 31,
+          "heading": "Durch diese Aufteilung wird die Sicherheit zur **unterbrechungsfreien Basisfunktion**: Höhere Anwendungsebenen (wie UI o"
+        },
+        {
+          "index": 13,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 14,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 2,
+          "heading": "# you asked"
+        },
+        {
+          "index": 15,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 2,
+          "heading": "message time: 2026-09-16 04:11:28"
+        },
+        {
+          "index": 16,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 61,
+          "heading": "Und eben so eine Art Funktionalitätsebene, dass man diese Sachen auch snoozen kann bzw. als Hintergrundfunktion berechne"
+        },
+        {
+          "index": 17,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 18,
+          "start_line": 43,
+          "end_line": 43,
+          "lines": 1,
+          "words": 2,
+          "heading": "# gemini response"
+        },
+        {
+          "index": 19,
+          "start_line": 45,
+          "end_line": 45,
+          "lines": 1,
+          "words": 31,
+          "heading": "Dieses Konzept beschreibt das **Decoupled Service Lifecycle & Protected Termination Pattern**, bei dem die grafische Ben"
+        },
+        {
+          "index": 20,
+          "start_line": 47,
+          "end_line": 47,
+          "lines": 1,
+          "words": 5,
+          "heading": "**Architektur-Ebenen der Hintergrund- und Snooze-Logik**"
+        },
+        {
+          "index": 21,
+          "start_line": 49,
+          "end_line": 54,
+          "lines": 6,
+          "words": 62,
+          "heading": "| Schicht | Funktion | Sicherheits- & Laufzeit-Verhalten |"
+        },
+        {
+          "index": 22,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 3,
+          "heading": "**Funktionsweise im Detail**"
+        },
+        {
+          "index": 23,
+          "start_line": 58,
+          "end_line": 63,
+          "lines": 6,
+          "words": 103,
+          "heading": "* **Entkoppelte Hintergrundausführung (Headless Service):** Das Schließen der App beendet nur die Rendering-Schnittstell"
+        },
+        {
+          "index": 24,
+          "start_line": 65,
+          "end_line": 65,
+          "lines": 1,
+          "words": 21,
+          "heading": "Dadurch wird verhindert, dass kritische Überwachungs- und Ortungsfunktionen versehentlich, durch Malicious Code ohne erh"
+        },
+        {
+          "index": 25,
+          "start_line": 67,
+          "end_line": 67,
+          "lines": 1,
+          "words": 26,
+          "heading": "<FollowUp label=\"Möchtest du eine beispielhafte Implementierung eines PIN-geschützten Daemon-Services sehen?\" query=\"Ers"
+        },
+        {
+          "index": 26,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 27,
+          "start_line": 71,
+          "end_line": 71,
+          "lines": 1,
+          "words": 2,
+          "heading": "# you asked"
+        },
+        {
+          "index": 28,
+          "start_line": 73,
+          "end_line": 73,
+          "lines": 1,
+          "words": 2,
+          "heading": "message time: 2026-09-16 04:11:28"
+        },
+        {
+          "index": 29,
+          "start_line": 75,
+          "end_line": 75,
+          "lines": 1,
+          "words": 14,
+          "heading": "Erstelle mir ein vollständiges Python/Systemd-Skriptbeispiel für einen Hintergrunddienst mit D-Bus-IPC und PIN-geschützt"
+        },
+        {
+          "index": 30,
+          "start_line": 77,
+          "end_line": 77,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 31,
+          "start_line": 79,
+          "end_line": 79,
+          "lines": 1,
+          "words": 2,
+          "heading": "# gemini response"
+        },
+        {
+          "index": 32,
+          "start_line": 81,
+          "end_line": 81,
+          "lines": 1,
+          "words": 16,
+          "heading": "Das folgende Beispiel zeigt eine vollständige Implementierung des geschützten Hintergrunddienstes mit **Python**, **D-Bu"
+        },
+        {
+          "index": 33,
+          "start_line": 83,
+          "end_line": 83,
+          "lines": 1,
+          "words": 4,
+          "heading": "**1. Der Hintergrund-Daemon (`protected_daemon.py`)**"
+        },
+        {
+          "index": 34,
+          "start_line": 85,
+          "end_line": 85,
+          "lines": 1,
+          "words": 34,
+          "heading": "Der Service läuft in einer Event-Loop auf dem D-Bus. Er nimmt Befehle wie `GetStatus`, `Snooze` und `StopDaemon` entgege"
+        },
+        {
+          "index": 35,
+          "start_line": 87,
+          "end_line": 95,
+          "lines": 9,
+          "words": 27,
+          "heading": "```python"
+        },
+        {
+          "index": 36,
+          "start_line": 97,
+          "end_line": 98,
+          "lines": 2,
+          "words": 12,
+          "heading": "# SHA-256 Hash der erforderlichen PIN (Standard: \"1234\")"
+        },
+        {
+          "index": 37,
+          "start_line": 100,
+          "end_line": 102,
+          "lines": 3,
+          "words": 12,
+          "heading": "DBUS_BUS_NAME = \"org.protected.SecurityDaemon\""
+        },
+        {
+          "index": 38,
+          "start_line": 104,
+          "end_line": 110,
+          "lines": 7,
+          "words": 28,
+          "heading": "class SecurityDaemon(dbus.service.Object):"
+        },
+        {
+          "index": 39,
+          "start_line": 112,
+          "end_line": 117,
+          "lines": 6,
+          "words": 32,
+          "heading": "@dbus.service.method(DBUS_INTERFACE, in_signature=\"i\", out_signature=\"s\")"
+        },
+        {
+          "index": 40,
+          "start_line": 119,
+          "end_line": 128,
+          "lines": 10,
+          "words": 47,
+          "heading": "@dbus.service.method(DBUS_INTERFACE, out_signature=\"s\")"
+        },
+        {
+          "index": 41,
+          "start_line": 130,
+          "end_line": 133,
+          "lines": 4,
+          "words": 23,
+          "heading": "@dbus.service.method(DBUS_INTERFACE, in_signature=\"s\", out_signature=\"b\")"
+        },
+        {
+          "index": 42,
+          "start_line": 135,
+          "end_line": 144,
+          "lines": 10,
+          "words": 38,
+          "heading": "if provided_hash == PIN_HASH:"
+        },
+        {
+          "index": 43,
+          "start_line": 146,
+          "end_line": 150,
+          "lines": 5,
+          "words": 22,
+          "heading": "def main():"
+        },
+        {
+          "index": 44,
+          "start_line": 152,
+          "end_line": 153,
+          "lines": 2,
+          "words": 12,
+          "heading": "daemon = SecurityDaemon(bus, loop)"
+        },
+        {
+          "index": 45,
+          "start_line": 155,
+          "end_line": 158,
+          "lines": 4,
+          "words": 16,
+          "heading": "try:"
+        },
+        {
+          "index": 46,
+          "start_line": 160,
+          "end_line": 162,
+          "lines": 3,
+          "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        },
+        {
+          "index": 47,
+          "start_line": 164,
+          "end_line": 164,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 48,
+          "start_line": 166,
+          "end_line": 166,
+          "lines": 1,
+          "words": 7,
+          "heading": "**2. Der CLI-Client für Anwender / Frontend (`cli_client.py`)**"
+        },
+        {
+          "index": 49,
+          "start_line": 168,
+          "end_line": 168,
+          "lines": 1,
+          "words": 17,
+          "heading": "Über diesen Client kann die App/UI geschlossen werden, während Steuerbefehle sicher an den Daemon geschickt werden."
+        },
+        {
+          "index": 50,
+          "start_line": 170,
+          "end_line": 173,
+          "lines": 4,
+          "words": 9,
+          "heading": "```python"
+        },
+        {
+          "index": 51,
+          "start_line": 175,
+          "end_line": 177,
+          "lines": 3,
+          "words": 12,
+          "heading": "DBUS_BUS_NAME = \"org.protected.SecurityDaemon\""
+        },
+        {
+          "index": 52,
+          "start_line": 179,
+          "end_line": 180,
+          "lines": 2,
+          "words": 12,
+          "heading": "def print_usage():"
+        },
+        {
+          "index": 53,
+          "start_line": 182,
+          "end_line": 185,
+          "lines": 4,
+          "words": 9,
+          "heading": "def main():"
+        },
+        {
+          "index": 54,
+          "start_line": 187,
+          "end_line": 193,
+          "lines": 7,
+          "words": 27,
+          "heading": "try:"
+        },
+        {
+          "index": 55,
+          "start_line": 195,
+          "end_line": 195,
+          "lines": 1,
+          "words": 4,
+          "heading": "cmd = sys.argv[1].lower()"
+        },
+        {
+          "index": 56,
+          "start_line": 197,
+          "end_line": 199,
+          "lines": 3,
+          "words": 7,
+          "heading": "try:"
+        },
+        {
+          "index": 57,
+          "start_line": 201,
+          "end_line": 203,
+          "lines": 3,
+          "words": 16,
+          "heading": "elif cmd == \"snooze\":"
+        },
+        {
+          "index": 58,
+          "start_line": 205,
+          "end_line": 211,
+          "lines": 7,
+          "words": 30,
+          "heading": "elif cmd == \"stop\":"
+        },
+        {
+          "index": 59,
+          "start_line": 213,
+          "end_line": 214,
+          "lines": 2,
+          "words": 2,
+          "heading": "else:"
+        },
+        {
+          "index": 60,
+          "start_line": 216,
+          "end_line": 217,
+          "lines": 2,
+          "words": 9,
+          "heading": "except dbus.exceptions.DBusException as e:"
+        },
+        {
+          "index": 61,
+          "start_line": 219,
+          "end_line": 221,
+          "lines": 3,
+          "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        },
+        {
+          "index": 62,
+          "start_line": 223,
+          "end_line": 223,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 63,
+          "start_line": 225,
+          "end_line": 225,
+          "lines": 1,
+          "words": 4,
+          "heading": "**3. Systemd Unit-Datei (`protected-daemon.service`)**"
+        },
+        {
+          "index": 64,
+          "start_line": 227,
+          "end_line": 227,
+          "lines": 1,
+          "words": 19,
+          "heading": "Speichere diese Datei unter `~/.config/systemd/user/protected-daemon.service` (für User-Session) oder `/etc/systemd/syst"
+        },
+        {
+          "index": 65,
+          "start_line": 229,
+          "end_line": 232,
+          "lines": 4,
+          "words": 13,
+          "heading": "```ini"
+        },
+        {
+          "index": 66,
+          "start_line": 234,
+          "end_line": 238,
+          "lines": 5,
+          "words": 15,
+          "heading": "[Service]"
+        },
+        {
+          "index": 67,
+          "start_line": 240,
+          "end_line": 243,
+          "lines": 4,
+          "words": 7,
+          "heading": "# Prozess-Härtung"
+        },
+        {
+          "index": 68,
+          "start_line": 245,
+          "end_line": 247,
+          "lines": 3,
+          "words": 4,
+          "heading": "[Install]"
+        },
+        {
+          "index": 69,
+          "start_line": 249,
+          "end_line": 249,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 70,
+          "start_line": 251,
+          "end_line": 251,
+          "lines": 1,
+          "words": 3,
+          "heading": "**Testen der Funktionalität**"
+        },
+        {
+          "index": 71,
+          "start_line": 253,
+          "end_line": 257,
+          "lines": 5,
+          "words": 44,
+          "heading": "1. Daemon in Terminal 1 starten: `python3 protected_daemon.py`"
+        },
+        {
+          "index": 72,
+          "start_line": 259,
+          "end_line": 259,
+          "lines": 1,
+          "words": 37,
+          "heading": "<FollowUp label=\"Möchtest du die passende D-Bus Policy XML-Konfiguration sehen, um den Dienst vom Session-Bus auf den Sy"
+        },
+        {
+          "index": 73,
+          "start_line": 261,
+          "end_line": 261,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 74,
+          "start_line": 263,
+          "end_line": 263,
+          "lines": 1,
+          "words": 2,
+          "heading": "# you asked"
+        },
+        {
+          "index": 75,
+          "start_line": 265,
+          "end_line": 265,
+          "lines": 1,
+          "words": 2,
+          "heading": "message time: 2026-09-16 04:11:28"
+        },
+        {
+          "index": 76,
+          "start_line": 267,
+          "end_line": 267,
+          "lines": 1,
+          "words": 16,
+          "heading": "Erstelle mir die D-Bus XML Policy Datei für den System Bus Betrieb unter /etc/dbus-1/system.d/."
+        },
+        {
+          "index": 77,
+          "start_line": 269,
+          "end_line": 269,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 78,
+          "start_line": 271,
+          "end_line": 271,
+          "lines": 1,
+          "words": 2,
+          "heading": "# gemini response"
+        },
+        {
+          "index": 79,
+          "start_line": 273,
+          "end_line": 273,
+          "lines": 1,
+          "words": 15,
+          "heading": "Die D-Bus-Konfigurationsdatei muss als Root unter `/etc/dbus-1/system.d/org.protected.SecurityDaemon.conf` angelegt werd"
+        },
+        {
+          "index": 80,
+          "start_line": 275,
+          "end_line": 278,
+          "lines": 4,
+          "words": 19,
+          "heading": "```xml"
+        },
+        {
+          "index": 81,
+          "start_line": 280,
+          "end_line": 285,
+          "lines": 6,
+          "words": 29,
+          "heading": "<!-- Nur 'root' (oder ein dedizierter Service-User) darf den Dienst-Namen beanspruchen -->"
+        },
+        {
+          "index": 82,
+          "start_line": 287,
+          "end_line": 292,
+          "lines": 6,
+          "words": 30,
+          "heading": "<!-- Alle Systembenutzer dürfen Aufrufe an den Dienst senden und Antworten empfangen -->"
+        },
+        {
+          "index": 83,
+          "start_line": 294,
+          "end_line": 295,
+          "lines": 2,
+          "words": 1,
+          "heading": "</busconfig>"
+        },
+        {
+          "index": 84,
+          "start_line": 297,
+          "end_line": 297,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 85,
+          "start_line": 299,
+          "end_line": 299,
+          "lines": 1,
+          "words": 5,
+          "heading": "**Erforderliche Code-Anpassungen für den System-Bus-Betrieb**"
+        },
+        {
+          "index": 86,
+          "start_line": 301,
+          "end_line": 301,
+          "lines": 1,
+          "words": 12,
+          "heading": "In `protected_daemon.py` muss die Bus-Instanziierung in der `main()`-Funktion angepasst werden:"
+        },
+        {
+          "index": 87,
+          "start_line": 303,
+          "end_line": 305,
+          "lines": 3,
+          "words": 5,
+          "heading": "```python"
+        },
+        {
+          "index": 88,
+          "start_line": 307,
+          "end_line": 309,
+          "lines": 3,
+          "words": 4,
+          "heading": "# Durch:"
+        },
+        {
+          "index": 89,
+          "start_line": 311,
+          "end_line": 311,
+          "lines": 1,
+          "words": 9,
+          "heading": "Ebenso muss in `cli_client.py` der SystemBus gewählt werden:"
+        },
+        {
+          "index": 90,
+          "start_line": 313,
+          "end_line": 315,
+          "lines": 3,
+          "words": 5,
+          "heading": "```python"
+        },
+        {
+          "index": 91,
+          "start_line": 317,
+          "end_line": 319,
+          "lines": 3,
+          "words": 4,
+          "heading": "# Durch:"
+        },
+        {
+          "index": 92,
+          "start_line": 321,
+          "end_line": 321,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 93,
+          "start_line": 323,
+          "end_line": 323,
+          "lines": 1,
+          "words": 2,
+          "heading": "**Aktivierung & Berechtigungen**"
+        },
+        {
+          "index": 94,
+          "start_line": 325,
+          "end_line": 329,
+          "lines": 5,
+          "words": 28,
+          "heading": "1. Setze die korrekten Zugriffsrechte für die XML-Konfiguration:"
+        },
+        {
+          "index": 95,
+          "start_line": 331,
+          "end_line": 334,
+          "lines": 4,
+          "words": 16,
+          "heading": "2. Lade den D-Bus-Daemon neu, um die Policy ohne Systemneustart zu aktivieren:"
+        },
+        {
+          "index": 96,
+          "start_line": 336,
+          "end_line": 339,
+          "lines": 4,
+          "words": 15,
+          "heading": "3. Starte den Daemon mit Root-Rechten (oder via Systemd als Root-Dienst):"
         }
       ]
     },
@@ -27305,7 +28731,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "c398d075f41ba5b6b6f7bf09c0e67ab0b20b5af72ccc40f41c113fb36e326cdd",
+      "sha256": "6a59761a7d8eb3ac7277c219f32daf7d51ef0b81fa7b73694d0e759412dbfecc",
       "binary": false,
       "block_index": [
         {
@@ -27322,7 +28748,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T03:06:08.528860+00:00."
+          "heading": "Last updated: 2026-10-09T03:09:35.287138+00:00."
         },
         {
           "index": 3,
@@ -164252,6 +165678,1252 @@
       ]
     },
     {
+      "path": "src/syncflow/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 88,
+      "lines": 4,
+      "code_lines": 3,
+      "blank_lines": 1,
+      "blocks": 2,
+      "words": 6,
+      "unique_words": 5,
+      "characters": 88,
+      "sha256": "8bb746d77c5afb72fe2722751a9fa2b502f5583ab00e094327878cddbd936455",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "\"\"\"SyncFlow Proof-of-Function tool.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 3,
+          "heading": "__all__ = [\"__version__\"]"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/__main__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 938,
+      "lines": 32,
+      "code_lines": 26,
+      "blank_lines": 6,
+      "blocks": 5,
+      "words": 108,
+      "unique_words": 52,
+      "characters": 938,
+      "sha256": "0173a03b17455698c21dadbc28c88daf5e63a84ab840fc24e328bd1d2f7b6402",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "import argparse"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 24,
+          "heading": "from .api import create_app"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 25,
+          "lines": 15,
+          "words": 68,
+          "heading": "def main() -> int:"
+        },
+        {
+          "index": 4,
+          "start_line": 27,
+          "end_line": 28,
+          "lines": 2,
+          "words": 8,
+          "heading": "uvicorn.run(app, host=\"127.0.0.1\", port=args.port)"
+        },
+        {
+          "index": 5,
+          "start_line": 31,
+          "end_line": 32,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/agent/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 43,
+      "lines": 1,
+      "code_lines": 1,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 4,
+      "unique_words": 4,
+      "characters": 43,
+      "sha256": "0e0a79b5650a8ad3c24d6d258495624e4a24ea9313eacc8333e1aa2b81a3d10e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Protected SyncFlow background agent.\"\"\""
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/agent/client.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1048,
+      "lines": 32,
+      "code_lines": 26,
+      "blank_lines": 6,
+      "blocks": 4,
+      "words": 116,
+      "unique_words": 53,
+      "characters": 1048,
+      "sha256": "b58a371dbfa885d8d7e2b42c247657ab66f7cb9e64268fe8d1118e13f56b3f63",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 4,
+          "lines": 4,
+          "words": 8,
+          "heading": "import argparse"
+        },
+        {
+          "index": 2,
+          "start_line": 7,
+          "end_line": 14,
+          "lines": 8,
+          "words": 41,
+          "heading": "async def request(socket_path: str, message: dict[str, object]) -> dict[str, object]:"
+        },
+        {
+          "index": 3,
+          "start_line": 17,
+          "end_line": 28,
+          "lines": 12,
+          "words": 63,
+          "heading": "def main() -> None:"
+        },
+        {
+          "index": 4,
+          "start_line": 31,
+          "end_line": 32,
+          "lines": 2,
+          "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/agent/daemon.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4293,
+      "lines": 122,
+      "code_lines": 104,
+      "blank_lines": 18,
+      "blocks": 15,
+      "words": 381,
+      "unique_words": 132,
+      "characters": 4293,
+      "sha256": "9a48c1d987003aa95011dd2c990452186d0b693ba56295d0eaef3a9a0194e98c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 7,
+          "lines": 7,
+          "words": 16,
+          "heading": "import argparse"
+        },
+        {
+          "index": 2,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 5,
+          "heading": "from .gatekeeper import Gatekeeper, PinStore"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "log = logging.getLogger(__name__)"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 29,
+          "lines": 16,
+          "words": 43,
+          "heading": "class SyncFlowAgent:"
+        },
+        {
+          "index": 5,
+          "start_line": 31,
+          "end_line": 36,
+          "lines": 6,
+          "words": 30,
+          "heading": "def request_shutdown(self, reason: str) -> None:"
+        },
+        {
+          "index": 6,
+          "start_line": 38,
+          "end_line": 43,
+          "lines": 6,
+          "words": 18,
+          "heading": "def status(self) -> dict[str, object]:"
+        },
+        {
+          "index": 7,
+          "start_line": 45,
+          "end_line": 76,
+          "lines": 32,
+          "words": 125,
+          "heading": "async def handle(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 78,
+          "end_line": 83,
+          "lines": 6,
+          "words": 28,
+          "heading": "async def run(self) -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 85,
+          "end_line": 86,
+          "lines": 2,
+          "words": 6,
+          "heading": "def signal_handler() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 88,
+          "end_line": 92,
+          "lines": 5,
+          "words": 16,
+          "heading": "for sig in (signal.SIGINT, signal.SIGTERM):"
+        },
+        {
+          "index": 11,
+          "start_line": 94,
+          "end_line": 97,
+          "lines": 4,
+          "words": 14,
+          "heading": "async def ticker() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 99,
+          "end_line": 106,
+          "lines": 8,
+          "words": 25,
+          "heading": "ticker_task = asyncio.create_task(ticker())"
+        },
+        {
+          "index": 13,
+          "start_line": 109,
+          "end_line": 110,
+          "lines": 2,
+          "words": 13,
+          "heading": "async def run_agent(socket_path: str, gatekeeper: Gatekeeper) -> None:"
+        },
+        {
+          "index": 14,
+          "start_line": 113,
+          "end_line": 118,
+          "lines": 6,
+          "words": 34,
+          "heading": "def main() -> None:"
+        },
+        {
+          "index": 15,
+          "start_line": 121,
+          "end_line": 122,
+          "lines": 2,
+          "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/agent/gatekeeper.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1973,
+      "lines": 61,
+      "code_lines": 52,
+      "blank_lines": 9,
+      "blocks": 8,
+      "words": 199,
+      "unique_words": 64,
+      "characters": 1973,
+      "sha256": "a2ce67a22895609065e79937157ffcf3f98cabe8612b6b68a86351f2f45b17fe",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 6,
+          "lines": 6,
+          "words": 14,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 2,
+          "start_line": 9,
+          "end_line": 11,
+          "lines": 3,
+          "words": 12,
+          "heading": "class PinStore:"
+        },
+        {
+          "index": 3,
+          "start_line": 13,
+          "end_line": 20,
+          "lines": 8,
+          "words": 42,
+          "heading": "def set_pin(self, pin: str) -> None:"
+        },
+        {
+          "index": 4,
+          "start_line": 22,
+          "end_line": 30,
+          "lines": 9,
+          "words": 38,
+          "heading": "def verify(self, pin: str) -> bool:"
+        },
+        {
+          "index": 5,
+          "start_line": 33,
+          "end_line": 39,
+          "lines": 7,
+          "words": 24,
+          "heading": "class Gatekeeper:"
+        },
+        {
+          "index": 6,
+          "start_line": 41,
+          "end_line": 46,
+          "lines": 6,
+          "words": 22,
+          "heading": "@property"
+        },
+        {
+          "index": 7,
+          "start_line": 48,
+          "end_line": 50,
+          "lines": 3,
+          "words": 12,
+          "heading": "@property"
+        },
+        {
+          "index": 8,
+          "start_line": 52,
+          "end_line": 61,
+          "lines": 10,
+          "words": 35,
+          "heading": "def authorize_stop(self, pin: str) -> bool:"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/api.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 7777,
+      "lines": 208,
+      "code_lines": 182,
+      "blank_lines": 26,
+      "blocks": 23,
+      "words": 798,
+      "unique_words": 189,
+      "characters": 7777,
+      "sha256": "b10c72d75f35b65a2ffa1f41ac65716eed05c2d992ee2bba71533f77dd0aea46",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 4,
+          "lines": 4,
+          "words": 16,
+          "heading": "import uuid"
+        },
+        {
+          "index": 2,
+          "start_line": 6,
+          "end_line": 8,
+          "lines": 3,
+          "words": 21,
+          "heading": "from fastapi import Depends, FastAPI, Header, HTTPException, Request"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 21,
+          "heading": "from .models import SyncFlowEvent, User"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 16,
+          "heading": "class TaskPatch(BaseModel):"
+        },
+        {
+          "index": 5,
+          "start_line": 22,
+          "end_line": 26,
+          "lines": 5,
+          "words": 18,
+          "heading": "class FavoriteRequest(BaseModel):"
+        },
+        {
+          "index": 6,
+          "start_line": 29,
+          "end_line": 42,
+          "lines": 14,
+          "words": 56,
+          "heading": "def resolve_user("
+        },
+        {
+          "index": 7,
+          "start_line": 45,
+          "end_line": 46,
+          "lines": 2,
+          "words": 13,
+          "heading": "def create_app(store: Store, bus: EventBus, audit: AuditLog) -> FastAPI:"
+        },
+        {
+          "index": 8,
+          "start_line": 48,
+          "end_line": 49,
+          "lines": 2,
+          "words": 13,
+          "heading": "def current_user(authorization: str | None = Header(default=None)) -> User:"
+        },
+        {
+          "index": 9,
+          "start_line": 51,
+          "end_line": 54,
+          "lines": 4,
+          "words": 19,
+          "heading": "def current_user_sse("
+        },
+        {
+          "index": 10,
+          "start_line": 56,
+          "end_line": 58,
+          "lines": 3,
+          "words": 24,
+          "heading": "def denied(user: User, detail: str = \"policy denied\") -> HTTPException:"
+        },
+        {
+          "index": 11,
+          "start_line": 60,
+          "end_line": 78,
+          "lines": 19,
+          "words": 56,
+          "heading": "def event("
+        },
+        {
+          "index": 12,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 12,
+          "heading": "@app.get(\"/v1/health\")"
+        },
+        {
+          "index": 13,
+          "start_line": 84,
+          "end_line": 86,
+          "lines": 3,
+          "words": 25,
+          "heading": "@app.get(\"/v1/tasks\")"
+        },
+        {
+          "index": 14,
+          "start_line": 88,
+          "end_line": 110,
+          "lines": 23,
+          "words": 98,
+          "heading": "@app.patch(\"/v1/tasks/{task_id}\", response_model=None)"
+        },
+        {
+          "index": 15,
+          "start_line": 112,
+          "end_line": 140,
+          "lines": 29,
+          "words": 117,
+          "heading": "@app.put(\"/v1/preferences/favorite-task\")"
+        },
+        {
+          "index": 16,
+          "start_line": 142,
+          "end_line": 156,
+          "lines": 15,
+          "words": 53,
+          "heading": "@app.get(\"/v1/preferences/favorites\")"
+        },
+        {
+          "index": 17,
+          "start_line": 158,
+          "end_line": 178,
+          "lines": 21,
+          "words": 90,
+          "heading": "async def pip_change(task_id: str, user: User, active: bool) -> dict[str, Any]:"
+        },
+        {
+          "index": 18,
+          "start_line": 180,
+          "end_line": 182,
+          "lines": 3,
+          "words": 26,
+          "heading": "@app.post(\"/v1/pip/{task_id}/activate\")"
+        },
+        {
+          "index": 19,
+          "start_line": 184,
+          "end_line": 186,
+          "lines": 3,
+          "words": 26,
+          "heading": "@app.post(\"/v1/pip/{task_id}/deactivate\")"
+        },
+        {
+          "index": 20,
+          "start_line": 188,
+          "end_line": 196,
+          "lines": 9,
+          "words": 28,
+          "heading": "@app.get(\"/v1/events/stream\")"
+        },
+        {
+          "index": 21,
+          "start_line": 198,
+          "end_line": 202,
+          "lines": 5,
+          "words": 31,
+          "heading": "@app.get(\"/v1/audit\")"
+        },
+        {
+          "index": 22,
+          "start_line": 204,
+          "end_line": 206,
+          "lines": 3,
+          "words": 17,
+          "heading": "@app.get(\"/\", response_class=HTMLResponse)"
+        },
+        {
+          "index": 23,
+          "start_line": 208,
+          "end_line": 208,
+          "lines": 1,
+          "words": 2,
+          "heading": "return app"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/models.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1076,
+      "lines": 52,
+      "code_lines": 38,
+      "blank_lines": 14,
+      "blocks": 9,
+      "words": 121,
+      "unique_words": 58,
+      "characters": 1076,
+      "sha256": "cf2f230af4c478cac05caeb7ff8a726438c0539e5c15c0479f908988c17a3e7d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "from typing import Literal"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 6,
+          "heading": "from pydantic import BaseModel, ConfigDict, Field"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 8,
+          "lines": 3,
+          "words": 7,
+          "heading": "class Tenant(BaseModel):"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 17,
+          "heading": "class User(BaseModel):"
+        },
+        {
+          "index": 5,
+          "start_line": 18,
+          "end_line": 21,
+          "lines": 4,
+          "words": 9,
+          "heading": "class Project(BaseModel):"
+        },
+        {
+          "index": 6,
+          "start_line": 24,
+          "end_line": 31,
+          "lines": 8,
+          "words": 17,
+          "heading": "class Task(BaseModel):"
+        },
+        {
+          "index": 7,
+          "start_line": 34,
+          "end_line": 38,
+          "lines": 5,
+          "words": 13,
+          "heading": "class FavoritePin(BaseModel):"
+        },
+        {
+          "index": 8,
+          "start_line": 41,
+          "end_line": 42,
+          "lines": 2,
+          "words": 7,
+          "heading": "class SyncFlowEvent(BaseModel):"
+        },
+        {
+          "index": 9,
+          "start_line": 44,
+          "end_line": 52,
+          "lines": 9,
+          "words": 41,
+          "heading": "id: str"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/proof.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 10102,
+      "lines": 247,
+      "code_lines": 232,
+      "blank_lines": 15,
+      "blocks": 14,
+      "words": 883,
+      "unique_words": 267,
+      "characters": 10088,
+      "sha256": "87b92b0524b5cf84ce41b5292076ee8e6cb01e45685a20ba0134b1f3ca5e1dcf",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 8,
+          "lines": 8,
+          "words": 23,
+          "heading": "import asyncio"
+        },
+        {
+          "index": 2,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 5,
+          "heading": "from fastapi.testclient import TestClient"
+        },
+        {
+          "index": 3,
+          "start_line": 12,
+          "end_line": 19,
+          "lines": 8,
+          "words": 37,
+          "heading": "from .agent.daemon import SyncFlowAgent"
+        },
+        {
+          "index": 4,
+          "start_line": 22,
+          "end_line": 26,
+          "lines": 5,
+          "words": 20,
+          "heading": "def _git_commit() -> str:"
+        },
+        {
+          "index": 5,
+          "start_line": 29,
+          "end_line": 30,
+          "lines": 2,
+          "words": 16,
+          "heading": "def run_proof(out: str | Path = \"docs/syncflow/PROOF.md\") -> bool:"
+        },
+        {
+          "index": 6,
+          "start_line": 32,
+          "end_line": 33,
+          "lines": 2,
+          "words": 14,
+          "heading": "def check(name: str, passed: bool, detail: str) -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 35,
+          "end_line": 132,
+          "lines": 98,
+          "words": 383,
+          "heading": "store = Store(\":memory:\")"
+        },
+        {
+          "index": 8,
+          "start_line": 134,
+          "end_line": 168,
+          "lines": 35,
+          "words": 105,
+          "heading": "async def event_filter_check() -> tuple[bool, str]:"
+        },
+        {
+          "index": 9,
+          "start_line": 170,
+          "end_line": 171,
+          "lines": 2,
+          "words": 16,
+          "heading": "filtered, detail = asyncio.run(event_filter_check())"
+        },
+        {
+          "index": 10,
+          "start_line": 173,
+          "end_line": 173,
+          "lines": 1,
+          "words": 5,
+          "heading": "with tempfile.TemporaryDirectory() as tmp:"
+        },
+        {
+          "index": 11,
+          "start_line": 175,
+          "end_line": 185,
+          "lines": 11,
+          "words": 49,
+          "heading": "async def agent_checks() -> list[tuple[str, bool, str]]:"
+        },
+        {
+          "index": 12,
+          "start_line": 187,
+          "end_line": 222,
+          "lines": 36,
+          "words": 129,
+          "heading": "initial = await request(str(agent.socket_path), {\"command\": \"status\"})"
+        },
+        {
+          "index": 13,
+          "start_line": 224,
+          "end_line": 225,
+          "lines": 2,
+          "words": 8,
+          "heading": "for result in asyncio.run(agent_checks()):"
+        },
+        {
+          "index": 14,
+          "start_line": 227,
+          "end_line": 247,
+          "lines": 21,
+          "words": 73,
+          "heading": "passed = sum(ok for _, ok, _ in checks)"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/realtime.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1291,
+      "lines": 42,
+      "code_lines": 32,
+      "blank_lines": 10,
+      "blocks": 8,
+      "words": 139,
+      "unique_words": 55,
+      "characters": 1291,
+      "sha256": "ece2024bd0435913ed3ff34074a2108418d3b6574ce4e4e2540c6383ca3a4353",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 9,
+          "heading": "import asyncio"
+        },
+        {
+          "index": 2,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 6,
+          "heading": "from .models import SyncFlowEvent, Task, User"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 10,
+          "lines": 3,
+          "words": 12,
+          "heading": "class EventBus:"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 14,
+          "lines": 3,
+          "words": 17,
+          "heading": "async def publish(self, event: SyncFlowEvent) -> None:"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 19,
+          "heading": "async def subscribe(self) -> asyncio.Queue[SyncFlowEvent]:"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 12,
+          "heading": "def unsubscribe(self, queue: asyncio.Queue[SyncFlowEvent]) -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 33,
+          "lines": 9,
+          "words": 41,
+          "heading": "async def sse_stream(bus: EventBus, tenant_id: str, user: User) -> AsyncGenerator[str, None]:"
+        },
+        {
+          "index": 8,
+          "start_line": 36,
+          "end_line": 42,
+          "lines": 7,
+          "words": 23,
+          "heading": "def pip_projection(task: Task, short_text_max: int = 80) -> dict[str, str]:"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/security.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 2813,
+      "lines": 97,
+      "code_lines": 86,
+      "blank_lines": 11,
+      "blocks": 8,
+      "words": 251,
+      "unique_words": 85,
+      "characters": 2813,
+      "sha256": "90b017387dfe33003336f7f59a2506270d7e21049f16dcbd985a3f96ddf64d1b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3,
+          "lines": 3,
+          "words": 11,
+          "heading": "import sqlite3"
+        },
+        {
+          "index": 2,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .models import User"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 9,
+          "lines": 2,
+          "words": 4,
+          "heading": "class TenantScopeError(PermissionError):"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 4,
+          "heading": "class PolicyDenied(PermissionError):"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 45,
+          "lines": 30,
+          "words": 87,
+          "heading": "class PolicyService:"
+        },
+        {
+          "index": 6,
+          "start_line": 48,
+          "end_line": 59,
+          "lines": 12,
+          "words": 52,
+          "heading": "class AuditLog:"
+        },
+        {
+          "index": 7,
+          "start_line": 61,
+          "end_line": 80,
+          "lines": 20,
+          "words": 42,
+          "heading": "def record("
+        },
+        {
+          "index": 8,
+          "start_line": 82,
+          "end_line": 97,
+          "lines": 16,
+          "words": 47,
+          "heading": "def list_for(self, tenant_id: str) -> list[dict[str, Any]]:"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/seed.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1123,
+      "lines": 30,
+      "code_lines": 28,
+      "blank_lines": 2,
+      "blocks": 2,
+      "words": 95,
+      "unique_words": 38,
+      "characters": 1123,
+      "sha256": "3e099ac234dae6a0df8344bd66de196cf609d8dca193635db24f571b67eb7855",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 11,
+          "heading": "from .models import Project, Task, Tenant, User"
+        },
+        {
+          "index": 2,
+          "start_line": 5,
+          "end_line": 30,
+          "lines": 26,
+          "words": 84,
+          "heading": "def seed_demo(store: Store) -> None:"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/store.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5177,
+      "lines": 128,
+      "code_lines": 112,
+      "blank_lines": 16,
+      "blocks": 15,
+      "words": 579,
+      "unique_words": 116,
+      "characters": 5177,
+      "sha256": "dccdc161a1b847635a03269bd74098ddaf78a3a29cdd27bc62c7e5821c57dc70",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 7,
+          "heading": "import sqlite3"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 13,
+          "heading": "from .models import FavoritePin, Project, Task, Tenant, User"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 11,
+          "lines": 4,
+          "words": 16,
+          "heading": "class VersionConflict(RuntimeError):"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 30,
+          "lines": 17,
+          "words": 144,
+          "heading": "class Store:"
+        },
+        {
+          "index": 5,
+          "start_line": 32,
+          "end_line": 33,
+          "lines": 2,
+          "words": 7,
+          "heading": "def close(self) -> None:"
+        },
+        {
+          "index": 6,
+          "start_line": 35,
+          "end_line": 39,
+          "lines": 5,
+          "words": 22,
+          "heading": "def add_tenant(self, tenant: Tenant) -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 41,
+          "end_line": 46,
+          "lines": 6,
+          "words": 26,
+          "heading": "def add_user(self, user: User) -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 48,
+          "end_line": 53,
+          "lines": 6,
+          "words": 24,
+          "heading": "def add_project(self, project: Project) -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 55,
+          "end_line": 68,
+          "lines": 14,
+          "words": 32,
+          "heading": "def add_task(self, task: Task) -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 70,
+          "end_line": 74,
+          "lines": 5,
+          "words": 30,
+          "heading": "def user_by_token(self, token: str) -> User | None:"
+        },
+        {
+          "index": 11,
+          "start_line": 76,
+          "end_line": 78,
+          "lines": 3,
+          "words": 26,
+          "heading": "def get_task(self, task_id: str) -> Task | None:"
+        },
+        {
+          "index": 12,
+          "start_line": 80,
+          "end_line": 84,
+          "lines": 5,
+          "words": 30,
+          "heading": "def list_tasks(self, user: User) -> list[Task]:"
+        },
+        {
+          "index": 13,
+          "start_line": 86,
+          "end_line": 100,
+          "lines": 15,
+          "words": 76,
+          "heading": "def update_task("
+        },
+        {
+          "index": 14,
+          "start_line": 102,
+          "end_line": 124,
+          "lines": 23,
+          "words": 100,
+          "heading": "def set_favorite("
+        },
+        {
+          "index": 15,
+          "start_line": 126,
+          "end_line": 128,
+          "lines": 3,
+          "words": 26,
+          "heading": "def get_project(self, project_id: str) -> Project | None:"
+        }
+      ]
+    },
+    {
+      "path": "src/syncflow/web/index.html",
+      "category": "root",
+      "suffix": ".html",
+      "bytes": 7573,
+      "lines": 199,
+      "code_lines": 188,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 716,
+      "unique_words": 204,
+      "characters": 7572,
+      "sha256": "287e0672c9089bc46345c616cca5d76c5aedc7135e597abab6d6fc15ca24d4be",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 47,
+          "lines": 47,
+          "words": 190,
+          "heading": "<!doctype html>"
+        },
+        {
+          "index": 2,
+          "start_line": 49,
+          "end_line": 53,
+          "lines": 5,
+          "words": 28,
+          "heading": "async function loadFavorites() {"
+        },
+        {
+          "index": 3,
+          "start_line": 55,
+          "end_line": 61,
+          "lines": 7,
+          "words": 23,
+          "heading": "async function loadTasks() {"
+        },
+        {
+          "index": 4,
+          "start_line": 63,
+          "end_line": 89,
+          "lines": 27,
+          "words": 113,
+          "heading": "function renderTasks() {"
+        },
+        {
+          "index": 5,
+          "start_line": 91,
+          "end_line": 98,
+          "lines": 8,
+          "words": 33,
+          "heading": "async function updateStatus(id, status) {"
+        },
+        {
+          "index": 6,
+          "start_line": 100,
+          "end_line": 107,
+          "lines": 8,
+          "words": 29,
+          "heading": "async function toggleFavorite(taskId) {"
+        },
+        {
+          "index": 7,
+          "start_line": 109,
+          "end_line": 113,
+          "lines": 5,
+          "words": 22,
+          "heading": "function renderPip(projection) {"
+        },
+        {
+          "index": 8,
+          "start_line": 115,
+          "end_line": 128,
+          "lines": 14,
+          "words": 53,
+          "heading": "async function activatePip(taskId) {"
+        },
+        {
+          "index": 9,
+          "start_line": 130,
+          "end_line": 137,
+          "lines": 8,
+          "words": 26,
+          "heading": "async function deactivatePip() {"
+        },
+        {
+          "index": 10,
+          "start_line": 139,
+          "end_line": 145,
+          "lines": 7,
+          "words": 30,
+          "heading": "async function loadAudit() {"
+        },
+        {
+          "index": 11,
+          "start_line": 147,
+          "end_line": 170,
+          "lines": 24,
+          "words": 79,
+          "heading": "function connectEvents() {"
+        },
+        {
+          "index": 12,
+          "start_line": 172,
+          "end_line": 199,
+          "lines": 28,
+          "words": 90,
+          "heading": "let dragging = false;"
+        }
+      ]
+    },
+    {
       "path": "src/tinkerbell_proof/__init__.py",
       "category": "root",
       "suffix": ".py",
@@ -170272,6 +172944,167 @@
           "lines": 3,
           "words": 10,
           "heading": "def test_annualized_return():"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_syncflow.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 8438,
+      "lines": 236,
+      "code_lines": 209,
+      "blank_lines": 27,
+      "blocks": 18,
+      "words": 759,
+      "unique_words": 197,
+      "characters": 8438,
+      "sha256": "9809ef3cc487a9d44ed5795616dc9fb294beaae0a9dabf7a776d2b1aa9f88e20",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 4,
+          "heading": "import asyncio"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 7,
+          "heading": "import pytest"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 14,
+          "lines": 8,
+          "words": 47,
+          "heading": "from syncflow.agent.daemon import SyncFlowAgent"
+        },
+        {
+          "index": 4,
+          "start_line": 17,
+          "end_line": 23,
+          "lines": 7,
+          "words": 24,
+          "heading": "@pytest.fixture()"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 37,
+          "lines": 12,
+          "words": 55,
+          "heading": "def test_health_auth_and_tenant_isolation(setup):"
+        },
+        {
+          "index": 6,
+          "start_line": 40,
+          "end_line": 62,
+          "lines": 23,
+          "words": 72,
+          "heading": "def test_role_matrix_unknown_task_and_audit_contents(setup):"
+        },
+        {
+          "index": 7,
+          "start_line": 65,
+          "end_line": 93,
+          "lines": 29,
+          "words": 73,
+          "heading": "def test_role_matrix_and_optimistic_conflict(setup):"
+        },
+        {
+          "index": 8,
+          "start_line": 96,
+          "end_line": 117,
+          "lines": 22,
+          "words": 98,
+          "heading": "def test_favorite_idempotency_event_and_pip_audit(setup):"
+        },
+        {
+          "index": 9,
+          "start_line": 120,
+          "end_line": 138,
+          "lines": 19,
+          "words": 45,
+          "heading": "def test_sse_patch_tenant_filtering(setup):"
+        },
+        {
+          "index": 10,
+          "start_line": 140,
+          "end_line": 153,
+          "lines": 14,
+          "words": 69,
+          "heading": "async def exercise():"
+        },
+        {
+          "index": 11,
+          "start_line": 155,
+          "end_line": 155,
+          "lines": 1,
+          "words": 3,
+          "heading": "asyncio.run(exercise())"
+        },
+        {
+          "index": 12,
+          "start_line": 158,
+          "end_line": 181,
+          "lines": 24,
+          "words": 64,
+          "heading": "def test_sse_tenant_filtering():"
+        },
+        {
+          "index": 13,
+          "start_line": 183,
+          "end_line": 183,
+          "lines": 1,
+          "words": 3,
+          "heading": "asyncio.run(exercise())"
+        },
+        {
+          "index": 14,
+          "start_line": 186,
+          "end_line": 195,
+          "lines": 10,
+          "words": 40,
+          "heading": "def test_agent_pin_lockout_and_signal(tmp_path):"
+        },
+        {
+          "index": 15,
+          "start_line": 198,
+          "end_line": 207,
+          "lines": 10,
+          "words": 37,
+          "heading": "def test_agent_socket_status_snooze_stop(tmp_path):"
+        },
+        {
+          "index": 16,
+          "start_line": 209,
+          "end_line": 216,
+          "lines": 8,
+          "words": 35,
+          "heading": "async def call(payload):"
+        },
+        {
+          "index": 17,
+          "start_line": 218,
+          "end_line": 231,
+          "lines": 14,
+          "words": 71,
+          "heading": "before = await call({\"command\": \"status\"})"
+        },
+        {
+          "index": 18,
+          "start_line": 234,
+          "end_line": 236,
+          "lines": 3,
+          "words": 12,
+          "heading": "def test_sse_query_token_auth(setup):"
         }
       ]
     },
