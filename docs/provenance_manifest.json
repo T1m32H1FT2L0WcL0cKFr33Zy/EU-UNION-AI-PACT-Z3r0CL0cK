@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-F69B9D090043",
-  "merkle_root": "f69b9d0900439ae4f6f6a3843b8202ffafce1bcbdab73d7fe96770e01f6d4b03",
+  "production_id": "EUU-DP-20261009-4750F6D0103E",
+  "merkle_root": "4750f6d0103ea4c4711c26fb055efe03437c95794f8b08ba13962222fadb52cd",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1091,6 +1091,11 @@
       "path": "docs/veredelung/01_BESTANDSBERICHT.md",
       "bytes": 15364,
       "sha256": "f3d220546a5a6beefdfb41e8f7f54aece35e2a6fb8efc4a56fcbc4eea1031c10"
+    },
+    {
+      "path": "docs/veredelung/06_VEREDELUNGSREGEL.md",
+      "bytes": 2842,
+      "sha256": "7a868e737e11fc96ea03b21dd94e94d93c0c9d5f60a5c73c4297897c3d8fbda3"
     },
     {
       "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
@@ -2508,6 +2513,21 @@
       "sha256": "318e040630f373c0a8ba7cce74cb1ccfd24b3a6680b6401be69f8821d64353a8"
     },
     {
+      "path": "src/veredelung/__init__.py",
+      "bytes": 1883,
+      "sha256": "2a77ea87cc1e2e8df2561355ffe890a0e3f7fb81b9afefbc477137daaeb6dc49"
+    },
+    {
+      "path": "src/veredelung/anchor_status.py",
+      "bytes": 1090,
+      "sha256": "9c70e5b9605b5e14fd0a5c5d28e6a20f2b49bcbb6b4980ed84b743406bb8e624"
+    },
+    {
+      "path": "src/veredelung/base.py",
+      "bytes": 2437,
+      "sha256": "ed31a84d3a2421c73c5963e7aed88d886e3862e4b924b5b40fd46b9920f28343"
+    },
+    {
       "path": "tests/__init__.py",
       "bytes": 56,
       "sha256": "f4b719d4d990e38845a075d6a041d95ffe41e0fec957d030f6b50a33d7f351a4"
@@ -2581,6 +2601,11 @@
       "path": "tests/test_tinkerbell_proof.py",
       "bytes": 11081,
       "sha256": "f66a9bf385071edd3c4b4a9e88e94f3e68fab46e77c0b502d2354a0d658d1424"
+    },
+    {
+      "path": "tests/test_veredelung.py",
+      "bytes": 3910,
+      "sha256": "d590cb3301d4ef75a839cce100f0d509f5a64c041bd313b6c882b3dea0653a6d"
     },
     {
       "path": "tests/test_zeptar.py",
