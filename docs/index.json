@@ -3,20 +3,20 @@
   "generated_by": "tools/index_builder.py",
   "files": 582,
   "binary_files": 29,
-  "lines": 230944,
-  "code_lines": 208870,
-  "blank_lines": 22074,
-  "blocks": 20701,
-  "words": 844455,
-  "characters": 9694549,
-  "bytes": 12721343,
+  "lines": 230999,
+  "code_lines": 208919,
+  "blank_lines": 22080,
+  "blocks": 20705,
+  "words": 844653,
+  "characters": 9696423,
+  "bytes": 12723217,
   "by_category": {
     "root": {
       "files": 194,
-      "lines": 131460,
+      "lines": 131461,
       "blocks": 10007,
-      "words": 380618,
-      "bytes": 4918469
+      "words": 380621,
+      "bytes": 4918493
     },
     "documentation": {
       "files": 34,
@@ -62,10 +62,10 @@
     },
     "tooling": {
       "files": 15,
-      "lines": 2101,
-      "blocks": 230,
-      "words": 7225,
-      "bytes": 69798
+      "lines": 2155,
+      "blocks": 234,
+      "words": 7420,
+      "bytes": 71648
     },
     "deploy-pages": {
       "files": 8,
@@ -141,10 +141,10 @@
     },
     ".py": {
       "files": 248,
-      "lines": 29446,
-      "blocks": 3875,
-      "words": 95990,
-      "bytes": 1033053
+      "lines": 29500,
+      "blocks": 3879,
+      "words": 96185,
+      "bytes": 1034903
     },
     ".md": {
       "files": 76,
@@ -183,10 +183,10 @@
     },
     "<none>": {
       "files": 8,
-      "lines": 714,
+      "lines": 715,
       "blocks": 225,
-      "words": 3906,
-      "bytes": 38106
+      "words": 3909,
+      "bytes": 38130
     },
     ".yml": {
       "files": 12,
@@ -389,7 +389,7 @@
     ],
     [
       "str",
-      2643
+      2645
     ],
     [
       "ist",
@@ -400,16 +400,16 @@
       2378
     ],
     [
+      "return",
+      2343
+    ],
+    [
       "status",
       2338
     ],
     [
-      "return",
-      2337
-    ],
-    [
       "import",
-      2091
+      2093
     ],
     [
       "src",
@@ -417,7 +417,7 @@
     ],
     [
       "def",
-      1975
+      1977
     ],
     [
       "ein",
@@ -425,7 +425,7 @@
     ],
     [
       "true",
-      1898
+      1904
     ],
     [
       "mit",
@@ -497,7 +497,7 @@
     ],
     [
       "path",
-      1289
+      1291
     ],
     [
       "log",
@@ -521,7 +521,7 @@
     ],
     [
       "text",
-      1221
+      1223
     ],
     [
       "jurisdiction",
@@ -1247,23 +1247,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 338,
-      "lines": 30,
-      "code_lines": 30,
+      "bytes": 362,
+      "lines": 31,
+      "code_lines": 31,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 39,
-      "unique_words": 33,
-      "characters": 338,
-      "sha256": "fa5937b1f115c842f5d2bfba366efb158658ebdb60ea96ffd50648f23ea122b8",
+      "words": 42,
+      "unique_words": 36,
+      "characters": 362,
+      "sha256": "146637cba76a3b2a68eb2793b2d6852e6edbe3dfc86fbb6469912f03d153c840",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 30,
-          "lines": 30,
-          "words": 39,
+          "end_line": 31,
+          "lines": 31,
+          "words": 42,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -16053,7 +16053,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad",
+      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e",
       "binary": false,
       "block_index": [
         {
@@ -18699,7 +18699,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "dfbf70ad49f57c3e7f9336b32b5fd03ec992c525ee67ffa3eaa64ebe0ab2e40b",
+      "sha256": "41a7d05b952e9827bf6b9bce72c95f4e2e696e92eb11830a845597b60abff7cf",
       "binary": false,
       "block_index": [
         {
@@ -18983,7 +18983,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad",
+      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e",
       "binary": false,
       "block_index": [
         {
@@ -20910,7 +20910,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "fea2503c4b1621cc21e4e093659949953ea1f404d7a5f3a168d4af0d1c31b27e",
+      "sha256": "c719ab79b213e32e4bfb054863cc217ae5d1676c2764d453a13e419b27ecd50e",
       "binary": false,
       "block_index": [
         {
@@ -20927,7 +20927,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T03:11:29.965846+00:00."
+          "heading": "Generated at 2026-10-09T03:21:51.544990+00:00."
         },
         {
           "index": 3,
@@ -28731,7 +28731,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "dd07cb7bc5fd7a63f302f3f6d2431ac0f1c604804131334ae5db0da94c931fa7",
+      "sha256": "67653b75abc46f71b4d4632a383f8f4277d20356c6ed2796c3d713c6e2989d45",
       "binary": false,
       "block_index": [
         {
@@ -28748,7 +28748,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T03:11:29.965955+00:00."
+          "heading": "Last updated: 2026-10-09T03:21:51.545134+00:00."
         },
         {
           "index": 3,
@@ -175165,15 +175165,15 @@
       "path": "tools/index_builder.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 13111,
-      "lines": 454,
-      "code_lines": 408,
-      "blank_lines": 46,
-      "blocks": 35,
-      "words": 1291,
-      "unique_words": 340,
-      "characters": 13083,
-      "sha256": "64cdd50e74a0a5fa75b1481e43b591211d0560421b2fdd5c2752332edbc3dc03",
+      "bytes": 14030,
+      "lines": 481,
+      "code_lines": 432,
+      "blank_lines": 49,
+      "blocks": 37,
+      "words": 1388,
+      "unique_words": 368,
+      "characters": 14002,
+      "sha256": "405806b5168dcc67887d7f341e11b2e4abcf4cb1a9705ff3b31bda8686c480b3",
       "binary": false,
       "block_index": [
         {
@@ -175227,231 +175227,247 @@
         {
           "index": 7,
           "start_line": 21,
-          "end_line": 28,
-          "lines": 8,
-          "words": 24,
+          "end_line": 29,
+          "lines": 9,
+          "words": 26,
           "heading": "import argparse"
         },
         {
           "index": 8,
-          "start_line": 30,
-          "end_line": 36,
+          "start_line": 31,
+          "end_line": 37,
           "lines": 7,
           "words": 6,
           "heading": "__all__ = ["
         },
         {
           "index": 9,
-          "start_line": 38,
-          "end_line": 50,
+          "start_line": 39,
+          "end_line": 51,
           "lines": 13,
           "words": 11,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 10,
-          "start_line": 52,
-          "end_line": 63,
+          "start_line": 53,
+          "end_line": 64,
           "lines": 12,
           "words": 47,
           "heading": "# Artefacts derived from this index are excluded, otherwise indexing its own"
         },
         {
           "index": 11,
-          "start_line": 65,
-          "end_line": 84,
+          "start_line": 66,
+          "end_line": 85,
           "lines": 20,
           "words": 17,
           "heading": "TEXT_SUFFIXES = frozenset("
         },
         {
           "index": 12,
-          "start_line": 86,
-          "end_line": 103,
+          "start_line": 87,
+          "end_line": 104,
           "lines": 18,
           "words": 43,
           "heading": "CATEGORIES: tuple[tuple[str, str], ...] = ("
         },
         {
           "index": 13,
-          "start_line": 105,
-          "end_line": 125,
+          "start_line": 106,
+          "end_line": 126,
           "lines": 21,
           "words": 23,
           "heading": "WORD_RE = re.compile(r\"[A-Za-zÄÖÜäöüß_][A-Za-zÄÖÜäöüß0-9_\\-]+\")"
         },
         {
           "index": 14,
-          "start_line": 128,
-          "end_line": 130,
+          "start_line": 129,
+          "end_line": 131,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 15,
-          "start_line": 132,
-          "end_line": 137,
+          "start_line": 133,
+          "end_line": 138,
           "lines": 6,
           "words": 12,
           "heading": "index: int"
         },
         {
           "index": 16,
-          "start_line": 140,
-          "end_line": 142,
+          "start_line": 141,
+          "end_line": 143,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 17,
-          "start_line": 144,
-          "end_line": 157,
+          "start_line": 145,
+          "end_line": 158,
           "lines": 14,
           "words": 32,
           "heading": "path: str"
         },
         {
           "index": 18,
-          "start_line": 160,
-          "end_line": 162,
+          "start_line": 161,
+          "end_line": 163,
           "lines": 3,
           "words": 6,
           "heading": "@dataclass"
         },
         {
           "index": 19,
-          "start_line": 164,
-          "end_line": 178,
+          "start_line": 165,
+          "end_line": 179,
           "lines": 15,
           "words": 41,
           "heading": "root: str"
         },
         {
           "index": 20,
-          "start_line": 181,
-          "end_line": 185,
+          "start_line": 182,
+          "end_line": 186,
           "lines": 5,
           "words": 27,
           "heading": "def _category(relative: str) -> str:"
         },
         {
           "index": 21,
-          "start_line": 188,
-          "end_line": 199,
-          "lines": 12,
-          "words": 44,
-          "heading": "def _iter_files(root: Path) -> list[Path]:"
+          "start_line": 189,
+          "end_line": 190,
+          "lines": 2,
+          "words": 16,
+          "heading": "def _gitignored_files(root: Path) -> frozenset[str]:"
         },
         {
           "index": 22,
-          "start_line": 202,
-          "end_line": 205,
+          "start_line": 192,
+          "end_line": 209,
+          "lines": 18,
+          "words": 70,
+          "heading": "Uses ``git ls-files --ignored --exclude-standard`` so that test"
+        },
+        {
+          "index": 23,
+          "start_line": 212,
+          "end_line": 226,
+          "lines": 15,
+          "words": 53,
+          "heading": "def _iter_files(root: Path) -> list[Path]:"
+        },
+        {
+          "index": 24,
+          "start_line": 229,
+          "end_line": 232,
           "lines": 4,
           "words": 17,
           "heading": "def _blocks(lines: list[str]) -> list[BlockEntry]:"
         },
         {
-          "index": 23,
-          "start_line": 207,
-          "end_line": 221,
+          "index": 25,
+          "start_line": 234,
+          "end_line": 248,
           "lines": 15,
           "words": 39,
           "heading": "def flush(end_line: int) -> None:"
         },
         {
-          "index": 24,
-          "start_line": 223,
-          "end_line": 235,
+          "index": 26,
+          "start_line": 250,
+          "end_line": 262,
           "lines": 13,
           "words": 40,
           "heading": "for number, line in enumerate(lines, start=1):"
         },
         {
-          "index": 25,
-          "start_line": 238,
-          "end_line": 251,
+          "index": 27,
+          "start_line": 265,
+          "end_line": 278,
           "lines": 14,
           "words": 45,
           "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
         },
         {
-          "index": 26,
-          "start_line": 253,
-          "end_line": 268,
+          "index": 28,
+          "start_line": 280,
+          "end_line": 295,
           "lines": 16,
           "words": 28,
           "heading": "if not is_text:"
         },
         {
-          "index": 27,
-          "start_line": 270,
-          "end_line": 291,
+          "index": 29,
+          "start_line": 297,
+          "end_line": 318,
           "lines": 22,
           "words": 84,
           "heading": "lines = text.splitlines()"
         },
         {
-          "index": 28,
-          "start_line": 294,
-          "end_line": 306,
+          "index": 30,
+          "start_line": 321,
+          "end_line": 333,
           "lines": 13,
           "words": 62,
           "heading": "def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:"
         },
         {
-          "index": 29,
-          "start_line": 309,
-          "end_line": 329,
+          "index": 31,
+          "start_line": 336,
+          "end_line": 356,
           "lines": 21,
           "words": 128,
           "heading": "def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:"
         },
         {
-          "index": 30,
-          "start_line": 332,
-          "end_line": 408,
+          "index": 32,
+          "start_line": 359,
+          "end_line": 435,
           "lines": 77,
           "words": 239,
           "heading": "def _markdown(index: RepositoryIndex) -> str:"
         },
         {
-          "index": 31,
-          "start_line": 411,
-          "end_line": 421,
+          "index": 33,
+          "start_line": 438,
+          "end_line": 448,
           "lines": 11,
           "words": 52,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
-          "index": 32,
-          "start_line": 423,
-          "end_line": 426,
+          "index": 34,
+          "start_line": 450,
+          "end_line": 453,
           "lines": 4,
           "words": 22,
           "heading": "root = Path(args.root).resolve()"
         },
         {
-          "index": 33,
-          "start_line": 428,
-          "end_line": 440,
+          "index": 35,
+          "start_line": 455,
+          "end_line": 467,
           "lines": 13,
           "words": 51,
           "heading": "json_path = root / \"docs\" / \"index.json\""
         },
         {
-          "index": 34,
-          "start_line": 442,
-          "end_line": 450,
+          "index": 36,
+          "start_line": 469,
+          "end_line": 477,
           "lines": 9,
           "words": 33,
           "heading": "json_path.parent.mkdir(parents=True, exist_ok=True)"
         },
         {
-          "index": 35,
-          "start_line": 453,
-          "end_line": 454,
+          "index": 37,
+          "start_line": 480,
+          "end_line": 481,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -175462,15 +175478,15 @@
       "path": "tools/provenance.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 11126,
-      "lines": 327,
-      "code_lines": 281,
-      "blank_lines": 46,
-      "blocks": 34,
-      "words": 1108,
-      "unique_words": 311,
-      "characters": 11119,
-      "sha256": "6eb2c5f3b38288c30971d183f16ba6850334e0836054272a90276a152076e841",
+      "bytes": 12057,
+      "lines": 354,
+      "code_lines": 305,
+      "blank_lines": 49,
+      "blocks": 36,
+      "words": 1206,
+      "unique_words": 342,
+      "characters": 12050,
+      "sha256": "7211a0760b29a8bc1d99203a318e7cc7528dd4a8a2fce934ab093683959d48d4",
       "binary": false,
       "block_index": [
         {
@@ -175532,215 +175548,231 @@
         {
           "index": 8,
           "start_line": 25,
-          "end_line": 32,
-          "lines": 8,
-          "words": 24,
+          "end_line": 33,
+          "lines": 9,
+          "words": 26,
           "heading": "import argparse"
         },
         {
           "index": 9,
-          "start_line": 34,
-          "end_line": 40,
+          "start_line": 35,
+          "end_line": 41,
           "lines": 7,
           "words": 6,
           "heading": "__all__ = ["
         },
         {
           "index": 10,
-          "start_line": 42,
-          "end_line": 54,
+          "start_line": 43,
+          "end_line": 55,
           "lines": 13,
           "words": 11,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 11,
-          "start_line": 56,
-          "end_line": 64,
+          "start_line": 57,
+          "end_line": 65,
           "lines": 9,
           "words": 32,
           "heading": "# Generated artefacts that embed the result of this tool are excluded from the"
         },
         {
           "index": 12,
-          "start_line": 66,
-          "end_line": 68,
+          "start_line": 67,
+          "end_line": 69,
           "lines": 3,
           "words": 15,
           "heading": "UUID_NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, \"https://eu-union-ai-pact.eu/provenance\")"
         },
         {
           "index": 13,
-          "start_line": 71,
-          "end_line": 73,
+          "start_line": 72,
+          "end_line": 74,
           "lines": 3,
           "words": 14,
           "heading": "@dataclass(frozen=True)"
         },
         {
           "index": 14,
-          "start_line": 75,
-          "end_line": 94,
+          "start_line": 76,
+          "end_line": 95,
           "lines": 20,
           "words": 90,
           "heading": "author: str = \"Daniel Pohl\""
         },
         {
           "index": 15,
-          "start_line": 97,
-          "end_line": 99,
+          "start_line": 98,
+          "end_line": 100,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 16,
-          "start_line": 101,
-          "end_line": 103,
+          "start_line": 102,
+          "end_line": 104,
           "lines": 3,
           "words": 6,
           "heading": "path: str"
         },
         {
           "index": 17,
-          "start_line": 106,
-          "end_line": 108,
+          "start_line": 107,
+          "end_line": 109,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 18,
-          "start_line": 110,
-          "end_line": 118,
+          "start_line": 111,
+          "end_line": 119,
           "lines": 9,
           "words": 22,
           "heading": "production_id: str"
         },
         {
           "index": 19,
-          "start_line": 121,
-          "end_line": 132,
-          "lines": 12,
-          "words": 44,
-          "heading": "def _iter_files(root: Path) -> list[Path]:"
+          "start_line": 122,
+          "end_line": 123,
+          "lines": 2,
+          "words": 16,
+          "heading": "def _gitignored_files(root: Path) -> frozenset[str]:"
         },
         {
           "index": 20,
-          "start_line": 135,
-          "end_line": 141,
+          "start_line": 125,
+          "end_line": 142,
+          "lines": 18,
+          "words": 71,
+          "heading": "Uses ``git ls-files --ignored --exclude-standard -o`` so that test"
+        },
+        {
+          "index": 21,
+          "start_line": 145,
+          "end_line": 159,
+          "lines": 15,
+          "words": 53,
+          "heading": "def _iter_files(root: Path) -> list[Path]:"
+        },
+        {
+          "index": 22,
+          "start_line": 162,
+          "end_line": 168,
           "lines": 7,
           "words": 27,
           "heading": "def _leaf(path: str, payload: bytes) -> bytes:"
         },
         {
-          "index": 21,
-          "start_line": 144,
-          "end_line": 160,
+          "index": 23,
+          "start_line": 171,
+          "end_line": 187,
           "lines": 17,
           "words": 70,
           "heading": "def merkle_root(leaves: list[bytes]) -> str:"
         },
         {
-          "index": 22,
-          "start_line": 163,
-          "end_line": 178,
+          "index": 24,
+          "start_line": 190,
+          "end_line": 205,
           "lines": 16,
           "words": 61,
           "heading": "def build_provenance(root: Path, produced_on: date | None = None) -> Provenance:"
         },
         {
-          "index": 23,
-          "start_line": 180,
-          "end_line": 192,
+          "index": 25,
+          "start_line": 207,
+          "end_line": 219,
           "lines": 13,
           "words": 43,
           "heading": "root_hash = merkle_root(leaves)"
         },
         {
-          "index": 24,
-          "start_line": 195,
-          "end_line": 207,
+          "index": 26,
+          "start_line": 222,
+          "end_line": 234,
           "lines": 13,
           "words": 44,
           "heading": "def _identity_payload(record: Provenance) -> str:"
         },
         {
-          "index": 25,
-          "start_line": 210,
-          "end_line": 216,
+          "index": 27,
+          "start_line": 237,
+          "end_line": 243,
           "lines": 7,
           "words": 27,
           "heading": "def _manifest_payload(record: Provenance) -> str:"
         },
         {
-          "index": 26,
-          "start_line": 219,
-          "end_line": 259,
+          "index": 28,
+          "start_line": 246,
+          "end_line": 286,
           "lines": 41,
           "words": 166,
           "heading": "def _markdown(record: Provenance) -> str:"
         },
         {
-          "index": 27,
-          "start_line": 262,
-          "end_line": 267,
+          "index": 29,
+          "start_line": 289,
+          "end_line": 294,
           "lines": 6,
           "words": 32,
           "heading": "def _verify(root: Path) -> int:"
         },
         {
-          "index": 28,
-          "start_line": 269,
-          "end_line": 271,
+          "index": 30,
+          "start_line": 296,
+          "end_line": 298,
           "lines": 3,
           "words": 18,
           "heading": "committed = json.loads(identity_path.read_text(encoding=\"utf-8\"))"
         },
         {
-          "index": 29,
-          "start_line": 273,
-          "end_line": 290,
+          "index": 31,
+          "start_line": 300,
+          "end_line": 317,
           "lines": 18,
           "words": 80,
           "heading": "if current.merkle_root != committed[\"merkle_root\"]:"
         },
         {
-          "index": 30,
-          "start_line": 292,
-          "end_line": 294,
+          "index": 32,
+          "start_line": 319,
+          "end_line": 321,
           "lines": 3,
           "words": 13,
           "heading": "print(\"provenance verified: {}\".format(current.production_id))"
         },
         {
-          "index": 31,
-          "start_line": 297,
-          "end_line": 308,
+          "index": 33,
+          "start_line": 324,
+          "end_line": 335,
           "lines": 12,
           "words": 55,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
-          "index": 32,
-          "start_line": 310,
-          "end_line": 311,
+          "index": 34,
+          "start_line": 337,
+          "end_line": 338,
           "lines": 2,
           "words": 6,
           "heading": "if args.verify:"
         },
         {
-          "index": 33,
-          "start_line": 313,
-          "end_line": 323,
+          "index": 35,
+          "start_line": 340,
+          "end_line": 350,
           "lines": 11,
           "words": 67,
           "heading": "produced_on = date.fromisoformat(args.date) if args.date else None"
         },
         {
-          "index": 34,
-          "start_line": 326,
-          "end_line": 327,
+          "index": 36,
+          "start_line": 353,
+          "end_line": 354,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

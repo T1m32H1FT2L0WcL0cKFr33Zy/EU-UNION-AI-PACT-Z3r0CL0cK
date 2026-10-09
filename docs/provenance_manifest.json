@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-E01AF7A218E1",
-  "merkle_root": "e01af7a218e1f26c008cbc3a74eec4e1e8ae616efd669bca035db227413b4ad7",
+  "production_id": "EUU-DP-20261009-8D6AEDE41F8A",
+  "merkle_root": "8d6aede41f8a29bef5061c42423d00ecc0be983a7df532226000c9600bda7e08",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 338,
-      "sha256": "fa5937b1f115c842f5d2bfba366efb158658ebdb60ea96ffd50648f23ea122b8"
+      "bytes": 362,
+      "sha256": "146637cba76a3b2a68eb2793b2d6852e6edbe3dfc86fbb6469912f03d153c840"
     },
     {
       "path": "<3LICENSE",
@@ -1010,7 +1010,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3906,
-      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad"
+      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -1050,7 +1050,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 57709,
-      "sha256": "120b1f6c1a2de2e9c9127dd651860477c3cbf92a037d28b744e937360b2207bc"
+      "sha256": "fd1a03ab363fcbf9d76770e62e8ee8a6725c77c698d98743973b09d09de2cd62"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1125,7 +1125,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 4183,
-      "sha256": "dfbf70ad49f57c3e7f9336b32b5fd03ec992c525ee67ffa3eaa64ebe0ab2e40b"
+      "sha256": "41a7d05b952e9827bf6b9bce72c95f4e2e696e92eb11830a845597b60abff7cf"
     },
     {
       "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
@@ -1145,7 +1145,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3906,
-      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad"
+      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1159,8 +1159,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 4808934,
-      "sha256": "51b9242d54a624c926d1de2c2a06ff13ca6b86a744d8bbe5000e7f25aeebe5f6"
+      "bytes": 4809846,
+      "sha256": "0f511be608cf9c1129334ceb18a87e536a82cfcd2d9f2e28a7dc3d006a4363d3"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1185,7 +1185,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "fea2503c4b1621cc21e4e093659949953ea1f404d7a5f3a168d4af0d1c31b27e"
+      "sha256": "c719ab79b213e32e4bfb054863cc217ae5d1676c2764d453a13e419b27ecd50e"
     },
     {
       "path": "docs/syncflow/CONCEPT.md",
@@ -1605,7 +1605,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "dd07cb7bc5fd7a63f302f3f6d2431ac0f1c604804131334ae5db0da94c931fa7"
+      "sha256": "67653b75abc46f71b4d4632a383f8f4277d20356c6ed2796c3d713c6e2989d45"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -2899,13 +2899,13 @@
     },
     {
       "path": "tools/index_builder.py",
-      "bytes": 13111,
-      "sha256": "64cdd50e74a0a5fa75b1481e43b591211d0560421b2fdd5c2752332edbc3dc03"
+      "bytes": 14030,
+      "sha256": "405806b5168dcc67887d7f341e11b2e4abcf4cb1a9705ff3b31bda8686c480b3"
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 11126,
-      "sha256": "6eb2c5f3b38288c30971d183f16ba6850334e0836054272a90276a152076e841"
+      "bytes": 12057,
+      "sha256": "7211a0760b29a8bc1d99203a318e7cc7528dd4a8a2fce934ab093683959d48d4"
     },
     {
       "path": "tools/redact_decoupled_partner.py",
