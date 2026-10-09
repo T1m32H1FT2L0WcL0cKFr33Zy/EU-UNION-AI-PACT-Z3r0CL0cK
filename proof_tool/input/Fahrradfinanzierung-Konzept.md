@@ -109,7 +109,7 @@ Die folgende Tabelle enthält sämtliche im Export erkannten eindeutigen URLs in
 | 45 | [https://www.munichre.com/corporate](https://www.munichre.com/corporate) | munichre.com | Reinsurance & Risk Solutions Status: Validiert |
 | 46 | [https://www.generali.com/corporate](https://www.generali.com/corporate) | generali.com | European Insurance Group Status: Validiert |
 | 47 | [https://www.hannoverre.com/corporate](https://www.hannoverre.com/corporate) | hannoverre.com | Reinsurance Solutions Status: Validiert |
-| 48 | [https://www.deutsche-boerse.com/corporate](https://www.deutsche-boerse.com/corporate) | deutsche-boerse.com | Exchange & Financial Markets Status: Validiert |
+| 48 | [https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate](https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate) | [DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com | Exchange & Financial Markets Status: Validiert |
 | 49 | [https://www.euronext.com/corporate](https://www.euronext.com/corporate) | euronext.com | European Exchange & Markets Status: Validiert |
 | 50 | [https://www.londonstockexchange.com/corporate](https://www.londonstockexchange.com/corporate) | londonstockexchange.com | UK Financial Markets Status: Validiert |
 | 51 | [https://www.nasdaq.com/corporate](https://www.nasdaq.com/corporate) | nasdaq.com | US Technology & Financial Markets Status: Validiert |
@@ -1284,8 +1284,8 @@ MAJOR FINANCIAL SERVICES CORPORATIONS (30 Portale)
     Registrierung: Erforderlich
     Business Opportunities: Financial Services, Partnerships
 
-23. Deutsche Börse
-    URL: https://www.deutsche-boerse.com/corporate
+23. [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]
+    URL: https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate
     Beschreibung: Exchange & Financial Markets
     Status: Validiert
     Registrierung: Erforderlich
@@ -1739,7 +1739,7 @@ Das bereitgestellte Dokument **„MONEYFLUSS - CORPORATE PORTALE DEDIZIERT & VAL
 Hier ist eine kompakte Übersicht der Kernbereiche aus dem Dokument:
 
 * **Major Technology Corporations (25 Portale)**: Beinhaltet globale Technologie- und Infrastrukturkonzerne wie Microsoft, Apple, Google, Amazon, IBM, SAP, Siemens und die Deutsche Telekom mit Fokus auf Partnerschaften, Supplier-Programme und Innovation.
-* **Major Financial Services Corporations (30 Portale)**: Umfasst führende Banken, Investmentgesellschaften, Börsen und Zahlungsdienstleister wie BlackRock, JPMorgan Chase, Deutsche Bank, Allianz, Deutsche Börse, Visa und PayPal.
+* **Major Financial Services Corporations (30 Portale)**: Umfasst führende Banken, Investmentgesellschaften, Börsen und Zahlungsdienstleister wie BlackRock, JPMorgan Chase, Deutsche Bank, Allianz, [DEAKTIVIERT — partnerneutrale Marktinfrastruktur], Visa und PayPal.
 * **Major Industrial & Manufacturing Corporations (25 Portale)**: Listet Industrie-, Pharma- und Automobilkonzerne wie BASF, Bayer, BMW, Mercedes-Benz, Volkswagen, E.ON und RWE mit Fokus auf Supply Chain und R&D-Kollaboration.
 * **Major Retail & Consumer Corporations (20 Portale)**: Umfasst Handels-, Logistik- und Konsumgüterunternehmen wie Aldi, Lidl, Metro, DHL, Otto Group, Zalando und Ikea.
 * **Registrierungs-Strategie (10 Wochen)**: Strukturiert das Vorgehen von der Vorbereitungsphase (Unternehmensprofil, Business Case) über die schrittweise Anmeldung bei Tech-, Finanz-, Industrie- bis hin zu Retail-Konzernen.
