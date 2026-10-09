@@ -38,9 +38,7 @@ def test_guarded_write_blocked_in_read_only_mode(tmp_path, monkeypatch):
         guarded_write(target, "data", "test:write", "test-identity")
     assert not target.exists()
     entries = _read_audit(tmp_path)
-    assert any(
-        not e["allowed"] and e["reason"] == "read-only mode active" for e in entries
-    )
+    assert any(not e["allowed"] and e["reason"] == "read-only mode active" for e in entries)
 
 
 def test_guarded_write_blocks_protected_core_path(tmp_path, monkeypatch):
