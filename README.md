@@ -369,6 +369,7 @@ concept document under the EU AI Act / DSA framing:
 
 ```python
 from finance.datapipe import run_demo
+
 report = run_demo().to_dict()
 ```
 

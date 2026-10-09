@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-F97524922279",
-  "merkle_root": "f97524922279ed94c7ebfec4e28ef600429f3459cd397fdc7d8c2539d83acf14",
+  "production_id": "EUU-DP-20261009-646334E2C8F1",
+  "merkle_root": "646334e2c8f14eeae6b2f8efa593e31848ac27293eeab86964e8d3c411e946f3",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 87508,
-      "sha256": "d2009b819f70597257a2d90f51c6fd87356a38f973ee196c0a181b6845a4fcde"
+      "bytes": 87509,
+      "sha256": "867b61d2d5e706b0595a8472712e1798e60895586bb690fe53e550841de5f028"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47313,6 +47313,11 @@
       "sha256": "0d5349d386d61fb177351248d37db0650dcdb08a8fb4ad30091b1adf800938b0"
     },
     {
+      "path": "deploy_complete/analytics.html",
+      "bytes": 38538,
+      "sha256": "675ffdd5c593f62beb97750338e9e80b0bb771d0e679ae12a6bf9301a1854931"
+    },
+    {
       "path": "deploy_complete/datapipe.html",
       "bytes": 17831,
       "sha256": "2d625784c809b98a04a588928ce8efe70ab5a0e4a7d7b2e17b979842d2078742"
@@ -47384,8 +47389,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1663939,
-      "sha256": "db4ddf52bee5dac02ad91c8c9b9c3980faedadbf5f215b7fd051209f483178dc"
+      "bytes": 1672287,
+      "sha256": "4846c733ac351c259afec36ae9eefbc09dcbe7b133b7b1afe77af5708ce71a86"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47453,6 +47458,11 @@
       "sha256": "0feeb93e2f3233d75059f4aa2b7a10361794c80bb4af893f23dbcf810687853f"
     },
     {
+      "path": "docs/analytics.json",
+      "bytes": 21471,
+      "sha256": "ef7da701d08fda184f255c24446bf0c8960ef3311bcee368682afea6c2683041"
+    },
+    {
       "path": "docs/arch_pipeline/ARCHITECTURE.md",
       "bytes": 5564,
       "sha256": "8653905e667e65e9124f44e282eca8e932ed4e8131420d718c3ea40286027311"
@@ -47504,8 +47514,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73266057,
-      "sha256": "574d741b392355ab9a43277fa8b6ac0b46609265c19302ae5363dfa1e8a2b216"
+      "bytes": 73359777,
+      "sha256": "71cd0e516c038574faa61df2d70e690630191e4cfd71ddd7e9cd23fabf6b8d2a"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48099,8 +48109,8 @@
     },
     {
       "path": "mcp/build_neimo_index.py",
-      "bytes": 9845,
-      "sha256": "45c5b101fe1a83f7112ba433b52f280b19fc41773b3f26351fe21ecf4836055e"
+      "bytes": 9950,
+      "sha256": "c2ebf379201d856eaa0070076742ac8e25044f364f66227983b857f70a329310"
     },
     {
       "path": "mcp/mcp-tool.json",
@@ -48109,13 +48119,13 @@
     },
     {
       "path": "mcp/mcp_server.py",
-      "bytes": 4400,
-      "sha256": "6ac13b14e9e3afaf0e1bc20bb78b7abff0b084095fa5f5d61126f04cf6d1aff4"
+      "bytes": 4248,
+      "sha256": "1abf1d36202ad7dbb9f737d9d9a8a422dc14b5042c7e25f6a32e4355f2e5d30e"
     },
     {
       "path": "mcp/neimo_client.py",
-      "bytes": 6415,
-      "sha256": "0fd2b3df0e9abee3bafdcc51937bbf9fd54a7e980584f552c197a2debf4f270d"
+      "bytes": 6338,
+      "sha256": "4437de89a7427752bf0c09da9a0dad77201d761ee5a94ecb8e1bef3b8a6417df"
     },
     {
       "path": "proof_tool/README.md",
@@ -48189,8 +48199,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1317,
-      "sha256": "2fd104b9a88f546115b139a6c3b4f3868a7f02274c7ec2ead9a329076063c48c"
+      "bytes": 1673,
+      "sha256": "407b22036926cfcc436b4c787bdbb9967bbfe5baae567fbc0afbd1119e3764e7"
     },
     {
       "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
@@ -48634,8 +48644,8 @@
     },
     {
       "path": "server.py",
-      "bytes": 1830,
-      "sha256": "51d0a27c709c407cc572593a7c0f3d0840a44db72939617bd212cb1486c1c493"
+      "bytes": 1884,
+      "sha256": "bead2bb979a4c9c1529077b06b0bb28eccd452d4f03444d72b2c7601c8dfa056"
     },
     {
       "path": "src/agentic_grid/__init__.py",

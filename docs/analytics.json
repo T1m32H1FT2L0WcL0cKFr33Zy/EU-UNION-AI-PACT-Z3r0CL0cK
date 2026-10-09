@@ -1,0 +1,844 @@
+{
+  "generated_at": "2026-10-09T22:14:41+00:00",
+  "repo": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+  "files": {
+    "total": 10884,
+    "total_bytes": 1075465437,
+    "by_extension": [
+      {
+        "ext": ".tsx",
+        "count": 2521,
+        "bytes": 12121111
+      },
+      {
+        "ext": ".py",
+        "count": 1217,
+        "bytes": 8046212
+      },
+      {
+        "ext": "(none)",
+        "count": 1212,
+        "bytes": 211886250
+      },
+      {
+        "ext": ".ts",
+        "count": 938,
+        "bytes": 4537750
+      },
+      {
+        "ext": ".md",
+        "count": 899,
+        "bytes": 16884700
+      },
+      {
+        "ext": ".json",
+        "count": 530,
+        "bytes": 107112905
+      },
+      {
+        "ext": ".jsx",
+        "count": 462,
+        "bytes": 2332207
+      },
+      {
+        "ext": ".png",
+        "count": 414,
+        "bytes": 436463955
+      },
+      {
+        "ext": ".html",
+        "count": 323,
+        "bytes": 29569138
+      },
+      {
+        "ext": ".mdx",
+        "count": 303,
+        "bytes": 2228620
+      },
+      {
+        "ext": ".pyc",
+        "count": 261,
+        "bytes": 2674968
+      },
+      {
+        "ext": ".sh",
+        "count": 205,
+        "bytes": 410097
+      },
+      {
+        "ext": ".js",
+        "count": 192,
+        "bytes": 689912
+      },
+      {
+        "ext": ".txt",
+        "count": 157,
+        "bytes": 22843668
+      },
+      {
+        "ext": ".rst",
+        "count": 139,
+        "bytes": 47550
+      },
+      {
+        "ext": ".css",
+        "count": 101,
+        "bytes": 573507
+      },
+      {
+        "ext": ".astro",
+        "count": 89,
+        "bytes": 157422
+      },
+      {
+        "ext": ".toml",
+        "count": 85,
+        "bytes": 47741
+      },
+      {
+        "ext": ".jpg",
+        "count": 79,
+        "bytes": 9018867
+      },
+      {
+        "ext": ".yml",
+        "count": 72,
+        "bytes": 113531
+      },
+      {
+        "ext": ".sql",
+        "count": 64,
+        "bytes": 281749
+      },
+      {
+        "ext": ".pdf",
+        "count": 51,
+        "bytes": 61671720
+      },
+      {
+        "ext": ".yaml",
+        "count": 50,
+        "bytes": 1140190
+      },
+      {
+        "ext": ".mjs",
+        "count": 33,
+        "bytes": 64231
+      },
+      {
+        "ext": ".lock",
+        "count": 31,
+        "bytes": 6272953
+      }
+    ],
+    "by_top_dir": [
+      {
+        "dir": "archives",
+        "bytes": 949578345,
+        "files": null
+      },
+      {
+        "dir": "docs",
+        "bytes": 83444746,
+        "files": null
+      },
+      {
+        "dir": ".mypy_cache",
+        "bytes": 24064224,
+        "files": null
+      },
+      {
+        "dir": "research",
+        "bytes": 10417233,
+        "files": null
+      },
+      {
+        "dir": "src",
+        "bytes": 2159671,
+        "files": null
+      },
+      {
+        "dir": "proof_tool",
+        "bytes": 1652511,
+        "files": null
+      },
+      {
+        "dir": "tests",
+        "bytes": 1231853,
+        "files": null
+      },
+      {
+        "dir": "deploy_complete",
+        "bytes": 713842,
+        "files": null
+      },
+      {
+        "dir": "website",
+        "bytes": 671287,
+        "files": null
+      },
+      {
+        "dir": "freezy-cloud",
+        "bytes": 529243,
+        "files": null
+      },
+      {
+        "dir": ".ruff_cache",
+        "bytes": 276802,
+        "files": null
+      },
+      {
+        "dir": "tools",
+        "bytes": 212567,
+        "files": null
+      },
+      {
+        "dir": "deploy",
+        "bytes": 151853,
+        "files": null
+      },
+      {
+        "dir": "(root)",
+        "bytes": 133875,
+        "files": null
+      },
+      {
+        "dir": "logs",
+        "bytes": 94953,
+        "files": null
+      }
+    ]
+  },
+  "archives": {
+    "repos": 120,
+    "files": 9231,
+    "empty_repos": 10,
+    "pr_patches": 13,
+    "by_org": [
+      {
+        "org": "EU-UNION-AI-PACT",
+        "repos": 50,
+        "files": 4511
+      },
+      {
+        "org": "STarLighTsMoveMenTs",
+        "repos": 19,
+        "files": 1208
+      },
+      {
+        "org": "sTarLighTsMoveMenTzWorldBankEyes",
+        "repos": 16,
+        "files": 548
+      },
+      {
+        "org": "WeAre-TrusTed-ThrusT-x4T2xRu2s2",
+        "repos": 10,
+        "files": 586
+      },
+      {
+        "org": "WorldWide-Since-2026-We-Trusted-Since",
+        "repos": 10,
+        "files": 842
+      },
+      {
+        "org": "Z3r0CL0cK-R0cK2",
+        "repos": 8,
+        "files": 954
+      },
+      {
+        "org": "wEaRe-TrusTedThrusTe-Trust-True-Trustee",
+        "repos": 7,
+        "files": 582
+      }
+    ]
+  },
+  "prs": {
+    "total": 46,
+    "by_state": {
+      "MERGED": 38,
+      "CLOSED": 8
+    },
+    "items": [
+      {
+        "number": 1,
+        "title": "Initial: Finance Systems Compliance Framework mit EU AI Act/DSA und Agent Mesh Fabric",
+        "state": "MERGED",
+        "created_at": "2026-07-11T16:34:32Z",
+        "merged_at": "2026-07-11T16:46:15Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 2,
+        "title": "Follow-up: Integrate Finance Systems sources (HTML/PDF/TXT) into src/finance",
+        "state": "MERGED",
+        "created_at": "2026-07-11T17:30:13Z",
+        "merged_at": "2026-07-12T14:21:14Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 3,
+        "title": "docs: add comprehensive project summary (PR #1 + PR #2)",
+        "state": "MERGED",
+        "created_at": "2026-07-12T14:46:59Z",
+        "merged_at": "2026-07-13T06:56:20Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 4,
+        "title": "feat(system-audit): connectors, health_check, audit_report and docs/audit.html",
+        "state": "MERGED",
+        "created_at": "2026-07-12T15:33:43Z",
+        "merged_at": "2026-07-13T06:56:18Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 5,
+        "title": "Add AI Skill Fabric: 10M×3×6 skill generation & network pipeline",
+        "state": "MERGED",
+        "created_at": "2026-08-22T14:08:29Z",
+        "merged_at": "2026-08-22T14:14:41Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 6,
+        "title": "Unify both projects, decouple retired market-infrastructure partner, add index and production identity",
+        "state": "MERGED",
+        "created_at": "2026-08-24T14:43:50Z",
+        "merged_at": "2026-08-24T14:47:26Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 7,
+        "title": "Agentic Execution Grid: 6×111 agent orchestrator, per-tool deploy scripts, evidence run, assistant framework",
+        "state": "MERGED",
+        "created_at": "2026-09-02T09:32:26Z",
+        "merged_at": "2026-09-02T17:44:53Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 8,
+        "title": "Add Tinkerbell function-proof provisioning tool with notification hooks and evidence run",
+        "state": "MERGED",
+        "created_at": "2026-09-16T03:39:39Z",
+        "merged_at": "2026-09-25T10:21:40Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 9,
+        "title": "Add Proof Tool: URL reachability, duplicate and scenario verification for MONEYFLUSS concept docs",
+        "state": "MERGED",
+        "created_at": "2026-09-16T03:41:15Z",
+        "merged_at": "2026-09-25T10:21:50Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 10,
+        "title": "Add Tinkerbell reference implementation and full-function proof tool",
+        "state": "CLOSED",
+        "created_at": "2026-09-16T03:44:36Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 11,
+        "title": "FreeZy Cloud: Meta-Registry-Konzept, Papers, Index-PoC und lauffähiger Registry-Stack",
+        "state": "MERGED",
+        "created_at": "2026-09-23T00:36:02Z",
+        "merged_at": "2026-09-25T10:22:08Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 12,
+        "title": "Universal compliance orchestrator: catalog-driven six-layer chain of custody",
+        "state": "CLOSED",
+        "created_at": "2026-09-23T08:57:31Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 13,
+        "title": "Add Finance Datapipe (Atomic Code Projector): ingestion registry, atomic inspector, resonance ledger, twin assets, edge plans",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:11:38Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 14,
+        "title": "Add EU-compliant Finance Datapipe (AI Act / GDPR / DSA / Data Act / DORA / MiCA / PSD2 / AMLD / eIDAS)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:30:27Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 15,
+        "title": "Add EU-regulated Finance Datapipe (AI Act, GDPR ethics, DORA gates)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:33:20Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 16,
+        "title": "Build all concept documents: PaaS deploy agent, HTKTC mesh, Wonnet model, credit rotation, Finance Konzept",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T01:30:08Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 17,
+        "title": "Document-only audit system: framework + filled audit report",
+        "state": "MERGED",
+        "created_at": "2026-09-24T01:47:34Z",
+        "merged_at": "2026-09-25T10:23:02Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 18,
+        "title": "Code-based audit system: src/audit engine + tools/audit.py CLI + tests",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T01:51:42Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 19,
+        "title": "Add X-Graph video engine (time-remapped door renderer → ffmpeg)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T16:29:27Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 20,
+        "title": "Add German Open Banking observability platform",
+        "state": "MERGED",
+        "created_at": "2026-09-25T03:25:50Z",
+        "merged_at": "2026-09-25T03:46:19Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 21,
+        "title": "Integrate missing EU-UNION-AI-PACT commits (NEIMO, decoupling, EU datapipe)",
+        "state": "MERGED",
+        "created_at": "2026-10-09T03:50:36Z",
+        "merged_at": "2026-10-09T21:17:21Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 22,
+        "title": "Eu union ai pact veredelungsarchitektur",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:20:41Z",
+        "merged_at": "2026-10-09T21:17:21Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 23,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:22:45Z",
+        "merged_at": "2026-10-09T22:01:45Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 25,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:23:22Z",
+        "merged_at": "2026-10-09T21:58:38Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 26,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:23:54Z",
+        "merged_at": "2026-10-09T21:58:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 27,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:24Z",
+        "merged_at": "2026-10-09T22:00:28Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 28,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:38Z",
+        "merged_at": "2026-10-09T22:00:33Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 29,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:50Z",
+        "merged_at": "2026-10-09T22:00:25Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 30,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:25:05Z",
+        "merged_at": "2026-10-09T22:01:33Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 31,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:25:18Z",
+        "merged_at": "2026-10-09T21:59:42Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 32,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:26:36Z",
+        "merged_at": "2026-10-09T22:00:10Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 33,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:26:49Z",
+        "merged_at": "2026-10-09T22:01:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 34,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:27:03Z",
+        "merged_at": "2026-10-09T22:00:18Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 35,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:27:54Z",
+        "merged_at": "2026-10-09T21:58:29Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 36,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:06Z",
+        "merged_at": "2026-10-09T21:58:25Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 37,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:19Z",
+        "merged_at": "2026-10-09T21:58:22Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 38,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:31Z",
+        "merged_at": "2026-10-09T22:01:23Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 39,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:44Z",
+        "merged_at": "2026-10-09T21:58:17Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 40,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:56Z",
+        "merged_at": "2026-10-09T21:58:13Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 41,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:29:39Z",
+        "merged_at": "2026-10-09T21:58:09Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 42,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:29:54Z",
+        "merged_at": "2026-10-09T21:58:04Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 43,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:30:16Z",
+        "merged_at": "2026-10-09T21:57:58Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 44,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:30:39Z",
+        "merged_at": "2026-10-09T21:57:55Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 45,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:31:00Z",
+        "merged_at": "2026-10-09T21:57:50Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 46,
+        "title": "fix: zero-fails quality gate + website analytics/debug/ESLint",
+        "state": "MERGED",
+        "created_at": "2026-10-09T22:01:38Z",
+        "merged_at": "2026-10-09T22:03:44Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 47,
+        "title": "fix: regenerate provenance manifest (restore-test S10)",
+        "state": "MERGED",
+        "created_at": "2026-10-09T22:10:59Z",
+        "merged_at": "2026-10-09T22:13:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      }
+    ]
+  },
+  "branches": {
+    "count": 25,
+    "names": [
+      "devin/1787578364-unify-decouple-deutsche-boerse",
+      "devin/1787580841-unify-decouple-partner",
+      "devin/1788341505-agentic-grid",
+      "devin/1789529221-syncflow-proof-tool",
+      "devin/1789529326-tinkerbell-proof-tool",
+      "devin/1789529499-tinkerbell-proof-tool",
+      "devin/1790123742-freezy-cloud",
+      "devin/1790153824-compliance-orchestrator",
+      "devin/1790208660-finance-datapipe",
+      "devin/1790209814-finance-datapipe",
+      "devin/1790209985-finance-datapipe",
+      "devin/1790213381-build-all-concepts",
+      "devin/1790214344-docs-audit",
+      "devin/1790214473-code-audit",
+      "devin/1790267327-xgraph-video-engine",
+      "devin/finance-systems-compliance-2026-07-11",
+      "devin/finance-systems-compliance-2026-07-11-followup",
+      "devin/proof-tool",
+      "devin/summary-2026-07-11",
+      "devin/system-audit-2026-07-12",
+      "eu-union-ai-pact-consolidate-repos-push",
+      "eu-union-ai-pact-silver-goggles",
+      "eu-union-ai-pact-veredelungsarchitektur",
+      "fix/quality-gate-zero-fails",
+      "main"
+    ]
+  },
+  "commits": {
+    "count": 138,
+    "first": "2025-07-26 15:19:05 +0200",
+    "last": "2026-10-09 23:03:44 +0100",
+    "authors": [
+      {
+        "name": "56\tDevin AI",
+        "commits": 1
+      },
+      {
+        "name": "    44\tCopilot",
+        "commits": 1
+      },
+      {
+        "name": "    18\tDaniel Pohl",
+        "commits": 1
+      },
+      {
+        "name": "    13\tEU-UNION Schirmherr - Z3r0CL0cK",
+        "commits": 1
+      },
+      {
+        "name": "     3\tDevin",
+        "commits": 1
+      },
+      {
+        "name": "     3\tEU-UNION-AI-PACT",
+        "commits": 1
+      },
+      {
+        "name": "     1\tZ3r0CL0cK",
+        "commits": 1
+      }
+    ]
+  },
+  "quality_gates": [
+    {
+      "name": "anchor_check",
+      "tool": "tools/anchor_check.py",
+      "status": "pass",
+      "detail": "ANCHOR CHECK: PASS (anchor_version 1, 13 protected files, core root bbe189b2bcb3ee56…)"
+    },
+    {
+      "name": "eu_act_check",
+      "tool": "src/compliance/eu_act_check.py",
+      "status": "pass",
+      "detail": "no sovereignty violations"
+    },
+    {
+      "name": "ruff_check",
+      "tool": "ruff check .",
+      "status": "pass",
+      "detail": "All checks passed!"
+    },
+    {
+      "name": "ruff_format",
+      "tool": "ruff format --check .",
+      "status": "pass",
+      "detail": "240 files already formatted"
+    },
+    {
+      "name": "mypy",
+      "tool": "mypy (src)",
+      "status": "pass",
+      "detail": "Success: no issues found in 182 source files"
+    },
+    {
+      "name": "pytest",
+      "tool": "pytest (307 tests)",
+      "status": "pass",
+      "detail": "307 passed, 1 deselected, 1 warning in 36.35s"
+    },
+    {
+      "name": "decouple_check",
+      "tool": "tools/decouple_check.py",
+      "status": "fail",
+      "detail": "docs/analytics.json:831: deutsche-boerse"
+    }
+  ],
+  "server_routes": [
+    "/",
+    "/dashboard",
+    "/datapipe",
+    "/premium",
+    "/financeconcept",
+    "/zeptar",
+    "/matis",
+    "/sibling-repos",
+    "/analytics"
+  ]
+}
