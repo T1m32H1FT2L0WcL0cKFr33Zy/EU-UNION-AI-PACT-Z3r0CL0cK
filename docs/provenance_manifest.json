@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-D3798EF17177",
-  "merkle_root": "d3798ef17177310bf4aa06db191fb63da70b7c2c4509abaac027498cdac7ef35",
+  "production_id": "EUU-DP-20261009-89DC8F4C167C",
+  "merkle_root": "89dc8f4c167c87e13e2257812b664b53e2eacb5fcaefdafe66ba9a13fb802578",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -2069,8 +2069,8 @@
     },
     {
       "path": "src/agentic_grid/deploygen.py",
-      "bytes": 5317,
-      "sha256": "306e2ac8c4fe7e92d542406c9c4e6db54e720161329c562b173a3d9f0f06c040"
+      "bytes": 5445,
+      "sha256": "23b69a2d1f7d388036f47db6b4b4c1ff593ce77a9b9209c26d47be6285981608"
     },
     {
       "path": "src/agentic_grid/discovery.py",
@@ -2161,6 +2161,11 @@
       "path": "src/compliance/eu_act_check.py",
       "bytes": 4427,
       "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
+    },
+    {
+      "path": "src/compliance/guard.py",
+      "bytes": 4754,
+      "sha256": "22f4aca57fd32066a94c20ec3217163c701eb4dd6f6c661757c9289629f6e0de"
     },
     {
       "path": "src/finance/__init__.py",
@@ -2528,6 +2533,11 @@
       "sha256": "b2d04f99f5569c76d887b42b74309f35b88e0338cc80cb763e959549e5068f88"
     },
     {
+      "path": "tests/test_guard.py",
+      "bytes": 2403,
+      "sha256": "f996f16ed2dd95a2010675bc97f03ac1b9a555f97435c773c695ed81ed7b4595"
+    },
+    {
       "path": "tests/test_ma_tis.py",
       "bytes": 2422,
       "sha256": "38ca4a14d8cfea28cf55f10eca992dc049f85447968dedd81464787b48051084"
@@ -2574,8 +2584,8 @@
     },
     {
       "path": "tools/build_complete.py",
-      "bytes": 8761,
-      "sha256": "8864408cfc262c31dbbc73b262f5205a08656a2e303cf155cbe1c10406ccd4c3"
+      "bytes": 9046,
+      "sha256": "5ed8f6fc85beb7578c2fa8128d19a5442510c1b4939745a3366aacdff0796a9c"
     },
     {
       "path": "tools/complete_html_report.py",
