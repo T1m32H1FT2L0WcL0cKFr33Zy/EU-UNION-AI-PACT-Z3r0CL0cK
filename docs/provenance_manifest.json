@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-89DC8F4C167C",
-  "merkle_root": "89dc8f4c167c87e13e2257812b664b53e2eacb5fcaefdafe66ba9a13fb802578",
+  "production_id": "EUU-DP-20261009-788F6422CAC5",
+  "merkle_root": "788f6422cac5cc0f523e7a76333dad090f9110759b600e7f8de5a16d0b75e5eb",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1534,18 +1534,18 @@
     },
     {
       "path": "proof_tool/input/Fahrradfinanzierung-Konzept.md",
-      "bytes": 541951,
-      "sha256": "5b1eaff55db785f5270dc4cdff886d134f73dfbfbc0388c4bc7bb0254b901c5b"
+      "bytes": 542173,
+      "sha256": "33f07eacf18cc749657cf2ad097600633b36624953987c4ccb2679f145e4d4ed"
     },
     {
       "path": "proof_tool/input/Fahrradfinanzierung-im-Überblick.md",
-      "bytes": 485700,
-      "sha256": "e7c682d0c9d14ea4d37f11c8e2687e0454a56e116dd5179b7df97ce632324d4f"
+      "bytes": 485811,
+      "sha256": "ae141236940ead91a73534ddabe59715c4b6654d75e752b52170b31dc035a3ca"
     },
     {
       "path": "proof_tool/input/MONEYFLUSS – Credit Rotation & Cashflow-Strategie.md",
-      "bytes": 54906,
-      "sha256": "07d9d380da5d2ec5c75c183ea4a32ea8293348e81a68ea4b61aad45b4e0fe19c"
+      "bytes": 55017,
+      "sha256": "53b03a272f6fd8162630e1fa0f25d450d4b685f8b5d427e45b9e8a3e13c0293c"
     },
     {
       "path": "proof_tool/input/create_fahrradfinanzierung_pdf.py",
@@ -1564,13 +1564,13 @@
     },
     {
       "path": "proof_tool/output/report.json",
-      "bytes": 222218,
-      "sha256": "166883d4ca332a85a8a9f78dccc5afb1a35372e2524e3e6e99fed1f5c4a602b7"
+      "bytes": 222403,
+      "sha256": "aab9cc555f1a6754f7f4a1f22c9ad7e5f535505e3b9c2bdfb697f8ea01e5936a"
     },
     {
       "path": "proof_tool/output/report.md",
-      "bytes": 38730,
-      "sha256": "76d7b0c048ebd4caf49d6952f3be1727370577416e1edb3a04accc2c2a5a4cd6"
+      "bytes": 38841,
+      "sha256": "ccf4934e6b2182f72579bf7d999d3d91467ee2f9c0fc549febd53a9352f2326f"
     },
     {
       "path": "proof_tool/output/report.pdf",
@@ -1579,8 +1579,8 @@
     },
     {
       "path": "proof_tool/output/urls.csv",
-      "bytes": 131673,
-      "sha256": "a7c546523217d4dcecd6e7d43b0ef045f9af4f641a037168d843f41805624f2b"
+      "bytes": 131565,
+      "sha256": "3f90977e584abe7155a294e39ba845443519b8e1ab6c5d6aaa3b6c103939143b"
     },
     {
       "path": "proof_tool/proof_tool.py",
@@ -2629,8 +2629,8 @@
     },
     {
       "path": "tools/redact_decoupled_partner.py",
-      "bytes": 2621,
-      "sha256": "2c839e75bbb9d24b7c2f5597f26e5d18bf82cbc0aedf4c251b9b6276f777096e"
+      "bytes": 2721,
+      "sha256": "f62d81a1d1d46eee68b21a955cce71fbcd33e3fb5349bb94a39f5150632b5544"
     },
     {
       "path": "tools/run_scan.py",
