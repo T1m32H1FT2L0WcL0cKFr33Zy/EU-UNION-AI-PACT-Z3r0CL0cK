@@ -19,6 +19,7 @@ class _RouterHandler(SimpleHTTPRequestHandler):
         "/zeptar": "zeptar.html",
         "/matis": "ma_tis_zeptar.html",
         "/sibling-repos": "sibling_repos.html",
+        "/analytics": "analytics.html",
     }
 
     def translate_path(self, path: str) -> str:
@@ -34,7 +35,9 @@ class _RouterHandler(SimpleHTTPRequestHandler):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Serve the consolidated Finance Systems Compliance site.")
+    parser = argparse.ArgumentParser(
+        description="Serve the consolidated Finance Systems Compliance site."
+    )
     parser.add_argument("--host", default="127.0.0.1", help="Bind host (default: 127.0.0.1)")
     parser.add_argument("--port", type=int, default=8081, help="Bind port (default: 8081)")
     args = parser.parse_args()

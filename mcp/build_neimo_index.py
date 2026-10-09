@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import json
 import os
-import re
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -35,7 +34,11 @@ def load(name: str) -> dict:
 
 
 def main() -> None:
-    index: dict = {"source": "neimo. MCP (k-ID)", "endpoint": "https://mcp.neimo.ai/api/mcp", "retrievedAt": "2026-10-09"}
+    index: dict = {
+        "source": "neimo. MCP (k-ID)",
+        "endpoint": "https://mcp.neimo.ai/api/mcp",
+        "retrievedAt": "2026-10-09",
+    }
 
     # --- markets ---
     sweep = load("global_sweep_age_threshold.json")
@@ -79,9 +82,7 @@ def main() -> None:
                 s["marketsCovered"] = covered
                 s["totalRows"] = md.get("totalResults", len(rows))
                 s["truncated"] = bool(md.get("truncated"))
-                s["fields"] = [
-                    {"field": f, "markets": c} for f, c in fields.most_common()
-                ]
+                s["fields"] = [{"field": f, "markets": c} for f, c in fields.most_common()]
                 break
 
     index["sections"] = sections
@@ -103,11 +104,7 @@ def main() -> None:
     # --- metric glossary ---
     glossary = load("metric_glossary.json")
     glossary_text = glossary.get("raw", "")
-    metrics = [
-        line[2:].strip()
-        for line in glossary_text.splitlines()
-        if line.startswith("• ")
-    ]
+    metrics = [line[2:].strip() for line in glossary_text.splitlines() if line.startswith("• ")]
     index["metricGlossary"] = {"count": len(metrics), "metrics": metrics}
 
     # --- recent updates (live KB change feed) ---
@@ -145,7 +142,11 @@ def main() -> None:
     # --- tools ---
     tools = json.load(open(os.path.join(OUT, "tools.json")))
     index["tools"] = [
-        {"name": t["name"], "title": t.get("title"), "required": t.get("inputSchema", {}).get("required", [])}
+        {
+            "name": t["name"],
+            "title": t.get("title"),
+            "required": t.get("inputSchema", {}).get("required", []),
+        }
         for t in tools
     ]
 
@@ -156,9 +157,13 @@ def main() -> None:
     # --- markdown ---
     md = []
     md.append("# neimo. Knowledge Base — Complete Content Index\n")
-    md.append(f"Source: neimo. MCP server (k-ID) · endpoint `https://mcp.neimo.ai/api/mcp` · retrieved 2026-10-09\n")
-    md.append(f"Coverage: **{index['markets']['count']} markets** · {len(sections)} sections · "
-              f"{index['usStateLaws']['total']} US state/federal laws · {index['metricGlossary']['count']} pre-computed metrics\n")
+    md.append(
+        "Source: neimo. MCP server (k-ID) · endpoint `https://mcp.neimo.ai/api/mcp` · retrieved 2026-10-09\n"
+    )
+    md.append(
+        f"Coverage: **{index['markets']['count']} markets** · {len(sections)} sections · "
+        f"{index['usStateLaws']['total']} US state/federal laws · {index['metricGlossary']['count']} pre-computed metrics\n"
+    )
 
     md.append("\n## 1. Tools (17)\n")
     md.append("| Tool | Purpose | Required args |")
@@ -177,17 +182,23 @@ def main() -> None:
         covered = s.get("marketsCovered", "—")
         total = s.get("totalRows", "—")
         md.append(f"| {s['name']} | `{s['key']}` | {covered} | {total} | {fields} |")
-    md.append("\n> Field counts come from global sweeps capped at 200 rows per call; "
-              "for truncated sections the field list is a sample, not exhaustive. "
-              "`markets covered` = markets with at least one row in that section.\n")
+    md.append(
+        "\n> Field counts come from global sweeps capped at 200 rows per call; "
+        "for truncated sections the field list is a sample, not exhaustive. "
+        "`markets covered` = markets with at least one row in that section.\n"
+    )
 
     md.append("\n## 4. US State & Federal Laws\n")
-    md.append(f"Total: **{index['usStateLaws']['total']}** across {index['usStateLaws']['states']} states. "
-              f"Status: {index['usStateLaws']['statusCounts']}\n")
+    md.append(
+        f"Total: **{index['usStateLaws']['total']}** across {index['usStateLaws']['states']} states. "
+        f"Status: {index['usStateLaws']['statusCounts']}\n"
+    )
     for state, state_laws_list in sorted(by_state.items()):
         md.append(f"### {state}")
         for law in state_laws_list:
-            md.append(f"- {law['lawName']} — {law['status']} (effective {law['effectiveDate'] or 'TBD'})")
+            md.append(
+                f"- {law['lawName']} — {law['status']} (effective {law['effectiveDate'] or 'TBD'})"
+            )
         md.append("")
 
     md.append("\n## 5. Pre-computed Compliance Metrics (glossary)\n")
@@ -196,13 +207,17 @@ def main() -> None:
         md.append(f"- **{name}** — {desc}")
 
     md.append("\n## 6. Live KB Change Feed (recent updates)\n")
-    md.append(f"{index['recentUpdates']['count']} recent changes across markets: "
-              f"{', '.join(index['recentUpdates']['marketsTouched'][:30])}{'…' if len(index['recentUpdates']['marketsTouched']) > 30 else ''}\n")
+    md.append(
+        f"{index['recentUpdates']['count']} recent changes across markets: "
+        f"{', '.join(index['recentUpdates']['marketsTouched'][:30])}{'…' if len(index['recentUpdates']['marketsTouched']) > 30 else ''}\n"
+    )
     md.append("| Market | Section | Field | Column | Before → After | Published | Status |")
     md.append("|---|---|---|---|---|---|---|")
     for r in index["recentUpdates"]["latest"]:
-        md.append(f"| {r['market']} | {r['section']} | {r['field']} | {r['column']} | "
-                  f"{r.get('valueBefore') or '∅'} → {r.get('valueAfter')} | {r['publishedAt'][:10]} | {r['verificationStatus']} |")
+        md.append(
+            f"| {r['market']} | {r['section']} | {r['field']} | {r['column']} | "
+            f"{r.get('valueBefore') or '∅'} → {r.get('valueAfter')} | {r['publishedAt'][:10]} | {r['verificationStatus']} |"
+        )
 
     md.append("\n## 7. Legal Horizons (newsletter archive)\n")
     for i in index["legalHorizons"]["sample"]:
@@ -211,16 +226,20 @@ def main() -> None:
     md.append("\n## 8. Market Profile Shape (sample: DE)\n")
     mp = index["marketProfileSample"]
     md.append(f"DE has **{mp['totalRows']}** KB rows. Row shape: `{', '.join(mp['rowShape'])}`\n")
-    md.append("Each row: market, section, sectionKey, field, column, value, reference (law + URL), "
-              "necessity (e.g. mandatory_legal_requirement), status (lifecycle), verificationStatus (kid-reviewed).\n")
+    md.append(
+        "Each row: market, section, sectionKey, field, column, value, reference (law + URL), "
+        "necessity (e.g. mandatory_legal_requirement), status (lifecycle), verificationStatus (kid-reviewed).\n"
+    )
 
     with open(os.path.join(OUT, "INDEX.md"), "w") as fh:
         fh.write("\n".join(md))
 
     print(f"index.json: {os.path.getsize(os.path.join(OUT, 'index.json'))} bytes")
     print(f"INDEX.md:   {os.path.getsize(os.path.join(OUT, 'INDEX.md'))} bytes")
-    print(f"markets={index['markets']['count']} sections={len(sections)} "
-          f"us_laws={index['usStateLaws']['total']} metrics={index['metricGlossary']['count']}")
+    print(
+        f"markets={index['markets']['count']} sections={len(sections)} "
+        f"us_laws={index['usStateLaws']['total']} metrics={index['metricGlossary']['count']}"
+    )
 
 
 if __name__ == "__main__":
