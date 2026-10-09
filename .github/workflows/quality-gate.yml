@@ -29,7 +29,14 @@ jobs:
     name: Quality gate (per PR / push)
     runs-on: ubuntu-latest
     steps:
+      # fetch-depth: 0 — the S10 restore-test (tests/test_restore.py) builds a
+      # `git bundle --all` and clones it, which requires the full commit
+      # history. The default shallow checkout (depth 1) produces an
+      # incomplete bundle and the clone fails with "remote did not send all
+      # necessary objects".
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -71,7 +78,11 @@ jobs:
     # always runs; this job is the release-time full-tree verification.
     if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
     steps:
+      # fetch-depth: 0 — full history is required for the full-tree
+      # provenance verification and the restore-test.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
