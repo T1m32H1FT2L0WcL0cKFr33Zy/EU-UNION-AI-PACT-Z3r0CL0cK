@@ -1,0 +1,14 @@
+version: '0.1'
+name: ubuntu-autoinstall
+global_timeout: 3600
+tasks:
+- name: OS Installation via iPXE Kernel Boot
+  worker: AA:BB:CC:DD:EE:FF
+  actions:
+  - name: stream-kernel
+    image: quay.io/tinkerbell-actions/image2disk:v1.0.0
+    timeout: 600
+    environment:
+      DEST_DISK: /dev/sda
+      IMG_URL: http://192.168.1.100/ubuntu-autoinstall.raw.gz
+      COMPRESSED: 'true'

@@ -1,0 +1,42 @@
+{
+  "theme": "calming-blue",
+  "pattern": "gentle-twinkle",
+  "brightness": 60,
+  "autoAdjust": true,
+  "schedule": {
+    "day": {
+      "start": "06:00",
+      "end": "18:00",
+      "brightness": 80,
+      "pattern": "static-glow"
+    },
+    "night": {
+      "start": "18:00",
+      "end": "06:00",
+      "brightness": 40,
+      "pattern": "breathing-wave"
+    }
+  },
+  "departments": {
+    "emergency": {
+      "theme": "pure-white",
+      "brightness": 100,
+      "pattern": "static-glow"
+    },
+    "pediatric": {
+      "theme": "gentle-amber",
+      "brightness": 70,
+      "pattern": "gentle-twinkle"
+    },
+    "recovery": {
+      "theme": "healing-green",
+      "brightness": 60,
+      "pattern": "breathing-wave"
+    },
+    "waiting": {
+      "theme": "calming-blue",
+      "brightness": 65,
+      "pattern": "aurora-flow"
+    }
+  }
+}

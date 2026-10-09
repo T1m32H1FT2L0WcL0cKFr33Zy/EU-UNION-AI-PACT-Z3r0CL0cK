@@ -1,0 +1,5 @@
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Console/obj/Debug/net8.0/Orchestration.Console.csproj.AssemblyReference.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Console/obj/Debug/net8.0/Orchestration.Console.GeneratedMSBuildEditorConfig.editorconfig
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Console/obj/Debug/net8.0/Orchestration.Console.AssemblyInfoInputs.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Console/obj/Debug/net8.0/Orchestration.Console.AssemblyInfo.cs
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Console/obj/Debug/net8.0/Orchestration.Console.csproj.CoreCompileInputs.cache

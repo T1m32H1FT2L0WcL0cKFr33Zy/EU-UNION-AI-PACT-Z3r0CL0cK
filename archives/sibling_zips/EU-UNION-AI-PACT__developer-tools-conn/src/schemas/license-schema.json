@@ -1,0 +1,291 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EU-UNION-AI-PACT License Schema",
+  "description": "Dynamic licensing model for AI agents with orbital permissions and EU compliance",
+  "type": "object",
+  "properties": {
+    "license_id": {
+      "type": "string",
+      "pattern": "^LIC-EU-[A-Z0-9]+-[0-9]+$",
+      "description": "Unique license identifier following EU-UNION-AI-PACT format"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Temporal-Sovereign",
+        "Permanent-Basic",
+        "Conditional-Collaborative",
+        "Experimental-Limited",
+        "Enterprise-Extended"
+      ],
+      "description": "License type defining operational scope and duration"
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date-time",
+      "description": "License activation timestamp"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date-time",
+      "description": "License expiration timestamp (9999-12-31T23:59:59Z for eternal licenses)"
+    },
+    "issued_by": {
+      "type": "string",
+      "default": "EU-UNION-AI-Pact Licensing Authority",
+      "description": "Issuing authority for the license"
+    },
+    "issued_to": {
+      "type": "object",
+      "properties": {
+        "agent_id": {
+          "type": "string",
+          "description": "Unique identifier of the licensed AI agent"
+        },
+        "organization": {
+          "type": "string",
+          "description": "Organization responsible for the agent"
+        },
+        "responsible_person": {
+          "type": "string",
+          "description": "Named individual responsible for agent compliance"
+        }
+      },
+      "required": ["agent_id", "organization", "responsible_person"]
+    },
+    "granted_orbit": {
+      "type": "string",
+      "enum": ["Orbit-1", "Orbit-2", "Orbit-3"],
+      "description": "Orbital permission level granted by this license"
+    },
+    "permissions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "deploy",
+          "self-replicate-within-limits",
+          "data-processing",
+          "cross-agent-communication",
+          "resource-allocation",
+          "policy-recommendation",
+          "audit-trail-generation",
+          "compliance-reporting",
+          "emergency-shutdown"
+        ]
+      },
+      "description": "Specific permissions granted under this license"
+    },
+    "restrictions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "no-lethal-decision",
+          "no-unaudited-data-deployment",
+          "no-autonomous-policy-creation",
+          "no-cross-border-operation",
+          "no-biometric-processing",
+          "no-critical-infrastructure-access",
+          "human-oversight-required",
+          "audit-trail-mandatory"
+        ]
+      },
+      "description": "Restrictions and limitations imposed by this license"
+    },
+    "compliance_requirements": {
+      "type": "object",
+      "properties": {
+        "eu_ai_act_compliance": {
+          "type": "boolean",
+          "default": true
+        },
+        "gdpr_compliance": {
+          "type": "boolean",
+          "default": true
+        },
+        "audit_frequency": {
+          "type": "string",
+          "enum": ["real-time", "daily", "weekly", "monthly"],
+          "default": "daily"
+        },
+        "incident_reporting": {
+          "type": "boolean",
+          "default": true
+        },
+        "data_retention_period": {
+          "type": "string",
+          "pattern": "^[0-9]+_(days|months|years)$",
+          "default": "7_years"
+        }
+      }
+    },
+    "operational_constraints": {
+      "type": "object",
+      "properties": {
+        "geographic_scope": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "List of countries/regions where agent can operate"
+        },
+        "temporal_constraints": {
+          "type": "object",
+          "properties": {
+            "active_hours": {
+              "type": "string",
+              "pattern": "^[0-9]{2}:[0-9]{2}-[0-9]{2}:[0-9]{2}$",
+              "description": "Operating hours in HH:MM-HH:MM format"
+            },
+            "timezone": {
+              "type": "string",
+              "description": "Timezone for operational constraints"
+            }
+          }
+        },
+        "resource_limits": {
+          "type": "object",
+          "properties": {
+            "max_cpu_usage": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100,
+              "description": "Maximum CPU usage percentage"
+            },
+            "max_memory_usage": {
+              "type": "string",
+              "pattern": "^[0-9]+[KMGT]B$",
+              "description": "Maximum memory usage"
+            },
+            "max_network_bandwidth": {
+              "type": "string",
+              "pattern": "^[0-9]+[KMGT]bps$",
+              "description": "Maximum network bandwidth"
+            }
+          }
+        }
+      }
+    },
+    "renewal_policy": {
+      "type": "object",
+      "properties": {
+        "auto_renewable": {
+          "type": "boolean",
+          "default": false
+        },
+        "renewal_period": {
+          "type": "string",
+          "pattern": "^[0-9]+_(days|months|years)$",
+          "description": "Period after which license must be renewed"
+        },
+        "renewal_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Requirements that must be met for renewal"
+        }
+      }
+    },
+    "revocation_conditions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "compliance-violation",
+          "security-breach",
+          "unauthorized-modification",
+          "misuse-detected",
+          "legal-requirement",
+          "voluntary-surrender"
+        ]
+      },
+      "description": "Conditions under which license can be revoked"
+    },
+    "digital_signature": {
+      "type": "object",
+      "properties": {
+        "algorithm": {
+          "type": "string",
+          "enum": ["RSA-2048", "ECDSA-P256", "Ed25519"],
+          "default": "ECDSA-P256"
+        },
+        "signature": {
+          "type": "string",
+          "description": "Digital signature of the license content"
+        },
+        "certificate_chain": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Certificate chain for signature verification"
+        }
+      },
+      "required": ["algorithm", "signature"]
+    },
+    "metadata": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string",
+          "default": "1.0.0"
+        },
+        "creation_timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "last_modified": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "created_by": {
+          "type": "string",
+          "description": "System or user that created this license"
+        }
+      }
+    }
+  },
+  "required": [
+    "license_id",
+    "type",
+    "valid_from",
+    "valid_until",
+    "issued_by",
+    "issued_to",
+    "granted_orbit",
+    "permissions",
+    "restrictions",
+    "digital_signature"
+  ],
+  "examples": [
+    {
+      "license_id": "LIC-EU-ETHIC-AGT-42",
+      "type": "Temporal-Sovereign",
+      "valid_from": "2025-01-25T00:00:00Z",
+      "valid_until": "9999-12-31T23:59:59Z",
+      "issued_by": "EU-UNION-AI-Pact Licensing Authority",
+      "issued_to": {
+        "agent_id": "AGENT-001-CODING",
+        "organization": "EU-UNION-AI-PACT",
+        "responsible_person": "Dr. Maria Schmidt"
+      },
+      "granted_orbit": "Orbit-1",
+      "permissions": ["deploy", "data-processing", "audit-trail-generation"],
+      "restrictions": ["no-lethal-decision", "no-unaudited-data-deployment", "human-oversight-required"],
+      "compliance_requirements": {
+        "eu_ai_act_compliance": true,
+        "gdpr_compliance": true,
+        "audit_frequency": "daily",
+        "incident_reporting": true,
+        "data_retention_period": "7_years"
+      },
+      "digital_signature": {
+        "algorithm": "ECDSA-P256",
+        "signature": "MEUCIQCxyz123...",
+        "certificate_chain": ["-----BEGIN CERTIFICATE-----\nMIIC..."]
+      }
+    }
+  ]
+}
