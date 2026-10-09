@@ -1,6 +1,6 @@
 # Decision Log
 
-Last updated: 2026-10-09T20:41:08.923386+00:00.
+Last updated: 2026-10-09T21:02:29.316151+00:00.
 
 1. **Consolidate child deliverables**
    - Merged `premium_glob_concept`, `eu_trading_dashboard` and `ma_tis_zeptar`
@@ -37,13 +37,3 @@ Last updated: 2026-10-09T20:41:08.923386+00:00.
 6. **Validation**
    - `pytest`, `ruff check/format`, `mypy src`, `eu_act_check.py` and
      `tools/health_check.py --json` executed.
-
-7. **Regenerate core reference anchor (HCR-FA)**
-   - 2026-10-09: Regenerated `docs/veredelung/core_anchor.json`
-     (`python tools/anchor_check.py --generate`) after integrating the
-     unmerged branches. The merge kept `main`'s newer `tools/provenance.py`
-     (12057 bytes) over the veredelung branch's older version (11110 bytes)
-     that the previous anchor was generated against, so the protected-core
-     hash/size no longer matched. New core merkle root:
-     `bdf9acabd3445b3d3154c5a274b75b440f54936c8bad8f1beb59aa6d8e89d620`
-     (13 protected files). Per REFERENCE_ANCHOR.md section 3.1/3.4.
