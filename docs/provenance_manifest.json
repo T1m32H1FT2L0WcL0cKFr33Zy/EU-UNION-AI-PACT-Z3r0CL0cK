@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20260925-C7322A997120",
-  "merkle_root": "c7322a9971209944ef17853e177a2cc3f0eb0398da4adb309cee3bf1284dc9db",
+  "production_id": "EUU-DP-20261009-CB506E7B2830",
+  "merkle_root": "cb506e7b2830bcd8c87ec2217cbc202be26bc6286cc297c4d32899e5a3e089dd",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
-      "bytes": 2253,
-      "sha256": "6293688618872b61d291fbf127d123e2948531d698df115628eb04517f19728a"
+      "bytes": 3272,
+      "sha256": "df609627831957e925d29238e7d7bc892c405c4ecc17f3c75761eeb267ac8abb"
     },
     {
       "path": ".devin/blueprint.yaml",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2995,
-      "sha256": "ae11bf0a69a3b283dc5cd5d7ed14972e92cee570dea2587f2d1ad304cd913b48"
+      "bytes": 4749,
+      "sha256": "c00bac581403fb804ebd73fea05409ac9fb025c5cea79d8e07a86090da131db0"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -873,6 +873,51 @@
       "sha256": "c1170f3650d0d0344ec329285689d82666c612622e6a77c7d0f93b95dc9080a1"
     },
     {
+      "path": "deploy/tinkerbell/evidence/PROOF.md",
+      "bytes": 877,
+      "sha256": "9c969212ca402cf83fcf038f8f714cd758a75ca95cf1e5a16754771d9789ea19"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/docker-compose.yml",
+      "bytes": 1972,
+      "sha256": "047a5586765aa70ae5f7fcd8f1366d2e1ef373ef6cc734914d7931e6a78c723e"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/hardware.json",
+      "bytes": 799,
+      "sha256": "79b51e02207afefabfae0a2d6dbb4572fc9b0e974b9039f731645f5161ebd50d"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/machine.yaml",
+      "bytes": 326,
+      "sha256": "b7309639885f99044b11c7a8d0417f1dba37a1cef799f67001b66b4452a82697"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/proof.json",
+      "bytes": 1981,
+      "sha256": "260ccd32c80f3706c5f58832a139dbcffa4d22d161a1d2391f657746744c68a4"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/template-ipxe.yaml",
+      "bytes": 379,
+      "sha256": "eec450ba9ea386c601c6bd112d21c6bb51f2f6096f0b7c71fb7fc0cd415ad878"
+    },
+    {
+      "path": "deploy/tinkerbell/evidence/template-rufio.yaml",
+      "bytes": 780,
+      "sha256": "1a25fa7278a42591c6cbd2d6c0d595e5476eca4ce2eb3e65b3a4b341af436352"
+    },
+    {
+      "path": "deploy/tinkerbell/proof.sh",
+      "bytes": 310,
+      "sha256": "fc4918e7a4ded7ebd644c678467f7e1e82b5c31e8b8dc1b3ca78ee5b220985f1"
+    },
+    {
+      "path": "deploy_complete/datapipe.html",
+      "bytes": 17831,
+      "sha256": "2d625784c809b98a04a588928ce8efe70ab5a0e4a7d7b2e17b979842d2078742"
+    },
+    {
       "path": "deploy_complete/eu_dashboard.html",
       "bytes": 18130,
       "sha256": "6b542f54566868287ba23dd2a69ddddfec97a5f1a45053641dd6d2a320ce6fa4"
@@ -884,8 +929,8 @@
     },
     {
       "path": "deploy_complete/index.html",
-      "bytes": 3257,
-      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2"
+      "bytes": 3342,
+      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -914,8 +959,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 39596,
-      "sha256": "74b479dbde885683e5a01a1d91b73e51526d34b9ac26a08871efc8dbd8cb394b"
+      "bytes": 50371,
+      "sha256": "5548f1770e717ddd6407a3adc84012b4f4d66b8ff255ef53045000912cffad7d"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -984,18 +1029,18 @@
     },
     {
       "path": "docs/audit.html",
-      "bytes": 3498,
-      "sha256": "0eddae1ba5e55a0cf6339571a349fd59bacf6eb5ad70b6ee2004e3aedabcbec0"
+      "bytes": 3589,
+      "sha256": "ee605e72f0bb62bf4b3fbc0a196c99c904285fd1c07fe2ffdb12646853a3b37d"
     },
     {
       "path": "docs/build_complete_report.json",
-      "bytes": 35407,
-      "sha256": "8fa3887b1fe4eaf41580aed055f811c2e9f20d72e9855473df69a39b3975468a"
+      "bytes": 36593,
+      "sha256": "be4bca1b1f5f3185d58bc7231510cdceb7e2aff25ed18089441052a548256e9d"
     },
     {
       "path": "docs/complete.html",
-      "bytes": 3257,
-      "sha256": "50985c7d24eb0a40ce45c51f4d504c49b03c1a348a4102199bea8bcfa16f41a2"
+      "bytes": 3342,
+      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1004,8 +1049,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 2887672,
-      "sha256": "b83134f32556940a0bb675fb9b5c1f2c77fbff7138989bf31a6116c7a4a2e4ae"
+      "bytes": 4496905,
+      "sha256": "e1812e95914e626103ccfc64625ba6026e268df547a1a5ecc787f23a9765288c"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1029,8 +1074,13 @@
     },
     {
       "path": "docs/source_manifest.md",
-      "bytes": 2105,
-      "sha256": "c392cfbe2ce6fbe312ab2713801e6768eed802a6eb65b6c3de85a0c406c21a7a"
+      "bytes": 2351,
+      "sha256": "0e20e796749f2aed5c803f99088d71bcd734fec344118c7ac6634f9574c161b5"
+    },
+    {
+      "path": "docs/tinkerbell/README.md",
+      "bytes": 2751,
+      "sha256": "01382f9e5f4db3c316af3a22313105fdf4960e33d15840b5566b8d35ad62023b"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -1038,9 +1088,399 @@
       "sha256": "132f9f089dd9e32fdfc967fa031db43de5ebe7a0372fb9a94fc338dee0d79622"
     },
     {
+      "path": "freezy-cloud/.env.example",
+      "bytes": 729,
+      "sha256": "e9f14b27b2852049f2f37717a44566c85a0e6fedf29ff68358d5f4d1e823f5f4"
+    },
+    {
+      "path": "freezy-cloud/.gitignore",
+      "bytes": 10,
+      "sha256": "2877233a29bf84242a0fd074ae943a9fce97a7b6a209ec630eed355660f6a4d0"
+    },
+    {
+      "path": "freezy-cloud/README.md",
+      "bytes": 1497,
+      "sha256": "6090c76487f2d4e7ee6e07e6177c96cd96f9eebc03af332e372be293f1d80a3d"
+    },
+    {
+      "path": "freezy-cloud/auth-portal/Dockerfile",
+      "bytes": 212,
+      "sha256": "4d17fcd3979aee12f393b3027043c74006998f23abaf68103b276be392fb372f"
+    },
+    {
+      "path": "freezy-cloud/auth-portal/app.py",
+      "bytes": 7388,
+      "sha256": "2ce0457b092a45d6e170ba0b5acab08739b910415e919ea7e156c73e66ac0131"
+    },
+    {
+      "path": "freezy-cloud/auth-portal/requirements.txt",
+      "bytes": 132,
+      "sha256": "ff6afae1608a7fe7bd88ad4a5bf2c4c05ef5cbe9010c867d4d4346f68a4bb638"
+    },
+    {
+      "path": "freezy-cloud/boot/dhcpv6-kea.conf.snippet",
+      "bytes": 982,
+      "sha256": "fab67db4090d2905286057320f7da19bc726d039e250e93047ec744e5844ee6e"
+    },
+    {
+      "path": "freezy-cloud/boot/dnsmasq-closed-connect.conf.snippet",
+      "bytes": 1485,
+      "sha256": "e2740dc43300783e520a5b647b3b4c0f94e60278037714e07e57c24618d6fca1"
+    },
+    {
+      "path": "freezy-cloud/boot/freezy.ipxe",
+      "bytes": 958,
+      "sha256": "54042dcd1cc1fde7694482444a697662ec94be7fbadb86809a1f6bab4ffad0fb"
+    },
+    {
+      "path": "freezy-cloud/config/boot-contract.example.json",
+      "bytes": 599,
+      "sha256": "311bdf7585a4c79d9f48ac1a6514e370851984db0c59bf6e0dca3b82f31c4455"
+    },
+    {
+      "path": "freezy-cloud/config/environment-contract.example.json",
+      "bytes": 329,
+      "sha256": "8167a4d6701e063f7d9aed8a283c046e64428ec29817b2ec09a356d4cbfb9673"
+    },
+    {
+      "path": "freezy-cloud/config/ixp-peering.conf.snippet",
+      "bytes": 1317,
+      "sha256": "bb138310baa5eb8efbfec16bc42458b330fcdbf50e13f808a9015b80bee59fcc"
+    },
+    {
+      "path": "freezy-cloud/config/mcp-assembly.json",
+      "bytes": 1666,
+      "sha256": "778d6c8989735dcdce9a7e1ce9ece8fe6e8f2a115ed2c9084449a5ded7f33e9c"
+    },
+    {
+      "path": "freezy-cloud/config/resource-pool.example.json",
+      "bytes": 381,
+      "sha256": "11ead361f48599dd28cf08f74c915d019d5b279100f568a45f4f292c6ba34fc4"
+    },
+    {
+      "path": "freezy-cloud/docker/Dockerfile.worker",
+      "bytes": 379,
+      "sha256": "8b294d67ab1f4a0e79e3bd7f4154d0f0d1d4e3c05729fd7f8d0f380d3fa23757"
+    },
+    {
+      "path": "freezy-cloud/docker/artifact-keeper.Dockerfile",
+      "bytes": 1149,
+      "sha256": "92d6ed4bbe76c6c6ec0588cf692cfca165ac339ab7dc4e7857d436acc5bb52e8"
+    },
+    {
+      "path": "freezy-cloud/docker/caddy/Caddyfile",
+      "bytes": 863,
+      "sha256": "4539f4c914d466ea136115233c06c306e13da83150e3e9ebb12013a0f9036c23"
+    },
+    {
+      "path": "freezy-cloud/docker/grafana/datasources.yml",
+      "bytes": 139,
+      "sha256": "f50c135b9d5102b3d286683340fc6a6a1bb8f6c5215ef3a6e541ac0f02848ecf"
+    },
+    {
+      "path": "freezy-cloud/docker/keycloak/freezy-realm.json",
+      "bytes": 711,
+      "sha256": "447830e247073709e1272ce4ede69b6411bfaba7d71c07ff57ed9594700e948a"
+    },
+    {
+      "path": "freezy-cloud/docker/litellm/config.yaml",
+      "bytes": 491,
+      "sha256": "41a2150d6b245bd14eb9bf9a1aeaf8f6d1737f61a2f25d9a47b0b9e6b6968e72"
+    },
+    {
+      "path": "freezy-cloud/docker/postgres/init/01-mcp-registry.sh",
+      "bytes": 398,
+      "sha256": "77c63f8ae9d67f3f4106d3d0f76fea00378eb43be5587c7279ffac8109715734"
+    },
+    {
+      "path": "freezy-cloud/docker/prometheus/prometheus.yml",
+      "bytes": 941,
+      "sha256": "f4e81c6afab6a41c23d526cd3cdacb099227faf40f8ba3a65f9fa67ea49a4583"
+    },
+    {
+      "path": "freezy-cloud/docker/requirements.worker.txt",
+      "bytes": 121,
+      "sha256": "4d3a4c222d12f96f60764d8f88b16ea32976614be74e1022bfdb4d41c01a3014"
+    },
+    {
+      "path": "freezy-cloud/docker/traefik/certs/README.md",
+      "bytes": 61,
+      "sha256": "9612f7f30523f109eb208d0ec852d2c5c7d6eebb7de652fc7c21efebba4906ea"
+    },
+    {
+      "path": "freezy-cloud/docker/traefik/dynamic.yml",
+      "bytes": 2197,
+      "sha256": "ff7b6b308674743287581a5b8ffa6b5e7200d3521337b41e402d16cce04e7753"
+    },
+    {
+      "path": "freezy-cloud/docker-compose.yml",
+      "bytes": 4236,
+      "sha256": "53fe29a94fb51acbebb591bf16013183391dadd1d9621da86e73e79226aa02fe"
+    },
+    {
+      "path": "freezy-cloud/docs/AUDIT_REPORT.md",
+      "bytes": 11678,
+      "sha256": "8ac47a40cbce4f676071b3d71484db009b4fbf4f148d04f7c0aec218eb715c9a"
+    },
+    {
+      "path": "freezy-cloud/docs/BARE_METAL_SELF_ENVIRONMENT.md",
+      "bytes": 1879,
+      "sha256": "9ad221fe273bb9e16edb7df3a861dae2f866b0d564a2773a18cbbb41cf059df8"
+    },
+    {
+      "path": "freezy-cloud/docs/BEST_PRACTICE_REVIEW.md",
+      "bytes": 2242,
+      "sha256": "35a415afd58ccaa60cefaad021d2501e46dc2bcdb5e37747cb7648afc4419695"
+    },
+    {
+      "path": "freezy-cloud/docs/BUILD_COMPLETE.md",
+      "bytes": 2666,
+      "sha256": "01e3b81b10332a6ccc1ef9012b748e9255a61dfd9c214b95d18dc3b7817df840"
+    },
+    {
+      "path": "freezy-cloud/docs/CATALOG.md",
+      "bytes": 3269,
+      "sha256": "398a1726db5d2ade73e6ad2e8f541b0234c172433d26a56b4b0add146b67602b"
+    },
+    {
+      "path": "freezy-cloud/docs/COMPLETE_ARCHITECTURE.md",
+      "bytes": 6554,
+      "sha256": "9bbab5b00828a64288f5af8a58fab755dfb1de2e261083e8491ed3e4b8a1b2c7"
+    },
+    {
+      "path": "freezy-cloud/docs/CONCEPT_COVERAGE.md",
+      "bytes": 5719,
+      "sha256": "a205dbabfde9999c654bf0114c4bbcc5546079eaecec46bcf18a911b616ae679"
+    },
+    {
+      "path": "freezy-cloud/docs/CONCEPT_PAPER.md",
+      "bytes": 3653,
+      "sha256": "8cccfbc4950b9ef5944dee60162f9e430d621d56aecc831c6c633d046e73d4a6"
+    },
+    {
+      "path": "freezy-cloud/docs/DOCKING.md",
+      "bytes": 3685,
+      "sha256": "9da14dd34af22c2b299259650bfd1c4389211a9e3b0789a2b172bb99549dd68d"
+    },
+    {
+      "path": "freezy-cloud/docs/INDEX_PROOF_OF_CONCEPT.md",
+      "bytes": 1327,
+      "sha256": "69a1448be83fb9556ae6115b5498348085836a4eb808e70a66d08d661f826f23"
+    },
+    {
+      "path": "freezy-cloud/docs/INSTALLATION.md",
+      "bytes": 3299,
+      "sha256": "10b8f574c3c1751eb8edbbb20f1925ab849456ac12ca4067a23e2f8df87a8cd8"
+    },
+    {
+      "path": "freezy-cloud/docs/INSTALLATION_SCRIPTS.md",
+      "bytes": 2707,
+      "sha256": "6f1722cc71daa7649038689abcdcb4d223c43e10904cafcf8c444f19fad41bd1"
+    },
+    {
+      "path": "freezy-cloud/docs/LINKS.md",
+      "bytes": 7234,
+      "sha256": "d00dd4dd47423d8c47e0a1e1e1d8ce2e950faa73afc97f80352a5f8f231307a0"
+    },
+    {
+      "path": "freezy-cloud/docs/ONE_PAGER.md",
+      "bytes": 1439,
+      "sha256": "c62155dce8cbfb25440830f90cf06c3247111d7158bca4a9aa5c9ffdda10ddf5"
+    },
+    {
+      "path": "freezy-cloud/docs/RECOVERY_PLAYBOOK.md",
+      "bytes": 1832,
+      "sha256": "418684380f7cc1fd62ada409cfdc9f8f90c53d3f68fca4148bed7e9506569057"
+    },
+    {
+      "path": "freezy-cloud/docs/RESEARCH_DATASETS.md",
+      "bytes": 2661,
+      "sha256": "b51ddbfd1025c05d7307f9d32456cf75809083021a0e972d4da4fd8c6f682827"
+    },
+    {
+      "path": "freezy-cloud/docs/SELF_HOSTED_LOCATION.md",
+      "bytes": 2194,
+      "sha256": "c29ea5aa9501e36f92df283026184e3a87feacc70abe2941076cb021f741e561"
+    },
+    {
+      "path": "freezy-cloud/docs/TOOLS_INTEGRATION.md",
+      "bytes": 4283,
+      "sha256": "788e01dfb6b968b96ba428bf809525590da9f2dfab2242a8024c69984a9cf527"
+    },
+    {
+      "path": "freezy-cloud/docs/TOOL_INSTALLATIONS_CONVENTION.md",
+      "bytes": 1377,
+      "sha256": "7359d26abfef57f0570597c62ec31c922ec47c96b90dfefeb19cbb5985918d7e"
+    },
+    {
+      "path": "freezy-cloud/docs/WHITEPAPER.md",
+      "bytes": 3072,
+      "sha256": "5e01f74fdeb5a3617247da02b4528b720c46ff409c0fd9e04e29e202038dc0d5"
+    },
+    {
+      "path": "freezy-cloud/docs/index-proof.json",
+      "bytes": 192787,
+      "sha256": "52baf02ad7ff0a6b43c513b1b95f55775f52a4e72c9c2f95b1fa18f496e95d32"
+    },
+    {
+      "path": "freezy-cloud/layers/connect.compose.yml",
+      "bytes": 1196,
+      "sha256": "55c8425f78dcdf984dd4a54cb47738ea996d16151748a3e6ce6b83da94d30b05"
+    },
+    {
+      "path": "freezy-cloud/layers/devhome.compose.yml",
+      "bytes": 2400,
+      "sha256": "1bdaedf13d1fd59f855fb383f9a67e30ff4c40ae2fc15ba04da5e86415d04cd3"
+    },
+    {
+      "path": "freezy-cloud/layers/observe.compose.yml",
+      "bytes": 1000,
+      "sha256": "c2b3834eb1e1df3dae2627068f7fad4e8660283760503a943ffcb2a6c07e043d"
+    },
+    {
+      "path": "freezy-cloud/layers/portal.compose.yml",
+      "bytes": 656,
+      "sha256": "f6a6ee7688b3a17b3e4880cb7be71a00f0a32be0c2939863666a9a2330f72390"
+    },
+    {
+      "path": "freezy-cloud/layers/secure.compose.yml",
+      "bytes": 2930,
+      "sha256": "87c93511ee514b7d08ce51b69bd99a212c4510be68dbb6735a0f072a888c04be"
+    },
+    {
+      "path": "freezy-cloud/manifest.json",
+      "bytes": 1677,
+      "sha256": "4f08ea7d8bc6a9e0cca49b611a2058ada09b2a65e46a07663e42a9204c088a8d"
+    },
+    {
+      "path": "freezy-cloud/mcp/infra_server.py",
+      "bytes": 4539,
+      "sha256": "e03d817a6bf255ad1d0cfef34d48d686433fda21715a9f475cab2993a6fa4dcd"
+    },
+    {
+      "path": "freezy-cloud/scripts/Bart_Shorts",
+      "bytes": 282,
+      "sha256": "c5f252aace3e226248659760a0a3ecd3ac1bbc2f0b7054ecaa3d0c59056ee8a3"
+    },
+    {
+      "path": "freezy-cloud/scripts/apply-bios-connect.sh",
+      "bytes": 749,
+      "sha256": "0681456b6d3f2285b8cd311b965e1e3718616f48bd6cdc9df71eb59b9d2397aa"
+    },
+    {
+      "path": "freezy-cloud/scripts/deploy-dev-home.sh",
+      "bytes": 1600,
+      "sha256": "cfa3f9ed4e6592168813a18c16e001848b3c3281095052d6bb6478e79f4ade05"
+    },
+    {
+      "path": "freezy-cloud/scripts/install.sh",
+      "bytes": 3316,
+      "sha256": "40998ebb16d18c7ff3a480a9c049dea5ca84f2d2d31afc8d32df2c3751e0bd06"
+    },
+    {
+      "path": "freezy-cloud/scripts/kexec-handover.sh",
+      "bytes": 1095,
+      "sha256": "bdf6dd3af3b2229cd245f3c53eff22d98e897e85a490e5cbb4ba1d37b4d41e85"
+    },
+    {
+      "path": "freezy-cloud/scripts/production-install.sh",
+      "bytes": 3139,
+      "sha256": "855e99e9ff6559f70400a418af0626ba4b3768259fcdee5fb05ac0f48604d50c"
+    },
+    {
+      "path": "freezy-cloud/scripts/register-aliases.sh",
+      "bytes": 764,
+      "sha256": "0d4650908cc181b1bec66e630ca50ec4e204b33f0277785405c6116c0f573de9"
+    },
+    {
+      "path": "freezy-cloud/scripts/sign-loader.sh",
+      "bytes": 1436,
+      "sha256": "64e4dff9366875232fb5a1d73e6569ffaa6446dd610e4b16599a75276077d105"
+    },
+    {
+      "path": "freezy-cloud/scripts/virt-preboot.sh",
+      "bytes": 1479,
+      "sha256": "214d842da7418c3796a3d541d19195f086ca9a293f079d53fa1eb52d5a9bb196"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/__init__.py",
+      "bytes": 333,
+      "sha256": "a183fbe16ecd24fc00eeecc0a2e57299ae69649cb983bdabe1275802cba1a117"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/__main__.py",
+      "bytes": 927,
+      "sha256": "97ce8f3f4fbffcfe8de162ec4f428fa94dce4f3ba5e12f3a995569bcbe6182fb"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/bootctl.py",
+      "bytes": 5947,
+      "sha256": "482b310a9875036b4614db82f83993217195d3d54ddd6ae9d9e68c254646ad88"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/catalog.py",
+      "bytes": 2329,
+      "sha256": "5729afb0950cd9f66da296de84f7516fe4ebefec801fd05af6dbbe80c71768ed"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/connect.py",
+      "bytes": 2361,
+      "sha256": "e6cb36db3215573e3e0ce1aabe1af962a1ebfcbad928db60037a91525d443e77"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/data/catalog.json",
+      "bytes": 41419,
+      "sha256": "1ca6b217d4fd8c9ff0b82bb9b09acccfc471e6e4dc40f08baa47fec0c53c52e5"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/dockstation.py",
+      "bytes": 5724,
+      "sha256": "8cf9f14c4184cfa7ab2c6a3a5146547b94f03a6cc3e08d74bd5cd370912edbd2"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/index.py",
+      "bytes": 2213,
+      "sha256": "ecd89c022c0a08b900d5082857ac3fda5b1106ad101c9864beb844d58aad6e28"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/jmap.py",
+      "bytes": 3626,
+      "sha256": "daa9217c4e71a72f8197c8659357b19eac7f0667213d106d1c921ed4dda319e9"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/noknows.py",
+      "bytes": 5632,
+      "sha256": "fa9ce82fb8027680fedfe9d2d6b4637c44296971e8d21582293f08d004438862"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/planner.py",
+      "bytes": 2248,
+      "sha256": "407680eb365987198463450848deb7b0b8e678bfc9722859b82e911f7a2a2852"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/preflight.py",
+      "bytes": 3983,
+      "sha256": "5a8f58b5f46c7b35dd0dd6d90505d4b5ab1000e6511178066934a4986281319c"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/provision.py",
+      "bytes": 4862,
+      "sha256": "1c97a45766de093d99d127b4b670e351812b2b1897a7efe279769cf24b456914"
+    },
+    {
+      "path": "freezy-cloud/src/freezy_cloud/registry.py",
+      "bytes": 6303,
+      "sha256": "1c1bd9f7bfa41e188527f1108498843374fde43455c29228884a81ed704be8c2"
+    },
+    {
+      "path": "freezy-cloud/tests/test_freezy_cloud.py",
+      "bytes": 5862,
+      "sha256": "6713f5700db77f018b3df0fe09b71dd5320b49ea34649ef746fb0fb523be5d5e"
+    },
+    {
       "path": "logs/decision_log.md",
-      "bytes": 1375,
-      "sha256": "65263a2db82182dfdc90ce73022535227275229fa59ac3603058e73671c4fc08"
+      "bytes": 1999,
+      "sha256": "e5abfafcb2f0509f1fcfba286444123276195916db5f0a82e7e35b6f5d987294"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1058,9 +1498,79 @@
       "sha256": "6ac13b14e9e3afaf0e1bc20bb78b7abff0b084095fa5f5d61126f04cf6d1aff4"
     },
     {
+      "path": "proof_tool/README.md",
+      "bytes": 1593,
+      "sha256": "b8f5b61bbd5ac8914213284fd5d812be6b4c16d37d6b2a2e44a878e62db99347"
+    },
+    {
+      "path": "proof_tool/input/Fahrradfinanzierung-Konzept.md",
+      "bytes": 541951,
+      "sha256": "5b1eaff55db785f5270dc4cdff886d134f73dfbfbc0388c4bc7bb0254b901c5b"
+    },
+    {
+      "path": "proof_tool/input/Fahrradfinanzierung-im-Überblick.md",
+      "bytes": 485700,
+      "sha256": "e7c682d0c9d14ea4d37f11c8e2687e0454a56e116dd5179b7df97ce632324d4f"
+    },
+    {
+      "path": "proof_tool/input/MONEYFLUSS – Credit Rotation & Cashflow-Strategie.md",
+      "bytes": 54906,
+      "sha256": "07d9d380da5d2ec5c75c183ea4a32ea8293348e81a68ea4b61aad45b4e0fe19c"
+    },
+    {
+      "path": "proof_tool/input/create_fahrradfinanzierung_pdf.py",
+      "bytes": 14263,
+      "sha256": "30c1f72c3659364a83a02705a3f7249f29f3759c0729ecb4308390dbac5e8649"
+    },
+    {
+      "path": "proof_tool/input/create_tabular_pdf.py",
+      "bytes": 9210,
+      "sha256": "86979fb26841eab99a5e4cc8f8713ddadfdd5a56bb66cf20b84b3c6a6cd2bae7"
+    },
+    {
+      "path": "proof_tool/input/erstelle_fahrradfinanzierung_dokumente.py",
+      "bytes": 19662,
+      "sha256": "6deacc5fe3f0aab2b8b6d4e1a6c3858e8df3dd23e455e44bed7a0a3defb8a6c8"
+    },
+    {
+      "path": "proof_tool/output/report.json",
+      "bytes": 222218,
+      "sha256": "166883d4ca332a85a8a9f78dccc5afb1a35372e2524e3e6e99fed1f5c4a602b7"
+    },
+    {
+      "path": "proof_tool/output/report.md",
+      "bytes": 38730,
+      "sha256": "76d7b0c048ebd4caf49d6952f3be1727370577416e1edb3a04accc2c2a5a4cd6"
+    },
+    {
+      "path": "proof_tool/output/report.pdf",
+      "bytes": 13103,
+      "sha256": "449fb32f12bc82e5ff599d5c17e20ddf0a56011c7a083269283dab509baf27bb"
+    },
+    {
+      "path": "proof_tool/output/urls.csv",
+      "bytes": 131673,
+      "sha256": "a7c546523217d4dcecd6e7d43b0ef045f9af4f641a037168d843f41805624f2b"
+    },
+    {
+      "path": "proof_tool/proof_tool.py",
+      "bytes": 18562,
+      "sha256": "80032c9b163789bfc26734f05f6653208615a70658038f2ad34874d20101b56b"
+    },
+    {
+      "path": "proof_tool/requirements.txt",
+      "bytes": 19,
+      "sha256": "8f919d1977a029750cb71219e5d2225f19e659ce73b4888d81473ac1bd0b1489"
+    },
+    {
+      "path": "proof_tool/tests/test_proof_tool.py",
+      "bytes": 4930,
+      "sha256": "bc7c8352f44ea4543acfb8a8ac3a20e551fefdd3e3453a6a8f60797cbc660a5c"
+    },
+    {
       "path": "pyproject.toml",
-      "bytes": 1192,
-      "sha256": "9dc694c74c05cba7058d687c1aa538e9ae390516dad4b202fb88df3566fde211"
+      "bytes": 1239,
+      "sha256": "f65cf7724828716e6f88a28994f8139dbcf6522ff4439b239d84d4d93d66b0bc"
     },
     {
       "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
@@ -1334,8 +1844,8 @@
     },
     {
       "path": "server.py",
-      "bytes": 1744,
-      "sha256": "5173ac6d67261101cdb32337b9f8e4227a8b0ae1d4d606c7580595207fc82d1b"
+      "bytes": 1782,
+      "sha256": "d9dbeceab28ad7b3be901828bc4faae1514d674c105cfb42602150efeb965bb3"
     },
     {
       "path": "src/agentic_grid/__init__.py",
@@ -1459,8 +1969,8 @@
     },
     {
       "path": "src/finance/__init__.py",
-      "bytes": 1751,
-      "sha256": "78e6a28df4a35853a4fa686ac3e3b3bc3a129d9dced2b0195aefa82985922274"
+      "bytes": 1828,
+      "sha256": "c1f4671973ebd12b231c2c1e802af1cab6d10e6e14c245c0e03c108bdbcbdb2d"
     },
     {
       "path": "src/finance/_base.py",
@@ -1519,8 +2029,8 @@
     },
     {
       "path": "src/finance/complete_universe.py",
-      "bytes": 6286,
-      "sha256": "776b0e163ca2219151b307dd4669de1b48f83df0629f34c53cd0edc568e61c17"
+      "bytes": 6407,
+      "sha256": "b2e7ca72ff4018af6b91f63423cf34db52bd80e0349b326dd5f62a3fd0340b60"
     },
     {
       "path": "src/finance/compliance_risk.py",
@@ -1551,6 +2061,41 @@
       "path": "src/finance/crypto_fiat.py",
       "bytes": 2372,
       "sha256": "fbaa14e5e74e492f9e04b19f82b3ef77c3d6e0e284588c3f57d446f7a63f1e9f"
+    },
+    {
+      "path": "src/finance/datapipe/__init__.py",
+      "bytes": 1683,
+      "sha256": "85479653738a2409b355f7b86cb23220826fcb91978a2473ddfeb465607f00ab"
+    },
+    {
+      "path": "src/finance/datapipe/edge.py",
+      "bytes": 4268,
+      "sha256": "09f1a5a11b979dfa943f626533bbc9d92c084a5b2210319bbcc5b381d8355b0d"
+    },
+    {
+      "path": "src/finance/datapipe/inspector.py",
+      "bytes": 3387,
+      "sha256": "af619e6e75d79d2624d76e0b80671eb17ee160b129219ecafaf86e3a20e51a2b"
+    },
+    {
+      "path": "src/finance/datapipe/pipe.py",
+      "bytes": 7730,
+      "sha256": "ddd4a75a2e0b559dc5371cc79f1c77455078c54b384597f350816f7c7126e6d7"
+    },
+    {
+      "path": "src/finance/datapipe/registry.py",
+      "bytes": 6394,
+      "sha256": "4fd1547a29d45a119f1d5ce47d912c8205050e7cca074369743dd373fd55a583"
+    },
+    {
+      "path": "src/finance/datapipe/resonance.py",
+      "bytes": 3217,
+      "sha256": "2eaaf4e24e7c8116ecb8b934f19fc9b5cc07ba60169e87a4ee36571e5578cbe4"
+    },
+    {
+      "path": "src/finance/datapipe/twin_asset.py",
+      "bytes": 5852,
+      "sha256": "8fabf34724be4a91fe4fb4993537ee4512f9740cbd9c483ec1ab981d78b937ab"
     },
     {
       "path": "src/finance/eu_dashboard.py",
@@ -1743,6 +2288,51 @@
       "sha256": "03b27d7341219dda4ee8056bf0ba9658eab58ef012b37bd5be0ef47dbdd4345a"
     },
     {
+      "path": "src/tinkerbell_proof/__init__.py",
+      "bytes": 476,
+      "sha256": "4d38ebab0f4979829062338d3c0b4e8f5e95b3388caa151b1b7312640c78af53"
+    },
+    {
+      "path": "src/tinkerbell_proof/__main__.py",
+      "bytes": 150,
+      "sha256": "aa098f900dccfd016352982c72acab57d38150dd7acfaa1849e4562e9df2ed9a"
+    },
+    {
+      "path": "src/tinkerbell_proof/cli.py",
+      "bytes": 6799,
+      "sha256": "e42517e1390e9ea11206e50dff8840ee280a51354bb5665e864d86a5a8629ab9"
+    },
+    {
+      "path": "src/tinkerbell_proof/diagnostics.py",
+      "bytes": 3157,
+      "sha256": "f84b278ba17611395bf97ab369d0e4f8be29cf14160019ea988dafccaa440dec"
+    },
+    {
+      "path": "src/tinkerbell_proof/generators.py",
+      "bytes": 7813,
+      "sha256": "d3081a6869240ac0fb9e0024d8fd15bfa9250070f40bcd7154b3a79f1d3b3ef6"
+    },
+    {
+      "path": "src/tinkerbell_proof/models.py",
+      "bytes": 1523,
+      "sha256": "6502f74a396bf24a903729e8f0ab485d0c18d7b2ee1e2213c83e579a1a97c0e0"
+    },
+    {
+      "path": "src/tinkerbell_proof/notify.py",
+      "bytes": 3237,
+      "sha256": "56cdb7ee11cc0f347ba0cd4adc16d175de34277a8652f0225f231205833a52b0"
+    },
+    {
+      "path": "src/tinkerbell_proof/proof.py",
+      "bytes": 6835,
+      "sha256": "9f67ea656ca331f76c7641fcbacdb38fce943c5a0f88ff132deb5f9c9f63239f"
+    },
+    {
+      "path": "src/tinkerbell_proof/tink_cli.py",
+      "bytes": 1833,
+      "sha256": "318e040630f373c0a8ba7cce74cb1ccfd24b3a6680b6401be69f8821d64353a8"
+    },
+    {
       "path": "tests/__init__.py",
       "bytes": 56,
       "sha256": "f4b719d4d990e38845a075d6a041d95ffe41e0fec957d030f6b50a33d7f351a4"
@@ -1771,6 +2361,11 @@
       "path": "tests/test_connectors.py",
       "bytes": 2934,
       "sha256": "b7eb83a5c3b3b0daf3309843a91f44e50a0af905f0b3b2941a496e8b708a5a59"
+    },
+    {
+      "path": "tests/test_datapipe.py",
+      "bytes": 9241,
+      "sha256": "1a56dd0520a41eec3609ac4afa7d4d6e2e5b2a6c33a1058767e8ae790993dc55"
     },
     {
       "path": "tests/test_finance_system.py",
@@ -1803,6 +2398,11 @@
       "sha256": "78f1b8add79ca01a3bdf28245b313ecdfecd7db8076f76da4aff9edce9fcb16c"
     },
     {
+      "path": "tests/test_tinkerbell_proof.py",
+      "bytes": 11081,
+      "sha256": "f66a9bf385071edd3c4b4a9e88e94f3e68fab46e77c0b502d2354a0d658d1424"
+    },
+    {
       "path": "tests/test_zeptar.py",
       "bytes": 2217,
       "sha256": "add4cc8b7d999ff6cefe60c047a95e71cf7c1c4c5e749da2d84fe6962eeb28d8"
@@ -1814,8 +2414,8 @@
     },
     {
       "path": "tools/build_complete.py",
-      "bytes": 8761,
-      "sha256": "8864408cfc262c31dbbc73b262f5205a08656a2e303cf155cbe1c10406ccd4c3"
+      "bytes": 9631,
+      "sha256": "9480eab42c339379c51eef686601c086ecbc75a8d337df6424910ee6f375f731"
     },
     {
       "path": "tools/complete_html_report.py",
@@ -1829,8 +2429,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 2904,
-      "sha256": "64bba167a5994cf426e09d756228281e5747598a822d518e80e43c7cb704e78e"
+      "bytes": 3496,
+      "sha256": "9b90f56abb9e5ec16ec3929a8159c5356aebdac2e43f509c9d888da74dffc5b3"
     },
     {
       "path": "tools/extract_sources.py",
