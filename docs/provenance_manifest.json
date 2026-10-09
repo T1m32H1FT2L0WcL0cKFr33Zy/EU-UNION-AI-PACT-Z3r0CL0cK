@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-75D43FEBEADA",
-  "merkle_root": "75d43febeadac012fe3d0a23e0ede4351d865a87cefb25ee52d15f52f0260276",
+  "production_id": "EUU-DP-20261009-A28B3B749375",
+  "merkle_root": "a28b3b7493757c5b30643c8471a52d6aeba7c40bf4a320ca03ecce7ce6427c58",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47389,8 +47389,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1672371,
-      "sha256": "5d465408065df1cf3bcf99cb01e2296cd66902240e0fee51eed6e01e05c1ed3f"
+      "bytes": 1672372,
+      "sha256": "5cd127ee7d23f1297b6f431908de085f87719046c4a38c1d60ff1dfada317beb"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47494,8 +47494,8 @@
     },
     {
       "path": "docs/build_complete_report.json",
-      "bytes": 60624,
-      "sha256": "8387188e8543d619fa0e4e0684485e9a5294a494d714df07d7e82ec15c3313cd"
+      "bytes": 59412,
+      "sha256": "bd8c13f4d5a65da2a47ed86db777b0f85139ac6e85294c65f7dee48a93b19ea5"
     },
     {
       "path": "docs/complete.html",
@@ -47514,8 +47514,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73369766,
-      "sha256": "550212dfdc206fc640b3593551d9a90af931379b6cfb516e5f414075068456e0"
+      "bytes": 73374495,
+      "sha256": "79a8a04be52bd1b78ebb31ae35337e7782dec2f2d1d97fd436e54440c90834f6"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -49104,8 +49104,8 @@
     },
     {
       "path": "src/finance/datapipe.py",
-      "bytes": 10038,
-      "sha256": "5ab5bae1171ba2781015a1100776c114f92402bf7f28389b0ce75b5524c7844e"
+      "bytes": 17674,
+      "sha256": "caa0e6d9035029167cd75964ecf67ea8820b9b8d0fb471d3bac3b183b05de959"
     },
     {
       "path": "src/finance/eu_dashboard.py",
