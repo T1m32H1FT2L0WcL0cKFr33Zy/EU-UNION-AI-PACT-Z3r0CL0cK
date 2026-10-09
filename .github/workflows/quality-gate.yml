@@ -29,7 +29,14 @@ jobs:
     name: Quality gate (per PR / push)
     runs-on: ubuntu-latest
     steps:
+      # Full history is required: the restore-test (S10) creates a git bundle
+      # of all refs and clones it, which needs the complete commit graph.
+      # The default shallow checkout (fetch-depth: 1) produces an incomplete
+      # bundle and the clone fails with "remote did not send all necessary
+      # objects".
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
