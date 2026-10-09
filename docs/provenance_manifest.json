@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-E9635234F125",
-  "merkle_root": "e9635234f125ff3a119ce160890ab38c8632f2cc51bf0f2c4f990732be5f3f48",
+  "production_id": "EUU-DP-20261009-F96442833CC0",
+  "merkle_root": "f96442833cc0991bfd2fd86c97b1bee421f2c66d8253ee5178ded223348b0e3d",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1096,6 +1096,11 @@
       "path": "docs/veredelung/06_VEREDELUNGSREGEL.md",
       "bytes": 2842,
       "sha256": "7a868e737e11fc96ea03b21dd94e94d93c0c9d5f60a5c73c4297897c3d8fbda3"
+    },
+    {
+      "path": "docs/veredelung/10_RELEASE.md",
+      "bytes": 6017,
+      "sha256": "17c4bd3ee36be4f041160ec5f76c9d7cc6a47e94e1204f04b136216530e95908"
     },
     {
       "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
