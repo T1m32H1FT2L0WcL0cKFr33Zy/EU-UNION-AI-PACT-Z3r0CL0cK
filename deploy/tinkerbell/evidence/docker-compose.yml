@@ -1,0 +1,91 @@
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: tinkerbell-postgres
+    environment:
+      POSTGRES_DB: tink
+      POSTGRES_USER: tink
+      POSTGRES_PASSWORD: changeme-proof
+    ports:
+    - 5432:5432
+    volumes:
+    - pgdata:/var/lib/postgresql/data
+    networks:
+    - tink-net
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U tink -d tink
+      interval: 5s
+      timeout: 5s
+      retries: 5
+  tink-server:
+    image: quay.io/tinkerbell/tink-server:latest
+    container_name: tinkerbell-server
+    command:
+    - --log-level=debug
+    environment:
+    - TINKERBELL_IP=192.168.1.100
+    - DB_HOST=postgres
+    - DB_PORT=5432
+    - DB_NAME=tink
+    - DB_USER=tink
+    - DB_PASSWORD=changeme-proof
+    - DB_SSL_MODE=disable
+    ports:
+    - 42113:42113
+    - 42114:42114
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+    - tink-net
+  tink-controller:
+    image: quay.io/tinkerbell/tink-controller:latest
+    container_name: tinkerbell-controller
+    environment:
+    - TINKERBELL_IP=192.168.1.100
+    - TINK_SERVER=tink-server:42113
+    depends_on:
+    - tink-server
+    networks:
+    - tink-net
+  boots:
+    image: quay.io/tinkerbell/boots:latest
+    container_name: tinkerbell-boots
+    environment:
+    - TINKERBELL_IP=192.168.1.100
+    - DATA_MODEL_VERSION=v2
+    - TINK_SERVER=tink-server:42113
+    - BOOTS_LOG_LEVEL=debug
+    - SYSLOG_ADDR=0.0.0.0:514
+    ports:
+    - 67:67/udp
+    - 69:69/udp
+    - 80:80
+    - 514:514/udp
+    depends_on:
+    - tink-server
+    networks:
+    - tink-net
+    cap_add:
+    - NET_ADMIN
+    - NET_RAW
+  rufio:
+    image: quay.io/tinkerbell/rufio:latest
+    container_name: tinkerbell-rufio
+    environment:
+    - TINK_SERVER=tink-server:42113
+    - RUFIO_LOG_LEVEL=debug
+    depends_on:
+    - tink-server
+    networks:
+    - tink-net
+volumes:
+  pgdata: null
+networks:
+  tink-net:
+    driver: bridge
+    ipam:
+      config:
+      - subnet: 192.168.1.0/24

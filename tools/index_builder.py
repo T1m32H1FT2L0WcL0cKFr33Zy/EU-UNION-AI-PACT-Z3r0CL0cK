@@ -22,6 +22,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from collections import Counter
 from dataclasses import asdict, dataclass, field
@@ -185,8 +186,30 @@ def _category(relative: str) -> str:
     return "root"
 
 
+def _gitignored_files(root: Path) -> frozenset[str]:
+    """Return the set of gitignored file paths (relative to *root*).
+
+    Uses ``git ls-files --ignored --exclude-standard`` so that test
+    artefacts and other ignored files never enter the index.  Falls back
+    to an empty set when git is unavailable or the directory is not a
+    repository, preserving the previous behaviour.
+    """
+    try:
+        result = subprocess.run(
+            ["git", "ls-files", "--ignored", "--exclude-standard", "-o", "-z"],
+            cwd=root,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return frozenset()
+    return frozenset(entry for entry in result.stdout.split("\0") if entry)
+
+
 def _iter_files(root: Path) -> list[Path]:
     files: list[Path] = []
+    ignored = _gitignored_files(root)
     for path in sorted(root.rglob("*")):
         if not path.is_file() or path.is_symlink():
             continue
@@ -194,6 +217,8 @@ def _iter_files(root: Path) -> list[Path]:
         if set(relative.parts) & EXCLUDED_DIRS:
             continue
         if relative.as_posix() in EXCLUDED_FILES:
+            continue
+        if relative.as_posix() in ignored:
             continue
         files.append(path)
     return files

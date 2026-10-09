@@ -1,0 +1,35 @@
+{
+  "name": "shine-healthcare-stars-wall-lights",
+  "version": "1.0.0",
+  "description": "Universal healthcare-themed ambient lighting solution for medical facilities",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "healthcare",
+    "lighting",
+    "ambient",
+    "stars",
+    "medical",
+    "therapy",
+    "wall-lights"
+  ],
+  "author": "STarLighTsMoveMenTs",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.0",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.40.0",
+    "nodemon": "^2.0.20"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

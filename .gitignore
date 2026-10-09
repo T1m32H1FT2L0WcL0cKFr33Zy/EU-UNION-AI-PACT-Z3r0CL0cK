@@ -26,3 +26,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 work/
+.venv/
+output/
+logs/test_ledger*.jsonl
+logs/write_guard_audit.jsonl
+.impeccable/

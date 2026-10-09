@@ -1,0 +1,194 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+
+    --card: 0 0% 3%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 5%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 51 100% 50%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 30 100% 50%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 88%;
+
+    --accent: 160 100% 50%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 80% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 51 100% 50% / 0.2;
+    --input: 51 100% 50% / 0.15;
+    --ring: 51 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --gold: 51 100% 50%;
+    --silver: 0 0% 88%;
+    --orange: 33 100% 50%;
+    --green: 160 100% 50%;
+    --blue-light: 207 100% 50%;
+
+    --glass-bg: 0 0% 100% / 0.03;
+    --glass-border: 51 100% 50% / 0.2;
+    --glass-blur: 20px;
+
+    --gradient-gold: linear-gradient(180deg, hsl(51 100% 50%), hsl(40 60% 33%));
+    --gradient-orange: linear-gradient(135deg, hsl(30 100% 50%), hsl(350 80% 45%));
+    --shadow-gold: 0 0 30px hsl(51 100% 50% / 0.3);
+    --shadow-orange: 0 0 30px hsl(30 100% 50% / 0.4);
+    --shadow-green: 0 0 15px hsl(160 100% 50% / 0.3);
+
+    --font-display: 'Orbitron', monospace;
+    --font-body: 'Rajdhani', 'Segoe UI', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: hsl(var(--glass-bg));
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid hsl(var(--glass-border));
+    border-radius: 2rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+    transition: all 0.3s ease;
+  }
+
+  .glass-panel:hover {
+    border-color: hsl(51 100% 50% / 0.4);
+    box-shadow: var(--shadow-gold);
+  }
+
+  .metallic-text {
+    background: var(--gradient-gold);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 20px hsl(51 100% 50% / 0.3));
+  }
+
+  .btn-glow {
+    @apply relative overflow-hidden;
+    background: transparent;
+    border: 2px solid hsl(var(--orange));
+    color: hsl(var(--orange));
+    padding: 14px 35px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 12px;
+    letter-spacing: 3px;
+    transition: all 0.4s;
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
+  .btn-glow:hover {
+    background: hsl(var(--orange));
+    color: hsl(var(--background));
+    box-shadow: var(--shadow-orange);
+  }
+
+  .badge-green {
+    display: inline-block;
+    background: hsl(160 100% 50% / 0.1);
+    color: hsl(var(--green));
+    border: 1px solid hsl(var(--green));
+    padding: 5px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: var(--shadow-green);
+  }
+
+  .input-dark {
+    @apply w-full bg-transparent border-none outline-none text-foreground;
+    padding: 12px 15px;
+    font-size: 1rem;
+    font-family: var(--font-body);
+  }
+
+  .input-dark::placeholder {
+    color: hsl(var(--muted-foreground));
+    opacity: 0.5;
+  }
+
+  .input-group-styled {
+    background: hsl(0 0% 0% / 0.6);
+    border-radius: 12px;
+    border: 1px solid hsl(var(--glass-border));
+    transition: border-color 0.3s;
+    overflow: hidden;
+  }
+
+  .input-group-styled:focus-within {
+    border-color: hsl(var(--gold) / 0.6);
+  }
+
+  .input-group-styled.error {
+    border-color: hsl(var(--destructive));
+  }
+
+  .label-gold {
+    display: block;
+    font-size: 0.7rem;
+    color: hsl(var(--gold));
+    margin: 10px 0 2px 15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.animate-float {
+  animation: float 8s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background-size: 200% auto;
+  animation: shimmer 3s linear infinite;
+}

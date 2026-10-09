@@ -1,0 +1,640 @@
+{
+  "generated_at": "2026-07-24T21:13:00Z",
+  "projects_analyzed": [
+    "Finance_Systems_Compliance",
+    "premium_glob_concept",
+    "eu_trading_dashboard",
+    "ma_tis_zeptar"
+  ],
+  "canonical_project": "Finance_Systems_Compliance",
+  "file_counts": {
+    "Finance_Systems_Compliance": {
+      "total_files": 28,
+      "by_category": {
+        "config": 1,
+        "markdown": 3,
+        "python": 20,
+        "html": 3,
+        "json": 1
+      },
+      "python_files": [
+        "tools/audit_report.py",
+        "tools/complete_html_report.py",
+        "tools/build_complete.py",
+        "tools/health_check.py",
+        "tests/test_complete.py",
+        "src/compliance/__init__.py",
+        "src/compliance/eu_act_check.py",
+        "src/finance/concept.py",
+        "src/finance/__init__.py",
+        "src/finance/ui.py",
+        "src/finance/_base.py",
+        "src/finance/matis.py",
+        "src/finance/archive.py",
+        "src/finance/ai_fraternity_network.py",
+        "src/finance/contract.py",
+        "src/finance/build_complete.py",
+        "src/finance/complete_universe.py",
+        "src/finance/universe.py",
+        "src/finance/bridge.py",
+        "src/finance/mappings.py"
+      ],
+      "html_files": [
+        "docs/audit.html",
+        "docs/complete.html",
+        "deploy_complete/index.html"
+      ]
+    },
+    "premium_glob_concept": {
+      "total_files": 3,
+      "by_category": {
+        "python": 2,
+        "html": 1
+      },
+      "python_files": [
+        "server.py",
+        "src/premium_glob.py"
+      ],
+      "html_files": [
+        "deploy/premium_glob.html"
+      ]
+    },
+    "eu_trading_dashboard": {
+      "total_files": 3,
+      "by_category": {
+        "html": 2,
+        "python": 1
+      },
+      "python_files": [
+        "src/eu_dashboard.py"
+      ],
+      "html_files": [
+        "deploy/index.html",
+        "deploy/dashboard.html"
+      ]
+    },
+    "ma_tis_zeptar": {
+      "total_files": 13,
+      "by_category": {
+        "config": 1,
+        "html": 2,
+        "python": 10
+      },
+      "python_files": [
+        "tools/run_scan.py",
+        "tools/health_check.py",
+        "tests/test_ma_tis.py",
+        "tests/test_zeptar.py",
+        "src/__init__.py",
+        "src/zeptar_semantic_scanner.py",
+        "src/api.py",
+        "src/ma_tis.py",
+        "src/compliance/__init__.py",
+        "src/compliance/eu_act_check.py"
+      ],
+      "html_files": [
+        "deploy/index.html",
+        "deploy/zeptar.html"
+      ]
+    }
+  },
+  "module_lists": {
+    "Finance_Systems_Compliance": [
+      "src/compliance/__init__.py",
+      "src/compliance/eu_act_check.py",
+      "src/finance/__init__.py",
+      "src/finance/_base.py",
+      "src/finance/ai_fraternity_network.py",
+      "src/finance/archive.py",
+      "src/finance/bridge.py",
+      "src/finance/build_complete.py",
+      "src/finance/complete_universe.py",
+      "src/finance/concept.py",
+      "src/finance/contract.py",
+      "src/finance/mappings.py",
+      "src/finance/matis.py",
+      "src/finance/ui.py",
+      "src/finance/universe.py"
+    ],
+    "premium_glob_concept": [
+      "src/premium_glob.py"
+    ],
+    "eu_trading_dashboard": [
+      "src/eu_dashboard.py"
+    ],
+    "ma_tis_zeptar": [
+      "src/__init__.py",
+      "src/api.py",
+      "src/compliance/__init__.py",
+      "src/compliance/eu_act_check.py",
+      "src/ma_tis.py",
+      "src/zeptar_semantic_scanner.py"
+    ]
+  },
+  "overlapping_basenames": {
+    "pyproject.toml": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "pyproject.toml"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "pyproject.toml"
+      }
+    ],
+    "README.md": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "README.md"
+      },
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": ".pytest_cache/README.md"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": ".pytest_cache/README.md"
+      }
+    ],
+    "build_complete.py": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "tools/build_complete.py"
+      },
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "src/finance/build_complete.py"
+      }
+    ],
+    "health_check.py": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "tools/health_check.py"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "tools/health_check.py"
+      }
+    ],
+    "index.html": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "deploy_complete/index.html"
+      },
+      {
+        "project": "eu_trading_dashboard",
+        "rel": "deploy/index.html"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "deploy/index.html"
+      }
+    ],
+    "__init__.py": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "src/compliance/__init__.py"
+      },
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "src/finance/__init__.py"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "src/__init__.py"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "src/compliance/__init__.py"
+      }
+    ],
+    "eu_act_check.py": [
+      {
+        "project": "Finance_Systems_Compliance",
+        "rel": "src/compliance/eu_act_check.py"
+      },
+      {
+        "project": "ma_tis_zeptar",
+        "rel": "src/compliance/eu_act_check.py"
+      }
+    ]
+  },
+  "comparisons": {
+    "premium_glob_concept": {
+      "only_in_child": [
+        "deploy/premium_glob.html",
+        "server.py",
+        "src/__pycache__/premium_glob.cpython-310.pyc",
+        "src/premium_glob.py"
+      ],
+      "only_in_canon": [
+        ".mypy_cache/.gitignore",
+        ".mypy_cache/3.10/cache.0.db",
+        ".mypy_cache/3.10/cache.1.db",
+        ".mypy_cache/3.10/cache.10.db",
+        ".mypy_cache/3.10/cache.11.db",
+        ".mypy_cache/3.10/cache.12.db",
+        ".mypy_cache/3.10/cache.13.db",
+        ".mypy_cache/3.10/cache.14.db",
+        ".mypy_cache/3.10/cache.15.db",
+        ".mypy_cache/3.10/cache.2.db",
+        ".mypy_cache/3.10/cache.3.db",
+        ".mypy_cache/3.10/cache.4.db",
+        ".mypy_cache/3.10/cache.5.db",
+        ".mypy_cache/3.10/cache.6.db",
+        ".mypy_cache/3.10/cache.7.db",
+        ".mypy_cache/3.10/cache.8.db",
+        ".mypy_cache/3.10/cache.9.db",
+        ".mypy_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v/cache/nodeids",
+        ".ruff_cache/.gitignore",
+        ".ruff_cache/0.16.0/10163162229142167666",
+        ".ruff_cache/0.16.0/10504719587818418617",
+        ".ruff_cache/0.16.0/11123424468656525413",
+        ".ruff_cache/0.16.0/3025810098982312557",
+        ".ruff_cache/CACHEDIR.TAG",
+        "README.md",
+        "deploy_complete/index.html",
+        "docs/audit.html",
+        "docs/build_complete_report.json",
+        "docs/complete.html",
+        "docs/source_manifest.md",
+        "logs/decision_log.md",
+        "pyproject.toml",
+        "src/compliance/__init__.py",
+        "src/compliance/__pycache__/__init__.cpython-310.pyc",
+        "src/compliance/__pycache__/eu_act_check.cpython-310.pyc",
+        "src/compliance/eu_act_check.py",
+        "src/finance/__init__.py",
+        "src/finance/__pycache__/__init__.cpython-310.pyc",
+        "src/finance/__pycache__/_base.cpython-310.pyc",
+        "src/finance/__pycache__/ai_fraternity_network.cpython-310.pyc",
+        "src/finance/__pycache__/archive.cpython-310.pyc",
+        "src/finance/__pycache__/bridge.cpython-310.pyc",
+        "src/finance/__pycache__/build_complete.cpython-310.pyc",
+        "src/finance/__pycache__/complete_universe.cpython-310.pyc",
+        "src/finance/__pycache__/concept.cpython-310.pyc",
+        "src/finance/__pycache__/contract.cpython-310.pyc",
+        "src/finance/__pycache__/mappings.cpython-310.pyc",
+        "src/finance/__pycache__/matis.cpython-310.pyc",
+        "src/finance/__pycache__/ui.cpython-310.pyc",
+        "src/finance/__pycache__/universe.cpython-310.pyc",
+        "src/finance/_base.py",
+        "src/finance/ai_fraternity_network.py",
+        "src/finance/archive.py",
+        "src/finance/bridge.py",
+        "src/finance/build_complete.py",
+        "src/finance/complete_universe.py",
+        "src/finance/concept.py",
+        "src/finance/contract.py",
+        "src/finance/mappings.py",
+        "src/finance/matis.py",
+        "src/finance/ui.py",
+        "src/finance/universe.py",
+        "tests/__pycache__/test_complete.cpython-310-pytest-9.1.1.pyc",
+        "tests/__pycache__/test_complete.cpython-310.pyc",
+        "tests/test_complete.py",
+        "tools/__pycache__/audit_report.cpython-310.pyc",
+        "tools/__pycache__/build_complete.cpython-310.pyc",
+        "tools/__pycache__/complete_html_report.cpython-310.pyc",
+        "tools/__pycache__/health_check.cpython-310.pyc",
+        "tools/audit_report.py",
+        "tools/build_complete.py",
+        "tools/complete_html_report.py",
+        "tools/health_check.py"
+      ],
+      "shared_paths": [],
+      "conflicting_paths": []
+    },
+    "eu_trading_dashboard": {
+      "only_in_child": [
+        "deploy/dashboard.html",
+        "deploy/index.html",
+        "src/__pycache__/eu_dashboard.cpython-310.pyc",
+        "src/eu_dashboard.py"
+      ],
+      "only_in_canon": [
+        ".mypy_cache/.gitignore",
+        ".mypy_cache/3.10/cache.0.db",
+        ".mypy_cache/3.10/cache.1.db",
+        ".mypy_cache/3.10/cache.10.db",
+        ".mypy_cache/3.10/cache.11.db",
+        ".mypy_cache/3.10/cache.12.db",
+        ".mypy_cache/3.10/cache.13.db",
+        ".mypy_cache/3.10/cache.14.db",
+        ".mypy_cache/3.10/cache.15.db",
+        ".mypy_cache/3.10/cache.2.db",
+        ".mypy_cache/3.10/cache.3.db",
+        ".mypy_cache/3.10/cache.4.db",
+        ".mypy_cache/3.10/cache.5.db",
+        ".mypy_cache/3.10/cache.6.db",
+        ".mypy_cache/3.10/cache.7.db",
+        ".mypy_cache/3.10/cache.8.db",
+        ".mypy_cache/3.10/cache.9.db",
+        ".mypy_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v/cache/nodeids",
+        ".ruff_cache/.gitignore",
+        ".ruff_cache/0.16.0/10163162229142167666",
+        ".ruff_cache/0.16.0/10504719587818418617",
+        ".ruff_cache/0.16.0/11123424468656525413",
+        ".ruff_cache/0.16.0/3025810098982312557",
+        ".ruff_cache/CACHEDIR.TAG",
+        "README.md",
+        "deploy_complete/index.html",
+        "docs/audit.html",
+        "docs/build_complete_report.json",
+        "docs/complete.html",
+        "docs/source_manifest.md",
+        "logs/decision_log.md",
+        "pyproject.toml",
+        "src/compliance/__init__.py",
+        "src/compliance/__pycache__/__init__.cpython-310.pyc",
+        "src/compliance/__pycache__/eu_act_check.cpython-310.pyc",
+        "src/compliance/eu_act_check.py",
+        "src/finance/__init__.py",
+        "src/finance/__pycache__/__init__.cpython-310.pyc",
+        "src/finance/__pycache__/_base.cpython-310.pyc",
+        "src/finance/__pycache__/ai_fraternity_network.cpython-310.pyc",
+        "src/finance/__pycache__/archive.cpython-310.pyc",
+        "src/finance/__pycache__/bridge.cpython-310.pyc",
+        "src/finance/__pycache__/build_complete.cpython-310.pyc",
+        "src/finance/__pycache__/complete_universe.cpython-310.pyc",
+        "src/finance/__pycache__/concept.cpython-310.pyc",
+        "src/finance/__pycache__/contract.cpython-310.pyc",
+        "src/finance/__pycache__/mappings.cpython-310.pyc",
+        "src/finance/__pycache__/matis.cpython-310.pyc",
+        "src/finance/__pycache__/ui.cpython-310.pyc",
+        "src/finance/__pycache__/universe.cpython-310.pyc",
+        "src/finance/_base.py",
+        "src/finance/ai_fraternity_network.py",
+        "src/finance/archive.py",
+        "src/finance/bridge.py",
+        "src/finance/build_complete.py",
+        "src/finance/complete_universe.py",
+        "src/finance/concept.py",
+        "src/finance/contract.py",
+        "src/finance/mappings.py",
+        "src/finance/matis.py",
+        "src/finance/ui.py",
+        "src/finance/universe.py",
+        "tests/__pycache__/test_complete.cpython-310-pytest-9.1.1.pyc",
+        "tests/__pycache__/test_complete.cpython-310.pyc",
+        "tests/test_complete.py",
+        "tools/__pycache__/audit_report.cpython-310.pyc",
+        "tools/__pycache__/build_complete.cpython-310.pyc",
+        "tools/__pycache__/complete_html_report.cpython-310.pyc",
+        "tools/__pycache__/health_check.cpython-310.pyc",
+        "tools/audit_report.py",
+        "tools/build_complete.py",
+        "tools/complete_html_report.py",
+        "tools/health_check.py"
+      ],
+      "shared_paths": [],
+      "conflicting_paths": []
+    },
+    "ma_tis_zeptar": {
+      "only_in_child": [
+        ".pytest_cache/v/cache/lastfailed",
+        ".ruff_cache/0.16.0/14364278277914831294",
+        ".ruff_cache/0.16.0/17530482384236517351",
+        ".ruff_cache/0.16.0/1861396514028873315",
+        "deploy/index.html",
+        "deploy/zeptar.html",
+        "src/__init__.py",
+        "src/__pycache__/__init__.cpython-310.pyc",
+        "src/__pycache__/ma_tis.cpython-310.pyc",
+        "src/__pycache__/zeptar_semantic_scanner.cpython-310.pyc",
+        "src/api.py",
+        "src/ma_tis.py",
+        "src/zeptar_semantic_scanner.py",
+        "tests/__pycache__/test_ma_tis.cpython-310-pytest-9.1.1.pyc",
+        "tests/__pycache__/test_zeptar.cpython-310-pytest-9.1.1.pyc",
+        "tests/test_ma_tis.py",
+        "tests/test_zeptar.py",
+        "tools/run_scan.py"
+      ],
+      "only_in_canon": [
+        ".ruff_cache/0.16.0/10163162229142167666",
+        ".ruff_cache/0.16.0/10504719587818418617",
+        ".ruff_cache/0.16.0/11123424468656525413",
+        ".ruff_cache/0.16.0/3025810098982312557",
+        "README.md",
+        "deploy_complete/index.html",
+        "docs/audit.html",
+        "docs/build_complete_report.json",
+        "docs/complete.html",
+        "docs/source_manifest.md",
+        "logs/decision_log.md",
+        "src/compliance/__pycache__/__init__.cpython-310.pyc",
+        "src/compliance/__pycache__/eu_act_check.cpython-310.pyc",
+        "src/finance/__init__.py",
+        "src/finance/__pycache__/__init__.cpython-310.pyc",
+        "src/finance/__pycache__/_base.cpython-310.pyc",
+        "src/finance/__pycache__/ai_fraternity_network.cpython-310.pyc",
+        "src/finance/__pycache__/archive.cpython-310.pyc",
+        "src/finance/__pycache__/bridge.cpython-310.pyc",
+        "src/finance/__pycache__/build_complete.cpython-310.pyc",
+        "src/finance/__pycache__/complete_universe.cpython-310.pyc",
+        "src/finance/__pycache__/concept.cpython-310.pyc",
+        "src/finance/__pycache__/contract.cpython-310.pyc",
+        "src/finance/__pycache__/mappings.cpython-310.pyc",
+        "src/finance/__pycache__/matis.cpython-310.pyc",
+        "src/finance/__pycache__/ui.cpython-310.pyc",
+        "src/finance/__pycache__/universe.cpython-310.pyc",
+        "src/finance/_base.py",
+        "src/finance/ai_fraternity_network.py",
+        "src/finance/archive.py",
+        "src/finance/bridge.py",
+        "src/finance/build_complete.py",
+        "src/finance/complete_universe.py",
+        "src/finance/concept.py",
+        "src/finance/contract.py",
+        "src/finance/mappings.py",
+        "src/finance/matis.py",
+        "src/finance/ui.py",
+        "src/finance/universe.py",
+        "tests/__pycache__/test_complete.cpython-310-pytest-9.1.1.pyc",
+        "tests/__pycache__/test_complete.cpython-310.pyc",
+        "tests/test_complete.py",
+        "tools/__pycache__/audit_report.cpython-310.pyc",
+        "tools/__pycache__/build_complete.cpython-310.pyc",
+        "tools/__pycache__/complete_html_report.cpython-310.pyc",
+        "tools/__pycache__/health_check.cpython-310.pyc",
+        "tools/audit_report.py",
+        "tools/build_complete.py",
+        "tools/complete_html_report.py"
+      ],
+      "shared_paths": [
+        ".mypy_cache/.gitignore",
+        ".mypy_cache/3.10/cache.0.db",
+        ".mypy_cache/3.10/cache.1.db",
+        ".mypy_cache/3.10/cache.10.db",
+        ".mypy_cache/3.10/cache.11.db",
+        ".mypy_cache/3.10/cache.12.db",
+        ".mypy_cache/3.10/cache.13.db",
+        ".mypy_cache/3.10/cache.14.db",
+        ".mypy_cache/3.10/cache.15.db",
+        ".mypy_cache/3.10/cache.2.db",
+        ".mypy_cache/3.10/cache.3.db",
+        ".mypy_cache/3.10/cache.4.db",
+        ".mypy_cache/3.10/cache.5.db",
+        ".mypy_cache/3.10/cache.6.db",
+        ".mypy_cache/3.10/cache.7.db",
+        ".mypy_cache/3.10/cache.8.db",
+        ".mypy_cache/3.10/cache.9.db",
+        ".mypy_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/README.md",
+        ".pytest_cache/v/cache/nodeids",
+        ".ruff_cache/.gitignore",
+        ".ruff_cache/CACHEDIR.TAG",
+        "pyproject.toml",
+        "src/compliance/__init__.py",
+        "src/compliance/eu_act_check.py",
+        "tools/health_check.py"
+      ],
+      "conflicting_paths": [
+        ".mypy_cache/3.10/cache.0.db",
+        ".mypy_cache/3.10/cache.1.db",
+        ".mypy_cache/3.10/cache.10.db",
+        ".mypy_cache/3.10/cache.11.db",
+        ".mypy_cache/3.10/cache.12.db",
+        ".mypy_cache/3.10/cache.13.db",
+        ".mypy_cache/3.10/cache.14.db",
+        ".mypy_cache/3.10/cache.15.db",
+        ".mypy_cache/3.10/cache.2.db",
+        ".mypy_cache/3.10/cache.3.db",
+        ".mypy_cache/3.10/cache.4.db",
+        ".mypy_cache/3.10/cache.5.db",
+        ".mypy_cache/3.10/cache.6.db",
+        ".mypy_cache/3.10/cache.7.db",
+        ".mypy_cache/3.10/cache.8.db",
+        ".mypy_cache/3.10/cache.9.db",
+        ".pytest_cache/v/cache/nodeids",
+        "pyproject.toml",
+        "src/compliance/__init__.py",
+        "src/compliance/eu_act_check.py",
+        "tools/health_check.py"
+      ]
+    }
+  },
+  "unresolved_or_external_imports": {
+    "Finance_Systems_Compliance": [],
+    "premium_glob_concept": [
+      {
+        "file": "server.py",
+        "import": "http.server:SimpleHTTPRequestHandler,ThreadingHTTPServer"
+      }
+    ],
+    "eu_trading_dashboard": [],
+    "ma_tis_zeptar": [
+      {
+        "file": "src/api.py",
+        "import": "fastapi.responses:JSONResponse"
+      },
+      {
+        "file": "src/api.py",
+        "import": "flask:Flask,jsonify,request"
+      },
+      {
+        "file": "tools/health_check.py",
+        "import": "urllib.error"
+      },
+      {
+        "file": "tests/test_ma_tis.py",
+        "import": "src.ma_tis:MaTisIntegration,MiroFishSwarmAI,NautilusFixExecution,OrderSide,OrderType,RiskManagement"
+      },
+      {
+        "file": "tests/test_zeptar.py",
+        "import": "src.zeptar_semantic_scanner:main"
+      },
+      {
+        "file": "src/api.py",
+        "import": "fastapi:FastAPI,HTTPException"
+      },
+      {
+        "file": "tools/health_check.py",
+        "import": "src.ma_tis:MaTisIntegration"
+      },
+      {
+        "file": "tests/test_zeptar.py",
+        "import": "src.zeptar_semantic_scanner:ArchitecturalBinding,SemanticCategory,ZeptarSemanticScanner"
+      },
+      {
+        "file": "tools/health_check.py",
+        "import": "urllib.request"
+      },
+      {
+        "file": "tools/run_scan.py",
+        "import": "src.zeptar_semantic_scanner:ArchitecturalBinding,ZeptarSemanticScanner"
+      }
+    ]
+  },
+  "risk_register": [
+    {
+      "id": "R1",
+      "risk": "Child modules (ma_tis, premium_glob, eu_dashboard, zeptar) are included as separate modules but not wired into CompleteBuild/finance.__init__ exports.",
+      "impact": "medium",
+      "likelihood": "high",
+      "mitigation": "Update complete_universe.py and __init__.py to register new modules and rewire class references."
+    },
+    {
+      "id": "R2",
+      "risk": "fastapi/flask imports in src/finance/api.py fail if server extras are not installed.",
+      "impact": "low",
+      "likelihood": "high",
+      "mitigation": "Keep api.py optional; add [server] extras in pyproject.toml and document install."
+    },
+    {
+      "id": "R3",
+      "risk": "Overlapping module names: canonical src/finance/matis.py (stub) and child src/finance/ma_tis.py (detailed). Tests import finance.MaTisIntegration from stub, not detailed child.",
+      "impact": "medium",
+      "likelihood": "high",
+      "mitigation": "Merge matis.py and ma_tis.py or rename the stub and update __init__.py/complete_universe.py."
+    },
+    {
+      "id": "R4",
+      "risk": "Child eu_act_check.py in ma_tis_zeptar scans for high-risk keywords and may flag finance/security terms, causing non-compliance exit.",
+      "impact": "low",
+      "likelihood": "medium",
+      "mitigation": "Use canonical eu_act_check.py for pass-through checks; keep child high-risk scanner as separate tool."
+    },
+    {
+      "id": "R5",
+      "risk": "deploy_complete/index.html is overwritten by build_complete.py; child concept pages are only accessible via server routes, not linked from main index.",
+      "impact": "low",
+      "likelihood": "medium",
+      "mitigation": "Update _write_complete_html/_sync_deploy_index to include navigation links or create a landing page."
+    },
+    {
+      "id": "R6",
+      "risk": "Network restriction prevents installing pytest/ruff/mypy; full validation suite cannot run.",
+      "impact": "low",
+      "likelihood": "certain",
+      "mitigation": "Use compileall/importlib manual checks; run formal suite once network is available."
+    },
+    {
+      "id": "R7",
+      "risk": "Child test files are present with adapted imports but may diverge if child modules are refactored.",
+      "impact": "low",
+      "likelihood": "medium",
+      "mitigation": "Maintain test imports in a single canonical namespace (finance.*)."
+    }
+  ],
+  "validation_summary": {
+    "py_compile_errors": 0,
+    "manual_tests": "canonical, ma_tis, and zeptar tests passed via importlib runner",
+    "health_check": "GREEN (exit code 0)",
+    "eu_act_check": "PASS",
+    "pytest_ruff_mypy": "skipped due to network restrictions; py_compile/compileall and importlib used instead",
+    "deploy_server": "server.py created, not started (port 8081)"
+  },
+  "merged_project_path": "/home/ubuntu/work/masterplan/merged/Finance_Systems_Compliance"
+}
