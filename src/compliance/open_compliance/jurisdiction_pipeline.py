@@ -124,9 +124,7 @@ class UniversalComplianceTrustEngine:
         if ctx.target_jurisdiction.startswith("US"):
             applied_rules.append(JurisdictionRule.US_TRAVEL_RULE.value)
             if not self._verify_travel_rule_payload(ctx.receiver_vc_hash):
-                return _reject(
-                    "FinCEN Travel Rule: Beneficiary information missing or invalid."
-                )
+                return _reject("FinCEN Travel Rule: Beneficiary information missing or invalid.")
 
         # Alle Compliance-Sperren bestanden -> Freigabe mit Proof-Hash & Attestation
         proof_hash = self._compute_proof_hash(ctx, applied_rules)
@@ -158,9 +156,7 @@ class UniversalComplianceTrustEngine:
     # ------------------------------------------------------------------
 
     @staticmethod
-    def _compute_proof_hash(
-        ctx: TransactionContext, applied_rules: list[str]
-    ) -> str:
+    def _compute_proof_hash(ctx: TransactionContext, applied_rules: list[str]) -> str:
         """
         Berechnet einen deterministischen SHA-256-Proof-Hash über den
         Transaktionskontext und die angewandten Regeln.
@@ -188,9 +184,7 @@ class UniversalComplianceTrustEngine:
         """
         timestamp = datetime.now(timezone.utc).isoformat()
         # Simulierte Signatur: SHA-256 über Proof-Hash + Zeitstempel
-        signature = hashlib.sha256(
-            f"{proof_hash}:{timestamp}".encode("utf-8")
-        ).hexdigest()
+        signature = hashlib.sha256(f"{proof_hash}:{timestamp}".encode("utf-8")).hexdigest()
         return {
             "attested_by": "UniversalComplianceTrustEngine",
             "timestamp": timestamp,

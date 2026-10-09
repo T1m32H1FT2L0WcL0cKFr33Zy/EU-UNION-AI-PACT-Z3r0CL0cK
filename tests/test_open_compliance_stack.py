@@ -10,13 +10,10 @@ from compliance.open_compliance import (
     AssetClass,
     AssetType,
     ComplianceGate,
-    ComplianceValidationResult,
     GateContext,
     GateDecision,
-    IDStandard,
-    ISO20022Parser,
     IdentityRegistry,
-    ProductIDChain,
+    ISO20022Parser,
     TransactionContext,
     UniversalComplianceTrustEngine,
     UniversalOpenComplianceStack,
@@ -79,7 +76,7 @@ def test_tech_stack_has_five_layers():
     stack = UniversalOpenComplianceStack()
     layers = stack.all_layers()
     assert len(layers) == 5
-    assert [l.layer.value for l in layers] == [1, 2, 3, 4, 5]
+    assert [ly.layer.value for ly in layers] == [1, 2, 3, 4, 5]
 
 
 def test_tech_stack_find_component():

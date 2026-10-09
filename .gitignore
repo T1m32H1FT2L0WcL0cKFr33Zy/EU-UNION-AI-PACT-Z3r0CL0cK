@@ -31,3 +31,4 @@ output/
 logs/test_ledger*.jsonl
 logs/write_guard_audit.jsonl
 .impeccable/
+node_modules/

@@ -46,3 +46,11 @@ Last updated: 2026-10-09T21:14:52.007390+00:00.
    - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
      6fcb70a33baa2b61069ea011ba01c4df73a46a2ca0a15daa756d8bb9b237b16d),
      per REFERENCE_ANCHOR.md section 3.4.
+
+8. **Regenerate HCR-FA core reference anchor (2026-10-09, quality-gate fix)**
+   - `ruff format` (CI gate "Ruff format") collapsed one over-wrapped line in
+     the protected file `tools/provenance.py` (whitespace-only change, no
+     behavioral change).
+   - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
+     bbe189b2bcb3ee56fb3cca38453a5d9aaf59dee25e7ae9326d755dfef4274882),
+     per REFERENCE_ANCHOR.md section 3.1/3.4.
