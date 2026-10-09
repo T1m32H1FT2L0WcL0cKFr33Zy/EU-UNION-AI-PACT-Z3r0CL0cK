@@ -3,20 +3,20 @@
   "generated_by": "tools/index_builder.py",
   "files": 542,
   "binary_files": 27,
-  "lines": 225003,
-  "code_lines": 204042,
-  "blank_lines": 20961,
-  "blocks": 19843,
-  "words": 1046823,
-  "characters": 11895381,
-  "bytes": 14926478,
+  "lines": 225014,
+  "code_lines": 204052,
+  "blank_lines": 20962,
+  "blocks": 19844,
+  "words": 1046899,
+  "characters": 11895962,
+  "bytes": 14927061,
   "by_category": {
     "root": {
       "files": 165,
-      "lines": 128960,
-      "blocks": 9417,
-      "words": 593620,
-      "bytes": 7246854
+      "lines": 128971,
+      "blocks": 9418,
+      "words": 593696,
+      "bytes": 7247437
     },
     "concept-corpus": {
       "files": 51,
@@ -174,19 +174,19 @@
       "words": 12147,
       "bytes": 106757
     },
+    ".yml": {
+      "files": 13,
+      "lines": 716,
+      "blocks": 60,
+      "words": 2213,
+      "bytes": 23303
+    },
     "<none>": {
       "files": 8,
       "lines": 711,
       "blocks": 225,
       "words": 3903,
       "bytes": 38085
-    },
-    ".yml": {
-      "files": 13,
-      "lines": 705,
-      "blocks": 59,
-      "words": 2137,
-      "bytes": 22720
     },
     ".yaml": {
       "files": 16,
@@ -403,7 +403,7 @@
     ],
     [
       "name",
-      3139
+      3140
     ],
     [
       "kid-reviewed",
@@ -431,7 +431,7 @@
     ],
     [
       "src",
-      2151
+      2152
     ],
     [
       "str",
@@ -1144,15 +1144,15 @@
       "path": ".github/workflows/quality-gate.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 3172,
-      "lines": 98,
-      "code_lines": 79,
-      "blank_lines": 19,
-      "blocks": 20,
-      "words": 347,
-      "unique_words": 133,
-      "characters": 3168,
-      "sha256": "8b59145a286db212823f9b57c884e6e00728c3f514f2cfe1794df06e8af3a058",
+      "bytes": 3755,
+      "lines": 109,
+      "code_lines": 89,
+      "blank_lines": 20,
+      "blocks": 21,
+      "words": 423,
+      "unique_words": 164,
+      "characters": 3749,
+      "sha256": "dc3897e0ba80386f3964466204fc4d35e712613aa6d47bbad3da1e0d28c4974d",
       "binary": false,
       "block_index": [
         {
@@ -1286,31 +1286,39 @@
         {
           "index": 17,
           "start_line": 85,
-          "end_line": 87,
+          "end_line": 94,
+          "lines": 10,
+          "words": 76,
+          "heading": "# Remove build artifacts and runtime logs so the regenerated"
+        },
+        {
+          "index": 18,
+          "start_line": 96,
+          "end_line": 98,
           "lines": 3,
           "words": 19,
           "heading": "# Regenerate the generated artifacts so the tree is at a fixed point."
         },
         {
-          "index": 18,
-          "start_line": 89,
-          "end_line": 90,
+          "index": 19,
+          "start_line": 100,
+          "end_line": 101,
           "lines": 2,
           "words": 9,
           "heading": "- name: Regenerate provenance snapshot"
         },
         {
-          "index": 19,
-          "start_line": 92,
-          "end_line": 95,
+          "index": 20,
+          "start_line": 103,
+          "end_line": 106,
           "lines": 4,
           "words": 25,
           "heading": "# Full health gate: includes index_builder --check and"
         },
         {
-          "index": 20,
-          "start_line": 97,
-          "end_line": 98,
+          "index": 21,
+          "start_line": 108,
+          "end_line": 109,
           "lines": 2,
           "words": 10,
           "heading": "- name: Reference anchor check (L0)"
