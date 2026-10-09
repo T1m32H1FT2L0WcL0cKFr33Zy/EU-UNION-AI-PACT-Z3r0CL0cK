@@ -56,6 +56,7 @@
 - [Modul-Informationen](#modul-informationen)
 - [Tech-Stack](#tech-stack)
 - [Integrations-Mapping](#integrations-mapping)
+- [Universal Open Compliance Tech Stack](#universal-open-compliance-tech-stack)
 - [Technology Audit System](#technology-audit-system)
 - [Security & Governance](#security--governance)
 - [Prozess-Timeline](#prozess-timeline)
@@ -656,6 +657,145 @@ graph LR
 > **Partnerneutralität:** Kein Vendor wird strukturell erzwungen. Ein Partner fällt weg →
 > Registry-Eintrag auf `DECOUPLED`, System bleibt grün. Abgekoppelte Partner-Einträge
 > werden gar nicht materialisiert.
+
+---
+
+## Universal Open Compliance Tech Stack
+
+Der **Universal Open Compliance Tech Stack** ist ein modulares 5-Schichten-Modell für
+regulierte digitale Vermögenswerte (RWA, CBDC, Stablecoins, tokenisierte Marktwerte) —
+von nationalen Zentralbanken über globale Post-Trade-Infrastrukturen (DTCC, Euroclear)
+bis hin zu tokenisierten Real-World Assets.
+
+> **Kernprinzip:** Compliance-by-Design. Regulatorische Regeln (KYC/AML, MiCA, DORA,
+> Sanktionen) werden direkt im Smart Contract und in der API-Schicht erzwungen —
+> nicht nachträglich geprüft.
+
+### 5-Schichten-Architektur
+
+```mermaid
+graph BT
+    subgraph L5["5. API & Governance Gateway"]
+        L5A["REST / GraphQL / gRPC"]
+        L5B["ISO 20022 XML (pacs/camt)"]
+        L5C["BIS Nexus (REST+JSON)"]
+    end
+    subgraph L4["4. Open Compliance & Regulatory Engine"]
+        L4A["FINOS DRR"]
+        L4B["eIDAS 2.0 / EUDI Wallet"]
+        L4C["OPA / Rego (200+ Jurisdiktionen)"]
+        L4D["Open Bank Project"]
+    end
+    subgraph L3["3. Multi-Asset & Tokenization Standards"]
+        L3A["ERC-3643 (T-REX)"]
+        L3B["ERC-1400"]
+        L3C["FINOS CDM"]
+    end
+    subgraph L2["2. Identification, Product-IDs & Oracles"]
+        L2A["ISIN / CFI (ISO 6166)"]
+        L2B["DTI (ISO 24165)"]
+        L2C["LEI (ISO 17442) / vLEI"]
+        L2D["UETR (ISO 20022)"]
+        L2E["Chainlink CCIP / PoR"]
+    end
+    subgraph L1["1. Core Ledger & Settlement Rails"]
+        L1A["EZB Pontes (DvP)"]
+        L1B["Hyperledger Besu"]
+        L1C["Canton Network"]
+        L1D["T2S / T2 (Zentralbankgeld)"]
+    end
+    L1 --> L2 --> L3 --> L4 --> L5
+```
+
+### Institutionen-Mapping
+
+| Institution | Rolle | Kern-Systeme | Schnittstellen |
+|-------------|-------|--------------|----------------|
+| **DTCC** (US) | Post-Trade / Clearing | DTC (CSD), NSCC (CCP Equities), FICC (CCP Fixed Income) | ACATS, ALERT, ClaimConnect, FICC Risk |
+| **EZB** (EU) | Zentralbank-Abwicklung | T2 (RTGS), T2S (Wertpapiere), TIPS (Instant), ECMS (Collateral) | ESMIG, NSP (SWIFT/SIA-Colt), ISO 20022 |
+| **BIS** (Global) | Cross-Border / Innovation | Project Nexus, Mariana/Agorá (wCBDC), Tourbillon | REST/JSON + ISO 20022, FX Quotes |
+| **Fed** (US) | Nationale Zentralbank | FedLine, FedNow, HSM | FedNow API |
+| **Bundesbank** (DE) | Nationale Zentralbank | ExtraNet, TARGET2 | ESMIG, SIA |
+
+### Production ID Stack
+
+Lückenlose, regulatorisch anerkannte Kennzeichnungskette für digitale Vermögenswerte:
+
+```
+[1. ISIN / CFI]  ──►  [2. FIGI / LEI]  ──►  [3. Smart Contract ID]
+   (ISO 6166)          (Bloomberg / ISO 17442)   (EVM Address)
+```
+
+| ID-Standard | Norm | Zweck |
+|-------------|------|-------|
+| **ISIN** | ISO 6166 | Identifikation des Wertpapiers / RWA-Konstrukts |
+| **CFI** | ISO 10962 | Conditional Form Indicator |
+| **FIGI** | Bloomberg | Financial Instrument Global Identifier |
+| **LEI** | ISO 17442 | Legal Entity Identifier (Emittent/Gegenpartei) |
+| **DTI** | ISO 24165 | Digital Token Identifier (Crypto, Stablecoins, CBDC) |
+| **UETR** | ISO 20022 | Unique End-to-End Transaction Reference |
+| **vLEI** | eIDAS 2.0 / W3C VC | Verifiable Credential + Zero-Knowledge Proof |
+
+### Tokenization & Compliance Gate
+
+- **ERC-3643 (T-REX):** Industriestandard für Permissioned Tokens. Erzwingt
+  Compliance-Regeln (KYC/AML, Sperrfristen, Länder-Restriktionen) direkt im Token-Contract.
+- **Compliance Gate Pattern:** Vor jeder Abwicklung prüft der Smart Contract:
+  1. Ist Sender und Empfänger KYC/AML-validiert? (Identity Registry via EUDI Wallet / vLEI)
+  2. Entspricht die Transaktion den MiCA-, DORA- und Sanktionslisten-Vorgaben?
+  3. Liegen die Marktpreise innerhalb der zulässigen Volatilitätskorridore?
+
+  Ist eine Prüfung nicht erfolgreich, wird das Settlement **atomar abgebrochen**.
+
+### Python-Module
+
+| Modul | Zweck |
+|-------|-------|
+| `src/compliance/open_compliance/tech_stack.py` | 5-Schichten-Modell (Core Ledger bis API Gateway) |
+| `src/compliance/open_compliance/product_id_mapping.py` | Production ID Stack (ISIN/CFI/FIGI/LEI/DTI/UETR/vLEI) |
+| `src/compliance/open_compliance/iso20022_bridge.py` | ISO 20022 Multi-Format Bridge (pacs.008, camt.050) |
+| `src/compliance/open_compliance/cdm_integration.py` | FINOS Common Domain Model (CDM) |
+| `src/compliance/open_compliance/compliance_gate.py` | Compliance Gate Pattern (KYC/AML, MiCA, DORA, Sanktionen) |
+| `src/compliance/open_compliance/jurisdiction_pipeline.py` | Multi-Jurisdiction Pipeline + Proof-Hash + Attestation |
+
+### Besu Dev Network
+
+Lokales Hyperledger Besu Dev-Netzwerk für Tokenisierungstests:
+
+```bash
+cd deploy/besu-dev-network
+docker compose up -d
+# RPC: http://localhost:8545 (Chain ID: 1337)
+# Explorer: http://localhost:4000
+```
+
+Der ERC-3643-konforme Smart Contract (`contracts/RegulatedRWAToken.sol`) erzwingt
+das Compliance Gate Pattern direkt on-chain.
+
+### E2E-Lebenszyklus
+
+```mermaid
+sequenceDiagram
+    participant P as Product-ID
+    participant I as ISO 20022
+    participant C as CDM
+    participant G as Compliance Gate
+    participant J as Jurisdiction Pipeline
+    participant S as Settlement (Besu)
+
+    P->>I: ISIN/LEI/DTI-Kette
+    I->>C: pacs.008 → CDM-Objekt
+    C->>G: CDM-Transaktion
+    G->>G: KYC/AML + Sanktionen + MiCA/DORA
+    alt Gate bestanden
+        G->>J: Freigabe
+        J->>J: Multi-Jurisdiction + Proof-Hash
+        J->>S: Signierte Attestation
+        S->>S: Atomares DvP-Settlement
+    else Gate verletzt
+        G-->>S: Atomarer Abbruch (kein Zustand)
+    end
+```
 
 ---
 
