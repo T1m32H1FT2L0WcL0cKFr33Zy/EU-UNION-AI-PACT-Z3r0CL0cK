@@ -1,0 +1,114 @@
+# FreeZy Cloud — autark persistent core stack.
+# Stage 1 of the master plan: universal artifact registry + git forge.
+# Images pinned to released versions (>=7 days old at commit time).
+# Admin secrets come from .env — never commit real values.
+
+name: freezy-cloud
+
+# Connect layers, stacked via include (separate files per layer):
+include:
+  - layers/connect.compose.yml    # LiteLLM router + MCP bridge
+  - layers/observe.compose.yml    # Prometheus + Grafana (Loop)
+  - layers/secure.compose.yml     # Keycloak OIDC + Traefik TLS front door
+  - layers/devhome.compose.yml    # DEV Home: ClickHouse/Timescale/Scylla + infra MCP
+  - layers/portal.compose.yml     # Connect Portal: TOTP first-handshake Dock
+
+services:
+  # artifact-keeper is behind the "registry" profile: its ghcr/Docker Hub
+  # images were not publicly pullable as of 2026-09-23 (manifest unknown),
+  # so the service builds the backend from source (docker/artifact-keeper.Dockerfile,
+  # release tag v1.2.5). Enable with: docker compose --profile registry up -d --build
+  artifact-keeper-backend:
+    profiles: ["registry"]
+    build:
+      context: .
+      dockerfile: docker/artifact-keeper.Dockerfile
+      args:
+        AK_REF: v1.2.5
+    image: ghcr.io/artifact-keeper/artifact-keeper-backend:v1.2.5
+    environment:
+      DATABASE_URL: postgres://artifactkeeper:${AK_DB_PASSWORD:?set in .env}@postgres:5432/artifactkeeper
+      ADMIN_PASSWORD: ${AK_ADMIN_PASSWORD:?set in .env}
+      STORAGE_PATH: /data/storage
+    volumes:
+      - ak-data:/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  artifact-keeper-web:
+    profiles: ["registry"]
+    image: ghcr.io/artifact-keeper/artifact-keeper-web:v1.2.5
+    environment:
+      API_URL: http://artifact-keeper-backend:8080
+    ports:
+      - "127.0.0.1:30080:3000"  # web UI + API gateway (upstream default)
+    depends_on:
+      - artifact-keeper-backend
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: artifactkeeper
+      POSTGRES_PASSWORD: ${AK_DB_PASSWORD:?set in .env}
+      POSTGRES_DB: artifactkeeper
+      MCP_DB_PASSWORD: ${MCP_DB_PASSWORD:?set in .env}
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      # one-shot init: creates mcp_user + mcp_registry for the hub
+      - ./docker/postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U artifactkeeper"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  forgejo:
+    image: codeberg.org/forgejo/forgejo:12
+    environment:
+      FORGEJO__database__DB_TYPE: sqlite3
+      FORGEJO__server__ROOT_URL: ${FORGEJO_ROOT_URL:-http://localhost:3300/}
+      FORGEJO__metrics__ENABLED: "true"   # /metrics for prometheus (internal)
+    volumes:
+      - forgejo-data:/data
+    # Localhost-only by default: a fresh Forgejo lets the first visitor
+    # create the admin account, so never expose it before provisioning.
+    # Widen the bind address deliberately after setup (or front with TLS).
+    ports:
+      - "127.0.0.1:3300:3000"   # web
+      - "127.0.0.1:2222:22"     # ssh
+    restart: unless-stopped
+
+  # Primary registry layer (stage 1): zot, a minimal OCI registry.
+  # Serves Docker/OCI push+pull today; artifact-keeper (profile registry,
+  # built from source) adds the other 44 formats as the second layer.
+  zot:
+    image: ghcr.io/project-zot/zot:v2.1.5
+    volumes:
+      - zot-data:/var/lib/registry
+    ports:
+      - "127.0.0.1:5000:5000"   # OCI distribution API
+    restart: unless-stopped
+
+  # iPXE / network-boot artifact host: serves boot/*.ipxe and manifests.
+  # Dev convenience only: plain HTTP on localhost. For real network boot
+  # you MUST terminate HTTPS in front of it (UEFI HTTP Boot refuses
+  # cleartext in production; the Kea snippet expects an HTTPS URL on the
+  # netboot hostname serving a built ipxe.efi — see INSTALLATION.md §4).
+  netboot:
+    image: caddy:2-alpine
+    command: ["caddy", "file-server", "--root", "/srv", "--listen", ":8081"]
+    volumes:
+      - ./boot:/srv:ro
+    ports:
+      - "127.0.0.1:8081:8081"
+    restart: unless-stopped
+
+volumes:
+  ak-data:
+  pg-data:
+  forgejo-data:
+  zot-data:

@@ -1,0 +1,21 @@
+# Connect Portal layer — the single entry Dock.
+# Zero-trust pipeline: firewall (443+SSH only) -> this TOTP portal ->
+# policy/session -> connect router -> internal network.
+# Externally only the edge (Traefik :443 / Caddy) should publish it.
+services:
+  auth-portal:
+    build:
+      context: ..
+      dockerfile: auth-portal/Dockerfile
+    image: freezy-auth-portal:local
+    environment:
+      SESSION_SECRET: ${PORTAL_SESSION_SECRET:?set in .env}
+      PORTAL_DATA: /data
+    volumes:
+      - portal-data:/data
+    ports:
+      - "127.0.0.1:8000:8000"  # internal only — front via Traefik/Caddy
+    restart: unless-stopped
+
+volumes:
+  portal-data:

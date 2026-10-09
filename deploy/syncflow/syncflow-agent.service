@@ -1,0 +1,16 @@
+[Unit]
+Description=SyncFlow protected background agent
+After=network.target
+
+[Service]
+Type=simple
+User=syncflow-agent
+Group=syncflow
+ExecStart=/usr/bin/python3 -m syncflow.agent.daemon --socket /run/syncflow-agent.sock --pin-store /var/lib/syncflow-agent/pin.json
+ProtectSystem=strict
+NoNewPrivileges=true
+PrivateTmp=true
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Finance Datapipe — Atomic Code Projector</title>
+  <style>
+    :root {
+      --eu-blue: #003399;
+      --eu-gold: #ffcc00;
+      --navy: #030712;
+      --panel: rgba(10, 20, 60, 0.72);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --radius: 1.25rem;
+      --gutter: 1rem;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: var(--navy);
+    }
+
+    #starfield {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .app {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .ticker {
+      background: linear-gradient(90deg, rgba(0,51,153,0.9), rgba(0,30,90,0.9));
+      border-bottom: 1px solid rgba(255,204,0,0.35);
+      padding: 0.5rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+    .ticker-track {
+      display: inline-flex;
+      animation: ticker 46s linear infinite;
+      will-change: transform;
+    }
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+    .ticker-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .ticker-symbol { color: var(--eu-gold); }
+    .pulse-tag { font-size: 0.7rem; color: var(--muted); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    .main {
+      flex: 1 1 auto;
+      padding: var(--gutter);
+      padding-bottom: 5.5rem;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1.5rem 0 2rem;
+    }
+    .hero h1 {
+      font-size: clamp(1.6rem, 4vw, 2.6rem);
+      margin: 0 0 0.25rem;
+      letter-spacing: -0.02em;
+    }
+    .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .eu-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,204,0,0.12);
+      color: var(--eu-gold);
+      border: 1px solid rgba(255,204,0,0.35);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+    .entity-chip {
+      margin-top: 0.6rem;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+    .entity-chip code { color: var(--eu-gold); }
+
+    .grid {
+      display: grid;
+      gap: var(--gutter);
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+    .section-title {
+      font-size: 1.1rem;
+      margin: 0 0 0.5rem;
+      color: var(--eu-gold);
+      letter-spacing: 0.04em;
+    }
+
+    .pipeline-flow {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.75rem;
+    }
+    .step {
+      background: rgba(0,51,153,0.25);
+      border: 1px solid rgba(255,204,0,0.2);
+      border-radius: 1rem;
+      padding: 1rem;
+      text-align: center;
+    }
+    .step .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      border-radius: 50%;
+      background: var(--eu-gold);
+      color: var(--eu-blue);
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+    .step h3 { font-size: 0.85rem; margin: 0.25rem 0; }
+    .step p { font-size: 0.7rem; color: var(--muted); margin: 0; line-height: 1.35; }
+
+    .cards-assets {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid rgba(255,204,0,0.18);
+      border-radius: var(--radius);
+      padding: 1rem;
+      backdrop-filter: blur(10px);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover { border-color: var(--eu-gold); transform: translateY(-2px); }
+    .card header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .card .slug { color: var(--eu-gold); font-weight: 700; }
+    .card .value {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+      font-weight: 800;
+      margin: 0;
+    }
+    .card .wallet {
+      font-family: ui-monospace, monospace;
+      font-size: 0.65rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      word-break: break-all;
+    }
+    .matrix {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.4rem;
+      margin-top: 0.6rem;
+    }
+    .matrix div {
+      background: rgba(0,51,153,0.3);
+      border-radius: 0.6rem;
+      padding: 0.4rem;
+      text-align: center;
+    }
+    .matrix .lbl { font-size: 0.6rem; color: var(--muted); text-transform: uppercase; }
+    .matrix .num2 { font-size: 0.85rem; font-weight: 700; }
+    .resonance-bar {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255,204,0,0.15);
+      margin-top: 0.6rem;
+      overflow: hidden;
+    }
+    .resonance-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--eu-blue), var(--eu-gold));
+      border-radius: 999px;
+    }
+
+    .panel {
+      background: var(--panel);
+      border: 1px solid rgba(255,204,0,0.18);
+      border-radius: var(--radius);
+      padding: 1rem;
+      backdrop-filter: blur(10px);
+    }
+    .panel h2 { margin: 0 0 0.75rem; font-size: 1rem; color: var(--eu-gold); }
+
+    table.routes {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.75rem;
+    }
+    table.routes th, table.routes td {
+      padding: 0.45rem 0.5rem;
+      text-align: left;
+      border-bottom: 1px solid rgba(255,204,0,0.12);
+    }
+    table.routes th { color: var(--muted); text-transform: uppercase; font-size: 0.65rem; letter-spacing: 0.05em; }
+    table.routes td.host { color: var(--eu-gold); font-family: ui-monospace, monospace; }
+    table.routes td.img-tag { color: var(--muted); }
+
+    .ledger-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .pulse {
+      font-family: ui-monospace, monospace;
+      font-size: 0.65rem;
+      background: rgba(0,51,153,0.3);
+      border: 1px solid rgba(255,204,0,0.15);
+      border-radius: 0.5rem;
+      padding: 0.3rem 0.55rem;
+      color: var(--muted);
+    }
+    .pulse .ev { color: var(--eu-gold); }
+    .valid-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(34,197,94,0.12);
+      color: var(--green);
+      border: 1px solid rgba(34,197,94,0.4);
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+    }
+
+    .disclaimer {
+      max-width: 1040px;
+      margin: 1rem auto 0;
+      font-size: 0.68rem;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-around;
+      background: rgba(3,7,18,0.92);
+      border-top: 1px solid rgba(255,204,0,0.25);
+      backdrop-filter: blur(12px);
+      padding: 0.5rem 0 calc(0.5rem + env(safe-area-inset-bottom));
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.35rem 0.6rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.65rem;
+      font-weight: 600;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    .nav-item.active, .nav-item:hover { color: var(--eu-gold); }
+
+    @media (max-width: 640px) {
+      .cards-assets { grid-template-columns: 1fr; }
+      table.routes { font-size: 0.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+
+  <div class="app">
+    <div class="ticker" aria-label="Ping-resonance pulse ticker">
+      <div class="ticker-track" id="tickerTrack"></div>
+    </div>
+
+    <main class="main">
+      <section class="hero">
+        <span class="eu-badge">Finance Datapipe · EU AI Act / DSA</span>
+        <h1>Atomic Code Projector</h1>
+        <p>Registry Ingestion · Atomic Inspection · Ping-Resonance · Twin Assets · Edge Routing</p>
+        <div class="entity-chip">Entity <code>EU-UNION-AI-PACT</code> · LEI <code>529900-EU-UNION-AI-PACT</code> · PIC <code>999999999</code></div>
+      </section>
+
+      <section class="grid" style="margin-bottom:1.5rem;">
+        <h2 class="section-title">Pipeline Modules</h2>
+        <div class="pipeline-flow" id="pipelineFlow"></div>
+      </section>
+
+      <section class="grid" style="margin-bottom:1.5rem;">
+        <h2 class="section-title">Twin Assets — Financial Matrix</h2>
+        <div class="grid cards-assets" id="assetGrid"></div>
+      </section>
+
+      <section class="grid" style="margin-bottom:1.5rem;">
+        <div class="panel">
+          <h2>Ping-Resonance Ledger <span class="valid-chip" id="validChip">…</span></h2>
+          <div class="ledger-strip" id="ledgerStrip"></div>
+        </div>
+      </section>
+
+      <section class="grid" style="margin-bottom:1rem;">
+        <div class="panel">
+          <h2>Edge Deployment Plan (Caddy · wildcard DNS)</h2>
+          <table class="routes" id="routeTable">
+            <thead><tr><th>Slug</th><th>Hostname</th><th>Upstream</th><th>Image</th><th>TLS</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <p class="disclaimer">
+        All figures are bounded, deterministic simulations produced by
+        <code>finance.datapipe.run_demo()</code> — no real transactions, no external
+        calls. Ingestion is registry-driven; every pulse is hash-chained and
+        auditable under EU AI Act / DSA transparency requirements.
+      </p>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Primary">
+      <a class="nav-item" href="/"><span>🏠</span><span>Complete</span></a>
+      <a class="nav-item" href="/dashboard"><span>📡</span><span>Dashboard</span></a>
+      <a class="nav-item active" aria-current="true" href="/datapipe"><span>🔗</span><span>Datapipe</span></a>
+      <a class="nav-item" href="/premium"><span>✨</span><span>Premium</span></a>
+    </nav>
+  </div>
+
+  <script>
+    /* ---------- Starfield ---------- */
+    const canvas = document.getElementById('starfield');
+    const ctx = canvas.getContext('2d');
+    let stars = [];
+    function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+    for (let i = 0; i < 160; i++) {
+      stars.push({ x: Math.random()*canvas.width, y: Math.random()*canvas.height,
+        z: Math.random()*2+0.5, size: Math.random()*1.8+0.5,
+        alpha: Math.random(), tw: Math.random()*0.03+0.005,
+        color: Math.random() > 0.85 ? '#ffcc00' : '#ffffff' });
+    }
+    (function draw() {
+      ctx.clearRect(0,0,canvas.width,canvas.height);
+      ctx.fillStyle = '#030712'; ctx.fillRect(0,0,canvas.width,canvas.height);
+      for (const s of stars) {
+        s.alpha += s.tw;
+        ctx.globalAlpha = 0.35 + Math.abs(Math.sin(s.alpha))*0.65;
+        ctx.fillStyle = s.color;
+        ctx.beginPath(); ctx.arc(s.x, s.y, s.size, 0, Math.PI*2); ctx.fill();
+        s.y -= s.z*0.25; if (s.y < -5) s.y = canvas.height+5;
+      }
+      ctx.globalAlpha = 1; requestAnimationFrame(draw);
+    })();
+
+    /* ---------- Embedded demo report (run_demo(), deterministic) ---------- */
+    const REPORT = {
+      stages: ['decentralised-node','finance-concept','model-registry','settlement-engine'],
+      urls: {
+        'decentralised-node':'https://radicle.xyz/example/node',
+        'finance-concept':'https://github.com/example/finance-concept',
+        'model-registry':'https://huggingface.co/example/model-registry',
+        'settlement-engine':'https://gitlab.com/example/settlement-engine'
+      },
+      inspection: {
+        'decentralised-node':{resonance:1.0,metrics:{characters:0,spaces:0,newlines:0,punctuation:0,words:0,sentences:0,blocks:0}},
+        'finance-concept':{resonance:2.8827,metrics:{characters:155,spaces:23,newlines:4,punctuation:19,words:17,sentences:1,blocks:1}},
+        'model-registry':{resonance:1.0,metrics:{characters:0,spaces:0,newlines:0,punctuation:0,words:0,sentences:0,blocks:0}},
+        'settlement-engine':{resonance:1.0,metrics:{characters:0,spaces:0,newlines:0,punctuation:0,words:0,sentences:0,blocks:0}}
+      },
+      assets: {
+        'decentralised-node':{wallet:'0x8bdfc22b7a33c3146a85dd85ef0f9904bc176ac1',views:10,benchmark:1.05,multiplier:1.705,matrix:{valuation:170.5,tagesumsatz:5.12,monatsumsatz:153.45,jahresumsatz:1841.4,plus:'+70.5%'}},
+        'finance-concept':{wallet:'0x3ba3af8dea585dce97cef9114ab58d2798e241f6',views:10,benchmark:1.05,multiplier:1.8933,matrix:{valuation:189.33,tagesumsatz:5.68,monatsumsatz:170.39,jahresumsatz:2044.73,plus:'+89.33%'}},
+        'model-registry':{wallet:'0x493e41f75114135e25488989ad83a42af1125485',views:10,benchmark:1.05,multiplier:1.705,matrix:{valuation:170.5,tagesumsatz:5.12,monatsumsatz:153.45,jahresumsatz:1841.4,plus:'+70.5%'}},
+        'settlement-engine':{wallet:'0x429dd2965de7439811ac98752aad4e6f9981802e',views:10,benchmark:1.05,multiplier:1.705,matrix:{valuation:170.5,tagesumsatz:5.12,monatsumsatz:153.45,jahresumsatz:1841.4,plus:'+70.5%'}}
+      },
+      edge: [
+        {slug:'decentralised-node',host:'decentralised-node.127-0-0-1.sslip.io',upstream:'localhost:22538',image:'datapipe-decentralised-node:latest'},
+        {slug:'finance-concept',host:'finance-concept.127-0-0-1.sslip.io',upstream:'localhost:20548',image:'datapipe-finance-concept:latest'},
+        {slug:'model-registry',host:'model-registry.127-0-0-1.sslip.io',upstream:'localhost:26649',image:'datapipe-model-registry:latest'},
+        {slug:'settlement-engine',host:'settlement-engine.127-0-0-1.sslip.io',upstream:'localhost:24281',image:'datapipe-settlement-engine:latest'}
+      ],
+      ledgerValid: true
+    };
+
+    /* ---------- Pulse ticker: ingested / circulation / deployment_planned ---------- */
+    const events = ['ingested','circulation','deployment_planned'];
+    const pulses = [];
+    REPORT.stages.forEach(slug => events.forEach(ev => pulses.push({slug, ev})));
+    const track = document.getElementById('tickerTrack');
+    const items = pulses.map(p =>
+      `<div class="ticker-item"><span class="ticker-symbol">${p.slug}</span><span class="pulse-tag">▸ ${p.ev}</span></div>`
+    ).join('');
+    track.innerHTML = items + items;
+
+    /* ---------- Pipeline modules ---------- */
+    const modules = [
+      { n: 1, t: 'Ingestion & Storage', d: 'Markdown registry + source policy: GitHub, GitLab, Hugging Face, Radicle, self-hosted.' },
+      { n: 2, t: 'Atomic Inspector', d: 'Code decomposed to characters, spaces, punctuation, words, sentences, blocks.' },
+      { n: 3, t: 'Ping-Resonance', d: 'Hash-chained ledger of timestamped pulses — tamper-evident state sync.' },
+      { n: 4, t: 'Twin Assets', d: 'Deterministic wallets + simulated financial matrix per repository.' },
+      { n: 5, t: 'Edge Routing', d: 'Declarative Caddy routes on wildcard DNS — plans, not executions.' }
+    ];
+    document.getElementById('pipelineFlow').innerHTML = modules.map(m =>
+      `<div class="step"><div class="num">${m.n}</div><h3>${m.t}</h3><p>${m.d}</p></div>`
+    ).join('');
+
+    /* ---------- Twin asset cards ---------- */
+    const eur = v => '€' + v.toLocaleString('en-IE', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+    document.getElementById('assetGrid').innerHTML = REPORT.stages.map(slug => {
+      const a = REPORT.assets[slug];
+      const res = REPORT.inspection[slug].resonance;
+      const resPct = Math.min(100, (res / 3) * 100);
+      return `<article class="card">
+        <header><span class="slug">${slug}</span><span>${a.multiplier.toFixed(3)}×</span></header>
+        <p class="value">${eur(a.matrix.valuation)}</p>
+        <div style="font-size:0.7rem;color:var(--green);">${a.matrix.plus} Plusgewinnungssatz</div>
+        <div class="wallet">${a.wallet}</div>
+        <div class="resonance-bar"><div class="resonance-fill" style="width:${resPct}%"></div></div>
+        <div style="font-size:0.6rem;color:var(--muted);margin-top:0.3rem;">resonance ${res} · views ${a.views} · benchmark ${a.benchmark}</div>
+        <div class="matrix">
+          <div><div class="lbl">Tag</div><div class="num2">${eur(a.matrix.tagesumsatz)}</div></div>
+          <div><div class="lbl">Monat</div><div class="num2">${eur(a.matrix.monatsumsatz)}</div></div>
+          <div><div class="lbl">Jahr</div><div class="num2">${eur(a.matrix.jahresumsatz)}</div></div>
+        </div>
+      </article>`;
+    }).join('');
+
+    /* ---------- Ledger strip ---------- */
+    document.getElementById('validChip').textContent =
+      REPORT.ledgerValid ? `✓ ${pulses.length} pulses · chain valid` : '✗ chain broken';
+    document.getElementById('ledgerStrip').innerHTML = pulses.map((p, i) =>
+      `<span class="pulse">#${i} <span class="ev">${p.ev}</span> ${p.slug}</span>`
+    ).join('');
+
+    /* ---------- Edge route table ---------- */
+    document.querySelector('#routeTable tbody').innerHTML = REPORT.edge.map(e =>
+      `<tr><td>${e.slug}</td><td class="host">${e.host}</td><td>${e.upstream}</td><td class="img-tag">${e.image}</td><td>✓</td></tr>`
+    ).join('');
+  </script>
+</body>
+</html>

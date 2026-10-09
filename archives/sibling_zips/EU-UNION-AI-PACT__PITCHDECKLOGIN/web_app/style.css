@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    image-rendering: auto;
+    backface-visibility: hidden;
+}
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+    background-color: black;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+    /* Explicitly horizontal */
+    flex-wrap: nowrap;
+    /* Prevent wrapping */
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    /* to crop the extra width from overlap */
+}
+
+/* GPU Acceleration & Smoothing */
+video,
+.side-video,
+.center-content,
+.keypad,
+#feedback-display {
+    transform: translateZ(0);
+    will-change: transform;
+    filter: blur(0.001px);
+    /* Prevents hard aliased edges */
+}
+
+/* Side Videos Configuration */
+.side-video {
+    position: relative;
+    flex: 1;
+    /* Flexible width */
+    min-width: 0;
+    margin: 0;
+    /* No overlap */
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.center-content {
+    flex: 0 0 33%;
+    /* Fixed 33% width */
+    max-width: 33%;
+    min-width: 0;
+    margin: 0;
+    /* No overlap */
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+    z-index: 1;
+    /* Base layer */
+    /* Removed mask to prevent black lines */
+}
+
+.side-video video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Removed opacity for crystal clear quality */
+}
+
+/* ... */
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% center;
+    z-index: 1;
+    transform: none;
+    box-shadow: none;
+}
+
+.overlay-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Re-apply previous styles */
+/* Cyberpunk UI Styling */
+#feedback-display {
+    color: #00eaff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px rgba(0, 234, 255, 0.8);
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px 30px;
+    border: 1px solid cyan;
+    border-radius: 5px;
+    min-height: 50px;
+    min-width: 200px;
+    text-align: center;
+    letter-spacing: 5px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+    font-family: 'Courier New', monospace;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    background: transparent;
+    /* Invisible container */
+    padding: 40px;
+    border: none;
+    /* No border */
+    backdrop-filter: none;
+    /* Softer Neon Glow */
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.9), 0 0 32px rgba(0, 255, 255, 0.35);
+}
+
+.key-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 234, 255, 0.5);
+    /* Subtle curves */
+    background: transparent;
+    /* No black area */
+    color: rgba(0, 234, 255, 0.9);
+    /* Visible numbers */
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+.key-btn:hover {
+    background: rgba(0, 234, 255, 0.2);
+    color: #fff;
+    border-color: #00eaff;
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.6);
+    text-shadow: 0 0 10px cyan;
+    transform: scale(1.1);
+}
+
+.key-btn:active {
+    transform: scale(0.95);
+}
+
+.success-message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    border: 2px solid #0f0;
+    color: #0f0;
+    padding: 40px 60px;
+    border-radius: 10px;
+    font-size: 3rem;
+    text-align: center;
+    box-shadow: 0 0 50px #0f0;
+    text-shadow: 0 0 20px #0f0;
+    animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 20;
+    font-family: 'Courier New', monospace;
+}
+
+@keyframes popIn {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+}
+
+.shake {
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-10px);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+
+    75% {
+        transform: translateX(-10px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* Advanced Blending for Side Videos */
+.side-video.far-far-left {
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+}
+
+.side-video.far-far-left video {
+    transform: scaleX(-1);
+    /* Normal size, flipped */
+    object-position: center center;
+}
+
+.side-video.far-left {
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+}
+
+.side-video.far-left video {
+    transform: scaleX(-1);
+    object-position: center center;
+}
+
+.side-video.left {
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+}
+
+.side-video.right {
+    mask-image: linear-gradient(to left, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to left, black 85%, transparent 100%);
+}
+
+.side-video.left video {
+    transform: scaleX(-1);
+    object-position: center center;
+}
+
+.side-video.right video {
+    transform: none;
+    object-position: right center;
+}
+
+.side-video.far-right {
+    mask-image: linear-gradient(to left, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to left, black 85%, transparent 100%);
+}
+
+/* ... existing styles ... */
+
+/* 1. Slow Camera Dolly Effect */
+@keyframes dollyZoom {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(1.03);
+    }
+}
+
+@keyframes dollyZoomFlipped {
+    0% {
+        transform: scaleX(-1) scale(1);
+    }
+
+    100% {
+        transform: scaleX(-1) scale(1.03);
+    }
+}
+
+.video-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+/* Apply animation to wrapper, NOT video */
+.center-content .video-wrapper {
+    animation: dollyZoom 30s ease-in-out infinite alternate;
+}
+
+.side-video.far-far-left .video-wrapper,
+.side-video.far-left .video-wrapper,
+.side-video.left .video-wrapper {
+    animation: dollyZoomFlipped 32s ease-in-out infinite alternate;
+}
+
+.side-video.right .video-wrapper,
+.side-video.far-right .video-wrapper {
+    animation: dollyZoom 34s ease-in-out infinite alternate;
+}
+
+/* Ensure video elements inside don't animate */
+video {
+    animation: none !important;
+}
+
+/* 2. Soft Bloom Pulsation */
+@keyframes subtleBloom {
+    0% {
+        filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.2));
+    }
+
+    50% {
+        filter: drop-shadow(0 0 15px rgba(0, 255, 255, 0.4));
+    }
+
+    100% {
+        filter: drop-shadow(0 0 8px rgba(0, 255, 255, 0.2));
+    }
+}
+
+.keypad {
+    /* ... existing props ... */
+    animation: subtleBloom 6s ease-in-out infinite;
+}
+
+/* 3. Soft Chromatic Aberration & Reaction Glow */
+#feedback-display {
+    /* ... existing props ... */
+    /* Subtle CA shift */
+    text-shadow: 1px 0 rgba(255, 0, 80, 0.4), -1px 0 rgba(0, 234, 255, 0.4);
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Class to be added via JS on input */
+.input-reaction {
+    box-shadow: 0 0 40px rgba(0, 234, 255, 0.6), inset 0 0 20px rgba(0, 234, 255, 0.4) !important;
+    border-color: rgba(255, 255, 255, 0.9) !important;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8) !important;
+    transform: scale(1.02);
+}

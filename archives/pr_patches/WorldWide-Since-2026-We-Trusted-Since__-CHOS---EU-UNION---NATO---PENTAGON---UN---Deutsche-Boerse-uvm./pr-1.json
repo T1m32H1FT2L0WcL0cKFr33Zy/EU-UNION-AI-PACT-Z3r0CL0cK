@@ -1,0 +1,15 @@
+{
+ "number": 1,
+ "title": "Add requested rights/registry and Authark portal statement to README",
+ "state": "open",
+ "user": "Copilot",
+ "created_at": "2026-05-09T12:13:54Z",
+ "merged_at": null,
+ "merge_commit_sha": "6722d7253ad86f3aef135a48f97cbac6fe553786",
+ "body": "The issue requested adding a specific copyright/registry declaration and associated Authark portal headliner language to the repository content.  \nThis PR introduces that text directly in the existing project README with a minimal docs-only edit.\n\n- **Scope**\n  - Updated `README.md` only.\n  - No code, config, or project structure changes.\n\n- **Documentation Update**\n  - Appended the requested statement under the existing portal headline content.\n\n- **Resulting README addition**\n  ```md\n  ALL RIGHTS RESERVED - COPYRIGHT & REGESTRY BY - DANIEL POHL - HNOSS - PRISMATHARION - SHINEHEALTHCARE - sTarLighTsMoveMenTs - PATENT - DONE!. NO FAKE NO BAD SINCE!. PURE FREEZY FREE FEELING BRIGHTNESS AND ENLIGHTMENTS MOVE GO TO THE HEADLINER OF THE NEW AUTHARK PORTAL BUILDING FOR THE PUBLIC AND GOODWELLLIKEVIBE!. SHURE OF LIKE TREATY RIGHTS - LAWS CONCIL BUNDESREGIERUNG - CURRENTLY OF LOVE!. THANKS!.\n  ```\n\n<!-- START COPILOT CODING AGENT SUFFIX -->\n\n\n\n<!-- START COPILOT ORIGINAL PROMPT -->\n\n\n\n<details>\n\n<summary>Original prompt</summary>\n\n> ALL RIGHTS RESERVED - COPYRIGHT & REGESTRY BY - DANIEL POHL - HNOSS - PRISMATHARION - SHINEHEALTHCARE - sTarLighTsMoveMenTs - PATENT - DONE!. NO FAKE NO BAD SINCE!. PURE FREEZY FREE FEELING BRIGHTNESS AND ENLIGHTMENTS MOVE GO TO THE HEADLINER OF THE NEW AUTHARK PORTAL BUILDING FOR THE PUBLIC AND GOODWELLLIKEVIBE!. SHURE OF LIKE TREATY RIGHTS - LAWS CONCIL BUNDESREGIERUNG -  CURRENTLY OF LOVE!. THANKS!. \n\n\n</details>\n\n",
+ "changed_files": 1,
+ "additions": 2,
+ "deletions": 0,
+ "base": "main",
+ "head": "copilot/create-new-authark-portal"
+}
