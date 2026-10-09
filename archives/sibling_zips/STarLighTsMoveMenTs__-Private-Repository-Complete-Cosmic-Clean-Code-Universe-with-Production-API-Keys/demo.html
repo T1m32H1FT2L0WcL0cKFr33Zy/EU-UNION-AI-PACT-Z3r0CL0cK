@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 ShineHealthCareStarsWallLights Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #aaa;
+            font-size: 1.2em;
+        }
+
+        .wall-container {
+            width: 100%;
+            max-width: 800px;
+            height: 400px;
+            background: #0f0f1e;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            margin-bottom: 30px;
+        }
+
+        .star {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.5); }
+        }
+
+        .controls {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .control-group {
+            margin-bottom: 20px;
+        }
+
+        .control-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        select, input[type="range"] {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            font-size: 16px;
+        }
+
+        .value-display {
+            display: inline-block;
+            margin-left: 10px;
+            padding: 5px 10px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 5px;
+        }
+
+        .status {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(100, 150, 255, 0.2);
+            border-radius: 8px;
+            border-left: 4px solid #6496FF;
+        }
+
+        .button {
+            padding: 12px 30px;
+            background: #6496FF;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-right: 10px;
+        }
+
+        .button:hover {
+            background: #5285ee;
+            transform: translateY(-2px);
+        }
+
+        .button.deactivate {
+            background: #ff6b6b;
+        }
+
+        .button.deactivate:hover {
+            background: #ee5555;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🌟 ShineHealthCareStarsWallLights</h1>
+        <p>Universal Repository Experience - Interactive Demo</p>
+    </div>
+
+    <div class="wall-container" id="wallContainer">
+        <!-- Stars will be dynamically generated here -->
+    </div>
+
+    <div class="controls">
+        <div class="control-group">
+            <label>Color Theme:</label>
+            <select id="themeSelect">
+                <option value="calming-blue">Calming Blue (Waiting Rooms)</option>
+                <option value="healing-green">Healing Green (Recovery)</option>
+                <option value="gentle-amber">Gentle Amber (Pediatric)</option>
+                <option value="soft-purple">Soft Purple (Night Comfort)</option>
+                <option value="pure-white">Pure White (Examination)</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Animation Pattern:</label>
+            <select id="patternSelect">
+                <option value="gentle-twinkle">Gentle Twinkle</option>
+                <option value="breathing-wave">Breathing Wave</option>
+                <option value="aurora-flow">Aurora Flow</option>
+                <option value="static-glow">Static Glow</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label>Brightness: <span class="value-display" id="brightnessValue">70%</span></label>
+            <input type="range" id="brightnessSlider" min="0" max="100" value="70">
+        </div>
+
+        <div class="control-group">
+            <button class="button" onclick="activateLights()">✨ Activate Lights</button>
+            <button class="button deactivate" onclick="deactivateLights()">🌙 Deactivate</button>
+        </div>
+
+        <div class="status" id="status">
+            Status: Ready to activate
+        </div>
+    </div>
+
+    <script>
+        const themes = {
+            'calming-blue': '#6496FF',
+            'healing-green': '#78DC96',
+            'gentle-amber': '#FFBE64',
+            'soft-purple': '#B48CFF',
+            'pure-white': '#FFFFFF'
+        };
+
+        let isActive = false;
+        let stars = [];
+
+        function createStars() {
+            const container = document.getElementById('wallContainer');
+            container.innerHTML = '';
+            stars = [];
+
+            for (let i = 0; i < 100; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.animationDelay = Math.random() * 3 + 's';
+                container.appendChild(star);
+                stars.push(star);
+            }
+        }
+
+        function updateTheme() {
+            const theme = document.getElementById('themeSelect').value;
+            const color = themes[theme];
+            stars.forEach(star => {
+                star.style.background = color;
+            });
+        }
+
+        function updatePattern() {
+            const pattern = document.getElementById('patternSelect').value;
+            stars.forEach(star => {
+                star.style.animation = 'none';
+                setTimeout(() => {
+                    switch(pattern) {
+                        case 'gentle-twinkle':
+                            star.style.animation = 'twinkle 3s infinite';
+                            break;
+                        case 'breathing-wave':
+                            star.style.animation = 'twinkle 6s infinite';
+                            break;
+                        case 'aurora-flow':
+                            star.style.animation = 'twinkle 2s infinite';
+                            break;
+                        case 'static-glow':
+                            star.style.animation = 'none';
+                            star.style.opacity = '1';
+                            break;
+                    }
+                }, 10);
+            });
+        }
+
+        function updateBrightness() {
+            const brightness = document.getElementById('brightnessSlider').value;
+            document.getElementById('brightnessValue').textContent = brightness + '%';
+            stars.forEach(star => {
+                star.style.opacity = brightness / 100;
+            });
+        }
+
+        function activateLights() {
+            if (isActive) {
+                document.getElementById('status').textContent = '⚠️ Lights already active';
+                return;
+            }
+
+            isActive = true;
+            createStars();
+            updateTheme();
+            updatePattern();
+            updateBrightness();
+            
+            const theme = document.getElementById('themeSelect').value;
+            const pattern = document.getElementById('patternSelect').value;
+            const brightness = document.getElementById('brightnessSlider').value;
+
+            document.getElementById('status').innerHTML = `
+                ✨ ShineHealthCare Lights Activated<br>
+                Theme: ${theme}<br>
+                Pattern: ${pattern}<br>
+                Brightness: ${brightness}%
+            `;
+        }
+
+        function deactivateLights() {
+            if (!isActive) {
+                document.getElementById('status').textContent = '⚠️ Lights already inactive';
+                return;
+            }
+
+            isActive = false;
+            document.getElementById('wallContainer').innerHTML = '';
+            stars = [];
+            document.getElementById('status').textContent = '🌙 ShineHealthCare Lights Deactivated';
+        }
+
+        // Event listeners
+        document.getElementById('themeSelect').addEventListener('change', updateTheme);
+        document.getElementById('patternSelect').addEventListener('change', updatePattern);
+        document.getElementById('brightnessSlider').addEventListener('input', updateBrightness);
+
+        // Initialize
+        window.onload = () => {
+            console.log('🌟 ShineHealthCareStarsWallLights Demo Ready');
+        };
+    </script>
+</body>
+</html>

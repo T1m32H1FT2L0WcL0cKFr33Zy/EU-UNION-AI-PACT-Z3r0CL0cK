@@ -1,0 +1,13 @@
+# HEALTH-SIDEMASAS KI Technology Construct
+# Requirements file
+
+# This project uses only Python standard library modules
+# Minimum Python version: 3.7
+
+# No external dependencies required!
+# The system is designed to be lightweight and self-contained.
+
+# For development and testing, you might want:
+# pytest>=7.0.0  # Alternative test runner (optional)
+# black>=22.0.0  # Code formatter (optional)
+# pylint>=2.0.0  # Code linter (optional)

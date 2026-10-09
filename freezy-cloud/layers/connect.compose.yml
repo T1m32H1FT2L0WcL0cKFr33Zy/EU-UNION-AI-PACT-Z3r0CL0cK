@@ -1,0 +1,32 @@
+# Connect layer (stage 2): API/AI routing + MCP bridge.
+# Included from ../docker-compose.yml — never run standalone.
+# All services localhost-only; front with TLS via the secure layer.
+
+services:
+  litellm:
+    image: ghcr.io/berriai/litellm:main-v1.74.0-stable
+    command: ["--config", "/app/config.yaml", "--port", "4000"]
+    environment:
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY:?set in .env}
+      # shares the stack's postgres; litellm manages its own tables/schema
+      DATABASE_URL: postgresql://artifactkeeper:${AK_DB_PASSWORD:?set in .env}@postgres:5432/artifactkeeper
+    volumes:
+      - ../docker/litellm/config.yaml:/app/config.yaml:ro
+    ports:
+      - "127.0.0.1:4000:4000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # MCP bridge: repo's own mcp_server.py — JSON-RPC over stdio.
+  # Reach it via `docker compose exec mcp-bridge` (stdio transport, not TCP),
+  # or front it with an MCP gateway that wraps stdio in SSE.
+  mcp-bridge:
+    image: python:3.12-slim
+    working_dir: /app
+    volumes:
+      - ../..:/app:ro
+    command: ["python", "mcp/mcp_server.py"]
+    stdin_open: true
+    restart: unless-stopped

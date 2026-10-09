@@ -5,15 +5,28 @@ description: How to test the consolidated "Finance Systems Compliance" Python pr
 
 # Testing Finance Systems Compliance
 
-Project root: `/home/ubuntu/bundle/project` (PR branch `devin/consolidate-finance-bundle`).
-Prebuilt venv: `/home/ubuntu/bundle/venv` (project installed editable + pytest/ruff/mypy).
+Project root: the repo checkout, e.g. `/home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK`
+(older sessions used `/home/ubuntu/bundle/project` with a prebuilt venv at
+`/home/ubuntu/bundle/venv` — verify which layout applies before running anything).
+
+## Environment gotcha: oversized session env (E2BIG)
+In sessions with many injected secrets, the environment block can exceed the
+execve limit: every external command fails with `Argument list too long`
+(pyenv shims, /usr/bin/env, even curl) and the exec tool may fail entirely.
+Workaround — use the bash builtin `exec -c` (runs a command with an EMPTY
+environment) inside a GUI terminal such as Konsole:
+- `(exec -c /usr/bin/python3 server.py) > /tmp/server.log 2>&1 &`
+- `(exec -c /usr/bin/env PYTHONPATH=<repo>/src /usr/bin/python3 -c "...")`
+- `(exec -c /usr/bin/curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8081/)`
+Running commands in a visible terminal also makes outputs readable in screen
+recordings.
 
 ## Quality gate (all should be green)
-Run from the project root with the venv python:
-- `python -m pytest -q` → 12 passed
+Run from the project root:
+- `python -m pytest -q` → all tests pass (count grows with each PR)
 - `python -m ruff check src tests tools` → clean
 - `python -m ruff format --check src tests tools` → all formatted
-- `python -m mypy src` → no issues (26 source files)
+- `python -m mypy src` → no issues
 - `python tools/build_complete.py` → writes `docs/build_complete_report.json`
 - `python src/compliance/eu_act_check.py .` → PASS
 - `python tools/health_check.py --json` → `"status": "GREEN"`, `"module_count": 26`
