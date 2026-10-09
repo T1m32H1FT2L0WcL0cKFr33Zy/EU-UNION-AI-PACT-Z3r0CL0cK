@@ -57,15 +57,22 @@
 * `research/`, `archives/`, `deploy_complete/` — source research, sibling
   deliverables, and generated deployment pages.
 
-## Archived Sibling Repos (sTarLighTsMoveMenTzWorldBankEyes)
+## Archived Sibling Repos (7 organisations)
 
-16 concept / web-app / codex repositories from the
-`sTarLighTsMoveMenTzWorldBankEyes` organisation are archived as full `main`
-snapshots under `archives/sibling_zips/<repo-name>/` (2026-10-09).
+120 repositories from 7 GitHub organisations are archived as full `main`
+snapshots under `archives/sibling_zips/` (2026-10-09), plus 13 pull requests
+(patch + metadata) under `archives/pr_patches/`:
+
+* Wave 1 (16 repos): `sTarLighTsMoveMenTzWorldBankEyes` →
+  `archives/sibling_zips/<repo-name>/`
+* Wave 2 (104 repos): `STarLighTsMoveMenTs`, `WeAre-TrusTed-ThrusT-x4T2xRu2s2`,
+  `wEaRe-TrusTedThrusTe-Trust-True-Trustee`, `WorldWide-Since-2026-We-Trusted-Since`,
+  `Z3r0CL0cK-R0cK2`, `EU-UNION-AI-PACT` →
+  `archives/sibling_zips/<org>__<repo-name>/`
 
 * Detailed documentation: `docs/sibling_repos.md`
 * Machine-readable manifest: `docs/sibling_repos_manifest.json`
-* Interactive explorer (search, category filter, sort, file trees):
+* Interactive explorer (search, category filter, sort, file trees, PR list):
   `deploy_complete/sibling_repos.html` — serve with `python server.py` and
   open `/sibling-repos`.
 

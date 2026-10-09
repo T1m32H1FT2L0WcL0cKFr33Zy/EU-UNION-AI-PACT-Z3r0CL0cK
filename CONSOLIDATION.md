@@ -64,6 +64,19 @@ organization were archived (full `main` tree, zipball snapshot) under
 | `lil-it-patch1` | 3 | 24K |
 | `pFihPeAcuST.` | 12 | 8.3M |
 
+### Wave 2 (same day, 21:15 MESZ)
+
+A second wave archived **104 further repositories** from 6 organisations
+(`STarLighTsMoveMenTs`, `WeAre-TrusTed-ThrusT-x4T2xRu2s2`,
+`wEaRe-TrusTedThrusTe-Trust-True-Trustee`, `WorldWide-Since-2026-We-Trusted-Since`,
+`Z3r0CL0cK-R0cK2`, `EU-UNION-AI-PACT`) under
+`archives/sibling_zips/<org>__<repo-name>/` (org prefix because several
+organisations carry repos with identical names), plus **13 pull requests**
+(patch + metadata) under `archives/pr_patches/`. 10 listed repos were empty
+(no commits) and are documented as such. Totals after wave 2: 120 repos,
+9,231 files, ≈ 902 MB. See `docs/sibling_repos.md` and
+`docs/sibling_repos_manifest.json`.
+
 ## Quality gate (all green)
 
 ```

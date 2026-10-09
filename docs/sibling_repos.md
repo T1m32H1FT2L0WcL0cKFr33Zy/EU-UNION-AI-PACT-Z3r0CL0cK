@@ -1,9 +1,13 @@
-# Archivierte Schwesterrepos — sTarLighTsMoveMenTzWorldBankEyes
+# Archivierte Schwesterrepos — 7 Organisationen
 
-Ausführliche Dokumentation der 16 am **09.10.2026** archivierten Repositories aus der
-Organisation [`sTarLighTsMoveMenTzWorldBankEyes`](https://github.com/sTarLighTsMoveMenTzWorldBankEyes).
-Jedes Repo liegt als kompletter `main`-Snapshot (Zipball) unter
-`archives/sibling_zips/<repo-name>/` vor.
+Ausführliche Dokumentation der am **09.10.2026** archivierten Repositories aus
+**7 GitHub-Organisationen** (120 Repos gesamt, 9.231 Dateien, ≈ 902 MB) sowie
+**13 archivierter Pull Requests**. Jedes Repo liegt als kompletter `main`-Snapshot
+(Zipball) unter `archives/sibling_zips/` vor; PRs als Patch + Metadaten unter
+`archives/pr_patches/`.
+
+* **Welle 1** (16 Repos): `sTarLighTsMoveMenTzWorldBankEyes` → Ablage `archives/sibling_zips/<repo-name>/`
+* **Welle 2** (104 Repos): 6 weitere Organisationen → Ablage `archives/sibling_zips/<org>__<repo-name>/`
 
 > **Interaktive Ansicht:** `deploy_complete/sibling_repos.html` — mit Suche,
 > Kategorie-Filter, Sortierung und aufklappbaren Dateibäumen.
@@ -332,3 +336,199 @@ Konzept- & Codex-Repo:
   ausschließlich im privaten Ziel-Repo.
 * Duplikat-Repo #10 zu #9 wurde bewusst beibehalten (eigener Stand).
 * Maschinenlesbare Dateimanifeste: `docs/sibling_repos_manifest.json`.
+
+---
+
+# Zweite Archivierungswelle (09.10.2026, 21:15 MESZ)
+
+## Provenienz Welle 2
+
+| Feld | Wert |
+| --- | --- |
+| Quellen | `EU-UNION-AI-PACT`, `STarLighTsMoveMenTs`, `WeAre-TrusTed-ThrusT-x4T2xRu2s2`, `WorldWide-Since-2026-We-Trusted-Since`, `Z3r0CL0cK-R0cK2`, `wEaRe-TrusTedThrusTe-Trust-True-Trustee` |
+| Branch | `main` (bzw. Default-Branch, je Repo) |
+| Methode | GitHub-API-Zipball (`/repos/{org}/{repo}/zipball/{branch}`) |
+| Archiviert am | 2026-10-09 (UTC) |
+| Ablage | `archives/sibling_zips/<org>__<repo-name>/` (Organgabe wegen Namenskollisionen) |
+| Gesamtumfang | 104 Repos, 8,683 Dateien, ≈ 695.2 MB |
+| PRs | 13 aus 11 Repos → `archives/pr_patches/<org>__<repo>/pr-<n>.patch` + `.json` |
+
+## Übersicht Welle 2
+
+### EU-UNION-AI-PACT (50 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `--L-C-L--Book-Codex--L-C-L--` | Dokumentation | 1 | 154 KB | -\|L\|C\|L\|-Book-Codex-\|L\|C\|L\|- |
+| `--zEpTaR--` | Sonstiges | 13 | 1.8 MB | Traiding Complince oHm! |
+| `-3-Z3r0CL0cK.R0cK2` | Python-Projekt | 154 | 5.6 MB | <3 Z3r0CL0cK.R0cK2 |
+| `4a3C5u2S7T1i3C` | Web-App | 14 | 300 KB | Hier geht, es entlang - hier ist das richtige - https://github.com/statesflowwishes-sketch/4a3C5u2S7T1i3C.git |
+| `AetherBankEyesBank---NewRevolution` | Sonstiges | 73 | 138.2 MB | AetherBank / EyesBank - NewRevolution |
+| `BackUp-System-12.11.2025-by-Hnoss-02-30-TimeClocK` | Dokumentation | 1 | 0 KB | Geheimordendienst. |
+| `Branding---Asset---by---Hnoss` | Dokumentation | 1 | 9 KB | Back2Future 4 Back2Reality - Branding Concept. Al KI Since Saints!. |
+| `Branding---Asset---by---Hnoss.` | Dokumentation | 1 | 0 KB | .Branding---Asset---by---Hnoss |
+| `CHOS-EU-UNION---NATO---PENTAGON---UN---Deutsche-Boerse` | Web-App | 55 | 641 KB | EU-UNION - Pilotenprojekt - HeadLiner - Portal |
+| `Complince-EU-UNION` | Web-App | 156 | 507 KB | — |
+| `Complince-European-UNION` | Web-App | 156 | 507 KB | — |
+| `CONNECT---AETHER-Admin` | Web-App | 74 | 2.0 MB | corp |
+| `Cornerstone-Methodology-Style` | Python-Projekt | 94 | 716 KB | SystemHeaven Framework v3.0 - Enterprise-Grade Multi-Layer Validation Framework powered by the Cornerstone Philosophy |
+| `cosmos-marketplace-example` | Sonstiges | 12 | 294 KB | Example marketplace for Cosmos. Fork to create your own |
+| `cozy-hedgehog-sniff` | Web-App | 93 | 340 KB | — |
+| `crystal-clear-archive-prototype` | Web-App | 136 | 5.3 MB | — |
+| `developer-tools-conn` | Web-App | 105 | 1.0 MB | — |
+| `Dezentrales-Offline-f-higes-Mesh-Internet-mit-3D-Variablen-Umgebungen` | Dokumentation | 1 | 15 KB | Dezentrales Offline Internet mit 3D-Variablen Umgebungen |
+| `DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander.` | Python-Projekt | 10 | 25 KB | DSGVO, Menschenrechte, KI-Ethik, Systemintegration Peace , europäische Gesetzeskonformität miteinander vereint. |
+| `EAsTerEGg` | Web-App | 93 | 954 KB | — |
+| `ecosystem-navigator` | Web-App | 92 | 877 KB | — |
+| `EID-20PACT-20MANIFESTATION-20--20CERTIFICATE-20REGISTRY-20FORMS-20ONBOARDING` | Web-App | 100 | 676 KB | Created with Builder.io |
+| `EU-UNION.Compliance` | Web-App | 203 | 2.1 MB | EU-UNION PNIA Peace Likewise Live |
+| `eudi-doc-architecture-and-reference-framework` | Python-Projekt | 168 | 13.3 MB | The European Digital Identity Wallet |
+| `European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss` | Web-App | 13 | 101 KB | HNOSS CORP. ZEPTION OMNI-MATRIX 777 EU-UNION, NATO, PENTAGON, EUREKA, UNITED-NATION, VEREINTE-NATION, HeavenLyLovePeace, |
+| `glow-map-routes` | Web-App | 84 | 1.0 MB | — |
+| `graph-cluster-hpc` | Dokumentation | 5 | 61 KB | Complete Bare-Metal HPC Graph Database Cluster Setup (Neo4j + Kubernetes + Ceph + LDBC Datagen) |
+| `HeavenLy-ShineHealthLove-Pact.-Government-` | Node.js-Projekt | 107 | 1.1 MB | Its al System Projekt, what Since Technology, Implementiert, and Solutions, of HealthCare. |
+| `hnoss-ambassador-organisation` | Python-Projekt | 141 | 57.9 MB | 🌟 HNOSS Ambassador Universal Values Framework - St. Daniel Pohl |
+| `hnoss-build-up` | Node.js-Projekt | 98 | 968 KB | — |
+| `Hnoss-by-HolyThreeKingsTreesCrowns---Landingpage` | Sonstiges | 4 | 1.6 MB | -\|L\|C\|L\|-InCorpVeNen\|-LandingPage-\|->BetaPhase->PilotProjekt<->EuropaUnion.Corporation.United-Nation |
+| `HNOSS-Organisation` | Web-App | 66 | 504 KB | EU-UNION by HNOSS (Organisation) |
+| `Hnoss.Corporation.3DGlobe` | Web-App | 24 | 223 KB | Hnoss.Corporation.3DGlobe |
+| `Hnoss.Signature.Matrix` | Web-App | 94 | 549 KB | Hnoss.Signature.Matrix |
+| `interoperability-theory` | Dokumentation | 1 | 22 KB | — |
+| `IPO-MAPPING` | Web-App | 85 | 421 KB | Created with Builder.io |
+| `magic-code-books` | Web-App | 91 | 705 KB | — |
+| `parallel-integrator` | Web-App | 39 | 136 KB | Created with Blink |
+| `pFihPeAcuST.` | Dokumentation | 12 | 8.2 MB | Building System, New Area, NO CHILDGARDEN NO FAKE NO DUMMYS NO PLACEHOLDER THIS IS THE PLAYGROUND FOR CHILD SOULS THE… |
+| `PINA` | Python-Projekt | 500 | 83.0 MB | Physics-Informed Neural networks for Advanced modeling |
+| `PITCHDECK-LOGIN` | Web-App | 19 | 29.5 MB | PITCHDECK LOGIN |
+| `PITCHDECKLOGIN` | Web-App | 9 | 14.5 MB | PITCHDECKLOGIN |
+| `S4m3T1m3scR022---Gemeinsam-sT4b1L` | Dokumentation | 1 | 7 KB | CC BY-NC-ND (Attribution-NonCommercial-NoDerivatives) - GoodLikeWellWill  |
+| `starlight` | Node.js-Projekt | 1075 | 21.4 MB | 🌟 Build beautiful, accessible, high-performance documentation websites with Astro |
+| `Steinbock---Door-to-lilit` | Dokumentation | 1 | 42 KB | Nicht Falsch Verstehen lil-IT :) dass IT x ZuGeFügT - ZusDan-MuLTiEwigLicHKeiT-EveryDance!. |
+| `stellar-globe-nexus` | Web-App | 87 | 677 KB | — |
+| `System-Integration---Split-Clone-Mosaik---CPU-GPU-EXTERN-UND-INTERN---FESTPLATTEN---HeavenLy-Thinks` | Dokumentation | 2 | 187 KB | -\|L\|C\|L\|-InCorpVeNen\|-LandingPage-\|->BetaPhase->PilotProjekt<->EuropaUnion.Corporation.United-Nation |
+| `Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-` | Dokumentation | 1 | 0 KB | Peace! For The World!  Expert vision and pledges for the next and for this generation. A staging future for regenerat… |
+| `Triagon-Transit-Portal` | Node.js-Projekt | 111 | 800 KB | — |
+| `v0-3-d-environment-design` | Node.js-Projekt | 35 | 6.8 MB | — |
+
+### STarLighTsMoveMenTs (19 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `-Private-Repository-Complete-Cosmic-Clean-Code-Universe-with-Production-API-Keys` | Node.js-Projekt | 16 | 32 KB | https://github.com/statesflowwishes-sketch/CosmicCleanCode-Universe-Private.git |
+| `3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY` | Dokumentation | 1 | 63 KB | CC BY-NC-ND (Attribution-NonCommercial-NoDerivatives) |
+| `eTHicaL-Framework-Lizenz-HQ` | Sonstiges | 1 | 2.0 MB | Lizenz Complince Framework  |
+| `eu-security-sandbox` | Dokumentation | 3 | 3 KB | Hauptprojekt - DevSecOps Security Pipeline mit Kubernetes, Kyverno, Falco |
+| `European-Union-Complince-Portal` | Web-App | 186 | 1.8 MB | European Union Connectet to World Complince |
+| `F1-DTM-Racing-Bench---Constellation-AI-ACT---Interaktion-ACT.` | Dokumentation | 2 | 541 KB | Intern Tenant |
+| `HEALTH-SIDEMASAS` | Python-Projekt | 11 | 42 KB | https://github.com/statesflowwishes-sketch/Make-a-True-KI-TECHNOLOGY-CONSTRUCT---HEALTH-SIDEMASAS-.git |
+| `heavenly-crown-live` | Node.js-Projekt | 100 | 466 KB | — |
+| `nova-scan-hub` | Node.js-Projekt | 102 | 487 KB | — |
+| `open-source-discoverer` | Node.js-Projekt | 84 | 876 KB | — |
+| `Portal-Triagon-Transit-by.-Creation-Daniel-Pohl` | Node.js-Projekt | 116 | 529 KB | Infrastructur by. EU-UNION / PENTAGON / NATO / usa.gov / NATIONALSHRINE usa / HOLYTHREEKINGS Cologne |
+| `remix-of-ipo-navigator` | Node.js-Projekt | 75 | 386 KB | — |
+| `SFW` | Dokumentation | 1 | 0 KB | StoreFoundersWelcome |
+| `T3mY2HiFT2YnC---Mach-Licht-Security-als-klare-ruhige-Linie-` | Python-Projekt | 15 | 42 KB | T3mY2HiFT2YnC - Mach Licht: Security als klare, ruhige Linie, die Vertrauen in uns atmet. |
+| `tool-discovery-hub` | Node.js-Projekt | 84 | 876 KB | — |
+| `Triagon-Transitl` | Node.js-Projekt | 107 | 511 KB | -Since-Porta |
+| `unified-dev-hub` | Node.js-Projekt | 109 | 840 KB | — |
+| `unified-dev-hub-edb9c236` | Node.js-Projekt | 109 | 840 KB | — |
+| `vision-hub` | Node.js-Projekt | 86 | 926 KB | — |
+
+### WeAre-TrusTed-ThrusT-x4T2xRu2s2 (10 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `-United-Nation-European-Union-UNGM-by-Hnoss-Policy-` | Dokumentation | 1 | 0 KB | *United-Nation*European-Union*UNGM*by*Hnoss*Policy* |
+| `AetherBankEyesBank---NewRevolution` | Sonstiges | 73 | 138.2 MB | AetherBank / EyesBank - NewRevolution |
+| `Branding---Asset---by---Hnoss.` | Dokumentation | 1 | 0 KB | .Branding---Asset---by---Hnoss |
+| `CaZaR-LiminalityCosmicOrbitsNulliusContinuum` | Dokumentation | 3 | 254 KB | States Flow Wishes - Liminality Cosmic Orbits Nullius Continuum - European Union Corp. - United-Nation Corp. - United… |
+| `CONSTELLATION---PATENT---EU-UNION-UNITED-STATES-UNITED-NATION-UNGM-VEREINTE-NATION-NATO` | Dokumentation | 2 | 276 KB | epo , EXPRESS - Z3r0CL0k - epn.epo , fiveipoffices, cpvo.europam, espacenet, europarl, euipo, OpenSSL,  |
+| `content-creator-suite` | Node.js-Projekt | 78 | 846 KB | — |
+| `EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-` | Web-App | 172 | 53.1 MB | Hnoss (Policy) Corp. by EU-UNION / UNITED-NATION / NATO /  |
+| `HostArmLenZ` | Sonstiges | 3 | 61 KB | Deployment Stroy - "Verified via WIPO PROOF. Digital Fingerprint stored on Blockchain (OriginStamp)." |
+| `tool-organizer-hub` | Node.js-Projekt | 77 | 385 KB | — |
+| `United-Nation.European-Union.UNGM-by-Hnoss-Policy` | Web-App | 176 | 53.3 MB | United-Nation and European-Union and UNGM by Hnoss Policy |
+
+### WorldWide-Since-2026-We-Trusted-Since (10 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `-CHOS---EU-UNION---NATO---PENTAGON---UN---Deutsche-Boerse-uvm.` | Dokumentation | 2 | 0 KB | EU-UNION - Pilotenprojekt - HeadLiner - Portal |
+| `BEAMMEUP---SCORRY---BECNHMARK-LEARNING-TECH-INNOVATION` | Sonstiges | 3 | 3.8 MB | (BECNHMARK / LEARNING TECH) INNOVATION |
+| `eTHicaL-Framework-Lizenz-HQ` | Python-Projekt | 73 | 2.3 MB | Lizenz Complince Framework  |
+| `genesis-protocol-bridge` | Node.js-Projekt | 76 | 409 KB | — |
+| `global-fin-nexus` | Node.js-Projekt | 77 | 412 KB | — |
+| `nexus-bridge` | Web-App | 104 | 594 KB | — |
+| `remix-of-vision-hub` | Node.js-Projekt | 88 | 951 KB | — |
+| `sovereign-concept-mirror` | Node.js-Projekt | 95 | 471 KB | — |
+| `sTarLighTsMoveMenTs---Official-Corporation-from-EU-UNION-NATO-Pentagon-UN` | Web-App | 323 | 5.6 MB | Trademark: Hnoss ® Registered - Global Strategic Architect Humanitarian · Political · Spiritual · Defense |
+| `Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-` | Dokumentation | 1 | 0 KB | Peace! For The World!  Expert vision and pledges for the next and for this generation. A staging future for regenerat… |
+
+### Z3r0CL0cK-R0cK2 (8 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth` | Web-App | 203 | 2.1 MB | EU-UNION PNIA Peace Likewise Live |
+| `European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss` | Web-App | 186 | 1.8 MB | European Union Connectet to World Complince |
+| `file-companion` | Node.js-Projekt | 81 | 375 KB | — |
+| `Infrastruktur---Finance-ISV.Partner-Corporation-Main.Sys` | Dokumentation | 1 | 0 KB | Infrastruktur - Finance & ISV.Partner/ Corporation Main.Sys |
+| `parallel-plan-build` | Node.js-Projekt | 93 | 423 KB | — |
+| `transformer-design-studio` | Node.js-Projekt | 116 | 848 KB | — |
+| `Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare-to-MagicStarsWall` | Node.js-Projekt | 118 | 950 KB | european-union.europa - Der gesamte Lifecycle. In einer Oberfläche. Von der Recherche bis zum Deployment. |
+| `Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare` | Python-Projekt | 156 | 5.6 MB | <3 Z3r0CL0cK.R0cK2 |
+
+### wEaRe-TrusTedThrusTe-Trust-True-Trustee (7 Repos)
+
+| Repo | Kategorie | Dateien | Größe | Beschreibung |
+| --- | --- | ---: | ---: | --- |
+| `connect-onboard-space` | Node.js-Projekt | 86 | 926 KB | — |
+| `cosmic-compose-studio` | Node.js-Projekt | 72 | 993 KB | — |
+| `EU-UNION-AI-PACT-VS-Code-Pipelines` | Web-App | 159 | 2.4 MB | 🇪🇺 Complete DevSecOps/AI Pipeline with local NLP/IP stack, Vault integration, invisible hosting, and production-ready… |
+| `global-finance-scout` | Node.js-Projekt | 89 | 464 KB | — |
+| `mission-control-gateway` | Node.js-Projekt | 98 | 514 KB | — |
+| `NEWCONSTELLATION` | Dokumentation | 1 | 0 KB | NREWZEN |
+| `spirits-light` | Node.js-Projekt | 77 | 417 KB | — |
+
+## Archivierte Pull Requests (13)
+
+| PR | Titel | Status | Autor | Angelegt | Dateien | Patch |
+| --- | --- | --- | --- | --- | ---: | ---: |
+| [EU-UNION-AI-PACT/BackUp-System-12.11.2025-by-Hnoss-02-30-TimeClocK#1](https://github.com/EU-UNION-AI-PACT/BackUp-System-12.11.2025-by-Hnoss-02-30-TimeClocK/pull/1) | Fix typo in README: Geheimordendienst → Geheimdienst | open | Copilot | 2025-11-12 | 1 | 0 KB |
+| [EU-UNION-AI-PACT/Branding---Asset---by---Hnoss#1](https://github.com/EU-UNION-AI-PACT/Branding---Asset---by---Hnoss/pull/1) | Add Saints Since Sankt branding concept documentation | open | Copilot | 2025-10-31 | 2 | 1 KB |
+| [EU-UNION-AI-PACT/Branding---Asset---by---Hnoss.#1](https://github.com/EU-UNION-AI-PACT/Branding---Asset---by---Hnoss./pull/1) | Initialize branding repository structure and documentation | open | Copilot | 2025-10-31 | 13 | 32 KB |
+| [EU-UNION-AI-PACT/Hnoss.Signature.Matrix#1](https://github.com/EU-UNION-AI-PACT/Hnoss.Signature.Matrix/pull/1) | Implement Hnoss.Signature.Matrix cryptographic library | open | Copilot | 2025-12-21 | 18 | 67 KB |
+| [EU-UNION-AI-PACT/S4m3T1m3scR022---Gemeinsam-sT4b1L#1](https://github.com/EU-UNION-AI-PACT/S4m3T1m3scR022---Gemeinsam-sT4b1L/pull/1) | Update README content to GoodWellLikeWise | open | Copilot | 2025-10-31 | 1 | 0 KB |
+| [EU-UNION-AI-PACT/developer-tools-conn#37](https://github.com/EU-UNION-AI-PACT/developer-tools-conn/pull/37) | Add Automated Setup Script for Docker & Kubernetes Cluster with Multi-Role Co… | open | Copilot | 2025-10-19 | 17 | 87 KB |
+| [STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY#1](https://github.com/STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY/pull/1) | Add CC BY-NC-ND 4.0 license | open | Copilot | 2025-10-30 | 2 | 20 KB |
+| [STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY#2](https://github.com/STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY/pull/2) | Update README.md | open | EU-UNION-AI-PACT | 2025-10-30 | 1 | 28 KB |
+| [STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY#3](https://github.com/STarLighTsMoveMenTs/3D-MODELING-ANIMATION---FOR---SOTWARE-APPS-TOOLS-PROGRAMMS-KI-AI-TECHNOLOGY/pull/3) | Update README.md | open | EU-UNION-AI-PACT | 2025-10-30 | 1 | 6 KB |
+| [T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK#21](https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/21) | Integrate missing EU-UNION-AI-PACT commits (NEIMO, decoupling, EU datapipe) | open | EU-UNION-AI-PACT | 2026-10-09 | 79 | 2.9 MB |
+| [WeAre-TrusTed-ThrusT-x4T2xRu2s2/-United-Nation-European-Union-UNGM-by-Hnoss-Policy-#1](https://github.com/WeAre-TrusTed-ThrusT-x4T2xRu2s2/-United-Nation-European-Union-UNGM-by-Hnoss-Policy-/pull/1) | Implement UNGM Hnoss Policy Framework documentation | open | Copilot | 2026-02-21 | 1 | 5 KB |
+| [WeAre-TrusTed-ThrusT-x4T2xRu2s2/HostArmLenZ#1](https://github.com/WeAre-TrusTed-ThrusT-x4T2xRu2s2/HostArmLenZ/pull/1) | Update README with legal and conceptual information | open | EU-UNION-AI-PACT | 2026-03-04 | 1 | 2 KB |
+| [WorldWide-Since-2026-We-Trusted-Since/-CHOS---EU-UNION---NATO---PENTAGON---UN---Deutsche-Boerse-uvm.#1](https://github.com/WorldWide-Since-2026-We-Trusted-Since/-CHOS---EU-UNION---NATO---PENTAGON---UN---Deutsche-Boerse-uvm./pull/1) | Add requested rights/registry and Authark portal statement to README | open | Copilot | 2026-05-09 | 1 | 1 KB |
+
+## Leere Repositories (10)
+
+Diese Repos haben **keine Commits** und wurden daher nicht archiviert:
+
+* `EU-UNION-AI-PACT/HPC`
+* `EU-UNION-AI-PACT/HPC_Pledge`
+* `EU-UNION-AI-PACT/PWA-Enterprise-Dashboard-Complete`
+* `EU-UNION-AI-PACT/magicplaces`
+* `EU-UNION-AI-PACT/magicplaces-03e834cc`
+* `EU-UNION-AI-PACT/magicplaces-06bc2fd5`
+* `EU-UNION-AI-PACT/magicplaces-66f099f8`
+* `EU-UNION-AI-PACT/magicplaces-87a3615b`
+* `EU-UNION-AI-PACT/magicplaces-cb14451c`
+* `WorldWide-Since-2026-We-Trusted-Since/HPCTEST`
+
+## Hinweise Welle 2
+
+* Namenskonvention `<org>__<repo-name>`: mehrere Organisationen führen Repos mit
+  identischem Namen (z. B. `AetherBankEyesBank---NewRevolution` in 3 Orgs,
+  `eTHicaL-Framework-Lizenz-HQ` in 2 Orgs) — die Organgabe macht jede Kopie eindeutig.
+* Teilweise identische Inhalte zwischen Organisationen (Spiegel/Mirrors) wurden
+  bewusst vollständig archiviert, um jeden Stand getrennt zu erhalten.
+* Die 16 Repos aus Welle 1 behalten ihre Original-Pfade `archives/sibling_zips/<repo-name>/`.
+* Interaktive Ansicht (beide Wellen + PRs): `deploy_complete/sibling_repos.html` → Route `/sibling-repos`.
+
