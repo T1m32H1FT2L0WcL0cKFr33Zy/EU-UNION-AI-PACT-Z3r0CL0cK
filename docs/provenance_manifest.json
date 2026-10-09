@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-EB42858F3E2D",
-  "merkle_root": "eb42858f3e2dc2f6aca81a2c7cdf423008950063501fb8d8bce7cbe9b92bc87c",
+  "production_id": "EUU-DP-20261009-D3798EF17177",
+  "merkle_root": "d3798ef17177310bf4aa06db191fb63da70b7c2c4509abaac027498cdac7ef35",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -31,6 +31,11 @@
       "path": ".env.example",
       "bytes": 972,
       "sha256": "1a35d2d3a6044650e85242f5e1dd5958a7030628abc518651d329dc65d27ef13"
+    },
+    {
+      "path": ".github/workflows/quality-gate.yml",
+      "bytes": 3172,
+      "sha256": "8b59145a286db212823f9b57c884e6e00728c3f514f2cfe1794df06e8af3a058"
     },
     {
       "path": ".gitignore",
