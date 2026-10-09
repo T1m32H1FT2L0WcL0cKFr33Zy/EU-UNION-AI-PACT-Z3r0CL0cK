@@ -24,9 +24,7 @@ def send(method: str, path: str, payload: dict | None = None) -> dict:
     if payload is not None:
         data = json.dumps(payload).encode()
         headers["Content-Type"] = "application/json"
-    request = urllib.request.Request(
-        BASE + path, headers=headers, data=data, method=method
-    )
+    request = urllib.request.Request(BASE + path, headers=headers, data=data, method=method)
     try:
         with urllib.request.urlopen(request) as response:
             body = json.loads(response.read().decode())
@@ -56,9 +54,7 @@ def handle(req: dict) -> dict:
                 "tools": [
                     {
                         "name": "create_skill",
-                        "description": (
-                            "Create a candidate skill in the AI Skill Fabric."
-                        ),
+                        "description": ("Create a candidate skill in the AI Skill Fabric."),
                         "inputSchema": {
                             "type": "object",
                             "properties": {
@@ -73,9 +69,7 @@ def handle(req: dict) -> dict:
                     },
                     {
                         "name": "generate_masterplans",
-                        "description": (
-                            "Generate master plans from the best candidate skills."
-                        ),
+                        "description": ("Generate master plans from the best candidate skills."),
                         "inputSchema": {
                             "type": "object",
                             "properties": {
@@ -99,9 +93,7 @@ def handle(req: dict) -> dict:
         return {
             "jsonrpc": "2.0",
             "id": req.get("id"),
-            "result": {
-                "content": [{"type": "text", "text": json.dumps(result, indent=2)}]
-            },
+            "result": {"content": [{"type": "text", "text": json.dumps(result, indent=2)}]},
         }
     return {
         "jsonrpc": "2.0",

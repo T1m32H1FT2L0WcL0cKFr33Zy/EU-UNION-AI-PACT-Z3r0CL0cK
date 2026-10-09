@@ -326,6 +326,15 @@ Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`
 
 Run the offline end-to-end proof tool with:
 
+## SyncFlow Proof-of-Function Tool
+
+Run the seeded SyncFlow API with `PYTHONPATH=src python -m syncflow serve --port 8080`.
+Generate the complete in-process proof report with
+`PYTHONPATH=src python -m syncflow proof --out docs/syncflow/PROOF.md`.
+The protected background agent can be controlled with
+`PYTHONPATH=src python -m syncflow.agent.client status`,
+`snooze N`, or `stop` (the PIN is read via `getpass`, never from argv).
+
 ```bash
 PYTHONPATH=src python -m tinkerbell_reference run
 ```
@@ -369,6 +378,7 @@ concept document under the EU AI Act / DSA framing:
 
 ```python
 from finance.datapipe import run_demo
+
 report = run_demo().to_dict()
 ```
 

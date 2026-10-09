@@ -44,6 +44,21 @@ markers = ["network: test performs real network calls"]
 [tool.ruff]
 line-length = 100
 target-version = "py310"
+# Consolidated sub-project snapshots, build output and docs are not part of
+# the project's own lint/format scope (reformatting would alter protected or
+# archived content).
+extend-exclude = [
+    "archives",
+    "freezy-cloud",
+    "proof_tool",
+    "research",
+    "deploy",
+    "deploy_complete",
+    "website",
+    "docs",
+    "logs",
+    "catalog",
+]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W", "UP", "B", "C4", "SIM"]
