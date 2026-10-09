@@ -1,6 +1,6 @@
 # Source Manifest
 
-Generated at 2026-09-24T00:30:01.858023+00:00.
+Generated at 2026-10-09T21:14:52.007166+00:00.
 
 ## Included Sources
 
@@ -16,6 +16,8 @@ Generated at 2026-09-24T00:30:01.858023+00:00.
 - Finance API gateway (`src/finance/api_gateway.py`)
 - Webhook registry (`src/finance/webhooks.py`)
 - Nextcloud WebDAV index (`src/finance/nextcloud_index.py`)
+- Finance Datapipe / Atomic Code Projector concept document
+  (`src/finance/datapipe/`)
 
 ## Module Mapping
 
@@ -30,6 +32,7 @@ Generated at 2026-09-24T00:30:01.858023+00:00.
 | API gateway | `src/finance/api_gateway.py` | Finance API endpoint configuration summary |
 | Webhooks | `src/finance/webhooks.py` | Webhook endpoint registry |
 | Nextcloud | `src/finance/nextcloud_index.py` | WebDAV sync index and local mirror |
+| Finance Datapipe concept | `src/finance/datapipe/` | Registry ingestion, atomic code inspector, ping-resonance ledger, twin assets and edge routing plans |
 
 ## Notes
 

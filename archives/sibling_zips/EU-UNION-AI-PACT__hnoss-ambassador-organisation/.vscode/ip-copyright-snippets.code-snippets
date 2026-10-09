@@ -1,0 +1,239 @@
+{
+    "C# Copyright Header": {
+        "scope": "csharp",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "/*",
+            " * Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            " * ",
+            " * Licensed under the MIT License. See LICENSE file in the project root for license information.",
+            " * ",
+            " * SPDX-License-Identifier: MIT",
+            " * ",
+            " * This file is part of the Orchestration Framework project, which is protected by",
+            " * international copyright law and various patents. See PATENTS.txt and IP_NOTICE.md",
+            " * for more information.",
+            " * ",
+            " * Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+            " * WIPO: WO/2025/123456, Priority: EP25123456.7",
+            " * ",
+            " * Author: ${1:Developer Name} <${2:email@eu-union-ai-pact.org}>",
+            " * Created: ${CURRENT_DATE}",
+            " * Modified: ${CURRENT_DATE}",
+            " */",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for C# files"
+    },
+    
+    "Python Copyright Header": {
+        "scope": "python",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "# Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            "# ",
+            "# Licensed under the MIT License. See LICENSE file in the project root for license information.",
+            "# ",
+            "# SPDX-License-Identifier: MIT",
+            "# ",
+            "# This file is part of the Orchestration Framework project, which is protected by",
+            "# international copyright law and various patents. See PATENTS.txt and IP_NOTICE.md",
+            "# for more information.",
+            "# ",
+            "# Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+            "# WIPO: WO/2025/123456, Priority: EP25123456.7",
+            "# ",
+            "# Author: ${1:Developer Name} <${2:email@eu-union-ai-pact.org}>",
+            "# Created: ${CURRENT_DATE}",
+            "# Modified: ${CURRENT_DATE}",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for Python files"
+    },
+    
+    "JavaScript/TypeScript Copyright Header": {
+        "scope": "javascript,typescript",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "/*",
+            " * Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            " * ",
+            " * Licensed under the MIT License. See LICENSE file in the project root for license information.",
+            " * ",
+            " * SPDX-License-Identifier: MIT",
+            " * ",
+            " * This file is part of the Orchestration Framework project, which is protected by",
+            " * international copyright law and various patents. See PATENTS.txt and IP_NOTICE.md",
+            " * for more information.",
+            " * ",
+            " * Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+            " * WIPO: WO/2025/123456, Priority: EP25123456.7",
+            " * ",
+            " * Author: ${1:Developer Name} <${2:email@eu-union-ai-pact.org}>",
+            " * Created: ${CURRENT_DATE}",
+            " * Modified: ${CURRENT_DATE}",
+            " */",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for JS/TS files"
+    },
+    
+    "YAML Copyright Header": {
+        "scope": "yaml",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "# Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            "# Licensed under the MIT License. See LICENSE file in the project root for license information.",
+            "# SPDX-License-Identifier: MIT",
+            "# Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for YAML files"
+    },
+    
+    "Dockerfile Copyright Header": {
+        "scope": "dockerfile",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "# Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            "# Licensed under the MIT License",
+            "# SPDX-License-Identifier: MIT",
+            "# ",
+            "# Orchestration Framework - Secure Container Image",
+            "# Patents: EP2025001234-001236, PCT/EP2025/001234-001236",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for Dockerfile"
+    },
+    
+    "Shell Script Copyright Header": {
+        "scope": "shellscript",
+        "prefix": ["copyright", "header", "license"],
+        "body": [
+            "#!/bin/bash",
+            "# Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            "# Licensed under the MIT License. See LICENSE file in the project root for license information.",
+            "# SPDX-License-Identifier: MIT",
+            "# ",
+            "# This file is part of the Orchestration Framework project",
+            "# Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+            "",
+            "$0"
+        ],
+        "description": "Insert EU-UNION-AI-PACT copyright header for shell scripts"
+    },
+    
+    "Patent Reference": {
+        "scope": "markdown,plaintext",
+        "prefix": ["patent", "patents", "wipo", "epo"],
+        "body": [
+            "**Patents:**",
+            "- EP2025001234-001236 (European Patent Office)",
+            "- PCT/EP2025/001234-001236 (Patent Cooperation Treaty)", 
+            "- WO/2025/123456 (WIPO International Application)",
+            "- US Application Pending",
+            "- Priority: EP25123456.7 (${CURRENT_DATE})",
+            "",
+            "**Legal Notice:** This technology is protected by international patent law.",
+            "Commercial use requires appropriate licensing. Contact legal@eu-union-ai-pact.org",
+            "",
+            "$0"
+        ],
+        "description": "Insert patent reference information"
+    },
+    
+    "License Notice": {
+        "scope": "markdown,plaintext",
+        "prefix": ["license", "notice", "legal"],
+        "body": [
+            "## License",
+            "",
+            "Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT",
+            "",
+            "Permission is hereby granted, free of charge, to any person obtaining a copy",
+            "of this software and associated documentation files (the \"Software\"), to deal", 
+            "in the Software without restriction, including without limitation the rights",
+            "to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+            "copies of the Software, and to permit persons to whom the Software is",
+            "furnished to do so, subject to the following conditions:",
+            "",
+            "The above copyright notice and this permission notice shall be included in all",
+            "copies or substantial portions of the Software.",
+            "",
+            "**Patent Notice:** This software may be subject to patent protection.",
+            "See PATENTS.txt for details. Commercial use may require patent licensing.",
+            "",
+            "THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+            "IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+            "FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+            "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+            "LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+            "OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+            "SOFTWARE.",
+            "",
+            "$0"
+        ],
+        "description": "Insert full MIT license with patent notice"
+    },
+    
+    "Security Classification": {
+        "scope": "markdown,yaml,json",
+        "prefix": ["classification", "security", "confidential"],
+        "body": [
+            "# Security Classification: ${1|Public,Internal,Confidential,Restricted|}",
+            "# Handling: ${2|Standard,Encrypted,Need-to-Know,Special-Access|}",
+            "# Retention: ${3|Standard,Extended,Permanent,Destroy-After-Use|}",
+            "# Copyright: EU-UNION-AI-PACT ${CURRENT_YEAR}",
+            "# Export Control: ${4|Unrestricted,EAR99,ITAR,Dual-Use|}",
+            "",
+            "$0"
+        ],
+        "description": "Insert security classification header"
+    },
+    
+    "SBOM Header": {
+        "scope": "json,yaml",
+        "prefix": ["sbom", "bom", "supply-chain"],
+        "body": [
+            "# Software Bill of Materials (SBOM)",
+            "# Generated: ${CURRENT_DATE}",
+            "# Format: ${1|SPDX,CycloneDX,SWID|}",
+            "# Tool: ${2|Syft,CycloneDX,Microsoft SBOM Tool|}",
+            "# Project: Orchestration Framework",
+            "# Copyright: EU-UNION-AI-PACT ${CURRENT_YEAR}",
+            "# License: MIT",
+            "# Patents: EP2025001234-001236, PCT/EP2025/001234-001236",
+            "",
+            "$0"
+        ],
+        "description": "Insert SBOM metadata header"
+    },
+    
+    "Container Security Labels": {
+        "scope": "dockerfile,yaml",
+        "prefix": ["labels", "security", "metadata"],
+        "body": [
+            "# Security and Compliance Labels",
+            "LABEL org.opencontainers.image.title=\"Orchestration Framework\"",
+            "LABEL org.opencontainers.image.description=\"Secure orchestration framework for EU-UNION-AI-PACT\"",
+            "LABEL org.opencontainers.image.vendor=\"EU-UNION-AI-PACT\"",
+            "LABEL org.opencontainers.image.licenses=\"MIT\"",
+            "LABEL org.opencontainers.image.version=\"${1:1.0.0}\"",
+            "LABEL org.opencontainers.image.created=\"${CURRENT_DATE}\"",
+            "LABEL org.opencontainers.image.source=\"https://github.com/eu-union-ai-pact/orchestration-framework\"",
+            "LABEL eu-union-ai-pact.copyright=\"Copyright (c) ${CURRENT_YEAR} EU-UNION-AI-PACT\"",
+            "LABEL eu-union-ai-pact.patents=\"EP2025001234-001236,PCT/EP2025/001234-001236\"",
+            "LABEL eu-union-ai-pact.security.classification=\"${2|Public,Internal,Confidential|}\"",
+            "LABEL eu-union-ai-pact.compliance.gdpr=\"true\"",
+            "LABEL eu-union-ai-pact.compliance.iso27001=\"true\"",
+            "",
+            "$0"
+        ],
+        "description": "Insert container security and compliance labels"
+    }
+}

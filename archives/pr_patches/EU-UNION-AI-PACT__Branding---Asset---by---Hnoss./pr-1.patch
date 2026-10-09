@@ -1,0 +1,1289 @@
+diff --git a/.gitignore b/.gitignore
+new file mode 100644
+index 0000000..af50650
+--- /dev/null
++++ b/.gitignore
+@@ -0,0 +1,60 @@
++# Operating System Files
++.DS_Store
++.DS_Store?
++._*
++.Spotlight-V100
++.Trashes
++ehthumbs.db
++Thumbs.db
++Desktop.ini
++
++# Editor Files
++*.swp
++*.swo
++*~
++.vscode/
++.idea/
++*.sublime-project
++*.sublime-workspace
++
++# Temporary Files
++*.tmp
++*.temp
++*.log
++*.cache
++
++# Build Artifacts
++dist/
++build/
++out/
++*.min.js
++*.min.css
++
++# Package Manager
++node_modules/
++bower_components/
++vendor/
++
++# Archives
++*.zip
++*.tar.gz
++*.rar
++
++# Backup Files
++*.bak
++*.backup
++*-backup.*
++
++# Adobe Files (keep source, ignore temp)
++*.ai~
++*.psd~
++*-recovered.psd
++*-recovered.ai
++
++# macOS
++.AppleDouble
++.LSOverride
++
++# Windows
++$RECYCLE.BIN/
++*.lnk
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+new file mode 100644
+index 0000000..8c9e4f0
+--- /dev/null
++++ b/CONTRIBUTING.md
+@@ -0,0 +1,150 @@
++# Contributing to Hnoss Branding Assets
++
++Thank you for your interest in contributing to the Hnoss branding repository! This document provides guidelines for contributing assets, improvements, and updates.
++
++## How to Contribute
++
++### Reporting Issues
++
++If you notice any issues with existing assets or documentation:
++
++1. Check existing issues to avoid duplicates
++2. Create a new issue with a clear description
++3. Include screenshots or examples when relevant
++4. Tag appropriately (bug, enhancement, documentation)
++
++### Suggesting New Assets
++
++To propose new branding assets:
++
++1. Open an issue describing the asset
++2. Explain the use case and need
++3. Provide mockups or examples if possible
++4. Wait for approval before creating
++
++### Submitting Assets
++
++#### Before Submitting
++
++- Ensure assets align with brand guidelines
++- Check that files are properly named
++- Verify file formats are appropriate
++- Optimize file sizes without sacrificing quality
++
++#### File Naming Convention
++
++Use clear, descriptive names:
++```
++category-description-variation.extension
++```
++
++Examples:
++- `logo-hnoss-primary-full-color.svg`
++- `template-presentation-standard.pptx`
++- `color-palette-primary.pdf`
++
++#### Required Formats
++
++**Logos:**
++- Vector: SVG, AI, or EPS
++- Raster: PNG (transparent background), JPEG
++
++**Images:**
++- High resolution (300 DPI for print)
++- Web-optimized versions when applicable
++
++**Documents:**
++- Source files (editable format)
++- Export/PDF versions
++
++#### Quality Standards
++
++- **Vectors**: Clean paths, no unnecessary points
++- **Rasters**: High resolution, proper color profiles
++- **Documents**: Editable layers, organized structure
++- **Fonts**: Embed or outline when required
++
++### Pull Request Process
++
++1. Fork the repository
++2. Create a feature branch (`feature/new-asset-name`)
++3. Add your assets to the appropriate directory
++4. Update relevant documentation
++5. Commit with clear, descriptive messages
++6. Submit a pull request
++
++#### PR Checklist
++
++- [ ] Assets placed in correct directory
++- [ ] Files follow naming conventions
++- [ ] README/documentation updated if needed
++- [ ] Files are properly optimized
++- [ ] No sensitive or copyrighted material included
++- [ ] Brand guidelines followed
++
++### Review Process
++
++1. Maintainers will review submissions
++2. Feedback may be provided for adjustments
++3. Approved assets will be merged
++4. Rejected submissions will include reasoning
++
++## Asset Guidelines
++
++### Logos
++
++- Must maintain brand integrity
++- Provide multiple format options
++- Include usage documentation
++- Ensure scalability
++
++### Templates
++
++- Should be fully editable
++- Include placeholder content
++- Follow brand guidelines
++- Provide usage instructions
++
++### Documentation
++
++- Use clear, concise language
++- Include visual examples
++- Keep formatting consistent
++- Update version information
++
++## Code of Conduct
++
++### Our Standards
++
++- **Respectful**: Treat all contributors with respect
++- **Constructive**: Provide helpful feedback
++- **Collaborative**: Work together toward common goals
++- **Professional**: Maintain professional communication
++
++### Unacceptable Behavior
++
++- Harassment or discrimination
++- Trolling or insulting comments
++- Publishing others' private information
++- Other unprofessional conduct
++
++## Questions?
++
++If you have questions about contributing:
++
++1. Check existing documentation
++2. Search through issues
++3. Create a new issue with the "question" label
++4. Contact maintainers if needed
++
++## License
++
++By contributing to this repository, you agree that your contributions will be licensed under the same license as the project.
++
++## Recognition
++
++Contributors will be recognized in the project. Significant contributions may be highlighted in release notes.
++
++---
++
++Thank you for helping improve the Hnoss branding assets!
+diff --git a/LICENSE b/LICENSE
+new file mode 100644
+index 0000000..bb5e5f2
+--- /dev/null
++++ b/LICENSE
+@@ -0,0 +1,48 @@
++MIT License
++
++Copyright (c) 2025 EU-UNION-AI-PACT / Hnoss Organization
++
++Permission is hereby granted, free of charge, to any person obtaining a copy
++of this software and associated documentation files (the "Software"), to deal
++in the Software without restriction, including without limitation the rights
++to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++copies of the Software, and to permit persons to whom the Software is
++furnished to do so, subject to the following conditions:
++
++The above copyright notice and this permission notice shall be included in all
++copies or substantial portions of the Software.
++
++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
++SOFTWARE.
++
++---
++
++## Branding Assets Usage Terms
++
++The branding assets contained in this repository are provided for use in connection
++with the EU-UNION-AI-PACT and Hnoss initiatives. When using these assets:
++
++1. **Attribution**: Maintain proper attribution to the Hnoss organization and 
++   EU-UNION-AI-PACT when using these assets.
++
++2. **Modifications**: You may adapt assets to fit your needs, but modifications 
++   must maintain the spirit and integrity of the original designs.
++
++3. **Prohibited Uses**: Do not use these assets in any way that:
++   - Implies endorsement without permission
++   - Violates applicable laws or regulations
++   - Damages the reputation of the organization
++   - Misrepresents the EU AI Pact or related initiatives
++
++4. **Trademark**: Some assets may contain trademarks owned by the EU-UNION-AI-PACT
++   or related entities. Usage of trademarks is subject to applicable trademark law.
++
++5. **Commercial Use**: Commercial use is permitted under the MIT License, but must
++   comply with the usage terms above and applicable brand guidelines.
++
++For specific questions about asset usage, please contact the repository maintainers.
+diff --git a/README.md b/README.md
+index f841c2b..cfed317 100644
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,62 @@
+-# Branding---Asset---by---Hnoss.
+-.Branding---Asset---by---Hnoss
++# Branding Assets by Hnoss
++
++> Official branding repository for the EU-UNION-AI-PACT Hnoss initiative
++
++## About
++
++This repository contains official branding assets, guidelines, and resources for the Hnoss organization within the EU-UNION-AI-PACT framework. These assets are designed to maintain consistent visual identity across all platforms and communications.
++
++## Repository Structure
++
++```
++├── assets/           # Visual assets and media files
++│   ├── logos/       # Logo variations and formats
++│   ├── images/      # Brand imagery and graphics
++│   ├── fonts/       # Official typefaces
++│   └── colors/      # Color palette references
++├── guidelines/      # Brand usage guidelines
++├── templates/       # Document and presentation templates
++└── README.md        # This file
++```
++
++## Available Assets
++
++Assets will be organized in the following categories:
++- **Logos**: Various formats (SVG, PNG, PDF) and variations (full color, monochrome, inverse)
++- **Brand Colors**: Official color palettes with HEX, RGB, and CMYK values
++- **Typography**: Approved fonts and usage guidelines
++- **Imagery**: Photography and illustration style guides
++- **Templates**: Presentation, document, and social media templates
++
++## Usage Guidelines
++
++Please refer to the [Brand Guidelines](./guidelines/BRAND_GUIDELINES.md) document for:
++- Logo usage and clear space requirements
++- Color palette specifications
++- Typography rules
++- Do's and don'ts
++- Application examples
++
++## Contributing
++
++We welcome contributions to improve and expand our branding assets. Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines on:
++- Submitting new assets
++- Proposing modifications
++- Reporting issues
++- Style requirements
++
++## License
++
++See [LICENSE](./LICENSE) for terms of use and distribution.
++
++## Contact
++
++For questions about brand usage or asset requests:
++- Organization: EU-UNION-AI-PACT
++- Project: Hnoss Branding Assets
++
++## Related Resources
++
++- [EU AI Pact Information](https://artificialintelligenceact.eu/)
++- [Hnoss Organization](https://github.com/EU-UNION-AI-PACT/HNOSS-Organisation)
++- [Hnoss Ambassador Framework](https://github.com/EU-UNION-AI-PACT/hnoss-ambassador-organisation)
+diff --git a/assets/colors/README.md b/assets/colors/README.md
+new file mode 100644
+index 0000000..4ef0414
+--- /dev/null
++++ b/assets/colors/README.md
+@@ -0,0 +1,72 @@
++# Color Palette
++
++This directory contains official Hnoss brand color specifications and swatches.
++
++## Primary Colors
++
++### Hnoss Blue
++- **HEX**: `#0066CC`
++- **RGB**: `0, 102, 204`
++- **CMYK**: `100, 50, 0, 20`
++- **Usage**: Primary brand color, headers, CTAs
++
++### Hnoss Gold
++- **HEX**: `#FFD700`
++- **RGB**: `255, 215, 0`
++- **CMYK**: `0, 16, 100, 0`
++- **Usage**: Accent color, highlights, premium elements
++
++## Secondary Colors
++
++### Deep Space
++- **HEX**: `#1A1A2E`
++- **RGB**: `26, 26, 46`
++- **CMYK**: `43, 43, 0, 82`
++- **Usage**: Text, backgrounds, depth
++
++### Pure White
++- **HEX**: `#FFFFFF`
++- **RGB**: `255, 255, 255`
++- **CMYK**: `0, 0, 0, 0`
++- **Usage**: Backgrounds, inverse elements
++
++## Accent Colors
++
++### Crystal Teal
++- **HEX**: `#00D9FF`
++- **RGB**: `0, 217, 255`
++- **CMYK**: `60, 0, 0, 0`
++- **Usage**: Innovation, technology themes
++
++### Royal Purple
++- **HEX**: `#7B2CBF`
++- **RGB**: `123, 44, 191`
++- **CMYK**: `36, 77, 0, 25`
++- **Usage**: Premium features, special elements
++
++## Available Files
++
++- `palette-primary.pdf`: Primary colors reference
++- `palette-complete.pdf`: Full color system
++- `swatches.ase`: Adobe Swatch Exchange file
++- `colors.scss`: SASS/CSS variables
++- `colors.json`: JSON format for developers
++
++## Color Accessibility
++
++All color combinations have been tested for WCAG AA compliance:
++- Text on backgrounds meets minimum contrast ratios
++- Interactive elements are distinguishable
++- Color is not the only means of conveying information
++
++## Usage Guidelines
++
++1. Use primary colors for major brand elements
++2. Secondary colors for text and structure
++3. Accent colors sparingly for emphasis
++4. Ensure sufficient contrast for readability
++5. Test colors in both digital and print contexts
++
++---
++
++For more details, see [Brand Guidelines](../guidelines/BRAND_GUIDELINES.md#color-palette).
+diff --git a/assets/colors/colors.css b/assets/colors/colors.css
+new file mode 100644
+index 0000000..d401674
+--- /dev/null
++++ b/assets/colors/colors.css
+@@ -0,0 +1,49 @@
++/* Hnoss Brand Color Palette - CSS Variables */
++
++:root {
++  /* Primary Colors */
++  --hnoss-blue: #0066CC;
++  --hnoss-gold: #FFD700;
++
++  /* Secondary Colors */
++  --deep-space: #1A1A2E;
++  --pure-white: #FFFFFF;
++
++  /* Accent Colors */
++  --crystal-teal: #00D9FF;
++  --royal-purple: #7B2CBF;
++
++  /* Functional Colors */
++  --success: #10B981;
++  --warning: #F59E0B;
++  --error: #EF4444;
++  --info: #00D9FF;
++
++  /* Grays */
++  --gray-50: #F9FAFB;
++  --gray-100: #F3F4F6;
++  --gray-200: #E5E7EB;
++  --gray-300: #D1D5DB;
++  --gray-400: #9CA3AF;
++  --gray-500: #6B7280;
++  --gray-600: #4B5563;
++  --gray-700: #374151;
++  --gray-800: #1F2937;
++  --gray-900: #111827;
++
++  /* RGB Values (for alpha/opacity) */
++  --hnoss-blue-rgb: 0, 102, 204;
++  --hnoss-gold-rgb: 255, 215, 0;
++  --deep-space-rgb: 26, 26, 46;
++  --crystal-teal-rgb: 0, 217, 255;
++  --royal-purple-rgb: 123, 44, 191;
++}
++
++/* Usage Examples:
++ * 
++ * Solid color:
++ * color: var(--hnoss-blue);
++ * 
++ * With opacity:
++ * background-color: rgba(var(--hnoss-blue-rgb), 0.8);
++ */
+diff --git a/assets/colors/colors.json b/assets/colors/colors.json
+new file mode 100644
+index 0000000..47c6302
+--- /dev/null
++++ b/assets/colors/colors.json
+@@ -0,0 +1,83 @@
++{
++  "name": "Hnoss Brand Colors",
++  "version": "1.0.0",
++  "description": "Official color palette for Hnoss branding",
++  "colors": {
++    "primary": {
++      "hnoss-blue": {
++        "hex": "#0066CC",
++        "rgb": [0, 102, 204],
++        "cmyk": [100, 50, 0, 20],
++        "usage": "Primary brand color, headers, CTAs"
++      },
++      "hnoss-gold": {
++        "hex": "#FFD700",
++        "rgb": [255, 215, 0],
++        "cmyk": [0, 16, 100, 0],
++        "usage": "Accent color, highlights, premium elements"
++      }
++    },
++    "secondary": {
++      "deep-space": {
++        "hex": "#1A1A2E",
++        "rgb": [26, 26, 46],
++        "cmyk": [43, 43, 0, 82],
++        "usage": "Text, backgrounds, depth"
++      },
++      "pure-white": {
++        "hex": "#FFFFFF",
++        "rgb": [255, 255, 255],
++        "cmyk": [0, 0, 0, 0],
++        "usage": "Backgrounds, inverse elements"
++      }
++    },
++    "accent": {
++      "crystal-teal": {
++        "hex": "#00D9FF",
++        "rgb": [0, 217, 255],
++        "cmyk": [60, 0, 0, 0],
++        "usage": "Innovation, technology themes"
++      },
++      "royal-purple": {
++        "hex": "#7B2CBF",
++        "rgb": [123, 44, 191],
++        "cmyk": [36, 77, 0, 25],
++        "usage": "Premium features, special elements"
++      }
++    },
++    "functional": {
++      "success": {
++        "hex": "#10B981",
++        "rgb": [16, 185, 129],
++        "usage": "Success states, positive actions"
++      },
++      "warning": {
++        "hex": "#F59E0B",
++        "rgb": [245, 158, 11],
++        "usage": "Warning states, caution"
++      },
++      "error": {
++        "hex": "#EF4444",
++        "rgb": [239, 68, 68],
++        "usage": "Error states, destructive actions"
++      },
++      "info": {
++        "hex": "#00D9FF",
++        "rgb": [0, 217, 255],
++        "usage": "Informational messages"
++      }
++    },
++    "grays": {
++      "gray-50": "#F9FAFB",
++      "gray-100": "#F3F4F6",
++      "gray-200": "#E5E7EB",
++      "gray-300": "#D1D5DB",
++      "gray-400": "#9CA3AF",
++      "gray-500": "#6B7280",
++      "gray-600": "#4B5563",
++      "gray-700": "#374151",
++      "gray-800": "#1F2937",
++      "gray-900": "#111827"
++    }
++  }
++}
+diff --git a/assets/colors/colors.scss b/assets/colors/colors.scss
+new file mode 100644
+index 0000000..34820b5
+--- /dev/null
++++ b/assets/colors/colors.scss
+@@ -0,0 +1,56 @@
++// Hnoss Brand Color Palette
++// SCSS Variables for consistent color usage
++
++// Primary Colors
++$hnoss-blue: #0066CC;
++$hnoss-gold: #FFD700;
++
++// Secondary Colors
++$deep-space: #1A1A2E;
++$pure-white: #FFFFFF;
++
++// Accent Colors
++$crystal-teal: #00D9FF;
++$royal-purple: #7B2CBF;
++
++// Functional Colors
++$success: #10B981;
++$warning: #F59E0B;
++$error: #EF4444;
++$info: $crystal-teal;
++
++// Grays
++$gray-50: #F9FAFB;
++$gray-100: #F3F4F6;
++$gray-200: #E5E7EB;
++$gray-300: #D1D5DB;
++$gray-400: #9CA3AF;
++$gray-500: #6B7280;
++$gray-600: #4B5563;
++$gray-700: #374151;
++$gray-800: #1F2937;
++$gray-900: #111827;
++
++// Color Map for easy iteration
++$colors: (
++  'hnoss-blue': $hnoss-blue,
++  'hnoss-gold': $hnoss-gold,
++  'deep-space': $deep-space,
++  'pure-white': $pure-white,
++  'crystal-teal': $crystal-teal,
++  'royal-purple': $royal-purple,
++  'success': $success,
++  'warning': $warning,
++  'error': $error,
++  'info': $info
++);
++
++// RGB Values (for opacity/alpha usage)
++$hnoss-blue-rgb: 0, 102, 204;
++$hnoss-gold-rgb: 255, 215, 0;
++$deep-space-rgb: 26, 26, 46;
++$crystal-teal-rgb: 0, 217, 255;
++$royal-purple-rgb: 123, 44, 191;
++
++// Example usage with opacity:
++// background-color: rgba($hnoss-blue-rgb, 0.8);
+diff --git a/assets/fonts/README.md b/assets/fonts/README.md
+new file mode 100644
+index 0000000..d088302
+--- /dev/null
++++ b/assets/fonts/README.md
+@@ -0,0 +1,155 @@
++# Typography and Fonts
++
++This directory contains official Hnoss brand typography resources and font files.
++
++## Primary Typeface
++
++### Inter
++
++**Usage**: Primary typeface for all digital applications
++
++**Weights Available:**
++- **Bold** (700): Headings, emphasis
++- **Medium** (500): Subheadings, UI elements
++- **Regular** (400): Body text, general content
++
++**Why Inter?**
++- Excellent screen readability
++- Wide character support
++- Open source and free
++- Optimized for UI design
++
++**Download**: [Google Fonts - Inter](https://fonts.google.com/specimen/Inter)
++
++## Secondary Typeface
++
++### Roboto
++
++**Usage**: Alternative and fallback typeface
++
++**Weights Available:**
++- **Bold** (700): Headings
++- **Regular** (400): Body text
++- **Light** (300): Captions, metadata
++
++**Why Roboto?**
++- Excellent fallback option
++- Universal compatibility
++- Professional appearance
++- Widely supported
++
++**Download**: [Google Fonts - Roboto](https://fonts.google.com/specimen/Roboto)
++
++## Typography Scale
++
++### Digital Scale
++
++```
++Heading 1 (H1): 48px / 3rem      | Inter Bold
++Heading 2 (H2): 36px / 2.25rem   | Inter Bold
++Heading 3 (H3): 28px / 1.75rem   | Inter Medium
++Heading 4 (H4): 24px / 1.5rem    | Inter Medium
++Body Large:     18px / 1.125rem  | Inter Regular
++Body:           16px / 1rem      | Inter Regular
++Small:          14px / 0.875rem  | Inter Regular
++Caption:        12px / 0.75rem   | Inter Regular
++```
++
++### Print Scale
++
++```
++Heading 1: 36pt    | Inter Bold
++Heading 2: 24pt    | Inter Bold
++Heading 3: 18pt    | Inter Medium
++Heading 4: 14pt    | Inter Medium
++Body:      11pt    | Inter Regular
++Caption:   9pt     | Inter Regular
++```
++
++## Line Height
++
++- **Headings**: 1.2 (tight)
++- **Body Text**: 1.5 (comfortable reading)
++- **Captions**: 1.4
++
++## Letter Spacing
++
++- **Headings**: -0.02em (slightly tighter)
++- **Body**: 0 (default)
++- **All Caps**: 0.05em (slightly wider)
++
++## Font Files
++
++### Available Formats
++
++- **WOFF2**: Modern web format (preferred)
++- **WOFF**: Web format fallback
++- **TTF/OTF**: Desktop installation
++- **Variable Fonts**: For advanced implementations
++
++### Web Font Implementation
++
++```css
++/* Example CSS */
++@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
++
++body {
++  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
++  font-size: 16px;
++  line-height: 1.5;
++}
++
++h1, h2, h3 {
++  font-family: 'Inter', sans-serif;
++  font-weight: 700;
++}
++```
++
++## Typography Guidelines
++
++### Do's
++✓ Use consistent hierarchy
++✓ Maintain adequate line spacing
++✓ Ensure sufficient contrast
++✓ Keep line length readable (45-75 characters)
++✓ Use web-safe fallback fonts
++
++### Don'ts
++✗ Don't use more than 2-3 font weights
++✗ Don't use decorative fonts for body text
++✗ Don't sacrifice readability for style
++✗ Don't use all caps for long text blocks
++✗ Don't use fonts outside the brand system
++
++## Accessibility
++
++All typography choices are made with accessibility in mind:
++- Minimum 16px for body text
++- 4.5:1 contrast ratio for normal text
++- 3:1 contrast ratio for large text (18px+ or 14px+ bold)
++- Scalable for different screen sizes
++- Clear distinction between heading levels
++
++## Installation
++
++### For Designers
++
++1. Download font files from Google Fonts
++2. Install TTF/OTF files on your system
++3. Restart design applications
++4. Fonts available in font menu
++
++### For Developers
++
++Use Google Fonts CDN or self-host:
++
++```html
++<!-- Google Fonts CDN -->
++<link rel="preconnect" href="https://fonts.googleapis.com">
++<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
++```
++
++---
++
++For complete typography guidelines, see [Brand Guidelines](../guidelines/BRAND_GUIDELINES.md#typography).
+diff --git a/assets/images/README.md b/assets/images/README.md
+new file mode 100644
+index 0000000..6e09d27
+--- /dev/null
++++ b/assets/images/README.md
+@@ -0,0 +1,102 @@
++# Brand Images
++
++This directory contains approved imagery for use in Hnoss communications and materials.
++
++## Image Categories
++
++### Hero Images
++Large, impactful visuals for:
++- Website headers
++- Presentation covers
++- Social media banners
++- Marketing materials
++
++### Content Images
++Supporting imagery for:
++- Blog posts and articles
++- Documentation
++- Case studies
++- Educational materials
++
++### Icons and Graphics
++Visual elements including:
++- UI icons
++- Infographic elements
++- Decorative graphics
++- Pattern designs
++
++## Image Guidelines
++
++### Style Characteristics
++
++- **Modern & Clean**: Minimal clutter, clear subjects
++- **Professional**: High quality, well-composed
++- **Optimistic**: Positive tone, forward-looking
++- **Inclusive**: Diverse representation
++- **Technology-Focused**: AI, innovation, digital themes
++
++### Technical Specifications
++
++**Web Images:**
++- Format: WebP (with JPG/PNG fallback)
++- Max width: 2400px
++- Optimization: Compressed for web
++- Color space: sRGB
++
++**Print Images:**
++- Format: TIFF or high-quality JPEG
++- Resolution: 300 DPI minimum
++- Color space: CMYK for print, RGB for digital
++- Include bleed when required
++
++### File Organization
++
++```
++images/
++├── hero/           # Large banner/header images
++├── content/        # Supporting content imagery
++├── icons/          # Icon sets and graphics
++├── backgrounds/    # Background patterns/textures
++└── social/         # Social media specific sizes
++```
++
++## File Naming Convention
++
++```
++[category]-[description]-[size].[format]
++```
++
++Examples:
++- `hero-ai-innovation-2400x1200.webp`
++- `content-team-collaboration-1200x800.jpg`
++- `icon-analytics-256x256.svg`
++
++## Image Licensing
++
++All images in this repository are either:
++- Original creations owned by EU-UNION-AI-PACT
++- Licensed for use with proper attribution
++- Public domain or CC0
++
++Check individual image metadata for specific licensing information.
++
++## Requesting Images
++
++Need a specific image or style not available here?
++
++1. Open an issue with "Image Request" label
++2. Describe the use case and requirements
++3. Specify dimensions and format needed
++4. Include any specific style preferences
++
++## Contributing Images
++
++See [Contributing Guidelines](../../CONTRIBUTING.md) for:
++- Quality standards
++- Submission process
++- Required formats
++- Review criteria
++
++---
++
++For imagery style guidelines, see [Brand Guidelines](../guidelines/BRAND_GUIDELINES.md#imagery-style).
+diff --git a/assets/logos/README.md b/assets/logos/README.md
+new file mode 100644
+index 0000000..afd6bc2
+--- /dev/null
++++ b/assets/logos/README.md
+@@ -0,0 +1,52 @@
++# Logos
++
++This directory contains official Hnoss logo files in various formats and variations.
++
++## Available Formats
++
++- **SVG**: Scalable vector format (preferred for digital use)
++- **PNG**: Raster format with transparent background
++- **PDF**: Vector format for print
++- **AI/EPS**: Adobe formats for design work
++
++## Logo Variations
++
++### Primary Logos
++- Full color (default)
++- Monochrome (single color)
++- Inverse (for dark backgrounds)
++
++### Size Variations
++- Full logo (with text)
++- Icon only (symbol/mark)
++- Horizontal layout
++- Vertical/stacked layout
++
++## Usage Guidelines
++
++- **Digital**: Use SVG for web, PNG for compatibility
++- **Print**: Use PDF or vector formats (AI/EPS)
++- **Minimum Size**: 120px width (digital), 25mm width (print)
++- **Clear Space**: Equal to "H" height on all sides
++
++## File Naming Convention
++
++```
++logo-[type]-[variation]-[colormode].[ext]
++```
++
++Examples:
++- `logo-primary-full-color.svg`
++- `logo-icon-monochrome.png`
++- `logo-horizontal-inverse.pdf`
++
++## Need a Different Format?
++
++If you need a logo in a different format or size, please:
++1. Open an issue describing your requirements
++2. Specify the use case and dimensions
++3. We'll provide the appropriate file
++
++---
++
++For detailed usage guidelines, see [Brand Guidelines](../guidelines/BRAND_GUIDELINES.md).
+diff --git a/guidelines/BRAND_GUIDELINES.md b/guidelines/BRAND_GUIDELINES.md
+new file mode 100644
+index 0000000..620a854
+--- /dev/null
++++ b/guidelines/BRAND_GUIDELINES.md
+@@ -0,0 +1,152 @@
++# Hnoss Brand Guidelines
++
++## Introduction
++
++These guidelines ensure consistent application of the Hnoss brand across all touchpoints. Following these standards helps maintain brand integrity and recognition.
++
++## Logo Usage
++
++### Logo Variations
++
++The Hnoss logo is available in multiple formats:
++- **Primary Logo**: Full color version for standard use
++- **Monochrome**: Single color for limited color applications
++- **Inverse**: Light version for dark backgrounds
++- **Icon**: Simplified mark for small-scale applications
++
++### Clear Space
++
++Maintain clear space around the logo equal to the height of the "H" in Hnoss on all sides. This ensures the logo has proper visual breathing room.
++
++### Minimum Size
++
++- Digital: 120px width
++- Print: 25mm width
++
++### Incorrect Usage
++
++**Do Not:**
++- Stretch or distort the logo
++- Change logo colors
++- Add effects (shadows, gradients, outlines)
++- Place on busy backgrounds
++- Rotate the logo
++- Separate logo elements
++
++## Color Palette
++
++### Primary Colors
++
++**Hnoss Blue**
++- HEX: `#0066CC`
++- RGB: `0, 102, 204`
++- CMYK: `100, 50, 0, 20`
++
++**Hnoss Gold**
++- HEX: `#FFD700`
++- RGB: `255, 215, 0`
++- CMYK: `0, 16, 100, 0`
++
++### Secondary Colors
++
++**Deep Space**
++- HEX: `#1A1A2E`
++- RGB: `26, 26, 46`
++- CMYK: `43, 43, 0, 82`
++
++**Pure White**
++- HEX: `#FFFFFF`
++- RGB: `255, 255, 255`
++- CMYK: `0, 0, 0, 0`
++
++### Accent Colors
++
++**Crystal Teal**
++- HEX: `#00D9FF`
++- RGB: `0, 217, 255`
++- CMYK: `60, 0, 0, 0`
++
++**Royal Purple**
++- HEX: `#7B2CBF`
++- RGB: `123, 44, 191`
++- CMYK: `36, 77, 0, 25`
++
++## Typography
++
++### Primary Typeface
++
++**Inter** (Digital)
++- Headings: Inter Bold
++- Body: Inter Regular
++- Captions: Inter Medium
++
++### Secondary Typeface
++
++**Roboto** (Alternative)
++- Headings: Roboto Bold
++- Body: Roboto Regular
++
++### Type Scale
++
++- H1: 48px / 3rem
++- H2: 36px / 2.25rem
++- H3: 28px / 1.75rem
++- H4: 24px / 1.5rem
++- Body: 16px / 1rem
++- Small: 14px / 0.875rem
++
++## Imagery Style
++
++### Photography
++
++- High quality, professional images
++- Bright, optimistic tone
++- Focus on technology, innovation, and collaboration
++- Diverse and inclusive representation
++
++### Illustrations
++
++- Clean, modern style
++- Use brand color palette
++- Maintain consistent line weight
++- Geometric and abstract forms preferred
++
++## Applications
++
++### Digital
++
++- Website headers
++- Social media profiles
++- Email signatures
++- Digital presentations
++
++### Print
++
++- Business cards
++- Letterhead
++- Brochures
++- Posters and banners
++
++## Voice and Tone
++
++### Brand Voice
++
++- **Innovative**: Forward-thinking and cutting-edge
++- **Trustworthy**: Reliable and transparent
++- **Inclusive**: Welcoming and accessible
++- **Professional**: Expert and knowledgeable
++
++### Tone Guidelines
++
++- Be clear and concise
++- Use active voice
++- Avoid jargon unless necessary
++- Maintain a positive, solution-focused approach
++
++## Contact
++
++For brand-related questions or asset requests, please contact the EU-UNION-AI-PACT team.
++
++---
++
++*Version 1.0 | Last Updated: October 2025*
+diff --git a/templates/README.md b/templates/README.md
+new file mode 100644
+index 0000000..a8464d4
+--- /dev/null
++++ b/templates/README.md
+@@ -0,0 +1,169 @@
++# Templates
++
++This directory contains branded templates for various document types and presentations.
++
++## Available Templates
++
++### Presentations
++
++#### PowerPoint / Google Slides
++- **Standard Presentation**: General purpose slide deck
++- **Pitch Deck**: For proposals and pitches
++- **Report Template**: Data-heavy presentations
++- **Training Deck**: Educational materials
++
++**Formats Available:**
++- `.pptx` - Microsoft PowerPoint
++- `.key` - Apple Keynote
++- Google Slides (link)
++
++### Documents
++
++#### Word Documents / Google Docs
++- **Letter Template**: Official correspondence
++- **Report Template**: Formal reports and whitepapers
++- **Memo Template**: Internal communications
++- **Proposal Template**: Business proposals
++
++**Formats Available:**
++- `.docx` - Microsoft Word
++- `.pages` - Apple Pages
++- Google Docs (link)
++
++### Spreadsheets
++
++#### Excel / Google Sheets
++- **Budget Template**: Financial planning
++- **Project Timeline**: Project management
++- **Data Report**: Analytics and metrics
++
++**Formats Available:**
++- `.xlsx` - Microsoft Excel
++- `.numbers` - Apple Numbers
++- Google Sheets (link)
++
++### Social Media
++
++#### Post Templates
++- **LinkedIn**: Professional posts and articles
++- **Twitter/X**: Announcement graphics
++- **Instagram**: Visual posts (square, story)
++- **Facebook**: Cover images and posts
++
++**Formats Available:**
++- `.psd` - Adobe Photoshop
++- `.fig` - Figma (link)
++- `.png` - Ready-to-use exports
++
++### Email
++
++#### Email Signatures
++- Standard employee signature
++- Executive signature
++- Team signature
++
++**Formats Available:**
++- `.html` - HTML email signature
++- `.txt` - Plain text version
++
++#### Email Headers
++- Newsletter header
++- Announcement header
++- Event invitation header
++
++## Template Guidelines
++
++### Using Templates
++
++1. **Download** the appropriate template
++2. **Open** in the corresponding application
++3. **Customize** with your content
++4. **Review** brand compliance
++5. **Export** in required format
++
++### Customization Rules
++
++**Allowed:**
++- Replace placeholder text and images
++- Adjust colors within brand palette
++- Resize elements proportionally
++- Add content following grid system
++
++**Not Allowed:**
++- Change fonts outside brand typefaces
++- Use non-brand colors
++- Distort logo or brand elements
++- Alter core layout structure
++
++### Template Structure
++
++All templates include:
++- **Master layouts**: Consistent structure
++- **Style guides**: Applied formatting
++- **Placeholder content**: Example text and images
++- **Instructions**: Usage notes in comments/notes
++
++## File Naming Convention
++
++```
++template-[type]-[variation]-[format]
++```
++
++Examples:
++- `template-presentation-standard.pptx`
++- `template-letter-formal.docx`
++- `template-social-instagram-square.psd`
++
++## Requesting New Templates
++
++Need a template not listed here?
++
++1. Open an issue with "Template Request" label
++2. Describe the intended use
++3. Specify required format(s)
++4. List any special requirements
++
++## Contributing Templates
++
++To contribute a new template:
++
++1. Follow brand guidelines strictly
++2. Create master/style definitions
++3. Include usage instructions
++4. Provide multiple formats if possible
++5. Submit via pull request
++
++See [Contributing Guidelines](../CONTRIBUTING.md) for detailed requirements.
++
++## Template Updates
++
++Templates are versioned and updated periodically:
++- **Major updates**: Significant design changes
++- **Minor updates**: Small improvements, fixes
++- **Revisions**: Brand guideline updates
++
++Check template metadata for version information.
++
++## Support
++
++If you encounter issues with templates:
++
++1. Check template instructions/notes
++2. Review brand guidelines
++3. Search existing issues
++4. Open new issue if needed
++
++## Download Links
++
++*Templates will be added to this directory as they are developed.*
++
++Current status:
++- [ ] Presentation templates
++- [ ] Document templates
++- [ ] Social media templates
++- [ ] Email templates
++- [ ] Spreadsheet templates
++
++---
++
++For template design principles, see [Brand Guidelines](../guidelines/BRAND_GUIDELINES.md#applications).
