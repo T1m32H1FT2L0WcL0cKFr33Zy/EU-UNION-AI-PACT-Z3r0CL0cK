@@ -1,7 +1,7 @@
 {
   "anchor_version": 1,
   "created_on": "2026-10-09",
-  "created_by": "Realisierungs Plan Phase 02 (S2) — docs/veredelung/REFERENCE_ANCHOR.md",
+  "created_by": "tools/anchor_check.py --generate (approved core change)",
   "algorithm": "sha256/domain-separated-binary-merkle (iholylac:core-leaf:/iholylac:core-node:)",
   "specification": "docs/veredelung/REFERENCE_ANCHOR.md",
   "protected_paths": [
@@ -19,7 +19,7 @@
     "src/mesh/tool_registry.py",
     "tools/provenance.py"
   ],
-  "core_merkle_root": "88f61470c85b5dc7fac8951c83ddaf750b4298ca229d9179db93110a70bdbc3a",
+  "core_merkle_root": "a6fc112638f0577030023db8dd0f63b8816e58b3ee62b1992e94b8bb468f5d8b",
   "files": [
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -48,8 +48,8 @@
     },
     {
       "path": "src/compliance/eu_act_check.py",
-      "bytes": 4427,
-      "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
+      "bytes": 4522,
+      "sha256": "205e08d14d7b36d287ec86803db0a013f8bfc85593cb5513439a4c0a8f1bd331"
     },
     {
       "path": "src/mesh/__init__.py",
@@ -83,8 +83,8 @@
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 11110,
-      "sha256": "fd2ad03b3f503f6818a15be4cc930b19e5dcb119a4939d80f15b2b25785cea5c"
+      "bytes": 12262,
+      "sha256": "81853b538c76826e5368510145a43947a3758ce7e4ac9eea57bf233df252281c"
     }
   ]
 }

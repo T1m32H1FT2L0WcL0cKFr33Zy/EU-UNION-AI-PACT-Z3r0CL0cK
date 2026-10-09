@@ -44,7 +44,7 @@ def run_script(
     bin_dir.mkdir(exist_ok=True)
     shim = bin_dir / "kubectl"
     shim.write_text(
-        '#!/usr/bin/env bash\nexec python3 -m tinkerbell_proof.kubectl_fake "$@"\n',
+        '#!/usr/bin/env bash\nexec python3 -m tinkerbell_reference.kubectl_fake "$@"\n',
         encoding="utf-8",
     )
     shim.chmod(0o755)

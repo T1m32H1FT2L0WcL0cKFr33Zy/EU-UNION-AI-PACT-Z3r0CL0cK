@@ -51,6 +51,10 @@ EXCLUDED_DIRS = frozenset(
         "node_modules",
         ".venv",
         "work",
+        # Append-only runtime/audit logs (write_guard_audit.jsonl,
+        # decision_log.md, ...) are not content; hashing them would make the
+        # tree identifier unstable on every guard trigger.
+        "logs",
     }
 )
 
@@ -137,9 +141,7 @@ def _gitignored_files(root: Path) -> frozenset[str]:
         )
     except (OSError, subprocess.CalledProcessError):
         return frozenset()
-    return frozenset(
-        entry for entry in result.stdout.split("\0") if entry
-    )
+    return frozenset(entry for entry in result.stdout.split("\0") if entry)
 
 
 def _iter_files(root: Path) -> list[Path]:

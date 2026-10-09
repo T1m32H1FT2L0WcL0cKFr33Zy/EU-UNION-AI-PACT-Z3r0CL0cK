@@ -16,22 +16,25 @@ ALLOWLISTED_PATHS = frozenset(
         "docs/INDEX.md",  # Generated index may echo headings.
         "docs/index.json",  # Generated index may echo paths.
         "docs/provenance_manifest.json",  # Generated provenance may echo paths.
+        "docs/sibling_repos.md",  # Generated index of archived sibling repos (echoes repo names).
+        "docs/sibling_repos_manifest.json",  # Generated manifest of archived sibling repos.
+        "deploy_complete/sibling_repos.html",  # Generated explorer of archived sibling repos.
         "logs/decision_log.md",  # Append-only audit trail.
         "tools/decouple_check.py",  # Scanner contains its own policy terms.
         "tools/redact_decoupled_partner.py",  # Redactor contains its own terms.
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
-}
+    }
 )
 # Historical scopes that legitimately contain retired-partner references.
 # The proof tool ingests the original MONEYFLUSS / Fahrradfinanzierung source
 # documents (input) and emits generated reports (output); both are historical
 # records, not runtime code, so they are exempt from the decoupling scan.
 ALLOWLISTED_DIRS = frozenset(
-        {
-            "proof_tool/input",  # Original source documents (proof tool input).
-            "proof_tool/output",  # Generated proof tool reports.
-        }
+    {
+        "proof_tool/input",  # Original source documents (proof tool input).
+        "proof_tool/output",  # Generated proof tool reports.
+    }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
 EXCLUDED_DIRS = frozenset(
@@ -43,6 +46,9 @@ EXCLUDED_DIRS = frozenset(
         ".ruff_cache",
         "node_modules",
         "work",
+        # Archived third-party sibling-repo snapshots and PR patches are
+        # historical records, not active project content.
+        "archives",
     }
 )
 BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}

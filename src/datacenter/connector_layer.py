@@ -92,8 +92,12 @@ class InfrastructureNode:
             "location": self.location,
             "coordinates": self.coordinates,
             "ports": [
-                {"port_id": p.port_id, "kind": p.kind, "state": p.state.value,
-                 "speed_gbps": p.speed_gbps}
+                {
+                    "port_id": p.port_id,
+                    "kind": p.kind,
+                    "state": p.state.value,
+                    "speed_gbps": p.speed_gbps,
+                }
                 for p in self.ports
             ],
             "attributes": self.attributes,
@@ -246,9 +250,7 @@ def main() -> None:
     layer.add_connector(
         Connector("cc-001", ConnectorKind.CROSS_CONNECT, "ibx-fra1", "dc-fra-hyperscale", 100.0)
     )
-    layer.add_connector(
-        Connector("cc-002", ConnectorKind.PEERING, "ibx-fra1", "ixp-de-cix", 400.0)
-    )
+    layer.add_connector(Connector("cc-002", ConnectorKind.PEERING, "ibx-fra1", "ixp-de-cix", 400.0))
     layer.add_connector(
         Connector("cc-003", ConnectorKind.BACKHAUL, "tower-fra-001", "ibx-fra1", 10.0)
     )
@@ -256,15 +258,17 @@ def main() -> None:
         Connector("cc-004", ConnectorKind.INTERCONNECT, "hpc-juelich", "dc-fra-hyperscale", 200.0)
     )
 
-    print(_json.dumps(
-        {
-            "stats": layer.stats(),
-            "paths_hpc_to_ixp": layer.paths_between("hpc-juelich", "ixp-de-cix"),
-            "connector_fingerprints": [c.fingerprint() for c in layer._connectors.values()],
-        },
-        indent=2,
-        ensure_ascii=False,
-    ))
+    print(
+        _json.dumps(
+            {
+                "stats": layer.stats(),
+                "paths_hpc_to_ixp": layer.paths_between("hpc-juelich", "ixp-de-cix"),
+                "connector_fingerprints": [c.fingerprint() for c in layer._connectors.values()],
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":
