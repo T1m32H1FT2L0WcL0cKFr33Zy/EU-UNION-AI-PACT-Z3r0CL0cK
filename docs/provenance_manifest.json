@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-405ECDE332E1",
-  "merkle_root": "405ecde332e10dd5bd26310c2c1816f2aa0bebac9e25cb76e0072149268cd1b7",
+  "production_id": "EUU-DP-20261009-5191CDE1D87D",
+  "merkle_root": "5191cde1d87d9268c448812ed812b0ddc23cc1ea215b744cf86977595d5ce9b5",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/quality-gate.yml",
-      "bytes": 3700,
-      "sha256": "ffe7fd6ae973948492d67dc3b0942ce3996decf6d69867bd12d59f7bbd46aeef"
+      "bytes": 4283,
+      "sha256": "ec3c7920274c2015754d61fad5308f9bde7a47916349f641c5061d9042129766"
     },
     {
       "path": ".gitignore",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 87509,
-      "sha256": "867b61d2d5e706b0595a8472712e1798e60895586bb690fe53e550841de5f028"
+      "bytes": 87940,
+      "sha256": "ed3ce540ff8567c9aa80f7fd736626ed9fcf7d8f5eb56267e9e4a88574b392b3"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47390,7 +47390,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 1672288,
-      "sha256": "fc46b875c859a552bd846231c4d43f8539fbde2967ad9fe9196e231d92a3ab69"
+      "sha256": "811cad398a6f71a9fb25865daab889090905f4e577d6822d0e3c40ad8ab6449d"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47514,8 +47514,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73359764,
-      "sha256": "63644c6d7b44537c5c0dd20fc23eeea7d664f15dc79a078a0f85fc1a294a47da"
+      "bytes": 73360462,
+      "sha256": "83dd84f2d0814d3861794d9bba517e37326d1e06a4f8d3859989c979771d3e5e"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48963,36 +48963,6 @@
       "sha256": "9004ff27a533a74e14ed444d1c7295e823fb40a724797679f35e67a3e78b32d8"
     },
     {
-      "path": "src/deploy_agent/__init__.py",
-      "bytes": 878,
-      "sha256": "c527d4fa9e3e6bece910ddcfa17b43f764ed24339c56d9a47ebcb8111aa102f1"
-    },
-    {
-      "path": "src/deploy_agent/agent.py",
-      "bytes": 4422,
-      "sha256": "3266bd8777eadda50561e8fefdaf39dd586cc800f4ea08720dcb0d70cd2d3cc0"
-    },
-    {
-      "path": "src/deploy_agent/build.py",
-      "bytes": 4343,
-      "sha256": "eabb9a6188cee0877197cb87523a6463eb8d166d9cb3fe16a5a99bc24a1dd3e7"
-    },
-    {
-      "path": "src/deploy_agent/manifest.py",
-      "bytes": 4594,
-      "sha256": "c538fc55a96ad0141d4ca114ea8672a8439acc2a8f65e8aef943d5c4b99cce5e"
-    },
-    {
-      "path": "src/deploy_agent/router.py",
-      "bytes": 4115,
-      "sha256": "fcbda240966defd5b837e055b0d51f275d2315aa1adf8698d13bf8d1bbb17f85"
-    },
-    {
-      "path": "src/deploy_agent/workspace.py",
-      "bytes": 4684,
-      "sha256": "882ce9066b1b41c1414a0b16328e02bb9e07ea693947caef6bc6cfff02b2b0c3"
-    },
-    {
       "path": "src/finance/__init__.py",
       "bytes": 2068,
       "sha256": "56e5bf10e1f2c96a7e5dc4c15a8f0cbe55f9fbe9b600652585127bad6ad335d6"
@@ -49776,11 +49746,6 @@
       "path": "tools/decouple_check.py",
       "bytes": 4432,
       "sha256": "3b7628c4cf770474eb86c11355096dc9ca7698ffc18ed68ef9291d1f89b3fcc3"
-    },
-    {
-      "path": "tools/deploy_agent.py",
-      "bytes": 2191,
-      "sha256": "ee3fb71a41bb83232a5f23393810b19a89993978a430fa8d537404f342b92665"
     },
     {
       "path": "tools/deploy_agent.py",
