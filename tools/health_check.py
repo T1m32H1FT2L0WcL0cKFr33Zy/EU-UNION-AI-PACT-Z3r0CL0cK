@@ -37,39 +37,10 @@ def run_command(command: list[str], root: Path) -> tuple[bool, str]:
     return result.returncode == 0 and not no_python_files, output
 
 
-def _remove_untracked_runtime_logs(root: Path) -> None:
-    """Remove untracked runtime log artifacts before the integrity checks.
-
-    The compliance write guard (``src/compliance/guard.py``) appends to
-    ``logs/write_guard_audit.jsonl`` — a path relative to the working
-    directory — whenever a guarded write happens. Test runs therefore create
-    this file in the working tree. It is a runtime artifact, not part of the
-    committed tree, but the full-tree index and provenance snapshot hash every
-    file on disk, so a stray runtime log would make the integrity checks fail
-    (the file is present on disk but absent from the manifest).
-
-    Remove the log only when it is untracked (a runtime artifact). A tracked
-    file is committed data and is left untouched.
-    """
-    audit_log = root / "logs" / "write_guard_audit.jsonl"
-    if not audit_log.exists():
-        return
-    tracked = subprocess.run(
-        ["git", "ls-files", "--error-unmatch", str(audit_log)],
-        cwd=root,
-        capture_output=True,
-        check=False,
-    )
-    if tracked.returncode != 0:
-        audit_log.unlink()
-
-
 def health_check(project_root: Path) -> HealthReport:
     root = project_root.resolve()
-    # Use the interpreter running this script as-is. Do NOT resolve the
-    # symlink: a venv's python is a symlink to the base interpreter, and
-    # resolving it would point the sub-commands at the base interpreter's
-    # site-packages (which lacks ruff/mypy/pytest) instead of the venv's.
+    # sys.executable must not be resolved: .venv/bin/python is a symlink to
+    # the base interpreter, and resolving it would lose the venv's packages.
     python = sys.executable
     commands = [
         ("pytest", [python, "-m", "pytest", "-q"]),
@@ -105,11 +76,6 @@ def health_check(project_root: Path) -> HealthReport:
     ]
     checks: list[CheckResult] = []
     for name, command in commands:
-        # The integrity checks hash every file on disk. Earlier checks (notably
-        # pytest) may have created the untracked runtime audit log, which would
-        # make them fail. Clean it up first (tracked files are left untouched).
-        if name in ("index_builder", "provenance"):
-            _remove_untracked_runtime_logs(root)
         passed, details = run_command(command, root)
         checks.append(
             CheckResult(

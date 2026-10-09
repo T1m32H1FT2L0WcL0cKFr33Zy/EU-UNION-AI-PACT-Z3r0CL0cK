@@ -1,0 +1,163 @@
+================================================================================
+                    HTTPS/SSL SETUP INSTRUCTIONS
+                    HCOS Portal - Secure Communication
+================================================================================
+
+GENERATED: 9. Mai 2026
+SSL CERTIFICATES: Created in /home/adldlp/Schreibtisch/HCOS/ssl/
+  - cert.pem (Public Certificate)
+  - key.pem (Private Key - KEEP SECRET)
+
+================================================================================
+1. FRONTEND HTTPS (Vite Dev Server)
+================================================================================
+
+Location: frontend/vite.config.ts
+Status: ✅ CONFIGURED
+
+Changes Made:
+  - Port changed: 3002 → 3443 (HTTPS)
+  - SSL certificates loaded from ../ssl/
+  - Security headers added (HSTS, X-Frame-Options, etc.)
+  - Proxy updated to use https://localhost:3443
+
+Start Frontend with HTTPS:
+  cd /home/adldlp/Schreibtisch/HCOS/frontend
+  npm run dev
+  
+Access URL:
+  https://localhost:3443
+
+Note: Browser will show "Your connection is not private" warning for 
+self-signed certificates. Click "Advanced" → "Proceed anyway".
+
+================================================================================
+2. BACKEND HTTPS (Node.js/Express)
+================================================================================
+
+Create backend-https.js in backend/ directory:
+
+const https = require('https');
+const fs = require('fs');
+const express = require('express');
+const path = require('path');
+
+const app = express();
+
+// SSL Configuration
+const sslOptions = {
+  key: fs.readFileSync(path.join(__dirname, '../ssl/key.pem')),
+  cert: fs.readFileSync(path.join(__dirname, '../ssl/cert.pem'))
+};
+
+// Security Middleware
+app.use((req, res, next) => {
+  res.header('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
+  res.header('X-Content-Type-Options', 'nosniff');
+  res.header('X-Frame-Options', 'DENY');
+  res.header('X-XSS-Protection', '1; mode=block');
+  next();
+});
+
+// Create HTTPS Server
+const HTTPS_PORT = 3443;
+https.createServer(sslOptions, app).listen(HTTPS_PORT, () => {
+  console.log(`🔒 HTTPS Server running on port ${HTTPS_PORT}`);
+});
+
+// Optional: HTTP to HTTPS redirect
+const http = require('http');
+http.createServer((req, res) => {
+  res.writeHead(301, { Location: `https://localhost:${HTTPS_PORT}${req.url}` });
+  res.end();
+}).listen(3001);
+
+================================================================================
+3. PRODUCTION SSL (Let's Encrypt)
+================================================================================
+
+For production deployment with valid SSL certificates:
+
+Option A: Let's Encrypt (Free)
+  sudo apt-get install certbot
+  sudo certbot certonly --standalone -d your-domain.com
+  
+  Certificates saved to:
+    /etc/letsencrypt/live/your-domain.com/fullchain.pem
+    /etc/letsencrypt/live/your-domain.com/privkey.pem
+
+Option B: Cloudflare (Free SSL Proxy)
+  1. Add domain to Cloudflare
+  2. Enable "Full (Strict)" SSL mode
+  3. Cloudflare provides automatic HTTPS
+
+Option C: Buy SSL Certificate
+  Providers: DigiCert, GlobalSign, Sectigo
+  Cost: €50-500/year
+
+================================================================================
+4. SECURITY HEADERS IMPLEMENTED
+================================================================================
+
+Header                          Purpose
+────────────────────────────────────────────────────────────────────────────────
+Strict-Transport-Security       Force HTTPS for 1 year
+X-Content-Type-Options          Prevent MIME type sniffing
+X-Frame-Options                 Prevent clickjacking
+X-XSS-Protection              Enable XSS filter
+Referrer-Policy                 Control referrer information
+
+================================================================================
+5. VERIFY HTTPS IS WORKING
+================================================================================
+
+Test Frontend:
+  curl -k https://localhost:3443
+  
+Test Backend API:
+  curl -k https://localhost:3443/api/health
+
+Test WebSocket (WSS):
+  wscat -c wss://localhost:3443/ws -k
+
+Check SSL Certificate:
+  openssl s_client -connect localhost:3443 -servername localhost
+
+================================================================================
+6. GITHUB DEPLOYMENT WITH HTTPS
+================================================================================
+
+When deploying to cloud platforms:
+
+Railway/Render/Fly.io:
+  - Automatic HTTPS with custom domains
+  - SSL termination handled by platform
+  - Your app runs HTTP internally, platform adds HTTPS externally
+
+Netlify:
+  - Automatic HTTPS for all sites (*.netlify.app)
+  - Custom domains: Free SSL via Let's Encrypt
+
+GitHub Pages:
+  - Automatic HTTPS for *.github.io
+  - Custom domains: Enable in Settings → Pages → Enforce HTTPS
+
+================================================================================
+IMPORTANT SECURITY NOTES
+================================================================================
+
+⚠️  NEVER commit SSL private keys (key.pem) to Git
+✅  ssl/ directory is in .gitignore (protected)
+⚠️  Self-signed certs are for development only
+✅  Use Let's Encrypt or Cloudflare for production
+⚠️  Always redirect HTTP to HTTPS in production
+✅  Enable HSTS header (already configured)
+
+================================================================================
+COPYRIGHT NOTICE
+================================================================================
+Copyright (c) 2024-2026 Daniel Pohl / HNOSS / PRISMANTHARION / SHINEHEALTHCARE
+All Rights Reserved
+Classification: PILOT PROJECT - CLASSIFIED
+Partners: EU-Union, NATO, Pentagon, UN, Deutsche Börse
+================================================================================

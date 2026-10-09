@@ -1,0 +1,15 @@
+{
+ "number": 21,
+ "title": "Integrate missing EU-UNION-AI-PACT commits (NEIMO, decoupling, EU datapipe)",
+ "state": "open",
+ "user": "EU-UNION-AI-PACT",
+ "created_at": "2026-10-09T03:50:36Z",
+ "merged_at": null,
+ "merge_commit_sha": null,
+ "body": "## Summary\n\nIntegrates ~14 missing commits from the deleted original EU-UNION-AI-PACT repo into the current rebuild branch. All changes are additive or updates — no existing content is overwritten or deleted.\n\n## Changes\n\n### Added (39 files)\n- **NEIMO regulatory knowledge binding** (`mcp/neimo_client.py`, `mcp/build_neimo_index.py`, `docs/neimo/MASTERPLAN.md`, `research/neimo/*`)\n- **EU-regulated Finance Datapipe** (`src/finance/datapipe/eu_regulated.py`, `tests/test_datapipe_eu_regulated.py`) — AI Act, GDPR ethics, DORA gates\n- **Veredelung Phase 01** (`docs/veredelung/01_BESTANDSBERICHT.md`)\n\n### Modified (5 files)\n- `.env.example` — added NEIMO env vars\n- `README.md` — added NEIMO section\n- `src/finance/partners.py` — decoupled partner ID (redaction)\n- `tools/redact_decoupled_partner.py` — added `.git` skip\n- `.agents/skills/testing-finance-compliance/SKILL.md` — updated repo layout + E2BIG workaround\n\n### Skipped (superseded)\n- `e7cfa52` — change already present in rebuild\n- `36a71ad` — older version, superseded by `eec4ebf`\n- `a0399ad` — modifies files not in current architecture\n- `ed0f2f0`, `9a8c47d`, `4f92b1e` — already rebuilt\n\n## Verification\n- EU-regulated datapipe: import + 3 functional tests passed\n- All key modules importable\n- Git status clean",
+ "changed_files": 79,
+ "additions": 12302,
+ "deletions": 101,
+ "base": "main",
+ "head": "eu-union-ai-pact-silver-goggles"
+}
