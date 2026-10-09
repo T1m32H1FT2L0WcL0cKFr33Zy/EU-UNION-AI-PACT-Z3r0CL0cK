@@ -1,0 +1,66 @@
+# Security close layer: identity (OIDC) + edge TLS + policy anchor.
+# Included from ../docker-compose.yml. Best-practice defaults:
+# - everything localhost-only (widen deliberately behind TLS)
+# - admin password from .env only
+# - services in this layer are the Dock for every external connection.
+
+services:
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.2
+    command: ["start-dev", "--http-enabled=true", "--hostname=http://localhost:8080", "--import-realm"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_ADMIN_PASSWORD:?set in .env}
+      KC_HEALTH_ENABLED: "true"
+      OAUTH2_CLIENT_SECRET: ${OAUTH2_CLIENT_SECRET:?set in .env}
+      KC_DEV_USER_PASSWORD: ${KC_DEV_USER_PASSWORD:?set in .env}
+    volumes:
+      # realm `freezy` + client `freezy-sso` + user `dev` are imported on
+      # first boot so oauth2-proxy has a working OIDC provider
+      - ../docker/keycloak:/opt/keycloak/data/import:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    restart: unless-stopped
+
+  # OIDC forward-auth proxy between Traefik and Keycloak. Traefik's
+  # forwardAuth hits /oauth2/auth (2xx/401); oauth2-proxy runs the real
+  # authorization-code flow against the `freezy` realm client
+  # (create client `freezy-sso` in Keycloak, redirect URI
+  # https://<host>/oauth2/callback). No public port — internal only.
+  oauth2-proxy:
+    image: quay.io/oauth2-proxy/oauth2-proxy:v7.9.0
+    environment:
+      OAUTH2_PROXY_PROVIDER: oidc
+      OAUTH2_PROXY_OIDC_ISSUER_URL: http://keycloak:8080/realms/freezy
+      OAUTH2_PROXY_CLIENT_ID: ${OAUTH2_CLIENT_ID:-freezy-sso}
+      OAUTH2_PROXY_CLIENT_SECRET: ${OAUTH2_CLIENT_SECRET:?set in .env}
+      OAUTH2_PROXY_COOKIE_SECRET: ${OAUTH2_COOKIE_SECRET:?set in .env}
+      OAUTH2_PROXY_UPSTREAMS: static://202
+      OAUTH2_PROXY_HTTP_ADDRESS: 0.0.0.0:4180
+      OAUTH2_PROXY_EMAIL_DOMAINS: "*"
+    depends_on: [keycloak]
+    restart: unless-stopped
+
+  # Edge proxy: single TLS-terminated front door for the whole stack.
+  # Route hostnames to services via ../docker/traefik/dynamic.yml;
+  # add certs for the netboot HTTPS endpoint the boot chain needs.
+  traefik:
+    image: traefik:v3.4
+    command:
+      # Dashboard stays off by default — enable deliberately:
+      # --api.dashboard=true --api.insecure=true would expose routing
+      # metadata unauthenticated, so it is not wired here.
+      - "--api.dashboard=false"
+      - "--providers.docker=true"
+      - "--providers.docker.exposedbydefault=false"
+      - "--providers.file.filename=/etc/traefik/dynamic.yml"
+      - "--entrypoints.web.address=:80"
+      - "--entrypoints.websecure.address=:443"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - ../docker/traefik/dynamic.yml:/etc/traefik/dynamic.yml:ro
+      - ../docker/traefik/certs:/etc/traefik/certs:ro
+    ports:
+      - "127.0.0.1:443:443"
+      - "127.0.0.1:80:80"
+    restart: unless-stopped

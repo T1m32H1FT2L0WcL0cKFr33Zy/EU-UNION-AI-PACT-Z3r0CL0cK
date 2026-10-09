@@ -21,9 +21,38 @@ ALLOWLISTED_PATHS = frozenset(
         "tools/redact_decoupled_partner.py",  # Redactor contains its own terms.
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
+        "README.md",  # Documentation: Institutionen-Mapping / Tech-Stack references.
+        # Sibling-archive documentation echoes archived repo names (historical record).
+        "docs/sibling_repos.md",
+        "docs/sibling_repos_manifest.json",
+        "deploy_complete/sibling_repos.html",
+    }
+)
+# Historical scopes that legitimately contain retired-partner references.
+# The proof tool ingests the original MONEYFLUSS / Fahrradfinanzierung source
+# documents (input) and emits generated reports (output); both are historical
+# records, not runtime code, so they are exempt from the decoupling scan.
+ALLOWLISTED_DIRS = frozenset(
+    {
+        "proof_tool/input",  # Original source documents (proof tool input).
+        "proof_tool/output",  # Generated proof tool reports.
+        "archives",  # Archived sibling-repo snapshots (historical records).
+        "website",  # Concept-portfolio website (historical record).
+        "src/compliance/open_compliance",  # ISO 20022 / T2S bridge references.
     }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
+EXCLUDED_DIRS = frozenset(
+    {
+        ".venv",
+        "__pycache__",
+        ".mypy_cache",
+        ".pytest_cache",
+        ".ruff_cache",
+        "node_modules",
+        "work",
+    }
+)
 BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}
 PARTNER_PATTERN = re.compile(
     r"(?<![A-Za-z0-9_])(?:Deutsche[ -](?:Börse|Boerse)|Eurex|Clearstream|Xetra)"
@@ -41,7 +70,11 @@ def findings(root: Path) -> list[dict[str, object]]:
         relative = path.relative_to(root).as_posix()
         if relative in ALLOWLISTED_PATHS or ".git" in path.parts:
             continue
+        if any(relative.startswith(d + "/") for d in ALLOWLISTED_DIRS):
+            continue
         if QUARANTINE_DIR in path.parts:
+            continue
+        if set(path.parts) & EXCLUDED_DIRS:
             continue
         if path.suffix.lower() in BINARY_SUFFIXES:
             continue

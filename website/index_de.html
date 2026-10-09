@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HNOSS / MOSTVALUE — Konzept-Portfolio · Daniel Pohl</title>
+<meta name="description" content="Hnoss / MOSTVALUE Ökosystem — Konzept-Portfolio für regulierte digitale Finanzen, asset-gestützte Infrastruktur, humanitäre Vermögensverwaltung und ethische Governance. Strukturierte Projektdokumentation von Daniel Pohl, 2026.">
+<style>
+:root{
+  --bg:#030612;
+  --bg-glow:#0B1B42;
+  --card:#0A1226;
+  --card-2:#0D1730;
+  --cyan:#00E5FF;
+  --blue:#3D7BFF;
+  --gold:#FFC857;
+  --magenta:#FF4FD8;
+  --white:#EAF6FF;
+  --dim:#7E97BC;
+  --body:#C4D8F2;
+  --line:rgba(0,229,255,.16);
+  --line-soft:rgba(0,229,255,.08);
+  --mono:"Courier New",Courier,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--body);
+  font-family:Helvetica,Arial,sans-serif;
+  font-size:15px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+::selection{background:rgba(0,229,255,.25);color:var(--white)}
+code{font-family:var(--mono);font-size:12px;color:var(--cyan);background:rgba(0,229,255,.06);
+  border:1px solid var(--line-soft);padding:1px 6px}
+
+/* ---------- background layers ---------- */
+.bg-glow{position:fixed;inset:0;z-index:-3;pointer-events:none;
+  background:
+    radial-gradient(900px 600px at 75% -10%, rgba(11,27,66,.9), transparent 60%),
+    radial-gradient(700px 500px at 10% 20%, rgba(0,229,255,.05), transparent 60%),
+    radial-gradient(800px 700px at 90% 80%, rgba(61,123,255,.07), transparent 60%),
+    var(--bg);
+}
+.bg-grid{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.5;
+  background-image:
+    linear-gradient(rgba(0,229,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,229,255,.035) 1px, transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 90% 70% at 50% 30%, black 30%, transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 70% at 50% 30%, black 30%, transparent 100%);
+}
+.stars{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.star{position:absolute;width:3px;height:3px;background:var(--cyan);opacity:.35;
+  clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);
+  animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.12;transform:scale(.7)}50%{opacity:.6;transform:scale(1.15)}}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+section{padding:88px 0;position:relative}
+.sec-head{margin-bottom:44px}
+.tag{font-family:var(--mono);font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--cyan);display:inline-flex;align-items:center;gap:10px}
+.tag::before{content:"";width:26px;height:1px;background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+h2.sec-title{font-size:clamp(28px,4vw,42px);font-weight:bold;color:var(--white);
+  letter-spacing:2px;text-transform:uppercase;margin-top:12px;
+  text-shadow:0 0 24px rgba(0,229,255,.35)}
+.sec-sub{color:var(--dim);max-width:720px;margin-top:10px;font-size:15px}
+
+/* ---------- cards ---------- */
+.card{
+  background:linear-gradient(160deg, var(--card) 0%, #071021 100%);
+  border:1px solid var(--line);
+  position:relative;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+}
+.card::before,.card::after{content:"";position:absolute;width:14px;height:14px;pointer-events:none}
+.card::before{top:0;right:0;border-top:2px solid var(--cyan);border-right:2px solid var(--cyan);
+  filter:drop-shadow(0 0 4px rgba(0,229,255,.8))}
+.card::after{bottom:0;left:0;border-bottom:2px solid var(--cyan);border-left:2px solid var(--cyan);
+  filter:drop-shadow(0 0 4px rgba(0,229,255,.8))}
+.card-gold::before{border-color:var(--gold);filter:drop-shadow(0 0 4px rgba(255,200,87,.8))}
+.card-gold::after{border-color:var(--gold);filter:drop-shadow(0 0 4px rgba(255,200,87,.8))}
+.card-magenta::before{border-color:var(--magenta);filter:drop-shadow(0 0 4px rgba(255,79,216,.8))}
+.card-magenta::after{border-color:var(--magenta);filter:drop-shadow(0 0 4px rgba(255,79,216,.8))}
+
+/* ---------- chips ---------- */
+.chip{font-family:var(--mono);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--cyan);border:1px solid var(--line);padding:4px 10px;display:inline-block;
+  background:rgba(0,229,255,.04)}
+.chip-gold{color:var(--gold);border-color:rgba(255,200,87,.4);background:rgba(255,200,87,.06)}
+.chip-magenta{color:var(--magenta);border-color:rgba(255,79,216,.4);background:rgba(255,79,216,.06)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(3,6,18,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line-soft);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,.5)}
+.nav-inner{max-width:1240px;margin:0 auto;padding:0 28px;height:64px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:34px;height:34px;border:1.5px solid var(--cyan);position:relative;
+  transform:rotate(45deg);box-shadow:0 0 14px rgba(0,229,255,.5), inset 0 0 8px rgba(0,229,255,.25)}
+.logo-mark::after{content:"";position:absolute;inset:6px;border:1px solid var(--gold);
+  box-shadow:0 0 8px rgba(255,200,87,.5)}
+.logo-text{font-weight:bold;letter-spacing:3px;color:var(--white);font-size:15px;
+  text-shadow:0 0 12px rgba(0,229,255,.6)}
+.logo-text small{display:block;font-family:var(--mono);font-size:8.5px;letter-spacing:2.5px;
+  color:var(--dim);font-weight:normal;text-shadow:none}
+.nav-links{display:flex;gap:4px;align-items:center;list-style:none}
+.nav-links a{color:var(--dim);text-decoration:none;font-family:var(--mono);font-size:11px;
+  letter-spacing:1.5px;text-transform:uppercase;padding:8px 12px;transition:color .2s}
+.nav-links a:hover{color:var(--cyan);text-shadow:0 0 10px rgba(0,229,255,.7)}
+.nav-tag{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--gold);
+  border:1px solid rgba(255,200,87,.4);padding:5px 12px;background:rgba(255,200,87,.05)}
+.lang-link{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--dim);
+  text-decoration:none;border:1px solid var(--line);padding:5px 10px;transition:color .2s,border-color .2s}
+.lang-link:hover{color:var(--cyan);border-color:var(--cyan)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--cyan);
+  font-size:18px;padding:6px 12px;cursor:pointer}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;width:100%}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.05;color:var(--white);
+  letter-spacing:4px;font-weight:bold;text-shadow:0 0 40px rgba(0,229,255,.45)}
+.hero h1 .gold{color:var(--gold);text-shadow:0 0 40px rgba(255,200,87,.5)}
+.hero .sub{font-family:var(--mono);font-size:13px;letter-spacing:3px;color:var(--cyan);
+  text-transform:uppercase;margin:22px 0 18px}
+.hero p.lead{color:var(--body);max-width:560px;font-size:16px}
+.hero .meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.hero-cta{margin-top:36px;display:flex;gap:16px;flex-wrap:wrap}
+.btn{font-family:var(--mono);font-size:12px;letter-spacing:2px;text-transform:uppercase;
+  padding:14px 26px;text-decoration:none;position:relative;transition:all .25s;
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn-primary{background:rgba(0,229,255,.12);border:1px solid var(--cyan);color:var(--cyan);
+  box-shadow:0 0 20px rgba(0,229,255,.25), inset 0 0 14px rgba(0,229,255,.08)}
+.btn-primary:hover{background:rgba(0,229,255,.22);box-shadow:0 0 34px rgba(0,229,255,.5)}
+.btn-ghost{border:1px solid var(--line);color:var(--dim)}
+.btn-ghost:hover{color:var(--white);border-color:var(--cyan)}
+
+/* hero ring visual */
+.ring-stage{position:relative;width:min(420px,80vw);aspect-ratio:1;margin:0 auto}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(0,229,255,.28)}
+.ring.r1{inset:0;animation:spin 60s linear infinite}
+.ring.r2{inset:12%;border-style:dashed;border-color:rgba(0,229,255,.4);animation:spin 40s linear infinite reverse}
+.ring.r3{inset:26%;border-color:rgba(255,200,87,.35);animation:spin 28s linear infinite}
+.ring.r4{inset:40%;border-style:dotted;border-color:rgba(255,79,216,.4);animation:spin 20s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring-core{position:absolute;inset:47%;border-radius:50%;
+  background:radial-gradient(circle, rgba(0,229,255,.25), rgba(0,229,255,.04) 70%);
+  border:1px solid rgba(0,229,255,.5);display:flex;align-items:center;justify-content:center;
+  box-shadow:0 0 40px rgba(0,229,255,.35), inset 0 0 20px rgba(0,229,255,.2)}
+.ring-core span{font-weight:bold;letter-spacing:2px;color:var(--white);font-size:20px;
+  text-shadow:0 0 16px rgba(0,229,255,.9)}
+.orbit-dot{position:absolute;width:8px;height:8px;border-radius:50%;background:var(--cyan);
+  box-shadow:0 0 12px var(--cyan);top:0;left:50%;margin-left:-4px}
+.ring.r2 .orbit-dot{background:var(--gold);box-shadow:0 0 12px var(--gold)}
+.ring.r3 .orbit-dot{background:var(--magenta);box-shadow:0 0 12px var(--magenta)}
+.ring-label{position:absolute;font-family:var(--mono);font-size:9px;letter-spacing:2px;
+  color:var(--dim);text-transform:uppercase}
+.rl-1{top:-4%;left:50%;transform:translateX(-50%)}
+.rl-2{bottom:-4%;left:50%;transform:translateX(-50%)}
+.rl-3{left:-6%;top:50%;transform:translateY(-50%)}
+.rl-4{right:-8%;top:50%;transform:translateY(-50%)}
+
+/* ---------- stats bar ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{padding:26px 22px;text-align:center}
+.stat .num{font-size:clamp(30px,3.4vw,44px);font-weight:bold;color:var(--cyan);
+  text-shadow:0 0 22px rgba(0,229,255,.6);font-family:var(--mono)}
+.stat .num.gold{color:var(--gold);text-shadow:0 0 22px rgba(255,200,87,.6)}
+.stat .lbl{font-family:var(--mono);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;
+  color:var(--dim);margin-top:8px}
+
+/* ---------- identity ---------- */
+.id-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.id-main{padding:36px}
+.id-main h3{color:var(--white);font-size:22px;letter-spacing:2px;text-transform:uppercase;
+  text-shadow:0 0 16px rgba(0,229,255,.4)}
+.id-main .role{font-family:var(--mono);font-size:12px;color:var(--gold);letter-spacing:2px;
+  margin:8px 0 20px;text-transform:uppercase}
+.id-main p{color:var(--body);margin-bottom:14px}
+.id-head{display:flex;gap:22px;align-items:center;margin-bottom:22px}
+.portrait{width:112px;height:112px;flex-shrink:0;object-fit:cover;
+  clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px);
+  filter:drop-shadow(0 0 18px rgba(0,229,255,.45))}
+.id-head .id-name h3{margin:0}
+.id-list{list-style:none;margin-top:18px}
+.id-list li{padding:10px 0;border-bottom:1px solid var(--line-soft);display:flex;
+  justify-content:space-between;gap:16px;font-size:14px}
+.id-list li:last-child{border-bottom:none}
+.id-list .k{font-family:var(--mono);font-size:11px;letter-spacing:1.5px;color:var(--dim);
+  text-transform:uppercase;white-space:nowrap}
+.id-list .v{color:var(--white);text-align:right;font-family:var(--mono);font-size:12.5px}
+.id-side{display:flex;flex-direction:column;gap:24px}
+.id-card{padding:28px}
+.id-card h4{font-family:var(--mono);font-size:11px;letter-spacing:2.5px;color:var(--cyan);
+  text-transform:uppercase;margin-bottom:16px}
+.ref-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;
+  border-bottom:1px solid var(--line-soft);font-size:13.5px}
+.ref-row:last-child{border-bottom:none}
+.ref-row .rk{color:var(--dim)}
+.ref-row .rv{color:var(--white);text-align:right}
+.stellar{background:linear-gradient(160deg, rgba(255,200,87,.07), var(--card) 55%)}
+.stellar .stars-row{color:var(--gold);letter-spacing:6px;font-size:13px;margin-bottom:12px;
+  text-shadow:0 0 10px rgba(255,200,87,.7)}
+.stellar p{font-size:13.5px;color:var(--body)}
+.stellar .sig{margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--gold);
+  letter-spacing:1px}
+
+/* ---------- projects ---------- */
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.proj{padding:28px;display:flex;flex-direction:column;gap:14px;transition:filter .25s, border-color .25s}
+.proj:hover{filter:drop-shadow(0 10px 28px rgba(0,229,255,.22));border-color:rgba(0,229,255,.5)}
+.proj-head{display:flex;align-items:flex-start;gap:16px}
+.proj-num{font-family:var(--mono);font-size:13px;color:var(--cyan);letter-spacing:1px;
+  border:1px solid var(--line);padding:6px 9px;background:rgba(0,229,255,.05);
+  text-shadow:0 0 8px rgba(0,229,255,.7);white-space:nowrap}
+.proj h3{color:var(--white);font-size:19px;letter-spacing:1.5px;text-transform:uppercase;
+  text-shadow:0 0 14px rgba(0,229,255,.35)}
+.proj .proj-sub{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:1px;
+  margin-top:4px;text-transform:uppercase}
+.proj-desc{color:var(--body);font-size:14px}
+.specs{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:2px}
+.specs li{font-size:12.5px;color:var(--body);padding-left:16px;position:relative}
+.specs li::before{content:"›";position:absolute;left:0;color:var(--cyan);
+  text-shadow:0 0 8px rgba(0,229,255,.8)}
+.specs li b{color:var(--white);font-weight:bold}
+.proj .chips{margin-top:auto;padding-top:6px}
+.proj.flagship{border-color:rgba(255,200,87,.45);
+  background:linear-gradient(160deg, rgba(255,200,87,.06), var(--card) 45%)}
+.proj.flagship h3{text-shadow:0 0 14px rgba(255,200,87,.5)}
+.proj.flagship .proj-num{color:var(--gold);border-color:rgba(255,200,87,.4);
+  background:rgba(255,200,87,.06);text-shadow:0 0 8px rgba(255,200,87,.7)}
+.proj.flagship .specs li::before{color:var(--gold);text-shadow:0 0 8px rgba(255,200,87,.8)}
+
+/* ---------- domains ---------- */
+.dom-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dom{padding:28px 22px;display:flex;flex-direction:column;gap:12px}
+.dom .dom-ico{font-size:26px;line-height:1;filter:drop-shadow(0 0 10px rgba(0,229,255,.8))}
+.dom h3{color:var(--white);font-size:15px;letter-spacing:1.5px;text-transform:uppercase}
+.dom p{font-size:13px;color:var(--body)}
+.dom .dom-projs{font-family:var(--mono);font-size:10.5px;color:var(--cyan);letter-spacing:1px;
+  margin-top:auto;line-height:1.9}
+.dom .dom-projs span{display:block}
+.dom .dom-projs b{color:var(--dim);font-weight:normal}
+
+/* ---------- tech ---------- */
+.tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.tech{padding:30px}
+.tech h3{color:var(--white);font-size:16px;letter-spacing:2px;text-transform:uppercase;
+  margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.tech h3 .t-ico{color:var(--cyan);text-shadow:0 0 12px rgba(0,229,255,.8);font-size:18px}
+.tech table{width:100%;border-collapse:collapse;font-size:13px}
+.tech td{padding:8px 10px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.tech td:first-child{font-family:var(--mono);font-size:11px;letter-spacing:1px;color:var(--cyan);
+  text-transform:uppercase;white-space:nowrap;width:42%}
+.tech td:last-child{color:var(--body)}
+.tech ul{list-style:none}
+.tech li{padding:7px 0 7px 16px;position:relative;font-size:13.5px;border-bottom:1px solid var(--line-soft)}
+.tech li:last-child{border-bottom:none}
+.tech li::before{content:"›";position:absolute;left:0;color:var(--cyan);text-shadow:0 0 8px rgba(0,229,255,.8)}
+.tech li b{color:var(--white)}
+
+/* ---------- research ---------- */
+.res-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.res{padding:28px;display:flex;flex-direction:column;gap:12px}
+.res h3{color:var(--white);font-size:15px;letter-spacing:1.5px;text-transform:uppercase}
+.res p{font-size:13.5px}
+.res .res-tag{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--magenta);
+  text-transform:uppercase}
+
+/* ---------- deep dives ---------- */
+.dd-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.dd .res-tag{color:var(--cyan)}
+.dd .specs{grid-template-columns:1fr}
+
+/* ---------- timeline ---------- */
+.tl{position:relative;margin-left:8px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:1px;
+  background:linear-gradient(var(--cyan), var(--gold), var(--magenta));
+  box-shadow:0 0 10px rgba(0,229,255,.5)}
+.tl-item{position:relative;padding:0 0 30px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-39px;top:5px;width:11px;height:11px;
+  background:var(--bg);border:2px solid var(--cyan);transform:rotate(45deg);
+  box-shadow:0 0 12px rgba(0,229,255,.8)}
+.tl-item .tl-date{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:var(--gold);
+  text-transform:uppercase}
+.tl-item h3{color:var(--white);font-size:16px;letter-spacing:1px;margin:4px 0 4px;text-transform:uppercase}
+.tl-item p{font-size:13.5px;color:var(--body);max-width:760px}
+
+/* ---------- team ---------- */
+.team-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.team-card{padding:36px}
+.team-card .avatar{width:128px;height:128px;object-fit:cover;margin:0 auto 26px;display:block;
+  clip-path:polygon(16px 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%,0 16px);
+  filter:drop-shadow(0 0 24px rgba(0,229,255,.45))}
+.team-card h3{text-align:center;color:var(--white);font-size:20px;letter-spacing:2px;text-transform:uppercase}
+.team-card .t-role{text-align:center;font-family:var(--mono);font-size:11px;color:var(--gold);
+  letter-spacing:2px;text-transform:uppercase;margin:8px 0 20px}
+.team-card .t-bio{font-size:14px;margin-bottom:18px}
+.t-facts{list-style:none}
+.t-facts li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;
+  border-bottom:1px solid var(--line-soft);font-size:13px}
+.t-facts li:last-child{border-bottom:none}
+.t-facts .k{font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;color:var(--dim);text-transform:uppercase}
+.t-facts .v{color:var(--white);text-align:right;font-family:var(--mono);font-size:12px}
+.delivery{padding:36px}
+.delivery h3{color:var(--white);font-size:16px;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+.d-step{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.d-step:last-child{border-bottom:none}
+.d-step .d-num{font-family:var(--mono);font-size:12px;color:var(--cyan);border:1px solid var(--line);
+  width:34px;height:34px;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  background:rgba(0,229,255,.05);text-shadow:0 0 8px rgba(0,229,255,.8)}
+.d-step h4{color:var(--white);font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.d-step p{font-size:13px;color:var(--body)}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.contact{padding:30px;text-align:center}
+.contact .c-ico{font-size:24px;margin-bottom:14px;filter:drop-shadow(0 0 10px rgba(0,229,255,.8))}
+.contact h4{font-family:var(--mono);font-size:11px;letter-spacing:2.5px;color:var(--cyan);
+  text-transform:uppercase;margin-bottom:12px}
+.contact .c-val{color:var(--white);font-family:var(--mono);font-size:13.5px;line-height:2;word-break:break-all}
+.contact .c-note{font-size:12px;color:var(--dim);margin-top:10px}
+
+/* ---------- docs table ---------- */
+.docs-table{width:100%;border-collapse:collapse;font-size:13px}
+.docs-table th{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--cyan);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);
+  background:rgba(0,229,255,.04)}
+.docs-table td{padding:11px 14px;border-bottom:1px solid var(--line-soft);color:var(--body)}
+.docs-table tr:hover td{background:rgba(0,229,255,.03)}
+.docs-table .d-name{color:var(--white)}
+.docs-table .d-type{font-family:var(--mono);font-size:10.5px;letter-spacing:1px;color:var(--gold);
+  text-transform:uppercase;white-space:nowrap}
+.docs-table .d-dom{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:1px}
+.docs-wrap{overflow-x:auto}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line-soft);padding:54px 0 40px;margin-top:40px;
+  background:linear-gradient(180deg, transparent, rgba(0,229,255,.03))}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-bottom:34px}
+.foot-grid h4{font-family:var(--mono);font-size:11px;letter-spacing:2.5px;color:var(--cyan);
+  text-transform:uppercase;margin-bottom:14px}
+.foot-grid p{font-size:12.5px;color:var(--dim);max-width:560px}
+.foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  border-top:1px solid var(--line-soft);padding-top:24px}
+.foot-bottom span{font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;color:var(--dim);text-transform:uppercase}
+.foot-bottom .gold{color:var(--gold)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media(max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:50px}
+  .ring-stage{order:-1;width:min(320px,70vw)}
+  .id-grid,.team-grid,.tech-grid{grid-template-columns:1fr}
+  .dom-grid{grid-template-columns:repeat(2,1fr)}
+  .res-grid,.dd-grid,.contact-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;
+    background:rgba(3,6,18,.97);border-bottom:1px solid var(--line);padding:16px 28px;gap:2px}
+  .nav-links.open{display:flex}
+  .nav-tag{display:none}
+  .burger{display:block}
+  .proj-grid{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+  .dom-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="bg-grid"></div>
+<div class="stars" id="stars"></div>
+
+<!-- ================= NAV ================= -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="logo" href="#top">
+      <div class="logo-mark"></div>
+      <div class="logo-text">HNOSS<small>MOSTVALUE ÖKOSYSTEM</small></div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#identity">Identität</a></li>
+      <li><a href="#projects">Projekte</a></li>
+      <li><a href="#domains">Domains</a></li>
+      <li><a href="#tech">Architektur</a></li>
+      <li><a href="#research">Forschung</a></li>
+      <li><a href="#deepdives">Tiefgänge</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Kontakt</a></li>
+    </ul>
+    <span class="nav-tag">KONZEPT-PORTFOLIO · 2026</span>
+    <a class="lang-link" href="index.html">EN</a>
+    <button class="burger" id="burger" aria-label="Menü">≡</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="tag">Hnoss® Eingetragene Marke · HNOSS™ Identität</div>
+      <h1>HNOSS<br><span class="gold">MOSTVALUE</span><br>ÖKOSYSTEM</h1>
+      <div class="sub">Konzept-Portfolio · Dokumentationszyklus 2026</div>
+      <p class="lead">Ein strukturiertes Portfolio aus Konzeptpapieren, Architektur-Blueprints und
+      regulatorischer Dokumentation — von regulierten digitalen Finanzen über asset-gestützte
+      globale Infrastruktur bis zu humanitärer Vermögensverwaltung und ethischer Governance —
+      geleitet von <b style="color:var(--white)">Daniel Pohl</b>, StarLightMovemenTz / ShineHealthCare, Detmold.</p>
+      <div class="meta">
+        <span class="chip">12 Flaggschiff-Konzepte</span>
+        <span class="chip">4 Kern-Domains</span>
+        <span class="chip">20+ Strukturierte Dokumente</span>
+        <span class="chip chip-gold">Konzept-Phase — Keine Deployed Produkte</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">Portfolio entdecken</a>
+        <a class="btn btn-ghost" href="#contact">Kontakt</a>
+      </div>
+    </div>
+    <div class="ring-stage" aria-hidden="true">
+      <div class="ring r1"><div class="orbit-dot"></div></div>
+      <div class="ring r2"><div class="orbit-dot"></div></div>
+      <div class="ring r3"><div class="orbit-dot"></div></div>
+      <div class="ring r4"></div>
+      <div class="ring-core"><span>H</span></div>
+      <span class="ring-label rl-1">31-Portal-Grid</span>
+      <span class="ring-label rl-2">State-0-Compliance</span>
+      <span class="ring-label rl-3">RWA-Layer</span>
+      <span class="ring-label rl-4">MiCA · DORA</span>
+    </div>
+  </div>
+</header>
+
+<!-- ================= STATS ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="stats">
+      <div class="card stat reveal"><div class="num">20+</div><div class="lbl">Strukturierte Dokumente</div></div>
+      <div class="card stat reveal"><div class="num gold">12</div><div class="lbl">Flaggschiff-Konzepte</div></div>
+      <div class="card stat reveal"><div class="num">4</div><div class="lbl">Kern-Domains</div></div>
+      <div class="card stat reveal"><div class="num">31</div><div class="lbl">Portal-Redundanz (HTKTC)</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= IDENTITY ================= -->
+<section id="identity">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">01 · Identität</div>
+      <h2 class="sec-title">Das Ökosystem</h2>
+      <p class="sec-sub">Hnoss / MOSTVALUE ist ein Konzept-Ökosystem für souveräne, transparente und
+      ethisch verankerte Finanzinfrastruktur. Alle Arbeiten sind als strukturierte
+      Konzept-Phase-Projektdokumentation dokumentiert.</p>
+    </div>
+    <div class="id-grid">
+      <div class="card id-main reveal">
+        <div class="id-head">
+          <img class="portrait" src="daniel_pohl.jpg" alt="Porträt von Daniel Pohl">
+          <div class="id-name">
+            <h3>Daniel Pohl</h3>
+            <div class="role">HolyThreeKings, A.d.L. ST. Daniel Curil Indium Pohl · Lead-Architekt &amp; Allein-Autor</div>
+          </div>
+        </div>
+        <p>Betreiber des Hnoss / MOSTVALUE-Ökosystems unter den Labels
+        <b style="color:var(--white)">StarLightMovemenTz</b> und <b style="color:var(--white)">ShineHealthCare</b>,
+        ansässig in Detmold (NRW-OWL-LIPPE), Deutschland. Autor aller Konzeptpapiere,
+        Architektur-Blueprints und regulatorischen Dokumentationen in diesem Portfolio,
+        einschließlich der Hnoss.PrisManTHarIOn-gebrandeten Frameworks.</p>
+        <ul class="id-list">
+          <li><span class="k">Standort</span><span class="v">32756 Detmold · NRW-OWL-LIPPE · Deutschland</span></li>
+          <li><span class="k">EU-Expert ID</span><span class="v">EX2025D1218310</span></li>
+          <li><span class="k">D-U-N-S-Register</span><span class="v">315676980 · 317066336</span></li>
+          <li><span class="k">USt-IdNr. / EU-Ref</span><span class="v">DE441892129 · EX2025D1218310</span></li>
+          <li><span class="k">Global LEI</span><span class="v">894500GBJSIW8L6ET310</span></li>
+          <li><span class="k">UNGM / PIC</span><span class="v">1172700 · 873042778</span></li>
+          <li><span class="k">Schweizer ID</span><span class="v">756.6199.0539.28</span></li>
+          <li><span class="k">Marke</span><span class="v">Hnoss® Eingetragen · HNOSS™ Identität © Keine Rechte abgetreten</span></li>
+        </ul>
+      </div>
+      <div class="id-side">
+        <div class="card id-card stellar reveal">
+          <div class="stars-row">★ ★ ★ ★ ★ ★ ★</div>
+          <h4>Stellar Identity Portal — Offizielle Referenz</h4>
+          <p>Experte nach Zivilrecht · Humanitär · Politisch · Spirituell · Verteidigung.
+          Grand Integrated Technocratic Global Distinguished Operating Comprehensive
+          National Power (CNP-System) · Spectrum Golden Awareness · Globaler Strategischer Architekt.</p>
+          <div class="sig">Auth-Signatur: Daniel Pohl (HolyThreeKings)</div>
+        </div>
+        <div class="card id-card reveal">
+          <h4>Globale Referenz-Frameworks</h4>
+          <div class="ref-row"><span class="rk">NATO</span><span class="rv">Strategisches Verteidigungsmodell</span></div>
+          <div class="ref-row"><span class="rk">Europäische Union</span><span class="rv">Regulatorische Governance-Ebene</span></div>
+          <div class="ref-row"><span class="rk">Pentagon</span><span class="rv">Operative Verteidigungsstruktur</span></div>
+          <div class="ref-row"><span class="rk">Vereinte Nationen</span><span class="rv">Globale Koordinationsebene</span></div>
+          <p style="font-size:11.5px;color:var(--dim);margin-top:12px;font-family:var(--mono);letter-spacing:.5px">
+          IN KOOPERATION — KONZEPTUELLE AUSRICHTUNG — OFFIZIELLE KORPORATION</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">02 · Referenzen</div>
+      <h2 class="sec-title">Flaggschiff-Konzepte</h2>
+      <p class="sec-sub">Zwölf Flaggschiff-Konzepte aus dem Dokumentationszyklus 2026 — jedes ein
+      strukturiertes Konzeptpapier, Architektur-Blueprint oder regulatorisches Briefing.
+      Konzept-Phase: Dokumentation, keine deployed kommerziellen Produkte.</p>
+    </div>
+    <div class="proj-grid">
+
+      <article class="card proj flagship reveal">
+        <div class="proj-head">
+          <span class="proj-num">01</span>
+          <div><h3>HTKTC</h3><div class="proj-sub">Holy Three Kings Trees Crowns — Globale RWA-Infrastruktur</div></div>
+          <span class="chip chip-gold">Flaggschiff</span>
+        </div>
+        <p class="proj-desc">Eine global resiliente, redundante Infrastruktur für die Tokenisierung
+        von Real-World Assets und digitale Finanzen — strategisches Briefing für UN, UNESCO, EU, USA,
+        BaFin und globale Partner.</p>
+        <ul class="specs">
+          <li><b>31 identische Portale</b> weltweit (AWS, Azure, Hetzner) — keine Single Point of Failure</li>
+          <li><b>Chainlink CCIP</b> + privater Layer-2-Sync; IXP-Integration; Auto-Isolierung bei &gt;0,5 % Abweichung</li>
+          <li><b>GPU / CPU / RAM als ERC-1155-NFTs</b> — globaler Compute-Spotmarkt</li>
+          <li><b>40/30/20/10-Regel:</b> physische Deckung · Liquidität · Reserve · Hedging</li>
+          <li><b>Kill-Switch:</b> neutrales Regulatory Vault in &lt;5 ms; <b>5/7 Multi-Sig</b>-Governance</li>
+          <li><b>TrustedTrustThrust-Portal</b> — Live-Audit-Endpunkt; Non-Accountable Ledger (Merkle-Tree, monatlicher NAV)</li>
+          <li>Regulatorik: <b>MiCAR + eIDAS</b> (EU), <b>SEC / CFTC</b> (USA), <b>FINMA DLT-Gesetz</b> (CH), ISO 27001</li>
+          <li>BaFin-Referenz <b>IF 3-QF 5100/00154#00031</b>; UN/UNESCO: SDG 8/9, Kulturerbe-Tokenisierung</li>
+          <li><b>Investmentfonds:</b> Luxemburger SICAV / Cayman-SPV; akkreditierte Investoren ab 100.000 €; 70 % Real-Asset-Basis; 51 % Gründungsteam / 49 % Investoren</li>
+          <li><b>Custody &amp; Audit:</b> BitGo / Fireblocks Multi-Sig; jährliche externe Audits; Vetorechte für Aufsichtsbehörden</li>
+          <li><b>4-Phasen-Rollout:</b> Transatlantic Foundation → Global Expansion → UN/UNESCO-Integration → Universal Adoption; Zentralasien-Commodity-Token</li>
+        </ul>
+        <div class="chips"><span class="chip chip-gold">RWA</span><span class="chip">MiCAR</span><span class="chip">SEC</span><span class="chip">FINMA</span><span class="chip">ERC-1155</span><span class="chip">CCIP</span><span class="chip">SICAV</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">02</span>
+          <div><h3>Finance System</h3><div class="proj-sub">Enterprise-Zahlungen &amp; Partner-Plattform · v1.0 · 26.06.2026</div></div>
+        </div>
+        <p class="proj-desc">Komplettes Konzept für eine digitale Zahlungs- und Partnermanagement-Plattform
+        mit Bank-Standard-Sicherheit — die logische nächste Ebene des Hnoss / MOSTVALUE-Ökosystems.</p>
+        <ul class="specs">
+          <li><b>Bank-Standard:</b> E2E-Verschlüsselung, Zero-Trust, HSM, MFA, RBAC/ABAC, unveränderliches Ledger, SIEM</li>
+          <li><b>Performance:</b> P99 &lt; 100 ms · POS &lt; 2 s · SEPA Instant &lt; 10 s · 99,95 % Verfügbarkeit · 10.000+ TPS</li>
+          <li><b>Compliance:</b> MiCA, PSD2, DSGVO, DORA, AML5 — BaFin-konforme Prozesse</li>
+          <li><b>8 Domains:</b> Identität, Payment-Engine, Partner-Mgmt, Wallet &amp; POS, Ledger, Compliance, Reporting, Admin</li>
+          <li><b>Stack:</b> React 18 + TS, NestJS/FastAPI, PostgreSQL 16, Redis 7, Kafka, EVM L2, Keycloak, Traefik, Prometheus</li>
+          <li><b>Roadmap:</b> Phase 0 Fundament (W1–4) → Phase 1 MVP (W5–16) → institutionelle Skalierung</li>
+          <li><b>24-Kapitel-Masterplan</b> · 10 Kernmodule · SAGA-Zahlungsmuster (Created → Validated → Cleared → Settled + Kompensationsereignisse)</li>
+          <li><b>Freeze-System</b> (mostvalue_freeze_system.py) · 4 Portale: Admin, Partner, Endkunden, POS</li>
+          <li><b>Aus MVP-Scope:</b> kein eigenes L1, keine Banklizenz, kein vollständiger Wertpapierhandel, keine nativen Mobile-Apps</li>
+        </ul>
+        <div class="chips"><span class="chip">MiCA</span><span class="chip">PSD2</span><span class="chip">DORA</span><span class="chip">HSM</span><span class="chip">CQRS</span><span class="chip">SAGA</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">03</span>
+          <div><h3>Wallet Concept</h3><div class="proj-sub">POS-Blockchain-Orchestrierung — Order · Sponsoring · Money Contracts</div></div>
+        </div>
+        <p class="proj-desc">Ein konzeptionelles Framework für dezentrale Handels- und Finanzabwicklung:
+        Jeder physische Point of Sale wird zu einem Knoten eines dezentralen Netzwerks, und jeder
+        Kauf erzeugt einen unveränderlichen On-Chain-Nachweis.</p>
+        <ul class="specs">
+          <li><b>ERC-6551 Token Bound Accounts</b> — Addressable Notebank: Jedes Asset erhält seine eigene Wallet-Adresse</li>
+          <li><b>Beleg-Hashing:</b> SHA-256 pro Beleg → on-chain mit Zeitstempel, Händler-ID, Betrag; Originale auf IPFS</li>
+          <li><b>Zirkulationsnetzwerk:</b> Order → Validierung → Sponsoring → Settlement → Audit</li>
+          <li><b>7 Smart Contracts:</b> ResourceRegistry, ResourceValueTracker, ValueHub, OrderAndSponsoring, AddressableNotebank, QualityGuardian, EmergencyRecoveryOrchestrator</li>
+          <li><b>112-Emergency-Modus</b> — Emergency &amp; Recovery Orchestrator; UUPS-Upgradeable-Pattern, 3-of-5 Multi-Sig</li>
+          <li><b>IBAN → Blockchain:</b> Stablecoin-Gateway via Circle EURC, Oracle-Treuhand paymentReceived</li>
+          <li><b>Button-Mechanismus:</b> Möbel / Auto / Sponsoring / Heilungs-Button; 4 Use Cases A–D</li>
+          <li><b>Kreislaufwirtschaft:</b> Reparatur &amp; Rücknahme mit Restwertguthaben</li>
+          <li><b>Asset-Driven Liquidity:</b> echte Assets treiben Liquidität, keine Spekulation</li>
+        </ul>
+        <div class="chips"><span class="chip">ERC-6551</span><span class="chip">ERC-1155</span><span class="chip">ERC-20</span><span class="chip">IPFS</span><span class="chip">POS</span><span class="chip">UUPS</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">04</span>
+          <div><h3>SystemHeaven</h3><div class="proj-sub">Framework v3.0 — Cornerstone-Methodik für ethische Systeme</div></div>
+        </div>
+        <p class="proj-desc">Enterprise-Validierungsframework, das technische Systementwicklung mit einer
+        ethischen Verfassung verbindet — oberster Wert: Barmherzigkeit als unerschütterlicher Eckstein.</p>
+        <ul class="specs">
+          <li><b>8-Ebenen-Architektur:</b> Cornerstone → Verfassung (IIOS) → Prinzipien → Governance → Technische Standards → Implementierung → Audit → Kontinuierliche Verbesserung</li>
+          <li><b>IGOS-Scorecard:</b> Cornerstone 20 % · Integrität 20 % · Compliance 20 % · Risiko 15 % · Governance 15 % · Entwicklung 10 %</li>
+          <li><b>3 Pakete:</b> Cornerstone-Methodik · Strategic-Architect · DeepDrive-Gigant</li>
+          <li><b>Zero-Prompt AI:</b> SKILL.json / SKILL.md — autonome KI-Validierung, Governance-Checks, Architektur-Reviews</li>
+          <li><b>Live-Dashboards:</b> RealTime Validation · Digital Twin · Secure Audit</li>
+          <li><b>IGOS-Stufen:</b> Platinum 95–100 · Gold 90–94 · Silver 80–89 · Bronze 70–79 (Gold-Min pro Dimension)</li>
+          <li><b>IIOS-Verfassung:</b> 7 Artikel, 6 Governance-Rollen — Eckstein-Wächter, System-Architekt, Compliance-Officer, Risk-Manager, Developer, Auditor</li>
+          <li><b>IIOS-Zitat:</b> „Barmherzigkeit ist der Eckstein; Wahrheit ihr Maßstab, Recht ihre Ordnung, Entwicklung ihre Frucht.“</li>
+        </ul>
+        <div class="chips"><span class="chip">8-Ebenen</span><span class="chip">IGOS</span><span class="chip">Zero-Prompt AI</span><span class="chip">IIOS</span><span class="chip">7-Artikel</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">05</span>
+          <div><h3>HPS Architecture</h3><div class="proj-sub">High-Potential-Scale — Zero-Downfall Krypto-Fiat-Integration</div></div>
+        </div>
+        <p class="proj-desc">Entkoppelt den alltäglichen Krypto-Einsatz vom Asset-Verkauf: Statt zu verkaufen,
+        wird ein Kredit gegen das Asset aufgenommen und durch tägliche Transaktionen bedient — was
+        Preisdruck, Steuerereignisse und Liquiditätsabfluss eliminiert.</p>
+        <ul class="specs">
+          <li><b>Pfeiler I — Hardware Root of Trust:</b> Ledger-Secure-Elements; Self-Custody / Transfer / Custodial-Modi</li>
+          <li><b>Pfeiler II — Fiat-Krypto-Brücke:</b> Visa, Mastercard, Amex, PayPal; <b>Cryptodraft</b> (≤60 % LTV, zinslos &lt;10 %) · <b>Stableloan</b> (3–24 Monate)</li>
+          <li><b>Pfeiler III — DCBM:</b> Dynamic-Control Buyback, ein PID-Regler auf jede Kartentransaktion</li>
+          <li><b>Simulationsergebnisse:</b> Volatilität −66 %, Operator-Churn 19,5 % → 8,1 %</li>
+          <li><b>MiCA Art. 22(4):</b> Buyback-Impuls als technische Systemwartung klassifiziert</li>
+          <li><b>Partner:</b> Ledger, Baanx, CL Card, Monavate, Cross River Bank, Swissquote, Revolut, Nasdaq, Deutsche Börse</li>
+          <li><b>3-Phasen-Roadmap:</b> Proof of Bridge (M1) → Payment Gateway (M2–3) → Institutional Rollout (M4+)</li>
+          <li><b>500-Mio-Sponsoring-Orchestrierung</b> — Flaggschiff-Use-Case für großskaliges Asset-gebundenes Sponsoring</li>
+        </ul>
+        <div class="chips"><span class="chip">Zero-Downfall</span><span class="chip">Ledger-HRoT</span><span class="chip">PID-Regler</span><span class="chip">MiCA</span><span class="chip">3-Phasen</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">06</span>
+          <div><h3>PNIA</h3><div class="proj-sub">Production Network ID Architecture — Governance als Infrastruktur</div></div>
+        </div>
+        <p class="proj-desc">Governance-Veredelung durch Infrastruktur-Integration: Regulatorische und
+        ethische Anforderungen werden als systemische Invarianten in den Datenstrom eingebettet —
+        State-0-Compliance statt nachträglichen Audits.</p>
+        <ul class="specs">
+          <li><b>Prinzipien:</b> State-0-Compliance · Zero-Trust · Automatisierter Audit-Trail · Horizontale Resilienz („Quantum-String“) · Interoperabilitätsschicht (EBSI, DID)</li>
+          <li><b>Konzill-Standard:</b> Gesetze in technische Constraints übersetzt, die das System selbst durchsetzt</li>
+          <li><b>Infrastructure Building License:</b> Governance-Vereinbarung, keine kommerzielle Lizenz</li>
+          <li><b>Regulatorischer Kontext:</b> DORA, MiCA, EU AI Act / AI Pact</li>
+          <li><b>Roadmap:</b> Dokumentation (0–3 Mon.) → Stakeholder-Dialog (3–6) → Pilot (6–12) → Standardisierung (12+)</li>
+          <li><b>Kontaktpunkte:</b> EU Digital Finance Platform · EBSI/INATBA · EU AI Office · BaFin</li>
+          <li><b>Pledge</b> für öffentliche Institutionen — freiwillige Absichtserklärung</li>
+          <li><b>„Die Immunitäts-Infrastruktur Europas“</b> — das Pitch-Deck-Framing für EU-Institutionen</li>
+          <li><b>4 technische Pfeiler:</b> Automatisierter Audit-Trail · Operational Resilience (DORA) · Interoperabilitätsschicht (EBSI) · Governance-Invarianten</li>
+        </ul>
+        <div class="chips"><span class="chip">State-0</span><span class="chip">Zero-Trust</span><span class="chip">EBSI</span><span class="chip">DORA</span><span class="chip">AI Act</span><span class="chip">Konzill</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">07</span>
+          <div><h3>DHAM</h3><div class="proj-sub">Decentralized Humanitarian Asset Management — RedBook · BlackBook · BlueBook</div></div>
+        </div>
+        <p class="proj-desc">Ein dezentrales Ökosystem für humanitäre Hilfe, Kulturerhalt und institutionelle
+        Finanzierung über Blockchain-Technologie — eine Vision für globalen Frieden, Freiheit und
+        kulturelle Bewahrung.</p>
+        <ul class="specs">
+          <li><b>RedBook — Humanitäre Reaktion:</b> Krisen-Ledger mit bedingter Auszahlung über dezentrale Oracles; unveränderliches Tracking</li>
+          <li><b>BlackBook — Kulturerhalt:</b> UNESCO-Digital-Twins, NFT-Provenienz, Museums-Partnerschaften, globales Kulturerbe-Register</li>
+          <li><b>BlueBook — Governance &amp; Compliance:</b> UN/EU/internationales Recht, AML/KYC, EU-AI-Pact-Ethikcharta, institutionelles Auditing</li>
+          <li><b>Unabhängige Wallet-Architektur:</b> finanzielle Souveränität, Multi-Chain (ETH/BTC/Lightning), Multi-Sig + Hardware-Verschlüsselung</li>
+          <li><b>Lightning Assets:</b> Layer-2-Soforthilfe; Asset-Management-Stufen für institutionelle Finanzierung</li>
+          <li><b>4-Phasen-Roadmap:</b> Development → Institutional Pilot → Global Scaling → Full Integration</li>
+          <li><b>Prinzip:</b> „Nächstenliebe in Real-Time“ — Nächstenliebe in Echtzeit ausgeführt</li>
+        </ul>
+        <div class="chips"><span class="chip">RedBook</span><span class="chip">BlackBook</span><span class="chip">BlueBook</span><span class="chip">UNESCO</span><span class="chip">Multi-Chain</span><span class="chip">Lightning</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">08</span>
+          <div><h3>AstroLex DAO</h3><div class="proj-sub">Die Höchste Instanz der Außerplanetarischen Rechtsprechung</div></div>
+        </div>
+        <p class="proj-desc">Eine visionäre Synthese aus Weltraumrecht, Blockchain-Governance und spiritueller
+        Ethik im Orbits-Codex-Framework — Rechtsprechung als Resonanz mit einer höheren Gerechtigkeit
+        für die friedliche Zusammenarbeit der Menschheit.</p>
+        <ul class="specs">
+          <li><b>LEX AETHERIS:</b> die DAO-Verfassung, kodifiziert als unveränderliches NFT (Ethereum/Polygon)</li>
+          <li><b>ASTRX-Governance:</b> tokenbasierte demokratische Entscheidungen; <b>Judicium Aetheris</b>-Smart-Contracts</li>
+          <li><b>Orbit-Nodes:</b> Blockchain-Mirroring auf Satellitennetzwerken für Souveränität</li>
+          <li><b>Identität:</b> DID/VC + Zero-Knowledge-Proofs; Astral Dispute Form; Dispute-Oracles (Kleros-Integration)</li>
+          <li><b>Manifestum Ultimum</b> auf IPFS gesichert · <b>Golden Moon Henkel</b>-Portal (HIP 100064)</li>
+          <li><b>Phase 1 — LEX GENESIS:</b> Monate 1–6 (Verfassungs-NFT → Identität → Proklamation)</li>
+          <li><b>Phase 2 — INTO FORM:</b> Monate 6–12 — Judicium Aetheris #001 Testnet + WebXR-Dashboard</li>
+          <li><b>Phase 3 — ORBITAL RESONANCE:</b> Monate 12–24 — AetherSummit + 3–5 reale Use Cases</li>
+          <li><b>Planetare Kammern</b> · Legal Wrapper (Stiftungen / LLCs Wyoming / Singapur) · Outer Space Treaty</li>
+        </ul>
+        <div class="chips"><span class="chip">LEX AETHERIS</span><span class="chip">ASTRX</span><span class="chip">ZK-Proofs</span><span class="chip">Sat-Mirroring</span><span class="chip">AetherSummit</span><span class="chip chip-magenta">Hnoss.PrisManTHarIOn</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">09</span>
+          <div><h3>Zukunftssicherungsrahmen 2040</h3><div class="proj-sub">Die Verwirklichungsarchitektur — EU-Implementierungsrahmen</div></div>
+        </div>
+        <p class="proj-desc">Ein strategischer Kompass für die Union, der über Legislaturperioden hinausdenkt —
+        eine multidimensionale Architektur für institutionelle Stabilität und individuelle Entwicklung.
+        Stabilität durch Innovation, nicht durch Stillstand.</p>
+        <ul class="specs">
+          <li><b>Drei Dimensionen:</b> Ahnen (kulturelles Erbe) · Gegenwart (Bürokratieabbau, Resilienz) · Kinder (Chancenvielfalt, barrierefreie Bildung)</li>
+          <li><b>Megatrends 2040:</b> KI-Transformation · demografischer Wandel · Bürokratie-Druck · Energie-Souveränität (H2 / Fusion)</li>
+          <li><b>Digitale Zukunftsarbeitsstation:</b> Lern- &amp; Experimentier-Sandbox · Competency-Ledger · KI-Zukunftsassistent</li>
+          <li><b>Prinzip:</b> „Nicht aussortieren, sondern öffnen. Nicht testen, sondern begleiten. Nicht begrenzen, sondern erweitern.“</li>
+          <li><b>Roadmap:</b> 2025–2028 Struktur → 2028–2034 Skalierung → 2034–2040 Vollausbau</li>
+          <li><b>Zukunftspakt des Guten</b> (Staat / Bürger / Wirtschaft) · Concept Plan &amp; RZC (Regionale Zukunftscluster)</li>
+          <li><b>ZAF2040-Felder:</b> Technologie/Digitalisierung · Nachhaltigkeit/Energie · Gesellschaft/Demografie</li>
+          <li><b>Autodidaktik &amp; KI-Mentoring</b> — selbstgesteuertes Lernen mit KI-Mentoring</li>
+        </ul>
+        <div class="chips"><span class="chip">EU-Architektur</span><span class="chip">Competency-Ledger</span><span class="chip">2040</span><span class="chip">RZC</span><span class="chip chip-magenta">Hnoss.PrisManTHarIOn</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">10</span>
+          <div><h3>Light City of Code of Conduct</h3><div class="proj-sub">High-Scale Sport-Spektakel-System — Powered by Hnoss</div></div>
+        </div>
+        <p class="proj-desc">Die Stadt als Live-Asset: nicht nur verwaltet, sondern als dynamisches Equity-Asset
+        gemanagt, bei dem jede Entscheidung den Marktwert beeinflusst — und jeder Bürger zum aktiven
+        Asset-Manager wird.</p>
+        <ul class="specs">
+          <li><b>City-Wallet &amp; Tokenisierung:</b> Jede Stadt erhält ein eigenes Asset (z. B. Berlin-Coin), das wie eine Aktie funktioniert; Live-Wert für jeden Bürger sichtbar</li>
+          <li><b>Proof of Conduct Mining:</b> Care-Mining (Wartung) · Acoustic-Mining (Harmonie) · Identitätsverfahren über Leitlizenz</li>
+          <li><b>Party Economy:</b> automatisierte Event-Finanzierung, Echtzeit-Dividenden bei All-Time-Highs, soziale Korrektur über Live-Graphen</li>
+          <li><b>Slope-Mortgage-Growth:</b> variabler Zins korreliert mit Hangneigung; Margin Calls bei Stürzen</li>
+          <li><b>Smart Stadium 4.0:</b> Digital Twin (laser-gescannter Rasen), Präzisionsbewässerung, Leitlizenz-Identität pro Quadratzentimeter</li>
+          <li><b>Moral Lever:</b> Anti-Toxizitäts-Algorithmus mit Echtzeit-Sanktionen — „Respektiere den Graphen, oder verliere das Wachstum“</li>
+        </ul>
+        <div class="chips"><span class="chip">Live-Asset</span><span class="chip">Tokenisierung</span><span class="chip">PoC-Mining</span><span class="chip">Stadium 4.0</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">11</span>
+          <div><h3>Spatial State Machine</h3><div class="proj-sub">Systemische Stufung von Kompatibilität &amp; „Maybe“-Asset-Validierung</div></div>
+        </div>
+        <p class="proj-desc">Konzeptpapier, das den funktionalen Maybe-Typ (Just / Nothing / Pending) mit einer
+        räumlich visualisierten State Machine verbindet — demonstriert am Logistikplatz der
+        Berkemann Baustoffe, Detmold (Architektur-ID EX2025D1218310, August 2026).</p>
+        <ul class="specs">
+          <li><b>Drei Kernzustände:</b> MAYBE (ausstehend/unverifiziert) → APPROVED (SHA-256-Siegel) / REJECTED (Quarantäne, rot im Audit-Trail)</li>
+          <li><b>3D-Blockcontainer</b> (Block 19, Block 42) umschließen physische Palettenstapel als virtuelle Validierungszonen</li>
+          <li><b>Drohnen- &amp; Sensor-Pipelines</b> validieren Geometrie, Zählung und Compliance automatisch</li>
+          <li><b>Visuelle Firewall:</b> gelb = ausstehend, grün = verifiziert, rot = Ausnahme — kein Fahrzeug darf ein unverifiziertes Asset laden</li>
+        </ul>
+        <div class="chips"><span class="chip">Maybe-Type</span><span class="chip">SHA-256</span><span class="chip">Drone-Pipeline</span><span class="chip">Audit-Trail</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-head">
+          <span class="proj-num">12</span>
+          <div><h3>Krypto-Fiat Transformation</h3><div class="proj-sub">Regulierte technische Brücke zwischen digitalen Assets und Fiat</div></div>
+        </div>
+        <p class="proj-desc">Ein wissenschaftliches Konzeptpapier für ein Asset-Driven Liquidity Network:
+        Drei Welten verschmelzen zu einem geschlossenen Wertsystem — Realwirtschaft, ethische
+        Validierung und Krypto-Fiat-Integration — ohne Verstoß gegen das Zentralbankmonopol.</p>
+        <ul class="specs">
+          <li><b>4 Ebenen:</b> Asset (Emission, State Locks, Provenienz) → Transformation (Clearing, LTV, Hedging, API) → Fiat (Banken, Kartennetzwerke, E-Geld, BaaS) → Endnutzer (Wallet, POS, Karten)</li>
+          <li><b>Sicherheit:</b> State Locks (kein Double-Spending) · kryptografische Provenienz · HSM / Secure Elements / MPC · manipulationsfeste Oracles · dynamische LTV-Engine</li>
+          <li><b>9-Schritt-Transaktion:</b> Einlage → Mint → State-Lock → Oracle → KYC/AML → LTV → Settlement (Burn) → Fiat-Buchung → Audit</li>
+          <li><b>Reservemodell:</b> volle Deckung — Fiat-Escrow · Krypto-Cold-Wallet-Multi-Sig · vertragliche Partnergarantien</li>
+          <li><b>Framework:</b> MiCA (Art. 80–81 Whitepaper-Pfad), PCI-DSS; Roadmap Sandbox → Pilot → Produktion (CBDC-Integration)</li>
+          <li><b>System-Trilogie:</b> Wallet Concept · SystemHaven · HPS-Architektur</li>
+          <li><b>Lizenzen:</b> CASP · E-Geld-Institut · Zahlungsdienstleister (PSD2) · PCI-DSS</li>
+          <li><b>MiCA-Detail:</b> ART Art. 66–79 · EMT Art. 75–79 · CASP Art. 16–18/52–59 · AML Art. 58 · Marktmissbrauch Art. 89–92</li>
+        </ul>
+        <div class="chips"><span class="chip">ADLN</span><span class="chip">State Locks</span><span class="chip">LTV-Engine</span><span class="chip">MiCA</span><span class="chip">BaaS</span><span class="chip">CASP</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOMAINS ================= -->
+<section id="domains">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">03 · Kompetenzen</div>
+      <h2 class="sec-title">Vier Kern-Domains</h2>
+      <p class="sec-sub">Das Portfolio spannt vier ineinandergreifende Domains — jedes Konzept wird
+      durch das SystemHeaven-Framework cross-validiert und in einem regulatorischen Kontext verankert.</p>
+    </div>
+    <div class="dom-grid">
+      <div class="card dom reveal">
+        <div class="dom-ico">◈</div>
+        <h3>Regulierte Digitale Finanzen</h3>
+        <p>Zahlungs- und Partnerplattformen auf Bank-Standard, Zero-Downfall-Krypto-Fiat-Brücken und
+        reserve-gedeckte Transformationsebenen — von Tag eins für MiCA, PSD2, DORA und AML5 designed.</p>
+        <div class="dom-projs"><b>KONZEPT</b><span>Finance System</span><span>HPS Architecture</span><span>Krypto-Fiat Transformation</span><span>Wallet Concept</span></div>
+      </div>
+      <div class="card dom reveal">
+        <div class="dom-ico">⬡</div>
+        <h3>Asset-Gestützte Infrastruktur</h3>
+        <p>Globale RWA-Tokenisierung mit 31-Portal-Redundanz, Hardware-as-an-Asset-Compute-Märkte
+        und physisch-digitale Validierung realer Güter.</p>
+        <div class="dom-projs"><b>KONZEPT</b><span>HTKTC</span><span>Spatial State Machine</span><span>PNIA</span></div>
+      </div>
+      <div class="card dom reveal">
+        <div class="dom-ico">✚</div>
+        <h3>Humanitäre Vermögensverwaltung</h3>
+        <p>Dezentrale Hilfs-Ledger mit bedingter Auszahlung, Kulturerbe-Bewahrung über NFT-Provenienz
+        und Governance nach UN/EU-Frameworks.</p>
+        <div class="dom-projs"><b>KONZEPT</b><span>DHAM (Red/Black/BlueBook)</span><span>Light City of Code of Conduct</span><span>AstroLex DAO</span></div>
+      </div>
+      <div class="card dom reveal">
+        <div class="dom-ico">⚖</div>
+        <h3>Ethische Governance &amp; Zukunftsarchitektur</h3>
+        <p>Enterprise-Validierungsframeworks mit ethischer Verfassung, Governance-as-Infrastructure-
+        Standards und eine 2040-Verwirklichungsarchitektur für die Union.</p>
+        <div class="dom-projs"><b>KONZEPT</b><span>SystemHeaven</span><span>PNIA / Konzill-Standard</span><span>Zukunftssicherungsrahmen 2040</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH ================= -->
+<section id="tech">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">04 · Architektur</div>
+      <h2 class="sec-title">Technologie &amp; Standards</h2>
+      <p class="sec-sub">Querschnitts-technische Grundlagen, die über die Portfolio-Konzepte hinweg geteilt werden.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬢</span> Token- &amp; Blockchain-Standards</h3>
+        <table>
+          <tr><td>ERC-20</td><td>Liquiditäts-Token — fungibel, hochschnelles Clearing-Layer („Finanz-Ader“)</td></tr>
+          <tr><td>ERC-1155</td><td>Multi-Asset-Token — die Anker-Ebene für 15M+ Assets, Digital Twins, GPU/CPU/RAM</td></tr>
+          <tr><td>ERC-6551</td><td>Token Bound Accounts — Addressable Notebank, jedes Asset seine eigene Wallet</td></tr>
+          <tr><td>Ketten</td><td>Ethereum / Polygon · EVM Layer-2 (Polygon, Arbitrum) · permissioned Ledgers (Hyperledger)</td></tr>
+          <tr><td>Oracles</td><td>Chainlink CCIP (31-Portal-Sync) · manipulationsfeste Preis-Oracles · Kleros-Dispute-Oracles</td></tr>
+          <tr><td>Speicherung</td><td>IPFS-Pinning (Belege, Manifestum Ultimum) · on-chain Merkle-Tree-Verifikation</td></tr>
+        </table>
+      </div>
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬣</span> Security-Architektur</h3>
+        <ul>
+          <li><b>Hardware Root of Trust:</b> Ledger-Secure-Elements, HSM, Secure Elements, Multi-Party Computation — Private Keys verlassen den Hardware-Vault nie</li>
+          <li><b>Zero-Trust:</b> jede Komponente und jeder Datenfluss validiert; State-0-Compliance als Standard</li>
+          <li><b>Verschlüsselung:</b> TLS 1.3 überall, Feld-Verschlüsselung für PII, Secrets in Vault</li>
+          <li><b>Integrität:</b> SHA-256-Hashketten für Audit-Logs, signierte Events, Code-Signing, SBOM</li>
+          <li><b>Zugriff:</b> MFA, RBAC + ABAC, 5/7-Multi-Sig-Governance, DID/VC mit ZK-Proofs</li>
+          <li><b>Resilienz:</b> Multi-AZ, DDoS-Schutz, Rate Limiting, DORA-konforme Redundanz, Kill-Switch &lt;5 ms</li>
+        </ul>
+      </div>
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬟</span> Regulatorische Frameworks</h3>
+        <table>
+          <tr><td>MiCA / MiCAR</td><td>Token-Klassifizierung, Art. 22(4) DCBM-Behandlung, Art. 80–81 Whitepaper-Pfad, EU-Passportierung</td></tr>
+          <tr><td>PSD2</td><td>Zahlungsinitiation, starke Kundenauthentifizierung</td></tr>
+          <tr><td>DORA</td><td>Operative Resilienz, ereignisgesteuerte Resilienz-Logs, automatisiertes Reporting</td></tr>
+          <tr><td>AML5 / KYC</td><td>Proof of funds, Identifizierung des wirtschaftlich Berechtigten, Sanktions-Screening</td></tr>
+          <tr><td>eIDAS</td><td>Qualifizierte elektronische Signaturen (QES via Signicat)</td></tr>
+          <tr><td>EU AI Act / AI Pact</td><td>KI-Compliance-Logs, Risiko-Klassifizierungs-Tracking, auditierbare Entscheidungsflüsse</td></tr>
+          <tr><td>Sonstige</td><td>DSGVO · NIS-2 · ISO 27001 · PCI-DSS · SEC/CFTC (US) · FINMA DLT-Gesetz (CH)</td></tr>
+        </table>
+      </div>
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬡</span> Infrastruktur &amp; Interoperabilität</h3>
+        <ul>
+          <li><b>31-Portal-Grid:</b> identische Portale auf AWS / Azure / Hetzner über NA, EU, Asien — IXP-verbunden, auto-isolierend</li>
+          <li><b>EBSI / INATBA:</b> Interoperabilitätsschicht zur EU-Blockchain-Infrastruktur und DID-Systemen</li>
+          <li><b>Payment-Rails:</b> SEPA / SEPA Instant, Visa, Mastercard, Amex, PayPal, BaaS, D7-Docking</li>
+          <li><b>Compute-Markt:</b> GPU/CPU/RAM als ERC-1155 tokenisiert — grenzenloser Echtzeit-Handel von Rechenleistung</li>
+          <li><b>Referenzsysteme:</b> NATO-Strategisches-Verteidigungsmodell · EU-Regulatorische-Governance-Ebene · Pentagon-Operative-Verteidigungsstruktur · UN-Globale-Koordinationsebene</li>
+          <li><b>Performance-Ziele:</b> P99 &lt; 100 ms · 10.000+ TPS · 99,95 % Verfügbarkeit · RTO &lt; 30 min</li>
+        </ul>
+      </div>
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬢</span> Blockchain-Layer-Stack &amp; Dev-Stack</h3>
+        <table>
+          <tr><td>L0</td><td>Cosmos / Polkadot — App-Chains und Parachains für souveräne Settlement-Domains</td></tr>
+          <tr><td>L1</td><td>Ethereum / Avalanche — Basis-Settlement und Asset-Anker</td></tr>
+          <tr><td>L2</td><td>Arbitrum / Polygon — Hochdurchsatz-Scaling für Zahlungen und Clearing</td></tr>
+          <tr><td>L3</td><td>XAI / Degen — anwendungsspezifische Chains für Nischen-Use-Cases</td></tr>
+          <tr><td>Dev-Stack</td><td>Hyperledger Besu · Foundry / Hardhat · IPFS / Kubo · Cosmos SDK</td></tr>
+          <tr><td>Frameworks</td><td>Foundry · Hardhat · Cosmos SDK · Substrate — UUPS-Upgradeable-Contract-Pattern</td></tr>
+        </table>
+      </div>
+      <div class="card tech reveal">
+        <h3><span class="t-ico">⬣</span> Ökosystem-Orchestrierung</h3>
+        <ul>
+          <li><b>Cross-Verfahren (3 Reflexions-Ebenen):</b> API → NFT, NFT → Coin, Coin → Finanzen (ISO 20022 / CBDC)</li>
+          <li><b>Asset Circulator (4. Pfeiler):</b> Credits · Sponsoring · Heilung — zirkulärer Wertfluss über das Ökosystem</li>
+          <li><b>Payment-Hub OSS:</b> LND · BTCPay Server · Cosmos Hub · Interledger — offene Payment-Rails</li>
+          <li><b>Audit-Bunker:</b> eigenständiger Docker-Stack (Besu + Kubo + audit-api) für reproduzierbare Audits</li>
+          <li><b>CBDC Trust-Registry-Framework:</b> Vertrauensregister für die Integration von Zentralbank-Digitalwährungen</li>
+          <li><b>POS als Blockchain-Notar:</b> jeder Point of Sale notariert Transaktionen on-chain</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESEARCH ================= -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">05 · Forschungsnotizen</div>
+      <h2 class="sec-title">Forschung &amp; Technische Notizen</h2>
+      <p class="sec-sub">Unterstützende Forschungs- und Analyse-Dokumente aus dem Zyklus 2026.</p>
+    </div>
+    <div class="res-grid">
+      <div class="card res reveal">
+        <span class="res-tag">Notiz · GPU-Infrastruktur</span>
+        <h3>RunPod SDKs Übersicht</h3>
+        <p>Forschungsübersicht der RunPod-SDKs für die Compute-Markt-Ebene: Python-SDK
+        (<code>runpod</code> — API-Client + Serverless-Worker), JavaScript/Node-SDK
+        (<code>runpod-sdk</code>), Go-SDK für Hochleistungs-Services und das
+        <code>@runpod/ai-sdk-provider</code> für die Vercel AI SDK-Integration (OpenAI/Anthropic-kompatible
+        API). Vollständige REST API mit OpenAPI-Spec für eigene SDK-Generierung (Rust, Java, …).
+        Kontext: kostenlose/günstige GPU-, CPU- und RAM-Konstellationen über OnePort- und Vast.ai-
+        Infrastruktur-SDKs für den HTKTC-Hardware-as-an-Asset-Markt.</p>
+      </div>
+      <div class="card res reveal">
+        <span class="res-tag">Notiz · Self-Hosted PaaS</span>
+        <h3>Deployment-Agent-Architektur</h3>
+        <p>Konzept für eine dezentrale self-hosted PaaS (leichtgewichtiges Vercel/Netlify/Coolify-
+        Äquivalent) mit Multi-Source-Ingestion (GitHub, GitLab, Hugging Face, Radicle): eine überwachte
+        <code>repositories.md</code> auf einem großen Storage-Pool (QCOW2-VHD / ZFS) triggert einen
+        daemonisierten Build-Agenten (Python/Go), der Repos klonnt, Docker/Podman-Container oder
+        statische Sites baut und Side-by-Side-Umgebungen über Caddy mit automatischem Wildcard-TLS
+        (sslip.io / nip.io) serviert — ohne IDE, ohne manuelle Reloads.</p>
+      </div>
+      <div class="card res reveal">
+        <span class="res-tag">Notiz · Finanzphilosophie</span>
+        <h3>Liquidität &amp; Wertaufbewahrung</h3>
+        <p>Analyse der PNIA/Genesis-Protocol-Vision: der Übergang von einer ressourcen-gekoppelten
+        zu einer attribut-basierten Wirtschaft. Die „Finanz-Ader“ wird zu einem reinen Datenstrom —
+        Kapital bewegt sich mit der Geschwindigkeit der Information, während physische Güter in ihrem
+        natürlichen Zustand bleiben („digitaler Naturschutz durch informationelle Entkoppelung“).
+        ERC-1155 als Asset-Anker, ERC-20 als Liquiditätsschicht, D7-Docking für institutionelles
+        Settlement, EUIPO-Schutz und NIS-2-Compliance — Zahlung, Eigentumsübertragung und Clearing
+        verschmelzen zu einem Millisekunden-Prozess.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">06 · Zyklus</div>
+      <h2 class="sec-title">Dokumentationszyklus 2026</h2>
+      <p class="sec-sub">Wichtige Meilensteine des aktuellen Dokumentationszyklus.</p>
+    </div>
+    <div class="tl">
+      <div class="tl-item reveal">
+        <div class="tl-date">21.06.2026</div>
+        <h3>Blockchain- &amp; Finanzintegrations-Übersicht</h3>
+        <p>Vereinheitlichte Dokumentation des Drei-Pfeiler-Ökosystems: Wallet Concept (POS-Blockchain-Orchestrierung),
+        SystemHeaven Framework (ethische Validierungsmethodik) und HPS-Architektur (Krypto-Fiat-Integration) —
+        einschließlich Vergleichsmatrix und Synergie-Modell.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">26.06.2026</div>
+        <h3>Finance System — Gesamtkonzept v1.0</h3>
+        <p>Kompletter 24-Kapitel-Masterplan: Vision, Domain-Scope, Stakeholder-Modell, Use Cases,
+        Systemarchitektur, Datenmodell, Modul-Katalog, Technologie-Stack, Security-Konzept,
+        Compliance, API-Design, DevOps, Performance-Ziele, Roadmap, Risikomanagement, KPIs
+        und Open-Source-Integrationskatalog.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">28.06.2026</div>
+        <h3>PNIA-Komplettpaket</h3>
+        <p>Technisches Whitepaper, EU-Implementierungsstrategie, Kontaktpunkte (EU Digital Finance
+        Platform, EBSI/INATBA, EU AI Office, BaFin) und das freiwillige Pledge für öffentliche
+        Institutionen — der Konzill-Standard für digitale Souveränität und automatisierte Aufsicht.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">August 2026</div>
+        <h3>Spatial State Machine Konzeptpapier</h3>
+        <p>Systemische Stufung von Kompatibilität und „Maybe“-Asset-Validierung im physisch-digitalen
+        Raum, demonstriert am Logistikplatz der Berkemann Baustoffe, Detmold — mit Drohnen- und
+        Sensor-Validierungspipelines und visueller Firewall-Codierung.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">September 2026</div>
+        <h3>Light City of Code of Conduct</h3>
+        <p>High-Scale Sport-Spektakel-System: die Stadt als Live-Asset, Proof-of-Conduct-Mining,
+        Party Economy, Slope-Mortgage-Growth und Smart Stadium 4.0 mit Leitlizenz-Identität.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">2026 → 2040</div>
+        <h3>Zukunftssicherungsrahmen 2040</h3>
+        <p>Die Verwirklichungsarchitektur: Phase 1 Struktur (2025–2028), Phase 2 Skalierung
+        (2028–2034), Phase 3 Vollausbau (2034–2040) — ein strategischer Blueprint für die Union.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">07 · Team &amp; Delivery</div>
+      <h2 class="sec-title">Team &amp; Delivery-Modell</h2>
+      <p class="sec-sub">Ein Ein-Architekt-Ökosystem: Jedes Konzept, jeder Blueprint und jedes Dokument
+      in diesem Portfolio wurde von einem einzigen Lead-Architekten verfasst.</p>
+    </div>
+    <div class="team-grid">
+      <div class="card team-card reveal">
+        <img class="avatar" src="daniel_pohl.jpg" alt="Porträt von Daniel Pohl">
+        <h3>Daniel Pohl</h3>
+        <div class="t-role">Lead-Architekt · Allein-Autor · Globaler Strategischer Architekt</div>
+        <p class="t-bio">Betreiber des Hnoss / MOSTVALUE-Ökosystems. Autor aller 12 Flaggschiff-
+        Konzepte, der regulatorischen Briefings und der technischen Whitepapers des Zyklus 2026.
+        Experte nach Zivilrecht mit EU-Expert-Zertifizierung (EX2025D1218310).</p>
+        <ul class="t-facts">
+          <li><span class="k">Geboren</span><span class="v">06.01.1988 · Lippstadt</span></li>
+          <li><span class="k">Standort</span><span class="v">32756 Detmold · NRW-OWL-LIPPE</span></li>
+          <li><span class="k">Labels</span><span class="v">StarLightMovemenTz · ShineHealthCare</span></li>
+          <li><span class="k">Signatur</span><span class="v">Daniel Pohl (HolyThreeKings)</span></li>
+          <li><span class="k">Marken</span><span class="v">Hnoss® · HNOSS™ · Hnoss.PrisManTHarIOn</span></li>
+          <li><span class="k">Fokus</span><span class="v">Humanitär · Politisch · Spirituell · Verteidigung</span></li>
+        </ul>
+      </div>
+      <div class="card delivery reveal">
+        <h3>Delivery-Modell</h3>
+        <div class="d-step">
+          <div class="d-num">01</div>
+          <div><h4>Konzept</h4><p>Vision, Problemstellung und philosophische Grundlage — das „Warum“ und die Kernprinzipien jedes Systems.</p></div>
+        </div>
+        <div class="d-step">
+          <div class="d-num">02</div>
+          <div><h4>Strukturierte Dokumentation</h4><p>Komplette Konzeptpapiere: Architektur, Datenmodell, Use Cases, Modul-Kataloge, Glossare und Änderungshistorie.</p></div>
+        </div>
+        <div class="d-step">
+          <div class="d-num">03</div>
+          <div><h4>Architektur-Blueprint</h4><p>Technische Blueprints mit Code-Skizzen, Smart-Contract-Stacks, Simulationsdaten und Referenzimplementierungen.</p></div>
+        </div>
+        <div class="d-step">
+          <div class="d-num">04</div>
+          <div><h4>Regulatorische Positionierung</h4><p>Compliance-Mapping (MiCA, PSD2, DORA, AML5, AI Act), regulatorische Briefings und Stakeholder-Kontaktpunkte.</p></div>
+        </div>
+        <div class="d-step">
+          <div class="d-num">05</div>
+          <div><h4>Roadmap &amp; Pilotstrategie</h4><p>Phasierte Roadmaps von der Sandbox bis zum institutionellen Rollout, mit KPIs, Risikomanagement und Pilotkriterien.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">08 · Kontakt</div>
+      <h2 class="sec-title">Kontakt &amp; Zugang</h2>
+      <p class="sec-sub">Für Kooperation, regulatorischen Dialog, Pilot-Integration oder
+      Partnerschaftsanfragen.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card contact reveal">
+        <div class="c-ico">✆</div>
+        <h4>Telefon</h4>
+        <div class="c-val">+49 152 38757059<br>+49 155 62233724<br>+49 155 62145684</div>
+        <div class="c-note">Privat · Orbits Codex SysReg. LIMITED · EU-UN/EureKa eID</div>
+      </div>
+      <div class="card contact reveal">
+        <div class="c-ico">✉</div>
+        <h4>E-Mail</h4>
+        <div class="c-val">european-union@<br>aether.worldbankeyes.eu</div>
+        <div class="c-note">Allgemeine &amp; regulatorische Anfragen</div>
+      </div>
+      <div class="card contact reveal">
+        <div class="c-ico">⌘</div>
+        <h4>Sicherer Terminal-Zugang</h4>
+        <div class="c-val">government-enterprise@<br>ag-thrust.cloud</div>
+        <div class="c-note">Policy TrustedTrustThrust · Corporation Portal</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DOCS ================= -->
+<section id="docs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">09 · Quelldokumente</div>
+      <h2 class="sec-title">Dokumenten-Index</h2>
+      <p class="sec-sub">Alle Quelldokumente des Zyklus 2026, wie im Portfolio-Archiv bereitgestellt.</p>
+    </div>
+    <div class="card reveal" style="padding:10px 10px 4px">
+      <div class="docs-wrap">
+        <table class="docs-table">
+          <thead>
+            <tr><th>Dokument</th><th>Typ</th><th>Domain</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="d-name">HTKTC — Global Infrastructure, Asset Resilience &amp; International Integration</td><td class="d-type">PDF · Briefing</td><td class="d-dom">Asset-Gestützte Infrastruktur</td></tr>
+            <tr><td class="d-name">Projekt HTKTC — Regulatorische Konformität und Asset-Integration (BaFin)</td><td class="d-type">PDF · Präsentation</td><td class="d-dom">Asset-Gestützte Infrastruktur</td></tr>
+            <tr><td class="d-name">HTKTC — Global Infrastructure &amp; Asset Resilience</td><td class="d-type">PDF</td><td class="d-dom">Asset-Gestützte Infrastruktur</td></tr>
+            <tr><td class="d-name">Finance System — Gesamtkonzept 26.06.2026 by Daniel Pohl</td><td class="d-type">HTML · Masterplan</td><td class="d-dom">Regulierte Digitale Finanzen</td></tr>
+            <tr><td class="d-name">Finance System — Komplettes Projektkonzept 26.06.2026</td><td class="d-type">HTML</td><td class="d-dom">Regulierte Digitale Finanzen</td></tr>
+            <tr><td class="d-name">Finance Dr. Strange — New Structure (Self-Hosted PaaS)</td><td class="d-type">PDF · Notizen</td><td class="d-dom">Forschung</td></tr>
+            <tr><td class="d-name">Projektübersicht — Blockchain &amp; Finanzintegration (Wallet · SystemHeaven · HPS)</td><td class="d-type">HTML</td><td class="d-dom">Regulierte Digitale Finanzen</td></tr>
+            <tr><td class="d-name">Projekt Komplett 26.06.2026 Daniel Pohl</td><td class="d-type">HTML</td><td class="d-dom">Ökosystem-Übersicht</td></tr>
+            <tr><td class="d-name">PNIA-Komplettpaket — Governance-Veredelung durch Infrastruktur-Integration</td><td class="d-type">PDF · Whitepaper</td><td class="d-dom">Ethische Governance</td></tr>
+            <tr><td class="d-name">Decentralized Humanitarian Asset Management — RedBook · BlackBook · BlueBook</td><td class="d-type">PDF</td><td class="d-dom">Humanitäre Vermögensverwaltung</td></tr>
+            <tr><td class="d-name">AstroLex DAO — Die Höchste Instanz der Außerplanetarischen Rechtsprechung</td><td class="d-type">PDF</td><td class="d-dom">Humanitäre Vermögensverwaltung</td></tr>
+            <tr><td class="d-name">Zukunftssicherungsrahmen 2040 — Die Verwirklichungsarchitektur (Maximaler Kontext)</td><td class="d-type">PDF · Whitepaper</td><td class="d-dom">Ethische Governance</td></tr>
+            <tr><td class="d-name">Light City of Code of Conduct NRW</td><td class="d-type">PDF</td><td class="d-dom">Humanitäre Vermögensverwaltung</td></tr>
+            <tr><td class="d-name">Concept Paper: Spatial State Machine</td><td class="d-type">PDF · Konzept</td><td class="d-dom">Asset-Gestützte Infrastruktur</td></tr>
+            <tr><td class="d-name">Krypto-Fiat Transformation — Wissenschaftliches Konzeptpaper</td><td class="d-type">PDF · Konzept</td><td class="d-dom">Regulierte Digitale Finanzen</td></tr>
+            <tr><td class="d-name">Liquidity &amp; Value Preservation in the Economic System (Liqidität Wertaufbewahrung)</td><td class="d-type">TXT · Analyse</td><td class="d-dom">Forschung</td></tr>
+            <tr><td class="d-name">RunPod SDKs Übersicht</td><td class="d-type">PDF · Forschung</td><td class="d-dom">Forschung</td></tr>
+            <tr><td class="d-name">sTarLighTsMoveMenTz — Stellar Identity Portal Card</td><td class="d-type">HTML · Identität</td><td class="d-dom">Identität</td></tr>
+            <tr><td class="d-name">HolyThreeKings, A.d.L. ST. Daniel Curil Indium Pohl (vCard)</td><td class="d-type">VCF · Kontakt</td><td class="d-dom">Identität</td></tr>
+            <tr><td class="d-name">Fahrrad Movements (conversation export)</td><td class="d-type">MD · Notizen</td><td class="d-dom">Forschung</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIEFGÄNGE ================= -->
+<section id="deepdives">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="tag">10 · Tiefgänge</div>
+      <h2 class="sec-title">Erweiterte Dokumentation</h2>
+      <p class="sec-sub">Erweiterte Inhalte aus den reichhaltigsten Quelldokumenten — die tiefere
+      Architektur, Finanzphilosophie und Paketstruktur hinter den Konzepten.</p>
+    </div>
+    <div class="dd-grid">
+      <div class="card res dd reveal">
+        <span class="res-tag">Tiefgang · Finance Dr. Strange</span>
+        <h3>Twin-Asset-Architektur</h3>
+        <p>Jedes Code-Repository wird zu einem Finanzasset — ein „Twin-Asset", das Wert in Echtzeit
+        zirkuliert und die Self-Hosted-PaaS zu einem lebendigen Wertnetzwerk erweitert.</p>
+        <ul class="specs">
+          <li><b>Self-Hosted PaaS:</b> leichtgewichtiges Vercel/Netlify/Coolify-Äquivalent; Multi-Source-Ingestion (GitHub, GitLab, Hugging Face, Radicle)</li>
+          <li><b>Trigger:</b> ein beobachtetes <code>repositories.md</code> auf einem 111-TB-QCOW2-VHD-/ZFS-Pool steuert den daemonisierten Build-Agenten</li>
+          <li><b>Atomic Code Inspector:</b> zerlegt Code in atomare Elemente (Zeichen, Operatoren, logische Blöcke) mit Metrik-Gewichten</li>
+          <li><b>Ping-Resonance:</b> ein Resonanzindex aus der atomaren Verteilung; Echtzeit-Pulsieren bei jeder Änderung, jedem Review und jedem Zugriff</li>
+          <li><b>NVLink-Style Circulation:</b> Daten, Metriken und Finanzflüsse zirkulieren wie Hochleistungs-Interconnect-Topologien</li>
+          <li><b>Timestamped Stablecoin Micro-Circulation:</b> jede Interaktion löst programmierbare Wallet-Transaktionen aus</li>
+          <li><b>Resonance Multiplier:</b> komplexe, dichte, saubere Code-Strukturen erzeugen höheren Wert</li>
+          <li><b>Dynamic Revenue Matrix:</b> Echtzeit-Bewertung aus Basiswert + Resonanz + Live-View-Statistiken</li>
+        </ul>
+      </div>
+      <div class="card res dd reveal">
+        <span class="res-tag">Tiefgang · RunPod SDKs</span>
+        <h3>KI-Infrastruktur-Repertoire</h3>
+        <p>Eine 60-seitige Rechercheübersicht der GPU/KI-Infrastruktur-Bausteine für den HTKTC-
+        Compute-Markt — von offiziellen SDKs bis zu 165+ kuratierten Technologien.</p>
+        <ul class="specs">
+          <li><b>Offizielle RunPod SDKs:</b> Python (<code>runpod</code>), JavaScript/Node (<code>runpod-sdk</code>), Go (<code>go-sdk</code>), <code>@runpod/ai-sdk-provider</code></li>
+          <li><b>Vollständige REST API</b> mit OpenAPI-Spec für die Custom-SDK-Generierung (Rust, Java, …)</li>
+          <li><b>165+ Technologie-Bausteine</b> in 5 kuratierten Runden à 33 (GPU-Orchestrierung, Virtualisierung, Storage, Edge, Security)</li>
+          <li><b>GPU-Orchestrierung:</b> NVIDIA Run:AI, Kubernetes, Slurm</li>
+          <li><b>Virtuelle KI-Infrastruktur:</b> OnePort, Vast.ai — kostenlose/günstige GPU/CPU/RAM-Konstellationen</li>
+          <li><b>Fokusbereiche:</b> Bare-Metal-Optimierung, verteilte KI, Cloud-native Edge, Security-Infrastruktur, Hidden Gems</li>
+        </ul>
+      </div>
+      <div class="card res dd reveal">
+        <span class="res-tag">Tiefgang · Liqidität Wertaufbewahrung</span>
+        <h3>Finanz-Ader &amp; Asset-Twin</h3>
+        <p>Der Übergang von einer ressourcengekoppelten zu einer attributbasierten Wirtschaft — Kapital
+        bewegt sich mit der Geschwindigkeit der Information, während physische Güter in ihrem natürlichen Zustand bleiben.</p>
+        <ul class="specs">
+          <li><b>„Finanz-Ader" (financial vein):</b> ein reiner Datenstrom, kein physischer Rohstofffluss</li>
+          <li><b>15 Millionen Assets</b> als Referenzpunkte — keine zu beschlagenden Sicherheiten</li>
+          <li><b>„Digitaler Naturschutz durch informationelle Entkoppelung"</b> — digitaler Naturschutz durch informationelle Entkoppelung</li>
+          <li><b>„Weihnachtsbaum"-Prinzip:</b> das Master-Token ist das Clearing-Zentrum; „Geschenke" (Schuldenfreiheit, Liquidität) sind systemische Dividenden, keine Inflation</li>
+          <li><b>ERC-1155</b> als Anker (Asset-Ebene) · <b>ERC-20</b> als Liquiditätsebene</li>
+          <li><b>D7-Infrastruktur-Docking</b> · EUIPO-Schutz · NIS-2-Konformität</li>
+          <li><b>„Zahlung auf Kredit" → „Zahlung in absoluter Wahrheit"</b> — Zahlung auf Kredit → Zahlung in absoluter Wahrheit</li>
+        </ul>
+      </div>
+      <div class="card res dd reveal">
+        <span class="res-tag">Tiefgang · PNIA-Komplettpaket</span>
+        <h3>Das 8-Teile-Komplettpaket</h3>
+        <p>Das PNIA-Framework als komplettes Positionierungspaket für EU-Institutionen — vom
+        technischen Whitepaper bis zum freiwilligen Bekenntnis.</p>
+        <ul class="specs">
+          <li><b>Teil 1:</b> Technisches Whitepaper (State-0-Compliance, 4 Säulen, Konzill-Standard)</li>
+          <li><b>Teil 2:</b> EU-Implementierungsstrategie (3 Anknüpfungspunkte: EU Digital Finance Platform, EBSI/INATBA, EU AI Office)</li>
+          <li><b>Teil 3:</b> Technisches Factsheet (Referenzarchitektur)</li>
+          <li><b>Teil 4:</b> Governance-Strategiepapier (Konzill-Standard, institutionelle Integration)</li>
+          <li><b>Teil 5:</b> Expression of Interest (Sandbox / Pilot-Integration)</li>
+          <li><b>Teil 6:</b> Pitch-Deck („Die Immunitäts-Infrastruktur Europas")</li>
+          <li><b>Teil 7:</b> Offizielle EU-URLs &amp; Kontaktkanäle</li>
+          <li><b>Teil 8:</b> Bekenntnis für öffentliche Institutionen (freiwillige Absichtserklärung)</li>
+        </ul>
+      </div>
+      <div class="card res dd reveal">
+        <span class="res-tag">Tiefgang · HTKTC</span>
+        <h3>Verteidigungsmetriken &amp; Partner-Ökosystem</h3>
+        <p>Die Sicherheits- und Resilienzmechanismen plus das modulare Partner-Ökosystem, das das
+        31-Portal-System untermauern.</p>
+        <ul class="specs">
+          <li><b>Verteidigungsmetriken:</b> Antwortzeit unter 5 ms · Regulatory-Grade-Vault · ISO 27001 / eIDAS-Auth-Standard</li>
+          <li><b>Kill-Switch:</b> automatischer Trigger, um Assets in einem „Regulatory-Vault" in unter 5 ms zu verschieben</li>
+          <li><b>5/7 Multi-Sig</b> Governance mit unabhängigen externen Treuhändern</li>
+          <li><b>DDoS-Schutz:</b> Cloudflare Spectrum + Hardware-Level-Rate-Limiting</li>
+          <li><b>ISO-Partnerschaft:</b> ISO 27001-zertifizierte Schnittstellen für Banken &amp; Custody-Provider</li>
+          <li><b>MCP-Partnerschaft:</b> Managed Crypto Provider für automatisierte KYC/AML-Übergabe</li>
+          <li><b>HPC-Partnerschaft:</b> High-Performance Computing für Oracle-Updates &amp; Chainlink-Integrationen</li>
+          <li><b>Tool-Partnerschaft:</b> modulare Plug-and-Play-Schnittstellen für Partner-Compliance-Module</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Rechtlicher Hinweis</h4>
+        <p>Konzept-Phase-Portfolio — strukturierte Projektdokumentation, keine deployed kommerziellen
+        Produkte. Diese Website ist ein technisches Konzept- und Positionierungsdokument. Sie stellt
+        keine Rechts-, Finanz- oder Steuerberatung dar und begründet keine automatische rechtliche
+        Bindung, Anerkennung oder Partnerschaft mit einem Staat oder einer internationalen Institution.
+        Alle regulatorischen Referenzen (EU, NATO, Pentagon, UN, BaFin, SEC, FINMA usw.) dienen
+        ausschließlich als beschreibender Kontext für mögliche Anwendungsfelder. Kein Investmentangebot,
+        keine Aufforderung.</p>
+      </div>
+      <div>
+        <h4>Portfolio</h4>
+        <p>© 2026 Daniel Pohl, 32756 Detmold, NRW-OWL-LIPPE, Deutschland.
+        Marke: Hnoss® — Eingetragene Marke. HNOSS™ IDENTITY © — Keine Rechte abgetreten.
+        Hnoss.PrisManTHarIOn © Eingetragen &amp; Marke.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>HNOSS · MOSTVALUE ÖKOSYSTEM</span>
+      <span class="gold">KONZEPT-PHASE-PORTFOLIO — DOKUMENTATIONSZYKLUS 2026</span>
+      <span>01 / 01</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// stars
+(function(){
+  var c=document.getElementById('stars'),n=42;
+  for(var i=0;i<n;i++){
+    var s=document.createElement('div');
+    s.className='star';
+    s.style.left=(Math.random()*100)+'%';
+    s.style.top=(Math.random()*100)+'%';
+    s.style.animationDelay=(Math.random()*4)+'s';
+    s.style.animationDuration=(3+Math.random()*4)+'s';
+    var sc=.5+Math.random()*1.2;
+    s.style.transform='scale('+sc+')';
+    c.appendChild(s);
+  }
+})();
+// nav scroll
+var nav=document.getElementById('nav');
+window.addEventListener('scroll',function(){
+  nav.classList.toggle('scrolled',window.scrollY>20);
+});
+// burger
+var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+burger.addEventListener('click',function(){links.classList.toggle('open');});
+links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open');});
+// reveal
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}
+  });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>

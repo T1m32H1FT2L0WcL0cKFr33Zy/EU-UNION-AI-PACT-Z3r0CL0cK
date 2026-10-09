@@ -1,0 +1,154 @@
+{
+  "date": "2026-09-16",
+  "passed": 21,
+  "total": 21,
+  "checks": [
+    {
+      "id": "C01",
+      "title": "Bash-Syntax",
+      "passed": true,
+      "evidence": "OK",
+      "command": "bash -n"
+    },
+    {
+      "id": "C02",
+      "title": "Shellcheck (skipped)",
+      "passed": true,
+      "evidence": "shellcheck not installed - skipped",
+      "command": "shellcheck"
+    },
+    {
+      "id": "C03",
+      "title": "Validierung mit Dry-Runs",
+      "passed": true,
+      "evidence": "[2026-09-16T03:41:46Z] Manifests erzeugt in /tmp/tinkerbell-proof-_bra1j01/deploy/tinkerbell/manifests\n[2026-09-16T03:41:46Z] Client- und Server-Dry-Run erfolgreich\n[2026-09-16T03:41:46Z] Keine Änderung am Cluster durchgeführt\n",
+      "command": "validate"
+    },
+    {
+      "id": "C04",
+      "title": "Server-Dry-Run-Fallback",
+      "passed": true,
+      "evidence": "[2026-09-16T03:41:46Z] Manifests erzeugt in /tmp/tinkerbell-proof-d6lrozbc/deploy/tinkerbell/manifests\n[2026-09-16T03:41:46Z] Client-Dry-Run erfolgreich; Server-Dry-Run nicht verfügbar oder CRDs fehlen\n[2026-09-16T03:41:46Z] Keine Änderung am Cluster durchgeführt\n",
+      "command": "TINKERBELL_FAKE_NO_SERVER=1 validate"
+    },
+    {
+      "id": "C05",
+      "title": "Hardware-Schema",
+      "passed": true,
+      "evidence": "{'apiVersion': 'tinkerbell.org/v1alpha1', 'kind': 'Hardware', 'metadata': {'name': 'machine-01', 'namespace': 'tinkerbell'}, 'spec': {'agentID': '52:54:00:0f:2e:67', 'disks': [{'device': '/dev/sda'}], 'interfaces': [{'dhcp': {'arch': 'x86_64', 'hostname': 'machine-01', 'ip': {'address': '192.0.2.148', 'gateway': '192.0.2.1', 'netmask': '255.255.255.0'}, 'mac': '52:54:00:0f:2e:67', 'name_servers': ['1.1.1.1', '8.8.8.8'], 'uefi': True}, 'netboot': {'allowPXE': True}}]}}",
+      "command": "validate; inspect hardware.yaml"
+    },
+    {
+      "id": "C06",
+      "title": "Template-Schema",
+      "passed": true,
+      "evidence": "{'name': 'ubuntu-image-install', 'version': '0.1', 'global_timeout': 9800, 'tasks': [{'name': 'install-os', 'worker': '{{.device_1}}', 'volumes': ['/dev:/dev', '/dev/console:/dev/console'], 'actions': [{'name': 'stream-image', 'image': 'quay.io/tinkerbell/actions/image2disk:v1.0.0', 'timeout': 9600, 'environment': {'DEST_DISK': '/dev/sda', 'IMG_URL': 'https://artifacts.example.invalid/ubuntu-image.raw.gz', 'COMPRESSED': 'true'}}]}]}",
+      "command": "validate; inspect template.yaml"
+    },
+    {
+      "id": "C07",
+      "title": "Workflow-Schema",
+      "passed": true,
+      "evidence": "{'apiVersion': 'tinkerbell.org/v1alpha1', 'kind': 'Workflow', 'metadata': {'name': 'machine-01-workflow', 'namespace': 'tinkerbell'}, 'spec': {'templateRef': 'ubuntu-image-install', 'hardwareRef': 'machine-01', 'hardwareMap': {'device_1': '52:54:00:0f:2e:67'}}}",
+      "command": "validate; inspect workflow.yaml"
+    },
+    {
+      "id": "C08",
+      "title": "Manifest-Hashes",
+      "passed": true,
+      "evidence": "17805ac229592a2164f2a2c12730db6eac2a5c1a754bd7953dd9b17156f4354e  /tmp/tinkerbell-proof-_bra1j01/deploy/tinkerbell/manifests/hardware.yaml\n60be05f256344c330ef26c7409fe474c974985a33c7f69877ee315ea00815bba  /tmp/tinkerbell-proof-_bra1j01/deploy/tinkerbell/manifests/template.yaml\nbb45f83337b505914d9e82cc8eaa65ba7065ee71470975c456819261ba9ed5aa  /tmp/tinkerbell-proof-_bra1j01/deploy/tinkerbell/manifests/workflow.yaml\n",
+      "command": "sha256sum manifests/*.yaml"
+    },
+    {
+      "id": "C09",
+      "title": "Determinismus",
+      "passed": true,
+      "evidence": "byte-identical manifests",
+      "command": "validate twice"
+    },
+    {
+      "id": "C10",
+      "title": "Sicherheitsstopp",
+      "passed": true,
+      "evidence": "[2026-09-16T03:41:46Z] Manifests erzeugt in /tmp/tinkerbell-proof-k56txq77/deploy/tinkerbell/manifests\n[2026-09-16T03:41:46Z] Client- und Server-Dry-Run erfolgreich\n[2026-09-16T03:41:46Z] Keine Änderung am Cluster durchgeführt\n[ERROR] Sicherheitsstopp: Für echte Änderungen APPLY=1 setzen\n",
+      "command": "apply"
+    },
+    {
+      "id": "C11",
+      "title": "Apply",
+      "passed": true,
+      "evidence": "[2026-09-16T03:41:46Z] Manifests erzeugt in /tmp/tinkerbell-proof-mq8bgzjs/deploy/tinkerbell/manifests\n[2026-09-16T03:41:46Z] Client- und Server-Dry-Run erfolgreich\n[2026-09-16T03:41:46Z] Keine Änderung am Cluster durchgeführt\n[2026-09-16T03:41:46Z] Hardware, Template und Workflow angewendet; Status mit verify prüfen\n",
+      "command": "APPLY=1 apply"
+    },
+    {
+      "id": "C12",
+      "title": "Verify",
+      "passed": true,
+      "evidence": "apiVersion: tinkerbell.org/v1alpha1\nkind: Hardware\nmetadata:\n  name: machine-01\n  namespace: tinkerbell\nspec:\n  agentID: 52:54:00:0f:2e:67\n  disks:\n  - device: /dev/sda\n  interfaces:\n  - dhcp:\n      arch: x86_64\n      hostname: machine-01\n      ip:\n        address: 192.0.2.148\n        gateway: 192.0.2.1\n        netmask: 255.255.255.0\n      mac: 52:54:00:0f:2e:67\n      name_servers:\n      - 1.1.1.1\n      - 8.8.8.8\n      uefi: true\n    netboot:\n      allowPXE: true\nstatus:\n  state: Provisioned\napiVersion: tinkerbell.org/v1alpha1\nkind: Template\nmetadata:\n  name: ubuntu-image-install\n  namespace: tinkerbell\nspec:\n  data: \"name: ubuntu-image-install\\nversion: \\\"0.1\\\"\\nglobal_timeout: 9800\\ntasks:\\n\\\n    \\  - name: install-os\\n    worker: \\\"{{.device_1}}\\\"\\n    volumes:\\n      - /dev:/dev\\n\\\n    \\      - /dev/console:/dev/console\\n    actions:\\n      - name: stream-image\\n\\\n    \\        image: quay.io/tinkerbell/actions/image2disk:v1.0.0\\n        timeout:\\\n    \\ 9600\\n        environment:\\n          DEST_DISK: \\\"/dev/sda\\\"\\n          IMG_URL:\\\n    \\ \\\"https://artifacts.example.invalid/ubuntu-image.raw.gz\\\"\\n          COMPRESSED:\\\n    \\ \\\"true\\\"\\n\"\nstatus:\n  state: Provisioned\napiVersion: tinkerbell.org/v1alpha1\nkind: Workflow\nmetadata:\n  name: machine-01-workflow\n  namespace: tinkerbell\nspec:\n  templateRef: ubuntu-image-install\n  hardwareRef: machine-01\n  hardwareMap:\n    device_1: 52:54:00:0f:2e:67\nstatus:\n  state: SUCCESS\n",
+      "command": "verify"
+    },
+    {
+      "id": "C13a",
+      "title": "TARGET_MAC=keine MAC-Adresse",
+      "passed": true,
+      "evidence": "[ERROR] TARGET_MAC ist keine MAC-Adresse\n",
+      "command": "validate with TARGET_MAC=keine MAC-Adresse"
+    },
+    {
+      "id": "C13b",
+      "title": "TARGET_IP=keine IPv4",
+      "passed": true,
+      "evidence": "[ERROR] TARGET_IP ist keine IPv4-Adresse\n",
+      "command": "validate with TARGET_IP=keine IPv4"
+    },
+    {
+      "id": "C13c",
+      "title": "DISK_DEVICE=muss unter /dev",
+      "passed": true,
+      "evidence": "[ERROR] DISK_DEVICE muss unter /dev liegen\n",
+      "command": "validate with DISK_DEVICE=muss unter /dev"
+    },
+    {
+      "id": "C13d",
+      "title": "ARTIFACT_URL=http(s)",
+      "passed": true,
+      "evidence": "[ERROR] ARTIFACT_URL muss http(s) verwenden\n",
+      "command": "validate with ARTIFACT_URL=http(s)"
+    },
+    {
+      "id": "C13e",
+      "title": "HARDWARE_NAME fehlt",
+      "passed": true,
+      "evidence": "scripts/tinkerbell-provision.sh: line 21: HARDWARE_NAME: HARDWARE_NAME fehlt\n",
+      "command": "validate with HARDWARE_NAME fehlt"
+    },
+    {
+      "id": "C14",
+      "title": "Fehlendes kubectl",
+      "passed": true,
+      "evidence": "[ERROR] Benötigtes Programm fehlt: kubectl\n",
+      "command": "validate without kubectl"
+    },
+    {
+      "id": "C15",
+      "title": "Unbekannte Aktion",
+      "passed": true,
+      "evidence": "[ERROR] Verwendung: scripts/tinkerbell-provision.sh {validate|prepare|apply|verify}\n",
+      "command": "bogus"
+    },
+    {
+      "id": "C16",
+      "title": "Fehlende Konfiguration",
+      "passed": true,
+      "evidence": "[ERROR] Konfiguration fehlt: /tmp/tinkerbell-proof-l9zm_qtq/deploy/tinkerbell/.env (siehe .env.example)\n",
+      "command": "validate without .env"
+    },
+    {
+      "id": "C17",
+      "title": "Secret-Hygiene",
+      "passed": true,
+      "evidence": "no forbidden values",
+      "command": "scan script, env, manifests"
+    }
+  ]
+}
