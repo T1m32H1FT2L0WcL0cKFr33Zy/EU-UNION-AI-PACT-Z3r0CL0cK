@@ -2584150,6 +2584150,812 @@
       ]
     },
     {
+      "path": "src/deploy_agent/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 878,
+      "lines": 28,
+      "code_lines": 25,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 89,
+      "unique_words": 60,
+      "characters": 878,
+      "sha256": "c527d4fa9e3e6bece910ddcfa17b43f764ed24339c56d9a47ebcb8111aa102f1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Self-hosted PaaS deploy agent."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 47,
+          "heading": "Concept from the FinanceDr.Strange structure document: a lightweight,"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 26,
+          "heading": "from .agent import DeployAgent, DeployRunResult"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 28,
+          "lines": 13,
+          "words": 12,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/agent.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4422,
+      "lines": 128,
+      "code_lines": 110,
+      "blank_lines": 18,
+      "blocks": 17,
+      "words": 427,
+      "unique_words": 127,
+      "characters": 4416,
+      "sha256": "3266bd8777eadda50561e8fefdaf39dd586cc800f4ea08720dcb0d70cd2d3cc0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Deploy agent orchestration: manifest → workspaces → builds → routes.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 14,
+          "heading": "import time"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 20,
+          "heading": "from .build import BuildExecutor, BuildResult"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 4,
+          "heading": "DEFAULT_MANIFEST = \"repositories.md\""
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 27,
+          "lines": 5,
+          "words": 14,
+          "heading": "entries: int"
+        },
+        {
+          "index": 8,
+          "start_line": 29,
+          "end_line": 36,
+          "lines": 8,
+          "words": 32,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 50,
+          "lines": 8,
+          "words": 29,
+          "heading": "storage_root: Path | str"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 64,
+          "lines": 13,
+          "words": 49,
+          "heading": "def __post_init__(self) -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 66,
+          "end_line": 68,
+          "lines": 3,
+          "words": 12,
+          "heading": "@property"
+        },
+        {
+          "index": 13,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 19,
+          "heading": "def entries(self) -> list[RepositoryEntry]:"
+        },
+        {
+          "index": 14,
+          "start_line": 74,
+          "end_line": 106,
+          "lines": 33,
+          "words": 125,
+          "heading": "def run_once(self) -> DeployRunResult:"
+        },
+        {
+          "index": 15,
+          "start_line": 108,
+          "end_line": 117,
+          "lines": 10,
+          "words": 42,
+          "heading": "def run_daemon(self, stop_after: int | None = None) -> list[DeployRunResult]:"
+        },
+        {
+          "index": 16,
+          "start_line": 119,
+          "end_line": 122,
+          "lines": 4,
+          "words": 18,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 17,
+          "start_line": 124,
+          "end_line": 128,
+          "lines": 5,
+          "words": 18,
+          "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/build.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4343,
+      "lines": 133,
+      "code_lines": 114,
+      "blank_lines": 19,
+      "blocks": 17,
+      "words": 423,
+      "unique_words": 119,
+      "characters": 4343,
+      "sha256": "eabb9a6188cee0877197cb87523a6463eb8d166d9cb3fe16a5a99bc24a1dd3e7",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Container build and run executor for deployed workspaces."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 49,
+          "heading": "Prefers ``docker`` and falls back to ``podman``.  A workspace is built when"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 15,
+          "heading": "import shutil"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 18,
+          "lines": 2,
+          "words": 9,
+          "heading": "from .manifest import RepositoryEntry"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 3,
+          "heading": "RUNTIMES = (\"docker\", \"podman\")"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 28,
+          "lines": 6,
+          "words": 25,
+          "heading": "def detect_runtime() -> str | None:"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 33,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 40,
+          "lines": 6,
+          "words": 16,
+          "heading": "name: str"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 45,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 47,
+          "end_line": 48,
+          "lines": 2,
+          "words": 7,
+          "heading": "runner: Runner = _default_runner"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 54,
+          "lines": 5,
+          "words": 22,
+          "heading": "def resolved_runtime(self) -> str | None:"
+        },
+        {
+          "index": 13,
+          "start_line": 56,
+          "end_line": 57,
+          "lines": 2,
+          "words": 11,
+          "heading": "def image_tag(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 14,
+          "start_line": 59,
+          "end_line": 60,
+          "lines": 2,
+          "words": 10,
+          "heading": "def container_name(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 15,
+          "start_line": 62,
+          "end_line": 63,
+          "lines": 2,
+          "words": 10,
+          "heading": "def has_dockerfile(self, workspace: Path) -> bool:"
+        },
+        {
+          "index": 16,
+          "start_line": 65,
+          "end_line": 125,
+          "lines": 61,
+          "words": 176,
+          "heading": "def deploy(self, entry: RepositoryEntry, workspace: Path, port: int) -> BuildResult:"
+        },
+        {
+          "index": 17,
+          "start_line": 127,
+          "end_line": 133,
+          "lines": 7,
+          "words": 37,
+          "heading": "def stop(self, entry: RepositoryEntry) -> bool:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/manifest.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4594,
+      "lines": 128,
+      "code_lines": 110,
+      "blank_lines": 18,
+      "blocks": 15,
+      "words": 464,
+      "unique_words": 143,
+      "characters": 4594,
+      "sha256": "c538fc55a96ad0141d4ca114ea8672a8439acc2a8f65e8aef943d5c4b99cce5e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Parsing of the ``repositories.md`` deployment manifest."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 45,
+          "heading": "The manifest lives on the shared storage pool and lists one repository per"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 11,
+          "lines": 4,
+          "words": 10,
+          "heading": "[billing-api](https://github.com/org/billing-api.git)"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 17,
+          "lines": 3,
+          "words": 11,
+          "heading": "import re"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 22,
+          "lines": 4,
+          "words": 17,
+          "heading": "_LINK_RE = re.compile(r\"\\[([^\\]]+)\\]\\((https?://[^\\s)]+)\\)\")"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 28,
+          "lines": 4,
+          "words": 23,
+          "heading": "def slugify(value: str) -> str:"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 36,
+          "lines": 6,
+          "words": 31,
+          "heading": "def name_from_url(url: str) -> str:"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 47,
+          "lines": 5,
+          "words": 17,
+          "heading": "name: str"
+        },
+        {
+          "index": 11,
+          "start_line": 49,
+          "end_line": 52,
+          "lines": 4,
+          "words": 17,
+          "heading": "@property"
+        },
+        {
+          "index": 12,
+          "start_line": 55,
+          "end_line": 56,
+          "lines": 2,
+          "words": 10,
+          "heading": "class ManifestParser:"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 64,
+          "lines": 7,
+          "words": 34,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 113,
+          "lines": 48,
+          "words": 164,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 15,
+          "start_line": 115,
+          "end_line": 128,
+          "lines": 14,
+          "words": 62,
+          "heading": "@classmethod"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/router.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4115,
+      "lines": 114,
+      "code_lines": 94,
+      "blank_lines": 20,
+      "blocks": 17,
+      "words": 385,
+      "unique_words": 133,
+      "characters": 4113,
+      "sha256": "fcbda240966defd5b837e055b0d51f275d2315aa1adf8698d13bf8d1bbb17f85",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Caddy reverse-proxy routing for side-by-side deployments."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 51,
+          "heading": "Each deployment gets a public wildcard hostname of the form"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 5,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 5,
+          "heading": "from .manifest import RepositoryEntry, slugify"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 17,
+          "lines": 2,
+          "words": 5,
+          "heading": "BASE_PORT = 9000"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 22,
+          "lines": 3,
+          "words": 15,
+          "heading": "def dashed_ip(ip: str) -> str:"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 27,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 31,
+          "lines": 3,
+          "words": 6,
+          "heading": "hostname: str"
+        },
+        {
+          "index": 10,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 38,
+          "end_line": 41,
+          "lines": 4,
+          "words": 20,
+          "heading": "public_ip: str = \"127.0.0.1\""
+        },
+        {
+          "index": 12,
+          "start_line": 43,
+          "end_line": 44,
+          "lines": 2,
+          "words": 14,
+          "heading": "def hostname_for(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 50,
+          "lines": 5,
+          "words": 29,
+          "heading": "def port_for(self, entry: RepositoryEntry, index: int) -> int:"
+        },
+        {
+          "index": 14,
+          "start_line": 52,
+          "end_line": 67,
+          "lines": 16,
+          "words": 59,
+          "heading": "def plan("
+        },
+        {
+          "index": 15,
+          "start_line": 69,
+          "end_line": 81,
+          "lines": 13,
+          "words": 51,
+          "heading": "def render_caddyfile(self) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 83,
+          "end_line": 109,
+          "lines": 27,
+          "words": 73,
+          "heading": "def render_admin_json(self) -> dict:"
+        },
+        {
+          "index": 17,
+          "start_line": 112,
+          "end_line": 114,
+          "lines": 3,
+          "words": 21,
+          "heading": "def slug_hostnames(entries: list[RepositoryEntry]) -> list[str]:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/workspace.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4684,
+      "lines": 136,
+      "code_lines": 116,
+      "blank_lines": 20,
+      "blocks": 18,
+      "words": 470,
+      "unique_words": 135,
+      "characters": 4684,
+      "sha256": "882ce9066b1b41c1414a0b16328e02bb9e07ea693947caef6bc6cfff02b2b0c3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Local workspace management for deployed repositories."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 41,
+          "heading": "Every manifest entry is materialised under ``<storage>/workspaces/<slug>``"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 18,
+          "heading": "import shutil"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .manifest import RepositoryEntry"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 7,
+          "heading": "Runner = Callable[[Sequence[str]], \"subprocess.CompletedProcess[str]\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 29,
+          "lines": 8,
+          "words": 26,
+          "heading": "def _default_runner(argv: Sequence[str]) -> subprocess.CompletedProcess[str]:"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 34,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 41,
+          "lines": 6,
+          "words": 16,
+          "heading": "name: str"
+        },
+        {
+          "index": 10,
+          "start_line": 44,
+          "end_line": 46,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 49,
+          "lines": 2,
+          "words": 6,
+          "heading": "storage_root: Path | str"
+        },
+        {
+          "index": 12,
+          "start_line": 51,
+          "end_line": 53,
+          "lines": 3,
+          "words": 10,
+          "heading": "@property"
+        },
+        {
+          "index": 13,
+          "start_line": 55,
+          "end_line": 56,
+          "lines": 2,
+          "words": 11,
+          "heading": "def workspace_for(self, entry: RepositoryEntry) -> Path:"
+        },
+        {
+          "index": 14,
+          "start_line": 58,
+          "end_line": 59,
+          "lines": 2,
+          "words": 10,
+          "heading": "def is_git_checkout(self, path: Path) -> bool:"
+        },
+        {
+          "index": 15,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 22,
+          "heading": "def revision_of(self, path: Path) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 65,
+          "end_line": 68,
+          "lines": 4,
+          "words": 28,
+          "heading": "def sync(self, entries: Sequence[RepositoryEntry]) -> list[SyncResult]:"
+        },
+        {
+          "index": 17,
+          "start_line": 70,
+          "end_line": 124,
+          "lines": 55,
+          "words": 181,
+          "heading": "def _sync_entry(self, entry: RepositoryEntry) -> SyncResult:"
+        },
+        {
+          "index": 18,
+          "start_line": 126,
+          "end_line": 136,
+          "lines": 11,
+          "words": 58,
+          "heading": "def remove_stale(self, keep: Sequence[RepositoryEntry]) -> list[Path]:"
+        }
+      ]
+    },
+    {
       "path": "src/finance/__init__.py",
       "category": "finance-core",
       "suffix": ".py",
@@ -2606612,6 +2607418,95 @@
           "index": 7,
           "start_line": 111,
           "end_line": 112,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/deploy_agent.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 2191,
+      "lines": 64,
+      "code_lines": 53,
+      "blank_lines": 11,
+      "blocks": 9,
+      "words": 239,
+      "unique_words": 111,
+      "characters": 2191,
+      "sha256": "ee3fb71a41bb83232a5f23393810b19a89993978a430fa8d537404f342b92665",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 11,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 8,
+          "lines": 5,
+          "words": 26,
+          "heading": "Examples:"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 10,
+          "heading": "import argparse"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 9,
+          "heading": "sys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 6,
+          "heading": "from deploy_agent import DeployAgent  # noqa: E402"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 38,
+          "lines": 17,
+          "words": 104,
+          "heading": "def build_parser() -> argparse.ArgumentParser:"
+        },
+        {
+          "index": 8,
+          "start_line": 41,
+          "end_line": 60,
+          "lines": 20,
+          "words": 63,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 9,
+          "start_line": 63,
+          "end_line": 64,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
