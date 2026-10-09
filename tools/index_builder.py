@@ -331,12 +331,43 @@ def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:
     return dict(sorted(grouped.items(), key=lambda item: -item[1]["lines"]))
 
 
+# Stable repository identifier for the index ``root`` field, used as a
+# fallback when the git origin remote is unavailable.
+DEFAULT_ROOT_NAME = "eu-union-ai-pact"
+
+
+def _stable_root_name(root: Path) -> str:
+    """Return a stable repository identifier for the index ``root`` field.
+
+    The directory name (``root.name``) is not stable across worktrees and
+    checkouts, which made ``--check`` fail spuriously whenever the repository
+    was checked out under a different directory name. Instead, derive the
+    identifier from the git ``origin`` remote (lower-cased repository name) so
+    the index is portable. Falls back to :data:`DEFAULT_ROOT_NAME` when git is
+    unavailable or the remote has no usable name.
+    """
+    try:
+        url = subprocess.check_output(
+            ["git", "-C", str(root), "remote", "get-url", "origin"],
+            text=True,
+            stderr=subprocess.DEVNULL,
+            timeout=10,
+        ).strip()
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError):
+        return DEFAULT_ROOT_NAME
+    name = url.rstrip("/").rsplit("/", 1)[-1]
+    if name.endswith(".git"):
+        name = name[: -len(".git")]
+    name = name.lower()
+    return name or DEFAULT_ROOT_NAME
+
+
 def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:
     """Return the full index of the repository rooted at ``root``."""
     counter: Counter[str] = Counter()
     entries = [_index_file(path, root, counter) for path in _iter_files(root)]
     return RepositoryIndex(
-        root=root.name,
+        root=_stable_root_name(root),
         generated_by="tools/index_builder.py",
         files=len(entries),
         binary_files=sum(1 for entry in entries if entry.binary),
