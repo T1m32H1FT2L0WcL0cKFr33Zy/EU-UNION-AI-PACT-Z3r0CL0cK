@@ -1,15 +1,15 @@
 {
-  "root": "eu-union-ai-pact-solid-fiesta",
+  "root": "eu-union-ai-pact-glowing-goggles",
   "generated_by": "tools/index_builder.py",
   "files": 9965,
   "binary_files": 5536,
-  "lines": 1894702,
-  "code_lines": 1559473,
-  "blank_lines": 335229,
-  "blocks": 305824,
-  "words": 18982213,
-  "characters": 260796294,
-  "bytes": 971013790,
+  "lines": 1894668,
+  "code_lines": 1559443,
+  "blank_lines": 335225,
+  "blocks": 305821,
+  "words": 18982016,
+  "characters": 260794695,
+  "bytes": 971012187,
   "by_category": {
     "session-archives": {
       "files": 9303,
@@ -69,10 +69,10 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2446,
-      "blocks": 264,
-      "words": 8545,
-      "bytes": 82701
+      "lines": 2412,
+      "blocks": 261,
+      "words": 8348,
+      "bytes": 81098
     },
     "compliance": {
       "files": 12,
@@ -162,10 +162,10 @@
     },
     ".py": {
       "files": 1218,
-      "lines": 191589,
-      "blocks": 21206,
-      "words": 831937,
-      "bytes": 8065657
+      "lines": 191555,
+      "blocks": 21203,
+      "words": 831740,
+      "bytes": 8064054
     },
     "<none>": {
       "files": 593,
@@ -870,7 +870,7 @@
     ],
     [
       "true",
-      73251
+      73250
     ],
     [
       "version",
@@ -882,7 +882,7 @@
     ],
     [
       "integrity",
-      71005
+      71002
     ],
     [
       "tgz",
@@ -890,7 +890,7 @@
     ],
     [
       "name",
-      66547
+      66546
     ],
     [
       "url",
@@ -1022,7 +1022,7 @@
     ],
     [
       "provenance",
-      41583
+      41581
     ],
     [
       "ein",
@@ -2607441,15 +2607441,15 @@
       "path": "tools/health_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 5020,
-      "lines": 145,
-      "code_lines": 127,
-      "blank_lines": 18,
-      "blocks": 12,
-      "words": 538,
-      "unique_words": 191,
-      "characters": 5016,
-      "sha256": "b8fa635781d4cc9085bac807246c3dcee15f3299df588a415a7cb79959625df4",
+      "bytes": 3417,
+      "lines": 111,
+      "code_lines": 97,
+      "blank_lines": 14,
+      "blocks": 9,
+      "words": 341,
+      "unique_words": 122,
+      "characters": 3417,
+      "sha256": "3294527d01586623a63c74c4f0584734642f2577fe6ee6857d918e8d2c54ab1e",
       "binary": false,
       "block_index": [
         {
@@ -2607503,47 +2607503,23 @@
         {
           "index": 7,
           "start_line": 40,
-          "end_line": 41,
-          "lines": 2,
-          "words": 14,
-          "heading": "def _remove_untracked_runtime_logs(root: Path) -> None:"
-        },
-        {
-          "index": 8,
-          "start_line": 43,
-          "end_line": 49,
-          "lines": 7,
-          "words": 76,
-          "heading": "The compliance write guard (``src/compliance/guard.py``) appends to"
-        },
-        {
-          "index": 9,
-          "start_line": 51,
-          "end_line": 64,
-          "lines": 14,
-          "words": 48,
-          "heading": "Remove the log only when it is untracked (a runtime artifact). A tracked"
-        },
-        {
-          "index": 10,
-          "start_line": 67,
-          "end_line": 123,
-          "lines": 57,
-          "words": 210,
+          "end_line": 89,
+          "lines": 50,
+          "words": 151,
           "heading": "def health_check(project_root: Path) -> HealthReport:"
         },
         {
-          "index": 11,
-          "start_line": 126,
-          "end_line": 141,
+          "index": 8,
+          "start_line": 92,
+          "end_line": 107,
           "lines": 16,
           "words": 81,
           "heading": "def main() -> int:"
         },
         {
-          "index": 12,
-          "start_line": 144,
-          "end_line": 145,
+          "index": 9,
+          "start_line": 110,
+          "end_line": 111,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
