@@ -6050,7 +6050,7 @@
         "180": "Visualisierung\t9/10",
         "181": "Portabilität\t8/10",
         "182": "Metadaten-Konzept\t9/10",
-        "183": "Security\legacy market infrastructure/10 → mit Sandbox 9/10",
+        "183": "Security\\legacy market infrastructure/10 → mit Sandbox 9/10",
         "184": "Produktionsreife\t6/10",
         "185": "Innovationspotential\tsehr hoch",
         "186": "",
@@ -6117,7 +6117,7 @@
         "45": "Das sollte im Scanner ein explizites Policy-Modell werden, nicht nur eine Sammlung von Exclude-Patterns.",
         "46": "Mein eigentliches Urteil",
         "47": "Ich würde das Konzept momentan ungefähr so bewerten:",
-        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
+        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
         "49": "Der entscheidende Unterschied ist:"
       },
       "memory_markers": [
@@ -10142,7 +10142,7 @@
         "180": "Visualisierung\t9/10",
         "181": "Portabilität\t8/10",
         "182": "Metadaten-Konzept\t9/10",
-        "183": "Security\legacy market infrastructure/10 → mit Sandbox 9/10",
+        "183": "Security\\legacy market infrastructure/10 → mit Sandbox 9/10",
         "184": "Produktionsreife\t6/10",
         "185": "Innovationspotential\tsehr hoch",
         "186": "",
@@ -10209,7 +10209,7 @@
         "45": "Das sollte im Scanner ein explizites Policy-Modell werden, nicht nur eine Sammlung von Exclude-Patterns.",
         "46": "Mein eigentliches Urteil",
         "47": "Ich würde das Konzept momentan ungefähr so bewerten:",
-        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
+        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
         "49": "Der entscheidende Unterschied ist:"
       },
       "memory_markers": [
@@ -13934,7 +13934,7 @@
         "180": "Visualisierung\t9/10",
         "181": "Portabilität\t8/10",
         "182": "Metadaten-Konzept\t9/10",
-        "183": "Security\legacy market infrastructure/10 → mit Sandbox 9/10",
+        "183": "Security\\legacy market infrastructure/10 → mit Sandbox 9/10",
         "184": "Produktionsreife\t6/10",
         "185": "Innovationspotential\tsehr hoch",
         "186": "",
@@ -14001,7 +14001,7 @@
         "45": "Das sollte im Scanner ein explizites Policy-Modell werden, nicht nur eine Sammlung von Exclude-Patterns.",
         "46": "Mein eigentliches Urteil",
         "47": "Ich würde das Konzept momentan ungefähr so bewerten:",
-        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
+        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
         "49": "Der entscheidende Unterschied ist:"
       },
       "memory_markers": [
@@ -17222,7 +17222,7 @@
         "180": "Visualisierung\t9/10",
         "181": "Portabilität\t8/10",
         "182": "Metadaten-Konzept\t9/10",
-        "183": "Security\legacy market infrastructure/10 → mit Sandbox 9/10",
+        "183": "Security\\legacy market infrastructure/10 → mit Sandbox 9/10",
         "184": "Produktionsreife\t6/10",
         "185": "Innovationspotential\tsehr hoch",
         "186": "",
@@ -17289,7 +17289,7 @@
         "45": "Das sollte im Scanner ein explizites Policy-Modell werden, nicht nur eine Sammlung von Exclude-Patterns.",
         "46": "Mein eigentliches Urteil",
         "47": "Ich würde das Konzept momentan ungefähr so bewerten:",
-        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
+        "48": "Bereich\tEinschätzung\nGrundarchitektur\t9/10\nSnapshot-Modell\t9/10\nIntegritätsprüfung\t9/10\nVisualisierung\t9/10\nPortabilität\t8/10\nMetadaten-Konzept\t9/10\nSecurity\\legacy market infrastructure/10 → mit Sandbox 9/10\nProduktionsreife\t6",
         "49": "Der entscheidende Unterschied ist:"
       },
       "memory_markers": [

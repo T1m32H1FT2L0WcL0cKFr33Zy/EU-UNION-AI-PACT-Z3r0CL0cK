@@ -1,0 +1,5 @@
+{
+  "name": "Holographic Earth 3D",
+  "description": "An interactive 3D holographic Earth visualization using React Three Fiber. Features a rotating wireframe globe, particle starfield, and orbit controls.",
+  "requestFramePermissions": []
+}

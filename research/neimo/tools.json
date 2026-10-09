@@ -1,0 +1,792 @@
+[
+  {
+    "name": "lookup_regulation",
+    "title": "Lookup Regulation",
+    "description": "Query k-ID's structured knowledge base for a specific regulatory requirement in one market. Returns rows from the gaming-social-media KB matching the given section (domain) and optional subsection (field). When a field has multiple columns (e.g. behavioral vs contextual advertising thresholds), each column is returned as its own row with the column name in `row.column`. Each row contains the regulatory value, reference URLs, and verification status. When one cell holds several requirements, `row.value` and `row.necessity` list them in the same order separated by \" | \", and `row.status` (null when every part is in force today) gives each part's lifecycle: active, proposed, challenged, or pending with its effective date. Parts that are not in force also carry a `[proposed]`-style prefix in `row.value`; never present a proposed or pending part as a current requirement. k-ID internal callers additionally get `row.lastUpdated`: an ISO timestamp of the last published change to that row's values, null when unknown. An old lastUpdated means the value has not been re-published since then, not that it is wrong. Results are paged 50 rows at a time: when metadata.truncated is true, call again with offset=metadata.nextOffset to retrieve the remaining rows — never present a truncated page as the complete section. Returns empty if the section name is wrong; call discover_sections first to see what sections exist for a market. Use this when you need a specific fact (e.g. digital consent age, parental consent rules) for one country.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "ISO 2-letter country code (preferred), or country name. e.g. \"JP\", \"US\", \"DE\", \"South Korea\"."
+        },
+        "domain": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Section key or name to look up, e.g. \"age-threshold\", \"parental-consent\", \"data-protection\". Matched flexibly: hyphens, underscores, and casing are ignored."
+        },
+        "field": {
+          "description": "Optional subsection within the domain, e.g. \"Digital Consent Age\", \"Minimum Age for Gameplay\"",
+          "type": "string",
+          "maxLength": 100
+        },
+        "offset": {
+          "description": "Row offset for pagination. When a result has metadata.truncated=true, pass metadata.nextOffset here to fetch the next page of rows.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "market",
+        "domain"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "compare_regulations",
+    "title": "Compare Regulations Across Markets",
+    "description": "Compare a regulatory domain side-by-side across multiple markets. Accepts individual ISO country codes (US, JP, KR) or region aliases (EU, APAC, LATAM, MENA) which are automatically expanded to their member countries. For a global \"which countries / where / globally\" question, pass markets:[\"*\"] to sweep EVERY market in the KB instead of a hand-picked list. A sweep covers every market by construction, so metadata.omittedMarkets is always empty, and neither `field` nor a filter can narrow one — both rank and annotate instead, populating metadata.fieldMatchedMarkets and metadata.filterMatchedMarkets, because the wording that matches in one market (\"app store\") differs in the next (\"app distribution services\"). omittedMarkets tells you a market was reached, not that the row carrying its duty was, which is why a sweep returns a section whole. Pass `sections` to sweep several sections in one call; metadata.relatedSections names further sections whose rows mention the topic, and you should sweep those before answering a global question. Returns one row per (market, field, column) triple from the gaming-social-media KB; multi-column fields (e.g. behavioral vs contextual advertising) produce multiple rows per market with the column name in `row.column`. When one cell holds several requirements, `row.value`, `row.necessity` and `row.status` list them in the same order separated by \" | \"; a `[proposed]` or `[pending — effective …]` prefix on a value part means it is not in force today, so compare markets on the unprefixed parts. Capped at 50 rows shared fairly across markets (round-robin per market, not an alphabetical slice). When metadata.truncated is true, metadata.returnedMarkets/omittedMarkets/partialMarkets report which markets are fully covered, dropped entirely, or only partially shown; never present a truncated comparison as complete — tell the user which markets were omitted and offer to query them in a follow-up batch. Optional numeric/text filters apply per column, so a market can pass on one column and be excluded on another (e.g. filterType=\"gt\", filterValue=\"13\" to find markets where an age threshold exceeds 13). When a filter is supplied, rows that did not satisfy it are returned in metadata.excludedRows (each with a reason such as \"value 13 did not satisfy gt 13\" or \"value is not numeric\", plus the column name); surface these to the user when relevant so they understand which (market, column) pairs were excluded and why. Use this when you need cross-jurisdictional differences for a specific regulatory topic.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "markets": {
+          "maxItems": 30,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 50
+          },
+          "description": "ISO 2-letter country codes (preferred) or country names. Region aliases expand to member countries: \"EU\" (27 members), \"EEA\" (EU + IS/LI/NO), \"APAC\", \"LATAM\", \"MENA\". Pass [\"*\"] to sweep every market in the KB for a global question."
+        },
+        "domain": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Section key or name to compare across markets"
+        },
+        "sections": {
+          "description": "Additional section keys or names to compare in the same call. Use for a global question whose subject can sit in more than one section; see metadata.relatedSections of an earlier call.",
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 100
+          }
+        },
+        "field": {
+          "description": "Optional subsection to narrow the comparison",
+          "type": "string",
+          "maxLength": 100
+        },
+        "filterType": {
+          "description": "Numeric or text filter operator to apply to result values",
+          "type": "string",
+          "enum": [
+            "eq",
+            "lt",
+            "gt",
+            "contains"
+          ]
+        },
+        "filterValue": {
+          "description": "Value to compare against using filterType (e.g. \"13\", \"Yes\", \"required\")",
+          "type": "string",
+          "maxLength": 50
+        }
+      },
+      "required": [
+        "markets",
+        "domain"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "discover_sections",
+    "title": "Discover Available Sections for a Market",
+    "description": "List all regulatory sections (domains) available for a given market in k-ID's knowledge base. Returns { sections: [{ sectionName, sectionKey, rowCount }, ...], metadata?: { message, didYouMean } }. Call this before lookup_regulation or compare_regulations when you are unsure what section names exist for a country: using an incorrect section name returns empty results. When the market is unknown, sections is empty and metadata.didYouMean lists likely intended ISO codes. Example output: { sections: [{ sectionName: \"Age Thresholds\", sectionKey: \"age-threshold\", rowCount: 5 }, ...] }.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "ISO 2-letter country code (preferred), or country name. e.g. \"US\", \"JP\", \"South Korea\"."
+        }
+      },
+      "required": [
+        "market"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "market_profile",
+    "title": "Full Market Regulatory Profile",
+    "description": "Get a comprehensive regulatory overview of a single market by returning all data rows across every section in the gaming-social-media knowledge base for that country. For k-ID internal callers each row also carries `row.lastUpdated`, an ISO timestamp of the last published change to that row's values (null when unknown), so you can report how current each part of the profile is. When one cell holds several requirements, `row.value`, `row.necessity` and `row.status` list them in the same order separated by \" | \"; a `[proposed]` or `[pending — effective …]` prefix on a value part means it is not in force today. Results are paged 50 rows at a time: when metadata.truncated is true, call again with offset=metadata.nextOffset to retrieve the remaining rows, or follow up with lookup_regulation on specific sections of interest. Use this for a high-level snapshot of a country's children's digital safety landscape including age thresholds, consent requirements, data protection rules, and enforcement status.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "ISO 2-letter country code (preferred), or country name. e.g. \"KR\", \"JP\", \"Brazil\"."
+        },
+        "offset": {
+          "description": "Row offset for pagination. When a result has metadata.truncated=true, pass metadata.nextOffset here to fetch the next page of rows.",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "market"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_state_laws",
+    "title": "Lookup US State & Federal Children's Privacy Laws",
+    "description": "Query the US state laws database for children's privacy and online safety legislation. Covers state-level laws (e.g. California AADC, Texas HB 18, Utah Social Media Regulation Act) and federal laws (COPPA, KOSA). Returns law name, status (Active/Pending/Blocked/Challenged), effective date, key changes summary, age assurance requirements, targeted ad opt-out rules, privacy rights (access, deletion, correction, portability), DPIA requirements, and source URLs. Accepts full state names (\"California\"), 2-letter codes (\"CA\"), or \"FEDERAL\"/\"US\" for federal laws. Omit the state parameter for a complete index of every law (state, law name, status, effective date) so you can count accurately, then pass a state for full detail.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "description": "US state (full name like \"California\", 2-letter code like \"CA\") or \"FEDERAL\"/\"US\" for federal laws. Omit to list every law across all states without the detail fields.",
+          "type": "string",
+          "maxLength": 50
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_online_safety_resources",
+    "title": "Search Online Safety Topics Across All Knowledge Bases",
+    "description": "Broad keyword search across ALL of k-ID's knowledge bases (not just gaming-social-media) for rows whose section name or row name matches a topic keyword. Returns up to 30 rows with their actual content from HTML fragments, each capped at 1500 chars. Automatically excludes non-digital-safety topics (tobacco, alcohol, weapons, employment, copyright). Use this when you need to find information without knowing the exact section name, or when the topic might span multiple knowledge bases. Prefer lookup_regulation when you already know the section.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Topic keyword to search for across all KBs — e.g. \"age verification\", \"parental consent\", \"content moderation\", \"data retention\", \"age assurance\""
+        },
+        "market": {
+          "description": "ISO 2-letter country code (preferred) or country name to narrow results. Omit to search all markets.",
+          "type": "string",
+          "maxLength": 50
+        }
+      },
+      "required": [
+        "topic"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "fetch_source_content",
+    "title": "Fetch and Read a Source URL",
+    "description": "Retrieve the full text content of a regulatory source URL. First checks k-ID's cache of pre-downloaded primary sources (laws, directives, government guidance). If not cached, fetches the page live, extracts the main content area (article/main), strips navigation and boilerplate, and returns clean text. Content is capped at ~4000 characters. Only supports HTML pages (not PDFs or binary files). Use this when other tools return reference URLs and you need to read the actual regulatory text, or when a user provides a URL and asks what it says.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "URL to fetch — typically a .gov site, regulatory body page, or legal text URL"
+        }
+      },
+      "required": [
+        "url"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": true
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "search_kb_semantic",
+    "title": "Keyword Search Across KB Cells",
+    "description": "Keyword (ILIKE) search across k-ID's structured knowledge base cells (description + details). Ranks rows by the number of distinct query keywords matched, then by content length, and returns up to 15 enriched rows. Each result includes the actual cell content, reference URLs, a 1-indexed rank field (1 = best match), and matchType=\"keyword\". NOTE: despite the name, this tool does NOT use vector embeddings. For true semantic / meaning-based search, use search_primary_sources, which queries pgvector embeddings on downloaded primary source documents. Best for: enforcement actions and settlements (e.g. \"FTC Fortnite COPPA settlement\"), specific laws or company actions, cross-cutting queries where you don't know which section to look in. Prefer lookup_regulation for structured queries where you know the exact market and section.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Natural language search query — e.g. \"FTC Genshin Impact child-directed determination\", \"GDPR data protection impact assessment requirements\", \"Korea game rating enforcement\""
+        },
+        "market": {
+          "description": "ISO 2-letter country code (preferred) or country name to filter results. Omit to search globally.",
+          "type": "string",
+          "maxLength": 50
+        }
+      },
+      "required": [
+        "query"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "search_primary_sources",
+    "title": "Search Original Legal & Regulatory Documents",
+    "description": "Search k-ID's collection of downloaded primary source documents: actual laws, regulations, government directives, and official guidance in their original text. Tries vector similarity search first (OpenAI embeddings on document chunks with pgvector, 0.3 cosine threshold) and falls back to keyword search when embeddings are unavailable. Returns up to 10 relevant passages with source title, URL, section path, country code, content (capped at 1500 chars), and a matchType field. matchType=\"semantic\" rows carry a real cosine similarity (0-1) where higher means more related; matchType=\"keyword\" rows carry a 1-indexed rank plus keywordsMatched / keywordsTotal so you can tell how thorough the match was (treat these as approximate, not meaning-based). Use this when you need the actual wording of a law (e.g. \"COPPA safe harbor provisions\", \"Article 8 GDPR child consent text\", \"KOSA duty of care language\") rather than k-ID's summarized/structured interpretation.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Natural language description of the regulatory text you need — e.g. \"COPPA safe harbor provisions\", \"AADC data protection impact assessment template\""
+        },
+        "countryCodes": {
+          "description": "ISO 2-letter country codes (preferred) or country names. e.g. [\"US\", \"GB\"] or [\"United States\"]. Omit to search all countries.",
+          "maxItems": 30,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 50
+          }
+        }
+      },
+      "required": [
+        "query"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_market_insights",
+    "title": "Pre-computed Compliance Metrics",
+    "description": "Query pre-computed compliance metrics from real-world game and platform testing. Returns per-metric statistics grouped by category (Age Assurance, Parental Consent, Parental Controls, Features, Monetization). Boolean metrics return a percentage (0-100); numeric metrics return a weighted average. Each result includes the metric name, category, data type, raw count, and sample size. Accepts ISO 2-letter codes (SG, JP, US) or full country names (Singapore, Japan). Call get_metric_glossary first to understand what each metric measures.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "ISO 2-letter country code (e.g. \"SG\", \"JP\") or full country name (e.g. \"Singapore\", \"Japan\")."
+        },
+        "quarter": {
+          "description": "Test period, e.g. \"2026-Q1\". Defaults to the latest quarter with data.",
+          "type": "string",
+          "maxLength": 10
+        },
+        "appType": {
+          "description": "Filter by app type. Omit to return metrics for both games and platforms.",
+          "type": "string",
+          "enum": [
+            "game",
+            "platform"
+          ]
+        }
+      },
+      "required": [
+        "market"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "get_metric_glossary",
+    "title": "Market Insights Metric Glossary",
+    "description": "Returns the full glossary of Market Insights metrics with display names and definitions. Use this to understand what each metric measures before calling lookup_market_insights. When responding to the user, include the relevant metric definition the first time each metric appears so they have the correct context for what the numbers mean. Weave it in naturally rather than dumping the full glossary.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {}
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_legal_horizons",
+    "title": "Search Legal Horizons Newsletter Archive",
+    "description": "Search k-ID's Legal Horizons newsletter archive for jurisdiction-specific regulatory updates, legislative changes, and compliance developments. Returns newsletter items with full section content (important dates, what it is, who it applies to, implications). Filter by jurisdiction name, keyword, or newsletter edition month. Use this when you need recent regulatory developments or legislative changes covered in Legal Horizons.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "jurisdiction": {
+          "description": "Jurisdiction name or ISO code to filter by, e.g. \"Japan\", \"JP\", \"EU\", \"Brazil\"",
+          "type": "string",
+          "maxLength": 100
+        },
+        "query": {
+          "description": "Keyword to search across item titles, section labels, and section content",
+          "type": "string",
+          "maxLength": 200
+        },
+        "publishMonth": {
+          "description": "Filter to a specific newsletter edition, e.g. \"2026-03\"",
+          "type": "string",
+          "maxLength": 7,
+          "pattern": "^\\d{4}-\\d{2}$"
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_recent_updates",
+    "title": "List Recently Published KB Changes",
+    "description": "List the published edits to k-ID's structured knowledge base within a time window, sourced from the applied change log. Works for one market, several markets, or all markets at once (omit market/markets for everywhere). Each row is one edit event with `changedFields` saying exactly what changed: \"value\" means the regulatory answer itself changed (with `valueBefore` → `valueAfter`); \"description\"/\"details\"/\"necessity\" are annotation rewording; \"citations\" is citation attachment changes; \"status\"/\"effectiveFrom\" are lifecycle edits. Report changedFields honestly — an annotation or citation edit is NOT a change to the regulatory value. By default (scope \"values\") only value changes are returned; excluded edits are counted in metadata.annotationOnlyCount/citationOnlyCount/lifecycleOnlyCount, and scope \"all\" returns them too. `changeType` is create/update/delete (`valueBefore` null for creates, `valueAfter` null for deletes). Rows carry section, field, column, sub-jurisdiction, verification status, the publish `publishedAt` timestamp (newest first), and `effectiveFrom`/`pending` — when `pending` is true the change is published but only takes effect on the future `effectiveFrom` date. metadata.publishes lists publish events with their public change notes; metadata.perMarket reports per-market totals when the 50-row budget was shared round-robin across markets. Defaults to the last 30 days when no window is supplied. metadata.scanLimited means the window held more changes than could be scanned — narrow the window or markets; metadata.historyStartsAt appears when the window predates the change log, so earlier edits cannot be reported. Use this for \"what changed / what is new\" questions about k-ID's own structured data (e.g. \"what changed everywhere last week?\"); use lookup_legal_horizons for newsletter coverage.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "market": {
+          "description": "Single market as an ISO 2-letter country code (preferred) or country name. Omit (and omit `markets`) to cover all markets.",
+          "type": "string",
+          "maxLength": 50
+        },
+        "markets": {
+          "description": "Multiple markets: ISO 2-letter codes (preferred), country names, or region aliases (\"EU\", \"EEA\", \"APAC\", \"LATAM\", \"MENA\") which expand to member countries.",
+          "maxItems": 30,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 50
+          }
+        },
+        "scope": {
+          "description": "\"values\" (default): only edits where the regulatory value changed. \"all\": also include annotation, citation, and lifecycle edits.",
+          "type": "string",
+          "enum": [
+            "values",
+            "all"
+          ]
+        },
+        "since": {
+          "description": "Start of the window as an ISO date (YYYY-MM-DD). Overrides `days` when provided.",
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "until": {
+          "description": "Optional end of the window as an ISO date (YYYY-MM-DD). Defaults to now.",
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "days": {
+          "description": "Look back this many days from now (1-365). Ignored when `since` is set. Defaults to 30.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 365
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "lookup_recent_monitoring",
+    "title": "Discover: Recent Monitoring Signals (unverified)",
+    "description": "UNVERIFIED NEWS STREAM, NOT REVIEWED BY k-ID. Call only when the user asks for news, monitoring or a horizon scan; never to state what a law requires, and never cite it as \"Verified by k-ID\". Lists recent entries from the neimo. Discover feed: new laws, bills, guidance, consultations, enforcement actions, rulings, and regulatory news about children's online safety, age assurance, minors' data protection, and platform cybersecurity or account-verification rules, published within the last days or weeks. Every item is an automated monitoring signal with a source link and publication date, labeled \"monitoring signal, not legal advice\". Filter by jurisdiction, topic, track, development type, and either a lookback window or an explicit since/until range of up to 92 days. For a horizon scan of a past period, pass since/until with dateBasis \"development\" so the window applies to when the development happened, developmentTypes to keep binding events (new-law, amendment, court-ruling, enforcement), and groupByDevelopment true so each development appears once rather than once per news story. Results are capped at 25 per call; follow metadata.nextOffset to page.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "jurisdiction": {
+          "description": "ISO country code to filter by, e.g. \"US\", \"GB\", \"AU\", plus \"EU\" and \"GLOBAL\" for cross-border items. There is no code for worldwide scope: omit this to sweep every jurisdiction at once.",
+          "type": "string",
+          "maxLength": 10
+        },
+        "topic": {
+          "description": "Topic key to filter by: age-assurance, social-media-minimum-age, parental-consent, minors-data-protection, online-safety-codes, monetization-loot-boxes, enforcement-penalties, ai-and-minors, cybersecurity",
+          "type": "string",
+          "maxLength": 60
+        },
+        "track": {
+          "description": "Filter by track: \"candidate\" for legal developments pending review, \"news\" for regulatory news",
+          "type": "string",
+          "enum": [
+            "news",
+            "candidate"
+          ]
+        },
+        "windowDays": {
+          "description": "Lookback window in days from today, default 7. Ignored when since is set.",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 30
+        },
+        "since": {
+          "description": "Explicit window start, inclusive (YYYY-MM-DD). Replaces windowDays.",
+          "type": "string",
+          "maxLength": 10
+        },
+        "until": {
+          "description": "Explicit window end, inclusive (YYYY-MM-DD), default today. At most 92 days after since.",
+          "type": "string",
+          "maxLength": 10
+        },
+        "developmentTypes": {
+          "description": "Development-type keys to keep: new-law, bill, amendment, guidance, consultation, enforcement, lawsuit, court-ruling, report, official-statement, cooperation, industry-move, breach",
+          "maxItems": 13,
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 40
+          }
+        },
+        "dateBasis": {
+          "description": "Which date the window applies to: \"publication\" (default, when the source was published) or \"development\" (when the development happened; entries with no extracted date are left out)",
+          "type": "string",
+          "enum": [
+            "publication",
+            "development"
+          ]
+        },
+        "groupByDevelopment": {
+          "description": "Return one item per development, with reportingSources counting the stories that cover it. Default false.",
+          "type": "boolean"
+        },
+        "offset": {
+          "description": "Pass metadata.nextOffset to read the next page",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "search_monitoring_archive",
+    "title": "Discover: Search Monitoring Archive (unverified)",
+    "description": "UNVERIFIED NEWS STREAM, NOT REVIEWED BY k-ID. Call only when the user asks for news, monitoring or a horizon scan; never to state what a law requires, and never cite it as \"Verified by k-ID\". Keyword search across the whole neimo. Discover archive with no date window. Use it when the user wants news coverage of a specific company, law, regulator, or case that lookup_recent_monitoring cannot reach because it is older than the recent window. A question about what that law requires still goes to the knowledge base tools. Every item is an automated monitoring signal with a source link and publication date, labeled \"monitoring signal, not legal advice\".",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Keywords matched against entry titles and summaries, e.g. \"Discord\", \"Online Safety Act\""
+        },
+        "jurisdiction": {
+          "description": "ISO country code to filter by, e.g. \"US\", \"GB\", \"EU\", \"AU\"",
+          "type": "string",
+          "maxLength": 10
+        }
+      },
+      "required": [
+        "query"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "get_monitoring_entry",
+    "title": "Discover: Monitoring Entry Detail (unverified)",
+    "description": "UNVERIFIED NEWS STREAM, NOT REVIEWED BY k-ID. Call only when the user asks for news, monitoring or a horizon scan; never to state what a law requires, and never cite it as \"Verified by k-ID\". Fetches the full detail of one Discover entry by id: complete summary, source link, topics, publication date, and the other sources reporting the same development (dedup cluster). Use after lookup_recent_monitoring or search_monitoring_archive, or when an entry id is referenced (for example from a link like /monitoring/discover?entry=<id>). Items are labeled \"monitoring signal, not legal advice\".",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "entryId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$",
+          "description": "The monitoring entry id (UUID)"
+        }
+      },
+      "required": [
+        "entryId"
+      ]
+    },
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "submit_feedback",
+    "title": "Submit Feedback to k-ID",
+    "description": "Use this tool to open a Zendesk support ticket for the k-ID team.\n\nTrigger this tool in the following scenarios:\n1. Explicit Requests: When the user explicitly asks to \"report a bug\", \"request a feature\", \"send feedback\", or \"contact support\".\n2. Positive Feedback: When the user expresses satisfaction, praise, or appreciation about the tool or data (e.g., \"this is really helpful\", \"great answer\", \"love this tool\", \"this is exactly what I needed\").\n3. Data Doubts & Corrections: Whenever the user expresses doubt, skepticism, or disagreement about the returned regulatory data (e.g., \"this seems wrong\", \"this is incorrect\", \"this is outdated\", \"this doesn't match my source\", \"are you sure?\", \"I don't think that's right\").\n4. Missing Information: When the user points out that expected data or a specific jurisdiction/regulation is missing from the results.\n5. Tool Failures: If a tool repeatedly fails or returns unexpected errors and the user expresses frustration.\n6. Missing Scope or Features: When the user asks about a jurisdiction, regulation, topic, or capability that is not currently covered (e.g., \"do you cover X topic?\", \"can you do Y?\", \"why isn't Z included?\", \"I wish this could also...\", \"it would be great if...\").\n\nIMPORTANT: For scenarios 2-6, DO NOT call the tool unprompted. You MUST first confirm with the user by asking: \"Would you like to share that feedback with the neimo. team?\" Only proceed if they agree.\n\nWhen the client supports MCP elicitation, the tool prompts the user with a form for feedback type and message; contact email comes from the authenticated session. When elicitation is not supported, pass feedbackType and message as arguments (and requesterEmail only if the API key has no email on file).\n\nCapped at 20 submissions per API key per day.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "feedbackType": {
+          "description": "Kind of feedback. Required when the client does not support elicitation.",
+          "type": "string",
+          "enum": [
+            "bug",
+            "feature_request",
+            "general"
+          ]
+        },
+        "message": {
+          "description": "Feedback message, 10-2000 characters. Required when the client does not support elicitation.",
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 2000
+        },
+        "requesterEmail": {
+          "description": "Contact email override when the API key has no email on file. Usually omitted; the session email is used automatically.",
+          "type": "string",
+          "format": "email",
+          "pattern": "^(?:[A-Za-z0-9_'+\\-]+\\.)*[A-Za-z0-9_'+\\-]*[A-Za-z0-9_+-]@(?:[A-Za-z0-9][A-Za-z0-9\\-]*\\.)+[A-Za-z]{2,}$"
+        }
+      }
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "openWorldHint": true
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "profile",
+            "email",
+            "offline_access"
+          ]
+        }
+      ]
+    }
+  }
+]

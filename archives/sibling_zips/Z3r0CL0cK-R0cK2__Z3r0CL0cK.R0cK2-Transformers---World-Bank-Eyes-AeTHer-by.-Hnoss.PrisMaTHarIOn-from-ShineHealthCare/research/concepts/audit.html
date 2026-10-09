@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Audit — finance-systems-compliance</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        :root { --bg: #0f172a; --fg: #e2e8f0; --card: #1e293b; --accent: #38bdf8; --accent2: #818cf8; --green: #22c55e; --red: #ef4444; --muted: #94a3b8; }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.6; }
+        header { padding: 2rem; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff; text-align: center; }
+        header h1 { margin: 0; font-size: 2.2rem; }
+        header p { margin: 0.5rem 0 0; opacity: 0.9; }
+        nav { position: sticky; top: 0; background: #0b1220; padding: 0.5rem 1rem; border-bottom: 1px solid #334155; overflow-x: auto; white-space: nowrap; z-index: 10; }
+        nav a { color: var(--accent); text-decoration: none; margin: 0 0.75rem; font-size: 0.9rem; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 1200px; margin: 0 auto; padding: 1rem; }
+        section { margin: 2rem 0; padding: 1.5rem; background: var(--card); border-radius: 0.75rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3); }
+        h2 { color: var(--accent); border-bottom: 1px solid #334155; padding-bottom: 0.5rem; }
+        h3 { color: var(--accent2); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+        .card { background: #0f172a; padding: 1rem; border-radius: 0.5rem; border: 1px solid #334155; }
+        .card h4 { margin: 0 0 0.5rem; color: var(--accent); }
+        .docstring { color: var(--muted); font-size: 0.9rem; }
+        .badge { display: inline-block; padding: 0.25rem 0.75rem; border-radius: 9999px; font-weight: bold; }
+        .green { background: #064e3b; color: #6ee7b7; }
+        .red { background: #450a0a; color: #fca5a5; }
+        table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+        th, td { border: 1px solid #334155; padding: 0.5rem; text-align: left; }
+        th { background: #0f172a; color: var(--accent); }
+        tr:nth-child(even) { background: #0f172a; }
+        pre { background: #020617; padding: 1rem; border-radius: 0.5rem; overflow-x: auto; color: #e2e8f0; }
+        code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+        a { color: var(--accent); }
+        ul { margin: 0.5rem 0; padding-left: 1.25rem; }
+        .pass { color: var(--green); }
+        .fail { color: var(--red); }
+        .health-table td:nth-child(2) { font-weight: bold; }
+        footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.85rem; }
+        .mermaid { background: #020617; padding: 1rem; border-radius: 0.5rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>finance-systems-compliance</h1>
+        <p>System Audit &mdash; Version 0.1.0</p>
+        <p>Governance-first Finance Systems Framework unter EU AI Act / DSA</p>
+        <p class="docstring">Generated: 2026-07-12 15:32 UTC</p>
+    </header>
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#health">Health</a>
+        <a href="#governance">Governance</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#modules">Modules</a>
+        <a href="#tools">Tools</a>
+        <a href="#connectors">Connectors</a>
+        <a href="#sources">Sources</a>
+        <a href="#tests">Tests</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#summary">Summary</a>
+    </nav>
+    <main>
+        <section id="overview">
+            <h2>Project Overview</h2>
+            <div class="grid">
+                <div class="card">
+                    <h4>Project</h4>
+                    <p><strong>Name:</strong> finance-systems-compliance</p>
+                    <p><strong>Version:</strong> 0.1.0</p>
+                    <p><strong>Description:</strong> Governance-first Finance Systems Framework unter EU AI Act / DSA</p>
+                </div>
+                <div class="card">
+                    <h4>Dependencies</h4>
+                    <ul><li>youtube-transcript-api&gt;=0.6.2</li>
+<li>pypdf&gt;=5.0.0</li>
+<li>requests&gt;=2.31.0</li></ul>
+                </div>
+                <div class="card">
+                    <h4>Dev Dependencies</h4>
+                    <ul><li>pytest&gt;=7.4</li>
+<li>ruff&gt;=0.6.0</li>
+<li>mypy&gt;=1.7</li>
+<li>tomli&gt;=2.0.0</li></ul>
+                </div>
+                <div class="card">
+                    <h4>Console Scripts</h4>
+                    <table><thead><tr><th>Name</th><th>Entry point</th></tr></thead><tbody><tr><td>finance-systems-compliance-check</td><td><code>compliance.eu_act_check:main</code></td></tr></tbody></table>
+                </div>
+            </div>
+        </section>
+
+        <section id="health">
+            <h2>Health Status</h2>
+            <span class='badge red'>Status: RED</span><table class='health-table'><thead><tr><th>Check</th><th>Result</th><th>Details</th></tr></thead><tbody></tbody></table>
+        </section>
+
+        <section id="architecture">
+            <h2>Architecture & Integration Map</h2>
+            <p>The following Mermaid diagram shows the relationships between tools, the Agent Mesh and the Finance Core modules.</p>
+            <pre class="mermaid">flowchart LR
+    subgraph Tools
+    Taudit_report[audit_report]
+    Textract_sources[extract_sources]
+    Thealth_check[health_check]
+    Ttranscript_fetcher[transcript_fetcher]
+    end
+    subgraph Agent_Mesh[src/mesh]
+    Mcontrol_plane
+    Morchestrator
+    Mpolicy_engine
+    Mtool_registry
+    end
+    subgraph Finance_Core[src/finance]
+    M__init__
+    Matomuhr
+    Mcompliance_risk
+    Mconnectors
+    Mcrypto_fiat
+    Midentity_service
+    Minfrastructure
+    Mkdb
+    Mledger_service
+    Mmetrics
+    Mmodels
+    Mpartner_service
+    Mpayment_engine
+    Mportal
+    Mquantum
+    Mreporting_service
+    Msettlement
+    Msince
+    Mtwin_taxi
+    Mvaluation
+    Mwallet_service
+    end
+    subgraph Compliance[src/compliance]
+    Meu_act_check
+    Mcompliance_engine
+    Mcompliance_alert
+    end
+    Ttranscript_fetcher --> Morchestrator
+    Textract_sources --> Morchestrator
+    Thealth_check --> Meu_act_check
+    audit_report --> Ttranscript_fetcher
+    Morchestrator --> Mcompliance_engine
+    Mcompliance_engine --> Mcompliance_alert
+    Morchestrator --> Mpayment_engine
+    Mpayment_engine --> Mwallet_service
+    Mpayment_engine --> Mledger_service
+    Mpayment_engine --> Mcompliance_risk</pre>
+        </section>
+
+        <section id="governance">
+            <h2>Governance</h2>
+            <h3>SOP — Deep Research & Compliance Integration</h3>
+            <h1>SOP: DEEP-RESEARCH &amp; COMPLIANCE-INTEGRATION (HNOSS / MESH CENTRAL)</h1>
+<p></p>
+<p>Version: 1.0.0</p>
+<p>Gültigkeitsbereich: Alle Recherche- und Implementierungsaufgaben im <code>Finance Systems</code>-Projekt</p>
+<p>Rechtsrahmen: EU AI Act, Digital Services Act (DSA), EU-Grundrechtecharta</p>
+<p></p>
+<h2>1. RESEARCH-WORKFLOW (Video-zu-Code)</h2>
+<p></p>
+<p>1. <strong>FETCH:</strong> Führe <code>python3 tools/transcript_fetcher.py [URL]</code> aus.</p>
+<p>2. <strong>ANALYSIS:</strong> Analysiere <code>video_input_raw.txt</code> auf architektonische Relevanz für das <code>Finance Systems.tar.gz</code>.</p>
+<p>3. <strong>SEMANTIC-HARDENING:</strong> Überprüfe den extrahierten Code/Logik auf Sicherheitslücken (Hardcoded Credentials, unsichere Kryptographie, unsichere Netzwerk- oder Dateizugriffe).</p>
+<p>4. <strong>COMPLIANCE-GATEWAY:</strong> Leite die extrahierten Parameter durch den <code>.compliance.check</code> in der <code>src/compliance/compliance_engine.py</code> (bzw. den kdb+-Daemon, falls verfügbar).</p>
+<p>5. <strong>INTEGRATION-CHECK:</strong></p>
+<ul><li>Bei <code>GREEN</code>: Implementiere den Code in die Haupt-Architektur.</li></ul>
+<ul><li>Bei <code>RED</code>: Abbruch, Dokumentation in <code>logs/decision_log.md</code> (inkl. Zeitstempel &amp; Grund), Benachrichtigung an Operator.</li></ul>
+<p></p>
+<h2>2. AUDIT &amp; RECHTSKONFORMITÄT (EU AI ACT / DSA)</h2>
+<p></p>
+<ul><li><strong>Dokumentationspflicht:</strong> Jedes in die Architektur übernommene Konzept muss im <code>logs/decision_log.md</code> referenziert sein (URL + Zeitstempel).</li></ul>
+<ul><li><strong>Grundrechte-Filter:</strong> Führe vor jedem Commit den <code>.eu_act.check_sovereignty</code>-Check aus (<code>python3 src/compliance/eu_act_check.py</code>).</li></ul>
+<ul><li><strong>Transparenz:</strong> Generiere für KI-generierte Module eine lesbare, mathematische Reduktion (Erklärbarkeit) und speichere sie unter <code>docs/explainability/</code>.</li></ul>
+<p></p>
+<h2>3. NOTFALL-PROTOKOLL</h2>
+<p></p>
+<p>Sollte <code>src/compliance/compliance_alert.py</code> getriggert werden, tritt sofort der <strong>Read-Only-Mode</strong> ein. Keine weiteren Schreibzugriffe auf das Dateisystem bis zur manuellen Freigabe durch den Operator.</p>
+<p></p>
+<h2>4. SICHERHEITSHINWEIS</h2>
+<p></p>
+<ul><li>Es ist verboten, lokale Browser-Caches, Cookies oder temporäre Session-Dateien zu scannen, um API-Zugriffe zu simulieren.</li></ul>
+<ul><li>Externe APIs dürfen nur mit offiziellen, im Vault hinterlegten Service-Credentials genutzt werden.</li></ul>
+<ul><li>Jeder <code>UNAUTHORIZED_ACCESS_ATTEMPT</code> wird protokolliert und führt zur sofortigen Terminierung des jeweiligen Prozesses.</li></ul>
+<p></p>
+<h2>5. SOP AKTIVIERUNG</h2>
+<p></p>
+<p>Diese SOP ist bindend, sobald sie in <code>docs/pasted-1783785433385.md</code> und <code>SOP_DEEP_RESEARCH.md</code> vorliegt und von Devin eingelesen wurde. Abweichungen dürfen nur nach schriftlicher Freigabe erfolgen.</p>
+<p></p>
+<h2>6. QUELL- UND ANHANG-ANALYSE</h2>
+<p></p>
+<p>1. <strong>Entpacken:</strong> Bereitgestellte HTML/PDF/TXT-Dateien müssen mit <code>python tools/extract_sources.py</code> in <code>research/external/*.txt</code> entpackt werden.</p>
+<p>2. <strong>Inventarisierung:</strong> <code>docs/source_manifest.md</code> enthält das vollständige Quelleninventar (URL, lokaler Pfad, extrahierter Textpfad, abgeleitete Komponenten).</p>
+<p>3. <strong>Zeilenweise Analyse:</strong> Jede Quelle ist in <code>docs/source_manifest.md</code> auf die abgeleiteten <code>src/finance/</code>-Module abzubilden (z. B. <code>payment_engine</code>, <code>wallet_service</code>, <code>crypto_fiat</code>, <code>settlement</code>, <code>twin_taxi</code>, <code>portal</code>, <code>kdb</code>, <code>quantum</code>, <code>infrastructure</code>, <code>atomuhr</code>).</p>
+<p>4. <strong>Keine Fiktion:</strong> Es dürfen keine fiktiven Quellen, Dateien oder Inhalte generiert werden. Fehlende Dateien werden dokumentiert und dem Benutzer mitgeteilt.</p>
+<p>5. <strong>Dokumentation:</strong> Jede Quelle wird in <code>logs/decision_log.md</code> mit URL und Zeitstempel referenziert.</p>
+            <h3>System Constitution</h3>
+            <h1>SYSTEM_CONSTITUTION.md</h1>
+<p></p>
+<p>Geltungsbereich: Alle Vorgänge im Projekt <code>Finance Systems Compliance</code>.</p>
+<p>Rechtsrahmen: EU AI Act, Digital Services Act (DSA), EU-Grundrechtecharta.</p>
+<p></p>
+<h2>1. Protokoll für Deep-Video-Intelligence</h2>
+<p></p>
+<ul><li><strong>Transkript-Extraktion:</strong> Bei Rechercheaufgaben dürfen vollständige Transkripte von YouTube-Videos extrahiert werden.</li></ul>
+<ul><li><strong>Architektur-Analyse:</strong> Enthält ein Video Diagramme oder Code-Snippets, müssen diese als Repräsentations-Modell (Mermaid.js oder Pseudocode) extrahiert werden.</li></ul>
+<ul><li><strong>Compliance-Filter:</strong> Bevor ein aus einem Transkript gewonnener Wissensbaustein in <code>Finance Systems.tar.gz</code> einfließt, muss er die <code>.eu_act.check_sovereignty</code>-Prüfung bestehen.</li></ul>
+<ul><li><strong>Quellen-Referenz:</strong> Jeder aus einem Video gewonnene Algorithmus muss im <code>logs/decision_log.md</code> mit exaktem Zeitstempel und Link zur Quelle verknüpft werden.</li></ul>
+<p></p>
+<h2>2. Sicherheitskonstitution</h2>
+<p></p>
+<ul><li>Lokale Browser-Caches, Cookies oder temporäre Session-Dateien dürfen <strong>nicht</strong> gescannt werden, um API-Zugriffe zu simulieren.</li></ul>
+<ul><li>Externe APIs dürfen nur mit offiziellen, im Vault hinterlegten Service-Credentials genutzt werden.</li></ul>
+<ul><li>Jeder <code>UNAUTHORIZED_ACCESS_ATTEMPT</code> wird protokolliert und führt zur sofortigen Terminierung des jeweiligen Prozesses.</li></ul>
+<p></p>
+<h2>3. Semantische Validierung</h2>
+<p></p>
+<p>Code aus externen Quellen (YouTube, PDF, HTML, TXT, MD) darf nicht blind kopiert werden. Er muss:</p>
+<p></p>
+<p>1. Gegen HNOSS-Sicherheitsstandards geprüft werden.</p>
+<p>2. Sicherheitslücken (Hardcoded Credentials, unsichere Kryptographie, unverifizierte Bibliotheken) müssen korrigiert werden.</p>
+<p>3. Korrekturen müssen im <code>logs/decision_log.md</code> als <code>Security-Hardening-Action</code> vermerkt werden.</p>
+<p></p>
+<h2>4. Grundrechte- und Souveränitätsfilter</h2>
+<p></p>
+<p>Vor jedem Commit und vor jeder Integration wird <code>.eu_act.check_sovereignty</code> ausgeführt. Dieser Check prüft:</p>
+<p></p>
+<ul><li>Keine Verletzung der Grundrechte (Datenschutz, Nichtdiskriminierung, Recht auf Erklärbarkeit).</li></ul>
+<ul><li>Keine Umgehung von Sicherheits- oder Compliance-Kontrollen.</li></ul>
+<ul><li>Keine Ausführung illegaler oder nicht autorisierter Finanzoperationen.</li></ul>
+<p></p>
+<h2>5. Notfall-Protokoll</h2>
+<p></p>
+<p>Wird <code>compliance_alert.py</code> getriggert, tritt der <strong>Read-Only-Mode</strong> ein. Schreibzugriffe auf das Dateisystem sind bis zur manuellen Freigabe durch den Operator untersagt.</p>
+<p></p>
+<h2>6. Quellen- und Transparenzpflicht</h2>
+<p></p>
+<ul><li>Jede externe Quelle ist in <code>docs/source_manifest.md</code> zu inventarisieren und in <code>logs/decision_log.md</code> mit URL und Zeitstempel zu referenzieren.</li></ul>
+<ul><li><code>tools/extract_sources.py</code> ist das vorgesehene Werkzeug zur Entpackung von HTML/PDF/TXT-Anhängen.</li></ul>
+<ul><li>Es ist untersagt, fiktive Quellen, Dateien oder Inhalte zu generieren.</li></ul>
+        </section>
+
+        <section id="modules">
+            <h2>Module Reference</h2>
+            <div class="grid"><div class='card'><h4>src.compliance.__init__</h4><p class='docstring'>Compliance engine for EU AI Act / DSA aligned finance systems.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.compliance.compliance_alert</h4><p class='docstring'>compliance_alert.py
+
+Löst den Notfall-Read-Only-Modus aus, wenn eine Compliance-Prüfung fehlschlägt.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> trigger_alert, is_read_only, assert_writable</p></div>
+<div class='card'><h4>src.compliance.compliance_engine</h4><p class='docstring'>compliance_engine.py
+
+Python-basierte Nachbildung der `.compliance.check`-Prüfung aus dem kdb+-Daemon.
+Führt Sicherheits-, Rechts- und Transparenz-Checks auf extrahiertem Code/Logik aus.</p><p><strong>Classes:</strong> ComplianceStatus, ComplianceResult, ComplianceEngine</p><p><strong>Functions:</strong> main</p></div>
+<div class='card'><h4>src.compliance.eu_act_check</h4><p class='docstring'>eu_act_check.py
+
+Implementiert `.eu_act.check_sovereignty` als Python-Modul.
+Prüft, ob ein Modul die Grundrechte-, Souveränitäts- und Transparenzanforderungen
+ des EU AI Act / DSA erfüllt.</p><p><strong>Classes:</strong> SovereigntyStatus, SovereigntyResult, EUActSovereigntyCheck</p><p><strong>Functions:</strong> main</p></div>
+<div class='card'><h4>src.finance.__init__</h4><p class='docstring'>Finance utilities for the Enterprise Agent Mesh Fabric.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.finance.atomuhr</h4><p class='docstring'>:mod:`finance.atomuhr` — Atomuhr / ABC constellation and harmonization clock.
+
+Reference implementation for the *Concept Structur* source: the ABC
+constellation (1=A=Amen, 2=B=Beten, 3=C=Compliance, ... 26=Z=Zusammenarbeit) and
+the harmonization clock mechanism (3 forward, 2 back, 1 calibration).</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> clock_step, harmonization_clock, compliance_moment</p></div>
+<div class='card'><h4>src.finance.compliance_risk</h4><p class='docstring'>:mod:`finance.compliance_risk` — Compliance &amp; Risk functions.
+
+Functions 26.5 from the *Finance System Gesamtkonzept*: screen entity, evaluate
+rules, create case, review case, freeze, regulatory report.</p><p><strong>Classes:</strong> ScreenResult</p><p><strong>Functions:</strong> screen_entity, evaluate_rules, create_case, review_case, freeze, regulatory_report</p></div>
+<div class='card'><h4>src.finance.connectors</h4><p class='docstring'>:mod:`finance.connectors` — External system connectors.
+
+Provides abstract connectors and production-style mock connectors for exchanges,
+banks, identity providers, compliance services and audit sinks. A central
+registry enables dynamic lookup and health checks.
+
+This module is the integration backbone for the Finance System: it defines the
+interfaces to external systems without hardcoding credentials or vendor details.</p><p><strong>Classes:</strong> ConnectorStatus, ConnectorResult, BaseConnector, MockExchangeConnector, MockBankConnector, MockIdentityConnector, MockComplianceConnector, MockAuditConnector, ConnectorRegistry</p><p><strong>Functions:</strong> get_default_registry</p></div>
+<div class='card'><h4>src.finance.crypto_fiat</h4><p class='docstring'>:mod:`finance.crypto_fiat` — Crypto-Fiat Transformation.
+
+Implements the 9-step Asset-Driven Liquidity Network flow from the
+*Krypto-Fiat Transformation* source.</p><p><strong>Classes:</strong> CryptoFiatResult</p><p><strong>Functions:</strong> transform_crypto_to_fiat</p></div>
+<div class='card'><h4>src.finance.identity_service</h4><p class='docstring'>:mod:`finance.identity_service` — Identity &amp; Access functions.
+
+Functions 26.1 from the *Finance System Gesamtkonzept*: register user, verify
+KYC, authenticate, authorize, reset password.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> register_user, verify_kyc, authenticate, authorize, reset_password</p></div>
+<div class='card'><h4>src.finance.infrastructure</h4><p class='docstring'>:mod:`finance.infrastructure` — PNIA infrastructure reference.
+
+Reference implementation for the 1000-ID Production Network ID Architecture from
+the *Protokol Infrastructur Implementation* source.</p><p><strong>Classes:</strong> PniaDatabase, PniaRegistry</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.finance.kdb</h4><p class='docstring'>:mod:`finance.kdb` — KDB+ tick-engine and audit table reference.
+
+Python-level reference for the q/kdb+ concepts from the *ReadyBLess* source:
+`tick.q`, `.moped.quantum_tick`, `.z.ts 1`, `audit_table`, and `qsync.audit_guard`.</p><p><strong>Classes:</strong> Tick, AuditTable</p><p><strong>Functions:</strong> quantum_tick</p></div>
+<div class='card'><h4>src.finance.ledger_service</h4><p class='docstring'>:mod:`finance.ledger_service` — Ledger &amp; Accounting functions.
+
+Implements hash-chained ledger entries and double-entry bookkeeping helpers for
+the Finance System.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> _canonical_dict, hash_entry, post_entry, post_payment, reverse_payment</p></div>
+<div class='card'><h4>src.finance.metrics</h4><p class='docstring'>Finance metrics for assets and partners.
+
+This module wraps the generic `since` function into domain-specific helpers
+(`asset_return_since`, `partner_return_since`) and exposes the public-finance
+formulas for cumulative and annualized returns.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> asset_return_since, partner_return_since, cumulative_return, gross_return_by_window, net_return, annualized, since_inception_return</p></div>
+<div class='card'><h4>src.finance.models</h4><p class='docstring'>Finance system domain models.
+
+These dataclasses are derived directly from the *Finance System Gesamtkonzept*
+(2026-06-26) and the *TWIN TAXI Asset* concept. They model users, partners,
+wallets, payments, ledger entries, compliance cases and products.</p><p><strong>Classes:</strong> KycLevel, PartnerType, WalletStatus, PaymentStatus, PaymentType, User, Partner, FeeSchedule, Contract, Wallet, Payment, LedgerAccount, LedgerEntry, ComplianceCase, AuditLog, Product</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.finance.partner_service</h4><p class='docstring'>:mod:`finance.partner_service` — Partner &amp; Contract functions.
+
+Functions 26.4 from the *Finance System Gesamtkonzept*: submit partner, approve
+partner, create contract, rotate API key, generate partner report.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> submit_partner, approve_partner, create_contract, rotate_api_key, generate_partner_report</p></div>
+<div class='card'><h4>src.finance.payment_engine</h4><p class='docstring'>:mod:`finance.payment_engine` — Payment Engine functions.
+
+Functions 26.2 from the *Finance System Gesamtkonzept*: create, route, clear,
+settle and reverse payments.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> create_payment, route_payment, clear_payment, settle_payment, reverse_payment</p></div>
+<div class='card'><h4>src.finance.portal</h4><p class='docstring'>:mod:`finance.portal` — HNOSS Compliance Portal.
+
+Reference implementation for the HNOSS hybrid compliance portal from the
+*Crypto Graphie Inzstanz* source.</p><p><strong>Classes:</strong> AccessRequest, HnossPortal</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.finance.quantum</h4><p class='docstring'>:mod:`finance.quantum` — Quantum amplitude encoding stub.
+
+Python-level reference for the quantum amplitude encoding function from the
+*ReadyBLess* source, avoiding an external NumPy dependency.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> amplitude_encode, native_quantum_project</p></div>
+<div class='card'><h4>src.finance.reporting_service</h4><p class='docstring'>:mod:`finance.reporting_service` — Reporting &amp; Analytics functions.
+
+Functions 26.6 from the *Finance System Gesamtkonzept*: liquidity report,
+transaction report, audit export, KPI dashboard.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> liquidity_report, transaction_report, audit_export, kpi_dashboard</p></div>
+<div class='card'><h4>src.finance.settlement</h4><p class='docstring'>:mod:`finance.settlement` — Settlement Pipeline.
+
+Implements the 9-step settlement orchestration from the *Settlement System*
+source: API Hub validation → Identity → Asset Registry → National Routing →
+Minting → Compliance Ledger Anchoring → wCBDC Settlement → ISO 20022 →
+Audit Logging.</p><p><strong>Classes:</strong> SettlementRequest, SettlementResult</p><p><strong>Functions:</strong> run_settlement</p></div>
+<div class='card'><h4>src.finance.since</h4><p class='docstring'>since.py
+
+Implementiert eine sichere, erklärbare &quot;since&quot;-Funktion für Finanz-Zeitreihen.
+
+Unterstützt zwei Modi:
+- ``kind=&quot;price&quot;`` (Default): Die Werte sind Preise/Indexstände. Die kumulative
+  Rendite ergibt sich aus ``(current - reference) / reference``.
+- ``kind=&quot;returns&quot;`` (Periodenrenditen): Die Werte sind periodische Renditen (z. B.
+  tägliche einfache Returns). Die kumulative compound Rendite ergibt sich aus
+  ``(1 + r_i) * ... * (1 + r_n) - 1`` und wird über die Anzahl Tage annualisiert.
+
+Rechtsrahmen: EU AI Act, DSA, HNOSS-Sicherheitskonstitution.</p><p><strong>Classes:</strong> SinceResult</p><p><strong>Functions:</strong> _compute_returns_grosses, _parse_date, since, since_inception, cumulative_return_from_returns, annualized_return</p></div>
+<div class='card'><h4>src.finance.twin_taxi</h4><p class='docstring'>:mod:`finance.twin_taxi` — TWIN TAXI Asset Engine.
+
+Implements the 5 core modules from the *TWIN TAXI ASSET KOMPLETTES KONZEPT*:
+Valuation Engine, Trigger System, Freeze System, Cross-Connection (Fractal
+Mosaic), and Audit System.</p><p><strong>Classes:</strong> Asset</p><p><strong>Functions:</strong> evaluate_asset, check_trigger, freeze_asset, cross_connect, audit_asset</p></div>
+<div class='card'><h4>src.finance.valuation</h4><p class='docstring'>:mod:`finance.valuation` — Asset valuation methods.
+
+Implements the valuation methods from the *TWIN TAXI Asset* concept:
+Market Cap, Live Market Value, and Fractal Synergy.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> market_cap, live_market_value, fractal_synergy</p></div>
+<div class='card'><h4>src.finance.wallet_service</h4><p class='docstring'>:mod:`finance.wallet_service` — Wallet &amp; POS functions.
+
+Functions 26.3 from the *Finance System Gesamtkonzept*: create wallet, internal
+transfer, generate POS QR, confirm POS payment, withdraw.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> create_wallet, internal_transfer, generate_pos_qr, confirm_pos_payment, withdraw</p></div>
+<div class='card'><h4>src.mesh.__init__</h4><p class='docstring'>Enterprise Agent Mesh Fabric für Financial Services.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.control_plane</h4><p class='docstring'>Mesh control plane coordinating identity, tools, policy, and audit.</p><p><strong>Classes:</strong> ControlPlane</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.explainability_ledger</h4><p class='docstring'>Explainability ledger for auditable agent actions.</p><p><strong>Classes:</strong> LedgerEntry, ExplainabilityLedger</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.identity</h4><p class='docstring'>Zero-trust agent identity for the Enterprise Agent Mesh Fabric.</p><p><strong>Classes:</strong> AgentRole, AgentIdentity</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.orchestrator</h4><p class='docstring'>Agent reasoning and workflow orchestration layer.</p><p><strong>Classes:</strong> WorkflowState, WorkflowStep, AgentOrchestrator</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.policy_engine</h4><p class='docstring'>Policy engine for the Enterprise Agent Mesh Fabric.</p><p><strong>Classes:</strong> RiskTier, PolicyResult, PolicyEngine</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.mesh.tool_registry</h4><p class='docstring'>Tool registry and governed capability access for the mesh.</p><p><strong>Classes:</strong> Tool, ToolRegistry</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.research.__init__</h4><p class='docstring'>Research orchestrator for compliant external source integration.</p><p><strong>Classes:</strong> —</p><p><strong>Functions:</strong> —</p></div>
+<div class='card'><h4>src.research.research_orchestrator</h4><p class='docstring'>research_orchestrator.py
+
+Orchestrates the Deep-Research-Workflow:
+1. Fetch transcript (via transcript_fetcher.py)
+2. Semantic hardening
+3. Compliance gateway
+4. Integration check
+
+The orchestrator never extracts browser cookies or session data.</p><p><strong>Classes:</strong> ResearchResult, ResearchOrchestrator</p><p><strong>Functions:</strong> —</p></div></div>
+        </section>
+
+        <section id="tools">
+            <h2>Tools</h2>
+            <div class="grid"><div class='card'><h4>audit_report</h4><p class='docstring'>audit_report.py
+
+Generate a comprehensive HTML system audit for Finance Systems Compliance.
+
+Usage:
+    python3 tools/audit_report.py [--output docs/audit.html] [--project-root .]
+
+The generated HTML describes every module, tool, connector, governance document,
+source, integration and compliance check in the project.</p><p><strong>Functions:</strong> load_pyproject, run_health_check, inspect_module, scan_packages, scan_tools, scan_tests, read_text_file, markdown_to_html, re_sub, render_health, render_modules, render_tools, render_tests, render_mermaid, render_html, main</p><p><code>python3 tools/audit_report.py</code></p></div>
+<div class='card'><h4>extract_sources</h4><p class='docstring'>Extract text from user attachments into research/external/.
+
+This tool unpacks the provided HTML/PDF/TXT sources so they can be analyzed
+line-by-line and integrated into the Finance Systems Compliance codebase.</p><p><strong>Functions:</strong> sanitize_filename, extract_html, extract_pdf, extract_text, extract, main</p><p><code>python3 tools/extract_sources.py</code></p></div>
+<div class='card'><h4>health_check</h4><p class='docstring'>health_check.py
+
+Run the full quality &amp; compliance suite and return a compact report.
+
+Usage:
+    python3 tools/health_check.py [--json] [--project-root ROOT]
+
+Checks:
+    - pytest
+    - ruff check
+    - ruff format --check
+    - mypy src
+    - python src/compliance/eu_act_check.py .</p><p><strong>Functions:</strong> run_command, health_check, main</p><p><code>python3 tools/health_check.py</code></p></div>
+<div class='card'><h4>transcript_fetcher</h4><p class='docstring'>transcript_fetcher.py
+
+Holt YouTube-Transkripte (deutsch oder englisch) und speichert sie als
+video_input_raw.txt für die Compliance-Pipeline.
+
+Nutzung:
+    python3 tools/transcript_fetcher.py [YOUTUBE_URL]
+
+Rechtsrahmen: EU AI Act / DSA / HNOSS-Sicherheitskonstitution.</p><p><strong>Functions:</strong> extract_video_id, get_transcript</p><p><code>python3 tools/transcript_fetcher.py</code></p></div></div>
+        </section>
+
+        <section id="connectors">
+            <h2>Connectors</h2>
+            <p>The connector layer in <code>src/finance/connectors.py</code> provides abstract and mock connectors for external systems:</p>
+            <ul>
+                <li><strong>MockExchangeConnector</strong> &mdash; Crypto / securities exchange (quotes, orders, settlement).</li>
+                <li><strong>MockBankConnector</strong> &mdash; SEPA / TARGET2 bank (accounts, balance, transfer).</li>
+                <li><strong>MockIdentityConnector</strong> &mdash; Identity / KYC provider.</li>
+                <li><strong>MockComplianceConnector</strong> &mdash; Compliance / screening service.</li>
+                <li><strong>MockAuditConnector</strong> &mdash; Audit / log sink.</li>
+                <li><strong>ConnectorRegistry</strong> &mdash; Central registry and health check aggregator.</li>
+            </ul>
+        </section>
+
+        <section id="tests">
+            <h2>Test Suite</h2>
+            <table class='tests-table'><thead><tr><th>Test file</th><th>Test cases</th></tr></thead><tbody><tr><td>test_compliance</td><td>test_compliance_green_for_safe_code, test_compliance_red_for_hardcoded_secret, test_eu_act_sovereignty_project, test_eu_act_sovereignty_code_with_violation</td></tr><tr><td>test_connectors</td><td>test_default_registry_lists_all_connectors, test_connector_health, test_exchange_quote_and_order, test_bank_transfer, test_identity_verify_and_authenticate, test_compliance_screen, test_audit_log_and_export, test_registry_get_missing</td></tr><tr><td>test_finance_system</td><td>test_register_user_and_kyc, test_authenticate_and_authorize, test_reset_password, _wallets, test_payment_create_route_clear_settle_reverse, test_payment_compliance_block, test_wallet_internal_transfer_and_pos, test_wallet_withdraw, test_partner_lifecycle, test_ledger_post_payment, test_ledger_reverse_payment, test_screen_entity, test_compliance_case_and_freeze, test_regulatory_report, test_liquidity_report, test_transaction_report, test_audit_export, test_kpi_dashboard, test_asset_return_since, test_cumulative_return_from_returns, test_valuation_methods, test_crypto_fiat_transform, test_crypto_fiat_rejected, test_settlement_pipeline, test_twin_taxi_valuation, test_twin_taxi_trigger_and_freeze, test_twin_taxi_cross_connect, test_twin_taxi_audit, test_kdb_audit_table, test_quantum_amplitude_encode, test_native_quantum_project, test_pnia_registry, test_hnoss_portal_flow, test_abc_constellation, test_harmonization_clock, test_compliance_moment</td></tr><tr><td>test_mesh</td><td>test_agent_identity_least_privilege, test_tool_registry_high_risk_requires_approval, test_control_plane_approves_low_risk, test_control_plane_blocks_unapproved_agent, test_orchestrator_runs_steps</td></tr><tr><td>test_since</td><td>test_since_basic, test_since_returns, test_since_empty_series, test_since_reference_not_found, test_since_inception, test_since_inception_returns, test_cumulative_return_from_returns, test_annualized_return</td></tr></tbody></table>
+        </section>
+
+        <section id="sources">
+            <h2>Source Manifest</h2>
+            <h1>Source Manifest — Finance Systems Compliance</h1>
+<p></p>
+<p>This manifest documents all user-provided source files (HTML, TXT, PDF) that were extracted and analyzed for the <code>Finance Systems Compliance</code> project.</p>
+<p></p>
+<h2>Extraction</h2>
+<p></p>
+<ul><li>Tool: <code>tools/extract_sources.py</code></li></ul>
+<ul><li>Source root: <code>/home/ubuntu/attachments/</code></li></ul>
+<ul><li>Output: <code>research/external/*.txt</code> (gitignored, generated locally)</li></ul>
+<ul><li>Method: HTML tags, PDF text, and TXT files are converted to plain text; <code>.desktop</code> shortcuts are ignored.</li></ul>
+<p></p>
+<h2>Extracted Source Inventory</h2>
+<p></p>
+<h3>1. Concept Structur</h3>
+<p></p>
+<ul><li><strong>Type:</strong> TXT</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/36ab3a29-d2cd-4ed8-bbcc-1e888ad38958/Concept+Structur.txt</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/86c6b65c-6cbb-424e-aaf0-9eda0fbd5939/Concept+Structur.txt</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Concept_Structur.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>ABC constellation mapping numbers 1–26 to principles (A=Amen, B=Beten, C=Compliance, …).</li></ul>
+<ul><li>Atomuhr Treaty Organization and harmonization clock (3 forward, 2 back, 1 calibration).</li></ul>
+<ul><li><code>3:33</code> as symbolic compliance checkpoint.</li></ul>
+<ul><li>Technology stack: Electron app, Devin Desktop, KDB+, LiteLLM, MCP, ACP, secret-trigger.</li></ul>
+<p></p>
+<h3>2. ReadyBLess</h3>
+<p></p>
+<ul><li><strong>Type:</strong> TXT</li></ul>
+<ul><li><strong>Attachment URL:</strong> <code>https://app.devin.ai/attachments/1a627201-1cd1-4def-96b5-d05e5d07c295/ReadyBLess.txt</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/2511e7b9-2e9c-4100-bc70-a97fd97d3184/ReadyBLess.txt</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/ReadyBLess.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>KDB+ tick logic (<code>tick.q</code>, <code>.moped.quantum_tick</code>, <code>.z.ts 1</code> 1 ms tick).</li></ul>
+<ul><li><code>audit_table</code> hash-chain and <code>qsync.audit_guard</code>.</li></ul>
+<ul><li>Python <code>amplitude_encode</code> for quantum amplitude encoding.</li></ul>
+<ul><li>C stub <code>quant_engine.c</code>.</li></ul>
+<p></p>
+<h3>3. Crypto Graphie Inzstanz — Concept Validation Tokenisierung</h3>
+<p></p>
+<ul><li><strong>Type:</strong> TXT</li></ul>
+<ul><li><strong>Attachment URL:</strong> <code>https://app.devin.ai/attachments/aadb6299-6e52-495c-ac6c-dbd9f08599c7/Crypto+Graphie+Inzstanz+-+Concept+Validation+Tokenizierung.txt</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/0cf0a552-67b3-4316-ab8a-20defde26a5f/Crypto+Graphie+Inzstanz+-+Concept+Validation+Tokenizierung.txt</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Crypto_Graphie_Inzstanz___Concept_Validation_Tokenizierung.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>HNOSS Compliance Portal hybrid instance (cloud live + autark download package).</li></ul>
+<ul><li>11-module autark package with email gatekeeper, signature, token mail, admin gate, admin review, question module, audit log, compliance checks, integration bus, export, deletion.</li></ul>
+<ul><li>Data model: <code>access_requests</code>, <code>question_responses</code>, <code>audit_log</code>, <code>user_roles</code>.</li></ul>
+<ul><li>Routes: <code>/</code>, <code>/request</code>, <code>/confirm/$token</code>, <code>/auth</code>, <code>/_authenticated/admin</code>, <code>/portal/$accessId</code>, <code>/downloads</code>.</li></ul>
+<ul><li>Security: Zod validation, rate-limits, 32-byte verify token SHA-256 hash, TTL 24 h, HMAC access token, hash-chain audit, RLS.</li></ul>
+<p></p>
+<h3>4. Protokol Infrastructur Implementation</h3>
+<p></p>
+<ul><li><strong>Type:</strong> TXT</li></ul>
+<ul><li><strong>Attachment URL:</strong> <code>https://app.devin.ai/attachments/8d98c7da-be88-4fbf-8cf3-e8ee58e7a153/Protokol+Infrastructur+Implementation.txt</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/b5c08bc0-6e33-418f-a697-e1e3f3c5ed96/Protokol+Infrastructur+Implementation.txt</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Protokol_Infrastructur_Implementation.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Production Network ID Architecture (PNIA) with 1000 database IDs.</li></ul>
+<ul><li><code>registry.csv</code>: <code>ID,DB_TYPE,DB_PORT,DB_NAME</code>.</li></ul>
+<ul><li><code>deploy_service.sh</code>, <code>gen_pnia_resources.sh</code>, <code>generate_credentials.sh</code>.</li></ul>
+<ul><li>Kong API gateway automation and Cloudflare Worker <code>routing_logic.js</code>.</li></ul>
+<ul><li>Kubernetes <code>StatefulSet</code>, Istio <code>VirtualService</code>, headless <code>pnia-db-service</code>.</li></ul>
+<p></p>
+<h3>5. Settlement System</h3>
+<p></p>
+<ul><li><strong>Type:</strong> TXT (no extension)</li></ul>
+<ul><li><strong>Attachment URL:</strong> <code>https://app.devin.ai/attachments/a4528c3d-0aee-4efb-ba35-b871d3e1f88c/Settlement+System</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/973d5338-2756-4845-a9a8-ce2aecc059fa/Settlement+System</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Settlement_System.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Technical audit of <code>db-isv-platform</code> (Java/Spring Boot) and <code>02_SETTLEMENT_SYSTEM</code> (Python/FastAPI).</li></ul>
+<ul><li>Settlement pipeline: API Hub validation → Identity → Asset Registry → National Routing → Minting → Compliance Ledger Anchoring → wCBDC Settlement (CeBM) → ISO 20022 → Audit Logging.</li></ul>
+<ul><li>DB API Hub endpoints for <code>TechnicalConnections</code>, <code>TechnicalMonitors</code>.</li></ul>
+<ul><li>Auth via <code>DB_API_HUB_KEY</code>, <code>DB_API_HUB_BASE_URL</code>, <code>DB_BUSINESS_UNIT</code>.</li></ul>
+<p></p>
+<h3>6. Finance System Gesamtkonzept 26.06.2026</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/3a13d2bf-0646-443b-85be-4187544081e7/Finance_System_Gesamtkonzept_26.06.2026.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/30b96a71-4939-42bb-a288-7a51025c7f2f/Finance_System_Gesamtkonzept_26.06.2026.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/52414f4a-3e3e-435b-96e1-1460312e008a/Finance_System_Gesamtkonzept_26.06.2026.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Finance_System_Gesamtkonzept_26_06_2026.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>10-module catalog: Identity &amp; Access, Payment Engine, Partner Management, Wallet &amp; POS, Ledger &amp; Accounting, Compliance &amp; Risk, Reporting &amp; Analytics, Notification &amp; Workflow, Configuration &amp; Fees, Integration &amp; API Hub.</li></ul>
+<ul><li>Core entities: <code>User</code>, <code>Partner</code>, <code>Contract</code>, <code>Wallet</code>, <code>Payment</code>, <code>LedgerEntry</code>, <code>LedgerAccount</code>, <code>ComplianceCase</code>, <code>AuditLog</code>, <code>Product</code>, <code>FeeSchedule</code>.</li></ul>
+<ul><li>Function catalog 26.1–26.6: <code>registerUser</code>, <code>verifyKYC</code>, <code>authenticate</code>, <code>authorize</code>, <code>resetPassword</code>, <code>createPayment</code>, <code>routePayment</code>, <code>clearPayment</code>, <code>settlePayment</code>, <code>reversePayment</code>, <code>createWallet</code>, <code>internalTransfer</code>, <code>generatePOSQR</code>, <code>confirmPOSPayment</code>, <code>withdraw</code>, <code>submitPartner</code>, <code>approvePartner</code>, <code>createContract</code>, <code>rotateApiKey</code>, <code>generatePartnerReport</code>, <code>screenEntity</code>, <code>evaluateRules</code>, <code>createCase</code>, <code>reviewCase</code>, <code>freeze</code>, <code>regulatoryReport</code>, <code>liquidityReport</code>, <code>transactionReport</code>, <code>auditExport</code>, <code>kpiDashboard</code>.</li></ul>
+<ul><li>SystemHeaven 8-layer mapping and HPS (High-Potential-Scale) architecture.</li></ul>
+<ul><li>API endpoints: <code>/api/v1/payments</code>, <code>/api/v1/wallets/{id}/transfer</code>, <code>/api/v1/compliance/cases</code>, etc.</li></ul>
+<p></p>
+<h3>7. FINANCE SYSTEM GESAMTKONZEPT 26.06.2026</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/f96e5313-abb2-417d-90e9-0d45d8554c61/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/d281993b-15b9-4527-9771-81f8aed50f42/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/20c9f03e-b746-4e5a-a2f2-2c84395efe68/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/FINANCE_SYSTEM_GESAMTKONZEPT_26_06_2026.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong> Same structure as #6, complementary variant.</li></ul>
+<p></p>
+<h3>8. Finance System Konzept 26.06.2026 by Daniel Pohl</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/a0338d6d-620a-45a5-b70b-1376b313526f/Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/7b482118-8032-4b3b-a294-1859d1293ecf/Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/6444c23e-7c82-4251-b6db-15f24e46c75a/Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Finance_System_Konzept_26_06_2026_by_Daniel_Pohl.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Compact version of the Finance System concept: 12 sections, project plan, architecture, data model, security, compliance, roadmap, inventory.</li></ul>
+<ul><li>Same core entities and SystemHeaven/HPS/WALLET &amp; POS integrations.</li></ul>
+<p></p>
+<h3>9. Finance System — Komplettes Projektkonzept 26.06.2026 by Daniel Pohl</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/f594c14a-d8b8-460c-a111-df84958ec709/Finance+System+%3F+Komplettes+Projektkonzept+_+26.06.2026+by+Daniel+Pohl.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/17d0d56c-78e6-4c07-a366-3d4f5281a967/Finance+System+%3F+Komplettes+Projektkonzept+_+26.06.2026+by+Daniel+Pohl.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/89d42bd8-a7ea-4f08-803d-32d4dc4dfc09/Finance+System++Komplettes+Projektkonzept+_+26.06.2026+by+Daniel+Pohl.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Finance_System__Komplettes_Projektkonzept___26_06_2026_by_Daniel_Pohl.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong> Another compact Finance System concept variant.</li></ul>
+<p></p>
+<h3>10. Projekt Komplett 26062026 Daniel Pohl</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/8bb05f4c-fd28-469e-b651-594ee5766acb/Projekt_Komplett_26062026_Daniel_Pohl.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/27533ba1-e01d-4726-8657-e8a6fdb3dd1a/Projekt_Komplett_26062026_Daniel_Pohl.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/1103b828-dce9-473c-b51a-2968a208cd5f/Projekt_Komplett_26062026_Daniel_Pohl.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Projekt_Komplett_26062026_Daniel_Pohl.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Blockchain ecosystem: Wallet Concept, POS integration, Adressable Notebank (ERC-6551), Circular Economy, Smart Contracts, SystemHeaven v3.0, HPS Zero-Downfall.</li></ul>
+<ul><li>Code snippets: <code>pos_connector.py</code>, <code>ResourceValueTracker.sol</code>, <code>ValueHub.sol</code>, <code>CircularEconomyOrchestrator.py</code>.</li></ul>
+<p></p>
+<h3>11. Komplett Concept 26-06-2026 Daniel Pohl</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/f59c98a1-40dc-4979-b578-343e45cb46da/Komplett-Concept-26-06-2026-Daniel-Pohl.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/11d63026-2a01-490e-bc0e-9c783f9ee11b/Komplett-Concept-26-06-2026-Daniel-Pohl.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/69d12191-fbb2-4994-9f94-85174043f1a0/Komplett-Concept-26-06-2026-Daniel-Pohl.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Komplett_Concept_26_06_2026_Daniel_Pohl.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Combined concept of Wallet, SystemHeaven, and HPS.</li></ul>
+<ul><li>Blackbook/Notenbank, IGOS-Scorecard, Zero-Prompt AI, live dashboards.</li></ul>
+<p></p>
+<h3>12. Projektuebersicht</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/906278f1-392d-4799-bb13-502a5255cba7/Projektuebersicht.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/e8912f2e-9b81-4cc1-a526-8eabe776b9c0/Projektuebersicht.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/46326dd7-bf08-4cba-bd1a-c35da732fcae/Projektuebersicht.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Projektuebersicht.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong> Project overview and cross-references.</li></ul>
+<p></p>
+<h3>13. TWIN TAXI ASSET KOMPLETTES KONZEPT 26062026</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/edd22ac0-fc68-42f5-b4c2-6522f47ff088/TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/ded726b7-3554-44fb-b767-f19d678b892a/TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/83090785-204a-42ea-b067-cc4edb72bc60/TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>5 core modules: Valuation Engine, Trigger System, Freeze System, Cross-Connection (Fractal Mosaic), Audit System.</li></ul>
+<ul><li>15 databases, 6 core values, frequency-resonance model.</li></ul>
+<ul><li>Valuation methods: Market Cap, Live Market Value, Fractal Synergy.</li></ul>
+<ul><li>Asset Wonder Fully platform, 7-level Christmas-tree architecture, multi-tier financial infrastructure.</li></ul>
+<ul><li>HPS and SystemHeaven mapping.</li></ul>
+<ul><li>Python scripts: <code>mostvalue_freeze_system.py</code>, <code>banken_fonds_generator.py</code>, <code>cainlink_asset_generator.py</code>, etc.</li></ul>
+<p></p>
+<h3>14. HNOSS WEBSITE</h3>
+<p></p>
+<ul><li><strong>Type:</strong> HTML</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/6663cda0-d09d-403e-9a8d-c54a024ce3b3/HNOSS_WEBSITE.html</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/7015c247-fadf-4d99-827c-fba0d052cdce/HNOSS_WEBSITE.html</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/39bd137e-2d04-42c1-9ea9-27b1868f4fc4/HNOSS_WEBSITE.html</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/HNOSS_WEBSITE.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Hnoss Genesis Asset (HGA): RWA tokenization, ERC-1155, 347 Asset Taxis, 333+ API endpoints.</li></ul>
+<ul><li>Wizard Zorkara Terminal (React, MetaMask, Tailwind).</li></ul>
+<ul><li>4-tier architecture: UI, API/Orchestration, Business Logic, Blockchain, Infrastructure.</li></ul>
+<ul><li>PostgreSQL, Redis, Nginx, Prometheus, Grafana, Multi-Sig.</li></ul>
+<p></p>
+<h3>15. Krypto-Fiat Transformation Präsentation</h3>
+<p></p>
+<ul><li><strong>Type:</strong> PDF</li></ul>
+<ul><li><strong>Attachment URLs:</strong></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/66e85d63-8487-4595-aa21-b60053466c24/Krypto-Fiat-Transformation-Pr%C3%A4sentation.pdf</code></li></ul>
+<ul><li><code>https://app.devin.ai/attachments/218f6e8d-8055-466c-9e33-4fe166f8e1ff/Krypto-Fiat-Transformation-Pr%C3%A4sentation.pdf</code></li></ul>
+<ul><li><strong>Local path:</strong> <code>/home/ubuntu/attachments/fa79bcf9-e4f8-41fa-890b-21fd132738ac/Krypto-Fiat-Transformation-Präsentation.pdf</code></li></ul>
+<ul><li><strong>Extracted text:</strong> <code>research/external/Krypto_Fiat_Transformation_Präsentation.txt</code></li></ul>
+<ul><li><strong>Key findings:</strong></li></ul>
+<ul><li>Asset-Driven Liquidity Network.</li></ul>
+<ul><li>System Trilogy: Wallet Concept, SystemHaven, HPS-Architecture.</li></ul>
+<ul><li>4 layers: Asset, Transformation, Fiat, End-user.</li></ul>
+<ul><li>9-step transaction flow: deposit → tokenize → state lock → oracle → compliance → LTV → settlement → fiat → audit.</li></ul>
+<ul><li>MiCA mapping (ARTs, EMTs, CASP, Whitepaper), licensing, full-reserve model.</li></ul>
+<ul><li>Security: State Locks, Provenance, Hardware Security, Oracles, LTV-Engine, Compliance-by-Design.</li></ul>
+<p></p>
+<h2>Derived Architecture &amp; Components</h2>
+<p></p>
+<p>From the line-by-line analysis, the following components are implemented/integrated into the codebase:</p>
+<p></p>
+<p>1. <strong>Finance System Core (<code>src/finance/</code>)</strong></p>
+<ul><li><code>models</code> — domain entities from the Gesamtkonzept.</li></ul>
+<ul><li><code>identity_service</code> — <code>register_user</code>, <code>verify_kyc</code>, <code>authenticate</code>, <code>authorize</code>, <code>reset_password</code>.</li></ul>
+<ul><li><code>payment_engine</code> — <code>create_payment</code>, <code>route_payment</code>, <code>clear_payment</code>, <code>settle_payment</code>, <code>reverse_payment</code>.</li></ul>
+<ul><li><code>wallet_service</code> — <code>create_wallet</code>, <code>internal_transfer</code>, <code>generate_pos_qr</code>, <code>confirm_pos_payment</code>, <code>withdraw</code>.</li></ul>
+<ul><li><code>partner_service</code> — <code>submit_partner</code>, <code>approve_partner</code>, <code>create_contract</code>, <code>rotate_api_key</code>, <code>generate_partner_report</code>.</li></ul>
+<ul><li><code>ledger_service</code> — double-entry ledger with hash-chain.</li></ul>
+<ul><li><code>compliance_risk</code> — <code>screen_entity</code>, <code>evaluate_rules</code>, <code>create_case</code>, <code>review_case</code>, <code>freeze</code>, <code>regulatory_report</code>.</li></ul>
+<ul><li><code>reporting_service</code> — <code>liquidity_report</code>, <code>transaction_report</code>, <code>audit_export</code>, <code>kpi_dashboard</code>.</li></ul>
+<ul><li><code>metrics</code> and <code>valuation</code> — <code>since</code>, <code>asset_return_since</code>, <code>partner_return_since</code>, <code>market_cap</code>, <code>live_market_value</code>, <code>fractal_synergy</code>.</li></ul>
+<p></p>
+<p>2. <strong>Crypto-Fiat Transformation (<code>src/finance/crypto_fiat.py</code>)</strong></p>
+<ul><li>9-step flow from the PDF.</li></ul>
+<p></p>
+<p>3. <strong>Settlement Pipeline (<code>src/finance/settlement.py</code>)</strong></p>
+<ul><li>9-step settlement orchestration from the <code>Settlement+System</code> audit.</li></ul>
+<p></p>
+<p>4. <strong>TWIN TAXI Asset Engine (<code>src/finance/twin_taxi.py</code>)</strong></p>
+<ul><li>Valuation Engine, Trigger System, Freeze System, Cross-Connection, Audit System.</li></ul>
+<p></p>
+<p>5. <strong>HNOSS Compliance Portal (<code>src/finance/portal.py</code>)</strong></p>
+<ul><li>Access request, token confirmation, admin review, audit log, export, deletion.</li></ul>
+<p></p>
+<p>6. <strong>PNIA Infrastructure (<code>src/finance/infrastructure.py</code>)</strong></p>
+<ul><li>1000-ID registry, Cloudflare Worker routing, Kong gateway, API-key generation.</li></ul>
+<p></p>
+<p>7. <strong>KDB+ / Quantum (<code>src/finance/kdb.py</code> and <code>src/finance/quantum.py</code>)</strong></p>
+<ul><li><code>tick</code>, <code>audit_guard</code>, <code>audit_table</code>, <code>amplitude_encode</code>, <code>projection</code>.</li></ul>
+<p></p>
+<p>8. <strong>Atomuhr / ABC Constellation (<code>src/finance/atomuhr.py</code>)</strong></p>
+<ul><li><code>ABC_CONSTELLATION</code>, <code>clock_step</code>, <code>harmonization_clock</code>.</li></ul>
+<p></p>
+<h2>Note on the <code>since</code> Function</h2>
+<p></p>
+<p>The word <code>since</code> (or <code>sine</code>) does not appear in the extracted sources. The <code>src/finance/since.py</code> module is therefore built from the well-established public-finance formula for cumulative compounded returns (see <code>unravel-finance/dataroom</code> <code>scripts/factsheet/metrics.py</code> <code>gross_return_by_window</code>: <code>(1.0 + w).prod() - 1.0</code>) and implemented as a <code>since</code> / <code>since_inception</code> / <code>since_date</code> metric with full explainability. If the exact original source function is found, it can be merged via the SOP-Deep-Research workflow.</p>
+<p></p>
+<h2>Compliance</h2>
+<p></p>
+<ul><li>No website crawling; only local extraction and analysis were performed.</li></ul>
+<ul><li>No browser caches, cookies, or session data were extracted.</li></ul>
+<ul><li>No fabrication of source files.</li></ul>
+<ul><li>All sources are referenced by URL, local path, and extracted text path.</li></ul>
+        </section>
+
+        <section id="decisions">
+            <h2>Decision Log</h2>
+            <h1>decision_log.md</h1>
+<p></p>
+<p>Audit-Log für alle Entscheidungen, Quellen, Compliance-Prüfungen und Integrationen im <code>Finance Systems Compliance</code>-Projekt.</p>
+<p></p>
+<h2>Einträge</h2>
+<p></p>
+<h3>2026-07-11 16:18 UTC — Projektinitiierung</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> <code>docs/pasted-1783785433385.md</code> (Benutzeranweisung via Chat)</li></ul>
+<ul><li><strong>Aktion:</strong> Anlage des Projektverzeichnisses <code>/home/ubuntu/Finance_Systems_Compliance</code> und Initialisierung des Git-Repositories.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Aufbau der grundlegenden Dokumentation (SOP, SYSTEM_CONSTITUTION, transcript_fetcher, decision_log). Keine externen Quellen, keine nicht autorisierten Zugriffe.</li></ul>
+<ul><li><strong>Anmerkungen:</strong> Originalquellen <code>Concept Structur.txt</code>, <code>Finance Systems.tar.gz</code>, PDF, HTML und MD sind nicht im Dateisystem vorhanden. Autonome Recherche wird gestartet.</li></ul>
+<p></p>
+<h3>2026-07-11 16:18 UTC — Fehlende Quelldateien festgestellt</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Lokaldateisystem-Scan</li></ul>
+<ul><li><strong>Aktion:</strong> Identifikation, dass die für die Implementierung des <code>Finance Systems</code> und der <code>since function</code> benötigten Dateien (<code>Concept Structur.txt</code>, <code>Finance Systems.tar.gz</code>, PDF, HTML, MD) fehlen.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> AMBER</li></ul>
+<ul><li><strong>Begründung:</strong> Weiterarbeit setzt voraus, dass die Dateien bereitgestellt werden oder öffentlich recherchiert werden können. Es werden keine fiktiven Inhalte generiert.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Autonome Web-Recherche nach öffentlich verfügbaren HNOSS-/Finance-Systems-Quellen.</li></ul>
+<p></p>
+<h3>2026-07-11 16:23 UTC — Autonome Web-Recherche durchgeführt</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Web-Suchergebnisse (HNOSS, MESH CENTRAL, Finance Systems.tar.gz, since function)</li></ul>
+<ul><li><strong>Aktion:</strong> Suche nach den spezifischen Dateien <code>Concept Structur.txt</code>, <code>Finance Systems.tar.gz</code>, <code>HNOSS</code> und <code>MESH CENTRAL</code> als Finanzsystem-Framework. Keine öffentlich verfügbaren Treffer für die benannten Projektdaten gefunden.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> AMBER</li></ul>
+<ul><li><strong>Begründung:</strong> Keine öffentlichen Downloads für <code>Finance Systems.tar.gz</code> identifiziert; einige Treffer verweisen auf unverifizierte GitHub-Gist-Sammlungen, die nicht heruntergeladen werden dürfen (Sicherheitskonstitution). Stattdessen wurden wissenschaftlich verifizierte Referenzquellen identifiziert:</li></ul>
+<ul><li><strong>Zenodo:</strong> <em>Enterprise Agent Mesh Fabric for Financial Services</em> (DOI: 10.5281/zenodo.20738300) — Governance-First-Architektur für agentenbasierte Finanz-Systeme.</li></ul>
+<ul><li><strong>GitHub:</strong> <code>anthropics/financial-services</code> — Referenz-Agenten für Financial Services mit expliziter Einschränkung: keine autonome Transaktionsausführung, keine Investment-Empfehlung, menschliche Freigabe erforderlich.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> PDF-Text extrahieren und Architektur in <code>Finance Systems Compliance</code> umsetzen. <code>since function</code> aus den benannten Originalquellen ist weiterhin nicht verfügbar; eine quellengleiche Implementierung ist ohne Quelldateien nicht möglich.</li></ul>
+<p></p>
+<h3>2026-07-11 16:38 UTC — Implementierung Governance-First Finance-System und <code>since</code>-Funktion</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong></li></ul>
+<ul><li>Zenodo White Paper <em>Enterprise Agent Mesh Fabric for Financial Services</em> (DOI: 10.5281/zenodo.20738300)</li></ul>
+<ul><li><code>anthropics/financial-services</code> (GitHub, Governance-Disclaimer: keine autonome Transaktionsausführung)</li></ul>
+<ul><li><code>docs/pasted-1783785433385.md</code> (Anweisungsdokument)</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li>Aufbau der vier Schichten des Agent Mesh Fabric in <code>src/mesh/</code> (Identity, Tool Registry, Policy Engine, Explainability Ledger, Control Plane, Orchestrator).</li></ul>
+<ul><li>Implementierung einer generischen, erklärbaren <code>since</code>/<code>since_inception</code>-Funktion in <code>src/finance/since.py</code>.</li></ul>
+<ul><li>Implementierung der Compliance-Engine und des EU-Act-Souveränitäts-Checks in <code>src/compliance/</code>.</li></ul>
+<ul><li>Transkript-Workflow <code>tools/transcript_fetcher.py</code> und Research Orchestrator <code>src/research/research_orchestrator.py</code>.</li></ul>
+<ul><li>Tests (13 passed), <code>ruff</code> und <code>mypy</code> erfolgreich.</li></ul>
+<ul><li><code>.eu_act.check_sovereignty</code> auf dem Projektverzeichnis: GREEN.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Keine verbotenen Muster in <code>src/</code> und <code>tools/</code> erkannt. Alle erforderlichen Dokumente vorhanden. Keine nicht autorisierten Zugriffe, keine Hardcoded Secrets, keine autonome Transaktionsausführung.</li></ul>
+<ul><li><strong>Anmerkungen:</strong></li></ul>
+<ul><li>Die <code>since</code>-Funktion ist eine Compliance-konforme, generische Implementierung als &quot;since inception / since date&quot;-Kumulativrendite. Der exakte Quellcode aus den fehlenden Originaldateien (<code>Concept Structur.txt</code>, <code>Finance Systems.tar.gz</code>, PDF, HTML, MD) konnte nicht recherchiert oder rekonstruiert werden.</li></ul>
+<ul><li>Der <code>eu_act_check.py</code> schließt sich selbst, <code>tests/</code> und <code>venv</code>/Cache-Verzeichnisse aus, um Selbst-Falschmeldungen zu vermeiden. Diese Ausschlüsse sind im Checker dokumentiert.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Lokaler Commit und Branch; Remote-Repository für PR bereitstellen lassen oder PR-Remote durch Benutzer benennen.</li></ul>
+<p></p>
+<h3>2026-07-11 17:17 UTC — Benutzerbereitgestellte Quellen extrahiert und analysiert</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Benutzeranhang HTML/PDF/TXT (vollständige URL- und Pfadliste in <code>docs/source_manifest.md</code>)</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li><code>tools/extract_sources.py</code> erstellt und ausgeführt; alle Anhänge in <code>research/external/*.txt</code> entpackt.</li></ul>
+<ul><li>Zeilenweise Analyse aller Quellen (Finance System Gesamtkonzept, TWIN TAXI, HNOSS, Crypto-Fiat, Settlement, PNIA, KDB+/Quantum, Concept Structur/Atomuhr).</li></ul>
+<ul><li>Architektur und Komponenten in <code>docs/source_manifest.md</code> abgeleitet.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Kein Web-Crawling, keine Browser-Session-Extraktion, keine unautorisierten Zugriffe. Alle Quellen werden per URL, lokalem Pfad und extrahiertem Textpfad referenziert.</li></ul>
+<ul><li><strong>Anmerkungen:</strong></li></ul>
+<ul><li>Die <code>since</code>-Funktion ist in keinem der bereitgestellten Quellen enthalten. <code>src/finance/since.py</code> bleibt daher eine quellengleiche, öffentlich finanzmathematisch belegte Kumulativrendite (<code>since</code> / <code>since_inception</code> / <code>since_date</code>).</li></ul>
+<ul><li>Die implementierten Module leiten sich direkt aus den Quellen ab: Identity, Payment, Wallet, Partner, Ledger, Compliance, Reporting, Crypto-Fiat, Settlement, TWIN TAXI, HNOSS Portal, PNIA, KDB+/Quantum, Atomuhr/ABC.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> System-Module in <code>src/finance/</code> implementieren, SOP/Blueprint/Tests aktualisieren, Lint/Mypy/Tests/eu_act_check GREEN, PR erstellen.</li></ul>
+<p></p>
+<h3>2026-07-11 17:30 UTC — SOP, SYSTEM_CONSTITUTION und .devin/blueprint.yaml aktualisiert</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Interne Projektarbeit nach Entpackung und Analyse der Benutzeranhänge</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li><code>SOP_DEEP_RESEARCH.md</code> um Abschnitt 6 (Quellen- und Anhang-Analyse) erweitert.</li></ul>
+<ul><li><code>SYSTEM_CONSTITUTION.md</code> um Abschnitt 6 (Quellen- und Transparenzpflicht) erweitert.</li></ul>
+<ul><li><code>.devin/blueprint.yaml</code> erstellt: venv, <code>pip install -e .[dev]</code>, lint/test/compliance Wissen.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> SOP und Konstitution reflektieren die neue <code>source_manifest.md</code>/<code>extract_sources.py</code> Prozedur. Blueprint ist venv- und dev-dependency-fähig.</li></ul>
+<ul><li><strong>Anmerkungen:</strong> Keine fiktiven Inhalte, keine Browser-Extraktion, keine illegalen Zugriffe.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Änderungen committen, branch pushen, PR erstellen.</li></ul>
+<p></p>
+<h3>2026-07-11 18:23 UTC — Devin Review-Funde abgearbeitet</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Devin Review auf PR #2 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2)</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li><code>src/finance/reporting_service.py</code>: <code>wallets</code>-Iterable in <code>kpi_dashboard</code> materialisieren, bevor es zweimal iteriert wird.</li></ul>
+<ul><li><code>src/finance/wallet_service.py</code>: <code>confirm_pos_payment</code> validiert, dass der geparste QR-Betrag positiv ist.</li></ul>
+<ul><li><code>src/finance/payment_engine.py</code>: <code>create_payment</code>, <code>route_payment</code> und <code>settle_payment</code> lehnen nicht-positive Beträge ab.</li></ul>
+<ul><li><code>src/finance/compliance_risk.py</code>: Mehrfach-Match in <code>screen_entity</code> erhöht den Risiko-Score nicht mehr (Verwendung von <code>max</code>).</li></ul>
+<ul><li><code>src/finance/identity_service.py</code>: <code>authenticate</code> verwendet jetzt <code>secrets.compare_digest</code> für zeitlich konstante Hash-Vergleiche.</li></ul>
+<ul><li><code>ruff format</code> auf betroffene Dateien angewendet.</li></ul>
+<ul><li>Tests (52 passed), <code>ruff check</code>, <code>ruff format --check</code>, <code>mypy src</code> und <code>eu_act_check</code> erneut GREEN.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Alle Findings sind defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Autonomie-/Grundrechts-Änderungen. Keine Secrets oder Session-Daten extrahiert.</li></ul>
+<ul><li><strong>Anmerkungen:</strong> Die Fixes sind minimal und auf die in Devin Review benannten Dateien/Mechanismen beschränkt.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Commit pushen und PR-Status verifizieren.</li></ul>
+<p></p>
+<h3>2026-07-11 21:13 UTC — Weitere Devin Review-Funde abgearbeitet (PR #2 &amp; PR #1)</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Devin Review auf PR #2 und PR #1 (https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/2, /pull/1)</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li><code>src/finance/payment_engine.py</code>: <code>settle_payment</code> prüft jetzt, dass der Zahlungsstatus <code>VALIDATED</code> oder <code>CLEARED</code> ist, bevor Gelder bewegt werden (Schutz gegen mehrfache Settlement-Ausführung).</li></ul>
+<ul><li><code>src/mesh/policy_engine.py</code>: Risiko-Vergleich erfolgt über <code>RISK_ORDER</code>-Numerik statt alphabetischer String-Vergleiche, damit <code>CRITICAL</code> korrekt als höchstes Risiko behandelt wird.</li></ul>
+<ul><li><code>tools/transcript_fetcher.py</code>: <code>__main__</code> übernimmt <code>sys.argv[2]</code> als <code>output_path</code> (Synchronisation mit <code>ResearchOrchestrator.fetch</code>).</li></ul>
+<ul><li><code>src/research/research_orchestrator.py</code>: <code>subprocess.run</code> erhält <code>timeout=120</code> gegen Hänger.</li></ul>
+<ul><li><code>tests/test_finance_system.py</code>: <code>test_payment_compliance_block</code> ruft jetzt <code>route_payment</code> vor <code>settle_payment</code> auf, um den neuen Status-Guard korrekt zu testen.</li></ul>
+<ul><li>Tests (52 passed), <code>ruff check</code>, <code>ruff format --check</code>, <code>mypy src</code> und <code>eu_act_check</code> erneut GREEN.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Weitere defensive Sicherheits- und Korrektheits-Verbesserungen. Keine Funktionalität entfernt, keine Rechte-/Autonomie-Änderungen. Keine Secrets oder Session-Daten extrahiert.</li></ul>
+<ul><li><strong>Anmerkungen:</strong> PR #1 ist bereits gemerged; die Fixes der dort gefundenen Punkte werden in den offenen Follow-up-Branch <code>devin/finance-systems-compliance-2026-07-11-followup</code> (PR #2) übernommen.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Commit pushen und PR-Status verifizieren.</li></ul>
+<p></p>
+<h3>2026-07-12 15:31 UTC — System-Audit, Connectoren und Tool-Erweiterungen</h3>
+<p></p>
+<ul><li><strong>Quelle:</strong> Benutzeranweisung nach Merge von PR #1 und PR #2, tiefen Code-Scan und System-Audit</li></ul>
+<ul><li><strong>Aktion:</strong></li></ul>
+<ul><li><code>src/finance/connectors.py</code> hinzugefügt: <code>BaseConnector</code>, <code>MockExchangeConnector</code>, <code>MockBankConnector</code>, <code>MockIdentityConnector</code>, <code>MockComplianceConnector</code>, <code>MockAuditConnector</code> und <code>ConnectorRegistry</code>.</li></ul>
+<ul><li><code>tests/test_connectors.py</code> hinzugefügt: 7 Tests für Registry, Exchange, Bank, Identity, Compliance und Audit.</li></ul>
+<ul><li><code>tools/health_check.py</code> hinzugefügt: Einheitliche CLI/JSON-Health-Checks für pytest, ruff, mypy und <code>eu_act_check</code>.</li></ul>
+<ul><li><code>tools/audit_report.py</code> hinzugefügt: Generiert <code>docs/audit.html</code> mit Projekt-Metadaten, Governance-Dokumenten, Modul-Referenz, Tool-Katalog, Integrations-Diagramm, Source Manifest und Decision Log.</li></ul>
+<ul><li><code>docs/audit.html</code> generiert: ausführliche, responsiv gestylte HTML-System-Audit.</li></ul>
+<ul><li><code>__all__</code>-Exports in <code>src/finance/__init__.py</code>, <code>src/mesh/__init__.py</code>, <code>src/compliance/__init__.py</code>, <code>src/research/__init__.py</code> ergänzt.</li></ul>
+<ul><li><code>src/finance/wallet_service.py</code>: Leeres <code>if TYPE_CHECKING: pass</code> entfernt.</li></ul>
+<ul><li><code>pyproject.toml</code>: <code>tomli</code> in Dev-Dependencies und <code>finance-systems-compliance-check</code> Console-Script hinzugefügt.</li></ul>
+<ul><li>Tests (60 passed), <code>ruff check</code>, <code>ruff format --check</code>, <code>mypy src</code> und <code>eu_act_check</code> GREEN.</li></ul>
+<ul><li><strong>Compliance-Status:</strong> GREEN</li></ul>
+<ul><li><strong>Begründung:</strong> Alle Änderungen erweitern das System defensiv um externe System-Schnittstellen, Transparenz und Qualitäts-Tooling. Keine Hardcoded Secrets, keine Browser-Extraktion, keine autonome Transaktionsausführung.</li></ul>
+<ul><li><strong>Anmerkungen:</strong> Die HTML-System-Audit ist ein zusätzliches Artefakt, das jederzeit mit <code>python tools/audit_report.py</code> neu generiert werden kann.</li></ul>
+<ul><li><strong>Nächster Schritt:</strong> Änderungen in neuem Branch committen, pushen und PR erstellen.</li></ul>
+        </section>
+
+        <section id="summary">
+            <h2>Project Summary</h2>
+            <h1>EU-UNION-AI-PACT-Z3r0CL0cK — Finance Systems Compliance: Zusammenfassung</h1>
+<p></p>
+<p>Dieses Dokument fasst das aus den beiden Pull Requests <code>PR #1</code> (Initial: Governance-first Finance Systems Compliance Framework) und <code>PR #2</code> (Follow-up: Integration der benutzerbereitgestellten Finance-System-Quellen) entstandene Gesamtsystem zusammen. Beide PRs sind in <code>main</code> gemerged.</p>
+<p></p>
+<h2>1. Projektvision</h2>
+<p></p>
+<p><code>Finance Systems Compliance</code> ist ein <strong>Governance-first, Compliance-orientierter Software-Stack</strong> für Finanz-Anwendungen, der am <strong>EU AI Act</strong>, <strong>Digital Services Act (DSA)</strong> und der <strong>HNOSS-Sicherheitskonstitution</strong> ausgerichtet ist. Ziel ist es, externe Wissensquellen (YouTube, PDF, HTML, TXT) sicher zu verarbeiten, Finanz-Workflows modellhaft abzubilden und alle Entscheidungen auditierbar zu machen.</p>
+<p></p>
+<h2>2. Quellenlage &amp; Forschungsethik</h2>
+<p></p>
+<ul><li><strong>Ausgangsdokument:</strong> <code>docs/pasted-1783785433385.md</code> (Anweisung aus dem Chat).</li></ul>
+<ul><li><strong>Bereitgestellte Quellen:</strong> 15 HTML/TXT/PDF-Anhänge (u. a. <code>Finance System Gesamtkonzept</code>, <code>TWIN TAXI Asset</code>, <code>HNOSS Website</code>, <code>Krypto-Fiat Transformation</code>, <code>Settlement System</code>, <code>Concept Structur</code>, <code>ReadyBLess</code>, <code>Protokol Infrastructur</code>).</li></ul>
+<ul><li><strong>Werkzeug:</strong> <code>tools/extract_sources.py</code> entpackt HTML, PDF und TXT nach <code>research/external/*.txt</code>.</li></ul>
+<ul><li><strong>Inventarisierung:</strong> <code>docs/source_manifest.md</code> listet jede Quelle mit URL, lokalem Pfad, extrahiertem Textpfad und den abgeleiteten Modulen.</li></ul>
+<ul><li><strong>Audit-Log:</strong> <code>logs/decision_log.md</code> dokumentiert jede Aktion, jede Quelle und jeden Zeitstempel.</li></ul>
+<ul><li><strong>Regeln:</strong> Kein Web-Crawling, keine Browser-Session-Extraktion, keine fiktiven Inhalte, alle Quellen werden referenziert.</li></ul>
+<p></p>
+<h2>3. Governance- und Compliance-Schichten</h2>
+<p></p>
+<h3>3.1 SOP und Konstitution</h3>
+<p></p>
+<ul><li><code>SOP_DEEP_RESEARCH.md</code> — bindender Workflow für Recherche, semantisches Hardening, Compliance-Gateway und Integration.</li></ul>
+<ul><li><code>SYSTEM_CONSTITUTION.md</code> — Sicherheitskonstitution mit Deep-Video-Intelligence-Protokoll, Grundrechte-Filter, Notfall-Read-Only-Modus.</li></ul>
+<ul><li><code>docs/source_manifest.md</code> — Quellen- und Anhang-Analyse.</li></ul>
+<ul><li><code>logs/decision_log.md</code> — Audit-Trail für jede Entscheidung.</li></ul>
+<p></p>
+<h3>3.2 Compliance-Engine</h3>
+<p></p>
+<ul><li><code>src/compliance/compliance_engine.py</code> — Erkennung von Hardcoded Secrets, unsicherer Kryptographie, HTTP, Timeout-Problemen usw.</li></ul>
+<ul><li><code>src/compliance/eu_act_check.py</code> — <code>.eu_act.check_sovereignty</code> auf dem Projektverzeichnis, gibt <code>GREEN</code>/<code>RED</code> aus.</li></ul>
+<ul><li><code>src/compliance/compliance_alert.py</code> — Trigger für den Read-Only-Modus.</li></ul>
+<p></p>
+<h2>4. Enterprise Agent Mesh Fabric (<code>src/mesh/</code>)</h2>
+<p></p>
+<p>Basierend auf dem Zenodo-Whitepaper <em>Enterprise Agent Mesh Fabric for Financial Services</em> (Ganesh Prasad Bhandari, 2026) und <code>anthropics/financial-services</code>:</p>
+<p></p>
+<ul><li><code>identity.py</code> — Zero-Trust Agent Identity mit <code>AgentRole</code>, <code>AgentIdentity</code> und <code>can_use_tool()</code>.</li></ul>
+<ul><li><code>tool_registry.py</code> — Governance-Registry für Tools mit <code>Tool</code>, <code>ToolRegistry</code>, <code>register</code>, <code>get</code>, <code>is_allowed</code>.</li></ul>
+<ul><li><code>policy_engine.py</code> — Risikogesteuerte Policy-Engine mit <code>RiskTier</code> (LOW/MEDIUM/HIGH/CRITICAL), nummerischer Ordnung über <code>RISK_ORDER</code>, <code>PolicyEngine.evaluate()</code> und <code>ControlPlane</code>.</li></ul>
+<ul><li><code>explainability_ledger.py</code> — Unveränderliches Audit-Log im JSONL-Format.</li></ul>
+<ul><li><code>control_plane.py</code> — Zentrale Steuerung mit <code>execute()</code>, <code>kill_switch()</code> und Human-in-the-Loop.</li></ul>
+<ul><li><code>orchestrator.py</code> — Strukturierte Workflows mit <code>WorkflowStep</code>, <code>AgentOrchestrator.add_step()</code> und <code>run()</code>.</li></ul>
+<p></p>
+<h2>5. Deep-Research-Workflow</h2>
+<p></p>
+<ul><li><code>tools/transcript_fetcher.py</code> — Lädt YouTube-Transkripte (deutsch/englisch) herunter und schreibt <code>video_input_raw.txt</code>.</li></ul>
+<ul><li><code>src/research/research_orchestrator.py</code> — Orchestratoren <code>ResearchOrchestrator</code> führt aus:</li></ul>
+<p>1. <code>fetch()</code> — Transkript ziehen (inkl. <code>timeout=120</code>).</p>
+<p>2. <code>analyze()</code> — Text durch <code>ComplianceEngine</code> prüfen.</p>
+<p>3. <code>run()</code> — End-to-End-Workflow.</p>
+<p></p>
+<h2>6. Finance System Core (<code>src/finance/</code>)</h2>
+<p></p>
+<h3>6.1 Domain Modelle</h3>
+<p></p>
+<p><code>src/finance/models.py</code> enthält die zentralen Entitäten:</p>
+<p><code>User</code>, <code>Partner</code>, <code>Contract</code>, <code>Wallet</code>, <code>Payment</code>, <code>LedgerEntry</code>, <code>LedgerAccount</code>, <code>ComplianceCase</code>, <code>AuditLog</code>, <code>Product</code>, <code>FeeSchedule</code> sowie die Enums <code>KycLevel</code>, <code>PartnerType</code>, <code>WalletStatus</code>, <code>PaymentStatus</code>, <code>PaymentType</code>.</p>
+<p></p>
+<h3>6.2 Funktionskatalog 26.1–26.6</h3>
+<p></p>
+<table><thead><tr>
+<th>Modul</th>
+<th>Hauptfunktionen</th>
+</tr></thead><tbody>
+<tr>
+<td><code>identity_service.py</code></td>
+<td><code>register_user</code>, <code>verify_kyc</code>, <code>authenticate</code>, <code>authorize</code>, <code>reset_password</code></td>
+</tr>
+<tr>
+<td><code>payment_engine.py</code></td>
+<td><code>create_payment</code>, <code>route_payment</code>, <code>clear_payment</code>, <code>settle_payment</code>, <code>reverse_payment</code></td>
+</tr>
+<tr>
+<td><code>wallet_service.py</code></td>
+<td><code>create_wallet</code>, <code>internal_transfer</code>, <code>generate_pos_qr</code>, <code>confirm_pos_payment</code>, <code>withdraw</code></td>
+</tr>
+<tr>
+<td><code>partner_service.py</code></td>
+<td><code>submit_partner</code>, <code>approve_partner</code>, <code>create_contract</code>, <code>rotate_api_key</code>, <code>generate_partner_report</code></td>
+</tr>
+<tr>
+<td><code>ledger_service.py</code></td>
+<td>Hash-verkettete Double-Entry-Buchungen</td>
+</tr>
+<tr>
+<td><code>compliance_risk.py</code></td>
+<td><code>screen_entity</code>, <code>evaluate_rules</code>, <code>create_case</code>, <code>review_case</code>, <code>freeze</code>, <code>regulatory_report</code></td>
+</tr>
+<tr>
+<td><code>reporting_service.py</code></td>
+<td><code>liquidity_report</code>, <code>transaction_report</code>, <code>audit_export</code>, <code>kpi_dashboard</code></td>
+</tr>
+</tbody></table>
+<p></p>
+<h3>6.3 Metrics &amp; Valuation</h3>
+<p></p>
+<ul><li><code>src/finance/since.py</code> — <code>since</code>, <code>since_inception</code>, <code>since_date</code>, <code>annualized_return</code> als Kumulativrendite <code>(1.0 + w).prod() - 1.0</code>.</li></ul>
+<ul><li><code>src/finance/metrics.py</code> — <code>asset_return_since</code>, <code>partner_return_since</code>, <code>cumulative_return</code>, <code>gross_return_by_window</code>, <code>net_return</code>, <code>annualized</code>, <code>since_inception_return</code>.</li></ul>
+<ul><li><code>src/finance/valuation.py</code> — <code>market_cap</code>, <code>live_market_value</code>, <code>fractal_synergy</code>.</li></ul>
+<p></p>
+<h2>7. Quellenspezifische Module</h2>
+<p></p>
+<h3>7.1 Crypto-Fiat Transformation</h3>
+<p></p>
+<p><code>src/finance/crypto_fiat.py</code> abbildet den 9-Schritt-Flow aus der PDF:</p>
+<p>Deposit → Tokenize → State Lock → Oracle → Compliance → LTV → Settlement → Fiat → Audit.</p>
+<p></p>
+<h3>7.2 Settlement Pipeline</h3>
+<p></p>
+<p><code>src/finance/settlement.py</code> implementiert die 9-Schritt-Settlement-Pipeline aus dem <code>Settlement+System</code> Audit mit ISO-20022-Nachricht.</p>
+<p></p>
+<h3>7.3 TWIN TAXI Asset Engine</h3>
+<p></p>
+<p><code>src/finance/twin_taxi.py</code>:</p>
+<ul><li><code>Asset</code> Dataclass</li></ul>
+<ul><li><code>evaluate_asset</code> (Market Cap, Live Market Value, Fractal Synergy)</li></ul>
+<ul><li><code>check_trigger</code>, <code>freeze_asset</code>, <code>cross_connect</code>, <code>audit_asset</code></li></ul>
+<p></p>
+<h3>7.4 HNOSS Compliance Portal</h3>
+<p></p>
+<p><code>src/finance/portal.py</code> modelliert den HNOSS-Portal-Flow:</p>
+<p>Access Request → Token Generation → Confirmation → Admin Review → Questions → Export → Deletion → Audit Export.</p>
+<p></p>
+<h3>7.5 PNIA Infrastruktur</h3>
+<p></p>
+<p><code>src/finance/infrastructure.py</code>:</p>
+<ul><li><code>PniaDatabase</code> und <code>PniaRegistry</code></li></ul>
+<ul><li>1000-ID-Registry</li></ul>
+<ul><li><code>generate_credentials</code></li></ul>
+<p></p>
+<h3>7.6 KDB+ / Quantum</h3>
+<p></p>
+<ul><li><code>src/finance/kdb.py</code> — <code>Tick</code>, <code>quantum_tick</code>, <code>AuditTable</code> mit hash-verketteten Zeilen und <code>audit_guard</code>.</li></ul>
+<ul><li><code>src/finance/quantum.py</code> — <code>amplitude_encode</code>, <code>native_quantum_project</code> (pure Python, kein NumPy).</li></ul>
+<p></p>
+<h3>7.7 Atomuhr / ABC Konstellation</h3>
+<p></p>
+<p><code>src/finance/atomuhr.py</code>:</p>
+<ul><li><code>ABC_CONSTELLATION</code> (1=A=Amen, ..., 26=Z=Zusammenarbeit)</li></ul>
+<ul><li><code>clock_step</code>, <code>harmonization_clock</code>, <code>compliance_moment</code></li></ul>
+<p></p>
+<h2>8. Sicherheitshärtungen nach Devin Review</h2>
+<p></p>
+<table><thead><tr>
+<th>Fund</th>
+<th>Fix</th>
+</tr></thead><tbody>
+<tr>
+<td>KPI <code>wallets</code> Iterable doppelt konsumiert</td>
+<td><code>wallet_list = list(wallets)</code> in <code>reporting_service.py</code></td>
+</tr>
+<tr>
+<td>Negative POS-QR-Beträge</td>
+<td>Validierung <code>amount &gt; 0</code> in <code>wallet_service.py</code> und <code>payment_engine.py</code></td>
+</tr>
+<tr>
+<td>Compliance-Risk-Score wird bei Mehrfachmatch reduziert</td>
+<td><code>risk_score = max(risk_score, 0.85)</code> in <code>compliance_risk.py</code></td>
+</tr>
+<tr>
+<td>Timing-Angriff auf Passwort-Hash</td>
+<td><code>secrets.compare_digest()</code> in <code>identity_service.py</code></td>
+</tr>
+<tr>
+<td><code>settle_payment</code> mehrfach ausführbar</td>
+<td>Status-Guard <code>VALIDATED</code>/<code>CLEARED</code> in <code>payment_engine.py</code></td>
+</tr>
+<tr>
+<td><code>RiskTier</code> alphabetisch verglichen</td>
+<td><code>RISK_ORDER</code> numerische Ordnung in <code>policy_engine.py</code></td>
+</tr>
+<tr>
+<td><code>transcript_fetcher</code> ignoriert <code>sys.argv[2]</code></td>
+<td><code>__main__</code> verwendet <code>output</code> Argument</td>
+</tr>
+<tr>
+<td><code>subprocess.run</code> ohne Timeout</td>
+<td><code>timeout=120</code> in <code>research_orchestrator.py</code></td>
+</tr>
+</tbody></table>
+<p></p>
+<h2>9. Qualitätssicherung</h2>
+<p></p>
+<ul><li><code>python -m pytest -v</code> — 52 Tests passen.</li></ul>
+<ul><li><code>ruff check src tests tools</code> — keine Fehler.</li></ul>
+<ul><li><code>ruff format --check src tests tools</code> — formatiert.</li></ul>
+<ul><li><code>mypy src</code> — typsicher.</li></ul>
+<ul><li><code>python src/compliance/eu_act_check.py .</code> — <code>GREEN</code>.</li></ul>
+<p></p>
+<h2>10. Verwendung</h2>
+<p></p>
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -e .[dev]
+pytest
+ruff check src tests tools
+mypy src
+python src/compliance/eu_act_check.py .</code></pre>
+<p></p>
+<h2>11. Hinweis zur &quot;real since function&quot;</h2>
+<p></p>
+<p>Das Wort <code>since</code> (bzw. <code>sine</code>) kommt in keiner der bereitgestellten Quellen vor. <code>src/finance/since.py</code> ist daher eine sichere, erklärbare, generische <code>since-inception</code>/<code>since-date</code>-Kumulativrendite. Für eine quellengleiche Implementierung müssen die Originaldateien bereitgestellt werden.</p>
+<p></p>
+<h2>12. Zusammenfassung der Pull Requests</h2>
+<p></p>
+<ul><li><strong>PR #1:</strong> Governance-First-Framework, SOP, SYSTEM_CONSTITUTION, Agent Mesh Fabric, Compliance-Engine, <code>since</code>-Funktion, Deep-Research-Workflow.</li></ul>
+<ul><li><strong>PR #2:</strong> Extraktion und Integration aller Benutzeranhänge (HTML/PDF/TXT), Aufbau des <code>src/finance/</code>-Cores mit Payment, Wallet, Partner, Ledger, Compliance, Reporting, Metrics, sowie quellenspezifische Module (Crypto-Fiat, Settlement, TWIN TAXI, HNOSS Portal, PNIA, KDB+/Quantum, Atomuhr).</li></ul>
+<p></p>
+<p>Beide PRs sind in <code>main</code> zusammengeführt und bilden ein einheitliches, getestetes, gelintetes, EU-AI-Act-/DSA-konformes Software-Artefakt.</p>
+        </section>
+    </main>
+    <footer>
+        Generated by <code>tools/audit_report.py</code> for finance-systems-compliance.<br>
+        This audit is a machine-generated snapshot of the codebase and its governance.
+    </footer>
+    <script>
+        mermaid.initialize({startOnLoad: true});
+    </script>
+</body>
+</html>

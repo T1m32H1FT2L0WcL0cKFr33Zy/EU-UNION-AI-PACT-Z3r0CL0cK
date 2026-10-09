@@ -1,0 +1,41 @@
+{
+  "device": {
+    "metadata": {
+      "facility": {
+        "facility_code": "onprem"
+      },
+      "ipxe": {
+        "url": "http://192.168.1.100/boot.ipxe",
+        "uuid": ""
+      },
+      "interfaces": [
+        {
+          "netmask": "255.255.255.0",
+          "dns": [
+            "1.1.1.1",
+            "8.8.8.8"
+          ],
+          "gateway": "192.168.1.1",
+          "ip": {
+            "address": "192.168.1.50",
+            "netmask": "255.255.255.0",
+            "gateway": "192.168.1.1"
+          },
+          "dhcp": {
+            "mac": "AA:BB:CC:DD:EE:FF",
+            "ip": "192.168.1.50"
+          }
+        }
+      ]
+    },
+    "network": {
+      "interfaces": [
+        {
+          "dhcp": {
+            "mac": "AA:BB:CC:DD:EE:FF"
+          }
+        }
+      ]
+    }
+  }
+}

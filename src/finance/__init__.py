@@ -15,6 +15,7 @@ from .complete_universe import CompleteBuild
 from .concept import FinanceConceptDocument
 from .contract import ResonanceContract
 from .credit_rotation import CreditLine, RotationSimulator
+from .datapipe import FinanceDatapipe
 from .finance_system_konzept import FinanceSystemKonzept
 from .mappings import IPOAssetMapping, LuxuryAssetStablecoinMapping
 from .matis import MaTisIntegration
@@ -27,6 +28,7 @@ __all__ = [
     "compliance_risk",
     "connectors",
     "crypto_fiat",
+    "datapipe",
     "identity_service",
     "infrastructure",
     "kdb",
@@ -57,6 +59,7 @@ __all__ = [
     "CompleteBuild",
     "CreditLine",
     "FinanceConceptDocument",
+    "FinanceDatapipe",
     "FinanceSystemKonzept",
     "MaTisIntegration",
     "IPOAssetMapping",
