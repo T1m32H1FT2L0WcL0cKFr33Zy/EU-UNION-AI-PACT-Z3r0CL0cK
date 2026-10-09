@@ -26,6 +26,10 @@ ALLOWLISTED_PATHS = frozenset(
         "docs/sibling_repos.md",
         "docs/sibling_repos_manifest.json",
         "deploy_complete/sibling_repos.html",
+        # Generated analytics reports echo repo state (branch names, check
+        # snapshots) — historical records, not runtime code.
+        "docs/analytics.json",
+        "deploy_complete/analytics.html",
     }
 )
 # Historical scopes that legitimately contain retired-partner references.
