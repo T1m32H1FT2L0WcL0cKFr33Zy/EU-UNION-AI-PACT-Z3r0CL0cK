@@ -1,10 +1,10 @@
 {
-  "production_id": "EUU-DP-20261009-646334E2C8F1",
-  "production_uuid": "77335810-447b-5bc8-88dc-4d7f4ab3458b",
-  "merkle_root": "646334e2c8f14eeae6b2f8efa593e31848ac27293eeab86964e8d3c411e946f3",
+  "production_id": "EUU-DP-20261009-DDBACE32BBC9",
+  "production_uuid": "b666a12a-cde7-563e-a3f3-c0289e829dfc",
+  "merkle_root": "ddbace32bbc993689a54d5aa9aeb0ecad10b77461e959c186ad1e5b6cc6e5c4a",
   "merkle_algorithm": "sha256/domain-separated-binary-merkle",
   "file_count": 9966,
-  "total_bytes": 1046024546,
+  "total_bytes": 1046024714,
   "produced_on": "2026-10-09",
   "origin": {
     "author": "Daniel Pohl",

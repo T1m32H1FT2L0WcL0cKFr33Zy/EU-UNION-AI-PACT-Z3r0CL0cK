@@ -25,7 +25,9 @@ ALLOWLISTED_PATHS = frozenset(
         # Sibling-archive documentation echoes archived repo names (historical record).
         "docs/sibling_repos.md",
         "docs/sibling_repos_manifest.json",
+        "docs/analytics.json",  # Generated analytics echoes archived org names.
         "deploy_complete/sibling_repos.html",
+        "deploy_complete/analytics.html",  # Generated analytics page (embedded data).
     }
 )
 # Historical scopes that legitimately contain retired-partner references.
