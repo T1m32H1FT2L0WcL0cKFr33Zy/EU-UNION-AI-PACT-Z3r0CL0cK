@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-8D6AEDE41F8A",
-  "merkle_root": "8d6aede41f8a29bef5061c42423d00ecc0be983a7df532226000c9600bda7e08",
+  "production_id": "EUU-DP-20261009-AA3BC3F6E5AB",
+  "merkle_root": "aa3bc3f6e5ab0bfe2088b6e94d877345ee6a194bb0d5d72e804ebd8a0d2e8373",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
-      "bytes": 3272,
-      "sha256": "df609627831957e925d29238e7d7bc892c405c4ecc17f3c75761eeb267ac8abb"
+      "bytes": 4053,
+      "sha256": "83bad208208e37827c8991877d3bcbbad9772ce1a9a5b50022e17e715b2af357"
     },
     {
       "path": ".devin/blueprint.yaml",
@@ -34,13 +34,18 @@
     },
     {
       "path": ".env.example",
-      "bytes": 770,
-      "sha256": "105a51909da803c11bf6f86464c93b68919496529013cd0a4430126a37ee975d"
+      "bytes": 972,
+      "sha256": "1a35d2d3a6044650e85242f5e1dd5958a7030628abc518651d329dc65d27ef13"
+    },
+    {
+      "path": ".github/workflows/quality-gate.yml",
+      "bytes": 3172,
+      "sha256": "8b59145a286db212823f9b57c884e6e00728c3f514f2cfe1794df06e8af3a058"
     },
     {
       "path": ".gitignore",
-      "bytes": 362,
-      "sha256": "146637cba76a3b2a68eb2793b2d6852e6edbe3dfc86fbb6469912f03d153c840"
+      "bytes": 375,
+      "sha256": "5f95d5f9758d105b99d2ad4529e649829179a070d7aaeac21059bba34200b4e4"
     },
     {
       "path": "<3LICENSE",
@@ -49,13 +54,13 @@
     },
     {
       "path": "CONSOLIDATION.md",
-      "bytes": 3064,
-      "sha256": "579634229a574f948bece475a434426ef7335c27d99190ac3a4f41b03b14cb90"
+      "bytes": 4384,
+      "sha256": "21fd2d1c473c2f5935238c4f2619ae0ddd48f13e17d22c6e0e7508a82447634b"
     },
     {
       "path": "README.md",
-      "bytes": 6294,
-      "sha256": "8a5d5de0191a1a2128f05d3b869138268484240daa8479e2d919ca12903ef655"
+      "bytes": 87155,
+      "sha256": "f10f7024c471ba2d3022f4f4642c653eea87fbb3938fa1c599975d22f1926116"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -71,6 +76,2116 @@
       "path": "SYSTEM_CONSTITUTION.md",
       "bytes": 2599,
       "sha256": "2100c1d7167c0d9cd66cc38f15ae70c8bc8e229c03dd5e7945e1e50f84c537c2"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Codex-Vertriebs-Ethikrichtlinie.pdf",
+      "bytes": 47759,
+      "sha256": "338c8ee4de6a047abc5be60a2c335d839fa987bb81270fcd01ab0021cf67e8dd"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Codex-Vertriebs-Ethikrichtlinie.txt",
+      "bytes": 10375,
+      "sha256": "00ed71db6299065ada3bc8e014c92cd2373e77c1e3800648bb5fc237579c18bb"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Das Codex-System Spiegelprinzip mit.txt",
+      "bytes": 14946,
+      "sha256": "c28f7a03ab874bf929a41b1e24664e6f12fff9e44bec927395486068b939b6b9"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Das Codex-System_ Spiegelprinzip mit altruistischer Wegweisung (1).pdf",
+      "bytes": 56187,
+      "sha256": "3496d1b4e215444d5b0b7c123c4bc9863b313f06093d23c9842e86110e9a4862"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Das Codex-System_ Spiegelprinzip mit altruistischer Wegweisung.pdf",
+      "bytes": 56187,
+      "sha256": "3496d1b4e215444d5b0b7c123c4bc9863b313f06093d23c9842e86110e9a4862"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/IHoLyCLaK.txt",
+      "bytes": 74079,
+      "sha256": "6dbfb49a0ae3052a51e11511c3ac8b84d85edbe70f982dc605a47a39504a0183"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Merged Merged Finanzen Philateopy, Essential, 3x3x6=9 Funds Kerle & Frauen - Headliner🌟 Rechensystem Quelle des Monterey!🌐🌞🌟_unterzeichnet.pdf",
+      "bytes": 15289072,
+      "sha256": "68156592d6aa68c1ed0d49f6adafefb4588d3ea700c890bbbbdc879f13a0f32e"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Produkt - Keine Massenproduktion - Expleziete - Personlalisierte, Handhabung 09.07.2025 (1).txt",
+      "bytes": 74079,
+      "sha256": "6dbfb49a0ae3052a51e11511c3ac8b84d85edbe70f982dc605a47a39504a0183"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Produkt - Keine Massenproduktion - Expleziete - Personlalisierte, Handhabung 09.07.2025.txt",
+      "bytes": 78832,
+      "sha256": "066de579db22a7b2f3caf9ac331cb95b97511898d78d884e98b6121f23c6010b"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/README.md",
+      "bytes": 6162,
+      "sha256": "b73cab737b6b02662bf42f2c762805df9fe7dc0e6161a8a13cc5e89974e6f1b7"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Verfeinerung eines ethisch-spiritue.txt",
+      "bytes": 18834,
+      "sha256": "734d012c1cf504cedf3e23616d2662c282003ca96ff661953c96901a90ad6049"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Verfeinerung eines ethisch-spirituellen Codex-Market-Systems (1).pdf",
+      "bytes": 59595,
+      "sha256": "6b9fa74f73a93ef959ee73e9e17e477efb6fa71363e46c606f9a6e6e522a707a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Verfeinerung eines ethisch-spirituellen Codex-Market-Systems (2).pdf",
+      "bytes": 59595,
+      "sha256": "6b9fa74f73a93ef959ee73e9e17e477efb6fa71363e46c606f9a6e6e522a707a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/Verfeinerung eines ethisch-spirituellen Codex-Market-Systems.pdf",
+      "bytes": 59595,
+      "sha256": "6b9fa74f73a93ef959ee73e9e17e477efb6fa71363e46c606f9a6e6e522a707a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🌟 JA – es ist nicht nur mega. Es i.txt",
+      "bytes": 78832,
+      "sha256": "066de579db22a7b2f3caf9ac331cb95b97511898d78d884e98b6121f23c6010b"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (1).png",
+      "bytes": 3309571,
+      "sha256": "669e04ad88263e49ab16480a65a4d640bf11b35d1924f6702cea5af083ca61b0"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (10).png",
+      "bytes": 2279191,
+      "sha256": "df3e0379f35dc783dbb183d6a184f77673b21b1c156501cc958e997487af1573"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (11).png",
+      "bytes": 1780775,
+      "sha256": "f42a72fbed4b46548b5d3ed55ef2b5112d9dd2cd1426c4c0edbc329b3186c0c5"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (12).png",
+      "bytes": 1702887,
+      "sha256": "c9fa51e16eac4a920cfa5366fca5986b93e80721c1b61321f423e483e15f44b5"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (13).png",
+      "bytes": 2038399,
+      "sha256": "6da7f5b9e360ee110390b645a9bbe958232a0c585e88848e9e3abd045984986a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (14).png",
+      "bytes": 1830698,
+      "sha256": "99865597f361b9a1bb2cfdacdf065529eec74cc87ddd2e210d6d20df9de774b9"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (15).png",
+      "bytes": 2731248,
+      "sha256": "6b963ef7d03df930e35a994f2130a1dee7a2690f54c5804917eb68df9e0608a3"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (16).png",
+      "bytes": 1705492,
+      "sha256": "8802f34f739a4600ac7c9c76a74238bb6dd7612d0a25346d905f1d24b727c2a1"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (17).png",
+      "bytes": 2055492,
+      "sha256": "43e6b38513317451df2e38e7164c17ab29bd103f1805a04ad7633e35f770bf3c"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (18).png",
+      "bytes": 2379581,
+      "sha256": "960e55c47e5087867619bb704b43bc989e971a9072c78e27fb9c34269aa37965"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (19).png",
+      "bytes": 2686631,
+      "sha256": "6d4776ca16d01836474b1171fd8eee38af4dfa7ef898a14565b9154b90584d0b"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (2).png",
+      "bytes": 1665067,
+      "sha256": "aacc4fb3aa01ba0cc3b40c1b77409242799bede77ceb98338b0ce643db314d40"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (20).png",
+      "bytes": 3193762,
+      "sha256": "8057d99be26d9b46276492be4428ef5e3beeb428e4684ad05c6b67fe130cc094"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (21).png",
+      "bytes": 1862022,
+      "sha256": "13b88269b7a6b59c2c619e8cfc535ce354690cbc4563010bcaf69c1a1eea1bf5"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (23).png",
+      "bytes": 1722280,
+      "sha256": "05fe4416e75e85116949b5fea24ac5a79137f94d746a489e8a51df8460c3a5ff"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (24).png",
+      "bytes": 1824160,
+      "sha256": "78620a2e788bea9ae241e28a156ed49d7ac39a9c42ba56e7aef5417a27c20476"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (25).png",
+      "bytes": 2255207,
+      "sha256": "5ab0c5fd9699c6c76a5a6e4ad216b072f2fc75e1173031aeb55db549000d33af"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (26).png",
+      "bytes": 1841720,
+      "sha256": "da40102f69d52b7f616d20ac6c16ebd4ce6bc905d9b8a5b0b573715d6904f435"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (27).png",
+      "bytes": 2054609,
+      "sha256": "7e3c7a35a812f17836316df15b95c406360cbe98fb576c0cefb77be2484d23b5"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (28).png",
+      "bytes": 1865754,
+      "sha256": "aa024b166a3f185a23dd15d94f7fb3364cc25f8948d3201b80bdaca1670d22c3"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (29).png",
+      "bytes": 3023951,
+      "sha256": "e66f1a24d2fb1f84e82f64ac6d293bd9691c18e0b06bb43230af7e1d5770b0bd"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (3).png",
+      "bytes": 2877069,
+      "sha256": "f8f2b33421c945fb4e6ef4cf165938aace43a25644305ec02d5b88a21dab15dd"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (30).png",
+      "bytes": 2039254,
+      "sha256": "16ac26a36919c6f2d7fbadb315664f1acc0f0482bcfc3c7816bb27651e048fff"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (31).png",
+      "bytes": 1678036,
+      "sha256": "ca250bb627f9a295688618bf325b730b3d8af3a15f1334afe51125c982f5def1"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (32).png",
+      "bytes": 2363046,
+      "sha256": "faa1a7801a5f04bd687d59bff1ca3060fa9ef4f81ab5929b6a2937e5f4cd8df2"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (33).png",
+      "bytes": 2148780,
+      "sha256": "abb9bfa49ec28ebfc7cbf8b2dbafff01d1135c2f18fec612ec7d9cbbcfb04703"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (34).png",
+      "bytes": 1915354,
+      "sha256": "5c680855f560aff231ffb5370d1cbfe27227cec010a9d4b7d562e2bac7179293"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (35).png",
+      "bytes": 1839684,
+      "sha256": "1bd1081fc0813bc0d17440deb7d82d2f3d3f1480dd560b722730cf434ce2c8a0"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (36).png",
+      "bytes": 1916205,
+      "sha256": "c5948fc0a96a278c13c6b556dd9cedf091e961d608355972734ccfc8297fd430"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (37).png",
+      "bytes": 1740090,
+      "sha256": "f74037bb7bbfadb610853fd28c21526e8adcddbf950185c13d440558844f1ef1"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (38).png",
+      "bytes": 1584836,
+      "sha256": "675728663f2e5b3e671eb0c3b92b7d9f4a72a51f958dabfe5e3533175ec046cb"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (39).png",
+      "bytes": 2009744,
+      "sha256": "62aeb6fab3631694b7429be8973696ad6a548d9af467719b140e2b2546784b55"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (4).png",
+      "bytes": 2038399,
+      "sha256": "6da7f5b9e360ee110390b645a9bbe958232a0c585e88848e9e3abd045984986a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (40).png",
+      "bytes": 1821344,
+      "sha256": "efc2af14a5ac6963287952b58748559681827feb009f5510403d1d6e9c2d7a3f"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (41).png",
+      "bytes": 1946089,
+      "sha256": "28ae7f90998191432cbf699b836128016227634984476374c2c746102fe116e8"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (42).png",
+      "bytes": 2102183,
+      "sha256": "dbd07e283648d41af7d7df481b2fb42f6e989beeaee96706eb5f897a0e32e655"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (43).png",
+      "bytes": 2711903,
+      "sha256": "0a1f8e5e54b487703565535caf886252d07b458ea9bb452f59ba45625cb6af67"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (44).png",
+      "bytes": 2217203,
+      "sha256": "cc01ce858b7c2e876920c80dbacacb65a9872aed81c0c45d53984fe4761f9746"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (45).png",
+      "bytes": 3017428,
+      "sha256": "62f436f395bc01662b22de7b1a83c6cbfc05662a4bc1dda8709a61254c078933"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (46).png",
+      "bytes": 2916260,
+      "sha256": "77bb0616330ed8bb666e70dd1fd5d23ee622682b599fcdaf80e95f505ae614ed"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (47).png",
+      "bytes": 1481566,
+      "sha256": "d2d13469da7d66c82bfd7f50100c2fdd715c21f7a2eee1d4b777997fca5579e3"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (48).png",
+      "bytes": 2638412,
+      "sha256": "ceaf36e1c4e12fae4d997d9bbf7c00f79b632409fb81f401aada392a31680db8"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (49).png",
+      "bytes": 3062100,
+      "sha256": "f009183d9217c7e8daaa8bd4c083b6b7fc0fa526869044c9bf448ac5a0ccba5b"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (5).png",
+      "bytes": 2347867,
+      "sha256": "1523b9ed62c0f0aa40733026285feff4d400a0f0f196182cb1b6b2410d764078"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (50).png",
+      "bytes": 2901080,
+      "sha256": "9c7fe53ec1962703a474e2d9b581f143e857bcab7a10e7935f3cb7df0bbfc191"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (51).png",
+      "bytes": 1667502,
+      "sha256": "de735cfe7699bf20971c6a7597e00518b16221cd4676f3a1a53e2a63f287a06a"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (52).png",
+      "bytes": 1946634,
+      "sha256": "0814542917500192e8c1d9bf368f3d27c8a1f94cf068ccc3459fa00105bdfbff"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (53).png",
+      "bytes": 1815303,
+      "sha256": "81bff2cfdb5140e99324ad06fd7c8155d32a57cb5dc3f42ae1d93ff293ee45ea"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (54).png",
+      "bytes": 3107658,
+      "sha256": "a27b2dbe2fe829ee78e5861f35c44916bf718417688121ebd4cdda7a69302818"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (55).png",
+      "bytes": 3166743,
+      "sha256": "03ffe09a937e800627047efdee360e4a7e804a07b4e5c9bc433a9aed6c477244"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (56).png",
+      "bytes": 3166743,
+      "sha256": "03ffe09a937e800627047efdee360e4a7e804a07b4e5c9bc433a9aed6c477244"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (57).png",
+      "bytes": 1725851,
+      "sha256": "5a3dcf139d6a0690155fab31998870343e121dfbaa80ea5bc082a1d2edb9cae1"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (58).png",
+      "bytes": 1353878,
+      "sha256": "8296988c09ca70822ad7a06f77d418e5f9786d8d9b91d90a366a2bf8425c7ec9"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (59).png",
+      "bytes": 3957156,
+      "sha256": "b5b60ace221dc8d26794fd0a3806ec0ebf52b6a38647cbd1f7e8d97258d00a93"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (6).png",
+      "bytes": 1752632,
+      "sha256": "efc48e91069845614e34fb991f17c45bf3b7292fbc391daf0bb152189ca3ee12"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (7).png",
+      "bytes": 1672387,
+      "sha256": "8d0d006889a287e2236d7ee966c9d01edef77fc28c90c71c995646838b951591"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (8).png",
+      "bytes": 2103275,
+      "sha256": "af335d89d7a7dc3fd131c0ed443d5bc92c881eb63412d6b4c03af24746e383ce"
+    },
+    {
+      "path": "archives/sibling_zips/AetherBankEyesBank---NewRevolution/🤝Corporation Partnership Statement zur Marktintegration, Sicherheit & Finanzstruktur🤝  (9).png",
+      "bytes": 2398229,
+      "sha256": "c08ec78353d6a7d319bbe6cfc3710c5b44836dd4a3190712741c4dcbd408889c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/.env.example",
+      "bytes": 445,
+      "sha256": "b6d12c728de0aac8b0bc6239e53aa8088c1431bcb4f9a3d61e5e8a2df1c7c400"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/.gitignore",
+      "bytes": 73,
+      "sha256": "db691f14fcf678985362a42c6aedb581e42cd6bb99962ce1b44aea460fb2a4df"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/LICENSE",
+      "bytes": 3471,
+      "sha256": "38f74fe1b0e3f91358a00be7cb5f22eb8818bb820ebc3f29952dff4ce0ca1d91"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/README.md",
+      "bytes": 166,
+      "sha256": "1eb1fb88a80d7bd8ec4553d47edf05797980e85bbb873c7f4d1bbf36984c9d59"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/index.html",
+      "bytes": 311,
+      "sha256": "b5a1b4bb457eded1c68ffa133748651b475b26f62f55a4e4b8b9495e18e045d7"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/metadata.json",
+      "bytes": 365,
+      "sha256": "9648f0e7845f11dde978cddc038ae01c094bd6c460bb8bdeacddeb4e2da18a14"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/package-lock.json",
+      "bytes": 164144,
+      "sha256": "b76513791bf95db27a2022d88b97c9dffd789bee93a1e779c48cc0a0be1f43a1"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/package.json",
+      "bytes": 871,
+      "sha256": "da836cefc330e6a4950d9c8164aa03f23d8fe1cc2d7d7a53eb70c336ad21b45d"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/HNOSS_Security_Team_Bridge_Architektur.md",
+      "bytes": 11589,
+      "sha256": "331baef2a81f52c71c6240741ee7e658b2bdf32f3d6435760475e5e2b0566f25"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Concil_Protokoll_CP01_CIHandschuh_API_Spezifikation.md",
+      "bytes": 6418,
+      "sha256": "92994d9123a38ae9db68c15114105af7c1f661c9fc35da1a9dd3dd3af636528a"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Concil_Protokoll_CP01_Einreichungsmatrix.md",
+      "bytes": 3389,
+      "sha256": "a18c8c284e2f06b3a94c9cc89bc6d776f23c6bc59fd09d8bfe22717f63d0d523"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Concil_Protokoll_CP01_Global_Implementation_Manifest.md",
+      "bytes": 10325,
+      "sha256": "0dea2c59c4414e79d8573b67781361661b1e89b76aa53f339646912a11b3452d"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Concil_Protokoll_CP01_Master_Spezifikation.md",
+      "bytes": 20935,
+      "sha256": "672ea5cd331652afdc68150d2407ec64c61620abdf07a29af8ce9e62b3b33504"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Concil_Protokoll_CP01_Vollprotokoll.md",
+      "bytes": 31805,
+      "sha256": "bddb3c3b3c2edb2aab8196159ebd4e49f17b0ba10ecb0658f13b018b963455da"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/EOI_Sandbox_Pilot_Anschreiben.md",
+      "bytes": 4624,
+      "sha256": "81985f44807767e2d784fe139ead28da37f02cfd7b198716742c7a64358d5b78"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Letter_of_Formal_Submission_CP01.md",
+      "bytes": 3206,
+      "sha256": "dd391d04da4b714527ed696bab7e0288a848416787863a738f27b9e9348ceec6"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/Offizielle_EU_URLs_Kontakte.md",
+      "bytes": 7498,
+      "sha256": "351430e8dff189bc14d2c045a78a8588de841d8291b667f9144171ddb0666413"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_EU_Implementierungsstrategie_Zusammenfassung.md",
+      "bytes": 8723,
+      "sha256": "72207cdfeb2ed87481c8268ba14bceadb1b28f77eef9f13304e4b46330cb3fd2"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Governance_Strategiepapier.md",
+      "bytes": 8472,
+      "sha256": "2b46e7303ad716e1047c0b87b21de949b73b36788649ac88db55a067709e390c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Governance_Veredelung_Whitepaper_v1.md",
+      "bytes": 11748,
+      "sha256": "7502b611b5f1acebcf4b8e7fc0e6056a9843a1c36ebb7817cec207f18da72f1b"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Komplettpaket.md",
+      "bytes": 54166,
+      "sha256": "39cff685ed9c9b4590be0878f430cd47eee02ed81d6504b265da8de52d5f5da7"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Pitch_Deck.md",
+      "bytes": 4029,
+      "sha256": "a52083fc861544e50ba152969899ebedb7a7e0fa7bce9aa94c010015367330d7"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Pitch_Deck_Gliederung.md",
+      "bytes": 4823,
+      "sha256": "838f37eeddc0a12b31db3b0929f072eb22f946e604467bad88bcaff6158ed9be"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Pledge_Staatliche_Institutionen.md",
+      "bytes": 4616,
+      "sha256": "850f3cd5f9d8c25c6524d421afa86a28919e00e899e19caca59a1d362f68b6ad"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/concil-architektur/PNIA_Technisches_Factsheet.md",
+      "bytes": 3492,
+      "sha256": "40e674c2bfe64f7a6d8d4208b7e3716ea9d528fa365c2fac8c0d32e5f92a6ab3"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/nato-paper.txt",
+      "bytes": 18078,
+      "sha256": "adb9ace8083d658d091ea0458f7d074d682946728f0e78ac2b09b18bdf523cbd"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/protocol-implementation.txt",
+      "bytes": 187425,
+      "sha256": "492702536b5d798a4c6a20144d06fb89c5689f53e4ac5939c3d3ec54190d6f30"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Bridge_Access_Points_Workspace.md",
+      "bytes": 20965,
+      "sha256": "0fb425cab2c1e06bfde99c3c0de6bccfbafcd0a682f0ebb9f18515168fcf45dd"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Fiktion_Real_Matrix.md",
+      "bytes": 12327,
+      "sha256": "8fef5a102efb02a55bf02a044ab99cf92fbcd5564bf66580c1fd2217445bf672"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Governance_und_Rechtsgrundlagen_Staatenliste_Part1.md",
+      "bytes": 12944,
+      "sha256": "9e767ad389f8647db3435aa7e74621b8bfda717e6fe04743a03a7af61290e74f"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Governance_und_Rechtsgrundlagen_Staatenliste_Part2.md",
+      "bytes": 17290,
+      "sha256": "d8c62fcafff29d1e94d7ebe5b750a1ff59a3891acd067ddf18020675b2a2de5c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Governance_und_Rechtsgrundlagen_Staatenliste_Part3.md",
+      "bytes": 22045,
+      "sha256": "ec5b08b0b7fbef401fe16d3503d2c2c408e9d4bb69b9cd273f4dbbb3b51bd8f0"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/HNOSS_Audit_Log_Datenstruktur.md",
+      "bytes": 9930,
+      "sha256": "270c7271b5caf3ee286d6b86a837bec9b58819f46857c7290fca0ca7a6b80821"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/HNOSS_Bridge_Spezifikation.md",
+      "bytes": 8724,
+      "sha256": "0c8fee5b486d1b7a665115a39ceccfd5559bcd51a097c4857e099ee770366741"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/HNOSS_Security_Team_Bridge_Architektur.md",
+      "bytes": 11589,
+      "sha256": "331baef2a81f52c71c6240741ee7e658b2bdf32f3d6435760475e5e2b0566f25"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Inhaber_Entwickler_Fuehrung_Internationaler_Codesysteme.md",
+      "bytes": 16351,
+      "sha256": "7e79ab7152d24c30754944ab9ddf087b22949a13a7d820321687f33b2da6e3ac"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Portale_Access_Points_International.md",
+      "bytes": 25779,
+      "sha256": "7d1ba94b3291b688240bd58c1fa4c1a93f589c87bf50a58295024f10071aca96"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Portale_Access_Points_Staatliche_Organisationen.md",
+      "bytes": 17318,
+      "sha256": "845843ffd2b65d726e32457bc135bb5411af5cd1336a2372e63435f099328435"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Staatliche_Key_Faktoren_Codesysteme.md",
+      "bytes": 24460,
+      "sha256": "bf3b8d4fc29749f482e6ade826e903c3b3b4447e9136b58621a9bbf0dbf7a2ad"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/URLs_Staatliche_Strukturen_Real.md",
+      "bytes": 28822,
+      "sha256": "0891aa0663d9c94e751121d045ee5b20e3f94722257dec8083b45bae19b8a7b6"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Validation_Protocol.md",
+      "bytes": 9670,
+      "sha256": "b2ae49988971487debc41a6118cb3e2014e7a6d5f522d4e4925c474d919e364c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Validierungsschema_Workspace.md",
+      "bytes": 12235,
+      "sha256": "0d2e49ecf2f37eb9079e86859df83d9f1f75c34ef67b493f5bb6a1682ea93db7"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Verstorbene_Key_Personen_Friedhoefe_Teams_Part1.md",
+      "bytes": 24370,
+      "sha256": "47a6a4196aaf7a32c3fcd97a154cd2a55b62cadeee9d574db3db8686abba8787"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Verstorbene_Key_Personen_Friedhoefe_Teams_Part2.md",
+      "bytes": 26633,
+      "sha256": "7858bff5fc0728f2b5fcc47e66b8233d0f1835ebe107b54dfd813fc7d441d998"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/staatliche-structuren/Verstorbene_Key_Personen_Friedhoefe_Teams_Part3.md",
+      "bytes": 41494,
+      "sha256": "2e6a4b8b87025dd066d31b1bcd850e90de6d693cfdd947b63b1a9a41b13f2ae0"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/verstorbene-key-personen.md",
+      "bytes": 9678,
+      "sha256": "caa64a458c0eec81a44b172507e9e928422f6b7daf8f1dbf841e0bd571821fe5"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/documents/worldwide-structur.txt",
+      "bytes": 275423,
+      "sha256": "444697087055a572595d1c89af8a93be16ec93d799c1827b19583cdc96d74717"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html",
+      "bytes": 75373,
+      "sha256": "c0c9790697d0b22e812992c031ba7f427b4c501d13c09bc3681dfd9623a80465"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Finance System — Komplettes Projektkonzept _ 26.06.2026 by Daniel Pohl.html",
+      "bytes": 33903,
+      "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Finance_System_Gesamtkonzept_26.06.2026.html",
+      "bytes": 75373,
+      "sha256": "c0c9790697d0b22e812992c031ba7f427b4c501d13c09bc3681dfd9623a80465"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html",
+      "bytes": 33903,
+      "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/HNOSS_WEBSITE.html",
+      "bytes": 46857,
+      "sha256": "2811c00bd50db01ac3962cf9d25d34179d651667e543878d69214b172715a2f5"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Komplett-Concept-26-06-2026-Daniel-Pohl.html",
+      "bytes": 92427,
+      "sha256": "c7eba67c760cd518d430c40434e5415744a20f08faebfd930d71bc9619e3710c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Projekt_Komplett_26062026_Daniel_Pohl.html",
+      "bytes": 154548,
+      "sha256": "06d58c8eecee02154a8c091c3a9930c66c32a526510c6185cf2dd3e90797ca87"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/Projektuebersicht.html",
+      "bytes": 43416,
+      "sha256": "b63d910748977978e4e66e3fa8aa187f2cfc47ff8b026e9215343f34a3b2434a"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/public/finance-system/TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.html",
+      "bytes": 46543,
+      "sha256": "a342f4f808a2edc668dd3af832b4bdb55505766645448fc99887635076d691fd"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/App.tsx",
+      "bytes": 119942,
+      "sha256": "c5483ff3ede2b0150ecd3db1e68abddf14f4dd2aa25803df4a856bd47ef5eae8"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/AtomicSyncClock.tsx",
+      "bytes": 1812,
+      "sha256": "ee434dfbdee4ebb09021e70298f7a5110ce953a45be3e688e8ffebf71c662c49"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/CapitalFlowVelocityGauge.tsx",
+      "bytes": 7615,
+      "sha256": "14ad21543274edcc03a6fc2319b7e03ea054729c50259ec90164361d6fc5571e"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/ConcilPortal.tsx",
+      "bytes": 24364,
+      "sha256": "12c37b476fd7b545956c38b67fd291e5dfe8d954ebf618a840805fca5643e600"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/CosmicSystem.tsx",
+      "bytes": 20197,
+      "sha256": "10bb73921b1023f535d66229c483968dbcc97d6a6f042a37d15477b39168f00a"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/DataVisualizationDashboard.tsx",
+      "bytes": 6143,
+      "sha256": "a0cf0cb751053ab70030248f79e87afeb45af68efd5b17abd4dce6a3ae3ceb7d"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/FinanceSystemPage.tsx",
+      "bytes": 4843,
+      "sha256": "eeabd72df3e73653c4e3cf712cc62638b624408b451e9504f16ddce8971796a8"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/MemorialTributePage.tsx",
+      "bytes": 12661,
+      "sha256": "fa2df5388c06d624bc7877f14062f818bf2f522dbfea70227b191b7b8e6012c3"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/PapersArchive.tsx",
+      "bytes": 12431,
+      "sha256": "b8ff6ec1e4fced336b58ff08ecd618123714b8bfc1bb6b1e96837a3aacca9ad8"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/PledgePage.tsx",
+      "bytes": 21993,
+      "sha256": "277aff5f1a95987f083bbb0d89381e4e6fa78ab903b67fea29b0287570b7498b"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/components/RainbowLightningFooter.tsx",
+      "bytes": 10352,
+      "sha256": "dc43b824f13cb61937d118da0fa597ce1be8c9260fa19499457262aa4789e3dc"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/data.ts",
+      "bytes": 9501,
+      "sha256": "be4cdaa725e2c0eb347b759985887270e1713693406a9175cbb864729f06162c"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/index.css",
+      "bytes": 12392,
+      "sha256": "c74bff1f8c9e67e025ac7aa3b3f5e3d0f0b6fb04b2b67536d49430c58327a17b"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/main.tsx",
+      "bytes": 231,
+      "sha256": "5580d48b0fec68698a113d45a640b88d479dc35eb1f4b87c51f67c6cc81cee9b"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/src/types.ts",
+      "bytes": 1028,
+      "sha256": "b3d93bbb92ace9ddcdb2576b78530d3486f8f7ecfc2acb77d1a208ec5d5d0c3b"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/tsconfig.json",
+      "bytes": 508,
+      "sha256": "e93e15c3794e43a117964ea191ae985cbedea70c41d3d82b2e20aa8d07374fe4"
+    },
+    {
+      "path": "archives/sibling_zips/CONNECT---AETHER-Admin/vite.config.ts",
+      "bytes": 708,
+      "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
+    },
+    {
+      "path": "archives/sibling_zips/CaZaR-LiminalityCosmicOrbitsNulliusContinuum/.gitignore",
+      "bytes": 51,
+      "sha256": "fdc17fd35182ca77a4888c8682f48ba5b57463ca5865b96eb8a652ba15c63664"
+    },
+    {
+      "path": "archives/sibling_zips/CaZaR-LiminalityCosmicOrbitsNulliusContinuum/LICENSE",
+      "bytes": 1211,
+      "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e"
+    },
+    {
+      "path": "archives/sibling_zips/CaZaR-LiminalityCosmicOrbitsNulliusContinuum/README.md",
+      "bytes": 258454,
+      "sha256": "03530216a30991c327f1b000775cd0e2efae1c022330ae8c3a60d167b3b8b342"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/.env.example",
+      "bytes": 445,
+      "sha256": "b6d12c728de0aac8b0bc6239e53aa8088c1431bcb4f9a3d61e5e8a2df1c7c400"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/.gitignore",
+      "bytes": 73,
+      "sha256": "db691f14fcf678985362a42c6aedb581e42cd6bb99962ce1b44aea460fb2a4df"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/bun.lock",
+      "bytes": 91408,
+      "sha256": "7eb568fe3f14cf15e1776706baf7fd6e5c09bc6f9da62adcc9e6a70656c87afa"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/index.html",
+      "bytes": 1513,
+      "sha256": "9e6f1f5087a247f8b0619112aa229be7b0327aeaaced7756f325d10db6e37c6a"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/metadata.json",
+      "bytes": 394,
+      "sha256": "ee34f47319eaa9e1d0528faf8d516fad97de0132828e4e43736a1791e6e0091b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/package.json",
+      "bytes": 1059,
+      "sha256": "032662a36c0f8bc49b51405dc18bda75da4bca9fe392a1b0ce79031e52209360"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/scripts/generate-europe-more.cjs",
+      "bytes": 25828,
+      "sha256": "4ad34ca2c111f310807f9eac7efb339dd77f2dcd8c51d4abf9a8cb2970f49d9b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/scripts/generate-global.cjs",
+      "bytes": 47020,
+      "sha256": "d97b443f68e74382752f31135cdb35d3dd4e6cf6bfe690c63dc2e3243d2053b9"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/scripts/generate-map-paths.ts",
+      "bytes": 5969,
+      "sha256": "c5c0facb94c08161ed3ef06df2005b91861f29973dd2ba52814a4f1ea1a91ca5"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/scripts/verify-urls.ts",
+      "bytes": 2470,
+      "sha256": "a1f5437f5ef47acd85184df3652b25b287a95171b2dd1716e240e33ac19e68d6"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/App.tsx",
+      "bytes": 17003,
+      "sha256": "e9f9b2999cfadcf81eef1d81b57e3e03afec2baf177518025edf7e71a3658634"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/ActiveHousesGPIOverlayModal.tsx",
+      "bytes": 11344,
+      "sha256": "4c9c35ed47c3fdeb1ce7134bc97e07d1d66207f83a3e24591433783939fd9c4a"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/BesaEidBadge.tsx",
+      "bytes": 27657,
+      "sha256": "1cc8e069e9b9060fcc10752015271d195c575fd8675af82bcdc34220b2106f83"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/CrestInteractionOverlay.tsx",
+      "bytes": 8469,
+      "sha256": "479151679ecf9b4e83463ced721945ccf4fca7eb2d20d1d7e0e7fe378715af88"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/DiplomaticAllianceGraph.tsx",
+      "bytes": 34432,
+      "sha256": "2ebf8afd15dbd5a4d353bd757cb609f4ea5f92ce44bda3f72ec62d081edb28dc"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/DiplomaticPathsMap.tsx",
+      "bytes": 28960,
+      "sha256": "9ccac64663a2fa555f4ec36a17ebd0592eee011c21e42861d42c7d6ed24700b5"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/EidComplianceDashboard.tsx",
+      "bytes": 22278,
+      "sha256": "48930fed2108c79a03c604dca72b5af699a67e327f19ce33129063fac7a89d0a"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/EmailOutreachModal.tsx",
+      "bytes": 44459,
+      "sha256": "d4e3feedd851f9bd6692362887c61ff0cab2e9b8edd09da9611336c1332f9f0c"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/EngagementSparkline.tsx",
+      "bytes": 3964,
+      "sha256": "5bf739a3125b5fa8b7644e8b059abf151ea69af681997384c2acf5c3f852eb0e"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/EuropeMap/EuropeMap.tsx",
+      "bytes": 46259,
+      "sha256": "84b3bd1f40ec0c22811a5b73a2b58882e3ca8cdaf0968e3bb4fe411ef12bd3d4"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/EuropeMap/europeMapData.ts",
+      "bytes": 12765,
+      "sha256": "779a902e0952c17212c833d5e3c18e6ccb5981edcf5bd8f1a98ccf6b65972c54"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/Footer.tsx",
+      "bytes": 3731,
+      "sha256": "6178b55ca8b39e3db72002f953d66b3f966b5426dd09e3ab066f489a4ec7ad12"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/GlobalPeaceIndexView.tsx",
+      "bytes": 17361,
+      "sha256": "3b915e880abacbe472f7c94314fa99e36772374b045530932286e0db76bd311b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/GlowSettingsContext.tsx",
+      "bytes": 3705,
+      "sha256": "08208869e1ed952fd3b59ec710329b81f7b9cbf1ab10d20c31a428ea8098c6bf"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/GlowSettingsPanel.tsx",
+      "bytes": 14073,
+      "sha256": "6a074164a115f51642d1f93cd5d7274a4658aaba0690e9e71511959a9fc72586"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/GpiEidCorrelationLegend.tsx",
+      "bytes": 17571,
+      "sha256": "1d25f5a7788d358877b67a8dad3af196bba2251867b376e07def8fbfc4833cec"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/Header.tsx",
+      "bytes": 16171,
+      "sha256": "69de0badf14da6f92ec3ac429652fb9e89f1adda214079c8802fe090c2cd0158"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HeraldicShield.tsx",
+      "bytes": 23046,
+      "sha256": "39b1d9cf2741a371a2d58d0a534a6ddfd6c437c04828ede34b8eb0e649f88953"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HeraldryGallery.tsx",
+      "bytes": 27921,
+      "sha256": "105919beeea7fbce201dd92d8e7f352ef911af5a22c9e19081bae8a7a2c20227"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HouseCard.tsx",
+      "bytes": 6822,
+      "sha256": "d71ae8647e43cd2728814bfa5b22ec8ec58c71f1c173ec94bce753f534a0cb44"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HouseDetailModal.tsx",
+      "bytes": 19521,
+      "sha256": "3b01ec4a3475f6060ec14383adaeb3d540da8038354e3aaab84c46760af8eebe"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HouseFilters.tsx",
+      "bytes": 12935,
+      "sha256": "67eb2a99821ecdfe3fca27f5b714dd5d9a1b0c86bccaaaf277151921e1fd50a4"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/HouseTable.tsx",
+      "bytes": 16932,
+      "sha256": "f0aa1838e4b0de1c93976a9315281392f0b48245cf32275b787a2d7977cf2d2e"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/MasterPlanView.tsx",
+      "bytes": 41924,
+      "sha256": "ac3c9023bd5ab4d99e61c45599a68ce9979cc0a8ffa8738823a6494a6c796257"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/SpiritualHousesAndEidModal.tsx",
+      "bytes": 19274,
+      "sha256": "8428364b8e74bba86183324142e540994b42dd405993f44aefaf7e5c24adc8f8"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/StatsBar.tsx",
+      "bytes": 2241,
+      "sha256": "6b2247a66993c8c5ee36721e073d938016091247bfc2991de73903bf9000e135"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/components/TimelineEpochFilter.tsx",
+      "bytes": 22940,
+      "sha256": "b43e39151f35a92e4bb362a68e0024478e99e9564c762d09d694770c9ee30f47"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/concordia-data.ts",
+      "bytes": 16700,
+      "sha256": "4b2e760cb220ff24feb504a5a2ef23d1cee405fb8c5289e60afc6bbe5a2d65be"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/europe-map-paths.ts",
+      "bytes": 327646,
+      "sha256": "55a06b6921899bffc7801093b78f1c03279b31dae8e677e1e5f95ff25fdaa3f0"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/gpiData.ts",
+      "bytes": 6871,
+      "sha256": "b3dfb54323206aa2239106b30d261aaa078c22442b5489f141ae699c1212cafc"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-benelux.ts",
+      "bytes": 16758,
+      "sha256": "431b93333dbef052535652745d7a40ad51507aac3295ef874d018c0641fa1aec"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-dach-ext.ts",
+      "bytes": 22147,
+      "sha256": "499f1cb1901a9bbdc052c54411ba5025f06d932af4d72c314e540e5af7dea95d"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-dach-hrr.ts",
+      "bytes": 17201,
+      "sha256": "a2a29e38dc06acecd6a5d615228d587a033573b1796dd00d2dffb1fa496f8365"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-dach-more.ts",
+      "bytes": 20365,
+      "sha256": "9db2e8e6fcbf65daf8f7a051cc496015b0a99bd842603be582348b6b6512a0bf"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-dach-part5.ts",
+      "bytes": 21210,
+      "sha256": "219402410ec2e3e617539308f5430e36cf9b0bb4096885aa0521ff86865fda3c"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-dach.ts",
+      "bytes": 57137,
+      "sha256": "bc7fcc1b74b9a002b98db66a1b72698b338335e3666fc2086730c2dc1ac894fc"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-east-final.ts",
+      "bytes": 19786,
+      "sha256": "96ed9b6d458454c6ce4c8370fc535cf9f4e68eb2bd9019f4f41abc14fab2a9b4"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-europe-more.ts",
+      "bytes": 28712,
+      "sha256": "23262743f710f4d3625cd97d96c5f33c4c403601049f6be3a18516b07e8b084a"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-france-ext.ts",
+      "bytes": 9427,
+      "sha256": "e10dc7d69ee3517304d8f9a03a3c2ad246094f6bd48de943645579474b2fc61b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-france.ts",
+      "bytes": 17915,
+      "sha256": "b6ed2873ef552a06badc1592f7f00acd439ceb6844c7649b9d1f97c0d371a8fe"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-global.ts",
+      "bytes": 52160,
+      "sha256": "ea96d480efe4267c8137038556786b1844f00c6ebebe95aca9066385f96c8f2b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-italy-ext.ts",
+      "bytes": 21263,
+      "sha256": "dd14f82534417a723a45d8d4bdf44ebacfea65e650748fdcc10a3dcb0f7b8de8"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-italy.ts",
+      "bytes": 27815,
+      "sha256": "3da249d574fe145eaca103b365cff23458c5439d1dd658c7e8319c0af43500bb"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-poland-ext.ts",
+      "bytes": 9682,
+      "sha256": "81238ea14cc28f7e79e231a99397cb9a971b0d4eaa4fdb34180e368547a1362d"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-poland.ts",
+      "bytes": 12151,
+      "sha256": "ff3555bd2940cab2207ace747b163f85c2b8c5fdc3e5c2c4ecaa99b1e44681d0"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-portugal.ts",
+      "bytes": 9274,
+      "sha256": "a4b91243ec37e5a1047537e2aebec7df87915229d8ea891f3e6bb38b0a609d64"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-russia-east.ts",
+      "bytes": 18763,
+      "sha256": "0691270d9d5e2173fc00224d0004041885162336d301750722e5fcea5b966a15"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-scandinavia.ts",
+      "bytes": 11756,
+      "sha256": "b1aa51ba8d5739a7d50686434da44a7606d6d967ea08f0886aeb7bb274e7590b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-south-final.ts",
+      "bytes": 6591,
+      "sha256": "c0a7c83e1329481f24ab97424a778b1b6afc745fb5ffe1ca240124ddb7649917"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-south-more.ts",
+      "bytes": 16225,
+      "sha256": "885096c5e1ea4585bfaceec286f6a961a39382da598fa6153ac498f2e0986d34"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-spain-ext.ts",
+      "bytes": 8672,
+      "sha256": "397c5184159db0729aa82d234a941dce0709d58d8ec4ed6cdcbcf6ecf3102a47"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-spain.ts",
+      "bytes": 17134,
+      "sha256": "10410cf72a58d3155a49b66cf9680c296df944ad2bd78a70889868ae4b438405"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-uk-ext.ts",
+      "bytes": 5577,
+      "sha256": "3bfb005c2d64c725dbfea5ce0aa4be262442d77ad8846c125d1a8fa41d9e7f11"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-uk.ts",
+      "bytes": 17080,
+      "sha256": "c7593b0410b68a3c4a2714b7026f26ff3edb082dc6dfbc3a450dd8b45884ddb0"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-west-final.ts",
+      "bytes": 13486,
+      "sha256": "f9e7d65d456ea0655c40d59c296e56c9b26d0a2ed9bc69aa7a94c0e85ef1cbfd"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/houses-west-more.ts",
+      "bytes": 11877,
+      "sha256": "62b0ed7ca4a5b1367120eecd66edfeaa6a853cea0fbd807b9f8227ff389ee1b2"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/index.ts",
+      "bytes": 6613,
+      "sha256": "95c3001a3cc9dc6b2952b661f637c4fb7629f1de134e1dbff2b2bb3079da60c7"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/data/spiritual-houses.ts",
+      "bytes": 8634,
+      "sha256": "07808dae1e78758e366c8fefa069b65ca4bea2e7077d61fe2bd814b0d65d384f"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/index.css",
+      "bytes": 3167,
+      "sha256": "b94a93af54e862c72823de155596b878e986a3264f5485fddf26beee7fb2eec8"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/main.tsx",
+      "bytes": 231,
+      "sha256": "5580d48b0fec68698a113d45a640b88d479dc35eb1f4b87c51f67c6cc81cee9b"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/types.ts",
+      "bytes": 5714,
+      "sha256": "0e537c63e2d9146d842aecb128d749bf2123e62898a912aaa254a3cc47e3c5e6"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/utils/emailDispatcher.ts",
+      "bytes": 9634,
+      "sha256": "92f31f39cbab9faa92ad8bb802b74194d9e0a77e44042e59595b8eb00f65259c"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/utils/export.ts",
+      "bytes": 2468,
+      "sha256": "b0b4b4d7e889f591ab51416297cbada01976cae2f4e472c328c770fc706fcff8"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/utils/graphUtils.ts",
+      "bytes": 20443,
+      "sha256": "d7eced421de958e33108ad31b6d1d63b022c9f0524c615792fe02da62e77070f"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/utils/mottoUtils.ts",
+      "bytes": 7982,
+      "sha256": "5e571982db5b0ffef774159fd82279ed0b22927db366c33ff38d8b65fec2d74c"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/src/utils/timelineUtils.ts",
+      "bytes": 13528,
+      "sha256": "76c50bcd72a29472418b33b6a2cc9727c9eb345ed7ee6ce1dd3a9fced96f812d"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/tsconfig.json",
+      "bytes": 508,
+      "sha256": "e93e15c3794e43a117964ea191ae985cbedea70c41d3d82b2e20aa8d07374fe4"
+    },
+    {
+      "path": "archives/sibling_zips/Corpus-Nobilium-Europae-Acta-Concordiae/vite.config.ts",
+      "bytes": 708,
+      "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
+    },
+    {
+      "path": "archives/sibling_zips/DACHXCFEES/README.md",
+      "bytes": 5840,
+      "sha256": "063436f6a366a7ff3754bdb5bda9213f96fc59c253cb10f570c9f9b903a131a4"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./.gitignore",
+      "bytes": 48,
+      "sha256": "e3036a6cb294e1e1665a06df788763855409f656ad175853ae2b1b0269a853ac"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./Codex_Sovereign_Guardian_TugendUpdate.md",
+      "bytes": 5048,
+      "sha256": "fa9be70612ff87e9da0976e3d02b54a5dd573d3e670a93b0a44044eaee906cf3"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./DIGITAL-EVANGELIUM.md",
+      "bytes": 6970,
+      "sha256": "40b1843617daf5ca9e612d83810041088df418367e6a4b37ab5c6bd90ecec9fb"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./EU-COM~1.TXT",
+      "bytes": 770,
+      "sha256": "5d3016814df823d63acb98c20560b357a946e5eca13089ade071adb62ab79243"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./README.md",
+      "bytes": 10850,
+      "sha256": "c3982f702f606c730a51dd1a9b63fb4e194de1903665fef77148c19e9b6e65ea"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./codex_click_installer.py",
+      "bytes": 709,
+      "sha256": "b4555e822fafbd9548ab78ec22a9ad0ee17e49fb0633a27919cf1f496f315da6"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./manifest.ethics.json",
+      "bytes": 976,
+      "sha256": "7845761de150a2c2df27e7e4d73975fdd17afa6b199d78d634cb4836c6796948"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./square.py",
+      "bytes": 384,
+      "sha256": "21f0a5bf49b34ec609a5d53c0fa2e2dd2e797ed9d276c8e217920e23ea15faeb"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./tests/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "archives/sibling_zips/DSGVO-Menschenrechte-KI-Ethik-Systemintegration-und-europ-ische-Gesetzeskonformit-t-miteinander./tests/test_square.py",
+      "bytes": 195,
+      "sha256": "4f7c5cbabd31a92dc87e4024267689d7763e0e91393293250a171ec13d2e6a3d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.eslintrc.cjs",
+      "bytes": 1907,
+      "sha256": "0e3c6b00fc112f3bcb8f8cbc208771a40da2912ccbf2eb93d367d59081914446"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.gitignore",
+      "bytes": 484,
+      "sha256": "78c0afdc01fde7e9f8fdf4d4bb3287158d3aa1f270e5062b481a0123519c93b4"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/0f/ce/508dac9f412013fc8c05bb890d80cba0690c112b0b974751e7675def4008e6c0f99e9aa30866173d1a1b29c4294164a56a78289508089fe1ed5fe34eea59",
+      "bytes": 6597,
+      "sha256": "08c85db937efd5c432a5b9b973477a98e6d927f1523f61c0c103250289efcc2e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/11/d1/61aa2a9668ec590a08e52becd9cfd4103e56851c600a3ad7dd2b42a1f0ca64dda877615f9d7918eeb986bf2e231b72a6e6b0a46f4d846866b218cc4f93ad",
+      "bytes": 145982,
+      "sha256": "6cba14089a5cacaa8b93a8b6fded8616a18acdbc882b80655d2f6d0a781d66ba"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/19/98/443fa20e85f9d711b38609de57bbc68453464473f2e43985c0170dc61a8b041e426bfc839e09edff0e2258b9dbca0b06c1971581cf51935084be61e82b62",
+      "bytes": 445,
+      "sha256": "11f9ff61c6ba93efc4cc52b12c0508efc75b2ce9c2f18367b71b91f38bda1633"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/20/fa/f377aaa2a77e8fd6936744dd41c09465b1bdf4b1c6675cf6d19b4170a49acb1dfb4edc46834f60a31c888cddff3e6fc758404f260862045dd49329877708",
+      "bytes": 3103488,
+      "sha256": "dec592df116b44f1c231c17c98b8ba87168ced49ce794759750a1eb4a05d1974"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/26/6d/b6733ec962b6c300608b38ebf0918073c85df972edb4e5183b1ae409c2f20e9fa403869b5aff8eb7577c4406baacdcbd60cc8eceeb1caaa508e88bdcf721",
+      "bytes": 499,
+      "sha256": "cbc8fdeb2a7426d88521d14d7410f7c045b73825e3aa0394cd9a1fa76ce1f324"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/30/e2/c33bf904ae4d39a98783d94497474703f6316eaf702d50e3bca16a4632d7eea0829f156852bdc4dfd45541b185e48d48e97e33524ad368ffff50c65754c1",
+      "bytes": 85967,
+      "sha256": "ca2966761e3519b8c4220d859e8465daf7d877a4db323a5888eee9232e321eac"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/32/2b/019fdd5d5952ae1fcef61a27fa9d01a456ef4c006dea27b85c74585d6dba943b42fcbad995f10c55f37d73b96ac2621dce7f16b9c1de0ef7fc5b4bfdf5b6",
+      "bytes": 1126678,
+      "sha256": "e41d9ab60ca267c24a1b74bbf28a363c86d6a3427e60455db0a6d7a45116cd7d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/34/d9/aeebd0695f449882cd30ef3baeb10f813a81e6cffffd0e06d5a53bf460711c4962c1c80dd3d03c9ebdf27c322cc2c67122c38f292ae0523b846f6cf1a8d9",
+      "bytes": 5662,
+      "sha256": "260c2497710ec5bd6b517cfdb26dce98fee46f8e0537488f5148ee61a807a869"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/41/09/91232de4431b54bb9bee186a0e9676e127f0e0de45dadf764654f098380521a051f9f2008d79eb84537df6b172960ba8e3b46e48bdfdf8dcce45cc6881b5",
+      "bytes": 1594,
+      "sha256": "e0a75c5312eaffad676a3a49e22bc462b8b4adf60f42ae5212be2ac8f646907a"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/52/b7/ae838b0e841fc34923e0975ea89c025be3e18203e1875de5270dbeaa9194108baf67495e8077be4efe5ec0f03d68b73905b400863828b2891f362aef4f76",
+      "bytes": 451,
+      "sha256": "c7827c08eb8ecb9608c6e556844fa6aa4a74aa188af01aa758205077c155ba9d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/6c/45/34f6f442711e4d8228845643e1eba575aa8c18a5c3ead2b0f1a6a62e381778d96a2d74b57df5df94027d9b312bfde320588949fd3159ca1dfa26eaf71ec0",
+      "bytes": 497,
+      "sha256": "13b87c7fed891ad2eba9b9c76fca06977b5586e7db00aa2867218dfecf22f504"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/75/d3/d12d0604dd42aabb44cc5b2029b73afe490d6d92525d5386206217314e7b754331a1f3fb2a61e410c06929e9f527884db12efc421774a4686ef85641af9e",
+      "bytes": 452,
+      "sha256": "7c08fd5745d3e7290f54e2f18f84d85f4059f2e962cbbcefc2c7bc7765011b10"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/78/e5/5d9586a30895437d497fe5453be1f2e6050678e6c0bb534741603cd65e865f33cafad49991fbcdb2a1f060f3a99d6c5c32c835989baf19b1f814ed746ce2",
+      "bytes": 1180,
+      "sha256": "4c46ea3fa6e57ba96593ea5c01faa6ea3dcc523f6779c8f574b39479c34167af"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/79/4f/6ffd845a2d962d1e1862e13ea64d727154fe9815b0604edced003ab65dc76d1f463610c679abfa81a3b21ac667ef528fdad06b2c7edeead6f138f961a3ab",
+      "bytes": 80753,
+      "sha256": "adfce1ec0fc9cf617f9b6cf8fbdafbdfefa2aee86c0a4a8dd48f74d513105749"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/7c/c1/640cb8e5f83adef078c4f670d00c3e5a5924e693c4d56385141ac702822f1817121ca4d6d151dd422388b5a296951c2324c41dd37ba6376bfd214aabf2fa",
+      "bytes": 119428,
+      "sha256": "184cb3167e6242e6d97117727eed4dd6ff3a63ced527f75435930b7a7a27a657"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/80/ea/4c1da1ef447ff9cd095486bcb489f112154c42d2bff87aea6cfaf817a244955aba5da2a8cbf4af63ff6b1629735df7745413316a3c83d773196c30e0ce2e",
+      "bytes": 106355,
+      "sha256": "71d8dc01179dece423a0564d54cc1aac350beb3d5780a3abd6278583aa70aa55"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/82/3c/d8c41f4c3a8301235776d2984f921f824e6089239f30b17cb4da1192f2c799a37906cad1eb8d7379aef22e41105b9eecaf088ddaa6e2a85e08513ff4d238",
+      "bytes": 23884729,
+      "sha256": "8e8490d586f46e6b131e3faf3bb1ca07cde977a0b691ac7c2396e7ed1d07ab32"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/82/b5/eb98928e2099773a715d410e799c0eea41f2c6246c798a3833200ca17fbbbd487013cc8753bea91dc161bcaae5586de5934500d1c578ef21bd6404451e9f",
+      "bytes": 9343929,
+      "sha256": "af3c72cef323d53724ffd6563b2987f754f7e309d4e05836f08d451f5f2f003c"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/84/cb/e739aea270942eb00aed86616b86476bf564a13aefbd80f67be4bf80de913d9ffdaf870309a216839ca5929f1adbd98ea4c27f48230f64bfb55928c8585c",
+      "bytes": 108835,
+      "sha256": "bc0cbc456f26f8c9f703974e76feb741c7de041b1a56d6148ab376dd5d66fde7"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/90/27/3af4a7b59eac97fb57bed69f45d0a1c5b34d1040b26e7f92a9e45e2052895cdec27f5139b960247365e024d2ab8c2495bb741ba0985de8eb8d2d74a83b69",
+      "bytes": 1103,
+      "sha256": "b46336d9393eefba64bf63d6778fd9d3b8f04f1e2ba3a9a39a247fb5f2e7e83f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/90/b2/6f6474ba27b2dc167ae00821bad760eac99318dd5d9bcf83d9f235c2342dcd2e0e7f2958b352c250f73a41f5ce7088caaf502af304343f1ecc8b6f469888",
+      "bytes": 138502,
+      "sha256": "4e7b0168e16153eb96dbc19610dbee5dab3fe3e1e39520bca7a2555583569667"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/a3/36/c18c1dade31ad156b4ab5a611ca354a07afb89846f251888d1f490a110d511063ea71a0c15f3d528271ee386b39e41bd48d5c4c628befae8b10250005c4e",
+      "bytes": 7888756,
+      "sha256": "ced08412da6fb09b3f56eeb56c31a4e51fb68c02e750890de158ea7c8232f74e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/a6/6c/5085d4ade5ab9278882724788f320fd1628168dbef3d71eb546964d0536c9368dc9a0d7b0a80a0782311d4dbc7e4e215f201102d2c62cc6b594cbd78e1eb",
+      "bytes": 456,
+      "sha256": "5f842f0d78d1b3bcb790f442eae50a168b2198c122835a5345d7b4c6faa8e236"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/af/c3/14b398c3305100aa3ab9559c6884bd6e9ce6b06c454df7217615e42df4319c2b4a183e72bd17897883028117b81a903cd54da321e7244ca91ddb679bff9b",
+      "bytes": 44347,
+      "sha256": "1cd65cf9e384108c42c26eaa2e31030a349eee6cfdc4fbaeb103f0ac506855d7"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/b0/ad/4a84c52d6cdc1ec9da525c49cfc0a9c4333cad6c136094cdff066f8e92f7c96d01d88c80083bfc4bc17e5442cd586c8b2000ea63b5d6a0e8326ed5d1968a",
+      "bytes": 119139,
+      "sha256": "10cff2f80fff7c40fe24edd8bf9a8d2ecfa30edd5cda776161dd64f542906892"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/b3/36/7ac5d2393a9a32532b71b33fa8d244036153ebf1f461790b00e90784498c6c599bec1d25f086b21db61eebee0d5204feeae2a132f494be514fa76c4172b8",
+      "bytes": 5148,
+      "sha256": "90287e96704017fdd0e60c4cc4173b6ceeb49f4485be5b308f941dbd024463d5"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/b5/bd/e80ae284bb9f293fc35348cb032143779d16f6e81c60c60d5c7b6d8e167b1712c60459e66331942df01fb0a61a2ed4fe5b4e9319fafe6dd4b742b5a42e79",
+      "bytes": 446,
+      "sha256": "bb13a65531c0ef16c665d76807720578d02585521e9fce14d3b66c84a9e26d99"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/b8/df/93a6c27ab4cd7bdd39a4dbde9370aa64dcd39c93ea4b41d7c1cbdb3dcac177974b34b4629ffa95993f300712d85bcad13245280deba46e455ac518fbdcca",
+      "bytes": 463222,
+      "sha256": "5b00ed415b535edcd0225d1af372cdec011e5e13b03f1ac5ccc1e48d67e072db"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/bd/02/d3d4df2593f8840b9b8f743acaffe5460ddf91e68f2a38b4f70c2eed58ccede4d3d0eb11493c3a0fd1172df137d6c3580d547ebb615ea9fa4cd56c47af80",
+      "bytes": 148831,
+      "sha256": "2d35c08dd7791ad9bb3cc476d73e76c003994532b0281d66b52b45f10caa02d9"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/c1/dc/e662abf94e07cb671a83b84faab8c09f0f27c5cdcb6e2495a199262742b6d63383c8d2e729c868857779dad0f431d0b1572db9444fca39da9877abe84f08",
+      "bytes": 520,
+      "sha256": "e81fc03291ce52e9fdf9907583fa769e6fb8c8effb145f21627180b2450b17a9"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/d3/e5/3975cec223dbeb49f1b0c54c06a8a887de185c6f0449c99afc67fbc57ba3c3bcd250d07e12e38fb8854857c2570fb59a6c3bfc14c75acc6919427b63dc95",
+      "bytes": 2171,
+      "sha256": "b4296f988a0e9ac2989b7a429ee7cb9eeb58dbbe4446a14285a7745392ba82b9"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/d6/75/81048d5ae3a8fbd0ce5b9c0cf55dbf2bdf470dee407351073484b5c018f1c0dcd36a08d7e4aa9e7aa23cc607a4951cda47a4311f47c316ad0746365e2928",
+      "bytes": 942,
+      "sha256": "ac2bfe2940d0e364137942e7904bfeafb1d757beea76875e4b44958e57eea8d0"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/d8/89/c97d2bccb28471b0e714a3846a32a155b67a295b848019e5e17d4a4577a657414ae94115fa57dc0bcea3d03f0b043c9bda0142ec03a0ee4f211cef2ca51e",
+      "bytes": 1123,
+      "sha256": "22d781a1ef086ea6a068e8abcaca0e5086bb7ad30701666ada829eaf2201c3ee"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/d9/fa/f3124d02d322eb5f5344cbb615bda0037a62b4b75a06085f61f4d0cb40ac2d6271e65ef45822e10192895193829e760802ddf452034cfae8621e177d33e4",
+      "bytes": 145922,
+      "sha256": "667953b4803e56954a72bf915b055ac3408000916d1b26780f9c6a3a090e4f2f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/dc/8b/49f4ab30671b99110f1a81f2832f25b3fab4cd10b6d06b8972d6dcdb2de7afae1fe79ca074cff103f16000f28b72eaa99ee91531e90dd2668b473c31f535",
+      "bytes": 238396,
+      "sha256": "47404287a7a401222db4e581a3ab651ced7a51c5da5b5aea0a7abe99e0a2fe8f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/e3/a0/06c27285eb0f9bf31c4f70bf176938e9bb07dc947535cb1d676b63ac4d5e866f3fc6fce1976c0c1c06c966c17cbdcc0abd897ce74410b25bc9ebc8a50616",
+      "bytes": 6788,
+      "sha256": "ed02986e5d25087b42bc7520c0ddeb9d220bea92120f609c6531776d86a2ba4d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/eb/d3/fafa53ad66d185aea132b0926e18fa3415f0f331f7edf506d1d5b0cb9c30bdff39a2b7d3ae6ac8cf6511c7dd391dd11d777bdc3bffafbf80c8441eb799d7",
+      "bytes": 61706,
+      "sha256": "77c174a37f67d58435cbdbcba1cc73a23245be1d0ba814c8a95300b922f89d97"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/ef/84/d017c2e0c1f2c44c58f60bdf2a55c21748ae1b3c41d53f47fa9c42010beefdade86bb40a128bf367215947d7e4a17ed33e0a65a8549612cd8c77f028caf5",
+      "bytes": 483,
+      "sha256": "a54e9b594c92e39787e6ceb0a311a45582090bd4ff23814ca7a086ba2691a803"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/f3/4b/ea72e6db12ca9d07fd54db2ab5c1b8fae0e8013f8f98bb4a0e67172ec44b3a0ac5af3daeb0dd6ef207cf3c1275562bc0bc3e7fb3882bacf9a2b30c95864b",
+      "bytes": 492,
+      "sha256": "71d9b32ebfb7b5ba286341d13ede87b7190da217fe36cb974c50ab26b8c77843"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/content-v2/sha512/fe/2d/dc98c4c0792a568f47492d82bed780d656cbb29824adb070035f8127c1ca0c62a8ad5a8aa7b33ba79e5c46956b57e19b24c9807c757e63baadb5b53153b1",
+      "bytes": 198330,
+      "sha256": "9e6b9a4ebe6865679fb951b289119a43b8c444b37b5dbad8158dbb18413c6a1d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/04/e6/c776e6ec80046624be4c61f8408966e9125aa13a5fdebdf72c410343375b",
+      "bytes": 336,
+      "sha256": "5801a6e444f271ee428bd0d820c0f02143d7b291f85494b8f2c13dc7a3f3ef3d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/0d/3d/0e8d5747299e4647f1975452de3f86f89199aa1c0b5d5d8b26f7ef827197",
+      "bytes": 330,
+      "sha256": "6ef021dc0faa7069265a3d86c41f110a6b7853f297059b806f1abee113b0c002"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/14/5a/bc417556b312671fbf9b8b121ff45aef5f129ab200df88c5f1cc346dfc4b",
+      "bytes": 319,
+      "sha256": "04387671b9ad505ce39d4bc10a8e49b9eec07d5330680f72302fccbda5024bd7"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/1f/be/946282d7cecdc0dffd1739b219ea9c90d046a8b87b2cd04f56a0cd9f7c38",
+      "bytes": 325,
+      "sha256": "62fca96b5b58af9af8186843c856173e336fc7dfd52e07a4947715e09cb2e8f9"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/21/5b/b0e101cc955bd2280ae46cdf527f3ac4a598631b9490d437cba3796f4ce2",
+      "bytes": 806,
+      "sha256": "d951e8ef9e67b33a78bc1169ed45e936692a87d2e8915e0ea13eac61c685d2eb"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/23/91/e18831096e4beecd1fd5e23c943392ae9322910d3342acdcebfc7b27fc73",
+      "bytes": 816,
+      "sha256": "5ea2248f87363d78c1bbbf3fac8b6be6bcd99989dc1502b574093a676c8c64a7"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/2d/ad/85c22aeb43f1900db54413a2a76bdbe6ca6699765e7caa9d010390e33231",
+      "bytes": 308,
+      "sha256": "bd6066f54101c0197a0b76fd10ab9b50e9915a07ac1bdff82065171f8963e984"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/31/be/a9ac912c11df96403d170252b0c05c598ec3ff7453542041b457000f812c",
+      "bytes": 319,
+      "sha256": "67710e1d2f0c6ca79508aaed8597ade91f6d53272afb1735d94b9f5fdeec9e11"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/36/69/b1034d2d465767949e952f9005a5c7bef8a1d4578afa4262d961eb05e9da",
+      "bytes": 319,
+      "sha256": "13f39b54dae4ced79a8c34b95b9c8f52be0c6c05e60b536d2f862ecead802359"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/3f/4e/256cd97a7c64d1aa14f7c0e863578eba3ee3a9d2ec72b491b98e46cb4cc3",
+      "bytes": 320,
+      "sha256": "302a610308fe0979bde14afea52cbc589cae567a3e2b6afc23ac3f1e21617f22"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/3f/90/4dae75092440c73353045d68d265609cc51d87be5ebd5a6184849cc3197d",
+      "bytes": 336,
+      "sha256": "a9852fc5519a12d2a40d0fa09b22204ab68e3a92211efe119b7c6d90c6453a60"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/3f/f4/608db9c82116978a22dd750d12277966191299f39abebcd8dd04ed494192",
+      "bytes": 307,
+      "sha256": "906bb7b71a070a1d08ae87e7147fe896b97c979baf7a56b8ffd9352f43de9e1c"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/41/b2/1fe9f43b214aad8decc4e9a88829319f2baeff12e23ddb1b74243d27d9f4",
+      "bytes": 763,
+      "sha256": "ebe1b2075cd07d9a544650c3c434ed22ff602ae00063b4d9da7306440e61afe6"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/42/66/0dcf3de1f5abe7edc75731384b469be7dfbebc35084b82b08d7302b6fcd4",
+      "bytes": 336,
+      "sha256": "488362f1778ebbddfd19cbeb00f80bbb17ed930597ef90128131a16140e74efd"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/44/67/8042e8b78593a42df486c68bd5d1b5e5e4e25f58dbd7938f704d41915b83",
+      "bytes": 822,
+      "sha256": "23b636eb65ff6dd6b798228ef14bbc598e7298deec15c459b1920e738f6d4e28"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/4d/25/a2a0226860536676e1093266d37564a67ec0949c9e197da82995f6be32d6",
+      "bytes": 331,
+      "sha256": "dd6c2f0e4e6825d70f6cda888fed6d0486e7006bfd659bd8daae0a450500d358"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/56/d0/954be414ce022ba49d462aae6da4424f48b5be0b23484ed37ea950544f8c",
+      "bytes": 325,
+      "sha256": "1072d098712fdc015979c07a2d1d139ab4363a50107822982972e9ceaa85e237"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/59/6c/437f8aa77defa7ac1571525fef3c1ad7d1509514d83374aacc80482e3319",
+      "bytes": 305,
+      "sha256": "040ff72587d30bf0ca98a52e2d761069e5ea8324e210178a9611eaeac7848900"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/62/69/198c7d59fb2d059e0d154864ec26e2c54ff3b8e1ef8deee6e1410270687c",
+      "bytes": 797,
+      "sha256": "993575115467498eca8dae443823e086409d71101099077821966abb481b3c54"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/68/28/cdbb765d8c167d4c8a9fc6eb8627f36e029cc3c35c814ca5651437b64208",
+      "bytes": 318,
+      "sha256": "47c91466bcb098ede99d4aa9fb70b1d59087ac5da861f54d5d4e8b46ed213000"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/7b/0a/f6a7b178e6117ee06df5fbbfb34569f1cabfe33caeb030ce9b55f8f0c9be",
+      "bytes": 327,
+      "sha256": "d7ec1761dcce4dd8ad88c813c42d930af3564e0d62c46b95d35bbbcb8b90c6ab"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/7c/4a/a0b4e5b909d3817d8ef7de885ceb8369323562f5de5b0f98c436e8c60e61",
+      "bytes": 326,
+      "sha256": "1fddae37ef9bbf6b778dd396fb46deaa264d556dc662f28170b902f8fb05e32a"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/7e/11/21a04f101e4c72e3a0e13365fac120d6ede615f573865958ab819fc73115",
+      "bytes": 322,
+      "sha256": "d370ae41aed55d7c4fa37273378f078d8146c82414106ae3233d1104d19e04e8"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/81/e7/d9e3a621cd85ad2be67c143bfc4a0ed59a7385d7b846687982bdd9628705",
+      "bytes": 766,
+      "sha256": "d6ccee505454f4cea2acf3e5cfd51ef502042a424a60bd03b7864c5461675442"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/86/3b/f348b7ba63b6bb941d36342fa6fba49dfddaa16c58334ab17fb09f91a534",
+      "bytes": 308,
+      "sha256": "545cd6593919675c707da679ed3fa5daa9dc2b05bab68af82f6936cf7f0ee72f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/87/ab/f30e974cb5d1f1982f7ff5ac0029c13a1b6d16e00c0e6350a1d3a1d88585",
+      "bytes": 308,
+      "sha256": "61cb53ad95751c323b75a9277e0118e5fb01e8083a158ab5b13b17214fd6418d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/89/bc/39b215b72c155fe8d9411a6faca416264a0455dce7c66b35b9006d63c998",
+      "bytes": 319,
+      "sha256": "17122dbda7839e3fc7df1083ac6700bd4093144b621097eb6b688d45214afec5"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/8b/19/a3e625e27074cd001a420c7f5c640a785007a2215ee1d323e8f55bcdca44",
+      "bytes": 329,
+      "sha256": "a1632a9a2b4d9bb202048c67bc91c86e393813f031ffa8a60ff38e201a6da2d4"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/8d/69/f0fc31ef77bf163e420d63185c685a47b6f45bc964e633623024e1b5f293",
+      "bytes": 324,
+      "sha256": "afb85d258dabcb90f6a9f729dde345e7220836762d641e5e2166b7c2c40502f1"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/92/6a/4a0d2bd790163de1fb65bfd2feb76e199932685cc192d8fbafcf4d099bcc",
+      "bytes": 306,
+      "sha256": "0d5e84802674baded62130a2f28a30d43c01a765cd0c56f957f62ba30c744966"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/a0/85/43597aced333dfc11d09d608dec0b4f38a5a1b96bde9237724ab690082b1",
+      "bytes": 819,
+      "sha256": "1c80b71275b96c7191174c83c07ad8c80292699f0c4623e68969b108e211a7ec"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/a4/64/63643dd04ac441c96e91b7366913132935000ca4ad2c342ab7c68b89ef05",
+      "bytes": 335,
+      "sha256": "3547665a35147fcb43b02efe95c4e2f9a597c566f9e9bef431ede47d8f8da956"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/a4/87/8bd7aa9104159055544ab57ca50511af6cb7ab12b56ad3a0ce5fa6b64468",
+      "bytes": 330,
+      "sha256": "0f2ef7baef8bafb40ef9e9ed75c89be447abd48f84c3229a779a849d1c378b4b"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/a6/8e/06f75f4e8e288d91bd95fa2a7a45a758c691891ce809ecee5d51299505be",
+      "bytes": 336,
+      "sha256": "50707a43c91f26582370d2365c0884921298e2de438ec18a0b25fbd8093c0a80"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/a8/82/da13e7622a7c537487b3c2bdfbd393f9719a13691f4685cedb94cb3d7497",
+      "bytes": 808,
+      "sha256": "b38fe9a12fc932cb3171fb2a5bf678e21e8e07bc8735a0894dfc30a0f70c791e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/ac/e3/b915f3264241e7711ce5bae7649684d7c62113422ca0b16581cd51dac1cc",
+      "bytes": 788,
+      "sha256": "1d27d4f8ab730e308343619acf4cdd46daae1580a817122f4df98b2cd5c36dbb"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/d0/39/f3ea46b7a48d1b108681523c9e802f48f2779894068bc9b984863ca18939",
+      "bytes": 759,
+      "sha256": "791ab50dd96f34a9c451a1a88e7e82166c35409bbff6624395cec400896c15df"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/de/dd/04a4f8a1114450764afbc29069aee8b7f6de1193c40e9291bd94640fc747",
+      "bytes": 308,
+      "sha256": "bbd270517fd1d4b384b0ff9c19f89a893e5da9ebb5318ecf77e9e1f9f3b9fdb5"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/ee/41/9d919883ff80d9d4ae1af85440fde90b96e1c924a26f5324a09ed77e3e9e",
+      "bytes": 761,
+      "sha256": "8b21a51045b287c36e6f63e115d0dd829f84dcd8d3c3f3c53e99f6863b5e5010"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/index-v5/f9/af/2425f0537e55dba3f1941bce82c6982bcdc613d608f487d3957389c24df7",
+      "bytes": 793,
+      "sha256": "d2412040288b0f208a8f36f4c23c287a3458eddfe2641e4735b44ad947a8cc0f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/tmp/32fde14d",
+      "bytes": 176410,
+      "sha256": "cb23d2bf3aaa989f54bf656f104f405173c48b6d9cceb1cfe12535bb674ba588"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/tmp/7c6ad637",
+      "bytes": 264793,
+      "sha256": "719c87ce8154b7bf7cea4a198d4098faac2ccef0ccec07d21392e908612d9a22"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/tmp/82bce68d",
+      "bytes": 455445,
+      "sha256": "5a2c673e02d363efd1ebef9341ab38da9dc2d49541ee104b271d0b06c20fc7fa"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/tmp/b619a094",
+      "bytes": 413073,
+      "sha256": "b620274e2bd3d19cb79c9292d98c570f66c7e7199005875c30500a7bb969e162"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_cacache/tmp/c11d3245",
+      "bytes": 293732,
+      "sha256": "c39970cf03486d6a9d65a236eca94cd01ed7c81d6aa0aa343771f08b1edaf09e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/.npm-cache/_update-notifier-last-checked",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ALLE_URLS_MIT_DUPLIKATEN.txt",
+      "bytes": 45498,
+      "sha256": "15f3efb0b0f0f825277263d6216a66517a837cb478741afb3cfc2ac81c85232d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ANALYSE_BERICHT.md",
+      "bytes": 62415,
+      "sha256": "358463a2e198f9fff2e7dbc029ad18a056c17537223d7735f67153b9f8aa63f8"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ANALYSE_KURZFASSUNG.md",
+      "bytes": 4409,
+      "sha256": "b82177caf3bc4f2c99653bea9a3a77847d143290dbf999dbbd0d6ebcb7818fe4"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/Arbitration.html",
+      "bytes": 26034,
+      "sha256": "4231c4e42dd159c622f68d9564c0880eea26a4d5a6be426bb88aba0b3ec6b64d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/COMPLIANCE.md",
+      "bytes": 20056,
+      "sha256": "3e14f51da275deea8be8cbc315a2aad0782143d4eb2cbb691c0821888c7d003f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/DEBUGGING_REPORT.md",
+      "bytes": 5012,
+      "sha256": "6368a90ad751e5c3ebf6da9475b5c6824b648fbed99b6b572ecf15a9a45898cf"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/EMAIL CARD.html",
+      "bytes": 11859,
+      "sha256": "8085819e90e590b5aea8595971236c3bcf6f3214aee9b9ac8d99db709f8d7f46"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ENTERPRISE_ARCHITECTURE.md",
+      "bytes": 27493,
+      "sha256": "648f6d05b80d102a93b2af0a78c5ac124b985b624639f02f2731c4add9786a22"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ENTERPRISE_ARCHITECTURE_COMPLETE.md",
+      "bytes": 82376,
+      "sha256": "fe942d35d6ec723c92ce35f1d9ef9bcbcf03ba696a81e7add96b6d9a28058d57"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ENTERPRISE_ARCHITECTURE_PART2.md",
+      "bytes": 29365,
+      "sha256": "77bce08170829bf48c06110b31a8f4bd70487e0767837447d7ec14e8c48db8dd"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/ENTERPRISE_ARCHITECTURE_PART3.md",
+      "bytes": 25518,
+      "sha256": "3ba758bce660e4ebc23a38fc577558e408af573c6f1ff7c1c494d97a2a9342e6"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/Email Card.html",
+      "bytes": 16425,
+      "sha256": "6c1541be43c1fc12f0b42da648ca9db5f3993760cacfe612e9f3cfd28212d505"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/FULL_CONTENT_INTEGRATION.md",
+      "bytes": 13659,
+      "sha256": "5816b08392c14f51c1845de513c65add2a19a5d00d9a4cf488f109dc4bd080bd"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/GHOST_PROOF_DEPLOYMENT_GUIDE.md",
+      "bytes": 11148,
+      "sha256": "efc9ce73da6d34cd4d881129d2affa1686296391be4ea4422e23ed8e3e8a4f80"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/INTEGRATION_COMPLETE.md",
+      "bytes": 11716,
+      "sha256": "d96fe31a2a1381c25b95d5bd30c9acacb92d753741c7c0d9335664d648a82fd6"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/LICENSE",
+      "bytes": 6771,
+      "sha256": "6ecae722551789485479b80144f954a613ce8bf869a0fea122876d5803c48661"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/NETLIFY_DEPLOYMENT.md",
+      "bytes": 10038,
+      "sha256": "db51e59834665c8fc9e8fee409e17e50f36645b90c6d8249202cecfae87ab808"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/POLICY.md",
+      "bytes": 10785,
+      "sha256": "06a5ceff945938d6a1c77762a9b5b6fb1e60eb7fa11174125fecfd522de00e14"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/QUICK_START.md",
+      "bytes": 5667,
+      "sha256": "d8965efa850b447c669ac5f640d124e7b84876fbbbaf5f308f69a986c9b34784"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/README.md",
+      "bytes": 7218,
+      "sha256": "0ee0bab353db01cc1ee4dc4e64272e8114a9446c7c61f363e6431256f089a929"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/SUPABASE_SETUP_GUIDE.md",
+      "bytes": 5101,
+      "sha256": "d68b2257ae983ed64f6a8e4b2aedb3dc7ccc8eff7b82ee7e071a1fc8b105d47d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/TrustedTrustThrust.BACKUP_A1.html",
+      "bytes": 50687,
+      "sha256": "8f1a8f39b1b81bbf12e2dc52baa6155726b05b888918233b5aac655945d40ffa"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/TrustedTrustThrust.html",
+      "bytes": 275144,
+      "sha256": "e7f6ec87b09527af94ed7653b0adc917b28431860ab7a0325c3fb54c12d01611"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_ANALYSE_REPORT.md",
+      "bytes": 12703,
+      "sha256": "63e78a41f615f464ad24557b014d09dc907f2471a826cd2277cf0ee10432c214"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_ANALYSE_RESULTS.json",
+      "bytes": 22020,
+      "sha256": "62c91cc6394ad5c352949f541246e8de7a3f2b5f39228553d6594601b32fe54e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_EXTRACTION_RESULTS.txt",
+      "bytes": 8836,
+      "sha256": "a133538c020f2675b8f01c73cd7545e066919daeede263bd0f71740448f90b06"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_EXTRAKTION_ZUSAMMENFASSUNG.md",
+      "bytes": 9147,
+      "sha256": "08b6c78398639e10aef52286f838202a3d34db9d7b01c6f8b797eda7e10f5ab0"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_LISTE_VOLLSTAENDIG.csv",
+      "bytes": 7985,
+      "sha256": "f74e002da4f57f096107492527e15e04a1405c06aa9d4f9af05e8a6edadf6d66"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_SYSTEM_STATUS.md",
+      "bytes": 7573,
+      "sha256": "32ed8f7fea4e331fca08eed0fcf678b8cc2bdde1d35c32d7fe3654972c2bd269"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/URL_TABELLE.md",
+      "bytes": 8758,
+      "sha256": "fa40d3173d0fa8e9a97154bb1065f61777782f50f6a42bf6858ee71d59de2a5d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/_redirects",
+      "bytes": 219,
+      "sha256": "a82b48632a515d93ba5dc68a8f0835c67a945af4dd4750fd166def6765f124e8"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/cleanup-system.sh",
+      "bytes": 1212,
+      "sha256": "79607fb16598aa11466fefc033fbba954ed43fd46670dc80e33f7435c9114f97"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/create_csv_export.py",
+      "bytes": 1725,
+      "sha256": "76590ea085262d790c808fca77803a854d6c98e6a139d456991574e8f3c9319b"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/extract_all_urls.py",
+      "bytes": 12425,
+      "sha256": "d512e0b055cef783bd0396920eef56b01946e50f20ef9b7e7a4d69abd9973d8a"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/extract_all_urls_with_duplicates.py",
+      "bytes": 8883,
+      "sha256": "e6fffdea948833bddd42c734f52d44ed5cb10028f89b5e2641765924e9bc467d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/index.html",
+      "bytes": 1381,
+      "sha256": "bf64093da60d5de5868db0d45e78234241358f59a50a90be548344201575709c"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/launch.sh",
+      "bytes": 6727,
+      "sha256": "4de1191dd08e739fff5b576432aaf668963d9110a191d8b83193059cef3f6f13"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/netlify.toml",
+      "bytes": 1735,
+      "sha256": "7dede5445fdc2a6d50fd44a6c272c4543344ff80456af11bb5d20a0a937ce436"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/next.config.mjs",
+      "bytes": 135,
+      "sha256": "e84e92c7d06e18d7f831749d011df1a431bef30e294e4094f9271e52f2f6735b"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/package-lock.json",
+      "bytes": 206868,
+      "sha256": "17ca7ef7bc1f3db64452eaf4a4e79bc116d34ded6a7dae2598ee91643017e426"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/package.json",
+      "bytes": 1627,
+      "sha256": "660a7824d63479fa6e3a4f03decfd2afcced751857743d3b5b90c20a3778449e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/ALLE_INHALTE_INTEGRIERT.html",
+      "bytes": 29463,
+      "sha256": "26a0f130263e8cf1efcb8b916557adfd014dd7c0c2cf8d5173d1b462f19c8e24"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/Arbitration.html",
+      "bytes": 26034,
+      "sha256": "4231c4e42dd159c622f68d9564c0880eea26a4d5a6be426bb88aba0b3ec6b64d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/Dashboard.html",
+      "bytes": 7242,
+      "sha256": "f80ce0a407e034569d93c5953d4e35bfde57e4e4255f5bc727a54f9c4e76e71f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/EMAIL CARD.html",
+      "bytes": 11859,
+      "sha256": "8085819e90e590b5aea8595971236c3bcf6f3214aee9b9ac8d99db709f8d7f46"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/Email Card.html",
+      "bytes": 16119,
+      "sha256": "af2ebeedb833f13b39769ea66fada772f7a19dfbfb8ad118903570e9b4f50e39"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/Login.html",
+      "bytes": 13760,
+      "sha256": "7d11aa118ef315d5855f2e0f054cc9b0992372eddea1d9e35b2485b322be25bd"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/PolicyCompliance.html",
+      "bytes": 77469,
+      "sha256": "500930b318a901c5f934f5a43df1dee93522e53dfb340972768c7f4b86bef0d0"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/TrustedTrustThrust.html",
+      "bytes": 135242,
+      "sha256": "524bcc9d1934fecf2c54d6db70d751e5fa658131af2ca22ea1b2134355d8a190"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/index.html",
+      "bytes": 1381,
+      "sha256": "bf64093da60d5de5868db0d45e78234241358f59a50a90be548344201575709c"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/pixel-warp-gravity.html",
+      "bytes": 9729,
+      "sha256": "87f34f4d58fcd1816a1565e327cd0114351a18a50314430637754e429957e88e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/public/urls-archive.html",
+      "bytes": 57818,
+      "sha256": "793298f4b374d30632932bfa5170d236fca3e9e496a1bbec54e08c8d622096c6"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/repo-overlays-content.html",
+      "bytes": 21946,
+      "sha256": "18687e9af3328422112c4c301d31f833aaf2ef7b6340e77b693e5b9a79beae61"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/repo_analysis_results.json",
+      "bytes": 4765726,
+      "sha256": "146088fa914641198b1d91477df434b59d86b5dce3e21fc50638e98d353c1aad"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/robots.txt",
+      "bytes": 236,
+      "sha256": "05c02255cd0e5fdfcfd42f10b64bd69e687de1847fa81c91f3d37221e5ba3b19"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/run-stress-test.sh",
+      "bytes": 548,
+      "sha256": "406b9328ae52ab68736c5eee4a12cb5d1408b6e1e641791a4ee03f4cbeefa86c"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/scripts/ghost-buster.js",
+      "bytes": 5758,
+      "sha256": "d64f3a92d4e37ad0af60e456853e26109a6a0d8f6db17d975d3beb481d91ac05"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/scripts/log-aggregator.js",
+      "bytes": 6312,
+      "sha256": "c3a30d06a69df07f3bba52c0c4550819b102b615abab01bf5b528386e86fbc96"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/scripts/stress-test.js",
+      "bytes": 5041,
+      "sha256": "19e2f7535dc7bb7ef251b3e3656c29820556f179270d30487a69fd5dc71f1696"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/setup-nodejs.sh",
+      "bytes": 1410,
+      "sha256": "e54cb63293f2017f84f36e58987db1a6e79361eb8aeb701346bc2a09407300ad"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/globals.css",
+      "bytes": 3684,
+      "sha256": "09fed13dd9ac691ee3d07d16f9c33ccd4c2ce56ed93da328a963eecb94ed7d66"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/integration/page.tsx",
+      "bytes": 26209,
+      "sha256": "b86129532efd34476ff7aeb47415cb698812681991dff467df3e3958ce394f4b"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/layout.tsx",
+      "bytes": 3158,
+      "sha256": "212c809721626166b2a82cc879d195a05b092aac3c5b719ed5a0c1248be89de0"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/page-from-A1.html",
+      "bytes": 50687,
+      "sha256": "8f1a8f39b1b81bbf12e2dc52baa6155726b05b888918233b5aac655945d40ffa"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/page.BACKUP_COMPLEX.tsx",
+      "bytes": 11813,
+      "sha256": "447e666c8f9964004d3fff0be35032635becf5aa9d2a5b976604d97206b77cba"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/app/page.tsx",
+      "bytes": 555,
+      "sha256": "e1660205670810b6a061dba5de79948e6a29c870aea91a4261914a209f37a9b5"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/components/DancingText.tsx",
+      "bytes": 2698,
+      "sha256": "7000e48e379a29ac5553cbaeab556dc88c58b50a267c2a890741bbd010fa91af"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/components/GlowCard.tsx",
+      "bytes": 2275,
+      "sha256": "db7cb4967513014dfb306bff4600a3d36c3bc0c26a0f8370216a9dbf98888b7b"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/components/LogDashboard.tsx",
+      "bytes": 5717,
+      "sha256": "c3e1a73e99875a5b1b07f8026c29eb8e670da8453b72c87baee05f59ba093e81"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/components/MetricDisplay.tsx",
+      "bytes": 3313,
+      "sha256": "22a408a97623c3152e21f305826565056557d5f0ef9284bd82065b827cc51a2d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/components/SystemHeartbeat.tsx",
+      "bytes": 1062,
+      "sha256": "aa133bdf2a1340b3dc894b9db9b906e1669fc006e6249146d062dd9240c3c42d"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/config/project-constants.ts",
+      "bytes": 1941,
+      "sha256": "b2b74bc2bfc9e283d988fae13a1c16f1a9367ee1fb103119abb803dae9578fd5"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/context/SystemStatusContext.tsx",
+      "bytes": 4686,
+      "sha256": "86e52f046971eb0495bcca248a64d662169cc25fbf9d0fe17c4316eb6f218c33"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/hooks/useSafeMode.ts",
+      "bytes": 4262,
+      "sha256": "177830c4dab76db44f2b982fb92e2186b82316e730f95a8de3396360378a415e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/lib/metrics-collector.ts",
+      "bytes": 4527,
+      "sha256": "0a81099912a238dccf9b39f92238650b41c07fad05a01fe3179449e5a21b69e0"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/lib/supabase.ts",
+      "bytes": 2904,
+      "sha256": "7dc0aaf760c0d8299fefb431e10e304a8a6cf68da24cd60e66aa97700ba717dd"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/services/commentService.ts",
+      "bytes": 9471,
+      "sha256": "2bb89d9a08d2cb6910540a1b4a0204ba7fc145967d9959c6c1ac8007916b8b72"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/src/types/supabase.ts",
+      "bytes": 10989,
+      "sha256": "3fdc0c518bd6cb2ea551dc29708715feabe1be960f265ec5288e7624141516f3"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/supabase-enhanced-schema.sql",
+      "bytes": 14004,
+      "sha256": "cf8c3de4cf8217a89429c3cae64b98010dd19ca0830ce2eb6e1aedbfd48fbc1f"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/supabase-setup.sql",
+      "bytes": 6963,
+      "sha256": "05a6010eee5f7fd9a98a2c6cc3d951162532e913e21c5c6b04fe649d42fe8475"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/test-simple.html",
+      "bytes": 273,
+      "sha256": "e1965655c88b246c14116d32eb6a05fd73122ffa788d0ed66d9b91659f19d9fc"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/tsconfig.json",
+      "bytes": 628,
+      "sha256": "d1e5b4e04ec9bde2685a9fe44351a4792c109bce1da253ee1b34cc5cf8495245"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/url_extraction.py",
+      "bytes": 8025,
+      "sha256": "d75134a1515cee24ab2ba73f4ef548a2628f68bd93e0008726b62dbe5e5f227e"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-UNITED-NATION-NATO-Corp.-by-Hnoss-Policy-/urls-archive.html",
+      "bytes": 57818,
+      "sha256": "793298f4b374d30632932bfa5170d236fca3e9e496a1bbec54e08c8d622096c6"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/.env.example",
+      "bytes": 445,
+      "sha256": "b6d12c728de0aac8b0bc6239e53aa8088c1431bcb4f9a3d61e5e8a2df1c7c400"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/.gitignore",
+      "bytes": 73,
+      "sha256": "db691f14fcf678985362a42c6aedb581e42cd6bb99962ce1b44aea460fb2a4df"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/README.md",
+      "bytes": 166,
+      "sha256": "0a3e1d2f3c0f6fc2d9f29536123b43073e3a6fd6e04d3b13b51def3b76473e0d"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/index.html",
+      "bytes": 342,
+      "sha256": "65837bf06bd1df8026977618a70cc9b64be6d39ed1e7bc2b1a942d962355a6ac"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/metadata.json",
+      "bytes": 279,
+      "sha256": "d9711c4807c290136d9734278da2717082a4dc49a2ff489bc39294a22007120c"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/package.json",
+      "bytes": 845,
+      "sha256": "afa032ccaf4549c5d7b341d6b64747e5518575a3620cb74166615d58c8a7ef4a"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/src/App.tsx",
+      "bytes": 84304,
+      "sha256": "183c4138ebed75be81a5623325d242632fddcf46bc89c21b9a2514252a015a15"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/src/index.css",
+      "bytes": 4547,
+      "sha256": "5e7bd703bba2ea0f07b30016194afa1f7cf6a1e1dd348351f4288ca7e14ba3d2"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/src/main.tsx",
+      "bytes": 231,
+      "sha256": "5580d48b0fec68698a113d45a640b88d479dc35eb1f4b87c51f67c6cc81cee9b"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/src/types.ts",
+      "bytes": 10927,
+      "sha256": "2cc8ea02669050f57e0caef830ca5adf78061f13fe5f88905f077c36822f66ca"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/tsconfig.json",
+      "bytes": 508,
+      "sha256": "e93e15c3794e43a117964ea191ae985cbedea70c41d3d82b2e20aa8d07374fe4"
+    },
+    {
+      "path": "archives/sibling_zips/European-Union---Future-Heaven-Worlds-Financesystem-by-Hnoss/vite.config.ts",
+      "bytes": 708,
+      "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
     },
     {
       "path": "archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/README.md",
@@ -213,6 +2328,541 @@
       "sha256": "5bfead444f236caa6d47566219d08960ac7801ac8ab7d613006862967121ae38"
     },
     {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/CODE OF EHTIC LIFE CYCLE OF INTERGALATIC",
+      "bytes": 139338,
+      "sha256": "aeb079312c56988fb6c4c07794c00463766a68b312a2cc492dbc96bee0e20801"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/README.md",
+      "bytes": 445374,
+      "sha256": "f4dd54c6e889b15ee2c878afd85e891a391b73399d4445c885fb48aa4170f560"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/Treaty‑Versionen",
+      "bytes": 303541,
+      "sha256": "d1e8b8aea868ac24d432462f86fd7ff2efe7d26da57202e407569153ddc9945f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/code_of_ethic_resonanz_freiheit_bildung.md",
+      "bytes": 2537,
+      "sha256": "c118a79adc3b6b95a83ae16f7d27047dce3ada9a7938ade2489e1e685848caa1"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/code_of_regulatoren_resonanz_freiheit_bildung.md",
+      "bytes": 2481,
+      "sha256": "c552f1ec1ec118640d1412fb8609920f09e117b6c00ae23cf91fd41b111fc708"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/constellation.md",
+      "bytes": 445374,
+      "sha256": "f4dd54c6e889b15ee2c878afd85e891a391b73399d4445c885fb48aa4170f560"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/essay_freiheit_resonanz_traum_sein.md",
+      "bytes": 4203,
+      "sha256": "d3dde8555bbdc822e17642efe7d6c8d80254eaf5669daa3690515e4daf611002"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/essayfrage_freiheit_resonanz_traum_bildung.md",
+      "bytes": 1073,
+      "sha256": "b52dc1ef1693a1fb14731726bcfd4078c473112f5c2847fe0a986ff3c7dd2674"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/freiheitsabkommen_resonanz_bildung_erde.md",
+      "bytes": 2297,
+      "sha256": "674a0c52761e4959309e36263ee3e33e9d25b4959ae494dafd4a94f0d189e60f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/grundverordnung_grundgesetz_ethik_und_essay.md",
+      "bytes": 2561,
+      "sha256": "ba681dc75262e4f30bf18488d1ac3997ee432939487a74c98479c42f996894b4"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/manifest_frieden_resonanz_gemeinschaft.md",
+      "bytes": 2598,
+      "sha256": "65651e8ea7c74196f7a2383df9ef14d4f0c845ac6492ff87cb18f1b0de6a3cbe"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/manifest_grenzueberschreitung_besitz_erfahrung.md",
+      "bytes": 1868,
+      "sha256": "6a5a93b7203e78ba2d976d902b228ad197f22e955edf9f372fe2639e1806029c"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/manifest_selbst_unantastbarkeit_frieden_chaos_feind.md",
+      "bytes": 2237,
+      "sha256": "db410d2095c0a2a865e4aff48f30cff4febbffa9af1505ac2406a54f7e69111d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_1.md",
+      "bytes": 394,
+      "sha256": "8729b53292c98165bdc794b674cc8cf42303f2983c67b842284d48e10da0c180"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_10.md",
+      "bytes": 398,
+      "sha256": "9637922176128c78e43778ac420550c29de6f4b888830dd3acb6e85db078e43f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_11.md",
+      "bytes": 425,
+      "sha256": "2549d39eb9cb7a6bae100ad159c0f11bffac0b7b81e7ec1b9ac5d1c676c5fb01"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_2.md",
+      "bytes": 389,
+      "sha256": "3bf3247d3586c774104dcac69fed7989d970daf18af6711092c01720636f6cf4"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_3.md",
+      "bytes": 539,
+      "sha256": "bec5d64da1aa0bac3b112d92b1b0e6a7bb354ef23111014a93023e5721b9758d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_4.md",
+      "bytes": 372,
+      "sha256": "195692e4d5271da7757509aadb440f3c187c3e926ddac22847c40cbc0d11b0fa"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_5.md",
+      "bytes": 361,
+      "sha256": "70899cdd10cfd2a756346ea09e600f0bf6f1977cc1a3906e01d8875b3397a1d0"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_6.md",
+      "bytes": 422,
+      "sha256": "94d3b4c6394193cf9d4f7e427690d740d7846e928cc00094a68d19c9358bf23d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_7.md",
+      "bytes": 452,
+      "sha256": "093996c45caf63e10a53e715f0322f3af79b0d6640e0e292a7201da08537939a"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_8.md",
+      "bytes": 536,
+      "sha256": "4f31ff57d0e467ab0452ce32ca25d945845b40fe3a6006a298e23c2828048ab0"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/poente_9.md",
+      "bytes": 402,
+      "sha256": "cf5c49f4ceebcbc4c325843e4061641b1a1881f16d5f6a2ee5125389eaf29e67"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/policy_brief_eu_un_nato_shield_dreams_portal.md",
+      "bytes": 3486,
+      "sha256": "adde8815716b3ba8ebcd8b078e6991d722a8aa0d8fb1ba276236cf9a8915c607"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/rechtsprechung_humanitaetismus_resonanz.md",
+      "bytes": 2423,
+      "sha256": "abc9cd717f889f1d684f4bd766cb40c103a69399d720d109c48755a5445defc6"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/rechtsprechung_transformierende_selbstfoerderung.md",
+      "bytes": 2378,
+      "sha256": "467e3002b441d85140b8dfbed702ebb82b47e79c3f1c558e73fe765011c50058"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/regelwerk_schutz_der_traeume_shield_portal_gatekeeper.md",
+      "bytes": 3180,
+      "sha256": "b9dd718cc9832baa5649fefad6b8ba7f82a8b796e40f8323c61a9c1a5dea406a"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/regulatoren_freiheitsabkommen.md",
+      "bytes": 2566,
+      "sha256": "a18276a263d0b47f07aeeac727a0459e5ac63035f8aed2f57ec36bbef591fa65"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/streitschlichtung_der_gegebenen.md",
+      "bytes": 2448,
+      "sha256": "4e4fcde70cfd3a5fcf8aba4d7fd23cfa3c05737287438ab7e50241b6c561afec"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/unterzeichner_daniel_pohl.md",
+      "bytes": 138,
+      "sha256": "c2929dc973fa3887b438e151012d3d1b91f73fb91ac6401bb4418fe9fec2afc7"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/zusammenfassung_spirituelle_freiheit_traumresonanz_bildungsregulierung.md",
+      "bytes": 4530,
+      "sha256": "16b73fbd78d89c17106a35c1f5e29487974e55da27cdbebda38ad646f5dd7b1c"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellation/zyklus_der_gottes_12.md",
+      "bytes": 2273,
+      "sha256": "8ff8c24e5d011f185433dbdda069cac1fcb78da242d8e7218af5c8666fe12ba2"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/CODE OF EHTIC LIFE CYCLE OF INTERGALATIC",
+      "bytes": 139338,
+      "sha256": "aeb079312c56988fb6c4c07794c00463766a68b312a2cc492dbc96bee0e20801"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/README.md",
+      "bytes": 445374,
+      "sha256": "f4dd54c6e889b15ee2c878afd85e891a391b73399d4445c885fb48aa4170f560"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/Treaty‑Versionen",
+      "bytes": 303541,
+      "sha256": "d1e8b8aea868ac24d432462f86fd7ff2efe7d26da57202e407569153ddc9945f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/code_of_ethic_resonanz_freiheit_bildung.md",
+      "bytes": 2537,
+      "sha256": "c118a79adc3b6b95a83ae16f7d27047dce3ada9a7938ade2489e1e685848caa1"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/code_of_regulatoren_resonanz_freiheit_bildung.md",
+      "bytes": 2481,
+      "sha256": "c552f1ec1ec118640d1412fb8609920f09e117b6c00ae23cf91fd41b111fc708"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/constellation.md",
+      "bytes": 445374,
+      "sha256": "f4dd54c6e889b15ee2c878afd85e891a391b73399d4445c885fb48aa4170f560"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/essay_freiheit_resonanz_traum_sein.md",
+      "bytes": 4203,
+      "sha256": "d3dde8555bbdc822e17642efe7d6c8d80254eaf5669daa3690515e4daf611002"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/essayfrage_freiheit_resonanz_traum_bildung.md",
+      "bytes": 1073,
+      "sha256": "b52dc1ef1693a1fb14731726bcfd4078c473112f5c2847fe0a986ff3c7dd2674"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/freiheitsabkommen_resonanz_bildung_erde.md",
+      "bytes": 2297,
+      "sha256": "674a0c52761e4959309e36263ee3e33e9d25b4959ae494dafd4a94f0d189e60f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/grundverordnung_grundgesetz_ethik_und_essay.md",
+      "bytes": 2561,
+      "sha256": "ba681dc75262e4f30bf18488d1ac3997ee432939487a74c98479c42f996894b4"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/manifest_frieden_resonanz_gemeinschaft.md",
+      "bytes": 2598,
+      "sha256": "65651e8ea7c74196f7a2383df9ef14d4f0c845ac6492ff87cb18f1b0de6a3cbe"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/manifest_grenzueberschreitung_besitz_erfahrung.md",
+      "bytes": 1868,
+      "sha256": "6a5a93b7203e78ba2d976d902b228ad197f22e955edf9f372fe2639e1806029c"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/manifest_selbst_unantastbarkeit_frieden_chaos_feind.md",
+      "bytes": 2237,
+      "sha256": "db410d2095c0a2a865e4aff48f30cff4febbffa9af1505ac2406a54f7e69111d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_1.md",
+      "bytes": 394,
+      "sha256": "8729b53292c98165bdc794b674cc8cf42303f2983c67b842284d48e10da0c180"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_10.md",
+      "bytes": 398,
+      "sha256": "9637922176128c78e43778ac420550c29de6f4b888830dd3acb6e85db078e43f"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_11.md",
+      "bytes": 425,
+      "sha256": "2549d39eb9cb7a6bae100ad159c0f11bffac0b7b81e7ec1b9ac5d1c676c5fb01"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_2.md",
+      "bytes": 389,
+      "sha256": "3bf3247d3586c774104dcac69fed7989d970daf18af6711092c01720636f6cf4"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_3.md",
+      "bytes": 539,
+      "sha256": "bec5d64da1aa0bac3b112d92b1b0e6a7bb354ef23111014a93023e5721b9758d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_4.md",
+      "bytes": 372,
+      "sha256": "195692e4d5271da7757509aadb440f3c187c3e926ddac22847c40cbc0d11b0fa"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_5.md",
+      "bytes": 361,
+      "sha256": "70899cdd10cfd2a756346ea09e600f0bf6f1977cc1a3906e01d8875b3397a1d0"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_6.md",
+      "bytes": 422,
+      "sha256": "94d3b4c6394193cf9d4f7e427690d740d7846e928cc00094a68d19c9358bf23d"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_7.md",
+      "bytes": 452,
+      "sha256": "093996c45caf63e10a53e715f0322f3af79b0d6640e0e292a7201da08537939a"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_8.md",
+      "bytes": 536,
+      "sha256": "4f31ff57d0e467ab0452ce32ca25d945845b40fe3a6006a298e23c2828048ab0"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/poente_9.md",
+      "bytes": 402,
+      "sha256": "cf5c49f4ceebcbc4c325843e4061641b1a1881f16d5f6a2ee5125389eaf29e67"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/policy_brief_eu_un_nato_shield_dreams_portal.md",
+      "bytes": 3486,
+      "sha256": "adde8815716b3ba8ebcd8b078e6991d722a8aa0d8fb1ba276236cf9a8915c607"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/rechtsprechung_humanitaetismus_resonanz.md",
+      "bytes": 2423,
+      "sha256": "abc9cd717f889f1d684f4bd766cb40c103a69399d720d109c48755a5445defc6"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/rechtsprechung_transformierende_selbstfoerderung.md",
+      "bytes": 2378,
+      "sha256": "467e3002b441d85140b8dfbed702ebb82b47e79c3f1c558e73fe765011c50058"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/regelwerk_schutz_der_traeume_shield_portal_gatekeeper.md",
+      "bytes": 3180,
+      "sha256": "b9dd718cc9832baa5649fefad6b8ba7f82a8b796e40f8323c61a9c1a5dea406a"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/regulatoren_freiheitsabkommen.md",
+      "bytes": 2566,
+      "sha256": "a18276a263d0b47f07aeeac727a0459e5ac63035f8aed2f57ec36bbef591fa65"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/streitschlichtung_der_gegebenen.md",
+      "bytes": 2448,
+      "sha256": "4e4fcde70cfd3a5fcf8aba4d7fd23cfa3c05737287438ab7e50241b6c561afec"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/unterzeichner_daniel_pohl.md",
+      "bytes": 138,
+      "sha256": "c2929dc973fa3887b438e151012d3d1b91f73fb91ac6401bb4418fe9fec2afc7"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/zusammenfassung_spirituelle_freiheit_traumresonanz_bildungsregulierung.md",
+      "bytes": 4530,
+      "sha256": "16b73fbd78d89c17106a35c1f5e29487974e55da27cdbebda38ad646f5dd7b1c"
+    },
+    {
+      "path": "archives/sibling_zips/INTERMEDIALGALAKTICConstellationen/zyklus_der_gottes_12.md",
+      "bytes": 2273,
+      "sha256": "8ff8c24e5d011f185433dbdda069cac1fcb78da242d8e7218af5c8666fe12ba2"
+    },
+    {
+      "path": "archives/sibling_zips/LoveAeTHer-ALLWorlds-ZusDan-Orbs-INTERMEDIALGALAKTIC/README.md",
+      "bytes": 6398,
+      "sha256": "41b60e7c62779c562f3a7215362aa2638306da08757f2d032884b724b86bb0d5"
+    },
+    {
+      "path": "archives/sibling_zips/Projekt-2026---IHoLyCLaC-by-EU-UNION-/README.md",
+      "bytes": 184119,
+      "sha256": "67f00f9dcdd5f82289e00c722214b823fd3b9d28a56772d3d053b7cb2102c2c2"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./.env.example",
+      "bytes": 445,
+      "sha256": "b6d12c728de0aac8b0bc6239e53aa8088c1431bcb4f9a3d61e5e8a2df1c7c400"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./.gitignore",
+      "bytes": 73,
+      "sha256": "db691f14fcf678985362a42c6aedb581e42cd6bb99962ce1b44aea460fb2a4df"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./index.html",
+      "bytes": 1864,
+      "sha256": "caad35ee7fba8ac7aec26a4a7e8555b3178bf7cb191004817714c15d13ab17ea"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./metadata.json",
+      "bytes": 530,
+      "sha256": "753d108912939683ecd30b13da3f7158ff60eccf32fe30d2b19d97c8fa4b35b3"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./package.json",
+      "bytes": 845,
+      "sha256": "afa032ccaf4549c5d7b341d6b64747e5518575a3620cb74166615d58c8a7ef4a"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/App.tsx",
+      "bytes": 20105,
+      "sha256": "032976b87db83971b2bf769d3de80fc824bdf87e776b723ffaf9abd3750e75ea"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/CaseStudyPipModal.tsx",
+      "bytes": 10974,
+      "sha256": "ac28adbb8214a73caff9ad7007851e6998d8247f3c912778109e2ef93626132a"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/GedankenexperimentFadenView.tsx",
+      "bytes": 41231,
+      "sha256": "a11d432632aea040c5ac91a18e0ff74b6e707a41db28eb30eef8acb838fc6b2f"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/HeaderNavbar.tsx",
+      "bytes": 14379,
+      "sha256": "7a0373bd68ba68b87a37901746316306dada0951490654defbd7619623277663"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/InteractiveKnowledgeGraph.tsx",
+      "bytes": 10814,
+      "sha256": "1aeb70022a9745a1cf399e2cba0cb549ea4acc7bbfd14433d148ad3492024fec"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/MetallicGlowCanvas.tsx",
+      "bytes": 6680,
+      "sha256": "a05a8db528352c9566cba8a8399f38524622d3f05d3fc5b63afd146259667619"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/MetricsTable.tsx",
+      "bytes": 5782,
+      "sha256": "db75927aa275a330e0c79612d7b1988fb600b19677d9062b7af5de4ee9077861"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/OmniSearchModal.tsx",
+      "bytes": 14047,
+      "sha256": "8cf8aab8461a8172f78916c0d05285f7dc63197e100f9c2fb2e00534a6405dfb"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/PaperReaderView.tsx",
+      "bytes": 41682,
+      "sha256": "95b76d7884c8748c756c4efa8dc446302acfea56adfa224838d59ed7a1e7429f"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/PeaceHarmonicSoundPlayer.tsx",
+      "bytes": 10460,
+      "sha256": "665e243be8419e95368a5b4badc4ddd693f7c9a3f190c232b6985e733ce2f062"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/PersonalReflectionStudio.tsx",
+      "bytes": 12226,
+      "sha256": "4dee105db509cb924137dc4379148d8f609ded389b119cb70b2c405903bda9a8"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/PillarsOverview.tsx",
+      "bytes": 3901,
+      "sha256": "a1c857ab87eea9b7594ad35b60e81d502f4a1739f7fbcf3ef65c5211d6305752"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/Specification33Catalogue.tsx",
+      "bytes": 5901,
+      "sha256": "1473dcd8ad1a16dadc8c9e37d538e925402d233386c2b058ad7e304661495d36"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/StrategicFrameworkIchView.tsx",
+      "bytes": 42242,
+      "sha256": "94a37c6d062740169552dbd37beda12351bbbec0eb59fd4c51a6928a0702640b"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/SwotAnalysisGrid.tsx",
+      "bytes": 4546,
+      "sha256": "f063efe2aead313cc68742c88db68c23c1c6f94f8d9cce4e29436d1c86422aac"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/components/WaveTimelineAudit.tsx",
+      "bytes": 9661,
+      "sha256": "844eb7ed775878a937dd523b5ac999bb2dc134c7d1c179ca4e86cba802131344"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/codexInformationPaper20Data.ts",
+      "bytes": 18265,
+      "sha256": "37f51308e584bae5be0dfe92e178643624436d11c6d0ef5d676e6c809a8cd621"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/cooperationPaper53Data.ts",
+      "bytes": 55761,
+      "sha256": "bfb56531285cd6c280b75cbfcd1d9b2c0673c5bc43fc0adb0abf7c187195359d"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/enterpriseBlueprintData.ts",
+      "bytes": 21106,
+      "sha256": "077af776068ab09aa45a09b1cd1abaade580f7832bd4f70774618cb76fe124ed"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/gedankenexperiment55Data.ts",
+      "bytes": 79181,
+      "sha256": "b3b719b1c82b60f8f50099f2c000522c41b942c4f6234d4c1da9ef83a5824227"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/gedankenexperimentErweiterungData.ts",
+      "bytes": 62571,
+      "sha256": "6e892d38040ca654f5e1271ff857280bffd3d4e2f7c800280aabc8a99065269c"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/gedankenexperimentFadenData.ts",
+      "bytes": 91817,
+      "sha256": "c6ab560014e787704508b9376131b6eb4b5c5bd7dbadc7595084bf777808ba13"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/officialLettersData.ts",
+      "bytes": 9284,
+      "sha256": "9d0da09641f344af3d0cae73a157b0ef39455d42f4e22c483432878f2d193a94"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/paperContent.ts",
+      "bytes": 34072,
+      "sha256": "0a3e78faf28180f3337cfc833d0825972f3bc0044b7e9b25c1c659bff0466a0c"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/specification33Data.ts",
+      "bytes": 8850,
+      "sha256": "a33d36f227feeacfd2548f9f6b4848ea4c380c4bfe923931e7c3a674df148642"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/strategicFrameworkPersonalData.ts",
+      "bytes": 77988,
+      "sha256": "60cff57d28254acc8f7966215c79e7e4e4e3ba99a2373aaf9766f8ab6293cef0"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/data/trustedOrbitsKonzept35Data.ts",
+      "bytes": 31230,
+      "sha256": "98904217d2cd02df50260c6078cd40889fea603509a2c57c79326927a14d8e51"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/index.css",
+      "bytes": 3042,
+      "sha256": "ec9a1852688fe81d50a88327808627141879e4d20a0794822bd562b328e8af15"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/main.tsx",
+      "bytes": 231,
+      "sha256": "5580d48b0fec68698a113d45a640b88d479dc35eb1f4b87c51f67c6cc81cee9b"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./src/types.ts",
+      "bytes": 2469,
+      "sha256": "ca265c107ffb0672bcaa169d6899b274ad8dce4792344fe4cf8957a61e930881"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./tsconfig.json",
+      "bytes": 508,
+      "sha256": "e93e15c3794e43a117964ea191ae985cbedea70c41d3d82b2e20aa8d07374fe4"
+    },
+    {
+      "path": "archives/sibling_zips/TRUSTED-ORBITS---Intentions---ShineHealthCare---4---Worlds-Dimensions-Life-its-Live./vite.config.ts",
+      "bytes": 708,
+      "sha256": "c7b7cc4b3a6b6a08f0a4fb916bb4d4e41804d5767611bce43d4c1ad53a198192"
+    },
+    {
+      "path": "archives/sibling_zips/WorldBankEyes-AeTHer---World-Axis-Photon-Crepuscular-by.-EU-UNION-COMMISSON---Build-by.-Daniel-Pohl/README.md",
+      "bytes": 35860,
+      "sha256": "acf6e4aa0bb9c1fc072b191f27235efd1aedc1320f4031faafd915ddc24d8e10"
+    },
+    {
+      "path": "archives/sibling_zips/WorldBankEyes-AeTHer---World-Axis-Photon-Crepuscular-by.-EU-UNION-COMMISSON---Build-by.-Daniel-Pohl/divinemercysunday.rays photon.mercy",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
       "path": "archives/sibling_zips/eu_trading_dashboard/deploy/dashboard.html",
       "bytes": 18130,
       "sha256": "6b542f54566868287ba23dd2a69ddddfec97a5f1a45053641dd6d2a320ce6fa4"
@@ -226,6 +2876,21 @@
       "path": "archives/sibling_zips/eu_trading_dashboard/src/eu_dashboard.py",
       "bytes": 5652,
       "sha256": "ca97c78c837847c772d1d3f679ee5c539a1cff96638d7deed30ce8da25416b26"
+    },
+    {
+      "path": "archives/sibling_zips/lil-it-patch1/#Small #Litle Concept for #EUHFA.md",
+      "bytes": 6537,
+      "sha256": "3daefc5461ae9d91ad25209f0b6086d25f684588449d8e45027bf67d49de726a"
+    },
+    {
+      "path": "archives/sibling_zips/lil-it-patch1/LikeWise.README.Like",
+      "bytes": 6532,
+      "sha256": "837fe49f630a792f256035109ce284360e5a0312f892babacf443a588c6c62fe"
+    },
+    {
+      "path": "archives/sibling_zips/lil-it-patch1/README.md",
+      "bytes": 6768,
+      "sha256": "76bacd08528b95794d008db7bfee66fc855b2cfe960a99b2f2f6fa623b3b4851"
     },
     {
       "path": "archives/sibling_zips/ma_tis_zeptar/deploy/index.html",
@@ -291,6 +2956,66 @@
       "path": "archives/sibling_zips/ma_tis_zeptar/tools/run_scan.py",
       "bytes": 1211,
       "sha256": "7ed4bb597281b63f1708346ea6327435db68bb1a9ace22beb8a3438566adf1e7"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./DIES UND DAS UND JENES.txt",
+      "bytes": 6880303,
+      "sha256": "47e1d946bb1d347d08b177b062af3feda314eed074b84a1e8db2b9b325e0885a"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./Great! I can see that a blob store.txt",
+      "bytes": 42691,
+      "sha256": "6ef4bc9ca849c06d82a6df1196a389fb1a7811adaf15bd06b568eef51281728b"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./PeaceMaker.txt",
+      "bytes": 210896,
+      "sha256": "110bdb8b9197aa631113eef251afcae7681a9f24aafdad43fbe99c694d808915"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./README.md",
+      "bytes": 560733,
+      "sha256": "25415af7a512d37a9a2a83a9df9937cf1bcac1358f36944c5d0ef1fa540c2634"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./Textdokument (neu).txt",
+      "bytes": 3306,
+      "sha256": "ee86f51c3ccb5fd1f45631e83fafaf4cf8060480dcf545da002f4cf10864fe17"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./Unbenannt.txt",
+      "bytes": 28178,
+      "sha256": "2c8f1ce256190d27424420732c95b00a59bd90db274393c0557cecb759c7672e"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./Unbenannt111.txt",
+      "bytes": 22909,
+      "sha256": "80ada639368c03d449f6d89c800a9619544a13b64283858f263e8fa0f3b9ea23"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./Weisheiten 00;15.txt",
+      "bytes": 332289,
+      "sha256": "6caaa739d3e1f8524dd162e05eda1b28811de21d124a353545f1e30b722a5ddd"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./name,title,url,author,publisher,is.txt",
+      "bytes": 202288,
+      "sha256": "97b428de6c897178b36bf3ca50785517c04ff372206a6575e9569eb1dc95768a"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./name,title,url,author,publisher,iss.txt",
+      "bytes": 241368,
+      "sha256": "d4bb43f730abf2989e84c5aafcfcbb10c2b8e8b9aec5a6fe87fc59b01c0aa454"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./r.txt",
+      "bytes": 83866,
+      "sha256": "3605d5ddef5c39b73cfc9d538ef97a94802259f4c5e7eb2feacf1ae6f73ab088"
+    },
+    {
+      "path": "archives/sibling_zips/pFihPeAcuST./requirements.txt",
+      "bytes": 1381,
+      "sha256": "dc78b3c76591b19a271e3875b44810aa1cd4fa51774ce1fa767b81a2d8d4a8ff"
     },
     {
       "path": "archives/sibling_zips/premium_glob_concept/premium_glob_concept/deploy/premium_glob.html",
@@ -838,6 +3563,21 @@
       "sha256": "8bc2b2daaa8d77b6231947642949924c5bf114536c9b71110614f41dc68d3f6a"
     },
     {
+      "path": "deploy/besu-dev-network/README.md",
+      "bytes": 1837,
+      "sha256": "b720c58f8ab9d590b853fe7c15598a7de32c73973a3ee103204f9438e39214e3"
+    },
+    {
+      "path": "deploy/besu-dev-network/contracts/RegulatedRWAToken.sol",
+      "bytes": 4132,
+      "sha256": "a8b95c852c501c341b71bbcda354ea35a4da114516e83c1d10bb1a3c0789c615"
+    },
+    {
+      "path": "deploy/besu-dev-network/docker-compose.yml",
+      "bytes": 2417,
+      "sha256": "a335d40a19a6c4511dcfc91e2fa51f1d4ae46b508fab68b77bd8708720401636"
+    },
+    {
       "path": "deploy/configure-nfs.sh",
       "bytes": 530,
       "sha256": "d4b763d459328b6eab4ed9ac8ea2a0fe4d4fcafe153d3733e19168f571032ac5"
@@ -953,6 +3693,21 @@
       "sha256": "5c4f84c07002fc7c3d7a7302977fce4f39c736e053a34dc6c033a5e814950fa9"
     },
     {
+      "path": "deploy/tinkerbell/.env.example",
+      "bytes": 578,
+      "sha256": "4d18d01255d64c88d10d485dd581d67a93aff3e361616a1cce430b4283ab2f20"
+    },
+    {
+      "path": "deploy/tinkerbell/.gitignore",
+      "bytes": 23,
+      "sha256": "391e3430a80207696ef4e1b267d72a7d723f32c9e52eaa7ed3077ab6908b3b84"
+    },
+    {
+      "path": "deploy/tinkerbell/README.md",
+      "bytes": 889,
+      "sha256": "26fd4a3d53f583920e721b6c82ee9bed1c2037b4803d759ec0b7c629c1c493eb"
+    },
+    {
       "path": "deploy/tinkerbell/evidence/PROOF.md",
       "bytes": 877,
       "sha256": "9c969212ca402cf83fcf038f8f714cd758a75ca95cf1e5a16754771d9789ea19"
@@ -993,6 +3748,11 @@
       "sha256": "fc4918e7a4ded7ebd644c678467f7e1e82b5c31e8b8dc1b3ca78ee5b220985f1"
     },
     {
+      "path": "deploy/tinkerbell/scripts/tinkerbell-provision.sh",
+      "bytes": 4419,
+      "sha256": "0d5349d386d61fb177351248d37db0650dcdb08a8fb4ad30091b1adf800938b0"
+    },
+    {
       "path": "deploy_complete/datapipe.html",
       "bytes": 17831,
       "sha256": "2d625784c809b98a04a588928ce8efe70ab5a0e4a7d7b2e17b979842d2078742"
@@ -1010,7 +3770,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3906,
-      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e"
+      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -1021,6 +3781,11 @@
       "path": "deploy_complete/premium_glob.html",
       "bytes": 18206,
       "sha256": "b40266f2f1d2cb6e22cd4d52a1d091f8d82e85c6d2c563a897357798b7cf5eaf"
+    },
+    {
+      "path": "deploy_complete/sibling_repos.html",
+      "bytes": 68482,
+      "sha256": "8b408f6d5a402c2aaeff91aa19254a213eb7a0a452cf83a28ea401c708db027b"
     },
     {
       "path": "deploy_complete/xgraph_door_preview.html",
@@ -1048,9 +3813,19 @@
       "sha256": "151008601a642e7ea8bb5c5fffb564e57206646fc648747f00af9f6aa9425447"
     },
     {
+      "path": "docs/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html",
+      "bytes": 76296,
+      "sha256": "6ad6e5d6078f90bc63f384af13c25660346006751db1b3ebee706d86a2daa2b2"
+    },
+    {
+      "path": "docs/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.pdf",
+      "bytes": 137389,
+      "sha256": "51b3fd8a19f3f26c3d6bb1117bf8ca060cf2e7d03ba0d4457b22154f200755fa"
+    },
+    {
       "path": "docs/INDEX.md",
-      "bytes": 57709,
-      "sha256": "fd1a03ab363fcbf9d76770e62e8ee8a6725c77c698d98743973b09d09de2cd62"
+      "bytes": 167968,
+      "sha256": "736056f58cf584d678b7766208b738de5b23eeccb9f217711287975c497966d2"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1123,9 +3898,19 @@
       "sha256": "8653905e667e65e9124f44e282eca8e932ed4e8131420d718c3ea40286027311"
     },
     {
+      "path": "docs/assets/worldbank-eyes-aether-1.png",
+      "bytes": 2498997,
+      "sha256": "b950f1bde22cdf82eb6dee04d59ecbeaaef0ef18c12f177cf13fe2373c4dceb3"
+    },
+    {
+      "path": "docs/assets/worldbank-eyes-aether-2.png",
+      "bytes": 749516,
+      "sha256": "7e17c9ba34716583d903b102a78001e8b8c67a5a68e3ce9c7767704d64e8e6ca"
+    },
+    {
       "path": "docs/audit.html",
       "bytes": 4183,
-      "sha256": "41a7d05b952e9827bf6b9bce72c95f4e2e696e92eb11830a845597b60abff7cf"
+      "sha256": "d2f619024eaf38306e79d08a58aa3d068654a62bdbf2ace9fe951af0add43382"
     },
     {
       "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
@@ -1145,7 +3930,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3906,
-      "sha256": "4c1bb613e0cd3794b52a2f97905545aed6275a272853b5178edcefb70016e96e"
+      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1159,13 +3944,18 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 4809846,
-      "sha256": "0f511be608cf9c1129334ceb18a87e536a82cfcd2d9f2e28a7dc3d006a4363d3"
+      "bytes": 22525137,
+      "sha256": "2aa7641e2c3bcc6e8a64302c4c09215d653033c08d518329278ebde187fcf418"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
       "bytes": 18403,
       "sha256": "c4e7425efa094f6fbd1010d6ef5019ae80898c09a123ccb6761b0c4146f5a75a"
+    },
+    {
+      "path": "docs/neimo/MASTERPLAN.md",
+      "bytes": 8275,
+      "sha256": "31224219cb7722c151ef63204d0e2310597c07a8ee97d30bcc77d7979885deea"
     },
     {
       "path": "docs/nextcloud_finance_archive.md",
@@ -1183,9 +3973,64 @@
       "sha256": "e9fd41e31970e796051015b7b6b5961cbeba7cd6870d16d748f445cd854caf67"
     },
     {
+      "path": "docs/reference_sources/ANALYSIS_REPORT.md",
+      "bytes": 7155,
+      "sha256": "a8000a3666dc10bb37d738d733e38724f977e2de09bef062eca62ab2112a429d"
+    },
+    {
+      "path": "docs/reference_sources/concepts/astrolex_dao.md",
+      "bytes": 953,
+      "sha256": "b23f38feb1b4dbe1a3a86ed24f5ef8d2d9f954665349add73187f8842047aaad"
+    },
+    {
+      "path": "docs/reference_sources/concepts/finance_dr_strange.md",
+      "bytes": 882,
+      "sha256": "c7c285835b376fa096c4095f3d808249fb504d5db232c1bc2c71d11ed0b0f6b8"
+    },
+    {
+      "path": "docs/reference_sources/concepts/hnoss_portfolio.md",
+      "bytes": 742,
+      "sha256": "d4a7ff17fa0de9219f94ab045ccabb31f361aa547d0e35277c99c77f050e8143"
+    },
+    {
+      "path": "docs/reference_sources/concepts/humanitarian_asset_management.md",
+      "bytes": 1050,
+      "sha256": "75061e003e1dd990a839d53efd94005f7c4198fbca435d8023bc9c04346c6e8c"
+    },
+    {
+      "path": "docs/reference_sources/concepts/light_city_of_code.md",
+      "bytes": 1183,
+      "sha256": "1bb1dbd6cb5fe38a08354b9382189d76747597c82b253be3c1007a5f4dd2173c"
+    },
+    {
+      "path": "docs/reference_sources/concepts/runpod_sdks.md",
+      "bytes": 649,
+      "sha256": "389df45cf8b05bf806e57980c6cc2dd4fd38c2eb514f3b8510e21a5fa524baf6"
+    },
+    {
+      "path": "docs/reference_sources/concepts/stellar_identity_portal.md",
+      "bytes": 755,
+      "sha256": "dc68c14b82a59ae477a4b6fb14c7fa3ddbe86e5b7c748057b5e6594499eb8478"
+    },
+    {
+      "path": "docs/reference_sources/concepts/zukunftssicherungsrahmen_2040.md",
+      "bytes": 1148,
+      "sha256": "ec87ff7cd6aab525a6883bfed5f00e615e21a277029adbfaf55787132da58dc3"
+    },
+    {
+      "path": "docs/sibling_repos.md",
+      "bytes": 18150,
+      "sha256": "d18b701ae25c7eb422319d1ce210643c4cd788b414202186e4fa142afcf0dbb7"
+    },
+    {
+      "path": "docs/sibling_repos_manifest.json",
+      "bytes": 65678,
+      "sha256": "5e210441e88e4f3637a17a78c0087628783bb720851eeeac5fd5037722a71953"
+    },
+    {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "c719ab79b213e32e4bfb054863cc217ae5d1676c2764d453a13e419b27ecd50e"
+      "sha256": "22f041df59855f88a167dcddaa090f271e2fba0fe59f55585c051cfe8d8df5ba"
     },
     {
       "path": "docs/syncflow/CONCEPT.md",
@@ -1203,9 +4048,89 @@
       "sha256": "44268e4bff2a30ff9762ba4b8aba60fdfbfe03e63d87ae464baec00c2a171ead"
     },
     {
+      "path": "docs/tinkerbell/KONZEPTPAPIER.md",
+      "bytes": 8293,
+      "sha256": "556bd41bb050c64459bbb40e53c73d6e367746e2ba94e703bfeeee0373d58392"
+    },
+    {
+      "path": "docs/tinkerbell/PROOF_REPORT.md",
+      "bytes": 7267,
+      "sha256": "7f18e66c61f932ae5983e95e1ed71001f53973a98b1e35631c10b5770eab959b"
+    },
+    {
       "path": "docs/tinkerbell/README.md",
       "bytes": 2751,
       "sha256": "01382f9e5f4db3c316af3a22313105fdf4960e33d15840b5566b8d35ad62023b"
+    },
+    {
+      "path": "docs/tinkerbell/SKRIPTPAPIER.md",
+      "bytes": 4520,
+      "sha256": "02753f8e4933274a6eee6e6c1ed9049a615799f45ec32687bf69714ae51d2042"
+    },
+    {
+      "path": "docs/tinkerbell/proof.json",
+      "bytes": 8162,
+      "sha256": "2d317b60ddeeb4cd47cc4aae6a1fc668aa8b2e6afd934408c011a84150d5a29d"
+    },
+    {
+      "path": "docs/veredelung/01_BESTANDSBERICHT.md",
+      "bytes": 15364,
+      "sha256": "f3d220546a5a6beefdfb41e8f7f54aece35e2a6fb8efc4a56fcbc4eea1031c10"
+    },
+    {
+      "path": "docs/veredelung/06_VEREDELUNGSREGEL.md",
+      "bytes": 2842,
+      "sha256": "7a868e737e11fc96ea03b21dd94e94d93c0c9d5f60a5c73c4297897c3d8fbda3"
+    },
+    {
+      "path": "docs/veredelung/10_RELEASE.md",
+      "bytes": 6017,
+      "sha256": "17c4bd3ee36be4f041160ec5f76c9d7cc6a47e94e1204f04b136216530e95908"
+    },
+    {
+      "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
+      "bytes": 5646,
+      "sha256": "6df47cc07f9ff6b6eba8ddbcdc7663eaf53db05e6e66b36379f8d6d265150b3f"
+    },
+    {
+      "path": "docs/veredelung/HANDOVER.md",
+      "bytes": 6614,
+      "sha256": "714d5d68da4236556b9ea1dbef0fe6ffce3692edcce914fca590551ef51a97e6"
+    },
+    {
+      "path": "docs/veredelung/INSTALL_RESTORE.md",
+      "bytes": 4659,
+      "sha256": "864699bc822e008e8aa07aef93f207f7c7f3fb49aeed252c58231756196a42e4"
+    },
+    {
+      "path": "docs/veredelung/REFERENCE_ANCHOR.md",
+      "bytes": 6441,
+      "sha256": "691fe6228c50971bbc09bb2a2365df5beb921124a33afe5eae56fe67964b98cf"
+    },
+    {
+      "path": "docs/veredelung/core_anchor.json",
+      "bytes": 2964,
+      "sha256": "d1799d496da5e4b08862389a6676b31b228e93046098d051d93ca1039fd6f391"
+    },
+    {
+      "path": "docs/veredelung/evidence/01_gate_runs.md",
+      "bytes": 2223,
+      "sha256": "bd6cf174a9951ddc7fbcc6968dbd4758c99b1ef8937c2bc7dfd4fe5ec8f761aa"
+    },
+    {
+      "path": "docs/veredelung/evidence/02_negative_tests.md",
+      "bytes": 3827,
+      "sha256": "e5712b36986fe59f5b2ec778afca8b4e48db68d33c281b91895cbb397fca7044"
+    },
+    {
+      "path": "docs/veredelung/evidence/03_anchor_verification.md",
+      "bytes": 3184,
+      "sha256": "2d03c34ad24de72bd4cda161f8b6383eca99d583e8cd40a3ec0d60fa0e6253e1"
+    },
+    {
+      "path": "docs/veredelung/evidence/README.md",
+      "bytes": 1895,
+      "sha256": "5d662c91b4a5f4e04b050751d70f5a5c18cb9dbad8cdb5c5d25b889ca905d0bd"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
@@ -1605,12 +4530,22 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "67653b75abc46f71b4d4632a383f8f4277d20356c6ed2796c3d713c6e2989d45"
+      "sha256": "dffcfcd78119e43b105e2ba0809565c2ff812c2106762d00e8b38f1b736a1d1a"
     },
     {
       "path": "logs/grid_run_final.log",
       "bytes": 971,
       "sha256": "4f613319f866d78b6ccfd515d5f3aca275de7a2259aab37ad437c28027d115f3"
+    },
+    {
+      "path": "logs/write_guard_audit.jsonl",
+      "bytes": 2998,
+      "sha256": "e28083facc578b0dd5c0fe06bf09c4beb594a101a161852e1d45cd407557d3e6"
+    },
+    {
+      "path": "mcp/build_neimo_index.py",
+      "bytes": 9845,
+      "sha256": "45c5b101fe1a83f7112ba433b52f280b19fc41773b3f26351fe21ecf4836055e"
     },
     {
       "path": "mcp/mcp-tool.json",
@@ -1623,24 +4558,29 @@
       "sha256": "6ac13b14e9e3afaf0e1bc20bb78b7abff0b084095fa5f5d61126f04cf6d1aff4"
     },
     {
+      "path": "mcp/neimo_client.py",
+      "bytes": 6415,
+      "sha256": "0fd2b3df0e9abee3bafdcc51937bbf9fd54a7e980584f552c197a2debf4f270d"
+    },
+    {
       "path": "proof_tool/README.md",
       "bytes": 1593,
       "sha256": "b8f5b61bbd5ac8914213284fd5d812be6b4c16d37d6b2a2e44a878e62db99347"
     },
     {
       "path": "proof_tool/input/Fahrradfinanzierung-Konzept.md",
-      "bytes": 541951,
-      "sha256": "5b1eaff55db785f5270dc4cdff886d134f73dfbfbc0388c4bc7bb0254b901c5b"
+      "bytes": 542173,
+      "sha256": "33f07eacf18cc749657cf2ad097600633b36624953987c4ccb2679f145e4d4ed"
     },
     {
       "path": "proof_tool/input/Fahrradfinanzierung-im-Überblick.md",
-      "bytes": 485700,
-      "sha256": "e7c682d0c9d14ea4d37f11c8e2687e0454a56e116dd5179b7df97ce632324d4f"
+      "bytes": 485811,
+      "sha256": "ae141236940ead91a73534ddabe59715c4b6654d75e752b52170b31dc035a3ca"
     },
     {
       "path": "proof_tool/input/MONEYFLUSS – Credit Rotation & Cashflow-Strategie.md",
-      "bytes": 54906,
-      "sha256": "07d9d380da5d2ec5c75c183ea4a32ea8293348e81a68ea4b61aad45b4e0fe19c"
+      "bytes": 55017,
+      "sha256": "53b03a272f6fd8162630e1fa0f25d450d4b685f8b5d427e45b9e8a3e13c0293c"
     },
     {
       "path": "proof_tool/input/create_fahrradfinanzierung_pdf.py",
@@ -1659,13 +4599,13 @@
     },
     {
       "path": "proof_tool/output/report.json",
-      "bytes": 222218,
-      "sha256": "166883d4ca332a85a8a9f78dccc5afb1a35372e2524e3e6e99fed1f5c4a602b7"
+      "bytes": 222403,
+      "sha256": "aab9cc555f1a6754f7f4a1f22c9ad7e5f535505e3b9c2bdfb697f8ea01e5936a"
     },
     {
       "path": "proof_tool/output/report.md",
-      "bytes": 38730,
-      "sha256": "76d7b0c048ebd4caf49d6952f3be1727370577416e1edb3a04accc2c2a5a4cd6"
+      "bytes": 38841,
+      "sha256": "ccf4934e6b2182f72579bf7d999d3d91467ee2f9c0fc549febd53a9352f2326f"
     },
     {
       "path": "proof_tool/output/report.pdf",
@@ -1674,8 +4614,8 @@
     },
     {
       "path": "proof_tool/output/urls.csv",
-      "bytes": 131673,
-      "sha256": "a7c546523217d4dcecd6e7d43b0ef045f9af4f641a037168d843f41805624f2b"
+      "bytes": 131565,
+      "sha256": "3f90977e584abe7155a294e39ba845443519b8e1ab6c5d6aaa3b6c103939143b"
     },
     {
       "path": "proof_tool/proof_tool.py",
@@ -1968,14 +4908,179 @@
       "sha256": "91f3c0d2a021623f4845d8e5dfaebf6162ddd6f49d5f4f9100e43f0bdede39d3"
     },
     {
+      "path": "research/neimo/INDEX.md",
+      "bytes": 32624,
+      "sha256": "72bc20478a3d7e7f0d5d33ad985fed0f47610f8f490585ddb31eb6956eea39d5"
+    },
+    {
+      "path": "research/neimo/README.md",
+      "bytes": 1389,
+      "sha256": "8c9a182e439f2165162bb83f0b6564fa5a9a49a62954554cb235109ea7b57edb"
+    },
+    {
+      "path": "research/neimo/RESEARCH.md",
+      "bytes": 4454,
+      "sha256": "77a47dbacebadc5bc060bfc4751a5fa38db5d730aef9d2c7f45bf0d1dc45835c"
+    },
+    {
+      "path": "research/neimo/calls.jsonl",
+      "bytes": 3504,
+      "sha256": "e5e2c66da31f233e5eed97be4c96ddaa7de6b5523336d314d472c8fcf8455dfe"
+    },
+    {
+      "path": "research/neimo/index/discover_sections_DE.json",
+      "bytes": 2356,
+      "sha256": "8b608346f5529c5709d43af4a133d4c9dac74eb1cdfb3f6a280d7cc4f940ab5e"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_age-assurance.json",
+      "bytes": 153556,
+      "sha256": "a24a5c513650e0b2486979d6c04c3172c3a57a6e5e8ce262c643a0f800e890d9"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_age_threshold.json",
+      "bytes": 121070,
+      "sha256": "1f922189b331308cac961138c44f6c56ec9abdbef4ba7bed9ced58f9c7b98bac"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_changes-to-eula-and-privacy-policy.json",
+      "bytes": 184202,
+      "sha256": "3e635ecbd906936800a8b0962ee55929d6bd15100d3928575688b047dcfb19fb"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_data-subject-rights.json",
+      "bytes": 107893,
+      "sha256": "0f63e3b2f3e43ec3cc5c026f83269777e915707755c13aa39a51c6065be0d697"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_game-notice-s.json",
+      "bytes": 138460,
+      "sha256": "7bc580e6325e2782183f678447c5fbd549f286db643fe3d948858d30a639bacb"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_gaming-restrictions.json",
+      "bytes": 109135,
+      "sha256": "6c2d26b7865a2019ae38a6f53dde8095bf8f393de59cd80c4cb40a42684fe922"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_monetization-model-s.json",
+      "bytes": 185504,
+      "sha256": "8487953724f18ca9c8d7a612796aaabc09a47b82b5183d19bd3c6584d2a75874"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_most-common-compliance-errors.json",
+      "bytes": 123761,
+      "sha256": "c3d39f704055b1aa2e0375fee907a9fe90f525a0d3d656ca6ce9274c763e7826"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_parental-consent.json",
+      "bytes": 120005,
+      "sha256": "ee7a30ed5a415aac19bde6524e1b861d0c1fd428476fc4e7910445b2fd812d82"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_penalties-and-enforcement.json",
+      "bytes": 198542,
+      "sha256": "2a73250cf2f3c83c471b5256f5c1bb6094a74ad3eb6cb9e515c8bcf2e5b8ecef"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_processing-requirements-for-kids-teens-personal-data.json",
+      "bytes": 144241,
+      "sha256": "16992704fe2fce1703a60ea023f6572440adf672b31b0f6b82e89a3fb18f674c"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_record-keeping-and-audit.json",
+      "bytes": 153934,
+      "sha256": "1dc94688554e6af5bbbdebe99cbfef3e5eceb4748e48a1cd1fcb64d6b8bbf4e7"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_settings.json",
+      "bytes": 142773,
+      "sha256": "55a2cc350c3d5a558f0eb7959a2c57e55ed8c5115c0415c20b2eccf4ba786657"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_special-privacy-policy-for-kids-teens.json",
+      "bytes": 129150,
+      "sha256": "79f5b7aa89c75c7b0fdd5be958d6a8e77397ac6f3c7231f0f44f459928ec4b7a"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_trust-and-safety.json",
+      "bytes": 158459,
+      "sha256": "5d1087369fd43ec48642c1a0daf5496db58d57b95a5d76b3d07e67ab7bc3fced"
+    },
+    {
+      "path": "research/neimo/index/global_sweep_upcoming-changes.json",
+      "bytes": 69823,
+      "sha256": "9efd6a80b7539701ad06a5ffbed83b54b0c97b91ad6a6dd88a21b6db5cc3c532"
+    },
+    {
+      "path": "research/neimo/index/legal_horizons.json",
+      "bytes": 156,
+      "sha256": "d5acccc1a4b680dd7bf33340d36df41a50b1f5c8c82aa0a58f3acd89e6f0f4ba"
+    },
+    {
+      "path": "research/neimo/index/legal_horizons_age_verification.json",
+      "bytes": 80242,
+      "sha256": "c2aa0a410729df7c63170372d918e63c82fc56dbf092c5149df541775f5d6e80"
+    },
+    {
+      "path": "research/neimo/index/market_profile_DE.json",
+      "bytes": 37730,
+      "sha256": "9de5504560a5e2bf076ba08508d958728352376155a684ef7d9673157a7d2248"
+    },
+    {
+      "path": "research/neimo/index/markets.json",
+      "bytes": 1749,
+      "sha256": "8b999ef1499f98701d78b3ca22281da79177e50f7ab81b653621691b0bd00b22"
+    },
+    {
+      "path": "research/neimo/index/metric_glossary.json",
+      "bytes": 10309,
+      "sha256": "57b43b9380820270de000b2740931edf85b3738b5cc067aa05e86f9ec945e4a0"
+    },
+    {
+      "path": "research/neimo/index/recent_updates.json",
+      "bytes": 43763,
+      "sha256": "53a57f9e2da9aa01f67215fe19a926d79cd8e09ac40d1071e909d80e7622a74f"
+    },
+    {
+      "path": "research/neimo/index/state_laws.json",
+      "bytes": 24042,
+      "sha256": "41bbe50e5db84cc6334803867de0f2acf331642ccbccd8894cb2cff80f3b8749"
+    },
+    {
+      "path": "research/neimo/index.json",
+      "bytes": 51842,
+      "sha256": "f5ce7a443f881ae87af18306fde7a59f9c38650e86038a82c4ad553e8929c244"
+    },
+    {
+      "path": "research/neimo/research/BR_age_threshold.json",
+      "bytes": 4703,
+      "sha256": "32d9208cb587f5d5ba4e0fd7787a122adc7e1bbd5025fc901bfa1fca633ae994"
+    },
+    {
+      "path": "research/neimo/research/BR_parental_consent.json",
+      "bytes": 4911,
+      "sha256": "202b5dd6d32eb5df631f91ee45b1560e71a33e1bdb00f4664f3cdff82446d49a"
+    },
+    {
+      "path": "research/neimo/research/BR_upcoming_changes.json",
+      "bytes": 660,
+      "sha256": "1bb2f1f9fd76c2db5a5ae7893e4d17b9a22b193d5b732c85e2c316e1ac4b88ae"
+    },
+    {
+      "path": "research/neimo/tools.json",
+      "bytes": 38847,
+      "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
+    },
+    {
       "path": "scripts/render_xgraph_video.py",
       "bytes": 3121,
       "sha256": "8931902e781e55f644f9ea0d0d965636ab58c6bb706da82ba68b6540c3bd17da"
     },
     {
       "path": "server.py",
-      "bytes": 1782,
-      "sha256": "d9dbeceab28ad7b3be901828bc4faae1514d674c105cfb42602150efeb965bb3"
+      "bytes": 1830,
+      "sha256": "51d0a27c709c407cc572593a7c0f3d0840a44db72939617bd212cb1486c1c493"
     },
     {
       "path": "src/agentic_grid/__init__.py",
@@ -2004,13 +5109,18 @@
     },
     {
       "path": "src/agentic_grid/deploygen.py",
-      "bytes": 5317,
-      "sha256": "306e2ac8c4fe7e92d542406c9c4e6db54e720161329c562b173a3d9f0f06c040"
+      "bytes": 5445,
+      "sha256": "23b69a2d1f7d388036f47db6b4b4c1ff593ce77a9b9209c26d47be6285981608"
     },
     {
       "path": "src/agentic_grid/discovery.py",
       "bytes": 1269,
       "sha256": "4a3e7a6c262470bacc5718d57b853a2da55897ea9c0ab9ba83da6cf40bef22bc"
+    },
+    {
+      "path": "src/agentic_grid/governance.py",
+      "bytes": 4819,
+      "sha256": "b87d3c756c67749bfc6de0c81d6906b71490da8d833af997612d74df5215e201"
     },
     {
       "path": "src/agentic_grid/indexer.py",
@@ -2019,8 +5129,8 @@
     },
     {
       "path": "src/agentic_grid/orchestrator.py",
-      "bytes": 20083,
-      "sha256": "8c450ff864aaee39a6ca39ea4e60cc4ded217b0167c93dff5f0fb2e294c4072a"
+      "bytes": 21097,
+      "sha256": "d26a7e91993217a579e427003779ced83fad8c406674e16ece42b7a19508d006"
     },
     {
       "path": "src/agentic_grid/registry/tools.json",
@@ -2153,6 +5263,16 @@
       "sha256": "abfd5a3c0f53113c33f78cc442fe44055c90307bc801a62ee3808e9748f63e20"
     },
     {
+      "path": "src/chain_of_custody/__init__.py",
+      "bytes": 524,
+      "sha256": "c50a56c5245f2c17b3d08757811dcee3623740b13ca6cf88fee1bd0cf4ce515c"
+    },
+    {
+      "path": "src/chain_of_custody/custody.py",
+      "bytes": 8264,
+      "sha256": "a4fbafe69d02cd2e5a11a43b6ddd4d67f339296100b43b4f68cae81fc0ce81f7"
+    },
+    {
       "path": "src/compliance/__init__.py",
       "bytes": 153,
       "sha256": "42590e5e0b2bc2f6a75e82005ee5da380752bdac71c9b608ff95cbc5b2399aab"
@@ -2171,6 +5291,71 @@
       "path": "src/compliance/eu_act_check.py",
       "bytes": 4427,
       "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
+    },
+    {
+      "path": "src/compliance/guard.py",
+      "bytes": 4754,
+      "sha256": "22f4aca57fd32066a94c20ec3217163c701eb4dd6f6c661757c9289629f6e0de"
+    },
+    {
+      "path": "src/compliance/open_compliance/__init__.py",
+      "bytes": 2538,
+      "sha256": "8424278b0b5121fc3922313729c5223ddfbdfb9cbb174b5e316473c1beb7c27d"
+    },
+    {
+      "path": "src/compliance/open_compliance/cdm_integration.py",
+      "bytes": 7746,
+      "sha256": "e29cc763c6a77484f330fbe9f274a01776e7bf60a2b981a3c029d5aebe679426"
+    },
+    {
+      "path": "src/compliance/open_compliance/compliance_gate.py",
+      "bytes": 9133,
+      "sha256": "53ddba657c39ccb1af25272ffa8f4d6db89d377e531b432c35d22713429caad3"
+    },
+    {
+      "path": "src/compliance/open_compliance/iso20022_bridge.py",
+      "bytes": 10234,
+      "sha256": "e54473c4bb7ac0473f773c5c02cfe1477702833f391e9a7a7c156f3ff3dcbf7f"
+    },
+    {
+      "path": "src/compliance/open_compliance/jurisdiction_pipeline.py",
+      "bytes": 8767,
+      "sha256": "97c98f8060f8faf8fb23e0235b14ac24d3864b6b81c919bb559b452bf8519019"
+    },
+    {
+      "path": "src/compliance/open_compliance/product_id_mapping.py",
+      "bytes": 7930,
+      "sha256": "e82040038a42fd6b4aa0285b4eb9a72ee04c036d4f5c61182f3616dca0979c46"
+    },
+    {
+      "path": "src/compliance/open_compliance/tech_stack.py",
+      "bytes": 10295,
+      "sha256": "3417e6367eee75d6a7a96d9b8ed0ef68fa6128515728fdcba5696d3e662ad52d"
+    },
+    {
+      "path": "src/datacenter/__init__.py",
+      "bytes": 1465,
+      "sha256": "c9e545ca089d5949618db4a4db89268042c06e40e877e19a8ab8bbf183707562"
+    },
+    {
+      "path": "src/datacenter/connector_layer.py",
+      "bytes": 9446,
+      "sha256": "c7194e6259af04355c089c6dc0db15a5049cb570a1ff7927b71a6f7472cab3da"
+    },
+    {
+      "path": "src/datacenter/data_sources.py",
+      "bytes": 100670,
+      "sha256": "6aa6c2109fa0f91c289d31c6c494bd25c658d083fead921dec5272810ea40b0b"
+    },
+    {
+      "path": "src/datacenter/evidence_lanes.py",
+      "bytes": 7603,
+      "sha256": "1340946d65c792ebb922b818959c2642d81875a1afc0d7eca343365b6da132ab"
+    },
+    {
+      "path": "src/datacenter/pipelines.py",
+      "bytes": 7422,
+      "sha256": "f34e9dea61410213113e3c12035b404af3b68f20b8edc0cead0fa2f6a8396ed4"
     },
     {
       "path": "src/deploy_agent/__init__.py",
@@ -2201,6 +5386,16 @@
       "path": "src/deploy_agent/workspace.py",
       "bytes": 4684,
       "sha256": "882ce9066b1b41c1414a0b16328e02bb9e07ea693947caef6bc6cfff02b2b0c3"
+    },
+    {
+      "path": "src/exascale/__init__.py",
+      "bytes": 502,
+      "sha256": "4667592a9055ba5f022421098c8af4675c9448630db6cd6384fe71da39a6d6f5"
+    },
+    {
+      "path": "src/exascale/namespace_tiers.py",
+      "bytes": 15706,
+      "sha256": "006e39a96c9f01fdb1118fe407d9e80d976ea1bae9df64a2a08562aefa511fe7"
     },
     {
       "path": "src/finance/__init__.py",
@@ -2313,6 +5508,11 @@
       "sha256": "09f1a5a11b979dfa943f626533bbc9d92c084a5b2210319bbcc5b381d8355b0d"
     },
     {
+      "path": "src/finance/datapipe/eu_regulated.py",
+      "bytes": 17674,
+      "sha256": "caa0e6d9035029167cd75964ecf67ea8820b9b8d0fb471d3bac3b183b05de959"
+    },
+    {
       "path": "src/finance/datapipe/inspector.py",
       "bytes": 3387,
       "sha256": "af619e6e75d79d2624d76e0b80671eb17ee160b129219ecafaf86e3a20e51a2b"
@@ -2414,8 +5614,8 @@
     },
     {
       "path": "src/finance/partners.py",
-      "bytes": 2588,
-      "sha256": "5af541681ab04e737a1771534f0c47f232c62384f5fda2a73586112c7630bf2f"
+      "bytes": 2608,
+      "sha256": "e41211700bd8f99138f39603404703d4e5a861acdcc5a2cbcc2bca2d9d4531a1"
     },
     {
       "path": "src/finance/payment_engine.py",
@@ -2513,6 +5713,16 @@
       "sha256": "2ef568ddbd05e666c5b05b9f47d1f706f3f30bb29cda2fa3693d2f8d3c8cc3de"
     },
     {
+      "path": "src/intent_to_production/__init__.py",
+      "bytes": 357,
+      "sha256": "6651b749c5654b9c272575d4309dea3ae6db4be811ff2812b3a70c73bf205790"
+    },
+    {
+      "path": "src/intent_to_production/project_model.py",
+      "bytes": 7946,
+      "sha256": "d9315a01a293368d84a88a4926f986403d104a8bd01573eab082f3e96fe5d6da"
+    },
+    {
       "path": "src/mesh/__init__.py",
       "bytes": 203,
       "sha256": "63c7eebf624d719dea9ddf9e9dd93d362d22413e04b007462b7628fd6c123b02"
@@ -2556,6 +5766,16 @@
       "path": "src/research/research_orchestrator.py",
       "bytes": 2250,
       "sha256": "03b27d7341219dda4ee8056bf0ba9658eab58ef012b37bd5be0ef47dbdd4345a"
+    },
+    {
+      "path": "src/spatial_state_machine/__init__.py",
+      "bytes": 468,
+      "sha256": "9a00ea144c8242356fec16aa3c28c0b2f1d75d1820a337f9d81c93301a538f2d"
+    },
+    {
+      "path": "src/spatial_state_machine/machine.py",
+      "bytes": 7875,
+      "sha256": "6172f87e951a159fda85c4d8098db1d567073521fdd305f06022436bff3d6e4e"
     },
     {
       "path": "src/syncflow/__init__.py",
@@ -2673,6 +5893,51 @@
       "sha256": "318e040630f373c0a8ba7cce74cb1ccfd24b3a6680b6401be69f8821d64353a8"
     },
     {
+      "path": "src/tinkerbell_reference/__init__.py",
+      "bytes": 65,
+      "sha256": "f10c6c1e8f04c53939f936c5569c239420f59dc1ec830155d207f48f5bea27bb"
+    },
+    {
+      "path": "src/tinkerbell_reference/__main__.py",
+      "bytes": 929,
+      "sha256": "503a8fadf2de1cf0fda8ef37f13f66985ddbaae24bd933086b4594b9efa76938"
+    },
+    {
+      "path": "src/tinkerbell_reference/checks.py",
+      "bytes": 11946,
+      "sha256": "ab9848bd195a97fbbceab4464c3cd09d2047cd34bb5d145cd63c648e0dd351b2"
+    },
+    {
+      "path": "src/tinkerbell_reference/kubectl_fake.py",
+      "bytes": 3398,
+      "sha256": "bebb18086a63bd458da05a52dd46dee5449210ccf1e7d211ee1bb43438ab696d"
+    },
+    {
+      "path": "src/tinkerbell_reference/report.py",
+      "bytes": 1524,
+      "sha256": "df82a86bb217d00bf57f9f2269bd759873183045415d27f0bfb07f8030f2c201"
+    },
+    {
+      "path": "src/tinkerbell_reference/runner.py",
+      "bytes": 3052,
+      "sha256": "846c714b4185d8899f37a5922d0a43e1688bb26eba12d47aeaa150046b270bd3"
+    },
+    {
+      "path": "src/veredelung/__init__.py",
+      "bytes": 1883,
+      "sha256": "2a77ea87cc1e2e8df2561355ffe890a0e3f7fb81b9afefbc477137daaeb6dc49"
+    },
+    {
+      "path": "src/veredelung/anchor_status.py",
+      "bytes": 1090,
+      "sha256": "9c70e5b9605b5e14fd0a5c5d28e6a20f2b49bcbb6b4980ed84b743406bb8e624"
+    },
+    {
+      "path": "src/veredelung/base.py",
+      "bytes": 2437,
+      "sha256": "ed31a84d3a2421c73c5963e7aed88d886e3862e4b924b5b40fd46b9920f28343"
+    },
+    {
       "path": "src/xgraph_video/__init__.py",
       "bytes": 1068,
       "sha256": "d736920b6de8784ba26e144aa8f785a0d53512b97dbb6854d07b217c8588a94b"
@@ -2749,8 +6014,8 @@
     },
     {
       "path": "tests/test_agentic_grid.py",
-      "bytes": 4869,
-      "sha256": "6e8a4142abfc2f591815b3e8f19d07187540b3c5e2674a198365f1f1a469beab"
+      "bytes": 7535,
+      "sha256": "27cbd7b0fc722aa987bf3352809ab8b93fbe6bccecd507874a88d4e03c8f7e1b"
     },
     {
       "path": "tests/test_arch_pipeline.py",
@@ -2783,6 +6048,11 @@
       "sha256": "1a56dd0520a41eec3609ac4afa7d4d6e2e5b2a6c33a1058767e8ae790993dc55"
     },
     {
+      "path": "tests/test_datapipe_eu_regulated.py",
+      "bytes": 4067,
+      "sha256": "ba2b6eef6b91408a22352293e639397c62ae769299cc2c79b07355f9ef8ebd8e"
+    },
+    {
       "path": "tests/test_deploy_agent.py",
       "bytes": 8002,
       "sha256": "bacaf369c84bd634e014e2cf939dc03da352385f771bb4c4cf30ca535e547cc6"
@@ -2791,6 +6061,16 @@
       "path": "tests/test_finance_system.py",
       "bytes": 15892,
       "sha256": "b2d04f99f5569c76d887b42b74309f35b88e0338cc80cb763e959549e5068f88"
+    },
+    {
+      "path": "tests/test_functional_identities.py",
+      "bytes": 6241,
+      "sha256": "a0ba1ffdb3e4f3444ab02186159dc224ed7e58470fcb9fb9ec22ba93403197c3"
+    },
+    {
+      "path": "tests/test_guard.py",
+      "bytes": 2403,
+      "sha256": "f996f16ed2dd95a2010675bc97f03ac1b9a555f97435c773c695ed81ed7b4595"
     },
     {
       "path": "tests/test_htktc.py",
@@ -2813,9 +6093,19 @@
       "sha256": "59a1c820a1d1408d3988780ed938429a6fb6d5f2a9cd77865c9690ed8466ca64"
     },
     {
+      "path": "tests/test_open_compliance_stack.py",
+      "bytes": 13325,
+      "sha256": "75c84015b12eaf20f582981cfa3540e4ad0a7c6e8cf97481c3c8b45247bcd1ff"
+    },
+    {
       "path": "tests/test_partner_decoupling.py",
       "bytes": 6218,
       "sha256": "ca3661854a27bcb4da6408c221d49d4201e829dc9c6acf2ad670c8dc3d01947a"
+    },
+    {
+      "path": "tests/test_restore.py",
+      "bytes": 3158,
+      "sha256": "27c5f9758c50f94473e5e9ef22b02552b6650c11199f97de60dd346b2fe3dd43"
     },
     {
       "path": "tests/test_rotation_and_konzept.py",
@@ -2838,6 +6128,16 @@
       "sha256": "f66a9bf385071edd3c4b4a9e88e94f3e68fab46e77c0b502d2354a0d658d1424"
     },
     {
+      "path": "tests/test_tinkerbell_reference.py",
+      "bytes": 2241,
+      "sha256": "a4e1af8d07a7626408a48243b26ea592b59d2959d9a6d0aaff96bbd449871d61"
+    },
+    {
+      "path": "tests/test_veredelung.py",
+      "bytes": 3910,
+      "sha256": "d590cb3301d4ef75a839cce100f0d509f5a64c041bd313b6c882b3dea0653a6d"
+    },
+    {
       "path": "tests/test_xgraph_video.py",
       "bytes": 4992,
       "sha256": "cfa31f3f9788c6d55e050e9afdaaaf86b1562e01f1d3e4d4f0f12d3a58f46db5"
@@ -2846,6 +6146,11 @@
       "path": "tests/test_zeptar.py",
       "bytes": 2217,
       "sha256": "add4cc8b7d999ff6cefe60c047a95e71cf7c1c4c5e749da2d84fe6962eeb28d8"
+    },
+    {
+      "path": "tools/anchor_check.py",
+      "bytes": 7764,
+      "sha256": "1242bc9e82784eb848b064a4568b76eff35343ee74924b11ed576e3e4d011960"
     },
     {
       "path": "tools/audit.py",
@@ -2859,8 +6164,8 @@
     },
     {
       "path": "tools/build_complete.py",
-      "bytes": 9631,
-      "sha256": "9480eab42c339379c51eef686601c086ecbc75a8d337df6424910ee6f375f731"
+      "bytes": 9916,
+      "sha256": "ca3d0ef724d721a7b3f9bcfd540b597dd9b9d88046740002daf4ae35e39b1f1b"
     },
     {
       "path": "tools/complete_html_report.py",
@@ -2874,8 +6179,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 3753,
-      "sha256": "a40af2615cb4df0643f250f23605eafade4f82be651a42e5d1981aeed4827850"
+      "bytes": 4073,
+      "sha256": "4c7d08dc35e09521cae2316e6106b2ad2b0f1a0198c1ff376d563ef0a46e64eb"
     },
     {
       "path": "tools/deploy_agent.py",
@@ -2909,8 +6214,8 @@
     },
     {
       "path": "tools/redact_decoupled_partner.py",
-      "bytes": 2621,
-      "sha256": "2c839e75bbb9d24b7c2f5597f26e5d18bf82cbc0aedf4c251b9b6276f777096e"
+      "bytes": 2775,
+      "sha256": "7dba44571cb46d0c1f62a2aa04b341587ded1dbb2216257d73890301d34f7978"
     },
     {
       "path": "tools/run_scan.py",
@@ -2921,6 +6226,26 @@
       "path": "tools/transcript_fetcher.py",
       "bytes": 2057,
       "sha256": "056a119560602fd6e2fc2132570fb0870563c6083f201fcaa31325725bbfe779"
+    },
+    {
+      "path": "website/README.md",
+      "bytes": 1341,
+      "sha256": "f242ff0c803dc29119028d14d27218e41bd88488c2c56ba70ab1ddeb867cdc41"
+    },
+    {
+      "path": "website/daniel_pohl.jpg",
+      "bytes": 469310,
+      "sha256": "ee966cb1440fa1e3ccfb54467f3473d14f0ca7be0b936f82f038ed60c2c17014"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 82949,
+      "sha256": "b848dd98656e8d62bd5e114ee856b5868cfb75284e20d49d90f163018ff8c623"
+    },
+    {
+      "path": "website/index_de.html",
+      "bytes": 84696,
+      "sha256": "06f9e109e9cf954b7da2d1ec837ecb521cdb9e829fb8df630c3ddb9b39fbecac"
     }
   ]
 }
