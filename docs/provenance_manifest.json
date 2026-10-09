@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-788F6422CAC5",
-  "merkle_root": "788f6422cac5cc0f523e7a76333dad090f9110759b600e7f8de5a16d0b75e5eb",
+  "production_id": "EUU-DP-20261009-B5FFC7161D0F",
+  "merkle_root": "b5ffc7161d0f9a27e79d0c8a69b8e7cbaa35ba478c04dd5f3905fcb0924e501d",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -2078,14 +2078,19 @@
       "sha256": "4a3e7a6c262470bacc5718d57b853a2da55897ea9c0ab9ba83da6cf40bef22bc"
     },
     {
+      "path": "src/agentic_grid/governance.py",
+      "bytes": 4819,
+      "sha256": "b87d3c756c67749bfc6de0c81d6906b71490da8d833af997612d74df5215e201"
+    },
+    {
       "path": "src/agentic_grid/indexer.py",
       "bytes": 2669,
       "sha256": "4328aae35836efc5f05e788edca53adb855ddfbb53ecb42190f3aa32fad0e7d6"
     },
     {
       "path": "src/agentic_grid/orchestrator.py",
-      "bytes": 20083,
-      "sha256": "8c450ff864aaee39a6ca39ea4e60cc4ded217b0167c93dff5f0fb2e294c4072a"
+      "bytes": 21097,
+      "sha256": "d26a7e91993217a579e427003779ced83fad8c406674e16ece42b7a19508d006"
     },
     {
       "path": "src/agentic_grid/registry/tools.json",
@@ -2509,8 +2514,8 @@
     },
     {
       "path": "tests/test_agentic_grid.py",
-      "bytes": 4869,
-      "sha256": "6e8a4142abfc2f591815b3e8f19d07187540b3c5e2674a198365f1f1a469beab"
+      "bytes": 7535,
+      "sha256": "27cbd7b0fc722aa987bf3352809ab8b93fbe6bccecd507874a88d4e03c8f7e1b"
     },
     {
       "path": "tests/test_complete.py",
