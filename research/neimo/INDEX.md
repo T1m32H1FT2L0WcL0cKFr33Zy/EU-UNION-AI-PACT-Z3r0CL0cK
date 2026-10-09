@@ -2,7 +2,7 @@
 
 Source: neimo. MCP server (k-ID) · endpoint `https://mcp.neimo.ai/api/mcp` · retrieved 2026-10-09
 
-Coverage: **202 markets** · 16 sections · 127 US state/federal laws · 61 pre-computed metrics
+Coverage: **202 markets** (country) · **127 US state/federal laws** (state) · 16 sections · 61 pre-computed metrics · **multi-level governance** (country → state → city → municipality)
 
 
 ## 1. Tools (17)
@@ -31,7 +31,36 @@ Coverage: **202 markets** · 16 sections · 127 US state/federal laws · 61 pre-
 
 AD, AE, AF, AG, AL, AM, AO, AQ, AR, AT, AU, AZ, BA, BB, BD, BE, BF, BG, BH, BI, BJ, BN, BO, BQ, BR, BS, BT, BW, BY, BZ, CA, CD, CF, CG, CH, CI, CL, CM, CN, CO, CR, CU, CV, CY, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, ER, ES, ET, EU, FI, FJ, FM, FR, GA, GB, GD, GE, GH, GM, GN, GQ, GR, GS, GT, GW, GY, HK, HN, HR, HT, HU, ID, IE, IL, IN, IQ, IR, IS, IT, JM, JO, JP, KE, KG, KH, KI, KM, KN, KR, KW, KZ, LA, LB, LC, LI, LK, LR, LS, LT, LU, LV, LY, MA, MC, MD, ME, MG, MH, MK, ML, MM, MN, MO, MR, MT, MU, MV, MW, MX, MY, MZ, NA, NE, NG, NI, NL, NO, NP, NR, NZ, OM, PA, PE, PG, PH, PK, PL, PS, PT, PW, PY, QA, RO, RS, RU, RW, SA, SB, SC, SD, SE, SG, SI, SK, SL, SM, SN, SO, SR, SS, ST, SV, SY, SZ, TD, TG, TH, TJ, TL, TM, TN, TO, TR, TT, TV, TW, TZ, UA, UG, US, UY, UZ, VA, VC, VE, VN, VU, WS, XK, YE, ZA, ZM, ZW
 
-## 3. Section Taxonomy (16 sections per market)
+## 3. Governance Levels (Multi-Level Coverage)
+
+The neimo. regulatory landscape spans **multiple levels of government** — from
+national down to local. The trial documentation (k-ID) explicitly notes that
+the 100 research requests "ersetzen keine vollständige Validierung sämtlicher
+**Gemeinden, Städte und Länder**" (do not replace a complete validation of all
+**municipalities, cities, and countries**) — i.e., the full regulatory picture
+is multi-level and must be validated per question at the relevant governance level.
+
+| Governance level | Scope | Verified in KB | Source |
+|---|---|---|---|
+| **Country / Market** (Länder) | 202 markets (ISO codes + EU + XK) | ✅ 202 markets · 16 sections · ~17,000 rows | `compare_regulations markets=["*"]` |
+| **State / Federal** (Staatliche Regierung) | US state & federal laws | ✅ 127 laws · 46 states + federal | `lookup_state_laws` |
+| **City / Municipality** (Städte / Gemeinden) | Local-level regulations | ⚠️ Named as a validation level in the trial docs; not separately enumerated in the KB | k-ID trial email |
+
+**Key point:** The KB's *verified* granularity is **country (202 markets) + US
+state (127 laws)**. The trial documentation explicitly calls out **municipalities
+(Gemeinden), cities (Städte), and countries (Länder)** as levels that require
+validation — so the full regulatory picture spans from national government down
+to local government. For any specific question, the actual jurisdiction and legal
+situation must be secured by appropriate sources at the relevant governance level
+(per k-ID's own positioning: "die tatsächliche Zuständigkeit und Rechtslage muss
+je nach Fragestellung durch geeignete Quellen abgesichert werden").
+
+> Source: neimo. trial email (k-ID): "Die 100 Anfragen ersetzen keine vollständige
+> Validierung sämtlicher Gemeinden, Städte und Länder. neimo. deckt bestimmte
+> regulatorische Themen ab; die tatsächliche Zuständigkeit und Rechtslage muss je
+> nach Fragestellung durch geeignete Quellen abgesichert werden."
+
+## 4. Section Taxonomy (16 sections per market)
 
 | Section | Key | Markets covered | Total rows | Fields (markets in sample) |
 |---|---|---|---|---|
@@ -55,7 +84,7 @@ AD, AE, AF, AG, AL, AM, AO, AQ, AR, AT, AU, AZ, BA, BB, BD, BE, BF, BG, BH, BI, 
 > Field counts come from global sweeps capped at 200 rows per call; for truncated sections the field list is a sample, not exhaustive. `markets covered` = markets with at least one row in that section.
 
 
-## 4. US State & Federal Laws
+## 5. US State & Federal Laws
 
 Total: **127** across 46 states. Status: {'Pending': 16, 'Active': 60, 'Blocked': 13, 'Proposed': 22, 'Failed': 8, 'Challenged': 8}
 
@@ -290,7 +319,7 @@ and Security Act, HB 4 — Active (effective 07-01-2024)
 - Wyoming HB 43 — Active (effective 07-01-2025)
 
 
-## 5. Pre-computed Compliance Metrics (glossary)
+## 6. Pre-computed Compliance Metrics (glossary)
 
 - **Loot Boxes** — The game allows a minor (without parental consent) to engage with mechanics that provide a randomized assortment of virtual items for real or virtual currency.
 - **Advertising** — The game displays advertisements (e.g., video, pop-ups, banners) to a minor without parental consent.
@@ -354,7 +383,7 @@ and Security Act, HB 4 — Active (effective 07-01-2024)
 - **AI Chatbots** — The game allows a minor (without parental consent) to engage with AI-driven chat functions (e.g., as part of the game experience or for support functions).
 - **Asks Date, Month and Year of Birth** — An age gate method where users must input their date, month and year of birth during account creation.
 
-## 6. Live KB Change Feed (recent updates)
+## 7. Live KB Change Feed (recent updates)
 
 50 recent changes across markets: AE, AL, AU, BG, BO, BY, CN, CU, CY, CZ, DE, DK, FI, GB, GR, HR, HU, IS, IT, JO, KR, KZ, LI, LT, LU, NI, NL, NO, OM, PH…
 
@@ -371,7 +400,7 @@ and Security Act, HB 4 — Active (effective 07-01-2024)
 | LU | Data Subject Rights | Objection | Response | Yes → None | 2026-09-27 | kid-reviewed |
 | PT | Gaming Restrictions | Are there restrictions on "nudge" techniques or dark patterns applicable to kids/teens? | Response | ∅ → Yes | 2026-09-27 | kid-reviewed |
 
-## 7. Legal Horizons (newsletter archive)
+## 8. Legal Horizons (newsletter archive)
 
 - [Legal Horizons - September 2026] PP Tunas Enforcement: Risk Assessments and Age Restrictions for Online Services (ID)
 - [Legal Horizons - June 2026] Loot Box Mass Enforcement (BR)
@@ -384,7 +413,7 @@ and Security Act, HB 4 — Active (effective 07-01-2024)
 - [Legal Horizons - April 2026] eSafety Commissioner Age Verification Compliance Guidance (AU)
 - [Legal Horizons - April 2026] Social Media Ban (Senate Bill 79/2026) (FR)
 
-## 8. Market Profile Shape (sample: DE)
+## 9. Market Profile Shape (sample: DE)
 
 DE has **198** KB rows. Row shape: `market, section, sectionKey, field, column, value, reference, necessity, status, verificationStatus`
 
