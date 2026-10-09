@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SyncFlow</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      background: linear-gradient(135deg, #17112b, #123c78);
+      color: #f5f3ff; font: 16px system-ui; margin: 2rem; min-height: 90vh;
+    }
+    button, input, select {
+      border: 1px solid #8168db; border-radius: .35rem;
+      background: #211942; color: inherit; padding: .45rem; margin: .2rem;
+    }
+    li {
+      background: #211942aa; border-radius: .5rem; margin: .6rem 0;
+      padding: .7rem; list-style: none;
+    }
+    #tasks { padding: 0; max-width: 800px; }
+    #pip {
+      background: #30235a; border: 1px solid #9f8cff; border-radius: .5rem;
+      cursor: move; padding: 1rem; position: fixed; right: 2rem; bottom: 2rem;
+      width: 300px; z-index: 3;
+    }
+    .muted { color: #c4bce8; }
+  </style>
+</head>
+<body>
+  <h1>Projekte, die im Fluss bleiben.</h1>
+  <label>Token <input id="token" value="tok-acme-owner"></label>
+  <button id="load">Aufgaben laden</button>
+  <button id="audit-button">Audit anzeigen</button>
+  <p id="event-status" class="muted">Noch kein Ereignis.</p>
+  <ul id="tasks"></ul>
+  <pre id="audit" hidden></pre>
+  <section id="pip" hidden>
+    <strong>PIP-Fokusfenster</strong>
+    <div id="pip-content" class="muted">Keine Aufgabe ausgewählt.</div>
+    <button id="pip-deactivate">PIP deaktivieren</button>
+  </section>
+  <script>
+    const state = { tasks: [], favorites: new Map(), pipTask: null, source: null };
+    const token = () => document.querySelector("#token").value.trim();
+    const headers = () => ({ Authorization: `Bearer ${token()}` });
+    const jsonHeaders = () => ({ ...headers(), "Content-Type": "application/json" });
+
+    async function loadFavorites() {
+      const response = await fetch("/v1/preferences/favorites", { headers: headers() });
+      if (!response.ok) return;
+      state.favorites = new Map((await response.json()).map(pin => [pin.task_id, pin]));
+    }
+
+    async function loadTasks() {
+      const response = await fetch("/v1/tasks", { headers: headers() });
+      if (!response.ok) return;
+      state.tasks = await response.json();
+      await loadFavorites();
+      renderTasks();
+    }
+
+    function renderTasks() {
+      document.querySelector("#tasks").innerHTML = state.tasks.map(task => {
+        const favorite = state.favorites.get(task.id);
+        return `<li data-task="${task.id}">
+          <strong>${task.title}</strong>
+          <select data-status="${task.id}">
+            <option ${task.status === "todo" ? "selected" : ""}>todo</option>
+            <option ${task.status === "doing" ? "selected" : ""}>doing</option>
+            <option ${task.status === "done" ? "selected" : ""}>done</option>
+          </select>
+          <button data-pip="${task.id}">PIP-Fokusfenster</button>
+          <button data-favorite="${task.id}">
+            ${favorite?.pinned ? "Unpin" : "Favorite Task Pin"}
+          </button>
+          ${favorite?.pinned ? '<span class="muted"> (gepinnt)</span>' : ""}
+        </li>`;
+      }).join("");
+      document.querySelectorAll("[data-status]").forEach(select => {
+        select.onchange = () => updateStatus(select.dataset.status, select.value);
+      });
+      document.querySelectorAll("[data-pip]").forEach(button => {
+        button.onclick = () => activatePip(button.dataset.pip);
+      });
+      document.querySelectorAll("[data-favorite]").forEach(button => {
+        button.onclick = () => toggleFavorite(button.dataset.favorite);
+      });
+    }
+
+    async function updateStatus(id, status) {
+      const task = state.tasks.find(item => item.id === id);
+      await fetch(`/v1/tasks/${id}`, {
+        method: "PATCH", headers: jsonHeaders(),
+        body: JSON.stringify({ patch: { status }, expected_version: task.version })
+      });
+      await loadTasks();
+    }
+
+    async function toggleFavorite(taskId) {
+      const pinned = !state.favorites.get(taskId)?.pinned;
+      await fetch("/v1/preferences/favorite-task", {
+        method: "PUT", headers: jsonHeaders(),
+        body: JSON.stringify({ taskId, pinned, target: "app" })
+      });
+      await loadTasks();
+    }
+
+    function renderPip(projection) {
+      document.querySelector("#pip-content").innerHTML =
+        `<strong>${projection.title}</strong><br>Status: ${projection.status}` +
+        `<br><span class="muted">${projection.short_text}</span>`;
+    }
+
+    async function activatePip(taskId) {
+      const response = await fetch(`/v1/pip/${taskId}/activate`, { headers: headers() });
+      if (!response.ok) return;
+      const data = await response.json();
+      state.pipTask = taskId;
+      renderPip(data.projection);
+      const panel = document.querySelector("#pip");
+      panel.hidden = false;
+      if (documentPictureInPicture?.requestWindow) {
+        documentPictureInPicture.requestWindow({ width: 320, height: 180 })
+          .then(window => { window.document.body.innerHTML = panel.innerHTML; })
+          .catch(() => {});
+      }
+    }
+
+    async function deactivatePip() {
+      if (!state.pipTask) return;
+      await fetch(`/v1/pip/${state.pipTask}/deactivate`, {
+        method: "POST", headers: headers()
+      });
+      document.querySelector("#pip").hidden = true;
+      state.pipTask = null;
+    }
+
+    async function loadAudit() {
+      const response = await fetch("/v1/audit", { headers: headers() });
+      if (!response.ok) return;
+      document.querySelector("#audit").textContent =
+        JSON.stringify(await response.json(), null, 2);
+      document.querySelector("#audit").hidden = false;
+    }
+
+    function connectEvents() {
+      state.source?.close();
+      state.source = new EventSource(
+        `/v1/events/stream?token=${encodeURIComponent(token())}`
+      );
+      state.source.onmessage = async event => {
+        const data = JSON.parse(event.data);
+        document.querySelector("#event-status").textContent =
+          `Letztes Ereignis: ${data.type}`;
+        if (data.type === "task.updated") {
+          await loadTasks();
+          if (state.pipTask === data.resourceId) {
+            const task = state.tasks.find(item => item.id === state.pipTask);
+            if (task) {
+              renderPip({
+                task_id: task.id, title: task.title, status: task.status,
+                short_text: (task.description || "").slice(0, 80)
+              });
+            }
+          }
+        }
+        if (!document.querySelector("#audit").hidden) await loadAudit();
+      };
+    }
+
+    let dragging = false;
+    let dragX = 0;
+    let dragY = 0;
+    document.querySelector("#pip").onmousedown = event => {
+      dragging = true;
+      dragX = event.clientX - event.currentTarget.offsetLeft;
+      dragY = event.clientY - event.currentTarget.offsetTop;
+    };
+    document.onmousemove = event => {
+      if (!dragging) return;
+      const panel = document.querySelector("#pip");
+      panel.style.left = `${event.clientX - dragX}px`;
+      panel.style.top = `${event.clientY - dragY}px`;
+      panel.style.right = "auto";
+      panel.style.bottom = "auto";
+    };
+    document.onmouseup = () => { dragging = false; };
+    document.querySelector("#load").onclick = loadTasks;
+    document.querySelector("#audit-button").onclick = loadAudit;
+    document.querySelector("#pip-deactivate").onclick = deactivatePip;
+    document.querySelector("#token").onchange = async () => {
+      connectEvents();
+      await loadTasks();
+    };
+    connectEvents();
+  </script>
+</body>
+</html>

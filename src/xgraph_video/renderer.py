@@ -84,9 +84,11 @@ class DoorSceneRenderer:
     width: int = 1920
     height: int = 1080
     seed: int = 7
-    camera_curve: XGraphCurve = field(default_factory=lambda: XGraphCurve.from_pairs(
-        [(0.0, 0.0), (0.45, 0.55), (0.7, 0.75), (1.0, 1.0)]
-    ))
+    camera_curve: XGraphCurve = field(
+        default_factory=lambda: XGraphCurve.from_pairs(
+            [(0.0, 0.0), (0.45, 0.55), (0.7, 0.75), (1.0, 1.0)]
+        )
+    )
     brand_title: str = "FREEZY CLOUDY"
     brand_tagline: str = "VIRTUAL SOVEREIGNTY · REAL IMPACT"
     brand_footer: str = "EXIT-NAUT · SYSTEM ONLINE · VAULTS & CLEARING · FOREVER"
@@ -113,9 +115,10 @@ class DoorSceneRenderer:
     def _make_plasma(self) -> Image.Image:
         """Swirling plasma disc seen through the open aperture."""
         size = int(min(self.width, self.height) * 0.95)
-        noise = np.asarray(
-            nebula(size, size, self.seed + 5).resize((size, size)), dtype=np.float32
-        ) / 255.0
+        noise = (
+            np.asarray(nebula(size, size, self.seed + 5).resize((size, size)), dtype=np.float32)
+            / 255.0
+        )
         y, x = np.mgrid[0:size, 0:size]
         cx = cy = size / 2
         d = np.sqrt((x - cx) ** 2 + (y - cy) ** 2) / (size / 2)
@@ -141,8 +144,13 @@ class DoorSceneRenderer:
             a0 = k * 360 / seg + 1.5
             a1 = (k + 1) * 360 / seg - 1.5
             tone = 90 + int(30 * math.sin(k * 1.7))
-            d.arc([cx - r * 1.22, cy - r * 1.22, cx + r * 1.22, cy + r * 1.22],
-                  a0, a1, fill=(tone, tone + 8, tone + 16, 255), width=int(r * 0.10))
+            d.arc(
+                [cx - r * 1.22, cy - r * 1.22, cx + r * 1.22, cy + r * 1.22],
+                a0,
+                a1,
+                fill=(tone, tone + 8, tone + 16, 255),
+                width=int(r * 0.10),
+            )
             # tick lights every third segment
             if k % 3 == 0:
                 am = math.radians((a0 + a1) / 2)
@@ -150,12 +158,22 @@ class DoorSceneRenderer:
                 lit = 120 + 100 * math.sin(vt * math.tau * 2 + k)
                 d.ellipse([tx - 3, ty - 3, tx + 3, ty + 3], fill=(80, 200, 255, int(lit)))
         # inner rim
-        d.arc([cx - r * 1.05, cy - r * 1.05, cx + r * 1.05, cy + r * 1.05],
-              0, 360, fill=(150, 160, 180, 255), width=6)
+        d.arc(
+            [cx - r * 1.05, cy - r * 1.05, cx + r * 1.05, cy + r * 1.05],
+            0,
+            360,
+            fill=(150, 160, 180, 255),
+            width=6,
+        )
         # Freezy-red accent arc sweeping slowly
         a0 = -90 + vt * 40
-        d.arc([cx - r * 1.13, cy - r * 1.13, cx + r * 1.13, cy + r * 1.13],
-              a0, a0 + 210, fill=RED + (255,), width=10)
+        d.arc(
+            [cx - r * 1.13, cy - r * 1.13, cx + r * 1.13, cy + r * 1.13],
+            a0,
+            a0 + 210,
+            fill=RED + (255,),
+            width=10,
+        )
 
     def _draw_door(self, img: Image.Image, open_amount: float, vt: float) -> None:
         cx, cy, r = self.aperture
@@ -189,13 +207,22 @@ class DoorSceneRenderer:
         if open_amount < 0.7:
             a = int(200 * (1 - open_amount / 0.7))
             gc = size / 2
-            pd.ellipse([gc - r * 0.28, gc - r * 0.28, gc + r * 0.28, gc + r * 0.28],
-                       outline=(200, 210, 225, a), width=6)
+            pd.ellipse(
+                [gc - r * 0.28, gc - r * 0.28, gc + r * 0.28, gc + r * 0.28],
+                outline=(200, 210, 225, a),
+                width=6,
+            )
             pd.line([(gc, gc - r * 0.13), (gc, gc + r * 0.10)], fill=(200, 210, 225, a), width=10)
-            pd.ellipse([gc - 9, gc - r * 0.28 - 9, gc + 9, gc - r * 0.28 + 9],
-                       fill=(200, 210, 225, a))
-            pd.arc([gc - r * 0.19, gc - r * 0.19, gc + r * 0.19, gc + r * 0.19],
-                   20, 160, fill=(200, 210, 225, a), width=10)
+            pd.ellipse(
+                [gc - 9, gc - r * 0.28 - 9, gc + 9, gc - r * 0.28 + 9], fill=(200, 210, 225, a)
+            )
+            pd.arc(
+                [gc - r * 0.19, gc - r * 0.19, gc + r * 0.19, gc + r * 0.19],
+                20,
+                160,
+                fill=(200, 210, 225, a),
+                width=10,
+            )
         panels.putalpha(Image.composite(panels.split()[3], Image.new("L", (size, size), 0), mask))
         img.alpha_composite(panels, (left, top))
 
@@ -211,14 +238,16 @@ class DoorSceneRenderer:
         x, y = lp[0] + 22, lp[1] + 18
         d.text((x, y), "3D DOOR STATE", font=f_sm, fill=(140, 200, 255, 230))
         y += 40
-        d.text((x, y), door.state.value.upper(), font=f_lg,
-               fill=_STATE_COLOR[door.state] + (255,))
+        d.text((x, y), door.state.value.upper(), font=f_lg, fill=_STATE_COLOR[door.state] + (255,))
         y += 52
         d.text((x, y), "OPEN", font=f_sm, fill=(160, 170, 185, 220))
         bw = lp[2] - x - 22
         d.rounded_rectangle([x, y + 26, x + bw, y + 40], 7, outline=(120, 140, 160, 160))
-        d.rounded_rectangle([x, y + 26, x + bw * door.open_amount, y + 40], 7,
-                            fill=_STATE_COLOR[door.state] + (230,))
+        d.rounded_rectangle(
+            [x, y + 26, x + bw * door.open_amount, y + 40],
+            7,
+            fill=_STATE_COLOR[door.state] + (230,),
+        )
         # right panel — X-graph telemetry
         rp = (w - 330, int(h * 0.30), w - 40, int(h * 0.62))
         glass_panel(img, rp)
@@ -254,31 +283,61 @@ class DoorSceneRenderer:
         scale = 0.94 + 0.06 * min(1.0, prog / 0.2)
         size = max(24, int(self.height * 0.062 * scale))
         layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
-        glow_text(layer, (self.width / 2, self.height * 0.845), cue.text.upper(),
-                  _font(FONT_BOLD, size), fill=(240, 245, 252), glow_rgb=CYAN,
-                  tracking=6, alpha=int(255 * fade))
+        glow_text(
+            layer,
+            (self.width / 2, self.height * 0.845),
+            cue.text.upper(),
+            _font(FONT_BOLD, size),
+            fill=(240, 245, 252),
+            glow_rgb=CYAN,
+            tracking=6,
+            alpha=int(255 * fade),
+        )
         img.alpha_composite(layer)
 
     def _draw_brand(self, img: Image.Image, vt: float) -> None:
         intro = min(1.0, vt / 0.06)
         a = int(255 * intro)
-        glow_text(img, (self.width / 2, self.height * 0.085), self.brand_title,
-                  _font(FONT_BOLD, int(self.height * 0.052)),
-                  fill=(235, 238, 244), glow_rgb=RED, tracking=18, alpha=a)
+        glow_text(
+            img,
+            (self.width / 2, self.height * 0.085),
+            self.brand_title,
+            _font(FONT_BOLD, int(self.height * 0.052)),
+            fill=(235, 238, 244),
+            glow_rgb=RED,
+            tracking=18,
+            alpha=a,
+        )
         if intro > 0:
             d = ImageDraw.Draw(img)
-            draw_tracked_text(d, (self.width / 2, self.height * 0.135), self.brand_tagline,
-                              _font(FONT_REG, int(self.height * 0.019)),
-                              (200, 208, 220, int(200 * intro)), tracking=10)
+            draw_tracked_text(
+                d,
+                (self.width / 2, self.height * 0.135),
+                self.brand_tagline,
+                _font(FONT_REG, int(self.height * 0.019)),
+                (200, 208, 220, int(200 * intro)),
+                tracking=10,
+            )
             # footer strip
             fy = self.height * 0.93
-            d.line([(self.width * 0.1, fy - 18), (self.width * 0.9, fy - 18)],
-                   fill=(120, 140, 160, 90), width=1)
-            d.line([(self.width * 0.1, fy - 18), (self.width * (0.1 + 0.8 * vt), fy - 18)],
-                   fill=RED + (220,), width=3)
-            draw_tracked_text(d, (self.width / 2, fy), self.brand_footer,
-                              _font(FONT_REG, int(self.height * 0.016)),
-                              (170, 180, 195, int(210 * intro)), tracking=8)
+            d.line(
+                [(self.width * 0.1, fy - 18), (self.width * 0.9, fy - 18)],
+                fill=(120, 140, 160, 90),
+                width=1,
+            )
+            d.line(
+                [(self.width * 0.1, fy - 18), (self.width * (0.1 + 0.8 * vt), fy - 18)],
+                fill=RED + (220,),
+                width=3,
+            )
+            draw_tracked_text(
+                d,
+                (self.width / 2, fy),
+                self.brand_footer,
+                _font(FONT_REG, int(self.height * 0.016)),
+                (170, 180, 195, int(210 * intro)),
+                tracking=8,
+            )
 
     # ------------------------------------------------------------------
 
@@ -300,9 +359,7 @@ class DoorSceneRenderer:
         cx, cy, r = self.aperture
         # plasma behind the aperture; rotates + brightens as it opens
         pc = self._plasma.size[0] / 2
-        plasma = self._plasma.rotate(
-            vt * 55, resample=Image.Resampling.BILINEAR, center=(pc, pc)
-        )
+        plasma = self._plasma.rotate(vt * 55, resample=Image.Resampling.BILINEAR, center=(pc, pc))
         gain = 0.30 + 0.70 * door.open_amount
         a = plasma.split()[3].point(lambda v: int(v * gain))
         plasma.putalpha(a)
@@ -315,8 +372,10 @@ class DoorSceneRenderer:
         # core glow burst on top of the ring while open
         if door.open_amount > 0.02:
             gs = int(r * 2.2 * door.open_amount)
-            glow = tint_glow(radial_glow(max(gs, 8), inner=int(120 * door.open_amount), power=2.0),
-                             (160, 230, 255))
+            glow = tint_glow(
+                radial_glow(max(gs, 8), inner=int(120 * door.open_amount), power=2.0),
+                (160, 230, 255),
+            )
             frame.alpha_composite(glow, (int(cx - gs / 2), int(cy - gs / 2)))
 
         frame.alpha_composite(ember_particles(vt, w, h, color=CYAN))
