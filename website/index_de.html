@@ -1254,30 +1254,30 @@ footer{border-top:1px solid var(--line-soft);padding:54px 0 40px;margin-top:40px
 <script>
 // stars
 (function(){
-  var c=document.getElementById('stars'),n=42;
-  for(var i=0;i<n;i++){
-    var s=document.createElement('div');
+  const c=document.getElementById('stars'),n=42;
+  for(let i=0;i<n;i++){
+    const s=document.createElement('div');
     s.className='star';
     s.style.left=(Math.random()*100)+'%';
     s.style.top=(Math.random()*100)+'%';
     s.style.animationDelay=(Math.random()*4)+'s';
     s.style.animationDuration=(3+Math.random()*4)+'s';
-    var sc=.5+Math.random()*1.2;
+    const sc=.5+Math.random()*1.2;
     s.style.transform='scale('+sc+')';
     c.appendChild(s);
   }
 })();
 // nav scroll
-var nav=document.getElementById('nav');
+const nav=document.getElementById('nav');
 window.addEventListener('scroll',function(){
   nav.classList.toggle('scrolled',window.scrollY>20);
 });
 // burger
-var burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+const burger=document.getElementById('burger'),links=document.getElementById('navLinks');
 burger.addEventListener('click',function(){links.classList.toggle('open');});
 links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open');});
 // reveal
-var io=new IntersectionObserver(function(entries){
+const io=new IntersectionObserver(function(entries){
   entries.forEach(function(en){
     if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}
   });

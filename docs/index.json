@@ -8,8 +8,8 @@
   "blank_lines": 334815,
   "blocks": 305378,
   "words": 18971350,
-  "characters": 260644832,
-  "bytes": 970747503,
+  "characters": 260644856,
+  "bytes": 970747527,
   "by_category": {
     "session-archives": {
       "files": 9247,
@@ -23,7 +23,7 @@
       "lines": 146031,
       "blocks": 10939,
       "words": 661502,
-      "bytes": 8454802
+      "bytes": 8454826
     },
     "documentation": {
       "files": 66,
@@ -144,7 +144,7 @@
       "lines": 369317,
       "blocks": 46590,
       "words": 2111946,
-      "bytes": 29568934
+      "bytes": 29568958
     },
     ".md": {
       "files": 889,
@@ -1026,7 +1026,7 @@
     ],
     [
       "var",
-      32362
+      32348
     ],
     [
       "peerdependenciesmeta",
@@ -2605946,15 +2605946,15 @@
       "path": "website/index.html",
       "category": "root",
       "suffix": ".html",
-      "bytes": 82956,
+      "bytes": 82968,
       "lines": 1288,
       "code_lines": 1239,
       "blank_lines": 49,
       "blocks": 50,
       "words": 9151,
-      "unique_words": 1738,
-      "characters": 82322,
-      "sha256": "90e25cdc7961601faf7cff4ec7a9003f3d16baade581613de3ff9b9004d07e70",
+      "unique_words": 1740,
+      "characters": 82334,
+      "sha256": "d7e566d1da2a3117fcf882a7602053bbcae2fffe1c200dcbf5335a291b83dbe6",
       "binary": false,
       "block_index": [
         {
@@ -2606363,15 +2606363,15 @@
       "path": "website/index_de.html",
       "category": "root",
       "suffix": ".html",
-      "bytes": 84703,
+      "bytes": 84715,
       "lines": 1288,
       "code_lines": 1239,
       "blank_lines": 49,
       "blocks": 50,
       "words": 8654,
-      "unique_words": 1996,
-      "characters": 83744,
-      "sha256": "81cab587e9121ec22f2082ad359f76f8471f107c7aa770eed994a52e36dbea0f",
+      "unique_words": 1998,
+      "characters": 83756,
+      "sha256": "9d345709cefe0b38c0a3dbf6c5d863d87c168dcdd919824f37cf4687a9b2fc97",
       "binary": false,
       "block_index": [
         {
