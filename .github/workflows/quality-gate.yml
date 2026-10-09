@@ -82,6 +82,17 @@ jobs:
           python -m pip install --upgrade pip
           pip install -e ".[dev]"
 
+      # Remove build artifacts and runtime logs so the regenerated
+      # index/provenance snapshot reflects only the committed tree. The
+      # provenance tool hashes every file on disk (rglob, not git), so a
+      # stray egg-info (created by `pip install -e`) or a runtime log would
+      # be included in the snapshot, but a fresh clone does not have them —
+      # which would make provenance --verify fail on a clean checkout.
+      - name: Clean build artifacts and runtime logs
+        run: |
+          rm -rf src/*.egg-info
+          rm -f logs/write_guard_audit.jsonl
+
       # Regenerate the generated artifacts so the tree is at a fixed point.
       - name: Regenerate index
         run: python tools/index_builder.py
