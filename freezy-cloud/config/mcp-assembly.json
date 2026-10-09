@@ -1,0 +1,55 @@
+{
+  "$schema": "https://dev-service.home.internal/schemas/mcp-assembly.v1.json",
+  "assembly_name": "FreeZy-DevHome-BareMetal-Core",
+  "version": "1.0.0",
+  "access_policy": {
+    "mode": "strict-allowlist",
+    "require_hw_attestation": true
+  },
+  "scopes": {
+    "baremetal_control": {
+      "description": "Hardware & Power Management via Redfish / BMC / iPXE",
+      "servers": [
+        {
+          "name": "infra-mcp-server",
+          "transport": "stdio",
+          "command": "python",
+          "args": ["mcp/infra_server.py"],
+          "capabilities": ["power_control", "pxe_boot_config"],
+          "scopes": ["infra:power", "infra:pxe"]
+        }
+      ]
+    },
+    "database_telemetry": {
+      "description": "High-Throughput Analytics & Time-Series Access",
+      "servers": [
+        {
+          "name": "q-kdb-clickhouse-mcp",
+          "transport": "sse",
+          "url": "http://localhost:8090/mcp/v1",
+          "capabilities": ["olap_query", "audit_log_append"],
+          "scopes": ["db:telemetry", "db:q-query"]
+        }
+      ]
+    },
+    "devsecops_compliance": {
+      "description": "Hardware Attestation & Audit Trail (DORA / EU AI Act)",
+      "servers": [
+        {
+          "name": "tpm-attestation-mcp",
+          "transport": "stdio",
+          "command": "python",
+          "args": ["src/freezy_cloud/__main__.py", "registry", "attest"],
+          "capabilities": ["hw_attestation", "loop_event_log"],
+          "scopes": ["sec:tpm2", "sec:audit"]
+        }
+      ]
+    }
+  },
+  "routing_policy": {
+    "strategy": "cost-optimized",
+    "max_retries": 3,
+    "token_compression": true,
+    "fallback_router": "litellm"
+  }
+}

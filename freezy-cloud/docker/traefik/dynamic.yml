@@ -1,0 +1,65 @@
+# Traefik dynamic config — security close layer front door.
+# Fill in certs/ (tls.crt/tls.key) before enabling websecure routes.
+tls:
+  # Drop tls.crt/tls.key into ../docker/traefik/certs/ — Traefik picks
+  # them up here; without them it serves its default (untrusted) cert.
+  certificates:
+    - certFile: /etc/traefik/certs/tls.crt
+      keyFile: /etc/traefik/certs/tls.key
+http:
+  # Close Single Sign Connect: internal DEV-family services sit behind
+  # one OIDC sign-on. Traefik forwardAuth cannot call Keycloak directly —
+  # the /auth endpoint starts an authorization-code flow, it does not
+  # validate requests — so it goes to oauth2-proxy, which handles the
+  # Keycloak client handshake and returns 2xx/401 for this middleware.
+  # Internal traffic between services — e.g. UEFI network-stack boot
+  # clients reaching the netboot host over IPv4/IPv6 — does not cross
+  # this gate; only browser-facing entry points do.
+  middlewares:
+    keycloak-auth:
+      forwardAuth:
+        address: "http://oauth2-proxy:4180/oauth2/auth"
+        trustForwardHeader: true
+        authResponseHeaders: ["X-Auth-User", "X-Auth-Email", "X-Auth-Groups"]
+  routers:
+    netboot-secure:
+      rule: "Host(`netboot.freezy.local`)"
+      entryPoints: [websecure]
+      service: netboot
+      middlewares: [keycloak-auth]
+      tls: {}
+    forgejo-secure:
+      rule: "Host(`git.freezy.local`)"
+      entryPoints: [websecure]
+      service: forgejo
+      middlewares: [keycloak-auth]
+      tls: {}
+    grafana-secure:
+      rule: "Host(`grafana.freezy.local`)"
+      entryPoints: [websecure]
+      service: grafana
+      middlewares: [keycloak-auth]
+      tls: {}
+    litellm-secure:
+      rule: "Host(`llm.freezy.local`)"
+      entryPoints: [websecure]
+      service: litellm
+      middlewares: [keycloak-auth]
+      tls: {}
+  services:
+    netboot:
+      loadBalancer:
+        servers:
+          - url: "http://netboot:8081"
+    forgejo:
+      loadBalancer:
+        servers:
+          - url: "http://forgejo:3000"
+    grafana:
+      loadBalancer:
+        servers:
+          - url: "http://grafana:3000"
+    litellm:
+      loadBalancer:
+        servers:
+          - url: "http://litellm:4000"

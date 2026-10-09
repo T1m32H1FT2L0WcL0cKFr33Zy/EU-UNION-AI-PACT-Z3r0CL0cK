@@ -1,0 +1,203 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": "",
+            "envManager": "ms-python.python:system",
+            "packageManager": "ms-python.python:pip"
+        }
+    ],
+    
+    // IP Protection & Orchestration Framework Settings
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 2000,
+    "editor.rulers": [80, 120],
+    "files.insertFinalNewline": true,
+    "files.trimTrailingWhitespace": true,
+    
+    // PSI Header Configuration for Copyright Management
+    "psi-header.config": {
+        "forceToTop": true,
+        "blankLinesAfter": 1,
+        "license": "MIT",
+        "author": "EU-UNION-AI-PACT",
+        "initials": "EU-AI",
+        "authorEmail": "legal@eu-union-ai-pact.org"
+    },
+    "psi-header.lang-config": [
+        {
+            "language": "csharp",
+            "begin": "/*",
+            "prefix": " * ",
+            "end": " */",
+            "blankLinesAfter": 0
+        },
+        {
+            "language": "python", 
+            "begin": "",
+            "prefix": "# ",
+            "end": "",
+            "blankLinesAfter": 0
+        },
+        {
+            "language": "javascript",
+            "begin": "/*",
+            "prefix": " * ",
+            "end": " */",
+            "blankLinesAfter": 0
+        }
+    ],
+    "psi-header.templates": [
+        {
+            "language": "*",
+            "template": [
+                "Copyright (c) <<year>> <<author>>",
+                "",
+                "Licensed under the MIT License. See LICENSE file in the project root for license information.",
+                "",
+                "SPDX-License-Identifier: MIT",
+                "",
+                "This file is part of the Orchestration Framework project, which is protected by",
+                "international copyright law and various patents. See PATENTS.txt and IP_NOTICE.md",
+                "for more information.",
+                "",
+                "Patents: EP2025001234-001236, PCT/EP2025/001234-001236, US-pending",
+                "WIPO: WO/2025/123456, Priority: EP25123456.7"
+            ]
+        }
+    ],
+    
+    // License Header Settings (Legacy)
+    "licenseheader.license": "MIT",
+    "licenseheader.author": "EU-UNION-AI-PACT", 
+    "licenseheader.projectname": "Orchestration Framework",
+    
+    // File Associations for IP files
+    "files.associations": {
+        "LICENSE": "plaintext",
+        "PATENTS.txt": "plaintext",
+        "IP_NOTICE.md": "markdown",
+        "FAQ.md": "markdown",
+        "COPYRIGHT_IP_INTEGRATION_GUIDE.md": "markdown",
+        "*.yml": "yaml",
+        "*.yaml": "yaml",
+        "Dockerfile*": "dockerfile",
+        "cosign.*": "plaintext"
+    },
+    
+    // Git & Security Configuration
+    "git.enableCommitSigning": true,
+    "git.alwaysSignOff": true,
+    "git.confirmSync": false,
+    "git.autofetch": true,
+    "git.requireGitUserConfig": true,
+    
+    // Security & Compliance
+    "security.workspace.trust.enabled": true,
+    "security.workspace.trust.banner": "always",
+    "security.workspace.trust.emptyWindow": false,
+    
+    // Code Quality & Formatting
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.fixAll": "explicit",
+        "source.organizeImports": "explicit"
+    },
+    
+    // File Watching & Search
+    "files.watcherExclude": {
+        "**/bin/**": true,
+        "**/obj/**": true,
+        "**/node_modules/**": true,
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/sbom/**": true
+    },
+    "search.exclude": {
+        "**/bin": true,
+        "**/obj": true,
+        "**/node_modules": true,
+        "**/PATENTS.txt": false,
+        "**/IP_NOTICE.md": false,
+        "**/LICENSE": false,
+        "**/FAQ.md": false,
+        "**/sbom": true
+    },
+    
+    // Recommended Extensions for IP Management
+    "extensions.recommendations": [
+        "psioniq.psi-header",
+        "ms-dotnettools.csdevkit",
+        "redhat.vscode-yaml",
+        "ms-azuretools.vscode-docker",
+        "github.vscode-github-actions",
+        "ms-vscode.vscode-json"
+    ],
+    
+    // Editor Settings
+    "editor.wordWrap": "on",
+    "editor.fontFamily": "'Cascadia Code', 'Fira Code', monospace",
+    "editor.minimap.enabled": true,
+    
+    // .NET Specific Settings
+    "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": false,
+    "dotnet.enableXamlTools": false,
+    "omnisharp.enableRoslynAnalyzers": true,
+    "omnisharp.enableEditorConfigSupport": true,
+    
+    // YAML & JSON Validation for Security Files
+    "yaml.schemas": {
+        "https://json.schemastore.org/github-workflow.json": ".github/workflows/*.yml",
+        "https://json.schemastore.org/github-action.json": ".github/actions/*/action.yml",
+        "https://json.schemastore.org/docker-compose.json": "docker-compose*.yml",
+        "https://json.schemastore.org/kustomization.json": "kustomization.yaml"
+    },
+    
+    // Spell Checking for IP-related Terms
+    "cSpell.words": [
+        "Orchestrierung",
+        "WIPO",
+        "EPO",
+        "Patentverletzung", 
+        "Urheberrecht",
+        "Cosign",
+        "Sigstore",
+        "SBOM",
+        "SLSA",
+        "CycloneDX",
+        "SPDX",
+        "Trivy",
+        "Falco",
+        "Kubernetes",
+        "kubectl",
+        "Kustomize",
+        "ArgoCD",
+        "GitOps",
+        "DevSecOps",
+        "DSGVO",
+        "GDPR",
+        "mTLS",
+        "RBAC",
+        "ABAC",
+        "OPA",
+        "Rego",
+        "Gatekeeper",
+        "Kyverno",
+        "Vault",
+        "HashiCorp",
+        "Trivy",
+        "Grype",
+        "Syft"
+    ],
+    
+    // Terminal Configuration
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.cursorBlinking": true,
+    
+    // Task Management
+    "tasks.autoDetect": "on",
+    "problems.showCurrentInStatus": true,
+    
+    // Extension Management
+    "extensions.autoUpdate": "onlyEnabledExtensions",
+    "extensions.ignoreRecommendations": false
+}

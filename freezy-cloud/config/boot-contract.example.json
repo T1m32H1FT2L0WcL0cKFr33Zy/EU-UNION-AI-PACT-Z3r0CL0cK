@@ -1,0 +1,33 @@
+{
+  "name": "freezy-dev-home-boot",
+  "architecture": "x86_64",
+  "firmware": "UEFI",
+  "network": {
+    "ipv4": {
+      "enabled": true,
+      "mode": "DHCP",
+      "link": true,
+      "gateway": true,
+      "dns": true,
+      "http": true
+    },
+    "ipv6": {
+      "enabled": true,
+      "mode": "DHCPv6|SLAAC",
+      "link": true,
+      "gateway": true,
+      "dns": true,
+      "http": true
+    }
+  },
+  "boot": {
+    "method": "HTTP",
+    "fallback": "iPXE"
+  },
+  "fallback": "iPXE",
+  "manifest": "boot/freezy.ipxe",
+  "signature": {
+    "required": true
+  },
+  "recovery": "L0-L6-cascade"
+}

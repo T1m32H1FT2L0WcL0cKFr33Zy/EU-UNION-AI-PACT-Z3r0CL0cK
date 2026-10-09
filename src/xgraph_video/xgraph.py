@@ -73,6 +73,4 @@ class XGraphCurve:
         """Return a copy whose domain is remapped to [0, 1]."""
         t0, t1 = self.points[0].t, self.points[-1].t
         span = t1 - t0 or 1.0
-        return XGraphCurve(
-            [KeyPoint((p.t - t0) / span, p.value, p.easing) for p in self.points]
-        )
+        return XGraphCurve([KeyPoint((p.t - t0) / span, p.value, p.easing) for p in self.points])

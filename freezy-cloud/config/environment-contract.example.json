@@ -1,0 +1,22 @@
+{
+  "name": "freezy-env-example",
+  "resources": {
+    "vcpu": 16,
+    "ram_gb": 64,
+    "gpu": {
+      "count": 1,
+      "mode": "passthrough",
+      "vram_gb": 24
+    },
+    "storage_tb": 2
+  },
+  "network": {
+    "access": "internal"
+  },
+  "database": {
+    "engine": "postgresql"
+  },
+  "mcp": {
+    "type": "database"
+  }
+}

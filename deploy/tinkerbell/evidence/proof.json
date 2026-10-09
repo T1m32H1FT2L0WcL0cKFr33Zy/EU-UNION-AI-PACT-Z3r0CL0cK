@@ -1,0 +1,83 @@
+{
+  "ok": true,
+  "out_dir": "deploy/tinkerbell/evidence",
+  "steps": [
+    {
+      "name": "hardware.json",
+      "ok": true,
+      "detail": "valid",
+      "artifact": "hardware.json",
+      "informational": false
+    },
+    {
+      "name": "template-ipxe.yaml",
+      "ok": true,
+      "detail": "valid",
+      "artifact": "template-ipxe.yaml",
+      "informational": false
+    },
+    {
+      "name": "template-rufio.yaml",
+      "ok": true,
+      "detail": "valid",
+      "artifact": "template-rufio.yaml",
+      "informational": false
+    },
+    {
+      "name": "machine.yaml",
+      "ok": true,
+      "detail": "valid",
+      "artifact": "machine.yaml",
+      "informational": false
+    },
+    {
+      "name": "docker-compose.yml",
+      "ok": true,
+      "detail": "valid",
+      "artifact": "docker-compose.yml",
+      "informational": false
+    },
+    {
+      "name": "tink-cli-dry-run",
+      "ok": true,
+      "detail": "tink hardware create -f deploy/tinkerbell/evidence/hardware.json; tink template create -P -t deploy/tinkerbell/evidence/template-ipxe.yaml; tink workflow create --hardware HARDWARE_ID --template-id TEMPLATE_ID; tink workflow list; tink hardware get --mac AA:BB:CC:DD:EE:FF",
+      "artifact": null,
+      "informational": false
+    },
+    {
+      "name": "tool-docker",
+      "ok": true,
+      "detail": "/usr/bin/docker",
+      "artifact": null,
+      "informational": true
+    },
+    {
+      "name": "tool-tink",
+      "ok": true,
+      "detail": "missing",
+      "artifact": null,
+      "informational": true
+    },
+    {
+      "name": "tool-ipmitool",
+      "ok": true,
+      "detail": "missing",
+      "artifact": null,
+      "informational": true
+    },
+    {
+      "name": "tool-kubectl",
+      "ok": true,
+      "detail": "missing",
+      "artifact": null,
+      "informational": true
+    },
+    {
+      "name": "notify",
+      "ok": true,
+      "detail": "notification sent",
+      "artifact": null,
+      "informational": false
+    }
+  ]
+}

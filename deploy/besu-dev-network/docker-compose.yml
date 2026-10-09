@@ -1,0 +1,80 @@
+# =============================================================================
+# Universal Open Compliance Tech Stack — Besu Dev Network
+# =============================================================================
+# Lokales Hyperledger Besu Dev-Netzwerk für Tokenisierungstests (ERC-3643 RWA).
+#
+# Start:   docker compose up -d
+# RPC:     http://localhost:8545  (Chain ID: 1337)
+# Explorer: http://localhost:4000
+#
+# Hinweis: Dev-Modus (--network=dev) NUR für lokale Tests. Für Produktion
+#          ein konsensfähiges Netzwerk (IBFT 2.0 / QBFT) verwenden.
+# =============================================================================
+
+services:
+  besu-node:
+    image: hyperledger/besu:latest
+    container_name: besu-local-node
+    environment:
+      - BESU_LOGGING=INFO
+    ports:
+      - "8545:8545"   # HTTP JSON-RPC
+      - "8546:8546"   # WS JSON-RPC
+      - "30303:30303" # P2P Discovery
+    command:
+      - --network=dev
+      - --rpc-http-enabled
+      - --rpc-http-host=0.0.0.0
+      - --rpc-http-port=8545
+      - --rpc-http-api=ETH,NET,WEB3,PERM,ADMIN,MINER,TXPOOL
+      - --rpc-http-cors-origins=*
+      - --rpc-ws-enabled
+      - --rpc-ws-host=0.0.0.0
+      - --rpc-ws-port=8546
+      - --rpc-ws-api=ETH,NET,WEB3,PERM
+      - --host-allowlist=*
+      - --dev-mode
+    healthcheck:
+      test:
+        - CMD
+        - curl
+        - -f
+        - -X
+        - POST
+        - -H
+        - Content-Type: application/json
+        - --data
+        - '{"jsonrpc":"2.0","method":"net_version","params":[],"id":1}'
+        - http://localhost:8545
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  blockscout-db:
+    image: postgres:15-alpine
+    container_name: blockscout-db
+    environment:
+      POSTGRES_DB: blockscout
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+    ports:
+      - "5432:5432"
+
+  blockscout:
+    image: blockscout/blockscout:latest
+    container_name: blockscout-explorer
+    depends_on:
+      besu-node:
+        condition: service_healthy
+      blockscout-db:
+        condition: service_started
+    links:
+      - blockscout-db:db
+    ports:
+      - "4000:4000"
+    environment:
+      ETHEREUM_JSONRPC_VARIANT: "besu"
+      ETHEREUM_JSONRPC_HTTP_URL: "http://besu-node:8545"
+      ETHEREUM_JSONRPC_TRACE_URL: "http://besu-node:8545"
+      DATABASE_URL: "postgres://postgres:postgrespassword@db:5432/blockscout?ssl=false"
+      PORT: "4000"

@@ -200,7 +200,9 @@ def spotlight_sweep(
     cx = w * (0.5 + 0.38 * math.sin(vt * math.tau * 1.0))
     cy = h * (0.45 + 0.25 * math.cos(vt * math.tau * 0.7))
     size = int(min(w, h) * 0.9)
-    alpha = radial_glow(size, inner=int(peak_alpha * (0.6 + 0.4 * math.sin(vt * math.tau * 2))), power=1.8)
+    alpha = radial_glow(
+        size, inner=int(peak_alpha * (0.6 + 0.4 * math.sin(vt * math.tau * 2))), power=1.8
+    )
     layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     glow = tint_glow(alpha, color)
     layer.alpha_composite(glow, (int(cx - size / 2), int(cy - size / 2)))
