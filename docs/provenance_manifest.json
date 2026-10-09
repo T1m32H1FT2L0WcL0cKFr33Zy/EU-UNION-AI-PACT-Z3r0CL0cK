@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-A28B3B749375",
-  "merkle_root": "a28b3b7493757c5b30643c8471a52d6aeba7c40bf4a320ca03ecce7ce6427c58",
+  "production_id": "EUU-DP-20261010-6B015B637064",
+  "merkle_root": "6b015b637064350662daf1cd366b4e4b3b323158385b5542237f8964087fbe9e",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47389,8 +47389,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1672372,
-      "sha256": "5cd127ee7d23f1297b6f431908de085f87719046c4a38c1d60ff1dfada317beb"
+      "bytes": 1672373,
+      "sha256": "9be96f3a01d527fea94670514a1625ddb87afb575a22c2bd7b409d80076ad480"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47514,8 +47514,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73374495,
-      "sha256": "79a8a04be52bd1b78ebb31ae35337e7782dec2f2d1d97fd436e54440c90834f6"
+      "bytes": 73375214,
+      "sha256": "1bc328c32df6e9a5e34617a2e1ba364b7983536999a3da2e418744af68af4258"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -49764,8 +49764,8 @@
     },
     {
       "path": "tools/health_check.py",
-      "bytes": 3417,
-      "sha256": "3294527d01586623a63c74c4f0584734642f2577fe6ee6857d918e8d2c54ab1e"
+      "bytes": 5020,
+      "sha256": "b8fa635781d4cc9085bac807246c3dcee15f3299df588a415a7cb79959625df4"
     },
     {
       "path": "tools/import_open_banking_catalog.py",
