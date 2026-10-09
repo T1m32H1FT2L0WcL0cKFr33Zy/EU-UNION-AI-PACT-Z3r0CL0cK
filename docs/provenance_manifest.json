@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-A28B3B749375",
-  "merkle_root": "a28b3b7493757c5b30643c8471a52d6aeba7c40bf4a320ca03ecce7ce6427c58",
+  "production_id": "EUU-DP-20261009-C07928BE2756",
+  "merkle_root": "c07928be275608fd8e89c99ce8e7c76e35ba849e7305b6fad6e6d58f07b121d2",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47514,8 +47514,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73374495,
-      "sha256": "79a8a04be52bd1b78ebb31ae35337e7782dec2f2d1d97fd436e54440c90834f6"
+      "bytes": 73374496,
+      "sha256": "e22b26dcba369a88b6e0a5a155d660d041cd0978af565d0743b553368e406e0f"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
