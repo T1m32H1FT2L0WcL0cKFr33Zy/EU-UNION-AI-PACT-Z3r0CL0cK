@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "ln4eXeBLYBg=",
+  "success": true,
+  "projectFilePath": "/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/HnossAmbassadorProduction.csproj",
+  "expectedPackageFiles": [
+    "/home/holythreekingstreescrowns/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.8/microsoft.aspnetcore.app.ref.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

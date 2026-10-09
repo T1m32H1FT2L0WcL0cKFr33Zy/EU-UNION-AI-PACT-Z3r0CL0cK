@@ -1,0 +1,15 @@
+{
+ "number": 1,
+ "title": "Add Saints Since Sankt branding concept documentation",
+ "state": "open",
+ "user": "Copilot",
+ "created_at": "2025-10-31T11:47:54Z",
+ "merged_at": null,
+ "merge_commit_sha": null,
+ "body": "Implements branding assets for \"SaintsSinceSanktWeAreUsTrustTrustUsWeTrustedSun!\" concept.\n\n## Changes\n\n- **BRANDING.md** - Core branding documentation breaking down the message into three conceptual pillars: \"Saints Since Sankt\" (heritage), \"We Are Us Trust\" (unity), and \"Trust Us We Trusted Sun\" (cosmic reliability)\n- **README.md** - Added branding message header and link to detailed concept documentation\n\nThe branding concept connects the AI PACT initiative with symbolism of saints and solar trust as part of the \"Back2Future 4 Back2Reality\" framework.\n\n<!-- START COPILOT CODING AGENT SUFFIX -->\n\n\n\n<details>\n\n<summary>Original prompt</summary>\n\n> SaintsSinceSanktWeAreUsTrustTrustUsWeTrustedSun!\n\n\n</details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+ "changed_files": 2,
+ "additions": 36,
+ "deletions": 0,
+ "base": "main",
+ "head": "copilot/saints-since-sankt"
+}

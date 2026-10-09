@@ -1,0 +1,29 @@
+version: '0.1'
+name: rufio-reboot-provision
+global_timeout: 3600
+tasks:
+- name: BMC Power Control und Betriebssystem-Bereitstellung
+  worker: AA:BB:CC:DD:EE:FF
+  actions:
+  - name: power-off
+    image: quay.io/tinkerbell-actions/rufio:v1.0.0
+    timeout: 60
+    environment:
+      ACTION: poweroff
+  - name: set-boot-device
+    image: quay.io/tinkerbell-actions/rufio:v1.0.0
+    timeout: 60
+    environment:
+      ACTION: pxe
+  - name: power-on
+    image: quay.io/tinkerbell-actions/rufio:v1.0.0
+    timeout: 60
+    environment:
+      ACTION: poweron
+  - name: stream-os-image
+    image: quay.io/tinkerbell-actions/image2disk:v1.0.0
+    timeout: 600
+    environment:
+      DEST_DISK: /dev/sda
+      IMG_URL: http://192.168.1.100/ubuntu-autoinstall.raw.gz
+      COMPRESSED: 'true'

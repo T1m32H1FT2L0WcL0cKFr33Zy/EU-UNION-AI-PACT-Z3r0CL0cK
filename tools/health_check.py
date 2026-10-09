@@ -39,7 +39,9 @@ def run_command(command: list[str], root: Path) -> tuple[bool, str]:
 
 def health_check(project_root: Path) -> HealthReport:
     root = project_root.resolve()
-    python = str(Path(sys.executable).resolve())
+    # sys.executable must not be resolved: .venv/bin/python is a symlink to
+    # the base interpreter, and resolving it would lose the venv's packages.
+    python = sys.executable
     commands = [
         ("pytest", [python, "-m", "pytest", "-q"]),
         (

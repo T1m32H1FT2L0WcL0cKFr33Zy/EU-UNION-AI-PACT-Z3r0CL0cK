@@ -1180,6 +1180,869 @@
         "local_mirror": "research/external/nextcloud",
         "folders": []
       }
+    },
+    {
+      "name": "finance_datapipe",
+      "summary": "FinanceDatapipe: Finance Datapipe",
+      "data": {
+        "name": "Finance Datapipe",
+        "description": "Registry-driven pipeline turning repositories into inspected, resonating twin assets with declarative edge deployment plans.",
+        "policy": {
+          "allowed_hosts": {
+            "github": [
+              "github.com",
+              "www.github.com"
+            ],
+            "gitlab": [
+              "gitlab.com",
+              "www.gitlab.com"
+            ],
+            "huggingface": [
+              "huggingface.co",
+              "www.huggingface.co"
+            ],
+            "radicle": [
+              "radicle.xyz",
+              "app.radicle.xyz"
+            ],
+            "self_hosted": []
+          },
+          "allowed_self_hosted_suffixes": [
+            ".internal",
+            ".local",
+            ".corp"
+          ]
+        },
+        "entity": {
+          "entity_name": "EU-UNION-AI-PACT",
+          "lei": "529900-EU-UNION-AI-PACT",
+          "duns": "",
+          "pic": "999999999"
+        },
+        "public_ip": "127.0.0.1",
+        "dns_provider": "sslip.io"
+      }
+    },
+    {
+      "name": "htktc_portal_mesh",
+      "summary": "PortalMesh: 31/31 synced, 0 isolations",
+      "data": {
+        "portals": [
+          {
+            "portal_id": "portal-00",
+            "provider": "aws",
+            "region": "region-1",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-01",
+            "provider": "azure",
+            "region": "region-2",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-02",
+            "provider": "hetzner",
+            "region": "region-3",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-03",
+            "provider": "gcp",
+            "region": "region-4",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-04",
+            "provider": "oci",
+            "region": "region-5",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-05",
+            "provider": "aws",
+            "region": "region-6",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-06",
+            "provider": "azure",
+            "region": "region-7",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-07",
+            "provider": "hetzner",
+            "region": "region-1",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-08",
+            "provider": "gcp",
+            "region": "region-2",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-09",
+            "provider": "oci",
+            "region": "region-3",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-10",
+            "provider": "aws",
+            "region": "region-4",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-11",
+            "provider": "azure",
+            "region": "region-5",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-12",
+            "provider": "hetzner",
+            "region": "region-6",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-13",
+            "provider": "gcp",
+            "region": "region-7",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-14",
+            "provider": "oci",
+            "region": "region-1",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-15",
+            "provider": "aws",
+            "region": "region-2",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-16",
+            "provider": "azure",
+            "region": "region-3",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-17",
+            "provider": "hetzner",
+            "region": "region-4",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-18",
+            "provider": "gcp",
+            "region": "region-5",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-19",
+            "provider": "oci",
+            "region": "region-6",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-20",
+            "provider": "aws",
+            "region": "region-7",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-21",
+            "provider": "azure",
+            "region": "region-1",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-22",
+            "provider": "hetzner",
+            "region": "region-2",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-23",
+            "provider": "gcp",
+            "region": "region-3",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-24",
+            "provider": "oci",
+            "region": "region-4",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-25",
+            "provider": "aws",
+            "region": "region-5",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-26",
+            "provider": "azure",
+            "region": "region-6",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-27",
+            "provider": "hetzner",
+            "region": "region-7",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-28",
+            "provider": "gcp",
+            "region": "region-1",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-29",
+            "provider": "oci",
+            "region": "region-2",
+            "state": "synced",
+            "ledger_events": []
+          },
+          {
+            "portal_id": "portal-30",
+            "provider": "aws",
+            "region": "region-3",
+            "state": "synced",
+            "ledger_events": []
+          }
+        ],
+        "master_events": [],
+        "deviation_threshold": 0.005,
+        "isolation_log": []
+      }
+    },
+    {
+      "name": "htktc_asset_resilience",
+      "summary": "AssetResilience: 40 assets, coverage 100% (target 40%)",
+      "data": {
+        "assets": [
+          {
+            "token_id": 0,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 1,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 2,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 3,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 4,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 5,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 6,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 7,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 8,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 9,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 10,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 11,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 12,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 13,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 14,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 15,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 16,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 17,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 18,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 19,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": true,
+            "in_vault": false
+          },
+          {
+            "token_id": 20,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 21,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 22,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 23,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 24,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 25,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 26,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 27,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 28,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 29,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 30,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 31,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 32,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 33,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 34,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 35,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 36,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 37,
+            "kind": "cpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 38,
+            "kind": "ram",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          },
+          {
+            "token_id": 39,
+            "kind": "gpu",
+            "capacity_units": 100.0,
+            "value_eur": 1000.0,
+            "physically_backed": true,
+            "cold_storage": false,
+            "in_vault": false
+          }
+        ],
+        "physical_coverage_target": 0.4,
+        "strategic_reserve_ratio": 0.2
+      }
+    },
+    {
+      "name": "htktc_wonnet_model",
+      "summary": "WonnetModel: 5,220,000,000 units/wonnet x 130 instances = 678,600,000,000 units",
+      "data": {
+        "units_per_asset": 580,
+        "assets": 30000,
+        "crypto_pairs": 300,
+        "instances": 130,
+        "unit_costs_eur": [
+          1e-05,
+          0.0001,
+          0.001
+        ]
+      }
+    },
+    {
+      "name": "credit_rotation_simulator",
+      "summary": "RotationSimulator: 10 lines, 5,000,000 EUR available",
+      "data": {
+        "lines": [
+          {
+            "name": "card-1",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-2",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-3",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-4",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-5",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-6",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-7",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-8",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-9",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          },
+          {
+            "name": "card-10",
+            "limit_eur": 500000.0,
+            "annual_rate": 0.21,
+            "draw_fee_eur": 250.0,
+            "interest_free_cycles": 0,
+            "balance": 0.0,
+            "cycles_elapsed": 0
+          }
+        ],
+        "monthly_bills_eur": 1000000.0,
+        "external_income_eur": 0.0
+      }
+    },
+    {
+      "name": "finance_system_konzept",
+      "summary": "FinanceSystemKonzept v1.0: 4 phases, 6 regimes, 4 portals",
+      "data": {
+        "title": "Finance System \u2014 Komplettes Projektkonzept",
+        "version": "1.0",
+        "author": "Daniel Pohl",
+        "date": "2026-06-26",
+        "principles": [
+          "banking-standard-security",
+          "high-speed-processing",
+          "regulatory-compliance",
+          "ecosystem-integration"
+        ],
+        "compliance": [
+          "MiCA",
+          "PSD2",
+          "DORA",
+          "GDPR",
+          "AML5",
+          "GoBD"
+        ],
+        "integrated_structures": [
+          "SystemHeaven",
+          "HPS-Architecture",
+          "Wallet/POS",
+          "Asset-Wonder"
+        ],
+        "kpis": {
+          "transactions_per_hour": ">1_000_000",
+          "availability": "99.9%",
+          "test_coverage": ">85%"
+        },
+        "phases": [
+          {
+            "number": 0,
+            "name": "Foundation",
+            "timeframe": "Woche 1-4",
+            "goals": [
+              "Setup",
+              "Struktur",
+              "Architektur-Review"
+            ],
+            "deliverables": [
+              "Repository",
+              "CI/CD",
+              "Architektur-Dokument"
+            ]
+          },
+          {
+            "number": 1,
+            "name": "MVP",
+            "timeframe": "Woche 5-16",
+            "goals": [
+              "Identity",
+              "Wallet",
+              "SEPA",
+              "Partner-Onboarding"
+            ],
+            "deliverables": [
+              "Registrierung",
+              "KYC",
+              "Einzahlung",
+              "Admin-Portal"
+            ]
+          },
+          {
+            "number": 2,
+            "name": "Scale & Compliance",
+            "timeframe": "Monat 5-9",
+            "goals": [
+              "Instant Payments",
+              "POS",
+              "AML",
+              "Reporting"
+            ],
+            "deliverables": [
+              "Partner-Portal",
+              "API",
+              "Dashboards",
+              "DORA-Doku"
+            ]
+          },
+          {
+            "number": 3,
+            "name": "Advanced & Ecosystem",
+            "timeframe": "Monat 10-18",
+            "goals": [
+              "Krypto",
+              "Open Banking",
+              "MiCA",
+              "White-Label"
+            ],
+            "deliverables": [
+              "CASP-Roadmap",
+              "Multi-Tenancy",
+              "Mobile Apps"
+            ]
+          }
+        ],
+        "portals": [
+          "admin",
+          "partner",
+          "endkunden",
+          "pos"
+        ]
+      }
     }
   ]
 }

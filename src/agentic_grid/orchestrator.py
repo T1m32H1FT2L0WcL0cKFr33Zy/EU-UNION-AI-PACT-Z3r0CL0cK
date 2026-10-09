@@ -23,6 +23,7 @@ from agentic_grid.agents import Agent, AgentPool, build_grid
 from agentic_grid.checks import CheckResult, run_check
 from agentic_grid.deploygen import generate
 from agentic_grid.discovery import TARGET_NEW_TOOLS, DiscoveryResult, verify_repo
+from agentic_grid.governance import GridGovernance, build_control_plane, default_grid_identity
 from agentic_grid.indexer import FileIndex, collect_files, index_file
 from agentic_grid.registry import Check, Registry, Tool, load_registry
 from agentic_grid.stubs import StubAgent
@@ -37,6 +38,16 @@ DEFAULT_INDEX_TARGETS = [
     "tests/test_agentic_grid.py",
     ".agents/skills",
 ]
+
+# S6 / HCR-NIP: each orchestration phase is governed by the mesh ControlPlane.
+PHASE_ACTIONS = {
+    "stubs": "grid.build_deploy",
+    "tests": "grid.run_check",
+    "fix": "grid.heal_check",
+    "flow": "grid.counter_test",
+    "discovery": "grid.verify_repo",
+    "index": "grid.index_file",
+}
 
 
 @dataclass
@@ -112,6 +123,7 @@ class Orchestrator:
         max_fix_rounds: int = 3,
         flow_sample: int = 40,
         seed: int = 111,
+        governance: GridGovernance | None = None,
     ) -> None:
         self.registry = registry or load_registry()
         self.deploy_dir = deploy_dir
@@ -124,6 +136,9 @@ class Orchestrator:
         self.grid = build_grid(concurrency)
         self.stubs = {t.id: StubAgent(t) for t in self.registry.tools}
         self.report = RunReport(started_at=time.time(), host=_host_info())
+        self.governance = governance or GridGovernance(
+            control_plane=build_control_plane(default_grid_identity())
+        )
 
     # -- phases ----------------------------------------------------------
     async def phase_stubs(self) -> None:
@@ -247,6 +262,14 @@ class Orchestrator:
         self, *, phases: tuple[str, ...] = ("stubs", "tests", "fix", "flow", "discovery", "index")
     ) -> RunReport:
         for phase in phases:
+            # S6 / HCR-NIP: govern each phase through the mesh ControlPlane
+            # (Identity + Policy + Ledger). An unauthorized attempt is logged
+            # as UNAUTHORIZED_ATTEMPT and terminates the process (§2).
+            self.governance.execute_action(
+                PHASE_ACTIONS[phase],
+                f"phase_{phase}",
+                f"grid phase '{phase}' over {len(self.registry.tools)} tools",
+            )
             await getattr(self, f"phase_{phase}")()
         self.report.finished_at = time.time()
         self.report.pools = {role: pool.summary() for role, pool in self.grid.items()}
