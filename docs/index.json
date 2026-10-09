@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-glowing-goggles",
   "generated_by": "tools/index_builder.py",
-  "files": 1247,
+  "files": 1246,
   "binary_files": 247,
-  "lines": 549840,
-  "code_lines": 439891,
+  "lines": 549833,
+  "code_lines": 439884,
   "blank_lines": 109949,
-  "blocks": 97045,
-  "words": 6166758,
-  "characters": 82435794,
-  "bytes": 237256844,
+  "blocks": 97044,
+  "words": 6166562,
+  "characters": 82432906,
+  "bytes": 237253954,
   "by_category": {
     "session-archives": {
       "files": 591,
@@ -20,17 +20,17 @@
     },
     "root": {
       "files": 255,
-      "lines": 143325,
+      "lines": 143326,
       "blocks": 10936,
-      "words": 661416,
-      "bytes": 8427359
+      "words": 661419,
+      "bytes": 8427392
     },
     "documentation": {
       "files": 66,
       "lines": 43131,
       "blocks": 1242,
-      "words": 127241,
-      "bytes": 5277161
+      "words": 127240,
+      "bytes": 5277144
     },
     "concept-corpus": {
       "files": 51,
@@ -48,10 +48,10 @@
     },
     "tests": {
       "files": 29,
-      "lines": 4524,
+      "lines": 4526,
       "blocks": 629,
-      "words": 13208,
-      "bytes": 155414
+      "words": 13220,
+      "bytes": 155506
     },
     "deployment": {
       "files": 131,
@@ -124,11 +124,11 @@
       "bytes": 2365
     },
     "audit-logs": {
-      "files": 3,
-      "lines": 49,
-      "blocks": 9,
-      "words": 431,
-      "bytes": 5968
+      "files": 2,
+      "lines": 39,
+      "blocks": 8,
+      "words": 221,
+      "bytes": 2970
     }
   },
   "by_suffix": {
@@ -143,8 +143,8 @@
       "files": 73,
       "lines": 138011,
       "blocks": 73,
-      "words": 1004752,
-      "bytes": 11692525
+      "words": 1004751,
+      "bytes": 11692508
     },
     ".md": {
       "files": 239,
@@ -162,17 +162,17 @@
     },
     ".py": {
       "files": 298,
-      "lines": 38139,
+      "lines": 38141,
       "blocks": 4889,
-      "words": 130548,
-      "bytes": 1409715
+      "words": 130560,
+      "bytes": 1409811
     },
     "<none>": {
       "files": 110,
-      "lines": 13438,
+      "lines": 13439,
       "blocks": 4242,
-      "words": 2953081,
-      "bytes": 50148778
+      "words": 2953084,
+      "bytes": 50148807
     },
     ".sh": {
       "files": 110,
@@ -210,11 +210,11 @@
       "bytes": 18183
     },
     ".jsonl": {
-      "files": 15,
-      "lines": 327,
-      "blocks": 15,
-      "words": 13525,
-      "bytes": 168540
+      "files": 14,
+      "lines": 317,
+      "blocks": 14,
+      "words": 13315,
+      "bytes": 165542
     },
     ".toml": {
       "files": 4,
@@ -470,7 +470,7 @@
     ],
     [
       "true",
-      19994
+      19984
     ],
     [
       "typescript",
@@ -602,7 +602,7 @@
     ],
     [
       "github",
-      13073
+      13074
     ],
     [
       "taskr",
@@ -1509,23 +1509,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 375,
-      "lines": 32,
-      "code_lines": 32,
+      "bytes": 404,
+      "lines": 33,
+      "code_lines": 33,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 43,
-      "unique_words": 37,
-      "characters": 375,
-      "sha256": "5f95d5f9758d105b99d2ad4529e649829179a070d7aaeac21059bba34200b4e4",
+      "words": 46,
+      "unique_words": 38,
+      "characters": 404,
+      "sha256": "be214d04bb5111439e6ed07e95c698cf607f178e3da726ea9228f40821a2938b",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 32,
-          "lines": 32,
-          "words": 43,
+          "end_line": 33,
+          "lines": 33,
+          "words": 46,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -622434,7 +622434,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452",
+      "sha256": "13aea89c7988d961446ec47dbf1ac98fb2a7557980dc5ef8e4ffa8f8f994acda",
       "binary": false,
       "block_index": [
         {
@@ -625490,7 +625490,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "d2f619024eaf38306e79d08a58aa3d068654a62bdbf2ace9fe951af0add43382",
+      "sha256": "f001160cbff31434b61a056699fce34d6cba930c8e56eb0e09cd6581c96e6092",
       "binary": false,
       "block_index": [
         {
@@ -625774,7 +625774,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452",
+      "sha256": "13aea89c7988d961446ec47dbf1ac98fb2a7557980dc5ef8e4ffa8f8f994acda",
       "binary": false,
       "block_index": [
         {
@@ -629497,7 +629497,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "22f041df59855f88a167dcddaa090f271e2fba0fe59f55585c051cfe8d8df5ba",
+      "sha256": "cb8a1447ad021f63946440f7d56bbcbe2a93a57895cabe2b0622b2a5b74216b9",
       "binary": false,
       "block_index": [
         {
@@ -629514,7 +629514,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T20:41:08.923136+00:00."
+          "heading": "Generated at 2026-10-09T21:02:29.315916+00:00."
         },
         {
           "index": 3,
@@ -633513,15 +633513,15 @@
       "path": "docs/veredelung/core_anchor.json",
       "category": "documentation",
       "suffix": ".json",
-      "bytes": 2964,
+      "bytes": 2947,
       "lines": 90,
       "code_lines": 90,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 173,
-      "unique_words": 51,
-      "characters": 2962,
-      "sha256": "d1799d496da5e4b08862389a6676b31b228e93046098d051d93ca1039fd6f391",
+      "words": 172,
+      "unique_words": 53,
+      "characters": 2947,
+      "sha256": "222d36e9b8b116cf708aa835db38517d97169f09077abe7829ddde4a33091f11",
       "binary": false,
       "block_index": [
         {
@@ -633529,7 +633529,7 @@
           "start_line": 1,
           "end_line": 90,
           "lines": 90,
-          "words": 173,
+          "words": 172,
           "heading": "{"
         }
       ]
@@ -640470,7 +640470,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "dffcfcd78119e43b105e2ba0809565c2ff812c2106762d00e8b38f1b736a1d1a",
+      "sha256": "a982149c4ba3e107266414420bb56a9371d2b5f906198fb55a120a673bb4fbed",
       "binary": false,
       "block_index": [
         {
@@ -640487,7 +640487,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T20:41:08.923386+00:00."
+          "heading": "Last updated: 2026-10-09T21:02:29.316151+00:00."
         },
         {
           "index": 3,
@@ -640554,31 +640554,6 @@
       "sha256": "4f613319f866d78b6ccfd515d5f3aca275de7a2259aab37ad437c28027d115f3",
       "binary": true,
       "block_index": []
-    },
-    {
-      "path": "logs/write_guard_audit.jsonl",
-      "category": "audit-logs",
-      "suffix": ".jsonl",
-      "bytes": 2998,
-      "lines": 10,
-      "code_lines": 10,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 210,
-      "unique_words": 28,
-      "characters": 2998,
-      "sha256": "e28083facc578b0dd5c0fe06bf09c4beb594a101a161852e1d45cd407557d3e6",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 10,
-          "lines": 10,
-          "words": 210,
-          "heading": "{\"timestamp\": \"2026-10-09T20:39:23.608991+00:00\", \"action\": \"build_complete:complete_html\", \"path\": \"/home/shinehealthca"
-        }
-      ]
     },
     {
       "path": "mcp/build_neimo_index.py",
@@ -787147,15 +787122,15 @@
       "path": "src/tinkerbell_reference/runner.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 3052,
+      "bytes": 3056,
       "lines": 88,
       "code_lines": 82,
       "blank_lines": 6,
       "blocks": 5,
       "words": 339,
       "unique_words": 122,
-      "characters": 3052,
-      "sha256": "846c714b4185d8899f37a5922d0a43e1688bb26eba12d47aeaa150046b270bd3",
+      "characters": 3056,
+      "sha256": "d033b9826560ff2a79ee8f413688aa37bcab00970d04d7694719880dda842c03",
       "binary": false,
       "block_index": [
         {
@@ -789760,15 +789735,15 @@
       "path": "tests/test_audit.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 3756,
-      "lines": 103,
-      "code_lines": 77,
+      "bytes": 3848,
+      "lines": 105,
+      "code_lines": 79,
       "blank_lines": 26,
       "blocks": 17,
-      "words": 393,
-      "unique_words": 128,
-      "characters": 3756,
-      "sha256": "247b3cc5346a0d4a1728d64fbb832eb6ce075b6686a5392a906995c7528de973",
+      "words": 405,
+      "unique_words": 136,
+      "characters": 3848,
+      "sha256": "f7be172eb8dd7bee0f7f148a33c5cf679ec608892b134cc9fffccaea5f793118",
       "binary": false,
       "block_index": [
         {
@@ -789854,55 +789829,55 @@
         {
           "index": 11,
           "start_line": 59,
-          "end_line": 70,
-          "lines": 12,
-          "words": 84,
+          "end_line": 72,
+          "lines": 14,
+          "words": 96,
           "heading": "def test_default_audit_on_repo() -> None:"
         },
         {
           "index": 12,
-          "start_line": 73,
-          "end_line": 77,
+          "start_line": 75,
+          "end_line": 79,
           "lines": 5,
           "words": 25,
           "heading": "def test_traceability_catches_missing_path(tmp_path: Path) -> None:"
         },
         {
           "index": 13,
-          "start_line": 79,
-          "end_line": 81,
+          "start_line": 81,
+          "end_line": 83,
           "lines": 3,
           "words": 12,
           "heading": "findings = _check_traceability(ctx)"
         },
         {
           "index": 14,
-          "start_line": 84,
-          "end_line": 86,
+          "start_line": 86,
+          "end_line": 88,
           "lines": 3,
           "words": 21,
           "heading": "def test_registry_catches_missing_module(tmp_path: Path, monkeypatch) -> None:"
         },
         {
           "index": 15,
-          "start_line": 88,
-          "end_line": 91,
+          "start_line": 90,
+          "end_line": 93,
           "lines": 4,
           "words": 28,
           "heading": "monkeypatch.setattr(rules, \"_build_report\", lambda ctx: {\"modules\": []})"
         },
         {
           "index": 16,
-          "start_line": 94,
-          "end_line": 97,
+          "start_line": 96,
+          "end_line": 99,
           "lines": 4,
           "words": 17,
           "heading": "def test_summary_string() -> None:"
         },
         {
           "index": 17,
-          "start_line": 100,
-          "end_line": 103,
+          "start_line": 102,
+          "end_line": 105,
           "lines": 4,
           "words": 19,
           "heading": "def test_report_data_is_json_safe() -> None:"

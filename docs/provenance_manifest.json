@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-AA3BC3F6E5AB",
-  "merkle_root": "aa3bc3f6e5ab0bfe2088b6e94d877345ee6a194bb0d5d72e804ebd8a0d2e8373",
+  "production_id": "EUU-DP-20261009-1FFDF2E868CA",
+  "merkle_root": "1ffdf2e868cab3fc4e3242bf5305cb9197443d15e36064763c546b00f704de8e",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 375,
-      "sha256": "5f95d5f9758d105b99d2ad4529e649829179a070d7aaeac21059bba34200b4e4"
+      "bytes": 404,
+      "sha256": "be214d04bb5111439e6ed07e95c698cf607f178e3da726ea9228f40821a2938b"
     },
     {
       "path": "<3LICENSE",
@@ -3770,7 +3770,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3906,
-      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452"
+      "sha256": "13aea89c7988d961446ec47dbf1ac98fb2a7557980dc5ef8e4ffa8f8f994acda"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -3824,8 +3824,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 167968,
-      "sha256": "736056f58cf584d678b7766208b738de5b23eeccb9f217711287975c497966d2"
+      "bytes": 167884,
+      "sha256": "f3a5ea2ab5898f86995c757d135a192244dd689c0f29d8b204ffdc3a1681428e"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -3910,7 +3910,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 4183,
-      "sha256": "d2f619024eaf38306e79d08a58aa3d068654a62bdbf2ace9fe951af0add43382"
+      "sha256": "f001160cbff31434b61a056699fce34d6cba930c8e56eb0e09cd6581c96e6092"
     },
     {
       "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
@@ -3930,7 +3930,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3906,
-      "sha256": "117630a61ed32adde5f27ce2338efd50f271edc47d39279374878a20ebd60452"
+      "sha256": "13aea89c7988d961446ec47dbf1ac98fb2a7557980dc5ef8e4ffa8f8f994acda"
     },
     {
       "path": "docs/convergence_index.json",
@@ -3944,8 +3944,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 22525137,
-      "sha256": "2aa7641e2c3bcc6e8a64302c4c09215d653033c08d518329278ebde187fcf418"
+      "bytes": 22524406,
+      "sha256": "3ac3f9f8894378d9fd4e3279daa9935ace894c9106dbdee09b764bca3a4da590"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -4030,7 +4030,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "22f041df59855f88a167dcddaa090f271e2fba0fe59f55585c051cfe8d8df5ba"
+      "sha256": "cb8a1447ad021f63946440f7d56bbcbe2a93a57895cabe2b0622b2a5b74216b9"
     },
     {
       "path": "docs/syncflow/CONCEPT.md",
@@ -4109,8 +4109,8 @@
     },
     {
       "path": "docs/veredelung/core_anchor.json",
-      "bytes": 2964,
-      "sha256": "d1799d496da5e4b08862389a6676b31b228e93046098d051d93ca1039fd6f391"
+      "bytes": 2947,
+      "sha256": "222d36e9b8b116cf708aa835db38517d97169f09077abe7829ddde4a33091f11"
     },
     {
       "path": "docs/veredelung/evidence/01_gate_runs.md",
@@ -4530,17 +4530,12 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "dffcfcd78119e43b105e2ba0809565c2ff812c2106762d00e8b38f1b736a1d1a"
+      "sha256": "a982149c4ba3e107266414420bb56a9371d2b5f906198fb55a120a673bb4fbed"
     },
     {
       "path": "logs/grid_run_final.log",
       "bytes": 971,
       "sha256": "4f613319f866d78b6ccfd515d5f3aca275de7a2259aab37ad437c28027d115f3"
-    },
-    {
-      "path": "logs/write_guard_audit.jsonl",
-      "bytes": 2998,
-      "sha256": "e28083facc578b0dd5c0fe06bf09c4beb594a101a161852e1d45cd407557d3e6"
     },
     {
       "path": "mcp/build_neimo_index.py",
@@ -5919,8 +5914,8 @@
     },
     {
       "path": "src/tinkerbell_reference/runner.py",
-      "bytes": 3052,
-      "sha256": "846c714b4185d8899f37a5922d0a43e1688bb26eba12d47aeaa150046b270bd3"
+      "bytes": 3056,
+      "sha256": "d033b9826560ff2a79ee8f413688aa37bcab00970d04d7694719880dda842c03"
     },
     {
       "path": "src/veredelung/__init__.py",
@@ -6024,8 +6019,8 @@
     },
     {
       "path": "tests/test_audit.py",
-      "bytes": 3756,
-      "sha256": "247b3cc5346a0d4a1728d64fbb832eb6ce075b6686a5392a906995c7528de973"
+      "bytes": 3848,
+      "sha256": "f7be172eb8dd7bee0f7f148a33c5cf679ec608892b134cc9fffccaea5f793118"
     },
     {
       "path": "tests/test_complete.py",
