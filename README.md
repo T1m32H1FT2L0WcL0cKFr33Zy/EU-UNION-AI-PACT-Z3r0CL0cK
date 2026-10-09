@@ -109,6 +109,16 @@ RED. Use a fresh `--out` dir or `rm -rf work/arch_pipeline` before re-running.
 
 Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`
 (deterministic extract of the Data Center Watch dataset).
+## Tinkerbell Provisioning Proof (Reference Implementation)
+
+Run the offline end-to-end proof tool with:
+
+```bash
+PYTHONPATH=src python -m tinkerbell_reference run
+```
+
+The reference implementation is in `deploy/tinkerbell/`; the generated proof
+report and supporting papers are in `docs/tinkerbell/`.
 
 ## Quality gate
 
