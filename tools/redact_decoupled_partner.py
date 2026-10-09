@@ -44,6 +44,8 @@ def redactable(path: Path, root: Path) -> bool:
         return True
     if relative.parts[:1] == ("deploy_complete",):
         return path.suffix.lower() in {".html", ".htm"}
+    if relative.parts[:1] == ("proof_tool",):
+        return path.suffix.lower() in {".md", ".csv"}
     return relative.parent == Path("docs") and path.suffix.lower() in TEXT_SUFFIXES
 
 
