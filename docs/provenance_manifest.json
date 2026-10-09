@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-26331473BEE8",
-  "merkle_root": "26331473bee810e889891a1a979881961addcb9c57617222df8f968d82525da9",
+  "production_id": "EUU-DP-20261009-8BD9AE782E04",
+  "merkle_root": "8bd9ae782e04a0f0d1d81ae3b0b5c7f779ec5bc2d510f5a0b2a90a4ba3a520be",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -11,6 +11,11 @@
       "path": ".agents/skills/agentic-grid-orchestration/SKILL.md",
       "bytes": 3002,
       "sha256": "4fef8e4e6535b6d3c781afdf1cbe828b7011b8dca4001c1da1541e8dde4fc0c2"
+    },
+    {
+      "path": ".agents/skills/syncflow-proof/SKILL.md",
+      "bytes": 727,
+      "sha256": "44e85c897b5bb22381d44d72033ff00763f341e6f48f8afcf70fc8da16461d0c"
     },
     {
       "path": ".agents/skills/testing-finance-compliance/SKILL.md",
@@ -49,8 +54,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5863,
-      "sha256": "99724ebef05cb7f38c98c2a4bad171f9d5a5032bb2fe27df8f65ba81550d6478"
+      "bytes": 6294,
+      "sha256": "8a5d5de0191a1a2128f05d3b869138268484240daa8479e2d919ca12903ef655"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -938,6 +943,16 @@
       "sha256": "c1170f3650d0d0344ec329285689d82666c612622e6a77c7d0f93b95dc9080a1"
     },
     {
+      "path": "deploy/syncflow/org.syncflow.Agent.conf",
+      "bytes": 494,
+      "sha256": "543e6f3d5eab8ef0d20935951e15b7a64257074bc1a6461a125e923fa1530139"
+    },
+    {
+      "path": "deploy/syncflow/syncflow-agent.service",
+      "bytes": 380,
+      "sha256": "5c4f84c07002fc7c3d7a7302977fce4f39c736e053a34dc6c033a5e814950fa9"
+    },
+    {
       "path": "deploy/tinkerbell/evidence/PROOF.md",
       "bytes": 877,
       "sha256": "9c969212ca402cf83fcf038f8f714cd758a75ca95cf1e5a16754771d9789ea19"
@@ -995,7 +1010,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3906,
-      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412"
+      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -1034,8 +1049,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 55979,
-      "sha256": "a89229512ce11c16c6e6ed0ab1d9863da86327b2a2d0e19d999d3b8b5842808a"
+      "bytes": 57709,
+      "sha256": "4d65997b49601c8e2e790588cf8799ef1e530294bc0fa33b2e425abd3e00d63f"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1110,7 +1125,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 4183,
-      "sha256": "74822d42020ba56a8ebe5eaefeab3e3c39e1c248f35f2c9a6ce0c591fafcfb4a"
+      "sha256": "460f777c2eec897d73647cb0cbf5f7991d0de9bba0c7d2ccd355592bfee01a87"
     },
     {
       "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
@@ -1130,7 +1145,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3906,
-      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412"
+      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1144,8 +1159,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 4734631,
-      "sha256": "e5d3f7004e02f8a0aa27692045df3528993646e84808b44b68988bc4f4f1e5c7"
+      "bytes": 4808910,
+      "sha256": "125020bdf86baaeb370a264fecf9e00496abb74002c445c96ae35cfe9a8d1f75"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1170,7 +1185,22 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "3be11e3951c951b4b98891b94f9cf82ad5f3cd02f362398459939873a827a4a4"
+      "sha256": "0c8dfeac02303a6338fc6644f151b388983c009ff8ffea7ed4752cc3c8773ab9"
+    },
+    {
+      "path": "docs/syncflow/CONCEPT.md",
+      "bytes": 14523,
+      "sha256": "09f5128baaf36c811500d2912b71d7db1c7dab06261a86d3ad90c87723ff907b"
+    },
+    {
+      "path": "docs/syncflow/PROOF.md",
+      "bytes": 1748,
+      "sha256": "2152b5cc7b038d243f38feee021f9c3e0a98eb0758717e514da7b0ee89046ee5"
+    },
+    {
+      "path": "docs/syncflow/SOURCE_SECURITY_ARCHITECTURE.md",
+      "bytes": 14832,
+      "sha256": "44268e4bff2a30ff9762ba4b8aba60fdfbfe03e63d87ae464baec00c2a171ead"
     },
     {
       "path": "docs/tinkerbell/README.md",
@@ -1575,7 +1605,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "c398d075f41ba5b6b6f7bf09c0e67ab0b20b5af72ccc40f41c113fb36e326cdd"
+      "sha256": "6a59761a7d8eb3ac7277c219f32daf7d51ef0b81fa7b73694d0e759412dbfecc"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -2528,6 +2558,76 @@
       "sha256": "03b27d7341219dda4ee8056bf0ba9658eab58ef012b37bd5be0ef47dbdd4345a"
     },
     {
+      "path": "src/syncflow/__init__.py",
+      "bytes": 88,
+      "sha256": "8bb746d77c5afb72fe2722751a9fa2b502f5583ab00e094327878cddbd936455"
+    },
+    {
+      "path": "src/syncflow/__main__.py",
+      "bytes": 938,
+      "sha256": "0173a03b17455698c21dadbc28c88daf5e63a84ab840fc24e328bd1d2f7b6402"
+    },
+    {
+      "path": "src/syncflow/agent/__init__.py",
+      "bytes": 43,
+      "sha256": "0e0a79b5650a8ad3c24d6d258495624e4a24ea9313eacc8333e1aa2b81a3d10e"
+    },
+    {
+      "path": "src/syncflow/agent/client.py",
+      "bytes": 1048,
+      "sha256": "b58a371dbfa885d8d7e2b42c247657ab66f7cb9e64268fe8d1118e13f56b3f63"
+    },
+    {
+      "path": "src/syncflow/agent/daemon.py",
+      "bytes": 4293,
+      "sha256": "9a48c1d987003aa95011dd2c990452186d0b693ba56295d0eaef3a9a0194e98c"
+    },
+    {
+      "path": "src/syncflow/agent/gatekeeper.py",
+      "bytes": 1973,
+      "sha256": "a2ce67a22895609065e79937157ffcf3f98cabe8612b6b68a86351f2f45b17fe"
+    },
+    {
+      "path": "src/syncflow/api.py",
+      "bytes": 7777,
+      "sha256": "b10c72d75f35b65a2ffa1f41ac65716eed05c2d992ee2bba71533f77dd0aea46"
+    },
+    {
+      "path": "src/syncflow/models.py",
+      "bytes": 1076,
+      "sha256": "cf2f230af4c478cac05caeb7ff8a726438c0539e5c15c0479f908988c17a3e7d"
+    },
+    {
+      "path": "src/syncflow/proof.py",
+      "bytes": 10102,
+      "sha256": "87b92b0524b5cf84ce41b5292076ee8e6cb01e45685a20ba0134b1f3ca5e1dcf"
+    },
+    {
+      "path": "src/syncflow/realtime.py",
+      "bytes": 1291,
+      "sha256": "ece2024bd0435913ed3ff34074a2108418d3b6574ce4e4e2540c6383ca3a4353"
+    },
+    {
+      "path": "src/syncflow/security.py",
+      "bytes": 2813,
+      "sha256": "90b017387dfe33003336f7f59a2506270d7e21049f16dcbd985a3f96ddf64d1b"
+    },
+    {
+      "path": "src/syncflow/seed.py",
+      "bytes": 1123,
+      "sha256": "3e099ac234dae6a0df8344bd66de196cf609d8dca193635db24f571b67eb7855"
+    },
+    {
+      "path": "src/syncflow/store.py",
+      "bytes": 5177,
+      "sha256": "dccdc161a1b847635a03269bd74098ddaf78a3a29cdd27bc62c7e5821c57dc70"
+    },
+    {
+      "path": "src/syncflow/web/index.html",
+      "bytes": 7573,
+      "sha256": "287e0672c9089bc46345c616cca5d76c5aedc7135e597abab6d6fc15ca24d4be"
+    },
+    {
       "path": "src/tinkerbell_proof/__init__.py",
       "bytes": 476,
       "sha256": "4d38ebab0f4979829062338d3c0b4e8f5e95b3388caa151b1b7312640c78af53"
@@ -2726,6 +2826,11 @@
       "path": "tests/test_since.py",
       "bytes": 2010,
       "sha256": "78f1b8add79ca01a3bdf28245b313ecdfecd7db8076f76da4aff9edce9fcb16c"
+    },
+    {
+      "path": "tests/test_syncflow.py",
+      "bytes": 8438,
+      "sha256": "9809ef3cc487a9d44ed5795616dc9fb294beaae0a9dabf7a776d2b1aa9f88e20"
     },
     {
       "path": "tests/test_tinkerbell_proof.py",
