@@ -856,15 +856,15 @@
       }
     },
     {
-      "url": "https://www.deutsche-boerse.com/corporate",
+      "url": "https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate",
       "source": "input/Fahrradfinanzierung-Konzept.md",
       "line": 112,
-      "context": "deutsche-boerse.com",
-      "normalized": "https://deutsche-boerse.com/corporate",
+      "context": "[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com",
+      "normalized": "https://[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate",
       "check": {
-        "url": "https://www.deutsche-boerse.com/corporate",
+        "url": "https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate",
         "status": 404,
-        "final_url": "https://www.deutsche-boerse.com/corporate/",
+        "final_url": "https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate/",
         "redirects": 1,
         "elapsed_ms": 1391,
         "error": "",

@@ -960,8 +960,8 @@ MAJOR FINANCIAL SERVICES CORPORATIONS (30 Portale)
     Registrierung: Erforderlich
     Business Opportunities: Financial Services, Partnerships
 
-23. Deutsche Börse
-    URL: https://www.deutsche-boerse.com/corporate
+23. [DEAKTIVIERT — partnerneutrale Marktinfrastruktur]
+    URL: https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate
     Beschreibung: Exchange & Financial Markets
     Status: Validiert
     Registrierung: Erforderlich
@@ -1415,7 +1415,7 @@ Das bereitgestellte Dokument **„MONEYFLUSS - CORPORATE PORTALE DEDIZIERT & VAL
 Hier ist eine kompakte Übersicht der Kernbereiche aus dem Dokument:
 
 * **Major Technology Corporations (25 Portale)**: Beinhaltet globale Technologie- und Infrastrukturkonzerne wie Microsoft, Apple, Google, Amazon, IBM, SAP, Siemens und die Deutsche Telekom mit Fokus auf Partnerschaften, Supplier-Programme und Innovation.
-* **Major Financial Services Corporations (30 Portale)**: Umfasst führende Banken, Investmentgesellschaften, Börsen und Zahlungsdienstleister wie BlackRock, JPMorgan Chase, Deutsche Bank, Allianz, Deutsche Börse, Visa und PayPal.
+* **Major Financial Services Corporations (30 Portale)**: Umfasst führende Banken, Investmentgesellschaften, Börsen und Zahlungsdienstleister wie BlackRock, JPMorgan Chase, Deutsche Bank, Allianz, [DEAKTIVIERT — partnerneutrale Marktinfrastruktur], Visa und PayPal.
 * **Major Industrial & Manufacturing Corporations (25 Portale)**: Listet Industrie-, Pharma- und Automobilkonzerne wie BASF, Bayer, BMW, Mercedes-Benz, Volkswagen, E.ON und RWE mit Fokus auf Supply Chain und R&D-Kollaboration.
 * **Major Retail & Consumer Corporations (20 Portale)**: Umfasst Handels-, Logistik- und Konsumgüterunternehmen wie Aldi, Lidl, Metro, DHL, Otto Group, Zalando und Ikea.
 * **Registrierungs-Strategie (10 Wochen)**: Strukturiert das Vorgehen von der Vorbereitungsphase (Unternehmensprofil, Business Case) über die schrittweise Anmeldung bei Tech-, Finanz-, Industrie- bis hin zu Retail-Konzernen.

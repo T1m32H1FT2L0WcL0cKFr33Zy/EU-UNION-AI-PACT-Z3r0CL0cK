@@ -87,7 +87,7 @@ Normalisierte Duplikat-Gruppen: 3
 | 45 | https://www.munichre.com/corporate | munichre.com | 403 | https://www.munichre.com/corporate/ | client_error | Fahrradfinanzierung-Konzept.md:109 |
 | 46 | https://www.generali.com/corporate | generali.com | 404 | https://www.generali.com/corporate | client_error | Fahrradfinanzierung-Konzept.md:110 |
 | 47 | https://www.hannoverre.com/corporate | hannoverre.com | 200 | https://www.hannover-re.com:443/en/ | redirect | Fahrradfinanzierung-Konzept.md:111 |
-| 48 | https://www.deutsche-boerse.com/corporate | deutsche-boerse.com | 404 | https://www.deutsche-boerse.com/corporate/ | client_error | Fahrradfinanzierung-Konzept.md:112 |
+| 48 | https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate | [DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com | 404 | https://www.[DEAKTIVIERT — partnerneutrale Marktinfrastruktur].com/corporate/ | client_error | Fahrradfinanzierung-Konzept.md:112 |
 | 49 | https://www.euronext.com/corporate | euronext.com | 404 | https://www.euronext.com/corporate | client_error | Fahrradfinanzierung-Konzept.md:113 |
 | 50 | https://www.londonstockexchange.com/corporate | londonstockexchange.com | 200 | https://www.londonstockexchange.com/corporate | ok | Fahrradfinanzierung-Konzept.md:114 |
 | 51 | https://www.nasdaq.com/corporate | nasdaq.com | 200 | https://www.nasdaq.com/corporate | ok | Fahrradfinanzierung-Konzept.md:115 |
