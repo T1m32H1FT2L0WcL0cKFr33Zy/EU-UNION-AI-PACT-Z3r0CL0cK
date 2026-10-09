@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-91A202FA4824",
-  "merkle_root": "91a202fa4824bd95f28d2e7c66165b439b67ef41baab93de2915e67fd8f9c431",
+  "production_id": "EUU-DP-20261009-EB42858F3E2D",
+  "merkle_root": "eb42858f3e2dc2f6aca81a2c7cdf423008950063501fb8d8bce7cbe9b92bc87c",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4672,
-      "sha256": "02ac660654b1f8a9cb34b108bb9ea9a24ef2b1729d8d2914ac04a8d419a0d5a8"
+      "bytes": 5139,
+      "sha256": "3316934651f0601c2e8ba155501795baef9241dc84ed9fde35d5cd52abb8c434"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -2556,6 +2556,11 @@
       "path": "tests/test_zeptar.py",
       "bytes": 2217,
       "sha256": "add4cc8b7d999ff6cefe60c047a95e71cf7c1c4c5e749da2d84fe6962eeb28d8"
+    },
+    {
+      "path": "tools/anchor_check.py",
+      "bytes": 7764,
+      "sha256": "1242bc9e82784eb848b064a4568b76eff35343ee74924b11ed576e3e4d011960"
     },
     {
       "path": "tools/audit_report.py",
