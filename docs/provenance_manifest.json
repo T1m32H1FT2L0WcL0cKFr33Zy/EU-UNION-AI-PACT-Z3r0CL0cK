@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-B5FFC7161D0F",
-  "merkle_root": "b5ffc7161d0f9a27e79d0c8a69b8e7cbaa35ba478c04dd5f3905fcb0924e501d",
+  "production_id": "EUU-DP-20261009-F69B9D090043",
+  "merkle_root": "f69b9d0900439ae4f6f6a3843b8202ffafce1bcbdab73d7fe96770e01f6d4b03",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1091,6 +1091,11 @@
       "path": "docs/veredelung/01_BESTANDSBERICHT.md",
       "bytes": 15364,
       "sha256": "f3d220546a5a6beefdfb41e8f7f54aece35e2a6fb8efc4a56fcbc4eea1031c10"
+    },
+    {
+      "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
+      "bytes": 5646,
+      "sha256": "6df47cc07f9ff6b6eba8ddbcdc7663eaf53db05e6e66b36379f8d6d265150b3f"
     },
     {
       "path": "docs/veredelung/REFERENCE_ANCHOR.md",
@@ -2536,6 +2541,11 @@
       "path": "tests/test_finance_system.py",
       "bytes": 15892,
       "sha256": "b2d04f99f5569c76d887b42b74309f35b88e0338cc80cb763e959549e5068f88"
+    },
+    {
+      "path": "tests/test_functional_identities.py",
+      "bytes": 6241,
+      "sha256": "a0ba1ffdb3e4f3444ab02186159dc224ed7e58470fcb9fb9ec22ba93403197c3"
     },
     {
       "path": "tests/test_guard.py",
