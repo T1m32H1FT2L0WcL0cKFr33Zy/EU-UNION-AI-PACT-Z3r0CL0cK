@@ -132,6 +132,7 @@ def test_discovery_distinguishes_real_and_fake_repo():
 
 # -- S6 / HCR-NIP: grid orchestration governed by the mesh ControlPlane -------
 
+
 class _Terminated(Exception):
     """Raised by the test's terminate callback to observe the mandated exit."""
 

@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-26290A302022",
-  "merkle_root": "26290a3020220b6dfe733f8c8bbe97be829b34803e7b0f46ecaba2665f73a8ad",
+  "production_id": "EUU-DP-20261009-C90DA0FD4F3D",
+  "merkle_root": "c90da0fd4f3decb2be9522013818e03703337e38cbe0f0d164911b5539071002",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47129,8 +47129,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1663939,
-      "sha256": "db4ddf52bee5dac02ad91c8c9b9c3980faedadbf5f215b7fd051209f483178dc"
+      "bytes": 1663943,
+      "sha256": "4e0ee801850b3e840943dec5a93ed7b26c2d0e64412aacfd6afbf4558a156af3"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47249,8 +47249,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73266057,
-      "sha256": "574d741b392355ab9a43277fa8b6ac0b46609265c19302ae5363dfa1e8a2b216"
+      "bytes": 73266334,
+      "sha256": "74927ba471da72e977e7922e1f2bc16b801ee40ba861f04dca75e95cb8c546ae"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -47415,7 +47415,7 @@
     {
       "path": "docs/veredelung/core_anchor.json",
       "bytes": 2947,
-      "sha256": "874bb3a873091718ed81640056c0d7a7e13f413473808645b64d4e33878d8e2e"
+      "sha256": "9c83c003b1734daa23019cbf52b5d268e91dc50ec23df9ec093b2a4ac0e648d1"
     },
     {
       "path": "docs/veredelung/evidence/01_gate_runs.md",
@@ -47834,8 +47834,8 @@
     },
     {
       "path": "logs/decision_log.md",
-      "bytes": 2523,
-      "sha256": "d769aa74db1e37579ff89d290e7f6ff8a682827dded09bd5fa9cc68ee769185d"
+      "bytes": 3482,
+      "sha256": "c2d2e3c260e4044efbc920d525e41b09869ddda0e67ea64ad74236d5c2039555"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -48409,8 +48409,8 @@
     },
     {
       "path": "src/agentic_grid/deploygen.py",
-      "bytes": 5445,
-      "sha256": "23b69a2d1f7d388036f47db6b4b4c1ff593ce77a9b9209c26d47be6285981608"
+      "bytes": 5467,
+      "sha256": "bf9ddc691486893838e91b39c32bd10c5549ae8754fe4c64098cbe9228861d11"
     },
     {
       "path": "src/agentic_grid/discovery.py",
@@ -48419,8 +48419,8 @@
     },
     {
       "path": "src/agentic_grid/governance.py",
-      "bytes": 4819,
-      "sha256": "b87d3c756c67749bfc6de0c81d6906b71490da8d833af997612d74df5215e201"
+      "bytes": 4789,
+      "sha256": "0e330a2d1b075664a9ef8d19085df48dbc11f285e86b3cecd1c35be719be507a"
     },
     {
       "path": "src/agentic_grid/indexer.py",
@@ -48569,8 +48569,8 @@
     },
     {
       "path": "src/chain_of_custody/custody.py",
-      "bytes": 8264,
-      "sha256": "a4fbafe69d02cd2e5a11a43b6ddd4d67f339296100b43b4f68cae81fc0ce81f7"
+      "bytes": 8267,
+      "sha256": "eb3699217545547f8b49bad9c1d3678932ffa3d9218758315c2595a8595be251"
     },
     {
       "path": "src/compliance/__init__.py",
@@ -48600,7 +48600,7 @@
     {
       "path": "src/compliance/open_compliance/__init__.py",
       "bytes": 2538,
-      "sha256": "8424278b0b5121fc3922313729c5223ddfbdfb9cbb174b5e316473c1beb7c27d"
+      "sha256": "3939979b5290c38a0f455aea8a4c5af689a4bd3e936c105bdbb157e09f59cbc9"
     },
     {
       "path": "src/compliance/open_compliance/cdm_integration.py",
@@ -48614,23 +48614,23 @@
     },
     {
       "path": "src/compliance/open_compliance/iso20022_bridge.py",
-      "bytes": 10234,
-      "sha256": "e54473c4bb7ac0473f773c5c02cfe1477702833f391e9a7a7c156f3ff3dcbf7f"
+      "bytes": 10396,
+      "sha256": "d33b040b6d3f54521e948c7e0985ecab3688e95c73a6364d0fd1f8323a3d3d3e"
     },
     {
       "path": "src/compliance/open_compliance/jurisdiction_pipeline.py",
-      "bytes": 8767,
-      "sha256": "97c98f8060f8faf8fb23e0235b14ac24d3864b6b81c919bb559b452bf8519019"
+      "bytes": 8693,
+      "sha256": "110500128456e301d77dc21a36570a42e72cae70663726187463ad588e095035"
     },
     {
       "path": "src/compliance/open_compliance/product_id_mapping.py",
-      "bytes": 7930,
-      "sha256": "e82040038a42fd6b4aa0285b4eb9a72ee04c036d4f5c61182f3616dca0979c46"
+      "bytes": 7908,
+      "sha256": "0de8c4b0a3d143871fe595b154e2ed656ac6df7539d93419a14d9fc6cb6d243e"
     },
     {
       "path": "src/compliance/open_compliance/tech_stack.py",
-      "bytes": 10295,
-      "sha256": "3417e6367eee75d6a7a96d9b8ed0ef68fa6128515728fdcba5696d3e662ad52d"
+      "bytes": 10299,
+      "sha256": "67e6a731f1e821bc466c6ef7ecb300fe206ba34a49f1360abbe594b0f17890e7"
     },
     {
       "path": "src/datacenter/__init__.py",
@@ -48639,23 +48639,23 @@
     },
     {
       "path": "src/datacenter/connector_layer.py",
-      "bytes": 9446,
-      "sha256": "c7194e6259af04355c089c6dc0db15a5049cb570a1ff7927b71a6f7472cab3da"
+      "bytes": 9560,
+      "sha256": "644364fe7cccbea416bed8b3622d35b14e914370ddc4db4dc2ee115898efa675"
     },
     {
       "path": "src/datacenter/data_sources.py",
-      "bytes": 100670,
-      "sha256": "6aa6c2109fa0f91c289d31c6c494bd25c658d083fead921dec5272810ea40b0b"
+      "bytes": 115321,
+      "sha256": "76783b03fab90e9f6b3ffdbf76cd37e11c48ca66f38cae4c7e251084171c4211"
     },
     {
       "path": "src/datacenter/evidence_lanes.py",
-      "bytes": 7603,
-      "sha256": "1340946d65c792ebb922b818959c2642d81875a1afc0d7eca343365b6da132ab"
+      "bytes": 7775,
+      "sha256": "d7916111c0741f9f28eb4da9665e32978bd870f91ea5521dc2a72cfecc4257b6"
     },
     {
       "path": "src/datacenter/pipelines.py",
-      "bytes": 7422,
-      "sha256": "f34e9dea61410213113e3c12035b404af3b68f20b8edc0cead0fa2f6a8396ed4"
+      "bytes": 7512,
+      "sha256": "f107db87d61cc5b9e1e610b787b6dc70251d232471e11b40b1965aee53f88001"
     },
     {
       "path": "src/deploy_agent/__init__.py",
@@ -48694,8 +48694,8 @@
     },
     {
       "path": "src/exascale/namespace_tiers.py",
-      "bytes": 15706,
-      "sha256": "006e39a96c9f01fdb1118fe407d9e80d976ea1bae9df64a2a08562aefa511fe7"
+      "bytes": 25542,
+      "sha256": "9004ff27a533a74e14ed444d1c7295e823fb40a724797679f35e67a3e78b32d8"
     },
     {
       "path": "src/finance/__init__.py",
@@ -49019,8 +49019,8 @@
     },
     {
       "path": "src/intent_to_production/project_model.py",
-      "bytes": 7946,
-      "sha256": "d9315a01a293368d84a88a4926f986403d104a8bd01573eab082f3e96fe5d6da"
+      "bytes": 8083,
+      "sha256": "fc855747216a20aa301bda6d3849bffe173553a8ae8f35dfb64092c876f7ccf4"
     },
     {
       "path": "src/mesh/__init__.py",
@@ -49074,8 +49074,8 @@
     },
     {
       "path": "src/spatial_state_machine/machine.py",
-      "bytes": 7875,
-      "sha256": "6172f87e951a159fda85c4d8098db1d567073521fdd305f06022436bff3d6e4e"
+      "bytes": 7883,
+      "sha256": "32f4b5e23b6620fe6a72e535753dfc47ab534851711e0d0410b2ae9351b9465b"
     },
     {
       "path": "src/syncflow/__init__.py",
@@ -49244,8 +49244,8 @@
     },
     {
       "path": "src/xgraph_video/cli.py",
-      "bytes": 3495,
-      "sha256": "14913e5f255b522b3db3064b6040120aae7978eb368f7bf3bf50c9d28b23bfd4"
+      "bytes": 3481,
+      "sha256": "c0e4543e0c970786ec0f1b121ddcb7a844e19b6cf71376bb90695f962588c769"
     },
     {
       "path": "src/xgraph_video/door_state.py",
@@ -49259,23 +49259,23 @@
     },
     {
       "path": "src/xgraph_video/effects.py",
-      "bytes": 7455,
-      "sha256": "42c86392e58d98511d4d29aedeadff33ec36551f14871451026af5ad3caff445"
+      "bytes": 7469,
+      "sha256": "1c0f47a4929b9d98283af32792cea89ad4483bb714788da6b6d8f67d8edcbb99"
     },
     {
       "path": "src/xgraph_video/encoder.py",
-      "bytes": 2235,
-      "sha256": "8a6fa60d09b1d7460f7fff06f110c85eb978cad3ec524aaf12883bae16f16566"
+      "bytes": 3031,
+      "sha256": "8a3ba70071c328de5c48aa58501e327be5924f3864bf7a581bc2549e7f30e53d"
     },
     {
       "path": "src/xgraph_video/engine.py",
-      "bytes": 5171,
-      "sha256": "fcbd196b8a3329f8b83192fe0a9035659b628fe274c2a6e776009f7a9601667d"
+      "bytes": 5023,
+      "sha256": "b35e4b67be5393961628a115e956031164829988dae3f4aa28f18e4fa8d48531"
     },
     {
       "path": "src/xgraph_video/renderer.py",
-      "bytes": 14299,
-      "sha256": "8f3f5904f12bf2532e1ee8104a8e2a9f657f6aff6481e5a7c1bc43935ff90d07"
+      "bytes": 14981,
+      "sha256": "923d7a9cc870639af81e56d9e7a37293afbb6cf09feb1c1f22365aa44f3a4a16"
     },
     {
       "path": "src/xgraph_video/sampler.py",
@@ -49284,8 +49284,8 @@
     },
     {
       "path": "src/xgraph_video/srt.py",
-      "bytes": 1371,
-      "sha256": "7f3f073939e7ef497db26abfa8e969b5abd3d8ac9df3667144107d0f21dd5538"
+      "bytes": 1349,
+      "sha256": "6a0752e6d649f5d510f59beb8644a3c8a62115c173e63073d03de2b6c445b222"
     },
     {
       "path": "src/xgraph_video/time_mapper.py",
@@ -49299,8 +49299,8 @@
     },
     {
       "path": "src/xgraph_video/xgraph.py",
-      "bytes": 2392,
-      "sha256": "36173df8db656bbb0ef45c3c90d4d5e4ea3d089f18b9ed175c83fb3454c38880"
+      "bytes": 2370,
+      "sha256": "7782571d9362c8aa63bfb47e3470e10de3b3ffc4eadf30eb5de987d351178742"
     },
     {
       "path": "tests/__init__.py",
@@ -49314,8 +49314,8 @@
     },
     {
       "path": "tests/test_agentic_grid.py",
-      "bytes": 7535,
-      "sha256": "27cbd7b0fc722aa987bf3352809ab8b93fbe6bccecd507874a88d4e03c8f7e1b"
+      "bytes": 7536,
+      "sha256": "dcac338c6e26dadddc57fb81582aa83e9bc52aed444efd893a59c523db2b4c81"
     },
     {
       "path": "tests/test_arch_pipeline.py",
@@ -49369,8 +49369,8 @@
     },
     {
       "path": "tests/test_guard.py",
-      "bytes": 2403,
-      "sha256": "f996f16ed2dd95a2010675bc97f03ac1b9a555f97435c773c695ed81ed7b4595"
+      "bytes": 2389,
+      "sha256": "433262dce4141cb68689147387f0079a454b69665022598e49d57dc07dfa266e"
     },
     {
       "path": "tests/test_htktc.py",
@@ -49394,8 +49394,8 @@
     },
     {
       "path": "tests/test_open_compliance_stack.py",
-      "bytes": 13325,
-      "sha256": "75c84015b12eaf20f582981cfa3540e4ad0a7c6e8cf97481c3c8b45247bcd1ff"
+      "bytes": 13265,
+      "sha256": "34b0d9f8f1c5e5c6a550e579f549c48df5997e9ce82228c18e4864053f7ccd35"
     },
     {
       "path": "tests/test_partner_decoupling.py",
@@ -49404,8 +49404,8 @@
     },
     {
       "path": "tests/test_restore.py",
-      "bytes": 3158,
-      "sha256": "27c5f9758c50f94473e5e9ef22b02552b6650c11199f97de60dd346b2fe3dd43"
+      "bytes": 3084,
+      "sha256": "487dd6af815dc86b5215d1041d099f90900dce0c270ceacf011bec54598034af"
     },
     {
       "path": "tests/test_rotation_and_konzept.py",
@@ -49439,8 +49439,8 @@
     },
     {
       "path": "tests/test_xgraph_video.py",
-      "bytes": 4992,
-      "sha256": "cfa31f3f9788c6d55e050e9afdaaaf86b1562e01f1d3e4d4f0f12d3a58f46db5"
+      "bytes": 4989,
+      "sha256": "34fccf393fa471379cbc5e1acc8ced5ad79a5ea0b0ab93f7ede35e5da349171b"
     },
     {
       "path": "tests/test_zeptar.py",
@@ -49449,8 +49449,8 @@
     },
     {
       "path": "tools/anchor_check.py",
-      "bytes": 7764,
-      "sha256": "1242bc9e82784eb848b064a4568b76eff35343ee74924b11ed576e3e4d011960"
+      "bytes": 7794,
+      "sha256": "f646264f3e7407acdb7ab4d6f2f25e3f7f041dae7645ee7c9b05ee874078d8c6"
     },
     {
       "path": "tools/audit.py",
@@ -49464,8 +49464,8 @@
     },
     {
       "path": "tools/build_complete.py",
-      "bytes": 10440,
-      "sha256": "91eff7a41e5fc174be740b3f86d04a9480e9e38579e8260275e72a1ba79eb388"
+      "bytes": 10482,
+      "sha256": "c2b95991531e36922114f396fa3c40e640adc5fffe3c7f4d7352240db0119eba"
     },
     {
       "path": "tools/complete_html_report.py",
@@ -49479,8 +49479,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 4268,
-      "sha256": "140dc86f133b0a21bc9333c8472bdc3a3cc54ea4b113bc7f2dd00e17ab8fa600"
+      "bytes": 4264,
+      "sha256": "fe5e74e5b138fc822540e54e2c0170abea44eda120bc0791a1e86bd2166d8f89"
     },
     {
       "path": "tools/deploy_agent.py",
@@ -49504,13 +49504,13 @@
     },
     {
       "path": "tools/index_builder.py",
-      "bytes": 14030,
-      "sha256": "405806b5168dcc67887d7f341e11b2e4abcf4cb1a9705ff3b31bda8686c480b3"
+      "bytes": 14016,
+      "sha256": "b8fc32c56f45a30481e3e4d1c35801dd7b0b7c0277198a975c05f2057458d140"
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 12057,
-      "sha256": "7211a0760b29a8bc1d99203a318e7cc7528dd4a8a2fce934ab093683959d48d4"
+      "bytes": 12043,
+      "sha256": "c00da19f3660248f333498ef0ea4c83c2a3673ce46102ef8ae0631919f8ab6bd"
     },
     {
       "path": "tools/redact_decoupled_partner.py",

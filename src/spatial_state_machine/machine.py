@@ -48,9 +48,7 @@ class CheckResult:
     kind: CheckKind
     passed: bool
     detail: str = ""
-    checked_at: str = field(
-        default_factory=lambda: datetime.now(timezone.utc).isoformat()
-    )
+    checked_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
 
 
 @dataclass
@@ -144,9 +142,7 @@ class PhysicalAsset:
             "asset_id": self.asset_id,
             "state": self.state.value,
             "failed_checks": [
-                {"kind": c.kind.value, "detail": c.detail}
-                for c in self.checks
-                if not c.passed
+                {"kind": c.kind.value, "detail": c.detail} for c in self.checks if not c.passed
             ],
             "history": self.history,
         }
@@ -212,17 +208,19 @@ def main() -> None:
 
     state = sm.process(asset.asset_id)
 
-    print(_json.dumps(
-        {
-            "final_state": state.value,
-            "seal": asset.seal,
-            "seal_valid": asset.verify_seal(),
-            "stats": sm.stats(),
-            "history": asset.history,
-        },
-        indent=2,
-        ensure_ascii=False,
-    ))
+    print(
+        _json.dumps(
+            {
+                "final_state": state.value,
+                "seal": asset.seal,
+                "seal_valid": asset.verify_seal(),
+                "stats": sm.stats(),
+                "history": asset.history,
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":

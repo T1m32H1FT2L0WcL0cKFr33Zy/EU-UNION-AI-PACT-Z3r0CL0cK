@@ -1,6 +1,6 @@
 # Decision Log
 
-Last updated: 2026-10-09T21:14:52.007390+00:00.
+Last updated: 2026-10-09T22:14:05.000000+00:00.
 
 1. **Consolidate child deliverables**
    - Merged `premium_glob_concept`, `eu_trading_dashboard` and `ma_tis_zeptar`
@@ -46,3 +46,20 @@ Last updated: 2026-10-09T21:14:52.007390+00:00.
    - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
      6fcb70a33baa2b61069ea011ba01c4df73a46a2ca0a15daa756d8bb9b237b16d),
      per REFERENCE_ANCHOR.md section 3.4.
+
+8. **Zero-fails quality pass: lint, format, mypy, anchor (2026-10-09)**
+   - Fixed all `ruff check` findings (unused imports, import ordering,
+     ambiguous `l` variable names) across `src/` and `tests/`.
+   - Applied `ruff format` to the repository (29 files reformatted).
+   - Fixed two `mypy` union-attr errors in
+     `src/compliance/open_compliance/iso20022_bridge.py` (amount text is
+     `str | None`; now guarded with an explicit empty-check that raises
+     `ISO20022ParseError`).
+   - Regenerated `docs/veredelung/core_anchor.json` because the approved
+     quality pass touched the protected core path `tools/provenance.py`
+     (new core merkle root
+     bbe189b2bcb3ee56fb3cca38453a5d9aaf59dee25e7ae9326d755dfef4274882),
+     per REFERENCE_ANCHOR.md section 3.4.
+   - Full gate green: `pytest` (308 passed), `ruff check`, `ruff format`,
+     `mypy src`, `eu_act_check`, `decouple_check`, `index_builder --check`
+     and `provenance --verify`.

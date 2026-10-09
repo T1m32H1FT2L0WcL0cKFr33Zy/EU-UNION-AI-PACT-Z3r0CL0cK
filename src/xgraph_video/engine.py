@@ -1,7 +1,7 @@
 """X-Graph Video Engine: orchestrates timeline -> frames -> video.
 
-    Real Time -> Video Timeline -> X-Graph (time remap) -> Virtual Time
-    -> Door State -> Frame Renderer -> PNG -> FFmpeg -> MP4/WebM/MOV
+Real Time -> Video Timeline -> X-Graph (time remap) -> Virtual Time
+-> Door State -> Frame Renderer -> PNG -> FFmpeg -> MP4/WebM/MOV
 """
 
 from __future__ import annotations
@@ -57,9 +57,8 @@ class XGraphVideoEngine:
             width=config.width,
             height=config.height,
             seed=config.seed,
-            camera_curve=config.camera_curve or XGraphCurve.from_pairs(
-                [(0.0, 0.0), (0.45, 0.55), (0.7, 0.75), (1.0, 1.0)]
-            ),
+            camera_curve=config.camera_curve
+            or XGraphCurve.from_pairs([(0.0, 0.0), (0.45, 0.55), (0.7, 0.75), (1.0, 1.0)]),
         )
         self.cues = list(config.cues)
         if config.srt_path:
@@ -81,9 +80,7 @@ class XGraphVideoEngine:
 
     def iter_frames(self) -> Iterator[tuple[FramePlan, Image.Image]]:
         for plan in self.frame_plan():
-            yield plan, self.renderer.render(
-                plan.vt, plan.door, cues=self.cues, real_s=plan.real_s
-            )
+            yield plan, self.renderer.render(plan.vt, plan.door, cues=self.cues, real_s=plan.real_s)
 
     def render_frames(
         self,
@@ -115,9 +112,7 @@ class XGraphVideoEngine:
         self.render_frames(frames_dir, on_progress=on_progress)
         outputs: dict[str, Path] = {}
         for fmt in formats:
-            outputs[fmt] = encode_frames(
-                frames_dir, out_dir / f"{name}.{fmt}", self.config.fps
-            )
+            outputs[fmt] = encode_frames(frames_dir, out_dir / f"{name}.{fmt}", self.config.fps)
         if not keep_frames:
             for p in frames_dir.glob("frame_*.png"):
                 p.unlink()
@@ -131,8 +126,7 @@ class XGraphVideoEngine:
             "duration_s": c.duration_s,
             "fps": c.fps,
             "remap_keys": [
-                {"t": p.t, "value": p.value, "easing": p.easing}
-                for p in c.remap_curve.points
+                {"t": p.t, "value": p.value, "easing": p.easing} for p in c.remap_curve.points
             ],
             "door": {
                 "opening_start": c.door.opening_start,
@@ -141,10 +135,7 @@ class XGraphVideoEngine:
                 "hold_until": c.door.hold_until,
                 "closed_at": c.door.closed_at,
             },
-            "cues": [
-                {"start_s": q.start_s, "end_s": q.end_s, "text": q.text}
-                for q in self.cues
-            ],
+            "cues": [{"start_s": q.start_s, "end_s": q.end_s, "text": q.text} for q in self.cues],
         }
 
     def write_preview_spec(self, path: str | Path) -> Path:

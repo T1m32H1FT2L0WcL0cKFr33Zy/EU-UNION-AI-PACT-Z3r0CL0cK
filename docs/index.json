@@ -1,15 +1,15 @@
 {
-  "root": "eu-union-ai-pact-glowing-goggles",
+  "root": "eu-union-ai-pact-silver-goggles",
   "generated_by": "tools/index_builder.py",
   "files": 9907,
   "binary_files": 5527,
-  "lines": 1887691,
-  "code_lines": 1552843,
-  "blank_lines": 334848,
-  "blocks": 305417,
-  "words": 18972301,
-  "characters": 260627438,
-  "bytes": 970731086,
+  "lines": 1890376,
+  "code_lines": 1555527,
+  "blank_lines": 334849,
+  "blocks": 305418,
+  "words": 18972422,
+  "characters": 260654646,
+  "bytes": 970758294,
   "by_category": {
     "session-archives": {
       "files": 9252,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 255,
-      "lines": 143346,
+      "lines": 146032,
       "blocks": 10939,
-      "words": 661509,
-      "bytes": 8428431
+      "words": 661508,
+      "bytes": 8454720
     },
     "documentation": {
       "files": 66,
@@ -48,10 +48,10 @@
     },
     "tests": {
       "files": 29,
-      "lines": 4526,
+      "lines": 4516,
       "blocks": 629,
-      "words": 13220,
-      "bytes": 155506
+      "words": 13217,
+      "bytes": 155356
     },
     "deployment": {
       "files": 131,
@@ -62,10 +62,10 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2404,
+      "lines": 2410,
       "blocks": 261,
       "words": 8331,
-      "bytes": 80890
+      "bytes": 80930
     },
     "deploy-pages": {
       "files": 9,
@@ -76,10 +76,10 @@
     },
     "compliance": {
       "files": 12,
-      "lines": 2161,
+      "lines": 2147,
       "blocks": 286,
-      "words": 6245,
-      "bytes": 71751
+      "words": 6269,
+      "bytes": 71821
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -125,10 +125,10 @@
     },
     "audit-logs": {
       "files": 2,
-      "lines": 48,
-      "blocks": 9,
-      "words": 271,
-      "bytes": 3494
+      "lines": 65,
+      "blocks": 10,
+      "words": 372,
+      "bytes": 4453
     }
   },
   "by_suffix": {
@@ -155,17 +155,17 @@
     },
     ".md": {
       "files": 895,
-      "lines": 293968,
-      "blocks": 81373,
-      "words": 1586765,
-      "bytes": 15215504
+      "lines": 293985,
+      "blocks": 81374,
+      "words": 1586866,
+      "bytes": 15216463
     },
     ".py": {
       "files": 1216,
-      "lines": 188177,
+      "lines": 190845,
       "blocks": 21114,
-      "words": 829579,
-      "bytes": 8014288
+      "words": 829599,
+      "bytes": 8040537
     },
     "<none>": {
       "files": 562,
@@ -1001,7 +1001,7 @@
     ],
     [
       "provenance",
-      41574
+      41576
     ],
     [
       "ein",
@@ -2442791,7 +2442791,7 @@
       "words": 172,
       "unique_words": 53,
       "characters": 2947,
-      "sha256": "874bb3a873091718ed81640056c0d7a7e13f413473808645b64d4e33878d8e2e",
+      "sha256": "9c83c003b1734daa23019cbf52b5d268e91dc50ec23df9ec093b2a4ac0e648d1",
       "binary": false,
       "block_index": [
         {
@@ -2449732,15 +2449732,15 @@
       "path": "logs/decision_log.md",
       "category": "audit-logs",
       "suffix": ".md",
-      "bytes": 2523,
-      "lines": 48,
-      "code_lines": 40,
-      "blank_lines": 8,
-      "blocks": 9,
-      "words": 271,
-      "unique_words": 177,
-      "characters": 2521,
-      "sha256": "d769aa74db1e37579ff89d290e7f6ff8a682827dded09bd5fa9cc68ee769185d",
+      "bytes": 3482,
+      "lines": 65,
+      "code_lines": 56,
+      "blank_lines": 9,
+      "blocks": 10,
+      "words": 372,
+      "unique_words": 227,
+      "characters": 3480,
+      "sha256": "c2d2e3c260e4044efbc920d525e41b09869ddda0e67ea64ad74236d5c2039555",
       "binary": false,
       "block_index": [
         {
@@ -2449757,7 +2449757,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T21:14:52.007390+00:00."
+          "heading": "Last updated: 2026-10-09T22:14:05.000000+00:00."
         },
         {
           "index": 3,
@@ -2449814,6 +2449814,14 @@
           "lines": 8,
           "words": 50,
           "heading": "7. **Regenerate HCR-FA core reference anchor (2026-10-09)**"
+        },
+        {
+          "index": 10,
+          "start_line": 50,
+          "end_line": 65,
+          "lines": 16,
+          "words": 101,
+          "heading": "8. **Zero-fails quality pass: lint, format, mypy, anchor (2026-10-09)**"
         }
       ]
     },
@@ -2573150,15 +2573158,15 @@
       "path": "src/agentic_grid/deploygen.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 5445,
-      "lines": 143,
-      "code_lines": 127,
+      "bytes": 5467,
+      "lines": 145,
+      "code_lines": 129,
       "blank_lines": 16,
       "blocks": 11,
       "words": 514,
       "unique_words": 168,
-      "characters": 5443,
-      "sha256": "23b69a2d1f7d388036f47db6b4b4c1ff593ce77a9b9209c26d47be6285981608",
+      "characters": 5465,
+      "sha256": "bf9ddc691486893838e91b39c32bd10c5549ae8754fe4c64098cbe9228861d11",
       "binary": false,
       "block_index": [
         {
@@ -2573204,47 +2573212,47 @@
         {
           "index": 6,
           "start_line": 24,
-          "end_line": 33,
-          "lines": 10,
+          "end_line": 35,
+          "lines": 12,
           "words": 48,
           "heading": "def write_tool_scripts(registry: Registry, out_dir: Path) -> list[Path]:"
         },
         {
           "index": 7,
-          "start_line": 36,
-          "end_line": 78,
+          "start_line": 38,
+          "end_line": 80,
           "lines": 43,
           "words": 197,
           "heading": "def write_deploy_all(registry: Registry, out_dir: Path) -> Path:"
         },
         {
           "index": 8,
-          "start_line": 81,
-          "end_line": 104,
+          "start_line": 83,
+          "end_line": 106,
           "lines": 24,
           "words": 77,
           "heading": "def write_core_compose(registry: Registry, out_dir: Path) -> Path:"
         },
         {
           "index": 9,
-          "start_line": 107,
-          "end_line": 116,
+          "start_line": 109,
+          "end_line": 118,
           "lines": 10,
           "words": 31,
           "heading": "def _port_map(tool_id: str, ports: tuple[int, ...]) -> list[tuple[int, int]]:"
         },
         {
           "index": 10,
-          "start_line": 119,
-          "end_line": 136,
+          "start_line": 121,
+          "end_line": 138,
           "lines": 18,
           "words": 49,
           "heading": "def _extra(tool_id: str) -> list[str]:"
         },
         {
           "index": 11,
-          "start_line": 139,
-          "end_line": 143,
+          "start_line": 141,
+          "end_line": 145,
           "lines": 5,
           "words": 31,
           "heading": "def generate(registry: Registry, out_dir: Path) -> dict[str, object]:"
@@ -2573336,15 +2573344,15 @@
       "path": "src/agentic_grid/governance.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 4819,
-      "lines": 127,
-      "code_lines": 107,
+      "bytes": 4789,
+      "lines": 125,
+      "code_lines": 105,
       "blank_lines": 20,
       "blocks": 17,
       "words": 476,
       "unique_words": 202,
-      "characters": 4813,
-      "sha256": "b87d3c756c67749bfc6de0c81d6906b71490da8d833af997612d74df5215e201",
+      "characters": 4783,
+      "sha256": "0e330a2d1b075664a9ef8d19085df48dbc11f285e86b3cecd1c35be719be507a",
       "binary": false,
       "block_index": [
         {
@@ -2573470,15 +2573478,15 @@
         {
           "index": 16,
           "start_line": 105,
-          "end_line": 114,
-          "lines": 10,
+          "end_line": 112,
+          "lines": 8,
           "words": 39,
           "heading": "On an unauthorized access (PermissionError) the attempt is logged as"
         },
         {
           "index": 17,
-          "start_line": 116,
-          "end_line": 127,
+          "start_line": 114,
+          "end_line": 125,
           "lines": 12,
           "words": 54,
           "heading": "def _log_unauthorized(self, tool_name: str, reason: str) -> None:"
@@ -2577670,15 +2577678,15 @@
       "path": "src/chain_of_custody/custody.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 8264,
-      "lines": 217,
-      "code_lines": 182,
+      "bytes": 8267,
+      "lines": 218,
+      "code_lines": 183,
       "blank_lines": 35,
       "blocks": 28,
-      "words": 707,
-      "unique_words": 248,
-      "characters": 8231,
-      "sha256": "a4fbafe69d02cd2e5a11a43b6ddd4d67f339296100b43b4f68cae81fc0ce81f7",
+      "words": 706,
+      "unique_words": 247,
+      "characters": 8234,
+      "sha256": "eb3699217545547f8b49bad9c1d3678932ffa3d9218758315c2595a8595be251",
       "binary": false,
       "block_index": [
         {
@@ -2577718,7 +2577726,7 @@
           "start_line": 18,
           "end_line": 23,
           "lines": 6,
-          "words": 22,
+          "words": 21,
           "heading": "import hashlib"
         },
         {
@@ -2577796,111 +2577804,111 @@
         {
           "index": 15,
           "start_line": 121,
-          "end_line": 129,
-          "lines": 9,
+          "end_line": 133,
+          "lines": 13,
           "words": 38,
           "heading": "def fingerprint(self) -> str:"
         },
         {
           "index": 16,
-          "start_line": 132,
-          "end_line": 133,
+          "start_line": 136,
+          "end_line": 137,
           "lines": 2,
           "words": 10,
           "heading": "class CustodyChain:"
         },
         {
           "index": 17,
-          "start_line": 135,
-          "end_line": 138,
+          "start_line": 139,
+          "end_line": 142,
           "lines": 4,
           "words": 24,
           "heading": "Jede Schicht wird sequenziell verifiziert; die Fingerprints bilden eine"
         },
         {
           "index": 18,
-          "start_line": 140,
-          "end_line": 144,
+          "start_line": 144,
+          "end_line": 148,
           "lines": 5,
           "words": 26,
           "heading": "def __init__(self, subject: str) -> None:"
         },
         {
           "index": 19,
-          "start_line": 146,
-          "end_line": 152,
+          "start_line": 150,
+          "end_line": 156,
           "lines": 7,
           "words": 30,
           "heading": "def verify_layer(self, layer: CustodyLayer, evidence: str) -> LayerVerification:"
         },
         {
           "index": 20,
-          "start_line": 154,
-          "end_line": 160,
+          "start_line": 158,
+          "end_line": 164,
           "lines": 7,
           "words": 30,
           "heading": "def fail_layer(self, layer: CustodyLayer, reason: str) -> LayerVerification:"
         },
         {
           "index": 21,
-          "start_line": 162,
-          "end_line": 163,
+          "start_line": 166,
+          "end_line": 167,
           "lines": 2,
           "words": 11,
           "heading": "def chain_hash(self) -> str:"
         },
         {
           "index": 22,
-          "start_line": 165,
-          "end_line": 171,
+          "start_line": 169,
+          "end_line": 175,
           "lines": 7,
           "words": 24,
           "heading": "Jedes Element = SHA-256(vorgänger_hash + eigener_fingerprint)."
         },
         {
           "index": 23,
-          "start_line": 173,
-          "end_line": 178,
-          "lines": 6,
+          "start_line": 177,
+          "end_line": 179,
+          "lines": 3,
           "words": 20,
           "heading": "def is_complete(self) -> bool:"
         },
         {
           "index": 24,
-          "start_line": 180,
-          "end_line": 197,
+          "start_line": 181,
+          "end_line": 198,
           "lines": 18,
           "words": 52,
           "heading": "def report(self) -> dict[str, Any]:"
         },
         {
           "index": 25,
-          "start_line": 200,
-          "end_line": 202,
+          "start_line": 201,
+          "end_line": 203,
           "lines": 3,
           "words": 13,
           "heading": "def main() -> None:"
         },
         {
           "index": 26,
-          "start_line": 204,
-          "end_line": 211,
+          "start_line": 205,
+          "end_line": 212,
           "lines": 8,
           "words": 67,
           "heading": "chain = CustodyChain(\"eu-union-ai-pact/finance-pipeline\")"
         },
         {
           "index": 27,
-          "start_line": 213,
-          "end_line": 213,
+          "start_line": 214,
+          "end_line": 214,
           "lines": 1,
           "words": 8,
           "heading": "print(_json.dumps(chain.report(), indent=2, ensure_ascii=False))"
         },
         {
           "index": 28,
-          "start_line": 216,
-          "end_line": 217,
+          "start_line": 217,
+          "end_line": 218,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2578620,7 +2578628,7 @@
       "words": 167,
       "unique_words": 106,
       "characters": 2533,
-      "sha256": "8424278b0b5121fc3922313729c5223ddfbdfb9cbb174b5e316473c1beb7c27d",
+      "sha256": "3939979b5290c38a0f455aea8a4c5af689a4bd3e936c105bdbb157e09f59cbc9",
       "binary": false,
       "block_index": [
         {
@@ -2578653,7 +2578661,7 @@
           "end_line": 60,
           "lines": 43,
           "words": 49,
-          "heading": "from .tech_stack import ("
+          "heading": "from .cdm_integration import ("
         },
         {
           "index": 5,
@@ -2579263,15 +2579271,15 @@
       "path": "src/compliance/open_compliance/iso20022_bridge.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 10234,
-      "lines": 295,
-      "code_lines": 245,
-      "blank_lines": 50,
+      "bytes": 10396,
+      "lines": 290,
+      "code_lines": 241,
+      "blank_lines": 49,
       "blocks": 37,
-      "words": 917,
-      "unique_words": 253,
-      "characters": 10213,
-      "sha256": "e54473c4bb7ac0473f773c5c02cfe1477702833f391e9a7a7c156f3ff3dcbf7f",
+      "words": 939,
+      "unique_words": 256,
+      "characters": 10375,
+      "sha256": "d33b040b6d3f54521e948c7e0985ecab3688e95c73a6364d0fd1f8323a3d3d3e",
       "binary": false,
       "block_index": [
         {
@@ -2579324,248 +2579332,248 @@
         },
         {
           "index": 7,
-          "start_line": 28,
-          "end_line": 30,
+          "start_line": 27,
+          "end_line": 29,
           "lines": 3,
           "words": 1,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 8,
-          "start_line": 32,
-          "end_line": 33,
+          "start_line": 31,
+          "end_line": 32,
           "lines": 2,
           "words": 16,
           "heading": "PACS_008_NS = \"urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08\""
         },
         {
           "index": 9,
-          "start_line": 36,
-          "end_line": 37,
+          "start_line": 35,
+          "end_line": 36,
           "lines": 2,
           "words": 13,
           "heading": "class ISO20022ParseError(ValueError):"
         },
         {
           "index": 10,
-          "start_line": 40,
-          "end_line": 42,
+          "start_line": 39,
+          "end_line": 41,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 11,
-          "start_line": 45,
-          "end_line": 47,
+          "start_line": 44,
+          "end_line": 46,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 12,
-          "start_line": 49,
-          "end_line": 62,
+          "start_line": 48,
+          "end_line": 61,
           "lines": 14,
           "words": 43,
           "heading": "message_id: str"
         },
         {
           "index": 13,
-          "start_line": 64,
-          "end_line": 85,
+          "start_line": 63,
+          "end_line": 84,
           "lines": 22,
           "words": 65,
           "heading": "def to_dict(self) -> dict[str, Any]:"
         },
         {
           "index": 14,
-          "start_line": 88,
-          "end_line": 90,
+          "start_line": 87,
+          "end_line": 89,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 15,
-          "start_line": 92,
-          "end_line": 99,
+          "start_line": 91,
+          "end_line": 98,
           "lines": 8,
           "words": 26,
           "heading": "message_id: str"
         },
         {
           "index": 16,
-          "start_line": 101,
-          "end_line": 112,
+          "start_line": 100,
+          "end_line": 111,
           "lines": 12,
           "words": 39,
           "heading": "def to_dict(self) -> dict[str, Any]:"
         },
         {
           "index": 17,
-          "start_line": 115,
-          "end_line": 117,
+          "start_line": 114,
+          "end_line": 116,
           "lines": 3,
           "words": 1,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 18,
-          "start_line": 120,
-          "end_line": 122,
+          "start_line": 119,
+          "end_line": 121,
           "lines": 3,
           "words": 14,
           "heading": "def _localname(tag: str) -> str:"
         },
         {
           "index": 19,
-          "start_line": 125,
-          "end_line": 128,
+          "start_line": 124,
+          "end_line": 127,
           "lines": 4,
           "words": 23,
           "heading": "def _find_text(element: ET.Element, path: str) -> str | None:"
         },
         {
           "index": 20,
-          "start_line": 130,
-          "end_line": 141,
-          "lines": 12,
+          "start_line": 129,
+          "end_line": 138,
+          "lines": 10,
           "words": 51,
           "heading": "path: z. B. \"PmtId/UETR\" oder \"DbtrAgt/FinInstnId/BICFI\""
         },
         {
           "index": 21,
-          "start_line": 144,
-          "end_line": 151,
+          "start_line": 141,
+          "end_line": 148,
           "lines": 8,
           "words": 28,
           "heading": "def _parse_datetime(value: str | None) -> datetime | None:"
         },
         {
           "index": 22,
-          "start_line": 154,
-          "end_line": 161,
+          "start_line": 151,
+          "end_line": 158,
           "lines": 8,
           "words": 26,
           "heading": "def _parse_date(value: str | None) -> datetime | None:"
         },
         {
           "index": 23,
-          "start_line": 164,
-          "end_line": 166,
+          "start_line": 161,
+          "end_line": 163,
           "lines": 3,
           "words": 1,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 24,
-          "start_line": 169,
-          "end_line": 170,
+          "start_line": 166,
+          "end_line": 167,
           "lines": 2,
           "words": 7,
           "heading": "class ISO20022Parser:"
         },
         {
           "index": 25,
-          "start_line": 172,
-          "end_line": 177,
+          "start_line": 169,
+          "end_line": 174,
           "lines": 6,
           "words": 24,
           "heading": "@staticmethod"
         },
         {
           "index": 26,
-          "start_line": 179,
-          "end_line": 192,
-          "lines": 14,
+          "start_line": 176,
+          "end_line": 187,
+          "lines": 12,
           "words": 61,
           "heading": "@classmethod"
         },
         {
           "index": 27,
-          "start_line": 194,
-          "end_line": 198,
+          "start_line": 189,
+          "end_line": 193,
           "lines": 5,
           "words": 23,
           "heading": "amount_node = next("
         },
         {
           "index": 28,
-          "start_line": 200,
-          "end_line": 201,
-          "lines": 2,
-          "words": 9,
-          "heading": "amount = Decimal(amount_node.text.strip())"
+          "start_line": 195,
+          "end_line": 199,
+          "lines": 5,
+          "words": 20,
+          "heading": "amount_text = amount_node.text"
         },
         {
           "index": 29,
-          "start_line": 203,
-          "end_line": 217,
+          "start_line": 201,
+          "end_line": 215,
           "lines": 15,
           "words": 69,
           "heading": "return PaymentInstruction("
         },
         {
           "index": 30,
-          "start_line": 219,
-          "end_line": 227,
-          "lines": 9,
+          "start_line": 217,
+          "end_line": 223,
+          "lines": 7,
           "words": 39,
           "heading": "@classmethod"
         },
         {
           "index": 31,
-          "start_line": 229,
-          "end_line": 233,
-          "lines": 5,
+          "start_line": 225,
+          "end_line": 227,
+          "lines": 3,
           "words": 23,
-          "heading": "amt_node = next("
+          "heading": "amt_node = next((el for el in lqd.iter() if _localname(el.tag) == \"Amt\"), None)"
         },
         {
           "index": 32,
-          "start_line": 235,
-          "end_line": 236,
-          "lines": 2,
-          "words": 9,
-          "heading": "amount = Decimal(amt_node.text.strip())"
+          "start_line": 229,
+          "end_line": 233,
+          "lines": 5,
+          "words": 20,
+          "heading": "amount_text = amt_node.text"
         },
         {
           "index": 33,
-          "start_line": 238,
-          "end_line": 246,
+          "start_line": 235,
+          "end_line": 243,
           "lines": 9,
           "words": 38,
           "heading": "return LiquidityTransfer("
         },
         {
           "index": 34,
-          "start_line": 248,
-          "end_line": 263,
-          "lines": 16,
+          "start_line": 245,
+          "end_line": 258,
+          "lines": 14,
           "words": 65,
           "heading": "@classmethod"
         },
         {
           "index": 35,
-          "start_line": 266,
-          "end_line": 267,
+          "start_line": 261,
+          "end_line": 262,
           "lines": 2,
           "words": 5,
           "heading": "def main() -> None:"
         },
         {
           "index": 36,
-          "start_line": 269,
-          "end_line": 291,
+          "start_line": 264,
+          "end_line": 286,
           "lines": 23,
           "words": 79,
           "heading": "sample_pacs008 = \"\"\"<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
         },
         {
           "index": 37,
-          "start_line": 294,
-          "end_line": 295,
+          "start_line": 289,
+          "end_line": 290,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2579576,15 +2579584,15 @@
       "path": "src/compliance/open_compliance/jurisdiction_pipeline.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 8767,
-      "lines": 240,
-      "code_lines": 199,
+      "bytes": 8693,
+      "lines": 234,
+      "code_lines": 193,
       "blank_lines": 41,
       "blocks": 34,
       "words": 642,
       "unique_words": 227,
-      "characters": 8748,
-      "sha256": "97c98f8060f8faf8fb23e0235b14ac24d3864b6b81c919bb559b452bf8519019",
+      "characters": 8674,
+      "sha256": "110500128456e301d77dc21a36570a42e72cae70663726187463ad588e095035",
       "binary": false,
       "block_index": [
         {
@@ -2579758,103 +2579766,103 @@
         {
           "index": 22,
           "start_line": 123,
-          "end_line": 129,
-          "lines": 7,
+          "end_line": 127,
+          "lines": 5,
           "words": 34,
           "heading": "# Regel C: FINOS DRR / US Sanctions & Travel Rule Check"
         },
         {
           "index": 23,
-          "start_line": 131,
-          "end_line": 140,
+          "start_line": 129,
+          "end_line": 138,
           "lines": 10,
           "words": 30,
           "heading": "# Alle Compliance-Sperren bestanden -> Freigabe mit Proof-Hash & Attestation"
         },
         {
           "index": 24,
-          "start_line": 142,
-          "end_line": 144,
+          "start_line": 140,
+          "end_line": 142,
           "lines": 3,
           "words": 3,
           "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 25,
-          "start_line": 146,
-          "end_line": 149,
+          "start_line": 144,
+          "end_line": 147,
           "lines": 4,
           "words": 14,
           "heading": "@staticmethod"
         },
         {
           "index": 26,
-          "start_line": 151,
-          "end_line": 154,
+          "start_line": 149,
+          "end_line": 152,
           "lines": 4,
           "words": 13,
           "heading": "@staticmethod"
         },
         {
           "index": 27,
-          "start_line": 156,
-          "end_line": 158,
+          "start_line": 154,
+          "end_line": 156,
           "lines": 3,
           "words": 2,
           "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 28,
-          "start_line": 160,
-          "end_line": 179,
-          "lines": 20,
+          "start_line": 158,
+          "end_line": 175,
+          "lines": 18,
           "words": 61,
           "heading": "@staticmethod"
         },
         {
           "index": 29,
-          "start_line": 181,
-          "end_line": 202,
-          "lines": 22,
+          "start_line": 177,
+          "end_line": 196,
+          "lines": 20,
           "words": 68,
           "heading": "@staticmethod"
         },
         {
           "index": 30,
-          "start_line": 205,
-          "end_line": 206,
+          "start_line": 199,
+          "end_line": 200,
           "lines": 2,
           "words": 5,
           "heading": "def main() -> None:"
         },
         {
           "index": 31,
-          "start_line": 208,
-          "end_line": 208,
+          "start_line": 202,
+          "end_line": 202,
           "lines": 1,
           "words": 2,
           "heading": "engine = UniversalComplianceTrustEngine()"
         },
         {
           "index": 32,
-          "start_line": 210,
-          "end_line": 222,
+          "start_line": 204,
+          "end_line": 216,
           "lines": 13,
           "words": 34,
           "heading": "# Fall 1: Valide EU-intern Transaktion"
         },
         {
           "index": 33,
-          "start_line": 224,
-          "end_line": 236,
+          "start_line": 218,
+          "end_line": 230,
           "lines": 13,
           "words": 36,
           "heading": "# Fall 2: MiCA-Verstoß (Commercial Token > 1 Mio EUR, grenzüberschreitend)"
         },
         {
           "index": 34,
-          "start_line": 239,
-          "end_line": 240,
+          "start_line": 233,
+          "end_line": 234,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2579865,15 +2579873,15 @@
       "path": "src/compliance/open_compliance/product_id_mapping.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 7930,
-      "lines": 259,
-      "code_lines": 214,
+      "bytes": 7908,
+      "lines": 256,
+      "code_lines": 211,
       "blank_lines": 45,
       "blocks": 33,
       "words": 792,
       "unique_words": 236,
-      "characters": 7903,
-      "sha256": "e82040038a42fd6b4aa0285b4eb9a72ee04c036d4f5c61182f3616dca0979c46",
+      "characters": 7881,
+      "sha256": "0de8c4b0a3d143871fe595b154e2ed656ac6df7539d93419a14d9fc6cb6d243e",
       "binary": false,
       "block_index": [
         {
@@ -2579959,183 +2579967,183 @@
         {
           "index": 11,
           "start_line": 55,
-          "end_line": 71,
-          "lines": 17,
+          "end_line": 68,
+          "lines": 14,
           "words": 49,
           "heading": "def _is_valid_isin(value: str) -> bool:"
         },
         {
           "index": 12,
-          "start_line": 74,
-          "end_line": 84,
+          "start_line": 71,
+          "end_line": 81,
           "lines": 11,
           "words": 43,
           "heading": "def _is_valid_lei(value: str) -> bool:"
         },
         {
           "index": 13,
-          "start_line": 87,
-          "end_line": 89,
+          "start_line": 84,
+          "end_line": 86,
           "lines": 3,
           "words": 13,
           "heading": "def _is_valid_figis(value: str) -> bool:"
         },
         {
           "index": 14,
-          "start_line": 92,
-          "end_line": 100,
+          "start_line": 89,
+          "end_line": 97,
           "lines": 9,
           "words": 27,
           "heading": "def _is_valid_uetr(value: str) -> bool:"
         },
         {
           "index": 15,
-          "start_line": 103,
-          "end_line": 105,
+          "start_line": 100,
+          "end_line": 102,
           "lines": 3,
           "words": 13,
           "heading": "def _is_valid_smart_contract(value: str) -> bool:"
         },
         {
           "index": 16,
-          "start_line": 108,
-          "end_line": 114,
+          "start_line": 105,
+          "end_line": 111,
           "lines": 7,
           "words": 16,
           "heading": "_VALIDATORS = {"
         },
         {
           "index": 17,
-          "start_line": 117,
-          "end_line": 119,
+          "start_line": 114,
+          "end_line": 116,
           "lines": 3,
           "words": 10,
           "heading": "@dataclass"
         },
         {
           "index": 18,
-          "start_line": 121,
-          "end_line": 122,
+          "start_line": 118,
+          "end_line": 119,
           "lines": 2,
           "words": 4,
           "heading": "standard: IDStandard"
         },
         {
           "index": 19,
-          "start_line": 124,
-          "end_line": 130,
+          "start_line": 121,
+          "end_line": 127,
           "lines": 7,
           "words": 37,
           "heading": "def is_valid(self) -> bool:"
         },
         {
           "index": 20,
-          "start_line": 132,
-          "end_line": 133,
+          "start_line": 129,
+          "end_line": 130,
           "lines": 2,
           "words": 15,
           "heading": "def __str__(self) -> str:  # pragma: no cover - repr helper"
         },
         {
           "index": 21,
-          "start_line": 136,
-          "end_line": 139,
+          "start_line": 133,
+          "end_line": 136,
           "lines": 4,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 22,
-          "start_line": 141,
-          "end_line": 142,
+          "start_line": 138,
+          "end_line": 139,
           "lines": 2,
           "words": 8,
           "heading": "Kette:  [1. ISIN / CFI]  ->  [2. FIGI / LEI]  ->  [3. Smart Contract ID]"
         },
         {
           "index": 23,
-          "start_line": 144,
-          "end_line": 151,
+          "start_line": 141,
+          "end_line": 148,
           "lines": 8,
           "words": 35,
           "heading": "isin: ProductID | None = None"
         },
         {
           "index": 24,
-          "start_line": 153,
-          "end_line": 172,
+          "start_line": 150,
+          "end_line": 169,
           "lines": 20,
           "words": 79,
           "heading": "def add(self, standard: IDStandard, value: str) -> \"ProductIDChain\":"
         },
         {
           "index": 25,
-          "start_line": 174,
-          "end_line": 189,
+          "start_line": 171,
+          "end_line": 186,
           "lines": 16,
           "words": 45,
           "heading": "def all_ids(self) -> list[ProductID]:"
         },
         {
           "index": 26,
-          "start_line": 191,
-          "end_line": 193,
+          "start_line": 188,
+          "end_line": 190,
           "lines": 3,
           "words": 16,
           "heading": "def validate(self) -> list[str]:"
         },
         {
           "index": 27,
-          "start_line": 195,
-          "end_line": 205,
+          "start_line": 192,
+          "end_line": 202,
           "lines": 11,
           "words": 48,
           "heading": "Regeln:"
         },
         {
           "index": 28,
-          "start_line": 207,
-          "end_line": 209,
+          "start_line": 204,
+          "end_line": 206,
           "lines": 3,
           "words": 16,
           "heading": "def is_complete(self) -> bool:"
         },
         {
           "index": 29,
-          "start_line": 211,
-          "end_line": 216,
+          "start_line": 208,
+          "end_line": 213,
           "lines": 6,
           "words": 27,
           "heading": "def to_dict(self) -> dict[str, str]:"
         },
         {
           "index": 30,
-          "start_line": 219,
-          "end_line": 244,
+          "start_line": 216,
+          "end_line": 241,
           "lines": 26,
           "words": 89,
           "heading": "def build_chain("
         },
         {
           "index": 31,
-          "start_line": 247,
-          "end_line": 248,
+          "start_line": 244,
+          "end_line": 245,
           "lines": 2,
           "words": 5,
           "heading": "def main() -> None:"
         },
         {
           "index": 32,
-          "start_line": 250,
-          "end_line": 255,
+          "start_line": 247,
+          "end_line": 252,
           "lines": 6,
           "words": 18,
           "heading": "chain = build_chain("
         },
         {
           "index": 33,
-          "start_line": 258,
-          "end_line": 259,
+          "start_line": 255,
+          "end_line": 256,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2580146,15 +2580154,15 @@
       "path": "src/compliance/open_compliance/tech_stack.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 10295,
+      "bytes": 10299,
       "lines": 304,
       "code_lines": 268,
       "blank_lines": 36,
       "blocks": 30,
-      "words": 855,
+      "words": 857,
       "unique_words": 358,
-      "characters": 10258,
-      "sha256": "3417e6367eee75d6a7a96d9b8ed0ef68fa6128515728fdcba5696d3e662ad52d",
+      "characters": 10262,
+      "sha256": "67e6a731f1e821bc466c6ef7ecb300fe206ba34a49f1360abbe594b0f17890e7",
       "binary": false,
       "block_index": [
         {
@@ -2580346,7 +2580354,7 @@
           "start_line": 262,
           "end_line": 264,
           "lines": 3,
-          "words": 22,
+          "words": 24,
           "heading": "def all_layers(self) -> list[StackLayerSpec]:"
         },
         {
@@ -2580460,15 +2580468,15 @@
       "path": "src/datacenter/connector_layer.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 9446,
-      "lines": 271,
-      "code_lines": 228,
+      "bytes": 9560,
+      "lines": 275,
+      "code_lines": 232,
       "blank_lines": 43,
       "blocks": 35,
       "words": 857,
       "unique_words": 285,
-      "characters": 9436,
-      "sha256": "c7194e6259af04355c089c6dc0db15a5049cb570a1ff7927b71a6f7472cab3da",
+      "characters": 9550,
+      "sha256": "644364fe7cccbea416bed8b3622d35b14e914370ddc4db4dc2ee115898efa675",
       "binary": false,
       "block_index": [
         {
@@ -2580602,151 +2580610,151 @@
         {
           "index": 17,
           "start_line": 86,
-          "end_line": 100,
-          "lines": 15,
+          "end_line": 104,
+          "lines": 19,
           "words": 45,
           "heading": "def to_dict(self) -> dict[str, Any]:"
         },
         {
           "index": 18,
-          "start_line": 103,
-          "end_line": 105,
+          "start_line": 107,
+          "end_line": 109,
           "lines": 3,
           "words": 10,
           "heading": "@dataclass"
         },
         {
           "index": 19,
-          "start_line": 107,
-          "end_line": 113,
+          "start_line": 111,
+          "end_line": 117,
           "lines": 7,
           "words": 24,
           "heading": "connector_id: str"
         },
         {
           "index": 20,
-          "start_line": 115,
-          "end_line": 127,
+          "start_line": 119,
+          "end_line": 131,
           "lines": 13,
           "words": 43,
           "heading": "def fingerprint(self) -> str:"
         },
         {
           "index": 21,
-          "start_line": 130,
-          "end_line": 131,
+          "start_line": 134,
+          "end_line": 135,
           "lines": 2,
           "words": 10,
           "heading": "class ConnectorLayer:"
         },
         {
           "index": 22,
-          "start_line": 133,
-          "end_line": 136,
+          "start_line": 137,
+          "end_line": 140,
           "lines": 4,
           "words": 23,
           "heading": "Knoten (InfrastructureNode) und Verbindungen (Connector) bilden einen"
         },
         {
           "index": 23,
-          "start_line": 138,
-          "end_line": 140,
+          "start_line": 142,
+          "end_line": 144,
           "lines": 3,
           "words": 14,
           "heading": "def __init__(self) -> None:"
         },
         {
           "index": 24,
-          "start_line": 142,
-          "end_line": 144,
+          "start_line": 146,
+          "end_line": 148,
           "lines": 3,
           "words": 16,
           "heading": "def add_node(self, node: InfrastructureNode) -> None:"
         },
         {
           "index": 25,
-          "start_line": 146,
-          "end_line": 151,
+          "start_line": 150,
+          "end_line": 155,
           "lines": 6,
           "words": 36,
           "heading": "def add_connector(self, connector: Connector) -> None:"
         },
         {
           "index": 26,
-          "start_line": 153,
-          "end_line": 155,
+          "start_line": 157,
+          "end_line": 159,
           "lines": 3,
           "words": 14,
           "heading": "def node(self, node_id: str) -> InfrastructureNode:"
         },
         {
           "index": 27,
-          "start_line": 157,
-          "end_line": 165,
+          "start_line": 161,
+          "end_line": 169,
           "lines": 9,
           "words": 39,
           "heading": "def neighbors(self, node_id: str) -> list[InfrastructureNode]:"
         },
         {
           "index": 28,
-          "start_line": 167,
-          "end_line": 183,
+          "start_line": 171,
+          "end_line": 187,
           "lines": 17,
           "words": 85,
           "heading": "def paths_between(self, start_id: str, end_id: str, max_hops: int = 6) -> list[list[str]]:"
         },
         {
           "index": 29,
-          "start_line": 185,
-          "end_line": 187,
+          "start_line": 189,
+          "end_line": 191,
           "lines": 3,
           "words": 18,
           "heading": "def cross_connects(self) -> list[Connector]:"
         },
         {
           "index": 30,
-          "start_line": 189,
-          "end_line": 203,
+          "start_line": 193,
+          "end_line": 207,
           "lines": 15,
           "words": 58,
           "heading": "def stats(self) -> dict[str, Any]:"
         },
         {
           "index": 31,
-          "start_line": 206,
-          "end_line": 208,
+          "start_line": 210,
+          "end_line": 212,
           "lines": 3,
           "words": 15,
           "heading": "def main() -> None:"
         },
         {
           "index": 32,
-          "start_line": 210,
-          "end_line": 244,
+          "start_line": 214,
+          "end_line": 248,
           "lines": 35,
           "words": 90,
           "heading": "layer = ConnectorLayer()"
         },
         {
           "index": 33,
-          "start_line": 246,
-          "end_line": 257,
-          "lines": 12,
+          "start_line": 250,
+          "end_line": 259,
+          "lines": 10,
           "words": 32,
           "heading": "layer.add_connector("
         },
         {
           "index": 34,
-          "start_line": 259,
-          "end_line": 267,
-          "lines": 9,
+          "start_line": 261,
+          "end_line": 271,
+          "lines": 11,
           "words": 21,
-          "heading": "print(_json.dumps("
+          "heading": "print("
         },
         {
           "index": 35,
-          "start_line": 270,
-          "end_line": 271,
+          "start_line": 274,
+          "end_line": 275,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2580757,15 +2580765,15 @@
       "path": "src/datacenter/data_sources.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 100670,
-      "lines": 999,
-      "code_lines": 976,
+      "bytes": 115321,
+      "lines": 2913,
+      "code_lines": 2890,
       "blank_lines": 23,
       "blocks": 16,
       "words": 9819,
       "unique_words": 1217,
-      "characters": 100422,
-      "sha256": "6aa6c2109fa0f91c289d31c6c494bd25c658d083fead921dec5272810ea40b0b",
+      "characters": 115073,
+      "sha256": "76783b03fab90e9f6b3ffdbf76cd37e11c48ca66f38cae4c7e251084171c4211",
       "binary": false,
       "block_index": [
         {
@@ -2580827,71 +2580835,71 @@
         {
           "index": 8,
           "start_line": 28,
-          "end_line": 945,
-          "lines": 918,
+          "end_line": 2853,
+          "lines": 2826,
           "words": 9572,
           "heading": "# Kuratierte Katalogeinträge, gruppiert nach Kategorie (Reihenfolge wie im Konzept-Paper)."
         },
         {
           "index": 9,
-          "start_line": 948,
-          "end_line": 954,
+          "start_line": 2856,
+          "end_line": 2862,
           "lines": 7,
           "words": 29,
           "heading": "def categories() -> list[str]:"
         },
         {
           "index": 10,
-          "start_line": 957,
-          "end_line": 958,
+          "start_line": 2865,
+          "end_line": 2866,
           "lines": 2,
           "words": 18,
           "heading": "def search(query: str, *, category: str | None = None) -> list[DataSource]:"
         },
         {
           "index": 11,
-          "start_line": 960,
-          "end_line": 971,
+          "start_line": 2868,
+          "end_line": 2879,
           "lines": 12,
           "words": 45,
           "heading": "Args:"
         },
         {
           "index": 12,
-          "start_line": 974,
-          "end_line": 977,
+          "start_line": 2882,
+          "end_line": 2885,
           "lines": 4,
           "words": 22,
           "heading": "def by_category(category: str) -> list[DataSource]:"
         },
         {
           "index": 13,
-          "start_line": 980,
-          "end_line": 982,
+          "start_line": 2888,
+          "end_line": 2890,
           "lines": 3,
           "words": 10,
           "heading": "def count() -> int:"
         },
         {
           "index": 14,
-          "start_line": 985,
-          "end_line": 987,
+          "start_line": 2893,
+          "end_line": 2895,
           "lines": 3,
           "words": 10,
           "heading": "def main() -> None:"
         },
         {
           "index": 15,
-          "start_line": 989,
-          "end_line": 995,
-          "lines": 7,
+          "start_line": 2897,
+          "end_line": 2909,
+          "lines": 13,
           "words": 25,
           "heading": "cats = categories()"
         },
         {
           "index": 16,
-          "start_line": 998,
-          "end_line": 999,
+          "start_line": 2912,
+          "end_line": 2913,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2580902,15 +2580910,15 @@
       "path": "src/datacenter/evidence_lanes.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 7603,
-      "lines": 226,
-      "code_lines": 185,
+      "bytes": 7775,
+      "lines": 236,
+      "code_lines": 195,
       "blank_lines": 41,
       "blocks": 35,
       "words": 667,
       "unique_words": 245,
-      "characters": 7571,
-      "sha256": "1340946d65c792ebb922b818959c2642d81875a1afc0d7eca343365b6da132ab",
+      "characters": 7743,
+      "sha256": "d7916111c0741f9f28eb4da9665e32978bd870f91ea5521dc2a72cfecc4257b6",
       "binary": false,
       "block_index": [
         {
@@ -2581012,183 +2581020,183 @@
         {
           "index": 13,
           "start_line": 54,
-          "end_line": 62,
-          "lines": 9,
+          "end_line": 67,
+          "lines": 14,
           "words": 38,
           "heading": "def fingerprint(self) -> str:"
         },
         {
           "index": 14,
-          "start_line": 65,
-          "end_line": 67,
+          "start_line": 70,
+          "end_line": 72,
           "lines": 3,
           "words": 12,
           "heading": "@dataclass"
         },
         {
           "index": 15,
-          "start_line": 69,
-          "end_line": 76,
-          "lines": 8,
+          "start_line": 74,
+          "end_line": 79,
+          "lines": 6,
           "words": 26,
           "heading": "assertion_id: str"
         },
         {
           "index": 16,
-          "start_line": 78,
-          "end_line": 79,
+          "start_line": 81,
+          "end_line": 82,
           "lines": 2,
           "words": 11,
           "heading": "def evidence_score(self) -> float:"
         },
         {
           "index": 17,
-          "start_line": 81,
-          "end_line": 86,
+          "start_line": 84,
+          "end_line": 89,
           "lines": 6,
           "words": 28,
           "heading": "Mehr unabhängige, hochgewichtete Nachweise erhöhen den Score;"
         },
         {
           "index": 18,
-          "start_line": 88,
-          "end_line": 90,
+          "start_line": 91,
+          "end_line": 93,
           "lines": 3,
           "words": 17,
           "heading": "def provenance_chain(self) -> list[str]:"
         },
         {
           "index": 19,
-          "start_line": 92,
-          "end_line": 105,
+          "start_line": 95,
+          "end_line": 108,
           "lines": 14,
           "words": 39,
           "heading": "def proof_hash(self) -> str:"
         },
         {
           "index": 20,
-          "start_line": 108,
-          "end_line": 109,
+          "start_line": 111,
+          "end_line": 112,
           "lines": 2,
           "words": 12,
           "heading": "class EvidenceLanes:"
         },
         {
           "index": 21,
-          "start_line": 111,
-          "end_line": 114,
+          "start_line": 114,
+          "end_line": 117,
           "lines": 4,
           "words": 18,
           "heading": "* True-Lane: nur Assertions mit Evidence-Score >= threshold landen hier."
         },
         {
           "index": 22,
-          "start_line": 116,
-          "end_line": 120,
+          "start_line": 119,
+          "end_line": 123,
           "lines": 5,
           "words": 25,
           "heading": "def __init__(self, true_threshold: float = 0.5) -> None:"
         },
         {
           "index": 23,
-          "start_line": 122,
-          "end_line": 130,
+          "start_line": 125,
+          "end_line": 133,
           "lines": 9,
           "words": 25,
           "heading": "def _trace(self, action: str, assertion_id: str, detail: str) -> None:"
         },
         {
           "index": 24,
-          "start_line": 132,
-          "end_line": 133,
+          "start_line": 135,
+          "end_line": 136,
           "lines": 2,
           "words": 11,
           "heading": "def submit(self, assertion: Assertion) -> bool:"
         },
         {
           "index": 25,
-          "start_line": 135,
-          "end_line": 140,
+          "start_line": 138,
+          "end_line": 143,
           "lines": 6,
           "words": 23,
           "heading": "Returns:"
         },
         {
           "index": 26,
-          "start_line": 142,
-          "end_line": 146,
-          "lines": 5,
+          "start_line": 145,
+          "end_line": 152,
+          "lines": 8,
           "words": 20,
           "heading": "if assertion.evidence_score() >= self.true_threshold:"
         },
         {
           "index": 27,
-          "start_line": 148,
-          "end_line": 150,
-          "lines": 3,
+          "start_line": 154,
+          "end_line": 159,
+          "lines": 6,
           "words": 12,
-          "heading": "self._trace(\"evidence_only\", assertion.assertion_id,"
+          "heading": "self._trace("
         },
         {
           "index": 28,
-          "start_line": 152,
-          "end_line": 154,
+          "start_line": 161,
+          "end_line": 163,
           "lines": 3,
           "words": 16,
           "heading": "def true_state(self) -> dict[str, Assertion]:"
         },
         {
           "index": 29,
-          "start_line": 156,
-          "end_line": 161,
+          "start_line": 165,
+          "end_line": 170,
           "lines": 6,
           "words": 22,
           "heading": "def evidence_for(self, assertion_id: str) -> list[Evidence]:"
         },
         {
           "index": 30,
-          "start_line": 163,
-          "end_line": 165,
+          "start_line": 172,
+          "end_line": 174,
           "lines": 3,
           "words": 14,
           "heading": "def trace(self) -> list[dict[str, Any]]:"
         },
         {
           "index": 31,
-          "start_line": 167,
-          "end_line": 179,
-          "lines": 13,
+          "start_line": 176,
+          "end_line": 187,
+          "lines": 12,
           "words": 39,
           "heading": "def stats(self) -> dict[str, Any]:"
         },
         {
           "index": 32,
-          "start_line": 182,
-          "end_line": 184,
+          "start_line": 190,
+          "end_line": 192,
           "lines": 3,
           "words": 15,
           "heading": "def main() -> None:"
         },
         {
           "index": 33,
-          "start_line": 186,
-          "end_line": 210,
+          "start_line": 194,
+          "end_line": 218,
           "lines": 25,
           "words": 58,
           "heading": "lanes = EvidenceLanes(true_threshold=0.5)"
         },
         {
           "index": 34,
-          "start_line": 212,
-          "end_line": 222,
-          "lines": 11,
+          "start_line": 220,
+          "end_line": 232,
+          "lines": 13,
           "words": 20,
-          "heading": "print(_json.dumps("
+          "heading": "print("
         },
         {
           "index": 35,
-          "start_line": 225,
-          "end_line": 226,
+          "start_line": 235,
+          "end_line": 236,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2581199,15 +2581207,15 @@
       "path": "src/datacenter/pipelines.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 7422,
-      "lines": 203,
-      "code_lines": 180,
+      "bytes": 7512,
+      "lines": 215,
+      "code_lines": 192,
       "blank_lines": 23,
       "blocks": 17,
       "words": 590,
       "unique_words": 220,
-      "characters": 7384,
-      "sha256": "f34e9dea61410213113e3c12035b404af3b68f20b8edc0cead0fa2f6a8396ed4",
+      "characters": 7474,
+      "sha256": "f107db87d61cc5b9e1e610b787b6dc70251d232471e11b40b1965aee53f88001",
       "binary": false,
       "block_index": [
         {
@@ -2581309,39 +2581317,39 @@
         {
           "index": 13,
           "start_line": 68,
-          "end_line": 180,
-          "lines": 113,
+          "end_line": 190,
+          "lines": 123,
           "words": 349,
           "heading": "# Die sechs empfohlenen Pipelines (Konzept-Paper, September 2026)."
         },
         {
           "index": 14,
-          "start_line": 183,
-          "end_line": 188,
+          "start_line": 193,
+          "end_line": 198,
           "lines": 6,
           "words": 21,
           "heading": "def get(pipeline_id: str) -> Pipeline:"
         },
         {
           "index": 15,
-          "start_line": 191,
-          "end_line": 193,
+          "start_line": 201,
+          "end_line": 203,
           "lines": 3,
           "words": 11,
           "heading": "def main() -> None:"
         },
         {
           "index": 16,
-          "start_line": 195,
-          "end_line": 199,
-          "lines": 5,
+          "start_line": 205,
+          "end_line": 211,
+          "lines": 7,
           "words": 14,
-          "heading": "print(json.dumps("
+          "heading": "print("
         },
         {
           "index": 17,
-          "start_line": 202,
-          "end_line": 203,
+          "start_line": 214,
+          "end_line": 215,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2582207,15 +2582215,15 @@
       "path": "src/exascale/namespace_tiers.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 15706,
-      "lines": 202,
-      "code_lines": 178,
+      "bytes": 25542,
+      "lines": 827,
+      "code_lines": 803,
       "blank_lines": 24,
       "blocks": 16,
       "words": 1366,
       "unique_words": 399,
-      "characters": 15399,
-      "sha256": "006e39a96c9f01fdb1118fe407d9e80d976ea1bae9df64a2a08562aefa511fe7",
+      "characters": 25235,
+      "sha256": "9004ff27a533a74e14ed444d1c7295e823fb40a724797679f35e67a3e78b32d8",
       "binary": false,
       "block_index": [
         {
@@ -2582277,71 +2582285,71 @@
         {
           "index": 8,
           "start_line": 27,
-          "end_line": 137,
-          "lines": 111,
+          "end_line": 750,
+          "lines": 724,
           "words": 1110,
           "heading": "TIERS: tuple[dict, ...] = ("
         },
         {
           "index": 9,
-          "start_line": 140,
-          "end_line": 145,
+          "start_line": 753,
+          "end_line": 758,
           "lines": 6,
           "words": 20,
           "heading": "def all_systems() -> list[StorageSystem]:"
         },
         {
           "index": 10,
-          "start_line": 148,
-          "end_line": 150,
+          "start_line": 761,
+          "end_line": 763,
           "lines": 3,
           "words": 17,
           "heading": "def by_scale(scale: str) -> list[StorageSystem]:"
         },
         {
           "index": 11,
-          "start_line": 153,
-          "end_line": 158,
+          "start_line": 766,
+          "end_line": 771,
           "lines": 6,
           "words": 22,
           "heading": "def tier(tier_number: int) -> dict:"
         },
         {
           "index": 12,
-          "start_line": 161,
-          "end_line": 172,
+          "start_line": 774,
+          "end_line": 785,
           "lines": 12,
           "words": 68,
           "heading": "def quick_reference_stack() -> dict[str, list[str]]:"
         },
         {
           "index": 13,
-          "start_line": 175,
-          "end_line": 186,
+          "start_line": 788,
+          "end_line": 799,
           "lines": 12,
           "words": 33,
           "heading": "def stats() -> dict:"
         },
         {
           "index": 14,
-          "start_line": 189,
-          "end_line": 191,
+          "start_line": 802,
+          "end_line": 804,
           "lines": 3,
           "words": 10,
           "heading": "def main() -> None:"
         },
         {
           "index": 15,
-          "start_line": 193,
-          "end_line": 198,
-          "lines": 6,
+          "start_line": 806,
+          "end_line": 823,
+          "lines": 18,
           "words": 23,
-          "heading": "print(json.dumps({"
+          "heading": "print("
         },
         {
           "index": 16,
-          "start_line": 201,
-          "end_line": 202,
+          "start_line": 826,
+          "end_line": 827,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2592208,15 +2592216,15 @@
       "path": "src/intent_to_production/project_model.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 7946,
-      "lines": 210,
-      "code_lines": 176,
+      "bytes": 8083,
+      "lines": 227,
+      "code_lines": 193,
       "blank_lines": 34,
       "blocks": 29,
       "words": 765,
       "unique_words": 280,
-      "characters": 7881,
-      "sha256": "d9315a01a293368d84a88a4926f986403d104a8bd01573eab082f3e96fe5d6da",
+      "characters": 8018,
+      "sha256": "fc855747216a20aa301bda6d3849bffe173553a8ae8f35dfb64092c876f7ccf4",
       "binary": false,
       "block_index": [
         {
@@ -2592302,151 +2592310,151 @@
         {
           "index": 11,
           "start_line": 59,
-          "end_line": 68,
-          "lines": 10,
+          "end_line": 66,
+          "lines": 8,
           "words": 29,
           "heading": "node_id: str"
         },
         {
           "index": 12,
-          "start_line": 70,
-          "end_line": 78,
-          "lines": 9,
+          "start_line": 68,
+          "end_line": 82,
+          "lines": 15,
           "words": 45,
           "heading": "def fingerprint(self) -> str:"
         },
         {
           "index": 13,
-          "start_line": 81,
-          "end_line": 82,
+          "start_line": 85,
+          "end_line": 86,
           "lines": 2,
           "words": 8,
           "heading": "class ProjectModel:"
         },
         {
           "index": 14,
-          "start_line": 84,
-          "end_line": 87,
+          "start_line": 88,
+          "end_line": 91,
           "lines": 4,
           "words": 20,
           "heading": "Unterstützt Traceability (Idee → Artefakt), Impact Analysis"
         },
         {
           "index": 15,
-          "start_line": 89,
-          "end_line": 92,
+          "start_line": 93,
+          "end_line": 96,
           "lines": 4,
           "words": 24,
           "heading": "def __init__(self, project_name: str) -> None:"
         },
         {
           "index": 16,
-          "start_line": 94,
-          "end_line": 96,
+          "start_line": 98,
+          "end_line": 100,
           "lines": 3,
           "words": 16,
           "heading": "def add_node(self, node: ProjectNode) -> None:"
         },
         {
           "index": 17,
-          "start_line": 98,
-          "end_line": 103,
+          "start_line": 102,
+          "end_line": 107,
           "lines": 6,
           "words": 40,
           "heading": "def link(self, source_id: str, target_id: str, relation: str = \"refines\") -> None:"
         },
         {
           "index": 18,
-          "start_line": 105,
-          "end_line": 106,
+          "start_line": 109,
+          "end_line": 110,
           "lines": 2,
           "words": 15,
           "heading": "def trace(self, node_id: str) -> list[ProjectNode]:"
         },
         {
           "index": 19,
-          "start_line": 108,
-          "end_line": 125,
+          "start_line": 112,
+          "end_line": 129,
           "lines": 18,
           "words": 72,
           "heading": "Folgt den Kanten rückwärts (target → source), um den Weg von der"
         },
         {
           "index": 20,
-          "start_line": 127,
-          "end_line": 128,
+          "start_line": 131,
+          "end_line": 132,
           "lines": 2,
           "words": 16,
           "heading": "def impact(self, node_id: str) -> list[ProjectNode]:"
         },
         {
           "index": 21,
-          "start_line": 130,
-          "end_line": 147,
+          "start_line": 134,
+          "end_line": 151,
           "lines": 18,
           "words": 70,
           "heading": "Folgt den Kanten vorwärts (source → target), um zu bestimmen, welche"
         },
         {
           "index": 22,
-          "start_line": 149,
-          "end_line": 151,
+          "start_line": 153,
+          "end_line": 155,
           "lines": 3,
           "words": 20,
           "heading": "def open_questions(self) -> list[ProjectNode]:"
         },
         {
           "index": 23,
-          "start_line": 153,
-          "end_line": 158,
+          "start_line": 157,
+          "end_line": 162,
           "lines": 6,
           "words": 27,
           "heading": "def layer_summary(self) -> dict[str, int]:"
         },
         {
           "index": 24,
-          "start_line": 160,
-          "end_line": 162,
+          "start_line": 164,
+          "end_line": 166,
           "lines": 3,
           "words": 21,
           "heading": "def digital_thread(self, node_id: str) -> list[str]:"
         },
         {
           "index": 25,
-          "start_line": 164,
-          "end_line": 172,
+          "start_line": 168,
+          "end_line": 176,
           "lines": 9,
           "words": 28,
           "heading": "def stats(self) -> dict[str, Any]:"
         },
         {
           "index": 26,
-          "start_line": 175,
-          "end_line": 177,
+          "start_line": 179,
+          "end_line": 181,
           "lines": 3,
           "words": 15,
           "heading": "def main() -> None:"
         },
         {
           "index": 27,
-          "start_line": 179,
-          "end_line": 195,
-          "lines": 17,
+          "start_line": 183,
+          "end_line": 210,
+          "lines": 28,
           "words": 84,
           "heading": "pm = ProjectModel(\"EU-UNION-AI-PACT\")"
         },
         {
           "index": 28,
-          "start_line": 197,
-          "end_line": 206,
-          "lines": 10,
+          "start_line": 212,
+          "end_line": 223,
+          "lines": 12,
           "words": 27,
-          "heading": "print(_json.dumps("
+          "heading": "print("
         },
         {
           "index": 29,
-          "start_line": 209,
-          "end_line": 210,
+          "start_line": 226,
+          "end_line": 227,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2593275,15 +2593283,15 @@
       "path": "src/spatial_state_machine/machine.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 7875,
-      "lines": 229,
-      "code_lines": 182,
+      "bytes": 7883,
+      "lines": 227,
+      "code_lines": 180,
       "blank_lines": 47,
       "blocks": 40,
       "words": 733,
       "unique_words": 239,
-      "characters": 7831,
-      "sha256": "6172f87e951a159fda85c4d8098db1d567073521fdd305f06022436bff3d6e4e",
+      "characters": 7839,
+      "sha256": "32f4b5e23b6620fe6a72e535753dfc47ab534851711e0d0410b2ae9351b9465b",
       "binary": false,
       "block_index": [
         {
@@ -2593377,231 +2593385,231 @@
         {
           "index": 12,
           "start_line": 48,
-          "end_line": 53,
-          "lines": 6,
+          "end_line": 51,
+          "lines": 4,
           "words": 16,
           "heading": "kind: CheckKind"
         },
         {
           "index": 13,
-          "start_line": 56,
-          "end_line": 58,
+          "start_line": 54,
+          "end_line": 56,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 14,
-          "start_line": 60,
-          "end_line": 61,
+          "start_line": 58,
+          "end_line": 59,
           "lines": 2,
           "words": 5,
           "heading": "Beispiel: Block 19 = Pflasterstein-Paletten, Block 42 = Mischcontainer."
         },
         {
           "index": 15,
-          "start_line": 63,
-          "end_line": 66,
+          "start_line": 61,
+          "end_line": 64,
           "lines": 4,
           "words": 19,
           "heading": "block_id: str"
         },
         {
           "index": 16,
-          "start_line": 69,
-          "end_line": 71,
+          "start_line": 67,
+          "end_line": 69,
           "lines": 3,
           "words": 11,
           "heading": "@dataclass"
         },
         {
           "index": 17,
-          "start_line": 73,
-          "end_line": 79,
+          "start_line": 71,
+          "end_line": 77,
           "lines": 7,
           "words": 31,
           "heading": "asset_id: str  # z. B. \"EX2025D1218310\""
         },
         {
           "index": 18,
-          "start_line": 81,
-          "end_line": 90,
+          "start_line": 79,
+          "end_line": 88,
           "lines": 10,
           "words": 29,
           "heading": "def _transition(self, new_state: AssetState, reason: str) -> None:"
         },
         {
           "index": 19,
-          "start_line": 92,
-          "end_line": 94,
+          "start_line": 90,
+          "end_line": 92,
           "lines": 3,
           "words": 13,
           "heading": "def add_check(self, result: CheckResult) -> None:"
         },
         {
           "index": 20,
-          "start_line": 96,
-          "end_line": 97,
+          "start_line": 94,
+          "end_line": 95,
           "lines": 2,
           "words": 12,
           "heading": "def validate(self) -> AssetState:"
         },
         {
           "index": 21,
-          "start_line": 99,
-          "end_line": 105,
+          "start_line": 97,
+          "end_line": 103,
           "lines": 7,
           "words": 34,
           "heading": "MAYBE → APPROVED, wenn alle Check-Arten bestanden sind;"
         },
         {
           "index": 22,
-          "start_line": 107,
-          "end_line": 111,
+          "start_line": 105,
+          "end_line": 109,
           "lines": 5,
           "words": 27,
           "heading": "kinds = {c.kind for c in self.checks if c.passed}"
         },
         {
           "index": 23,
-          "start_line": 113,
-          "end_line": 115,
+          "start_line": 111,
+          "end_line": 113,
           "lines": 3,
           "words": 16,
           "heading": "self.seal = self._compute_seal()"
         },
         {
           "index": 24,
-          "start_line": 117,
-          "end_line": 133,
+          "start_line": 115,
+          "end_line": 131,
           "lines": 17,
           "words": 49,
           "heading": "def _compute_seal(self) -> str:"
         },
         {
           "index": 25,
-          "start_line": 135,
-          "end_line": 139,
+          "start_line": 133,
+          "end_line": 137,
           "lines": 5,
           "words": 23,
           "heading": "def verify_seal(self) -> bool:"
         },
         {
           "index": 26,
-          "start_line": 141,
-          "end_line": 152,
-          "lines": 12,
+          "start_line": 139,
+          "end_line": 148,
+          "lines": 10,
           "words": 36,
           "heading": "def quarantine_report(self) -> dict[str, Any]:"
         },
         {
           "index": 27,
-          "start_line": 155,
-          "end_line": 156,
+          "start_line": 151,
+          "end_line": 152,
           "lines": 2,
           "words": 8,
           "heading": "class SpatialStateMachine:"
         },
         {
           "index": 28,
-          "start_line": 158,
-          "end_line": 159,
+          "start_line": 154,
+          "end_line": 155,
           "lines": 2,
           "words": 9,
           "heading": "def __init__(self) -> None:"
         },
         {
           "index": 29,
-          "start_line": 161,
-          "end_line": 164,
+          "start_line": 157,
+          "end_line": 160,
           "lines": 4,
           "words": 20,
           "heading": "def register(self, asset: PhysicalAsset) -> None:"
         },
         {
           "index": 30,
-          "start_line": 166,
-          "end_line": 168,
+          "start_line": 162,
+          "end_line": 164,
           "lines": 3,
           "words": 14,
           "heading": "def asset(self, asset_id: str) -> PhysicalAsset:"
         },
         {
           "index": 31,
-          "start_line": 170,
-          "end_line": 172,
+          "start_line": 166,
+          "end_line": 168,
           "lines": 3,
           "words": 16,
           "heading": "def process(self, asset_id: str) -> AssetState:"
         },
         {
           "index": 32,
-          "start_line": 174,
-          "end_line": 176,
+          "start_line": 170,
+          "end_line": 172,
           "lines": 3,
           "words": 19,
           "heading": "def approved(self) -> list[PhysicalAsset]:"
         },
         {
           "index": 33,
-          "start_line": 178,
-          "end_line": 180,
+          "start_line": 174,
+          "end_line": 176,
           "lines": 3,
           "words": 21,
           "heading": "def quarantined(self) -> list[PhysicalAsset]:"
         },
         {
           "index": 34,
-          "start_line": 182,
-          "end_line": 187,
+          "start_line": 178,
+          "end_line": 183,
           "lines": 6,
           "words": 33,
           "heading": "def stats(self) -> dict[str, Any]:"
         },
         {
           "index": 35,
-          "start_line": 190,
-          "end_line": 192,
+          "start_line": 186,
+          "end_line": 188,
           "lines": 3,
           "words": 15,
           "heading": "def main() -> None:"
         },
         {
           "index": 36,
-          "start_line": 194,
-          "end_line": 206,
+          "start_line": 190,
+          "end_line": 202,
           "lines": 13,
           "words": 28,
           "heading": "sm = SpatialStateMachine()"
         },
         {
           "index": 37,
-          "start_line": 208,
-          "end_line": 211,
+          "start_line": 204,
+          "end_line": 207,
           "lines": 4,
           "words": 34,
           "heading": "asset.add_check(CheckResult(CheckKind.SCHEMA, True, \"Pflichtfelder vollständig\"))"
         },
         {
           "index": 38,
-          "start_line": 213,
-          "end_line": 213,
+          "start_line": 209,
+          "end_line": 209,
           "lines": 1,
           "words": 5,
           "heading": "state = sm.process(asset.asset_id)"
         },
         {
           "index": 39,
-          "start_line": 215,
-          "end_line": 225,
-          "lines": 11,
+          "start_line": 211,
+          "end_line": 223,
+          "lines": 13,
           "words": 21,
-          "heading": "print(_json.dumps("
+          "heading": "print("
         },
         {
           "index": 40,
-          "start_line": 228,
-          "end_line": 229,
+          "start_line": 226,
+          "end_line": 227,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2596861,15 +2596869,15 @@
       "path": "src/xgraph_video/cli.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 3495,
-      "lines": 96,
-      "code_lines": 81,
+      "bytes": 3481,
+      "lines": 94,
+      "code_lines": 79,
       "blank_lines": 15,
       "blocks": 12,
       "words": 340,
       "unique_words": 129,
-      "characters": 3495,
-      "sha256": "14913e5f255b522b3db3064b6040120aae7978eb368f7bf3bf50c9d28b23bfd4",
+      "characters": 3481,
+      "sha256": "c0e4543e0c970786ec0f1b121ddcb7a844e19b6cf71376bb90695f962588c769",
       "binary": false,
       "block_index": [
         {
@@ -2596955,15 +2596963,15 @@
         {
           "index": 11,
           "start_line": 81,
-          "end_line": 92,
-          "lines": 12,
+          "end_line": 90,
+          "lines": 10,
           "words": 37,
           "heading": "out = Path(args.out)"
         },
         {
           "index": 12,
-          "start_line": 95,
-          "end_line": 96,
+          "start_line": 93,
+          "end_line": 94,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2597168,15 +2597176,15 @@
       "path": "src/xgraph_video/effects.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 7455,
-      "lines": 207,
-      "code_lines": 178,
+      "bytes": 7469,
+      "lines": 209,
+      "code_lines": 180,
       "blank_lines": 29,
       "blocks": 18,
       "words": 775,
       "unique_words": 198,
-      "characters": 7449,
-      "sha256": "42c86392e58d98511d4d29aedeadff33ec36551f14871451026af5ad3caff445",
+      "characters": 7463,
+      "sha256": "1c0f47a4929b9d98283af32792cea89ad4483bb714788da6b6d8f67d8edcbb99",
       "binary": false,
       "block_index": [
         {
@@ -2597318,8 +2597326,8 @@
         {
           "index": 18,
           "start_line": 192,
-          "end_line": 207,
-          "lines": 16,
+          "end_line": 209,
+          "lines": 18,
           "words": 70,
           "heading": "def spotlight_sweep("
         }
@@ -2597329,15 +2597337,15 @@
       "path": "src/xgraph_video/encoder.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 2235,
-      "lines": 63,
-      "code_lines": 54,
+      "bytes": 3031,
+      "lines": 124,
+      "code_lines": 115,
       "blank_lines": 9,
       "blocks": 8,
       "words": 223,
       "unique_words": 78,
-      "characters": 2235,
-      "sha256": "8a6fa60d09b1d7460f7fff06f110c85eb978cad3ec524aaf12883bae16f16566",
+      "characters": 3031,
+      "sha256": "8a3ba70071c328de5c48aa58501e327be5924f3864bf7a581bc2549e7f30e53d",
       "binary": false,
       "block_index": [
         {
@@ -2597391,15 +2597399,15 @@
         {
           "index": 7,
           "start_line": 36,
-          "end_line": 60,
-          "lines": 25,
+          "end_line": 121,
+          "lines": 86,
           "words": 114,
           "heading": "if ext == \".mp4\":"
         },
         {
           "index": 8,
-          "start_line": 62,
-          "end_line": 63,
+          "start_line": 123,
+          "end_line": 124,
           "lines": 2,
           "words": 9,
           "heading": "subprocess.run(cmd, check=True, capture_output=True)"
@@ -2597410,15 +2597418,15 @@
       "path": "src/xgraph_video/engine.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 5171,
-      "lines": 153,
-      "code_lines": 135,
+      "bytes": 5023,
+      "lines": 144,
+      "code_lines": 126,
       "blank_lines": 18,
       "blocks": 16,
       "words": 489,
       "unique_words": 152,
-      "characters": 5171,
-      "sha256": "fcbd196b8a3329f8b83192fe0a9035659b628fe274c2a6e776009f7a9601667d",
+      "characters": 5023,
+      "sha256": "b35e4b67be5393961628a115e956031164829988dae3f4aa28f18e4fa8d48531",
       "binary": false,
       "block_index": [
         {
@@ -2597496,55 +2597504,55 @@
         {
           "index": 10,
           "start_line": 52,
-          "end_line": 67,
-          "lines": 16,
+          "end_line": 66,
+          "lines": 15,
           "words": 59,
           "heading": "def __init__(self, config: EngineConfig):"
         },
         {
           "index": 11,
-          "start_line": 69,
-          "end_line": 80,
+          "start_line": 68,
+          "end_line": 79,
           "lines": 12,
           "words": 44,
           "heading": "def frame_plan(self) -> list[FramePlan]:"
         },
         {
           "index": 12,
-          "start_line": 82,
-          "end_line": 86,
-          "lines": 5,
+          "start_line": 81,
+          "end_line": 83,
+          "lines": 3,
           "words": 28,
           "heading": "def iter_frames(self) -> Iterator[tuple[FramePlan, Image.Image]]:"
         },
         {
           "index": 13,
-          "start_line": 88,
-          "end_line": 103,
+          "start_line": 85,
+          "end_line": 100,
           "lines": 16,
           "words": 54,
           "heading": "def render_frames("
         },
         {
           "index": 14,
-          "start_line": 105,
-          "end_line": 125,
-          "lines": 21,
+          "start_line": 102,
+          "end_line": 120,
+          "lines": 19,
           "words": 69,
           "heading": "def render_video("
         },
         {
           "index": 15,
-          "start_line": 127,
-          "end_line": 148,
-          "lines": 22,
+          "start_line": 122,
+          "end_line": 139,
+          "lines": 18,
           "words": 57,
           "heading": "def preview_spec(self) -> dict:"
         },
         {
           "index": 16,
-          "start_line": 150,
-          "end_line": 153,
+          "start_line": 141,
+          "end_line": 144,
           "lines": 4,
           "words": 19,
           "heading": "def write_preview_spec(self, path: str | Path) -> Path:"
@@ -2597555,15 +2597563,15 @@
       "path": "src/xgraph_video/renderer.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 14299,
-      "lines": 334,
-      "code_lines": 299,
+      "bytes": 14981,
+      "lines": 393,
+      "code_lines": 358,
       "blank_lines": 35,
       "blocks": 32,
       "words": 1327,
       "unique_words": 328,
-      "characters": 14291,
-      "sha256": "8f3f5904f12bf2532e1ee8104a8e2a9f657f6aff6481e5a7c1bc43935ff90d07",
+      "characters": 14973,
+      "sha256": "923d7a9cc870639af81e56d9e7a37293afbb6cf09feb1c1f22365aa44f3a4a16",
       "binary": false,
       "block_index": [
         {
@@ -2597681,143 +2597689,143 @@
         {
           "index": 15,
           "start_line": 84,
-          "end_line": 96,
-          "lines": 13,
+          "end_line": 98,
+          "lines": 15,
           "words": 63,
           "heading": "width: int = 1920"
         },
         {
           "index": 16,
-          "start_line": 98,
-          "end_line": 106,
+          "start_line": 100,
+          "end_line": 108,
           "lines": 9,
           "words": 38,
           "heading": "def __post_init__(self) -> None:"
         },
         {
           "index": 17,
-          "start_line": 108,
-          "end_line": 111,
+          "start_line": 110,
+          "end_line": 113,
           "lines": 4,
           "words": 24,
           "heading": "@property"
         },
         {
           "index": 18,
-          "start_line": 113,
-          "end_line": 129,
-          "lines": 17,
+          "start_line": 115,
+          "end_line": 132,
+          "lines": 18,
           "words": 94,
           "heading": "def _make_plasma(self) -> Image.Image:"
         },
         {
           "index": 19,
-          "start_line": 131,
-          "end_line": 133,
+          "start_line": 134,
+          "end_line": 136,
           "lines": 3,
           "words": 2,
           "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 20,
-          "start_line": 135,
-          "end_line": 158,
-          "lines": 24,
+          "start_line": 138,
+          "end_line": 176,
+          "lines": 39,
           "words": 106,
           "heading": "def _draw_ring(self, img: Image.Image, vt: float) -> None:"
         },
         {
           "index": 21,
-          "start_line": 160,
-          "end_line": 165,
+          "start_line": 178,
+          "end_line": 183,
           "lines": 6,
           "words": 29,
           "heading": "def _draw_door(self, img: Image.Image, open_amount: float, vt: float) -> None:"
         },
         {
           "index": 22,
-          "start_line": 167,
-          "end_line": 200,
-          "lines": 34,
+          "start_line": 185,
+          "end_line": 227,
+          "lines": 43,
           "words": 154,
           "heading": "panels = Image.new(\"RGBA\", (size, size), (0, 0, 0, 0))"
         },
         {
           "index": 23,
-          "start_line": 202,
-          "end_line": 246,
-          "lines": 45,
+          "start_line": 229,
+          "end_line": 275,
+          "lines": 47,
           "words": 152,
           "heading": "def _draw_hud(self, img: Image.Image, door: DoorStateResult, vt: float, real_s: float) -> None:"
         },
         {
           "index": 24,
-          "start_line": 248,
-          "end_line": 260,
-          "lines": 13,
+          "start_line": 277,
+          "end_line": 296,
+          "lines": 20,
           "words": 80,
           "heading": "def _draw_caption(self, img: Image.Image, vt: float, cues: list[Cue], real_s: float) -> None:"
         },
         {
           "index": 25,
-          "start_line": 262,
-          "end_line": 281,
-          "lines": 20,
+          "start_line": 298,
+          "end_line": 340,
+          "lines": 43,
           "words": 91,
           "heading": "def _draw_brand(self, img: Image.Image, vt: float) -> None:"
         },
         {
           "index": 26,
-          "start_line": 283,
-          "end_line": 283,
+          "start_line": 342,
+          "end_line": 342,
           "lines": 1,
           "words": 0,
           "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 27,
-          "start_line": 285,
-          "end_line": 298,
+          "start_line": 344,
+          "end_line": 357,
           "lines": 14,
           "words": 57,
           "heading": "def render("
         },
         {
           "index": 28,
-          "start_line": 300,
-          "end_line": 310,
-          "lines": 11,
+          "start_line": 359,
+          "end_line": 367,
+          "lines": 9,
           "words": 52,
           "heading": "cx, cy, r = self.aperture"
         },
         {
           "index": 29,
-          "start_line": 312,
-          "end_line": 313,
+          "start_line": 369,
+          "end_line": 370,
           "lines": 2,
           "words": 10,
           "heading": "self._draw_door(frame, door.open_amount, vt)"
         },
         {
           "index": 30,
-          "start_line": 315,
-          "end_line": 320,
-          "lines": 6,
+          "start_line": 372,
+          "end_line": 379,
+          "lines": 8,
           "words": 36,
           "heading": "# core glow burst on top of the ring while open"
         },
         {
           "index": 31,
-          "start_line": 322,
-          "end_line": 328,
+          "start_line": 381,
+          "end_line": 387,
           "lines": 7,
           "words": 35,
           "heading": "frame.alpha_composite(ember_particles(vt, w, h, color=CYAN))"
         },
         {
           "index": 32,
-          "start_line": 330,
-          "end_line": 334,
+          "start_line": 389,
+          "end_line": 393,
           "lines": 5,
           "words": 35,
           "heading": "# camera push-in: crop to centre, zoom 1.00 -> 1.14"
@@ -2597973,15 +2597981,15 @@
       "path": "src/xgraph_video/srt.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 1371,
-      "lines": 49,
-      "code_lines": 37,
+      "bytes": 1349,
+      "lines": 45,
+      "code_lines": 33,
       "blank_lines": 12,
       "blocks": 9,
       "words": 151,
       "unique_words": 60,
-      "characters": 1371,
-      "sha256": "7f3f073939e7ef497db26abfa8e969b5abd3d8ac9df3667144107d0f21dd5538",
+      "characters": 1349,
+      "sha256": "6a0752e6d649f5d510f59beb8644a3c8a62115c173e63073d03de2b6c445b222",
       "binary": false,
       "block_index": [
         {
@@ -2598011,47 +2598019,47 @@
         {
           "index": 4,
           "start_line": 9,
-          "end_line": 11,
-          "lines": 3,
+          "end_line": 9,
+          "lines": 1,
           "words": 4,
-          "heading": "_TS = re.compile("
+          "heading": "_TS = re.compile(r\"(?P<h>\\d{1,2}):(?P<m>\\d{2}):(?P<s>\\d{2})[,.](?P<ms>\\d{3})\")"
         },
         {
           "index": 5,
-          "start_line": 14,
-          "end_line": 16,
+          "start_line": 12,
+          "end_line": 14,
           "lines": 3,
           "words": 14,
           "heading": "@dataclass(frozen=True)"
         },
         {
           "index": 6,
-          "start_line": 18,
-          "end_line": 20,
+          "start_line": 16,
+          "end_line": 18,
           "lines": 3,
           "words": 6,
           "heading": "start_s: float"
         },
         {
           "index": 7,
-          "start_line": 23,
-          "end_line": 29,
-          "lines": 7,
+          "start_line": 21,
+          "end_line": 25,
+          "lines": 5,
           "words": 23,
           "heading": "def _ts_to_seconds(ts: str) -> float:"
         },
         {
           "index": 8,
-          "start_line": 32,
-          "end_line": 45,
+          "start_line": 28,
+          "end_line": 41,
           "lines": 14,
           "words": 66,
           "heading": "def parse_srt(text: str) -> list[Cue]:"
         },
         {
           "index": 9,
-          "start_line": 48,
-          "end_line": 49,
+          "start_line": 44,
+          "end_line": 45,
           "lines": 2,
           "words": 14,
           "heading": "def load_srt(path: str | Path) -> list[Cue]:"
@@ -2598240,15 +2598248,15 @@
       "path": "src/xgraph_video/xgraph.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 2392,
-      "lines": 78,
-      "code_lines": 61,
+      "bytes": 2370,
+      "lines": 76,
+      "code_lines": 59,
       "blank_lines": 17,
       "blocks": 16,
       "words": 248,
       "unique_words": 88,
-      "characters": 2390,
-      "sha256": "36173df8db656bbb0ef45c3c90d4d5e4ea3d089f18b9ed175c83fb3454c38880",
+      "characters": 2368,
+      "sha256": "7782571d9362c8aa63bfb47e3470e10de3b3ffc4eadf30eb5de987d351178742",
       "binary": false,
       "block_index": [
         {
@@ -2598374,8 +2598382,8 @@
         {
           "index": 16,
           "start_line": 72,
-          "end_line": 78,
-          "lines": 7,
+          "end_line": 76,
+          "lines": 5,
           "words": 32,
           "heading": "def normalized(self) -> \"XGraphCurve\":"
         }
@@ -2598459,15 +2598467,15 @@
       "path": "tests/test_agentic_grid.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 7535,
-      "lines": 195,
+      "bytes": 7536,
+      "lines": 196,
       "code_lines": 154,
-      "blank_lines": 41,
+      "blank_lines": 42,
       "blocks": 28,
       "words": 765,
       "unique_words": 259,
-      "characters": 7534,
-      "sha256": "27cbd7b0fc722aa987bf3352809ab8b93fbe6bccecd507874a88d4e03c8f7e1b",
+      "characters": 7535,
+      "sha256": "dcac338c6e26dadddc57fb81582aa83e9bc52aed444efd893a59c523db2b4c81",
       "binary": false,
       "block_index": [
         {
@@ -2598624,72 +2598632,72 @@
         },
         {
           "index": 20,
-          "start_line": 135,
-          "end_line": 136,
+          "start_line": 136,
+          "end_line": 137,
           "lines": 2,
           "words": 14,
           "heading": "class _Terminated(Exception):"
         },
         {
           "index": 21,
-          "start_line": 139,
-          "end_line": 140,
+          "start_line": 140,
+          "end_line": 141,
           "lines": 2,
           "words": 10,
           "heading": "def test_governance_authorized_action_is_audited(tmp_path):"
         },
         {
           "index": 22,
-          "start_line": 142,
-          "end_line": 152,
+          "start_line": 143,
+          "end_line": 153,
           "lines": 11,
           "words": 48,
           "heading": "ledger = tmp_path / \"ledger.jsonl\""
         },
         {
           "index": 23,
-          "start_line": 154,
-          "end_line": 157,
+          "start_line": 155,
+          "end_line": 158,
           "lines": 4,
           "words": 19,
           "heading": "record = json.loads(entries[0])"
         },
         {
           "index": 24,
-          "start_line": 160,
-          "end_line": 163,
+          "start_line": 161,
+          "end_line": 164,
           "lines": 4,
           "words": 21,
           "heading": "def test_governance_unauthorized_agent_is_blocked_and_logged(tmp_path):"
         },
         {
           "index": 25,
-          "start_line": 165,
-          "end_line": 175,
+          "start_line": 166,
+          "end_line": 176,
           "lines": 11,
           "words": 52,
           "heading": "unauth_log = tmp_path / \"unauthorized.jsonl\""
         },
         {
           "index": 26,
-          "start_line": 177,
-          "end_line": 182,
+          "start_line": 178,
+          "end_line": 183,
           "lines": 6,
           "words": 26,
           "heading": "lines = unauth_log.read_text(encoding=\"utf-8\").splitlines()"
         },
         {
           "index": 27,
-          "start_line": 185,
-          "end_line": 186,
+          "start_line": 186,
+          "end_line": 187,
           "lines": 2,
           "words": 8,
           "heading": "def test_orchestrator_routes_phases_through_control_plane(tmp_path):"
         },
         {
           "index": 28,
-          "start_line": 188,
-          "end_line": 195,
+          "start_line": 189,
+          "end_line": 196,
           "lines": 8,
           "words": 37,
           "heading": "orch = Orchestrator("
@@ -2600974,15 +2600982,15 @@
       "path": "tests/test_guard.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 2403,
-      "lines": 67,
-      "code_lines": 52,
+      "bytes": 2389,
+      "lines": 65,
+      "code_lines": 50,
       "blank_lines": 15,
       "blocks": 11,
       "words": 232,
       "unique_words": 75,
-      "characters": 2401,
-      "sha256": "f996f16ed2dd95a2010675bc97f03ac1b9a555f97435c773c695ed81ed7b4595",
+      "characters": 2387,
+      "sha256": "433262dce4141cb68689147387f0079a454b69665022598e49d57dc07dfa266e",
       "binary": false,
       "block_index": [
         {
@@ -2601052,23 +2601060,23 @@
         {
           "index": 9,
           "start_line": 32,
-          "end_line": 43,
-          "lines": 12,
+          "end_line": 41,
+          "lines": 10,
           "words": 56,
           "heading": "def test_guarded_write_blocked_in_read_only_mode(tmp_path, monkeypatch):"
         },
         {
           "index": 10,
-          "start_line": 46,
-          "end_line": 57,
+          "start_line": 44,
+          "end_line": 55,
           "lines": 12,
           "words": 31,
           "heading": "def test_guarded_write_blocks_protected_core_path(tmp_path, monkeypatch):"
         },
         {
           "index": 11,
-          "start_line": 60,
-          "end_line": 67,
+          "start_line": 58,
+          "end_line": 65,
           "lines": 8,
           "words": 37,
           "heading": "def test_is_write_allowed_reflects_read_only_mode(tmp_path, monkeypatch):"
@@ -2601771,15 +2601779,15 @@
       "path": "tests/test_open_compliance_stack.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 13325,
-      "lines": 395,
-      "code_lines": 326,
+      "bytes": 13265,
+      "lines": 392,
+      "code_lines": 323,
       "blank_lines": 69,
       "blocks": 42,
-      "words": 891,
-      "unique_words": 255,
-      "characters": 13321,
-      "sha256": "75c84015b12eaf20f582981cfa3540e4ad0a7c6e8cf97481c3c8b45247bcd1ff",
+      "words": 890,
+      "unique_words": 252,
+      "characters": 13261,
+      "sha256": "34b0d9f8f1c5e5c6a550e579f549c48df5997e9ce82228c18e4864053f7ccd35",
       "binary": false,
       "block_index": [
         {
@@ -2601817,303 +2601825,303 @@
         {
           "index": 5,
           "start_line": 9,
-          "end_line": 27,
-          "lines": 19,
-          "words": 31,
+          "end_line": 24,
+          "lines": 16,
+          "words": 28,
           "heading": "from compliance.open_compliance import ("
         },
         {
           "index": 6,
-          "start_line": 29,
-          "end_line": 31,
+          "start_line": 26,
+          "end_line": 28,
           "lines": 3,
           "words": 1,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 7,
-          "start_line": 33,
-          "end_line": 49,
+          "start_line": 30,
+          "end_line": 46,
           "lines": 17,
           "words": 75,
           "heading": "PACS_008_XML = \"\"\"<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
         },
         {
           "index": 8,
-          "start_line": 51,
-          "end_line": 61,
+          "start_line": 48,
+          "end_line": 58,
           "lines": 11,
           "words": 54,
           "heading": "CAMT_050_XML = \"\"\"<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
         },
         {
           "index": 9,
-          "start_line": 64,
-          "end_line": 70,
+          "start_line": 61,
+          "end_line": 67,
           "lines": 7,
           "words": 18,
           "heading": "@pytest.fixture"
         },
         {
           "index": 10,
-          "start_line": 73,
-          "end_line": 75,
+          "start_line": 70,
+          "end_line": 72,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 11,
-          "start_line": 78,
-          "end_line": 82,
+          "start_line": 75,
+          "end_line": 79,
           "lines": 5,
-          "words": 16,
+          "words": 18,
           "heading": "def test_tech_stack_has_five_layers():"
         },
         {
           "index": 12,
-          "start_line": 85,
-          "end_line": 89,
+          "start_line": 82,
+          "end_line": 86,
           "lines": 5,
           "words": 18,
           "heading": "def test_tech_stack_find_component():"
         },
         {
           "index": 13,
-          "start_line": 92,
-          "end_line": 94,
+          "start_line": 89,
+          "end_line": 91,
           "lines": 3,
           "words": 3,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 14,
-          "start_line": 97,
-          "end_line": 104,
+          "start_line": 94,
+          "end_line": 101,
           "lines": 8,
           "words": 16,
           "heading": "def test_product_id_chain_valid():"
         },
         {
           "index": 15,
-          "start_line": 107,
-          "end_line": 110,
+          "start_line": 104,
+          "end_line": 107,
           "lines": 4,
           "words": 18,
           "heading": "def test_product_id_chain_missing_isin():"
         },
         {
           "index": 16,
-          "start_line": 113,
-          "end_line": 115,
+          "start_line": 110,
+          "end_line": 112,
           "lines": 3,
           "words": 13,
           "heading": "def test_product_id_invalid_isin():"
         },
         {
           "index": 17,
-          "start_line": 118,
-          "end_line": 120,
+          "start_line": 115,
+          "end_line": 117,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 18,
-          "start_line": 123,
-          "end_line": 131,
+          "start_line": 120,
+          "end_line": 128,
           "lines": 9,
           "words": 34,
           "heading": "def test_parse_pacs008():"
         },
         {
           "index": 19,
-          "start_line": 134,
-          "end_line": 140,
+          "start_line": 131,
+          "end_line": 137,
           "lines": 7,
           "words": 26,
           "heading": "def test_parse_camt050():"
         },
         {
           "index": 20,
-          "start_line": 143,
-          "end_line": 145,
+          "start_line": 140,
+          "end_line": 142,
           "lines": 3,
           "words": 16,
           "heading": "def test_detect_and_parse():"
         },
         {
           "index": 21,
-          "start_line": 148,
-          "end_line": 150,
+          "start_line": 145,
+          "end_line": 147,
           "lines": 3,
           "words": 9,
           "heading": "def test_parse_invalid_xml():"
         },
         {
           "index": 22,
-          "start_line": 153,
-          "end_line": 155,
+          "start_line": 150,
+          "end_line": 152,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 23,
-          "start_line": 158,
-          "end_line": 172,
+          "start_line": 155,
+          "end_line": 169,
           "lines": 15,
           "words": 37,
           "heading": "def test_cdm_from_payment_instruction():"
         },
         {
           "index": 24,
-          "start_line": 175,
-          "end_line": 180,
+          "start_line": 172,
+          "end_line": 177,
           "lines": 6,
           "words": 24,
           "heading": "def test_cdm_rejects_unsupported_currency():"
         },
         {
           "index": 25,
-          "start_line": 183,
-          "end_line": 185,
+          "start_line": 180,
+          "end_line": 182,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 26,
-          "start_line": 188,
-          "end_line": 199,
+          "start_line": 185,
+          "end_line": 196,
           "lines": 12,
           "words": 27,
           "heading": "def test_compliance_gate_allows_valid(kyc_registry):"
         },
         {
           "index": 27,
-          "start_line": 202,
-          "end_line": 214,
+          "start_line": 199,
+          "end_line": 211,
           "lines": 13,
           "words": 34,
           "heading": "def test_compliance_gate_rejects_unverified_receiver(kyc_registry):"
         },
         {
           "index": 28,
-          "start_line": 217,
-          "end_line": 230,
+          "start_line": 214,
+          "end_line": 227,
           "lines": 14,
           "words": 41,
           "heading": "def test_compliance_gate_rejects_sanctioned(kyc_registry):"
         },
         {
           "index": 29,
-          "start_line": 233,
-          "end_line": 247,
+          "start_line": 230,
+          "end_line": 244,
           "lines": 15,
           "words": 34,
           "heading": "def test_compliance_gate_rejects_mica_violation(kyc_registry):"
         },
         {
           "index": 30,
-          "start_line": 250,
-          "end_line": 252,
+          "start_line": 247,
+          "end_line": 249,
           "lines": 3,
           "words": 2,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 31,
-          "start_line": 255,
-          "end_line": 271,
+          "start_line": 252,
+          "end_line": 268,
           "lines": 17,
           "words": 45,
           "heading": "def test_jurisdiction_pipeline_allows_valid():"
         },
         {
           "index": 32,
-          "start_line": 274,
-          "end_line": 289,
+          "start_line": 271,
+          "end_line": 286,
           "lines": 16,
           "words": 37,
           "heading": "def test_jurisdiction_pipeline_rejects_mica():"
         },
         {
           "index": 33,
-          "start_line": 292,
-          "end_line": 306,
+          "start_line": 289,
+          "end_line": 303,
           "lines": 15,
           "words": 33,
           "heading": "def test_jurisdiction_pipeline_rejects_missing_kyc():"
         },
         {
           "index": 34,
-          "start_line": 309,
-          "end_line": 311,
+          "start_line": 306,
+          "end_line": 308,
           "lines": 3,
           "words": 7,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 35,
-          "start_line": 314,
-          "end_line": 325,
+          "start_line": 311,
+          "end_line": 322,
           "lines": 12,
           "words": 27,
           "heading": "def test_e2e_lifecycle_full():"
         },
         {
           "index": 36,
-          "start_line": 327,
-          "end_line": 329,
+          "start_line": 324,
+          "end_line": 326,
           "lines": 3,
           "words": 11,
           "heading": "# Schritt 2: ISO 20022 pacs.008 parsen"
         },
         {
           "index": 37,
-          "start_line": 331,
-          "end_line": 341,
+          "start_line": 328,
+          "end_line": 338,
           "lines": 11,
           "words": 25,
           "heading": "# Schritt 3: In CDM-Objekt umwandeln"
         },
         {
           "index": 38,
-          "start_line": 343,
-          "end_line": 356,
+          "start_line": 340,
+          "end_line": 353,
           "lines": 14,
           "words": 33,
           "heading": "# Schritt 4: Compliance Gate prüfen"
         },
         {
           "index": 39,
-          "start_line": 358,
-          "end_line": 372,
+          "start_line": 355,
+          "end_line": 369,
           "lines": 15,
           "words": 36,
           "heading": "# Schritt 5: Jurisdiction Pipeline validieren"
         },
         {
           "index": 40,
-          "start_line": 374,
-          "end_line": 375,
+          "start_line": 371,
+          "end_line": 372,
           "lines": 2,
           "words": 8,
           "heading": "# Settlement freigegeben"
         },
         {
           "index": 41,
-          "start_line": 378,
-          "end_line": 381,
+          "start_line": 375,
+          "end_line": 378,
           "lines": 4,
           "words": 17,
           "heading": "def test_e2e_lifecycle_rejected_at_gate():"
         },
         {
           "index": 42,
-          "start_line": 383,
-          "end_line": 395,
+          "start_line": 380,
+          "end_line": 392,
           "lines": 13,
           "words": 37,
           "heading": "# Leere Registry -> niemand ist KYC-verifiziert"
@@ -2602293,15 +2602301,15 @@
       "path": "tests/test_restore.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 3158,
-      "lines": 88,
-      "code_lines": 68,
+      "bytes": 3084,
+      "lines": 81,
+      "code_lines": 61,
       "blank_lines": 20,
       "blocks": 17,
-      "words": 344,
-      "unique_words": 119,
-      "characters": 3156,
-      "sha256": "27c5f9758c50f94473e5e9ef22b02552b6650c11199f97de60dd346b2fe3dd43",
+      "words": 342,
+      "unique_words": 118,
+      "characters": 3082,
+      "sha256": "487dd6af815dc86b5215d1041d099f90900dce0c270ceacf011bec54598034af",
       "binary": false,
       "block_index": [
         {
@@ -2602355,87 +2602363,87 @@
         {
           "index": 7,
           "start_line": 19,
-          "end_line": 23,
-          "lines": 5,
-          "words": 12,
-          "heading": "import shutil"
+          "end_line": 22,
+          "lines": 4,
+          "words": 10,
+          "heading": "import subprocess"
         },
         {
           "index": 8,
-          "start_line": 25,
-          "end_line": 25,
+          "start_line": 24,
+          "end_line": 24,
           "lines": 1,
           "words": 6,
           "heading": "REPO_ROOT = Path(__file__).resolve().parent.parent"
         },
         {
           "index": 9,
-          "start_line": 28,
-          "end_line": 31,
-          "lines": 4,
+          "start_line": 27,
+          "end_line": 28,
+          "lines": 2,
           "words": 22,
           "heading": "def _run(cmd: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:"
         },
         {
           "index": 10,
-          "start_line": 34,
-          "end_line": 38,
+          "start_line": 31,
+          "end_line": 35,
           "lines": 5,
           "words": 26,
           "heading": "def _repo_root() -> Path:"
         },
         {
           "index": 11,
-          "start_line": 41,
-          "end_line": 46,
+          "start_line": 38,
+          "end_line": 43,
           "lines": 6,
           "words": 25,
           "heading": "def test_restore_from_bundle() -> None:"
         },
         {
           "index": 12,
-          "start_line": 48,
-          "end_line": 51,
+          "start_line": 45,
+          "end_line": 48,
           "lines": 4,
           "words": 30,
           "heading": "# 1. Create a bundle of all refs."
         },
         {
           "index": 13,
-          "start_line": 53,
-          "end_line": 58,
-          "lines": 6,
+          "start_line": 50,
+          "end_line": 53,
+          "lines": 4,
           "words": 28,
           "heading": "# 2. Verify the bundle is complete."
         },
         {
           "index": 14,
-          "start_line": 60,
-          "end_line": 64,
+          "start_line": 55,
+          "end_line": 59,
           "lines": 5,
           "words": 32,
           "heading": "# 3. Clone the bundle into a fresh directory."
         },
         {
           "index": 15,
-          "start_line": 66,
-          "end_line": 73,
-          "lines": 8,
+          "start_line": 61,
+          "end_line": 66,
+          "lines": 6,
           "words": 36,
           "heading": "# 4. Core anchor must PASS on the restored tree."
         },
         {
           "index": 16,
-          "start_line": 75,
-          "end_line": 83,
+          "start_line": 68,
+          "end_line": 76,
           "lines": 9,
           "words": 38,
           "heading": "# 5. Full-tree provenance must verify on the restored tree."
         },
         {
           "index": 17,
-          "start_line": 86,
-          "end_line": 88,
+          "start_line": 79,
+          "end_line": 81,
           "lines": 3,
           "words": 13,
           "heading": "if __name__ == \"__main__\":"
@@ -2603596,15 +2603604,15 @@
       "path": "tests/test_xgraph_video.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 4992,
-      "lines": 140,
-      "code_lines": 112,
+      "bytes": 4989,
+      "lines": 141,
+      "code_lines": 113,
       "blank_lines": 28,
       "blocks": 23,
       "words": 398,
       "unique_words": 104,
-      "characters": 4992,
-      "sha256": "cfa31f3f9788c6d55e050e9afdaaaf86b1562e01f1d3e4d4f0f12d3a58f46db5",
+      "characters": 4989,
+      "sha256": "34fccf393fa471379cbc5e1acc8ced5ad79a5ea0b0ab93f7ede35e5da349171b",
       "binary": false,
       "block_index": [
         {
@@ -2603698,95 +2603706,95 @@
         {
           "index": 12,
           "start_line": 50,
-          "end_line": 54,
-          "lines": 5,
+          "end_line": 55,
+          "lines": 6,
           "words": 15,
           "heading": "def test_remap_holds_end(self) -> None:"
         },
         {
           "index": 13,
-          "start_line": 57,
-          "end_line": 58,
+          "start_line": 58,
+          "end_line": 59,
           "lines": 2,
           "words": 3,
           "heading": "class TestDoorController:"
         },
         {
           "index": 14,
-          "start_line": 60,
-          "end_line": 66,
+          "start_line": 61,
+          "end_line": 67,
           "lines": 7,
           "words": 40,
           "heading": "def test_states(self) -> None:"
         },
         {
           "index": 15,
-          "start_line": 68,
-          "end_line": 74,
+          "start_line": 69,
+          "end_line": 75,
           "lines": 7,
           "words": 23,
           "heading": "def test_open_amount_bounds(self) -> None:"
         },
         {
           "index": 16,
-          "start_line": 77,
-          "end_line": 78,
+          "start_line": 78,
+          "end_line": 79,
           "lines": 2,
           "words": 4,
           "heading": "class TestSampler:"
         },
         {
           "index": 17,
-          "start_line": 80,
-          "end_line": 84,
+          "start_line": 81,
+          "end_line": 85,
           "lines": 5,
           "words": 19,
           "heading": "def test_normal_full_fps(self) -> None:"
         },
         {
           "index": 18,
-          "start_line": 86,
-          "end_line": 91,
+          "start_line": 87,
+          "end_line": 92,
           "lines": 6,
           "words": 23,
           "heading": "def test_interval_repeats(self) -> None:"
         },
         {
           "index": 19,
-          "start_line": 93,
-          "end_line": 98,
+          "start_line": 94,
+          "end_line": 99,
           "lines": 6,
           "words": 17,
           "heading": "def test_variable_count(self) -> None:"
         },
         {
           "index": 20,
-          "start_line": 101,
-          "end_line": 110,
+          "start_line": 102,
+          "end_line": 111,
           "lines": 10,
           "words": 28,
           "heading": "class TestSrt:"
         },
         {
           "index": 21,
-          "start_line": 113,
-          "end_line": 127,
+          "start_line": 114,
+          "end_line": 128,
           "lines": 15,
           "words": 35,
           "heading": "class TestEngine:"
         },
         {
           "index": 22,
-          "start_line": 129,
-          "end_line": 134,
+          "start_line": 130,
+          "end_line": 135,
           "lines": 6,
           "words": 24,
           "heading": "def test_preview_spec_shape(self) -> None:"
         },
         {
           "index": 23,
-          "start_line": 136,
-          "end_line": 140,
+          "start_line": 137,
+          "end_line": 141,
           "lines": 5,
           "words": 23,
           "heading": "def test_renders_a_frame(self) -> None:"
@@ -2603910,15 +2603918,15 @@
       "path": "tools/anchor_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 7764,
-      "lines": 222,
-      "code_lines": 190,
+      "bytes": 7794,
+      "lines": 226,
+      "code_lines": 194,
       "blank_lines": 32,
       "blocks": 26,
       "words": 791,
       "unique_words": 234,
-      "characters": 7762,
-      "sha256": "1242bc9e82784eb848b064a4568b76eff35343ee74924b11ed576e3e4d011960",
+      "characters": 7792,
+      "sha256": "f646264f3e7407acdb7ab4d6f2f25e3f7f041dae7645ee7c9b05ee874078d8c6",
       "binary": false,
       "block_index": [
         {
@@ -2604108,23 +2604116,23 @@
         {
           "index": 24,
           "start_line": 177,
-          "end_line": 198,
-          "lines": 22,
+          "end_line": 202,
+          "lines": 26,
           "words": 96,
           "heading": "anchor = {"
         },
         {
           "index": 25,
-          "start_line": 201,
-          "end_line": 218,
+          "start_line": 205,
+          "end_line": 222,
           "lines": 18,
           "words": 68,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 26,
-          "start_line": 221,
-          "end_line": 222,
+          "start_line": 225,
+          "end_line": 226,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2604321,15 +2604329,15 @@
       "path": "tools/build_complete.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 10440,
-      "lines": 248,
-      "code_lines": 209,
+      "bytes": 10482,
+      "lines": 254,
+      "code_lines": 215,
       "blank_lines": 39,
       "blocks": 31,
       "words": 1136,
       "unique_words": 386,
-      "characters": 10430,
-      "sha256": "91eff7a41e5fc174be740b3f86d04a9480e9e38579e8260275e72a1ba79eb388",
+      "characters": 10472,
+      "sha256": "c2b95991531e36922114f396fa3c40e640adc5fffe3c7f4d7352240db0119eba",
       "binary": false,
       "block_index": [
         {
@@ -2604391,191 +2604399,191 @@
         {
           "index": 8,
           "start_line": 31,
-          "end_line": 62,
-          "lines": 32,
+          "end_line": 64,
+          "lines": 34,
           "words": 139,
           "heading": "def _write_complete_html(docs_dir: Path, report: dict[str, Any]) -> None:"
         },
         {
           "index": 9,
-          "start_line": 65,
-          "end_line": 99,
+          "start_line": 67,
+          "end_line": 101,
           "lines": 35,
           "words": 150,
           "heading": "def _write_audit_html(docs_dir: Path, report: dict[str, Any]) -> None:"
         },
         {
           "index": 10,
-          "start_line": 102,
-          "end_line": 104,
+          "start_line": 104,
+          "end_line": 106,
           "lines": 3,
           "words": 13,
           "heading": "def _write_source_manifest(docs_dir: Path) -> None:"
         },
         {
           "index": 11,
-          "start_line": 106,
-          "end_line": 106,
+          "start_line": 108,
+          "end_line": 108,
           "lines": 1,
           "words": 3,
           "heading": "Generated at {_now()}."
         },
         {
           "index": 12,
-          "start_line": 108,
-          "end_line": 108,
+          "start_line": 110,
+          "end_line": 110,
           "lines": 1,
           "words": 2,
           "heading": "## Included Sources"
         },
         {
           "index": 13,
-          "start_line": 110,
-          "end_line": 123,
+          "start_line": 112,
+          "end_line": 125,
           "lines": 14,
           "words": 92,
           "heading": "- AI Fraternity Network whitepaper (domain model in"
         },
         {
           "index": 14,
-          "start_line": 125,
-          "end_line": 125,
+          "start_line": 127,
+          "end_line": 127,
           "lines": 1,
           "words": 2,
           "heading": "## Module Mapping"
         },
         {
           "index": 15,
-          "start_line": 127,
-          "end_line": 138,
+          "start_line": 129,
+          "end_line": 140,
           "lines": 12,
           "words": 146,
           "heading": "| Source | Module | Description |"
         },
         {
           "index": 16,
-          "start_line": 140,
-          "end_line": 140,
+          "start_line": 142,
+          "end_line": 142,
           "lines": 1,
           "words": 1,
           "heading": "## Notes"
         },
         {
           "index": 17,
-          "start_line": 142,
-          "end_line": 146,
-          "lines": 5,
+          "start_line": 144,
+          "end_line": 150,
+          "lines": 7,
           "words": 36,
           "heading": "- No proprietary or classified material is embedded."
         },
         {
           "index": 18,
-          "start_line": 149,
-          "end_line": 151,
+          "start_line": 153,
+          "end_line": 155,
           "lines": 3,
           "words": 13,
           "heading": "def _write_decision_log(logs_dir: Path) -> None:"
         },
         {
           "index": 19,
-          "start_line": 153,
-          "end_line": 153,
+          "start_line": 157,
+          "end_line": 157,
           "lines": 1,
           "words": 3,
           "heading": "Last updated: {_now()}."
         },
         {
           "index": 20,
-          "start_line": 155,
-          "end_line": 159,
+          "start_line": 159,
+          "end_line": 163,
           "lines": 5,
           "words": 32,
           "heading": "1. **Consolidate child deliverables**"
         },
         {
           "index": 21,
-          "start_line": 161,
-          "end_line": 164,
+          "start_line": 165,
+          "end_line": 168,
           "lines": 4,
           "words": 44,
           "heading": "2. **Integrate API credentials and connectors**"
         },
         {
           "index": 22,
-          "start_line": 166,
-          "end_line": 169,
+          "start_line": 170,
+          "end_line": 173,
           "lines": 4,
           "words": 28,
           "heading": "3. **Wire new modules into CompleteBuild**"
         },
         {
           "index": 23,
-          "start_line": 171,
-          "end_line": 180,
+          "start_line": 175,
+          "end_line": 184,
           "lines": 10,
           "words": 68,
           "heading": "4. **Add the Finance Datapipe (Atomic Code Projector)**"
         },
         {
           "index": 24,
-          "start_line": 182,
-          "end_line": 185,
+          "start_line": 186,
+          "end_line": 189,
           "lines": 4,
           "words": 29,
           "heading": "5. **Regenerate build artefacts**"
         },
         {
           "index": 25,
-          "start_line": 187,
-          "end_line": 189,
+          "start_line": 191,
+          "end_line": 193,
           "lines": 3,
           "words": 15,
           "heading": "6. **Validation**"
         },
         {
           "index": 26,
-          "start_line": 191,
-          "end_line": 201,
-          "lines": 11,
+          "start_line": 195,
+          "end_line": 207,
+          "lines": 13,
           "words": 64,
           "heading": "7. **Regenerate HCR-FA core reference anchor (2026-10-09)**"
         },
         {
           "index": 27,
-          "start_line": 204,
-          "end_line": 216,
+          "start_line": 210,
+          "end_line": 222,
           "lines": 13,
           "words": 43,
           "heading": "def _sync_deploy_index(project_root: Path) -> None:"
         },
         {
           "index": 28,
-          "start_line": 219,
-          "end_line": 224,
+          "start_line": 225,
+          "end_line": 230,
           "lines": 6,
           "words": 33,
           "heading": "def generate_docs(project_root: Path, report: dict[str, Any]) -> None:"
         },
         {
           "index": 29,
-          "start_line": 226,
-          "end_line": 230,
+          "start_line": 232,
+          "end_line": 236,
           "lines": 5,
           "words": 12,
           "heading": "_write_complete_html(docs_dir, report)"
         },
         {
           "index": 30,
-          "start_line": 233,
-          "end_line": 244,
+          "start_line": 239,
+          "end_line": 250,
           "lines": 12,
           "words": 55,
           "heading": "def main(project_root: Path | None = None) -> Path:"
         },
         {
           "index": 31,
-          "start_line": 247,
-          "end_line": 248,
+          "start_line": 253,
+          "end_line": 254,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2604748,15 +2604756,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4268,
+      "bytes": 4264,
       "lines": 110,
       "code_lines": 101,
       "blank_lines": 9,
       "blocks": 7,
       "words": 420,
       "unique_words": 204,
-      "characters": 4267,
-      "sha256": "140dc86f133b0a21bc9333c8472bdc3a3cc54ea4b113bc7f2dd00e17ab8fa600",
+      "characters": 4263,
+      "sha256": "fe5e74e5b138fc822540e54e2c0170abea44eda120bc0791a1e86bd2166d8f89",
       "binary": false,
       "block_index": [
         {
@@ -2605361,15 +2605369,15 @@
       "path": "tools/index_builder.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 14030,
-      "lines": 481,
-      "code_lines": 432,
+      "bytes": 14016,
+      "lines": 479,
+      "code_lines": 430,
       "blank_lines": 49,
       "blocks": 37,
       "words": 1388,
       "unique_words": 368,
-      "characters": 14002,
-      "sha256": "405806b5168dcc67887d7f341e11b2e4abcf4cb1a9705ff3b31bda8686c480b3",
+      "characters": 13988,
+      "sha256": "b8fc32c56f45a30481e3e4d1c35801dd7b0b7c0277198a975c05f2057458d140",
       "binary": false,
       "block_index": [
         {
@@ -2605543,127 +2605551,127 @@
         {
           "index": 22,
           "start_line": 192,
-          "end_line": 209,
-          "lines": 18,
+          "end_line": 207,
+          "lines": 16,
           "words": 70,
           "heading": "Uses ``git ls-files --ignored --exclude-standard`` so that test"
         },
         {
           "index": 23,
-          "start_line": 212,
-          "end_line": 226,
+          "start_line": 210,
+          "end_line": 224,
           "lines": 15,
           "words": 53,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 24,
-          "start_line": 229,
-          "end_line": 232,
+          "start_line": 227,
+          "end_line": 230,
           "lines": 4,
           "words": 17,
           "heading": "def _blocks(lines: list[str]) -> list[BlockEntry]:"
         },
         {
           "index": 25,
-          "start_line": 234,
-          "end_line": 248,
+          "start_line": 232,
+          "end_line": 246,
           "lines": 15,
           "words": 39,
           "heading": "def flush(end_line: int) -> None:"
         },
         {
           "index": 26,
-          "start_line": 250,
-          "end_line": 262,
+          "start_line": 248,
+          "end_line": 260,
           "lines": 13,
           "words": 40,
           "heading": "for number, line in enumerate(lines, start=1):"
         },
         {
           "index": 27,
-          "start_line": 265,
-          "end_line": 278,
+          "start_line": 263,
+          "end_line": 276,
           "lines": 14,
           "words": 45,
           "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
         },
         {
           "index": 28,
-          "start_line": 280,
-          "end_line": 295,
+          "start_line": 278,
+          "end_line": 293,
           "lines": 16,
           "words": 28,
           "heading": "if not is_text:"
         },
         {
           "index": 29,
-          "start_line": 297,
-          "end_line": 318,
+          "start_line": 295,
+          "end_line": 316,
           "lines": 22,
           "words": 84,
           "heading": "lines = text.splitlines()"
         },
         {
           "index": 30,
-          "start_line": 321,
-          "end_line": 333,
+          "start_line": 319,
+          "end_line": 331,
           "lines": 13,
           "words": 62,
           "heading": "def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:"
         },
         {
           "index": 31,
-          "start_line": 336,
-          "end_line": 356,
+          "start_line": 334,
+          "end_line": 354,
           "lines": 21,
           "words": 128,
           "heading": "def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:"
         },
         {
           "index": 32,
-          "start_line": 359,
-          "end_line": 435,
+          "start_line": 357,
+          "end_line": 433,
           "lines": 77,
           "words": 239,
           "heading": "def _markdown(index: RepositoryIndex) -> str:"
         },
         {
           "index": 33,
-          "start_line": 438,
-          "end_line": 448,
+          "start_line": 436,
+          "end_line": 446,
           "lines": 11,
           "words": 52,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 34,
-          "start_line": 450,
-          "end_line": 453,
+          "start_line": 448,
+          "end_line": 451,
           "lines": 4,
           "words": 22,
           "heading": "root = Path(args.root).resolve()"
         },
         {
           "index": 35,
-          "start_line": 455,
-          "end_line": 467,
+          "start_line": 453,
+          "end_line": 465,
           "lines": 13,
           "words": 51,
           "heading": "json_path = root / \"docs\" / \"index.json\""
         },
         {
           "index": 36,
-          "start_line": 469,
-          "end_line": 477,
+          "start_line": 467,
+          "end_line": 475,
           "lines": 9,
           "words": 33,
           "heading": "json_path.parent.mkdir(parents=True, exist_ok=True)"
         },
         {
           "index": 37,
-          "start_line": 480,
-          "end_line": 481,
+          "start_line": 478,
+          "end_line": 479,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2605674,15 +2605682,15 @@
       "path": "tools/provenance.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 12057,
-      "lines": 354,
-      "code_lines": 305,
+      "bytes": 12043,
+      "lines": 352,
+      "code_lines": 303,
       "blank_lines": 49,
       "blocks": 36,
       "words": 1206,
       "unique_words": 342,
-      "characters": 12050,
-      "sha256": "7211a0760b29a8bc1d99203a318e7cc7528dd4a8a2fce934ab093683959d48d4",
+      "characters": 12036,
+      "sha256": "c00da19f3660248f333498ef0ea4c83c2a3673ce46102ef8ae0631919f8ab6bd",
       "binary": false,
       "block_index": [
         {
@@ -2605840,135 +2605848,135 @@
         {
           "index": 20,
           "start_line": 125,
-          "end_line": 142,
-          "lines": 18,
+          "end_line": 140,
+          "lines": 16,
           "words": 71,
           "heading": "Uses ``git ls-files --ignored --exclude-standard -o`` so that test"
         },
         {
           "index": 21,
-          "start_line": 145,
-          "end_line": 159,
+          "start_line": 143,
+          "end_line": 157,
           "lines": 15,
           "words": 53,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 22,
-          "start_line": 162,
-          "end_line": 168,
+          "start_line": 160,
+          "end_line": 166,
           "lines": 7,
           "words": 27,
           "heading": "def _leaf(path: str, payload: bytes) -> bytes:"
         },
         {
           "index": 23,
-          "start_line": 171,
-          "end_line": 187,
+          "start_line": 169,
+          "end_line": 185,
           "lines": 17,
           "words": 70,
           "heading": "def merkle_root(leaves: list[bytes]) -> str:"
         },
         {
           "index": 24,
-          "start_line": 190,
-          "end_line": 205,
+          "start_line": 188,
+          "end_line": 203,
           "lines": 16,
           "words": 61,
           "heading": "def build_provenance(root: Path, produced_on: date | None = None) -> Provenance:"
         },
         {
           "index": 25,
-          "start_line": 207,
-          "end_line": 219,
+          "start_line": 205,
+          "end_line": 217,
           "lines": 13,
           "words": 43,
           "heading": "root_hash = merkle_root(leaves)"
         },
         {
           "index": 26,
-          "start_line": 222,
-          "end_line": 234,
+          "start_line": 220,
+          "end_line": 232,
           "lines": 13,
           "words": 44,
           "heading": "def _identity_payload(record: Provenance) -> str:"
         },
         {
           "index": 27,
-          "start_line": 237,
-          "end_line": 243,
+          "start_line": 235,
+          "end_line": 241,
           "lines": 7,
           "words": 27,
           "heading": "def _manifest_payload(record: Provenance) -> str:"
         },
         {
           "index": 28,
-          "start_line": 246,
-          "end_line": 286,
+          "start_line": 244,
+          "end_line": 284,
           "lines": 41,
           "words": 166,
           "heading": "def _markdown(record: Provenance) -> str:"
         },
         {
           "index": 29,
-          "start_line": 289,
-          "end_line": 294,
+          "start_line": 287,
+          "end_line": 292,
           "lines": 6,
           "words": 32,
           "heading": "def _verify(root: Path) -> int:"
         },
         {
           "index": 30,
-          "start_line": 296,
-          "end_line": 298,
+          "start_line": 294,
+          "end_line": 296,
           "lines": 3,
           "words": 18,
           "heading": "committed = json.loads(identity_path.read_text(encoding=\"utf-8\"))"
         },
         {
           "index": 31,
-          "start_line": 300,
-          "end_line": 317,
+          "start_line": 298,
+          "end_line": 315,
           "lines": 18,
           "words": 80,
           "heading": "if current.merkle_root != committed[\"merkle_root\"]:"
         },
         {
           "index": 32,
-          "start_line": 319,
-          "end_line": 321,
+          "start_line": 317,
+          "end_line": 319,
           "lines": 3,
           "words": 13,
           "heading": "print(\"provenance verified: {}\".format(current.production_id))"
         },
         {
           "index": 33,
-          "start_line": 324,
-          "end_line": 335,
+          "start_line": 322,
+          "end_line": 333,
           "lines": 12,
           "words": 55,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 34,
-          "start_line": 337,
-          "end_line": 338,
+          "start_line": 335,
+          "end_line": 336,
           "lines": 2,
           "words": 6,
           "heading": "if args.verify:"
         },
         {
           "index": 35,
-          "start_line": 340,
-          "end_line": 350,
+          "start_line": 338,
+          "end_line": 348,
           "lines": 11,
           "words": 67,
           "heading": "produced_on = date.fromisoformat(args.date) if args.date else None"
         },
         {
           "index": 36,
-          "start_line": 353,
-          "end_line": 354,
+          "start_line": 351,
+          "end_line": 352,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

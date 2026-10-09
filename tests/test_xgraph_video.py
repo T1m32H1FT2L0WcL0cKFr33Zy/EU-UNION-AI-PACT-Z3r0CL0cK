@@ -48,8 +48,9 @@ class TestTimeMapper:
         assert m.virtual_time(5.0) == pytest.approx(0.5)
 
     def test_remap_holds_end(self) -> None:
-        c = XGraphCurve([KeyPoint(0.0, 0.0, "linear"), KeyPoint(0.9, 1.0, "hold"),
-                         KeyPoint(1.0, 1.0)])
+        c = XGraphCurve(
+            [KeyPoint(0.0, 0.0, "linear"), KeyPoint(0.9, 1.0, "hold"), KeyPoint(1.0, 1.0)]
+        )
         m = TimeMapper(c, 10.0)
         assert m.virtual_time(9.5) == pytest.approx(1.0)
 
