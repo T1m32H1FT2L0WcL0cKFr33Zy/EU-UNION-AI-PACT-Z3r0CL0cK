@@ -89,3 +89,24 @@ PYTHONPATH=src uvicorn finance.api:app --host 0.0.0.0 --port 8000
 ```
 
 Integration and cloud deployment: `docs/open_banking_platform_de.md`.
+
+## neimo. Regulatory Knowledge Binding (k-ID)
+
+`mcp/neimo_client.py` is a streamable-HTTP MCP client for the neimo.
+regulatory research server (children's online safety, 200+ markets,
+practitioner-reviewed, cited). It is the **Regulatory Knowledge Binding**
+layer of the Jurisdiction Integration Fabric: a swappable docking point the
+rest of the architecture plugs into.
+
+```bash
+export NEIMO_API_KEY=nmcp_...          # from .env — never commit it
+python mcp/neimo_client.py list-tools
+python mcp/neimo_client.py call discover_sections market=BR
+python mcp/neimo_client.py call lookup_regulation market=BR domain=parental-consent
+python mcp/build_neimo_index.py        # rebuild research/neimo/INDEX.md
+```
+
+Every call is appended to `research/neimo/calls.jsonl` (audit trail for the
+100-request trial budget). Docs: `docs/neimo/MASTERPLAN.md`,
+`research/neimo/INDEX.md` (complete content index), `research/neimo/RESEARCH.md`
+(pilot research request, fully cited).
