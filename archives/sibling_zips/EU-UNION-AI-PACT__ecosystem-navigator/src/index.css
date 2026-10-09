@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 98%; /* Helles Glas */
+    --foreground: 210 20% 20%;
+    --glass-bg: rgba(255,255,255,0.7);
+    --glass-blur: 16px;
+    --glass-border: 1px solid rgba(255,255,255,0.3);
+    --glow-primary: 0 0 40px hsl(45 90% 55% / 0.25);
+
+    --card: 220 18% 8%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 45 90% 55%;
+    --primary-foreground: 220 20% 4%;
+
+    --secondary: 220 15% 14%;
+    --secondary-foreground: 210 20% 85%;
+
+    --muted: 220 15% 12%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 200 80% 50%;
+    --accent-foreground: 220 20% 4%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 15% 16%;
+    --input: 220 15% 16%;
+    --ring: 45 90% 55%;
+
+    --radius: 0.75rem;
+
+    /* Ecosystem cluster colors */
+    --cluster-infra: 210 85% 55%;
+    --cluster-finance: 45 90% 55%;
+    --cluster-tech: 185 75% 50%;
+    --cluster-governance: 145 65% 45%;
+    --cluster-research: 270 60% 60%;
+    --cluster-dev: 25 85% 55%;
+
+    /* Glows */
+    --glow-primary: 0 0 40px hsl(45 90% 55% / 0.15);
+    --glow-infra: 0 0 30px hsl(210 85% 55% / 0.2);
+    --glow-finance: 0 0 30px hsl(45 90% 55% / 0.2);
+    --glow-tech: 0 0 30px hsl(185 75% 50% / 0.2);
+    --glow-governance: 0 0 30px hsl(145 65% 45% / 0.2);
+    --glow-research: 0 0 30px hsl(270 60% 60% / 0.2);
+    --glow-dev: 0 0 30px hsl(25 85% 55% / 0.2);
+
+    --sidebar-background: 220 18% 6%;
+    --sidebar-foreground: 210 20% 85%;
+    --sidebar-primary: 45 90% 55%;
+    --sidebar-primary-foreground: 220 20% 4%;
+    --sidebar-accent: 220 15% 14%;
+    --sidebar-accent-foreground: 210 20% 85%;
+    --sidebar-border: 220 15% 16%;
+    --sidebar-ring: 45 90% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Radial grid lines */
+.radial-grid {
+  background-image:
+    radial-gradient(circle at center, hsl(var(--border)) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Pulse animation for center hub */
+@keyframes hub-pulse {
+  0%, 100% { box-shadow: 0 0 20px hsl(45 90% 55% / 0.3), 0 0 60px hsl(45 90% 55% / 0.1); }
+  50% { box-shadow: 0 0 30px hsl(45 90% 55% / 0.5), 0 0 80px hsl(45 90% 55% / 0.2); }
+}
+
+.hub-glow {
+  animation: hub-pulse 3s ease-in-out infinite;
+}
+
+/* Orbit ring animation */
+@keyframes orbit-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}

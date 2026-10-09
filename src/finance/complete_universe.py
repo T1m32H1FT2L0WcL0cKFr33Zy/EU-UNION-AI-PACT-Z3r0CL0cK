@@ -22,6 +22,7 @@ from .bridge import HnossComplianceBridge
 from .concept import BuildComplete, FinanceConceptDocument
 from .contract import ResonanceContract
 from .credit_rotation import RotationSimulator
+from .datapipe.pipe import FinanceDatapipe
 from .finance_system_konzept import FinanceSystemKonzept
 from .mappings import IPOAssetMapping, LuxuryAssetStablecoinMapping
 from .matis import MaTisIntegration
@@ -84,6 +85,7 @@ def _default_factories() -> list[tuple[str, Callable[[], Any], Callable[[Any], s
         ("api_gateway", FinanceApiGateway.default, lambda m: m.summary()),
         ("webhook_registry", WebhookRegistry.default, lambda m: m.summary()),
         ("nextcloud_index", NextcloudIndex.default, lambda m: m.summary()),
+        ("finance_datapipe", FinanceDatapipe.default, lambda m: m.summary()),
         ("htktc_portal_mesh", PortalMesh.default, lambda m: m.summary()),
         ("htktc_asset_resilience", AssetResilience.default, lambda m: m.summary()),
         ("htktc_wonnet_model", WonnetModel.default, lambda m: m.summary()),

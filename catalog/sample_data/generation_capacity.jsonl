@@ -1,0 +1,8 @@
+{"region": "PJM", "fuel": "Natural Gas", "nameplate_mw": "104210"}
+{"region": "MISO", "fuel": "Natural Gas", "nameplate_mw": "81763"}
+{"region": "ERCOT", "fuel": "Natural Gas", "nameplate_mw": "67243"}
+{"region": "MISO", "fuel": "Coal", "nameplate_mw": "47278"}
+{"region": "ERCOT", "fuel": "Wind", "nameplate_mw": "39985"}
+{"region": "PJM", "fuel": "Coal", "nameplate_mw": "38923"}
+{"region": "PJM", "fuel": "Nuclear", "nameplate_mw": "34467"}
+{"region": "MISO", "fuel": "Wind", "nameplate_mw": "33676"}

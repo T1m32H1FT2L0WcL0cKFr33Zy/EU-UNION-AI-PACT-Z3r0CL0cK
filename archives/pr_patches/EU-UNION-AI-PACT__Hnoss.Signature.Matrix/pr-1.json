@@ -1,0 +1,15 @@
+{
+ "number": 1,
+ "title": "Implement Hnoss.Signature.Matrix cryptographic library",
+ "state": "open",
+ "user": "Copilot",
+ "created_at": "2025-12-21T20:34:12Z",
+ "merged_at": null,
+ "merge_commit_sha": null,
+ "body": "Complete implementation of a matrix-based digital signature library for .NET 8.0.\n\n## Core Implementation\n\n- **SignatureMatrix**: Matrix operations (multiply, add, transpose) with cryptographic serialization\n- **MatrixSigner**: Digital signature generation/verification using SHA-256 and secure random key generation\n- **CryptoUtilities**: Deterministic matrix generation, hashing, normalization, and Frobenius norm computation\n\n## Security\n\n- Uses `System.Security.Cryptography.RandomNumberGenerator` for key material\n- SHA-256 fingerprinting with constant-time comparison to prevent timing attacks\n- Enhanced public key generation using multiple transformations (private key * transpose + identity-like matrix)\n- CodeQL scan: 0 vulnerabilities\n\n## Usage\n\n```csharp\n// Generate signature\nvar signer = new MatrixSigner(4);\nvar signature = signer.Sign(\"message\");\n\n// Verify signature\nbool valid = MatrixSigner.Verify(\"message\", signature, signer.PublicKey);\n\n// Key management\nvar privateKeyBytes = signer.ExportPrivateKey();\nvar restored = MatrixSigner.FromPrivateKey(privateKeyBytes, 4);\n```\n\n## Test Coverage\n\n27 unit tests covering matrix operations, signing, verification, key management, and cryptographic utilities.\n\n## Note\n\nThis is an experimental signature scheme for educational/research purposes. Production systems should use established algorithms (RSA, ECDSA, EdDSA).\n\n<!-- START COPILOT CODING AGENT SUFFIX -->\n\n\n\n<!-- START COPILOT ORIGINAL PROMPT -->\n\n\n\n<details>\n\n<summary>Original prompt</summary>\n\n> Hnoss.Signature.Matrix\n\n\n</details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n✨ Let Copilot coding agent [set things up for you](https://github.com/EU-UNION-AI-PACT/Hnoss.Signature.Matrix/issues/new?title=✨+Set+up+Copilot+instructions&body=Configure%20instructions%20for%20this%20repository%20as%20documented%20in%20%5BBest%20practices%20for%20Copilot%20coding%20agent%20in%20your%20repository%5D%28https://gh.io/copilot-coding-agent-tips%29%2E%0A%0A%3COnboard%20this%20repo%3E&assignees=copilot) — coding agent works faster and does higher quality work when set up for your repo.\n",
+ "changed_files": 18,
+ "additions": 2129,
+ "deletions": 1,
+ "base": "main",
+ "head": "copilot/add-hnoss-signature-matrix"
+}

@@ -1,0 +1,27 @@
+{
+  "vcpu": 64,
+  "ram_gb": 256,
+  "gpu_count": 2,
+  "vram_gb": 96,
+  "storage_tb": 40,
+  "network": {
+    "paths": [
+      "internal",
+      "tailscale",
+      "privacy-vpn",
+      "local"
+    ]
+  },
+  "database_available": [
+    "postgresql",
+    "clickhouse",
+    "duckdb",
+    "sqlite"
+  ],
+  "mcp_available": [
+    "database",
+    "github",
+    "filesystem",
+    "infra"
+  ]
+}

@@ -1,0 +1,40 @@
+# IXP / Data-Center peering — BIRD2 example for the
+# data-center-assembly connectivity path.
+# Dual-stack (IPv4 + IPv6 ULA), matches the DEV-segment model.
+# Drop into /etc/bird/bird.conf.d/ or append to bird.conf.
+
+router id 10.77.0.1;
+
+# --- internal DEV segment (kernel import) ---
+protocol kernel krt4 { ipv4 { import all; }; learn; }
+protocol kernel krt6 { ipv6 { import all; }; learn; }
+protocol device { scan time 10; }
+
+# --- IXP route server (peering over exchange LAN) ---
+protocol bgp ixp_rs1 {
+    local as 65077;
+    neighbor 193.0.0.1 as 64496;       # IXP route-server v4
+    ipv4 {
+        import filter { if net ~ [10.0.0.0/8, 172.16.0.0/12,
+                                  192.168.0.0/16] then reject;
+                        accept; };
+        export where proto = "dev_internal";
+    };
+}
+protocol bgp ixp_rs1_v6 {
+    local as 65077;
+    neighbor 2001:db8:ix::1 as 64496;  # IXP route-server v6
+    ipv6 {
+        import filter { if net ~ [fd00::/8, fe80::/10] then reject;
+                        accept; };
+        export where proto = "dev_internal_v6";
+    };
+}
+
+# --- advertise the DEV prefix (only) to the exchange ---
+protocol static dev_internal {
+    ipv4 { route 10.77.0.0/24 via 10.77.0.1; };
+}
+protocol static dev_internal_v6 {
+    ipv6 { route fd00:77::/64 via fd00:77::1; };
+}
