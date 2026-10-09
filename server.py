@@ -13,10 +13,12 @@ class _RouterHandler(SimpleHTTPRequestHandler):
     ROUTES = {
         "/": "index.html",
         "/dashboard": "eu_dashboard.html",
+        "/datapipe": "datapipe.html",
         "/premium": "premium_glob.html",
         "/financeconcept": "index.html",
         "/zeptar": "zeptar.html",
         "/matis": "ma_tis_zeptar.html",
+        "/sibling-repos": "sibling_repos.html",
     }
 
     def translate_path(self, path: str) -> str:

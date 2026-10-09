@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Glob — EU-Union AI Pact Concept</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #050714;
+      --bg-panel: rgba(12, 16, 40, 0.72);
+      --eu-blue: #003399;
+      --eu-gold: #FFCC00;
+      --text-main: #F0F2FF;
+      --text-muted: #A0A8D8;
+      --ring: rgba(255, 204, 0, 0.18);
+      --chip-radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 40%, #0b1538 0%, transparent 60%),
+        radial-gradient(circle at 80% 10%, #141b4d 0%, transparent 35%),
+        var(--bg-deep);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+    }
+
+    #canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px clamp(16px, 4vw, 48px);
+    }
+
+    header {
+      pointer-events: auto;
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(1.6rem, 4vw, 3rem);
+      margin: 0 0 6px 0;
+      letter-spacing: 0.04em;
+      text-shadow: 0 0 18px rgba(255, 204, 0, 0.35);
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      max-width: 520px;
+      line-height: 1.5;
+    }
+
+    .panel {
+      pointer-events: auto;
+      background: var(--bg-panel);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 18px 22px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+      max-width: min(640px, 92vw);
+    }
+
+    .palette-title {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.85rem;
+      color: var(--eu-gold);
+      margin: 0 0 14px 0;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 10px 16px;
+      border-radius: var(--chip-radius);
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 4px 14px rgba(0, 0, 0, 0.35),
+        0 0 0 2px rgba(255, 255, 255, 0.08);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .chip:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.12);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.45),
+        0 6px 20px rgba(0, 0, 0, 0.4),
+        0 0 0 3px rgba(255, 204, 0, 0.45);
+    }
+
+    .chip.active {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        0 6px 22px rgba(0, 0, 0, 0.45),
+        0 0 0 3px var(--eu-gold);
+    }
+
+    .chip-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .chip-dot::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.85), transparent 55%);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+
+    .toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle input { accent-color: var(--eu-gold); }
+
+    .footer {
+      pointer-events: auto;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      opacity: 0.8;
+    }
+
+    .badge {
+      display: inline-block;
+      background: linear-gradient(90deg, var(--eu-blue), #001a66);
+      color: var(--eu-gold);
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.68rem;
+      padding: 4px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 204, 0, 0.35);
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div class="overlay">
+    <header>
+      <h1>Premium Glob</h1>
+      <div class="subtitle">An EU-Union AI Pact visual concept — metallic palettes, rotating conic glow, orbital starfield and blinking eyes. Tap a colour chip to reskin the glob in real time.</div>
+    </header>
+
+    <div class="panel" aria-label="Premium colour palette controls">
+      <div class="palette-title">Metallic Palette</div>
+      <div class="chips" id="chips"></div>
+      <div class="controls">
+        <label class="toggle"><input type="checkbox" id="showEyes" checked /> Blinking eyes</label>
+        <label class="toggle"><input type="checkbox" id="showOrbit" checked /> Orbital stars</label>
+        <label class="toggle"><input type="checkbox" id="twinkle" checked /> Twinkle</label>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span class="badge">EU-UNION-AI-PACT</span>
+      <div>Self-contained HTML / CSS / JS concept module</div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('canvas');
+      const ctx = canvas.getContext('2d');
+      let width, height, dpr, cx, cy, minDim;
+      let t0 = performance.now();
+
+      const palette = [
+        { name: 'Titanium', hex: '#7D7F82', grad: ['#DCDDDD', '#7D7F82', '#2E2F30'], metallic: 0.95, isEu: false },
+        { name: 'Silver',   hex: '#C0C0C0', grad: ['#F5F5F5', '#C0C0C0', '#6E6E6E'], metallic: 0.90, isEu: false },
+        { name: 'Bronze',   hex: '#CD7F32', grad: ['#EBC79E', '#CD7F32', '#6E3C0B'], metallic: 0.80, isEu: false },
+        { name: 'Gold',     hex: '#D4AF37', grad: ['#F9E7A5', '#D4AF37', '#8A6E05'], metallic: 0.85, isEu: false },
+        { name: 'Red',      hex: '#CC0033', grad: ['#FF6680', '#CC0033', '#66001A'], metallic: 0.65, isEu: false },
+        { name: 'Pink',     hex: '#FF6699', grad: ['#FFC2D6', '#FF6699', '#B8004D'], metallic: 0.70, isEu: false },
+        { name: 'EU Blue',  hex: '#003399', grad: ['#003399', '#002266', '#001144'], metallic: 0.45, isEu: true },
+        { name: 'EU Gold',  hex: '#FFCC00', grad: ['#FFEE99', '#FFCC00', '#CC9900'], metallic: 0.75, isEu: true }
+      ];
+
+      let current = palette[0]; // Titanium default
+      let accent = palette[7];  // EU Gold
+
+      const state = {
+        showEyes: true,
+        showOrbit: true,
+        twinkle: true,
+        blinkState: 0, // 0 open, >0 closing/opening
+        nextBlink: 2 + Math.random() * 2,
+        blinkStart: 0
+      };
+
+      const starCount = 160;
+      const stars = [];
+      const rng = mulberry32(42);
+      for (let i = 0; i < starCount; i++) {
+        stars.push({
+          x: rng(),
+          y: rng(),
+          size: 0.4 + rng() * 1.8,
+          baseAlpha: 0.25 + rng() * 0.6,
+          twinkleSpeed: 0.3 + rng() * 1.6,
+          twinklePhase: rng() * Math.PI * 2,
+          color: i % 7 === 0 ? '#FFCC00' : (i % 3 === 0 ? '#FFFFFF' : '#B8C4FF')
+        });
+      }
+
+      const euStarCount = 12;
+      const euStars = [];
+      for (let i = 0; i < euStarCount; i++) {
+        euStars.push({
+          angle: (Math.PI * 2 * i) / euStarCount,
+          radius: 0.55,
+          size: 3.5,
+          color: '#FFCC00'
+        });
+      }
+
+      const silverStars = [
+        { radius: 0.72, speed: 0.18, size: 2.2, color: '#C0C0C0', phase: 0 },
+        { radius: 0.82, speed: -0.12, size: 1.8, color: '#E8E8E8', phase: 1.2 },
+        { radius: 0.66, speed: 0.22, size: 2.0, color: '#A0A0A0', phase: 2.5 },
+        { radius: 0.90, speed: -0.09, size: 1.5, color: '#FFFFFF', phase: 4.0 }
+      ];
+
+      function mulberry32(a) {
+        return function () {
+          let t = a += 0x6D2B79F5;
+          t = Math.imul(t ^ (t >>> 15), t | 1);
+          t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        cx = width / 2;
+        cy = height / 2;
+        minDim = Math.min(width, height);
+      }
+
+      window.addEventListener('resize', resize);
+      resize();
+
+      function createGlobGradient(ctx, x, y, r, colour, lightAngle) {
+        const g = ctx.createRadialGradient(
+          x - r * 0.35 * Math.cos(lightAngle),
+          y - r * 0.35 * Math.sin(lightAngle),
+          r * 0.05,
+          x, y, r
+        );
+        g.addColorStop(0, colour.grad[0]);
+        g.addColorStop(0.35, colour.grad[1]);
+        g.addColorStop(0.78, colour.grad[2]);
+        g.addColorStop(1, 'rgba(0,0,0,0.55)');
+        return g;
+      }
+
+      function drawRoundedStar(ctx, x, y, outer, inner, points) {
+        ctx.beginPath();
+        for (let i = 0; i < points * 2; i++) {
+          const r = i % 2 === 0 ? outer : inner;
+          const a = (i * Math.PI) / points - Math.PI / 2;
+          const px = x + Math.cos(a) * r;
+          const py = y + Math.sin(a) * r;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+      }
+
+      function drawEye(ctx, x, y, r, openness) {
+        const k = Math.max(0, Math.min(1, openness));
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.beginPath();
+        ctx.ellipse(0, 0, r, r * (0.05 + 0.95 * k), 0, 0, Math.PI * 2);
+        ctx.fillStyle = '#050714';
+        ctx.fill();
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = 'rgba(255,255,255,0.9)';
+        ctx.stroke();
+
+        if (k > 0.15) {
+          const pupilR = r * 0.35;
+          const glow = ctx.createRadialGradient(-pupilR*0.3, -pupilR*0.3, 0, 0, 0, pupilR);
+          glow.addColorStop(0, '#FFFFFF');
+          glow.addColorStop(0.55, current.hex);
+          glow.addColorStop(1, '#000000');
+          ctx.beginPath();
+          ctx.arc(0, 0, pupilR, 0, Math.PI * 2);
+          ctx.fillStyle = glow;
+          ctx.fill();
+
+          ctx.beginPath();
+          ctx.arc(pupilR * 0.35, -pupilR * 0.35, pupilR * 0.2, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,255,255,0.85)';
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      function render(now) {
+        const t = (now - t0) / 1000;
+        ctx.clearRect(0, 0, width, height);
+
+        // Background starfield
+        for (const s of stars) {
+          let alpha = s.baseAlpha;
+          if (state.twinkle) {
+            alpha += 0.25 * Math.sin(t * s.twinkleSpeed * Math.PI * 2 + s.twinklePhase);
+          }
+          ctx.globalAlpha = Math.max(0.05, alpha);
+          ctx.fillStyle = s.color;
+          ctx.beginPath();
+          ctx.arc(s.x * width, s.y * height, s.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1.0;
+
+        const globR = minDim * 0.26;
+
+        // Rotating conic glow (metallic sheen)
+        const glowGrad = ctx.createConicGradient(t * 0.3, cx, cy);
+        glowGrad.addColorStop(0.0, 'rgba(255, 204, 0, 0.0)');
+        glowGrad.addColorStop(0.15, 'rgba(255, 204, 0, 0.18)');
+        glowGrad.addColorStop(0.30, 'rgba(255, 255, 255, 0.0)');
+        glowGrad.addColorStop(0.45, 'rgba(120, 140, 255, 0.14)');
+        glowGrad.addColorStop(0.60, 'rgba(255, 204, 0, 0.22)');
+        glowGrad.addColorStop(0.75, 'rgba(255, 255, 255, 0.0)');
+        glowGrad.addColorStop(1.0, 'rgba(255, 204, 0, 0.0)');
+
+        ctx.save();
+        ctx.globalCompositeOperation = 'screen';
+        ctx.beginPath();
+        ctx.arc(cx, cy, globR * 1.55, 0, Math.PI * 2);
+        ctx.fillStyle = glowGrad;
+        ctx.fill();
+        ctx.restore();
+
+        // Outer orbital rings
+        if (state.showOrbit) {
+          ctx.lineWidth = 1.2;
+          for (let i = 1; i <= 3; i++) {
+            const rr = globR * (1.15 + i * 0.22);
+            ctx.beginPath();
+            ctx.ellipse(
+              cx, cy, rr, rr * (0.3 + 0.08 * i),
+              t * (0.04 + i * 0.015), 0, Math.PI * 2
+            );
+            ctx.strokeStyle = `rgba(255, 204, 0, ${0.07 - i * 0.015})`;
+            ctx.stroke();
+          }
+        }
+
+        // EU-style orbiting stars
+        if (state.showOrbit) {
+          const orbitR = globR * 1.45;
+          const orbitTilt = Math.PI * 0.12;
+          for (const s of euStars) {
+            const a = s.angle + t * 0.25;
+            const ox = cx + Math.cos(a) * orbitR;
+            const oy = cy + Math.sin(a) * orbitR * Math.sin(orbitTilt);
+            const scaleY = Math.sin(orbitTilt);
+            ctx.save();
+            ctx.translate(ox, oy);
+            ctx.scale(1, scaleY + 0.25);
+            ctx.shadowColor = '#FFCC00';
+            ctx.shadowBlur = 12;
+            ctx.fillStyle = s.color;
+            drawRoundedStar(ctx, 0, 0, s.size, s.size * 0.45, 5);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          for (const s of silverStars) {
+            const a = s.phase + t * s.speed;
+            const ringR = globR * (1.55 + s.radius * 0.35);
+            const ox = cx + Math.cos(a) * ringR;
+            const oy = cy + Math.sin(a) * ringR * 0.25;
+            ctx.save();
+            ctx.translate(ox, oy);
+            ctx.shadowColor = s.color;
+            ctx.shadowBlur = 8;
+            ctx.fillStyle = s.color;
+            ctx.beginPath();
+            ctx.arc(0, 0, s.size, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+        }
+
+        // Metallic glob body
+        const bodyGrad = createGlobGradient(ctx, cx, cy, globR, current, -Math.PI / 4);
+        ctx.beginPath();
+        ctx.arc(cx, cy, globR, 0, Math.PI * 2);
+        ctx.fillStyle = bodyGrad;
+        ctx.fill();
+
+        // Metallic rim light
+        ctx.beginPath();
+        ctx.arc(cx, cy, globR, 0, Math.PI * 2);
+        const rimGrad = ctx.createRadialGradient(
+          cx - globR * 0.45, cy - globR * 0.45, globR * 0.08,
+          cx, cy, globR
+        );
+        rimGrad.addColorStop(0, 'rgba(255,255,255,0.55)');
+        rimGrad.addColorStop(0.2, 'rgba(255,255,255,0.08)');
+        rimGrad.addColorStop(0.5, 'rgba(255,255,255,0.0)');
+        rimGrad.addColorStop(0.85, 'rgba(0,0,0,0.0)');
+        rimGrad.addColorStop(1, 'rgba(0,0,0,0.55)');
+        ctx.fillStyle = rimGrad;
+        ctx.globalCompositeOperation = 'overlay';
+        ctx.fill();
+        ctx.globalCompositeOperation = 'source-over';
+
+        // Subtle specular highlight arc
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(
+          cx - globR * 0.42, cy - globR * 0.42,
+          globR * 0.28,
+          Math.PI * 0.1, Math.PI * 0.7
+        );
+        ctx.lineWidth = globR * 0.12;
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+        ctx.stroke();
+        ctx.restore();
+
+        // Blinking eyes
+        if (state.showEyes) {
+          if (t >= state.nextBlink) {
+            state.blinkStart = t;
+            state.nextBlink = t + 2 + Math.random() * 3;
+          }
+          const since = t - state.blinkStart;
+          let openness = 1.0;
+          if (since < 0.15) {
+            openness = 1.0 - (since / 0.15);
+          } else if (since < 0.30) {
+            openness = (since - 0.15) / 0.15;
+          }
+          openness = Math.max(0, Math.min(1, openness));
+
+          drawEye(ctx, cx - globR * 0.22, cy - globR * 0.08, globR * 0.10, openness);
+          drawEye(ctx, cx + globR * 0.22, cy - globR * 0.08, globR * 0.10, openness);
+        }
+
+        // Small EU star badge on the glob surface
+        ctx.save();
+        ctx.translate(cx + globR * 0.35, cy + globR * 0.30);
+        ctx.scale(0.6, 0.6);
+        ctx.shadowColor = '#FFCC00';
+        ctx.shadowBlur = 10;
+        ctx.fillStyle = '#FFCC00';
+        drawRoundedStar(ctx, 0, 0, 7, 3, 5);
+        ctx.fill();
+        ctx.restore();
+
+        requestAnimationFrame(render);
+      }
+
+      // Palette chips
+      const chips = document.getElementById('chips');
+      palette.forEach((c, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'chip' + (idx === 0 ? ' active' : '');
+        btn.setAttribute('aria-pressed', idx === 0 ? 'true' : 'false');
+        const dot = document.createElement('span');
+        dot.className = 'chip-dot';
+        dot.style.background = `linear-gradient(135deg, ${c.grad[0]}, ${c.grad[1]} 55%, ${c.grad[2]})`;
+        btn.appendChild(dot);
+        btn.appendChild(document.createTextNode(c.name));
+        btn.addEventListener('click', () => {
+          current = c;
+          document.querySelectorAll('.chip').forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-pressed', 'true');
+        });
+        chips.appendChild(btn);
+      });
+
+      document.getElementById('showEyes').addEventListener('change', e => state.showEyes = e.target.checked);
+      document.getElementById('showOrbit').addEventListener('change', e => state.showOrbit = e.target.checked);
+      document.getElementById('twinkle').addEventListener('change', e => state.twinkle = e.target.checked);
+
+      requestAnimationFrame(render);
+    })();
+  </script>
+</body>
+</html>

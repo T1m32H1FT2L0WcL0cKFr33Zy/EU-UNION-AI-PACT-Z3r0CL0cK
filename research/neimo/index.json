@@ -1,0 +1,1976 @@
+{
+ "source": "neimo. MCP (k-ID)",
+ "endpoint": "https://mcp.neimo.ai/api/mcp",
+ "retrievedAt": "2026-10-09",
+ "markets": {
+  "count": 202,
+  "list": [
+   "AD",
+   "AE",
+   "AF",
+   "AG",
+   "AL",
+   "AM",
+   "AO",
+   "AQ",
+   "AR",
+   "AT",
+   "AU",
+   "AZ",
+   "BA",
+   "BB",
+   "BD",
+   "BE",
+   "BF",
+   "BG",
+   "BH",
+   "BI",
+   "BJ",
+   "BN",
+   "BO",
+   "BQ",
+   "BR",
+   "BS",
+   "BT",
+   "BW",
+   "BY",
+   "BZ",
+   "CA",
+   "CD",
+   "CF",
+   "CG",
+   "CH",
+   "CI",
+   "CL",
+   "CM",
+   "CN",
+   "CO",
+   "CR",
+   "CU",
+   "CV",
+   "CY",
+   "CZ",
+   "DE",
+   "DJ",
+   "DK",
+   "DM",
+   "DO",
+   "DZ",
+   "EC",
+   "EE",
+   "EG",
+   "ER",
+   "ES",
+   "ET",
+   "EU",
+   "FI",
+   "FJ",
+   "FM",
+   "FR",
+   "GA",
+   "GB",
+   "GD",
+   "GE",
+   "GH",
+   "GM",
+   "GN",
+   "GQ",
+   "GR",
+   "GS",
+   "GT",
+   "GW",
+   "GY",
+   "HK",
+   "HN",
+   "HR",
+   "HT",
+   "HU",
+   "ID",
+   "IE",
+   "IL",
+   "IN",
+   "IQ",
+   "IR",
+   "IS",
+   "IT",
+   "JM",
+   "JO",
+   "JP",
+   "KE",
+   "KG",
+   "KH",
+   "KI",
+   "KM",
+   "KN",
+   "KR",
+   "KW",
+   "KZ",
+   "LA",
+   "LB",
+   "LC",
+   "LI",
+   "LK",
+   "LR",
+   "LS",
+   "LT",
+   "LU",
+   "LV",
+   "LY",
+   "MA",
+   "MC",
+   "MD",
+   "ME",
+   "MG",
+   "MH",
+   "MK",
+   "ML",
+   "MM",
+   "MN",
+   "MO",
+   "MR",
+   "MT",
+   "MU",
+   "MV",
+   "MW",
+   "MX",
+   "MY",
+   "MZ",
+   "NA",
+   "NE",
+   "NG",
+   "NI",
+   "NL",
+   "NO",
+   "NP",
+   "NR",
+   "NZ",
+   "OM",
+   "PA",
+   "PE",
+   "PG",
+   "PH",
+   "PK",
+   "PL",
+   "PS",
+   "PT",
+   "PW",
+   "PY",
+   "QA",
+   "RO",
+   "RS",
+   "RU",
+   "RW",
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "SE",
+   "SG",
+   "SI",
+   "SK",
+   "SL",
+   "SM",
+   "SN",
+   "SO",
+   "SR",
+   "SS",
+   "ST",
+   "SV",
+   "SY",
+   "SZ",
+   "TD",
+   "TG",
+   "TH",
+   "TJ",
+   "TL",
+   "TM",
+   "TN",
+   "TO",
+   "TR",
+   "TT",
+   "TV",
+   "TW",
+   "TZ",
+   "UA",
+   "UG",
+   "US",
+   "UY",
+   "UZ",
+   "VA",
+   "VC",
+   "VE",
+   "VN",
+   "VU",
+   "WS",
+   "XK",
+   "YE",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ "sections": [
+  {
+   "key": "age-threshold",
+   "name": "Age Threshold",
+   "rowCountDE": 4,
+   "marketsCovered": 202,
+   "totalRows": 445,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Digital Consent Age",
+     "markets": 131
+    },
+    {
+     "field": "Contract / Civil Age",
+     "markets": 56
+    },
+    {
+     "field": "Exceptions / Alternatives",
+     "markets": 15
+    }
+   ]
+  },
+  {
+   "key": "age-assurance",
+   "name": "Age Assurance",
+   "rowCountDE": 5,
+   "marketsCovered": 71,
+   "totalRows": 167,
+   "truncated": false,
+   "fields": [
+    {
+     "field": "Is there a requirement to deploy Age Assurance?",
+     "markets": 71
+    },
+    {
+     "field": "When must age assurance be performed?",
+     "markets": 22
+    },
+    {
+     "field": "What are the principles that apply to the deployment of age assurance",
+     "markets": 21
+    },
+    {
+     "field": "What methods of age assurance are permissible for medium-risk services (e.g., social media)?",
+     "markets": 16
+    },
+    {
+     "field": "What methods of age assurance are permissible for high-risk services (e.g, adult content, restricted goods)?",
+     "markets": 14
+    },
+    {
+     "field": "What methods of age assurance are permissible for low-risk services (e.g. video games)",
+     "markets": 13
+    },
+    {
+     "field": "What methods of age assurance are permissible?",
+     "markets": 5
+    },
+    {
+     "field": "What methods of age assurance should be avoided?",
+     "markets": 4
+    },
+    {
+     "field": "What methods of age assurance are considered most effective?",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "parental-consent",
+   "name": "Parental Consent",
+   "rowCountDE": 5,
+   "marketsCovered": 196,
+   "totalRows": 900,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Is parental consent required?",
+     "markets": 196
+    },
+    {
+     "field": "Are there any approved method(s) for parental consent?",
+     "markets": 2
+    },
+    {
+     "field": "What game / service information must be notified to a parent?",
+     "markets": 2
+    }
+   ]
+  },
+  {
+   "key": "special-privacy-policy-for-kids-teens",
+   "name": "Special Privacy Policy for Kids/Teens",
+   "rowCountDE": 4,
+   "marketsCovered": 199,
+   "totalRows": 606,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Is a separate privacy policy for kids/teens required?",
+     "markets": 176
+    },
+    {
+     "field": "Does a privacy policy need to be in a specific language?",
+     "markets": 15
+    },
+    {
+     "field": "What must the privacy policy for kids/teens include?",
+     "markets": 8
+    },
+    {
+     "field": "What other requirements (if any) apply to the privacy policy (e.g., style, format, mandatory language)?",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "changes-to-eula-and-privacy-policy",
+   "name": "Changes to EULA & Privacy Policy",
+   "rowCountDE": 2,
+   "marketsCovered": 201,
+   "totalRows": 381,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Does a change to the Terms of Service / EULA need to be notified to a parent / child?",
+     "markets": 201
+    }
+   ]
+  },
+  {
+   "key": "game-notice-s",
+   "name": "Game Notice(s)",
+   "rowCountDE": 6,
+   "marketsCovered": 201,
+   "totalRows": 1135,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "What (if any) information about basic game characteristics needs to be notified to a parent / child?",
+     "markets": 201
+    }
+   ]
+  },
+  {
+   "key": "record-keeping-and-audit",
+   "name": "Record Keeping & Audit",
+   "rowCountDE": 2,
+   "marketsCovered": 201,
+   "totalRows": 402,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "What (if any) rights does the data protection authority have to audit/request information specifically related to processing personal information of minors?",
+     "markets": 201
+    }
+   ]
+  },
+  {
+   "key": "penalties-and-enforcement",
+   "name": "Penalties & Enforcement",
+   "rowCountDE": 2,
+   "marketsCovered": 202,
+   "totalRows": 394,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Penalties",
+     "markets": 201
+    },
+    {
+     "field": "Enforcement",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "settings",
+   "name": "Settings",
+   "rowCountDE": 50,
+   "marketsCovered": 175,
+   "totalRows": 6029,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Text Chat (Private)",
+     "markets": 114
+    },
+    {
+     "field": "Restricted Advertising Content",
+     "markets": 51
+    },
+    {
+     "field": "Text Chat (Public)",
+     "markets": 13
+    },
+    {
+     "field": "Direct Marketing",
+     "markets": 7
+    },
+    {
+     "field": "Loot boxes - Tier 4 (Paid Open Loop)",
+     "markets": 4
+    },
+    {
+     "field": "Mature Language",
+     "markets": 3
+    },
+    {
+     "field": "General",
+     "markets": 3
+    },
+    {
+     "field": "Profiling",
+     "markets": 2
+    },
+    {
+     "field": "AI Model Training",
+     "markets": 1
+    },
+    {
+     "field": "In-Game Real-Money Purchases",
+     "markets": 1
+    },
+    {
+     "field": "Loot Boxes - Tier 2 (Paid Closed Loop, no gameplay impact)",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "monetization-model-s",
+   "name": "Monetization Model(s)",
+   "rowCountDE": 6,
+   "marketsCovered": 200,
+   "totalRows": 1196,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "In-Game Advertising",
+     "markets": 200
+    }
+   ]
+  },
+  {
+   "key": "data-subject-rights",
+   "name": "Data Subject Rights",
+   "rowCountDE": 6,
+   "marketsCovered": 192,
+   "totalRows": 1138,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Access",
+     "markets": 191
+    },
+    {
+     "field": "Deletion",
+     "markets": 8
+    },
+    {
+     "field": "Portability",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "gaming-restrictions",
+   "name": "Gaming Restrictions",
+   "rowCountDE": 3,
+   "marketsCovered": 201,
+   "totalRows": 573,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Is there a gaming curfew for kids/teens?",
+     "markets": 182
+    },
+    {
+     "field": "Are there restrictions on \"nudge\" techniques or dark patterns applicable to kids/teens?",
+     "markets": 12
+    },
+    {
+     "field": "Are there spending limits or restrictions for kids/teens?",
+     "markets": 7
+    }
+   ]
+  },
+  {
+   "key": "processing-requirements-for-kids-teens-personal-data",
+   "name": "Processing Requirements for Kids/Teens Personal Data",
+   "rowCountDE": 4,
+   "marketsCovered": 196,
+   "totalRows": 728,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Are there specific security requirements that apply to personal data of kids/teens?",
+     "markets": 172
+    },
+    {
+     "field": "Are there specific Privacy Impact Assessments that are necessary when processing personal data of kids/teens?",
+     "markets": 28
+    }
+   ]
+  },
+  {
+   "key": "trust-and-safety",
+   "name": "Trust & Safety",
+   "rowCountDE": 17,
+   "marketsCovered": 168,
+   "totalRows": 2623,
+   "truncated": true,
+   "fields": [
+    {
+     "field": "Cyberbullying and Harassment",
+     "markets": 121
+    },
+    {
+     "field": "AI",
+     "markets": 52
+    },
+    {
+     "field": "Child Sexual Abuse Materials (CSAM)",
+     "markets": 23
+    },
+    {
+     "field": "General",
+     "markets": 4
+    }
+   ]
+  },
+  {
+   "key": "most-common-compliance-errors",
+   "name": "Most Common Compliance Errors",
+   "rowCountDE": 3,
+   "marketsCovered": 68,
+   "totalRows": 186,
+   "truncated": false,
+   "fields": [
+    {
+     "field": "Consent",
+     "markets": 65
+    },
+    {
+     "field": "Settings",
+     "markets": 60
+    },
+    {
+     "field": "Trust & Safety",
+     "markets": 60
+    },
+    {
+     "field": "Personal data processing",
+     "markets": 1
+    }
+   ]
+  },
+  {
+   "key": "upcoming-changes",
+   "name": "Upcoming Changes",
+   "rowCountDE": 2,
+   "marketsCovered": 67,
+   "totalRows": 92,
+   "truncated": false,
+   "fields": [
+    {
+     "field": "Law(s)",
+     "markets": 65
+    },
+    {
+     "field": "Guidance",
+     "markets": 27
+    }
+   ]
+  }
+ ],
+ "usStateLaws": {
+  "total": 127,
+  "states": 46,
+  "statusCounts": {
+   "Pending": 16,
+   "Active": 60,
+   "Blocked": 13,
+   "Proposed": 22,
+   "Failed": 8,
+   "Challenged": 8
+  },
+  "byState": {
+   "Alabama": [
+    {
+     "state": "Alabama",
+     "lawName": "App Store Verification Act, HB 161",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Alabama",
+     "lawName": "Alabama HB 164",
+     "status": "Active",
+     "effectiveDate": "10-01-2024"
+    },
+    {
+     "state": "Alabama",
+     "lawName": "Alabama Personal Data Protection Act, HB 351",
+     "status": "Pending",
+     "effectiveDate": "05-01-2027"
+    }
+   ],
+   "Arizona": [
+    {
+     "state": "Arizona",
+     "lawName": "Arizona HB 2112",
+     "status": "Active",
+     "effectiveDate": "09-26-2025"
+    }
+   ],
+   "Arkansas": [
+    {
+     "state": "Arkansas",
+     "lawName": "Arkansas Children and Teens’ Online Privacy Protection Act, HB 1717",
+     "status": "Active",
+     "effectiveDate": "07-01-2026"
+    },
+    {
+     "state": "Arkansas",
+     "lawName": "Arkansas SB 66",
+     "status": "Active",
+     "effectiveDate": "07-31-2025"
+    },
+    {
+     "state": "Arkansas",
+     "lawName": "Social Media Safety Act, SB 396, Act 689 (as amended by Acts 900 and 901)",
+     "status": "Blocked",
+     "effectiveDate": "04-21-2026"
+    }
+   ],
+   "California": [
+    {
+     "state": "California",
+     "lawName": "California Consumer Privacy Act, §1798.120(c)\n(Now known as the California Privacy Rights Act)",
+     "status": "Active",
+     "effectiveDate": "01-01-2020"
+    },
+    {
+     "state": "California",
+     "lawName": "AB 1949",
+     "status": "Blocked",
+     "effectiveDate": "TBD"
+    },
+    {
+     "state": "California",
+     "lawName": "SB 976",
+     "status": "Blocked",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "California",
+     "lawName": "A.B. 1709",
+     "status": "Proposed",
+     "effectiveDate": null
+    },
+    {
+     "state": "California",
+     "lawName": "California Age-Appropriate Design Code Act, §1798.99.31(a)(6)",
+     "status": "Active",
+     "effectiveDate": "July 1, 2024"
+    },
+    {
+     "state": "California",
+     "lawName": "AB-1043 Age verification signals: software applications and online services",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    }
+   ],
+   "Colorado": [
+    {
+     "state": "Colorado",
+     "lawName": "Colorado Bill, SB 41",
+     "status": "Active",
+     "effectiveDate": "10-01-2025"
+    },
+    {
+     "state": "Colorado",
+     "lawName": "Colorado SB25-201",
+     "status": "Failed",
+     "effectiveDate": "07-01-2026"
+    },
+    {
+     "state": "Colorado",
+     "lawName": "Colorado Privacy Act Regulations, 4 CCR 904-3",
+     "status": "Proposed",
+     "effectiveDate": null
+    },
+    {
+     "state": "Colorado",
+     "lawName": "Colorado Privacy Act, SB 21-190",
+     "status": "Active",
+     "effectiveDate": "07-01-2023"
+    },
+    {
+     "state": "Colorado",
+     "lawName": "Protections for Users of Social Media, SB 25-086",
+     "status": "Challenged",
+     "effectiveDate": "08-06-2025 \n\n(if the General Assembly adjourns sine die on May 7, 2025)"
+    }
+   ],
+   "Connecticut": [
+    {
+     "state": "Connecticut",
+     "lawName": "An Act Concerning Online Privacy, Data and Safety Protections, SB3, §8-13, Conn. Gen. Stat. 42-529 (PART 1)",
+     "status": "Active",
+     "effectiveDate": "07-01-2023"
+    },
+    {
+     "state": "Connecticut",
+     "lawName": "An Act Concerning Online Privacy, Data and Safety Protections, SB3, §8-13, Conn. Gen. Stat. 42-529 (PART 3)",
+     "status": "Pending",
+     "effectiveDate": "01-01-2028"
+    },
+    {
+     "state": "Connecticut",
+     "lawName": "An Act Concerning Online Privacy, Data and Safety Protections, SB3, §8-13, Conn. Gen. Stat. 42-529 (PART 2)",
+     "status": "Active",
+     "effectiveDate": "10-01-2024"
+    },
+    {
+     "state": "Connecticut",
+     "lawName": "SB5 (AI Chatbots)",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Connecticut",
+     "lawName": "Connecticut Data Privacy Act (CTDPA) SB 1295",
+     "status": "Active",
+     "effectiveDate": "07-01-2026"
+    },
+    {
+     "state": "Connecticut",
+     "lawName": "AN ACT CONCERNING DATA PRIVACY, ONLINE MONITORING,\nSOCIAL MEDIA AND DATA BROKERS, SB 1356",
+     "status": "Active",
+     "effectiveDate": "10-01-2025"
+    }
+   ],
+   "Delaware": [
+    {
+     "state": "Delaware",
+     "lawName": "Delaware Personal Data Privacy Act, HB 154",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    }
+   ],
+   "FEDERAL": [
+    {
+     "state": "FEDERAL",
+     "lawName": "COPPA + FTC CASE LAW",
+     "status": "Active",
+     "effectiveDate": "04-01-2000"
+    },
+    {
+     "state": "FEDERAL",
+     "lawName": "COPPA 2.0",
+     "status": "Proposed",
+     "effectiveDate": "04-22-2026"
+    }
+   ],
+   "Florida": [
+    {
+     "state": "Florida",
+     "lawName": "An Act Relating to the Online Protections for Minors, HB 3",
+     "status": "Challenged",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "Florida",
+     "lawName": "Protection of Children in Online SpacesFla. Stat. § 501.1735, SB 262",
+     "status": "Active",
+     "effectiveDate": "07-01-2024"
+    },
+    {
+     "state": "Florida",
+     "lawName": "App Store Accountability Act, FLS1722",
+     "status": "Proposed",
+     "effectiveDate": "07-01-2027"
+    }
+   ],
+   "Georgia": [
+    {
+     "state": "Georgia",
+     "lawName": "Georgia SB 351, Protecting Georgia's Children on Social Media Act of 2024",
+     "status": "Blocked",
+     "effectiveDate": "07-01-2025"
+    },
+    {
+     "state": "Georgia",
+     "lawName": "SB540 (Chatbots)",
+     "status": "Pending",
+     "effectiveDate": "07-01-2027"
+    },
+    {
+     "state": "Georgia",
+     "lawName": "Protecting Georgia's Children on Social Media Act, SB 351, Act 463",
+     "status": "Blocked",
+     "effectiveDate": "07-01-2025"
+    }
+   ],
+   "Hawaii": [
+    {
+     "state": "Hawaii",
+     "lawName": "Hawaii HB NO. 1198",
+     "status": "Proposed",
+     "effectiveDate": "n/a"
+    }
+   ],
+   "Idaho": [
+    {
+     "state": "Idaho",
+     "lawName": "Idaho H 498",
+     "status": "Active",
+     "effectiveDate": "07-01-2024"
+    }
+   ],
+   "Illinois": [
+    {
+     "state": "Illinois",
+     "lawName": "Children’s Social Media Safety Act, HB 5511",
+     "status": "Pending",
+     "effectiveDate": "01-01-2028"
+    },
+    {
+     "state": "Illinois",
+     "lawName": "Illinois Data Privacy and Protection\nAct, HB 3041",
+     "status": "Proposed",
+     "effectiveDate": "TBD (180 days)"
+    },
+    {
+     "state": "Illinois",
+     "lawName": "HB5511 (Digital Age Assurance)",
+     "status": "Proposed",
+     "effectiveDate": "01-01-2028"
+    },
+    {
+     "state": "Illinois",
+     "lawName": "Illinois Privacy Rights Act, SB 0052",
+     "status": "Proposed",
+     "effectiveDate": "TBD (1 year)"
+    },
+    {
+     "state": "Illinois",
+     "lawName": "Illinois SB2082",
+     "status": "Proposed",
+     "effectiveDate": "n/a"
+    }
+   ],
+   "Indiana": [
+    {
+     "state": "Indiana",
+     "lawName": "Indiana SB 11, Minor access and use of social media.",
+     "status": "Failed",
+     "effectiveDate": "07-01-2025"
+    },
+    {
+     "state": "Indiana",
+     "lawName": "Indiana SB 17",
+     "status": "Active",
+     "effectiveDate": "08-16-2024"
+    },
+    {
+     "state": "Indiana",
+     "lawName": "Indiana Consumer Data Protection Act",
+     "status": "Active",
+     "effectiveDate": "01-01-2026"
+    }
+   ],
+   "Iowa": [
+    {
+     "state": "Iowa",
+     "lawName": "Iowa Consumer Data Protection Act, SF 262",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "Iowa",
+     "lawName": "Iowa HF 864",
+     "status": "Proposed",
+     "effectiveDate": "n/a"
+    },
+    {
+     "state": "Iowa",
+     "lawName": "SF 2417 (AI Chatbots)",
+     "status": "Pending",
+     "effectiveDate": "07-01-2027"
+    }
+   ],
+   "Kansas": [
+    {
+     "state": "Kansas",
+     "lawName": "Kansas SB 394",
+     "status": "Active",
+     "effectiveDate": "07-01-2024"
+    }
+   ],
+   "Kentucky": [
+    {
+     "state": "Kentucky",
+     "lawName": "Kentucky Consumer Data Protection Act",
+     "status": "Active",
+     "effectiveDate": "01-01-2026"
+    },
+    {
+     "state": "Kentucky",
+     "lawName": "Kentucky HB 278",
+     "status": "Active",
+     "effectiveDate": "07-15-2024"
+    }
+   ],
+   "Louisiana": [
+    {
+     "state": "Louisiana",
+     "lawName": "Louisiana HB142",
+     "status": "Active",
+     "effectiveDate": "01-01-2023"
+    },
+    {
+     "state": "Louisiana",
+     "lawName": "Act 502, SB 386. LOUISIANA DATA PRIVACY ACT",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Louisiana",
+     "lawName": "HB 977 (App Store Accountability Act)",
+     "status": "Pending",
+     "effectiveDate": "07-01-2027"
+    },
+    {
+     "state": "Louisiana",
+     "lawName": "Secure Online Child Interaction and Age Limitation Act La. Stat. Ann. §§ 51:1751–59",
+     "status": "Blocked",
+     "effectiveDate": "07-01-2024"
+    },
+    {
+     "state": "Louisiana",
+     "lawName": "Pornography Age\n19 Verification Enforcement Act\" (\"PAVE Act\"), HB77",
+     "status": "Active",
+     "effectiveDate": "08-01-2023"
+    }
+   ],
+   "Maine": [
+    {
+     "state": "Maine",
+     "lawName": "An Act to Enact the Maine Data Privacy and Protection Act'",
+     "status": "Failed",
+     "effectiveDate": null
+    }
+   ],
+   "Maryland": [
+    {
+     "state": "Maryland",
+     "lawName": "The Maryland Age Appropriate Design Code Act (“The Kids Code”), HB 603/SB 571",
+     "status": "Challenged",
+     "effectiveDate": "10-01-2024"
+    },
+    {
+     "state": "Maryland",
+     "lawName": "Maryland Online Data Privacy Act of 2024, SB 0541",
+     "status": "Active",
+     "effectiveDate": "10-01-2025"
+    }
+   ],
+   "Michigan": [
+    {
+     "state": "Michigan",
+     "lawName": "Michigan Personal Data Privacy Act",
+     "status": "Proposed",
+     "effectiveDate": "TBD"
+    }
+   ],
+   "Minnesota": [
+    {
+     "state": "Minnesota",
+     "lawName": "Minnesota Consumer Data Privacy Act",
+     "status": "Pending",
+     "effectiveDate": "07-31-2025"
+    },
+    {
+     "state": "Minnesota",
+     "lawName": "CHAPTER 111--H.F.No. 4138, HF 4138 (Stop Harms From Social Media)",
+     "status": "Pending",
+     "effectiveDate": "07-01-2027"
+    }
+   ],
+   "Mississippi": [
+    {
+     "state": "Mississippi",
+     "lawName": "Consumer Data Protection Act, SB 2500;\n\nWalker Montgomery Protecting Children Online Act",
+     "status": "Blocked",
+     "effectiveDate": "07-01-2024"
+    },
+    {
+     "state": "Mississippi",
+     "lawName": "Mississippi Consumer Data Protection Act, SB 2500",
+     "status": "Failed",
+     "effectiveDate": "TBD"
+    },
+    {
+     "state": "Mississippi",
+     "lawName": "Mississippi SB 2346",
+     "status": "Active",
+     "effectiveDate": "07-01-2023"
+    },
+    {
+     "state": "Mississippi",
+     "lawName": "Mississippi Consumer Data Privacy Act, SB 2779",
+     "status": "Failed",
+     "effectiveDate": "TBD"
+    }
+   ],
+   "Missouri": [
+    {
+     "state": "Missouri",
+     "lawName": "15 CSR 60-17.010",
+     "status": "Active",
+     "effectiveDate": "11-30-2025"
+    }
+   ],
+   "Montana": [
+    {
+     "state": "Montana",
+     "lawName": "Montana Consumer Data Privacy Act",
+     "status": "Active",
+     "effectiveDate": "10-01-2024"
+    },
+    {
+     "state": "Montana",
+     "lawName": "Montana SB 544",
+     "status": "Active",
+     "effectiveDate": "01-01-2024"
+    },
+    {
+     "state": "Montana",
+     "lawName": "SB 297",
+     "status": "Active",
+     "effectiveDate": "10-01-2025"
+    }
+   ],
+   "Nebraska": [
+    {
+     "state": "Nebraska",
+     "lawName": "Parental Rights in Social Media Act, LB 383",
+     "status": "Challenged",
+     "effectiveDate": "07-01-2026"
+    },
+    {
+     "state": "Nebraska",
+     "lawName": "Nebraska Data Privacy Act",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "Nebraska",
+     "lawName": "Nebraska LB 1092",
+     "status": "Active",
+     "effectiveDate": "07-19-2024"
+    },
+    {
+     "state": "Nebraska",
+     "lawName": "Age-Appropriate Online Design Code Act, LB 504, amended by LB838",
+     "status": "Active",
+     "effectiveDate": "07-17-2026"
+    },
+    {
+     "state": "Nebraska",
+     "lawName": "Data Elimination and Limiting Extensive Tracking and Exchange Act, LB 602",
+     "status": "Proposed",
+     "effectiveDate": "TBD"
+    }
+   ],
+   "Nevada": [
+    {
+     "state": "Nevada",
+     "lawName": "SB 63",
+     "status": "Failed",
+     "effectiveDate": "01-01-2026"
+    }
+   ],
+   "New Hampshire": [
+    {
+     "state": "New Hampshire",
+     "lawName": "New Hampshire bill 255-FN",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    }
+   ],
+   "New Jersey": [
+    {
+     "state": "New Jersey",
+     "lawName": "New Jersey S4455",
+     "status": "Proposed",
+     "effectiveDate": "n/a"
+    },
+    {
+     "state": "New Jersey",
+     "lawName": "New Jersey Bill SB 332",
+     "status": "Active",
+     "effectiveDate": "01-15-2025"
+    },
+    {
+     "state": "New Jersey",
+     "lawName": "New Jersey Age-Appropriate Design Code, A-4015/S3413",
+     "status": "Pending",
+     "effectiveDate": "9-1-2027"
+    }
+   ],
+   "New York": [
+    {
+     "state": "New York",
+     "lawName": "“Stop Addictive Feeds Exploitation (SAFE) for Kids Act,” SB 7694A",
+     "status": "Active",
+     "effectiveDate": "12-17-2024"
+    },
+    {
+     "state": "New York",
+     "lawName": "Online Consumer Protection Act, AB 3087",
+     "status": "Proposed",
+     "effectiveDate": "TBD (180 days)"
+    },
+    {
+     "state": "New York",
+     "lawName": "New York Child Data Protection Act, Senate Bill SB 07695",
+     "status": "Active",
+     "effectiveDate": "06-20-2025"
+    },
+    {
+     "state": "New York",
+     "lawName": "New York Privacy Act, SB 3044",
+     "status": "Proposed",
+     "effectiveDate": "TBD"
+    }
+   ],
+   "North Carolina": [
+    {
+     "state": "North Carolina",
+     "lawName": "North Carolina HB 8",
+     "status": "Active",
+     "effectiveDate": "01-01-2024"
+    }
+   ],
+   "North Dakota": [
+    {
+     "state": "North Dakota",
+     "lawName": "North Dakota SB 2380",
+     "status": "Active",
+     "effectiveDate": "09-30-2025"
+    },
+    {
+     "state": "North Dakota",
+     "lawName": "North Dakota HB 1561",
+     "status": "Active",
+     "effectiveDate": "09-26-2025"
+    }
+   ],
+   "Ohio": [
+    {
+     "state": "Ohio",
+     "lawName": "House Bill 226 / House Bill 302",
+     "status": "Proposed",
+     "effectiveDate": "TBD"
+    },
+    {
+     "state": "Ohio",
+     "lawName": "Ohio\nSocial Media Parental Notification Act, HB 33, §1349.09(A)(2), (B)(1)",
+     "status": "Blocked",
+     "effectiveDate": "10-03-2023"
+    },
+    {
+     "state": "Ohio",
+     "lawName": "Ohio HB 96",
+     "status": "Active",
+     "effectiveDate": "09-30-2025"
+    }
+   ],
+   "Oklahoma": [
+    {
+     "state": "Oklahoma",
+     "lawName": "Oklahoma Data Privacy Act, SB 546",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Oklahoma",
+     "lawName": "Oklahoma SB 1959",
+     "status": "Active",
+     "effectiveDate": "11-01-2024"
+    }
+   ],
+   "Oregon": [
+    {
+     "state": "Oregon",
+     "lawName": "Oregon Consumer Privacy Act",
+     "status": "Active",
+     "effectiveDate": "07-01-2024"
+    },
+    {
+     "state": "Oregon",
+     "lawName": "HB 2008",
+     "status": "Active",
+     "effectiveDate": "01-01-2026"
+    }
+   ],
+   "Rhode Island": [
+    {
+     "state": "Rhode Island",
+     "lawName": "Rhode Island Data Transparency and Privacy Protection Act",
+     "status": "Active",
+     "effectiveDate": "01-01-2026"
+    }
+   ],
+   "South Carolina": [
+    {
+     "state": "South Carolina",
+     "lawName": "Stop Harm from Addictive Social Media, H4951",
+     "status": "Proposed",
+     "effectiveDate": "tbd"
+    },
+    {
+     "state": "South Carolina",
+     "lawName": "South Carolina HB 3424",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "South Carolina",
+     "lawName": "Age Appropriate Design Code Act",
+     "status": "Challenged",
+     "effectiveDate": "02-05-2026"
+    },
+    {
+     "state": "South Carolina",
+     "lawName": "South Carolina Age Appropriate Design Code, HB 3431",
+     "status": "Challenged",
+     "effectiveDate": "TBD (90 days)"
+    }
+   ],
+   "South Dakota": [
+    {
+     "state": "South Dakota",
+     "lawName": "South Dakota HB 1053",
+     "status": "Active",
+     "effectiveDate": "07-01-2025"
+    }
+   ],
+   "Tennessee": [
+    {
+     "state": "Tennessee",
+     "lawName": "Protecting Children from Social Media Act, HB 1891, TN Code §§ 47-18-5701 to 5706",
+     "status": "Challenged",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "Tennessee",
+     "lawName": "Tennessee Information Protection Act",
+     "status": "Active",
+     "effectiveDate": "07-01-2025"
+    },
+    {
+     "state": "Tennessee",
+     "lawName": "Protect Tennessee Minors Act, SB 1792",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    }
+   ],
+   "Texas": [
+    {
+     "state": "Texas",
+     "lawName": "Securing Children Online Through Parental Empowerment (SCOPE) Act, HB 18, Tex. Bus. & Com.Code Ann. §§ 509.001–152",
+     "status": "Active",
+     "effectiveDate": "09-01-2024"
+    },
+    {
+     "state": "Texas",
+     "lawName": "Texas Data Privacy\nand Security Act, HB 4",
+     "status": "Active",
+     "effectiveDate": "07-01-2024"
+    },
+    {
+     "state": "Texas",
+     "lawName": "Texas HB 1181",
+     "status": "Active",
+     "effectiveDate": "09-19-2023"
+    },
+    {
+     "state": "Texas",
+     "lawName": "Texas App Store Accountability Act, SB 2420",
+     "status": "Blocked",
+     "effectiveDate": "01-01-2026"
+    },
+    {
+     "state": "Texas",
+     "lawName": "Texas HB 186",
+     "status": "Failed",
+     "effectiveDate": "09-01-2025"
+    }
+   ],
+   "Utah": [
+    {
+     "state": "Utah",
+     "lawName": "Utah Consumer Privacy Act, SB 227",
+     "status": "Active",
+     "effectiveDate": "12-31-2023"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Social Media Regulation Amendments, SB 194",
+     "status": "Blocked",
+     "effectiveDate": "10-01-2024"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Utah SB 287",
+     "status": "Active",
+     "effectiveDate": "05-03-2023"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Data Sharing Amendments to Utah Consumer Privacy Act (Utah Digital Choice Act), HB 418",
+     "status": "Active",
+     "effectiveDate": "07-01-2026"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Utah Social Media Regulation Act Part 1, 13-63-102",
+     "status": "Blocked",
+     "effectiveDate": "03-01-2024"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Utah App Store Accountability Act Amendments, HB 0498",
+     "status": "Pending",
+     "effectiveDate": "05-06-2027"
+    },
+    {
+     "state": "Utah",
+     "lawName": "Social Media Amendments§§ 78B-3-1101-1106",
+     "status": "Blocked",
+     "effectiveDate": "10-01-2024"
+    }
+   ],
+   "Vermont": [
+    {
+     "state": "Vermont",
+     "lawName": "Vermont Age-Appropriate Design Code Act (Commerce and trade; protection of personal information; privacy of\n6 minors), HB 210, SB 69",
+     "status": "Pending",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Vermont",
+     "lawName": "Vermont Data Privacy and Online Surveillance Act, HB 208",
+     "status": "Proposed",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Vermont",
+     "lawName": "HB 211",
+     "status": "Proposed",
+     "effectiveDate": "01-01-2027"
+    },
+    {
+     "state": "Vermont",
+     "lawName": "S. 71 (An act relating to consumer data privacy and online surveillance)",
+     "status": "Proposed",
+     "effectiveDate": null
+    }
+   ],
+   "Virginia": [
+    {
+     "state": "Virginia",
+     "lawName": "Consumer Data Protection Act; Protections for Children, HB 707, VA Code §59.1-575 et seq.",
+     "status": "Active",
+     "effectiveDate": "01-01-2025"
+    },
+    {
+     "state": "Virginia",
+     "lawName": "Virginia Consumer Data Protection Act, SB 1392",
+     "status": "Active",
+     "effectiveDate": "01-01-2023"
+    },
+    {
+     "state": "Virginia",
+     "lawName": "Consumer Protection Act; prohibited practices, etc., reproductive or sexual health information, SB 754",
+     "status": "Active",
+     "effectiveDate": "07-01-2025"
+    },
+    {
+     "state": "Virginia",
+     "lawName": "Consumer Data Protection Act; social media platforms, responsibilities and prohibitions to minors, SB 854",
+     "status": "Challenged",
+     "effectiveDate": "01-01-2026"
+    },
+    {
+     "state": "Virginia",
+     "lawName": "Consumer Data Protection Act, SB 854",
+     "status": "Blocked",
+     "effectiveDate": null
+    },
+    {
+     "state": "Virginia",
+     "lawName": "Virginia SB 1515",
+     "status": "Active",
+     "effectiveDate": "07-01-2023"
+    },
+    {
+     "state": "Virginia",
+     "lawName": "App Store Accountability Act, HB757",
+     "status": "Proposed",
+     "effectiveDate": "07-01-2027"
+    }
+   ],
+   "Washington": [
+    {
+     "state": "Washington",
+     "lawName": "People's Privacy Act, HB 1671",
+     "status": "Proposed",
+     "effectiveDate": "n/a"
+    }
+   ],
+   "Wisconsin": [
+    {
+     "state": "Wisconsin",
+     "lawName": "Wisconsin (AB105) HB105",
+     "status": "Failed",
+     "effectiveDate": "n/a"
+    }
+   ],
+   "Wyoming": [
+    {
+     "state": "Wyoming",
+     "lawName": "Wyoming HB 43",
+     "status": "Active",
+     "effectiveDate": "07-01-2025"
+    }
+   ]
+  }
+ },
+ "metricGlossary": {
+  "count": 61,
+  "metrics": [
+   "Loot Boxes — The game allows a minor (without parental consent) to engage with mechanics that provide a randomized assortment of virtual items for real or virtual currency.",
+   "Advertising — The game displays advertisements (e.g., video, pop-ups, banners) to a minor without parental consent.",
+   "Age Gate — The presence of a mechanism that prompts the user for age information (e.g., specific age, date of birth, or age band) before allowing access to the game.",
+   "Terms Minimum Age — The minimum age required to play, as stated in the Terms of Service.",
+   "Confirm Over Age — An age gate method relying on a self-declaration statement or checkbox (e.g., \"I confirm I am over 13 years of age\").",
+   "Age Verification — The presence of methods that go beyond self-declaration to verify or estimate the user's actual age (e.g., facial age estimation, ID verification).",
+   "Prompts Parental Consent — The presence of a workflow that halts the minor's onboarding and prompts a parent or guardian to provide parental consent before the minor can access the game or specific features.",
+   "Credit Card — A method of obtaining Verifiable Parental Consent (VPC) where the parent is asked to verify their adult status using a valid credit card. This may entail a nominal charge or authorization being placed on a parent's credit card.",
+   "Knowledge Questions — A method of obtaining Verifiable Parental Consent (VPC) that challenges the parent with knowledge-based questions that are difficult for someone other than the parent to answer correctly.",
+   "Age Estimation — A method of obtaining Verifiable Parental Consent (VPC) utilizing facial analysis technology to estimate the age of the parent.",
+   "Email — A method of obtaining Verifiable Parental Consent (VPC) by sending an email to the parent with a confirmation link.",
+   "Signed Form — A method of obtaining Verifiable Parental Consent (VPC) requiring the parent to sign a consent form and return it via mail, fax, or electronic scan.",
+   "Other — Alternative methods of Verifiable Parental Consent (VPC) utilized by the game that do not fall into standard categories (e.g., calling a toll-free number, video conferencing with a support agent).",
+   "Parental Portal — A dedicated account or interface for parents or guardians to review, manage, and adjust the settings, permissions, and data collection practices associated with their child's game account.",
+   "Game Preferences — A parental control feature allowing parents or guardians to customize specific game preferences and settings (e.g., content filters or difficulty) to tailor their child's experience.",
+   "Spending Limits — A parental control feature allowing parents or guardians to define fixed financial limits or entirely block real-money spending by the minor within the game.",
+   "Voice Chat Controls — A parental control feature allowing parents or guardians to choose whether the minor can access real-time voice communication features.",
+   "Social Sharing Controls — A parental control feature allowing parents or guardians to choose whether the minor can link external social media accounts or share in-game achievements and content to external platforms.",
+   "Screen Time Limits — A parental control feature allowing parents or guardians to set time limits on gameplay (e.g., on a daily or weekly basis).",
+   "Other Settings — Additional, non-standard parental control options provided by the game to help guardians manage the minor's experience.",
+   "In-App Purchases — The game allows a minor (without parental consent) to purchase virtual goods, currency, or other digital items using real money.",
+   "Public Text Chat — The game allows a minor (without parental consent) to send free-text messages in public channels.",
+   "ID — A method of obtaining Verifiable Parental Consent (VPC) where the parent is asked verify their adult status using a government-issued ID.",
+   "Custom Usernames — The game allows a minor (without parental consent) to create and display a custom username or gamertag that is visible to other users.",
+   "Asks Specific Age — An age gate method where users must specifically select or input their exact age (e.g., via a slider, keypad, or dropdown menu) rather than a range or confirmation statement.",
+   "Asks Date of Birth — A specific type of age gate where users must input their birthdate (Full Date of Birth (DD/MM/YY), Month & Year (MM/YYYY), or Year Only (YYYY)) before being granted access to the game.",
+   "Custom Avatars — The game allows a minor (without parental consent) to create, customize, or upload a visual avatar or profile image that represents them within the game experience.",
+   "Location Sharing — The game allows a minor (without parental consent) to share their precise or real-time geographic location with other users or within the game for location-based features.",
+   "Add Friends — The game allows a minor (without parental consent) to send, receive, and accept friend or contact requests from other users within the game experience.",
+   "Private Chats — The game allows a minor (without parental consent) to communicate privately (1-on-1) with other users.",
+   "Public Chats — The game allows a minor (without parental consent) to communicate in public, broadcasted chat channels.",
+   "Private Text Chat — The game allows a minor (without parental consent) to send private free-text messages to other users.",
+   "Private Voice Chat — The game allows a minor (without parental consent) to engage in real-time, private voice communication with other users.",
+   "Social Account Linking — The game allows a minor (without parental consent) to connect external social media accounts or share content to external platforms.",
+   "Report Players — The presence of an accessible Trust & Safety tool allowing the minor to report other users for toxicity, harassment, or abuse.",
+   "Report Content — The presence of an accessible Trust & Safety tool allowing the minor to report inappropriate content (e.g., virtual elements, user-generated content, or maps) within the game.",
+   "Child Privacy Policy — The presence of a dedicated, standalone privacy policy tailored for children.",
+   "Recommended Content — The game algorithmically surfaces personalized content and recommendations (eg., channels, friend suggestions) to a minor without parental consent.",
+   "Privacy Policy Opt-In — A check on whether the game requires an active acknowledgement or consent to the Privacy Policy before playing.",
+   "Privacy Policy Updated Date — The specific date on which the privacy policy was last modified, useful for verifying whether policies have been updated to reflect recent regulatory changes.",
+   "Child Privacy Section — The presence of a dedicated section within the broader general privacy policy that explicitly addresses data collection, usage, and parental rights as they relate to children.",
+   "Privacy Policy Last Updated — Whether the privacy policy includes a \"last updated\" or \"effective\" date.",
+   "ToS Opt-In — A check on whether the game requires an active acknowledgement or consent action (e.g., a checkbox or confirm button) to the Terms of Service, EULA, or Service Agreement before access is granted.",
+   "Child Directed Mode — A specific game mode designed for minors that automatically disables high-risk features (e.g., chat, purchases, data sharing) by default.",
+   "Public Voice Chat — The game allows a minor (without parental consent) to participate in public, real-time voice communication.",
+   "Asks Month and Year of Birth — An age gate method where users must input their month and year of birth before being granted access to the game.",
+   "Asks Year of Birth — An age gate method where users must input their year of birth before being granted access to the game.",
+   "Ask Age Category — An age gate method where users select from predefined age bands or ranges (e.g., \"Under 13\", \"13–17\", \"18+\") rather than entering a specific age.",
+   "Age Assurance at Sign-Up — A targeted age assurance check triggered specifically at the point of account registration, establishing an age-verified profile before any gameplay or data collection occurs.",
+   "Age Assurance for Mature Content — A targeted age verification check triggered specifically when a user attempts to access content rated for mature audiences.",
+   "Age Assurance for Chat — A targeted age verification check triggered before granting access to communication features (text or voice chat).",
+   "Age Assurance for Loot Boxes — A targeted age verification check triggered before allowing engagement with randomized virtual item purchases (loot boxes).",
+   "Age Assurance for In-App Purchases — A targeted age verification check triggered prior to completing in-app purchases.",
+   "Allows Age Retry — Whether the game allows a user to retry and input a different age after initially entering one that restricts access.",
+   "Age Retry Prevention Mechanisms — The specific technical or procedural mechanisms in place (e.g., cookie blocking, device fingerprinting, or cooldown periods) designed to prevent a user from circumventing an age gate after an initial failure.",
+   "Rewarded Videos — The game allows a minor (without parental consent) to opt into viewing advertisements in exchange for virtual rewards.",
+   "Advertising Opt-Out Available — The presence of a mechanism allowing the user to opt out of receiving advertisements.",
+   "Advertising Consent Requested — A check on whether the game requests user consent (e.g., via tick box or toggle) before displaying advertisements.",
+   "AI-generated Avatars — The game allows a minor (without parental consent) to generate their visual avatar using generative AI technology which then may be used within the gaming environment to represent that user.",
+   "AI Chatbots — The game allows a minor (without parental consent) to engage with AI-driven chat functions (e.g., as part of the game experience or for support functions).",
+   "Asks Date, Month and Year of Birth — An age gate method where users must input their date, month and year of birth during account creation."
+  ]
+ },
+ "recentUpdates": {
+  "count": 50,
+  "latest": [
+   {
+    "market": "BO",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "Loot boxes - Tier 4 (Paid Open Loop)",
+    "column": "Minimum Age",
+    "subJurisdiction": null,
+    "changeType": "create",
+    "changedFields": [
+     "value",
+     "description",
+     "details",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": null,
+    "valueAfter": "Prohibited (All)",
+    "publishedAt": "2026-10-09T02:16:47.068Z",
+    "version": 5,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "AL",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "AI Chatbot",
+    "column": "Threshold Age",
+    "subJurisdiction": null,
+    "changeType": "update",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": null,
+    "valueAfter": "16",
+    "publishedAt": "2026-10-08T23:32:38.343Z",
+    "version": 6,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "JO",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "AI Chatbot",
+    "column": "Threshold Age",
+    "subJurisdiction": null,
+    "changeType": "update",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": null,
+    "valueAfter": "18",
+    "publishedAt": "2026-10-08T00:46:46.227Z",
+    "version": 5,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "PH",
+    "section": "Age Threshold",
+    "sectionKey": "age-threshold",
+    "field": "Digital Consent Age",
+    "column": "Response",
+    "subJurisdiction": null,
+    "changeType": "create",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations",
+     "status"
+    ],
+    "valueBefore": null,
+    "valueAfter": "18",
+    "publishedAt": "2026-10-07T03:52:47.194Z",
+    "version": 6,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "TW",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "Loot Boxes - Tier 2 (Paid Closed Loop, no gameplay impact)",
+    "column": "Threshold Age",
+    "subJurisdiction": null,
+    "changeType": "delete",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": "18",
+    "valueAfter": null,
+    "publishedAt": "2026-10-06T03:46:00.163Z",
+    "version": 6,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "PK",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "Loot boxes - Tier 4 (Paid Open Loop)",
+    "column": "Threshold Age",
+    "subJurisdiction": null,
+    "changeType": "delete",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": "Prohibited (All)",
+    "valueAfter": null,
+    "publishedAt": "2026-10-06T03:43:12.089Z",
+    "version": 5,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "AU",
+    "section": "Settings",
+    "sectionKey": "settings",
+    "field": "Loot Boxes - Tier 1 (Simulated Gambling)",
+    "column": "Default Off If Under",
+    "subJurisdiction": null,
+    "changeType": "delete",
+    "changedFields": [
+     "value",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": "18",
+    "valueAfter": null,
+    "publishedAt": "2026-09-30T19:47:50.406Z",
+    "version": 18,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "LT",
+    "section": "Gaming Restrictions",
+    "sectionKey": "gaming-restrictions",
+    "field": "Are there restrictions on \"nudge\" techniques or dark patterns applicable to kids/teens?",
+    "column": "Response",
+    "subJurisdiction": null,
+    "changeType": "update",
+    "changedFields": [
+     "value",
+     "description",
+     "necessity",
+     "citations"
+    ],
+    "valueBefore": null,
+    "valueAfter": "Yes",
+    "publishedAt": "2026-09-28T21:56:29.494Z",
+    "version": 3,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "LU",
+    "section": "Data Subject Rights",
+    "sectionKey": "data-subject-rights",
+    "field": "Objection",
+    "column": "Response",
+    "subJurisdiction": null,
+    "changeType": "delete",
+    "changedFields": [
+     "value",
+     "details",
+     "necessity"
+    ],
+    "valueBefore": "Yes",
+    "valueAfter": null,
+    "publishedAt": "2026-09-27T17:07:28.986Z",
+    "version": 4,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   },
+   {
+    "market": "PT",
+    "section": "Gaming Restrictions",
+    "sectionKey": "gaming-restrictions",
+    "field": "Are there restrictions on \"nudge\" techniques or dark patterns applicable to kids/teens?",
+    "column": "Response",
+    "subJurisdiction": null,
+    "changeType": "update",
+    "changedFields": [
+     "value",
+     "citations"
+    ],
+    "valueBefore": null,
+    "valueAfter": "Yes",
+    "publishedAt": "2026-09-27T01:05:54.524Z",
+    "version": 5,
+    "effectiveFrom": null,
+    "pending": false,
+    "verificationStatus": "kid-reviewed"
+   }
+  ],
+  "marketsTouched": [
+   "AE",
+   "AL",
+   "AU",
+   "BG",
+   "BO",
+   "BY",
+   "CN",
+   "CU",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "FI",
+   "GB",
+   "GR",
+   "HR",
+   "HU",
+   "IS",
+   "IT",
+   "JO",
+   "KR",
+   "KZ",
+   "LI",
+   "LT",
+   "LU",
+   "NI",
+   "NL",
+   "NO",
+   "OM",
+   "PH",
+   "PK",
+   "PT",
+   "SA",
+   "SE",
+   "SG",
+   "SK",
+   "SM",
+   "SY",
+   "TG",
+   "TH",
+   "TR",
+   "TW",
+   "TZ",
+   "UA",
+   "UG",
+   "US",
+   "UY",
+   "VE",
+   "VN",
+   "XK"
+  ]
+ },
+ "legalHorizons": {
+  "count": 27,
+  "sample": [
+   {
+    "jurisdiction": "ID",
+    "title": "PP Tunas Enforcement: Risk Assessments and Age Restrictions for Online Services",
+    "newsletter": "Legal Horizons - September 2026"
+   },
+   {
+    "jurisdiction": "BR",
+    "title": "Loot Box Mass Enforcement",
+    "newsletter": "Legal Horizons - June 2026"
+   },
+   {
+    "jurisdiction": "AE",
+    "title": "Social Media Ban for Under 15s",
+    "newsletter": "Legal Horizons - June 2026"
+   },
+   {
+    "jurisdiction": "CA",
+    "title": "Digital Safety Act (Bill C-34)",
+    "newsletter": "Legal Horizons - June 2026"
+   },
+   {
+    "jurisdiction": "US",
+    "title": "Age Assurance Enforcement Wave",
+    "newsletter": "Legal Horizons - May 2026"
+   },
+   {
+    "jurisdiction": "BR",
+    "title": "ANPD Age Assurance Guidance",
+    "newsletter": "Legal Horizons - May 2026"
+   },
+   {
+    "jurisdiction": "United States (Federal)",
+    "title": "Federal Privacy Legislation Updates - SECURE Data Act and Parents Over Platforms Act",
+    "newsletter": "Legal Horizons - April 2026"
+   },
+   {
+    "jurisdiction": "United States (State Level)",
+    "title": "State Law Enforcement Actions and Settlements",
+    "newsletter": "Legal Horizons - April 2026"
+   },
+   {
+    "jurisdiction": "AU",
+    "title": "eSafety Commissioner Age Verification Compliance Guidance",
+    "newsletter": "Legal Horizons - April 2026"
+   },
+   {
+    "jurisdiction": "FR",
+    "title": "Social Media Ban (Senate Bill 79/2026)",
+    "newsletter": "Legal Horizons - April 2026"
+   }
+  ]
+ },
+ "marketProfileSample": {
+  "market": "DE",
+  "totalRows": 198,
+  "rowShape": [
+   "market",
+   "section",
+   "sectionKey",
+   "field",
+   "column",
+   "value",
+   "reference",
+   "necessity",
+   "status",
+   "verificationStatus"
+  ]
+ },
+ "tools": [
+  {
+   "name": "lookup_regulation",
+   "title": "Lookup Regulation",
+   "required": [
+    "market",
+    "domain"
+   ]
+  },
+  {
+   "name": "compare_regulations",
+   "title": "Compare Regulations Across Markets",
+   "required": [
+    "markets",
+    "domain"
+   ]
+  },
+  {
+   "name": "discover_sections",
+   "title": "Discover Available Sections for a Market",
+   "required": [
+    "market"
+   ]
+  },
+  {
+   "name": "market_profile",
+   "title": "Full Market Regulatory Profile",
+   "required": [
+    "market"
+   ]
+  },
+  {
+   "name": "lookup_state_laws",
+   "title": "Lookup US State & Federal Children's Privacy Laws",
+   "required": []
+  },
+  {
+   "name": "lookup_online_safety_resources",
+   "title": "Search Online Safety Topics Across All Knowledge Bases",
+   "required": [
+    "topic"
+   ]
+  },
+  {
+   "name": "fetch_source_content",
+   "title": "Fetch and Read a Source URL",
+   "required": [
+    "url"
+   ]
+  },
+  {
+   "name": "search_kb_semantic",
+   "title": "Keyword Search Across KB Cells",
+   "required": [
+    "query"
+   ]
+  },
+  {
+   "name": "search_primary_sources",
+   "title": "Search Original Legal & Regulatory Documents",
+   "required": [
+    "query"
+   ]
+  },
+  {
+   "name": "lookup_market_insights",
+   "title": "Pre-computed Compliance Metrics",
+   "required": [
+    "market"
+   ]
+  },
+  {
+   "name": "get_metric_glossary",
+   "title": "Market Insights Metric Glossary",
+   "required": []
+  },
+  {
+   "name": "lookup_legal_horizons",
+   "title": "Search Legal Horizons Newsletter Archive",
+   "required": []
+  },
+  {
+   "name": "lookup_recent_updates",
+   "title": "List Recently Published KB Changes",
+   "required": []
+  },
+  {
+   "name": "lookup_recent_monitoring",
+   "title": "Discover: Recent Monitoring Signals (unverified)",
+   "required": []
+  },
+  {
+   "name": "search_monitoring_archive",
+   "title": "Discover: Search Monitoring Archive (unverified)",
+   "required": [
+    "query"
+   ]
+  },
+  {
+   "name": "get_monitoring_entry",
+   "title": "Discover: Monitoring Entry Detail (unverified)",
+   "required": [
+    "entryId"
+   ]
+  },
+  {
+   "name": "submit_feedback",
+   "title": "Submit Feedback to k-ID",
+   "required": []
+  }
+ ]
+}

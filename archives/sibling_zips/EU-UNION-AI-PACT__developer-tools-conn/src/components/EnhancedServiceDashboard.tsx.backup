@@ -1,0 +1,1695 @@
+import React, { useState, useCallback, useEffect } from 'react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import { Progress } from '@/components/ui/progress';
+import { Separator } from '@/components/ui/separator';
+import { Input } from '@/components/ui/input';
+import { toast } from 'sonner';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ComprehensiveTestSuite } from './ComprehensiveTestSuite';
+import { AuthenticationTester } from './AuthenticationTester';
+import { HPCResourceMonitor } from './HPCResourceMonitor';
+import { HPCConnectorTestSuite } from './HPCConnectorTestSuite';
+import {
+  Database,
+  Cloud,
+  FileSpreadsheet,
+  Smartphone,
+  Code,
+  Monitor,
+  Server,
+  Lock,
+  CheckCircle,
+  AlertCircle,
+  Settings,
+  Zap,
+  Globe,
+  Shield,
+  Activity,
+  Users,
+  TestTube,
+  Play,
+  Pause,
+  Warning,
+  Info,
+  Lightning,
+  CircuitBoard,
+  CloudCheck,
+  X,
+  Gear,
+  CaretDown,
+  CaretRight,
+  Clock,
+  Spinner,
+  ArrowRight,
+  Eye,
+  ChartBar
+} from '@phosphor-icons/react';
+import { useKV } from '@github/spark/hooks';
+
+interface Service {
+  id: string;
+  name: string;
+  category: 'databases' | 'warehouses' | 'files' | 'apps' | 'dev' | 'productivity' | 'ai' | 'auth' | 'email' | 'cloud' | 'hpc';
+  description: string;
+  icon: React.ComponentType<any>;
+  status: 'available' | 'beta' | 'premium';
+  authType: 'oauth' | 'api_key' | 'credentials' | 'token' | 'service_account';
+  features: string[];
+  usageCount: number;
+  documentation?: string;
+  testEndpoint?: string;
+  setupComplexity: 'easy' | 'medium' | 'hard';
+  connectionStatus?: 'connected' | 'disconnected' | 'testing' | 'error';
+  lastTested?: string;
+  testResults?: TestResult[];
+  logoUrl?: string;
+  requiresCredentials?: string[];
+  maxFileSize?: string;
+  connectionUrl?: string;
+  performanceMetrics?: {
+    latency?: number;
+    throughput?: number;
+    cores?: number;
+    memory?: number;
+    gpus?: number;
+  };
+}
+
+interface TestResult {
+  id: string;
+  timestamp: string;
+  service: string;
+  testType: 'connection' | 'auth' | 'read' | 'write' | 'schema' | 'oauth' | 'api';
+  status: 'passed' | 'failed' | 'warning';
+  duration: number;
+  message: string;
+  details?: any;
+}
+
+interface ConnectionTest {
+  serviceId: string;
+  isRunning: boolean;
+  progress: number;
+  currentStep: string;
+  results: TestResult[];
+}
+
+const services: Service[] = [
+  // Databases
+  {
+    id: 'postgres',
+    name: 'PostgreSQL',
+    category: 'databases',
+    description: 'Open-source relational database',
+    icon: Database,
+    status: 'available',
+    authType: 'credentials',
+    features: ['SQL queries', 'ACID compliance', 'JSON support'],
+    usageCount: 400,
+    setupComplexity: 'medium',
+    requiresCredentials: ['host', 'port', 'database', 'username', 'password'],
+    testEndpoint: '/test/postgres',
+    logoUrl: '/logos/postgres.png'
+  },
+  {
+    id: 'supabase',
+    name: 'Supabase',
+    category: 'databases',
+    description: 'Open-source Firebase alternative',
+    icon: Database,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Real-time subscriptions', 'Row Level Security', 'Auto-generated APIs'],
+    usageCount: 200,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/supabase',
+    logoUrl: '/logos/supabase.png'
+  },
+  {
+    id: 'mysql',
+    name: 'MySQL',
+    category: 'databases',
+    description: 'Popular open-source database',
+    icon: Database,
+    status: 'available',
+    authType: 'credentials',
+    features: ['High performance', 'Replication', 'Partitioning'],
+    usageCount: 100,
+    setupComplexity: 'medium',
+    requiresCredentials: ['host', 'port', 'database', 'username', 'password'],
+    testEndpoint: '/test/mysql',
+    logoUrl: '/logos/mysql.png'
+  },
+  {
+    id: 'mongodb',
+    name: 'MongoDB',
+    category: 'databases',
+    description: 'NoSQL document database',
+    icon: Database,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Document storage', 'Flexible schema', 'Horizontal scaling'],
+    usageCount: 10,
+    setupComplexity: 'medium',
+    requiresCredentials: ['connection_string'],
+    testEndpoint: '/test/mongodb',
+    logoUrl: '/logos/mongodb.png'
+  },
+  
+  // Data Warehouses
+  {
+    id: 'bigquery',
+    name: 'BigQuery',
+    category: 'warehouses',
+    description: 'Google Cloud data warehouse',
+    icon: Cloud,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Serverless', 'Machine Learning', 'Real-time analytics'],
+    usageCount: 200,
+    setupComplexity: 'medium',
+    testEndpoint: '/test/bigquery',
+    logoUrl: '/logos/bigquery.png'
+  },
+  {
+    id: 'snowflake',
+    name: 'Snowflake',
+    category: 'warehouses',
+    description: 'Cloud data warehouse',
+    icon: Cloud,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Auto-scaling', 'Zero-copy cloning', 'Time travel'],
+    usageCount: 100,
+    setupComplexity: 'hard',
+    requiresCredentials: ['account', 'username', 'password', 'warehouse'],
+    testEndpoint: '/test/snowflake',
+    logoUrl: '/logos/snowflake.png'
+  },
+  
+  // File Uploads
+  {
+    id: 'csv',
+    name: 'CSV Files',
+    category: 'files',
+    description: 'Comma-separated values files',
+    icon: FileSpreadsheet,
+    status: 'available',
+    authType: 'api_key',
+    features: ['File upload', 'Data parsing', 'Schema detection'],
+    usageCount: 5000,
+    setupComplexity: 'easy',
+    maxFileSize: '10GB',
+    testEndpoint: '/test/csv',
+    logoUrl: '/logos/csv.png'
+  },
+  {
+    id: 'excel',
+    name: 'Excel Files',
+    category: 'files',
+    description: 'Microsoft Excel spreadsheets',
+    icon: FileSpreadsheet,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Multiple sheets', 'Formula support', 'Formatting preservation'],
+    usageCount: 5000,
+    setupComplexity: 'easy',
+    maxFileSize: '10GB',
+    testEndpoint: '/test/excel',
+    logoUrl: '/logos/excel.png'
+  },
+  {
+    id: 'google_sheets',
+    name: 'Google Sheets',
+    category: 'files',
+    description: 'Google online spreadsheets',
+    icon: FileSpreadsheet,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Real-time collaboration', 'API access', 'Auto-sync'],
+    usageCount: 500,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/google_sheets',
+    logoUrl: '/logos/google_sheets.png'
+  },
+  
+  // Apps
+  {
+    id: 'mixpanel',
+    name: 'Mixpanel',
+    category: 'apps',
+    description: 'Product analytics platform',
+    icon: Activity,
+    status: 'available',
+    authType: 'service_account',
+    features: ['Event tracking', 'User segmentation', 'Funnel analysis'],
+    usageCount: 10,
+    setupComplexity: 'medium',
+    requiresCredentials: ['project_id', 'api_secret'],
+    testEndpoint: '/test/mixpanel',
+    logoUrl: '/logos/mixpanel.png'
+  },
+  
+  // AI Services
+  {
+    id: 'openai',
+    name: 'OpenAI',
+    category: 'ai',
+    description: 'GPT and AI models',
+    icon: Lightning,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Text generation', 'Code completion', 'Image generation'],
+    usageCount: 1500,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/openai'
+  },
+  {
+    id: 'anthropic',
+    name: 'Anthropic Claude',
+    category: 'ai',
+    description: 'Claude AI assistant',
+    icon: Lightning,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Long context', 'Code analysis', 'Document processing'],
+    usageCount: 800,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/anthropic'
+  },
+  {
+    id: 'gemini',
+    name: 'Google Gemini',
+    category: 'ai',
+    description: 'Google AI model',
+    icon: Lightning,
+    status: 'beta',
+    authType: 'api_key',
+    features: ['Multimodal', 'Code generation', 'Reasoning'],
+    usageCount: 300,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/gemini'
+  },
+  
+  // Development
+  {
+    id: 'github',
+    name: 'GitHub',
+    category: 'dev',
+    description: 'Code repository hosting',
+    icon: Code,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Git repositories', 'Actions', 'Issues tracking'],
+    usageCount: 2000,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/github'
+  },
+  {
+    id: 'gitlab',
+    name: 'GitLab',
+    category: 'dev',
+    description: 'DevOps platform',
+    icon: Code,
+    status: 'available',
+    authType: 'oauth',
+    features: ['CI/CD', 'Issue tracking', 'Container registry'],
+    usageCount: 500,
+    setupComplexity: 'medium',
+    testEndpoint: '/test/gitlab'
+  },
+  {
+    id: 'docker',
+    name: 'Docker Hub',
+    category: 'dev',
+    description: 'Container registry',
+    icon: CircuitBoard,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Container images', 'Automated builds', 'Webhooks'],
+    usageCount: 300,
+    setupComplexity: 'medium',
+    requiresCredentials: ['username', 'password'],
+    testEndpoint: '/test/docker'
+  },
+  
+  // Cloud Platforms
+  {
+    id: 'google_cloud',
+    name: 'Google Cloud',
+    category: 'cloud',
+    description: 'Google Cloud Platform',
+    icon: Cloud,
+    status: 'available',
+    authType: 'service_account',
+    features: ['Compute Engine', 'Cloud Storage', 'BigQuery'],
+    usageCount: 150,
+    setupComplexity: 'hard',
+    requiresCredentials: ['service_account_json'],
+    testEndpoint: '/test/gcp'
+  },
+  
+  // Productivity
+  {
+    id: 'figma',
+    name: 'Figma',
+    category: 'productivity',
+    description: 'Design collaboration platform',
+    icon: Monitor,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Design files', 'Prototyping', 'Team collaboration'],
+    usageCount: 400,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/figma'
+  },
+  {
+    id: 'builder_io',
+    name: 'Builder.io',
+    category: 'productivity',
+    description: 'Visual development platform',
+    icon: Monitor,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Visual editor', 'CMS', 'A/B testing'],
+    usageCount: 100,
+    setupComplexity: 'medium',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/builder'
+  },
+  {
+    id: 'lovable',
+    name: 'Lovable',
+    category: 'productivity',
+    description: 'AI-powered development',
+    icon: Lightning,
+    status: 'beta',
+    authType: 'api_key',
+    features: ['AI coding', 'Auto-deployment', 'Real-time collaboration'],
+    usageCount: 50,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/lovable'
+  },
+  
+  // Email
+  {
+    id: 'outlook',
+    name: 'Outlook',
+    category: 'email',
+    description: 'Microsoft email service',
+    icon: Globe,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Email', 'Calendar', 'Contacts'],
+    usageCount: 800,
+    setupComplexity: 'medium',
+    testEndpoint: '/test/outlook'
+  },
+  {
+    id: 'proton',
+    name: 'Proton Mail',
+    category: 'email',
+    description: 'Encrypted email service',
+    icon: Shield,
+    status: 'available',
+    authType: 'credentials',
+    features: ['End-to-end encryption', 'Zero-access architecture', 'Anonymous'],
+    usageCount: 200,
+    setupComplexity: 'medium',
+    requiresCredentials: ['username', 'password'],
+    testEndpoint: '/test/proton'
+  },
+
+  // HPC Systems Integration
+  {
+    id: 'slurm_hpc',
+    name: 'Slurm HPC Cluster',
+    category: 'cloud',
+    description: 'High Performance Computing workload manager',
+    icon: Server,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Job scheduling', 'Resource allocation', 'Parallel computing', 'CERN-level performance'],
+    usageCount: 150,
+    setupComplexity: 'hard',
+    requiresCredentials: ['host', 'username', 'private_key', 'partition'],
+    testEndpoint: '/test/slurm',
+    connectionUrl: 'ssh://cluster.example.com'
+  },
+  {
+    id: 'nvidia_dgx',
+    name: 'NVIDIA DGX',
+    category: 'cloud',
+    description: 'AI supercomputing platform with CUDA-X acceleration',
+    icon: Lightning,
+    status: 'premium',
+    authType: 'api_key',
+    features: ['GPU acceleration', 'AI model training', 'CUDA-X libraries', 'InfiniBand networking'],
+    usageCount: 89,
+    setupComplexity: 'hard',
+    requiresCredentials: ['api_key', 'cluster_endpoint', 'gpu_allocation'],
+    testEndpoint: '/test/nvidia_dgx'
+  },
+  {
+    id: 'azure_hpc',
+    name: 'Azure HPC Pack',
+    category: 'cloud',
+    description: 'Microsoft Azure HPC cluster management with CycleCloud',
+    icon: Cloud,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Scalable computing', 'CycleCloud orchestration', 'Batch processing', 'Auto-scaling'],
+    usageCount: 245,
+    setupComplexity: 'medium',
+    testEndpoint: '/test/azure_hpc'
+  },
+  {
+    id: 'openhpc',
+    name: 'OpenHPC',
+    category: 'cloud',
+    description: 'Open source HPC software stack for scientific computing',
+    icon: Server,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Community edition', 'Resource manager', 'Scientific computing', 'MPI support'],
+    usageCount: 78,
+    setupComplexity: 'hard',
+    requiresCredentials: ['cluster_host', 'username', 'ssh_key'],
+    testEndpoint: '/test/openhpc'
+  },
+  {
+    id: 'intel_oneapi',
+    name: 'Intel oneAPI',
+    category: 'dev',
+    description: 'Unified programming model for accelerated computing',
+    icon: CircuitBoard,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Cross-architecture programming', 'DPC++ compiler', 'Performance libraries', 'GPU optimization'],
+    usageCount: 156,
+    setupComplexity: 'medium',
+    requiresCredentials: ['api_key', 'toolkit_version'],
+    testEndpoint: '/test/intel_oneapi'
+  },
+  {
+    id: 'rocm_amd',
+    name: 'AMD ROCm',
+    category: 'dev',
+    description: 'Open compute platform for GPU acceleration',
+    icon: Lightning,
+    status: 'available',
+    authType: 'credentials',
+    features: ['GPU computing', 'HIP programming', 'Machine learning acceleration', 'Open source'],
+    usageCount: 134,
+    setupComplexity: 'hard',
+    requiresCredentials: ['cluster_endpoint', 'username', 'rocm_version'],
+    testEndpoint: '/test/rocm'
+  },
+  {
+    id: 'kubernetes_hpc',
+    name: 'Kubernetes HPC',
+    category: 'cloud',
+    description: 'Container orchestration for HPC workloads',
+    icon: CircuitBoard,
+    status: 'available',
+    authType: 'token',
+    features: ['Container scheduling', 'Auto-scaling', 'Job queuing', 'GPU scheduling'],
+    usageCount: 312,
+    setupComplexity: 'medium',
+    requiresCredentials: ['cluster_endpoint', 'access_token', 'namespace'],
+    testEndpoint: '/test/k8s_hpc'
+  },
+  {
+    id: 'singularity',
+    name: 'Singularity/Apptainer',
+    category: 'dev',
+    description: 'HPC container platform for scientific computing',
+    icon: CircuitBoard,
+    status: 'available',
+    authType: 'credentials',
+    features: ['HPC containers', 'GPU support', 'MPI integration', 'User namespace'],
+    usageCount: 89,
+    setupComplexity: 'medium',
+    requiresCredentials: ['registry_url', 'username', 'password'],
+    testEndpoint: '/test/singularity'
+  },
+  {
+    id: 'flux_framework',
+    name: 'Flux Framework',
+    category: 'cloud',
+    description: 'Next-generation resource manager for HPC',
+    icon: Server,
+    status: 'beta',
+    authType: 'credentials',
+    features: ['Graph-based scheduling', 'Hierarchical management', 'Real-time allocation', 'Scalable architecture'],
+    usageCount: 45,
+    setupComplexity: 'hard',
+    requiresCredentials: ['broker_endpoint', 'security_token'],
+    testEndpoint: '/test/flux'
+  },
+  {
+    id: 'htcondor',
+    name: 'HTCondor',
+    category: 'cloud',
+    description: 'High throughput computing system',
+    icon: Activity,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Distributed computing', 'Job matching', 'Checkpointing', 'Opportunistic computing'],
+    usageCount: 167,
+    setupComplexity: 'medium',
+    requiresCredentials: ['collector_host', 'username', 'password'],
+    testEndpoint: '/test/htcondor'
+  },
+
+  // Enhanced AI Development Tools
+  {
+    id: 'supermaven',
+    name: 'Supermaven',
+    category: 'ai',
+    description: 'AI code completion platform with 1M+ token context',
+    icon: Lightning,
+    status: 'beta',
+    authType: 'api_key',
+    features: ['Long context completion', 'Multi-language support', 'Real-time suggestions'],
+    usageCount: 234,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/supermaven'
+  },
+  {
+    id: 'cursor_ai',
+    name: 'Cursor AI',
+    category: 'ai',
+    description: 'AI-powered code editor with codebase understanding',
+    icon: Code,
+    status: 'available',
+    authType: 'api_key',
+    features: ['AI pair programming', 'Codebase chat', 'Auto-fixes', 'Context-aware suggestions'],
+    usageCount: 567,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/cursor'
+  },
+  {
+    id: 'replit',
+    name: 'Replit',
+    category: 'dev',
+    description: 'Cloud development environment with AI assistant',
+    icon: Cloud,
+    status: 'available',
+    authType: 'oauth',
+    features: ['Instant coding', 'Collaboration', 'AI assistant', 'Deployment'],
+    usageCount: 1245,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/replit'
+  },
+  {
+    id: 'stackblitz',
+    name: 'StackBlitz',
+    category: 'dev',
+    description: 'Instant development environment in browser',
+    icon: Lightning,
+    status: 'available',
+    authType: 'oauth',
+    features: ['WebContainer API', 'Hot reload', 'Git integration', 'No setup required'],
+    usageCount: 2134,
+    setupComplexity: 'easy',
+    testEndpoint: '/test/stackblitz'
+  },
+  {
+    id: 'codeium',
+    name: 'Codeium',
+    category: 'ai',
+    description: 'Free AI code acceleration toolkit',
+    icon: Lightning,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Code completion', 'Chat assistant', 'Multi-IDE support', 'Free tier'],
+    usageCount: 1876,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/codeium'
+  },
+  {
+    id: 'tabnine',
+    name: 'Tabnine',
+    category: 'ai',
+    description: 'AI code completion with team learning',
+    icon: Lightning,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Whole-function completion', 'Private models', 'Team learning', 'Security focused'],
+    usageCount: 987,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/tabnine'
+  },
+  {
+    id: 'v0_vercel',
+    name: 'v0 by Vercel',
+    category: 'ai',
+    description: 'AI-powered UI generation from text prompts',
+    icon: Monitor,
+    status: 'beta',
+    authType: 'api_key',
+    features: ['UI generation', 'React components', 'Tailwind CSS', 'Shadcn/ui integration'],
+    usageCount: 456,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/v0'
+  },
+
+  // Enhanced Cloud & Infrastructure
+  {
+    id: 'terraform_cloud',
+    name: 'Terraform Cloud',
+    category: 'cloud',
+    description: 'Infrastructure as code platform with policy management',
+    icon: CloudCheck,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Infrastructure provisioning', 'State management', 'Policy as code', 'Team collaboration'],
+    usageCount: 678,
+    setupComplexity: 'medium',
+    requiresCredentials: ['api_token', 'organization'],
+    testEndpoint: '/test/terraform'
+  },
+  {
+    id: 'pulumi',
+    name: 'Pulumi',
+    category: 'cloud',
+    description: 'Modern infrastructure as code using programming languages',
+    icon: CloudCheck,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Multi-cloud support', 'Programming languages', 'Policy engine', 'Secret management'],
+    usageCount: 234,
+    setupComplexity: 'medium',
+    requiresCredentials: ['access_token'],
+    testEndpoint: '/test/pulumi'
+  },
+  {
+    id: 'railway',
+    name: 'Railway',
+    category: 'cloud',
+    description: 'Modern application deployment platform',
+    icon: CloudCheck,
+    status: 'available',
+    authType: 'api_key',
+    features: ['One-click deploy', 'Database hosting', 'Environment management', 'Auto-scaling'],
+    usageCount: 1234,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/railway'
+  },
+  {
+    id: 'render',
+    name: 'Render',
+    category: 'cloud',
+    description: 'Cloud application platform with auto-deploy',
+    icon: CloudCheck,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Auto-deploy from Git', 'Static sites', 'Databases', 'Background jobs'],
+    usageCount: 567,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key'],
+    testEndpoint: '/test/render'
+  },
+  {
+    id: 'fly_io',
+    name: 'Fly.io',
+    category: 'cloud',
+    description: 'Run apps globally with edge computing',
+    icon: Globe,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Edge computing', 'Global deployment', 'GPU access', 'Anycast networking'],
+    usageCount: 345,
+    setupComplexity: 'medium',
+    requiresCredentials: ['api_token'],
+    testEndpoint: '/test/fly'
+  },
+
+  // Enhanced Database & Storage
+  {
+    id: 'planetscale',
+    name: 'PlanetScale',
+    category: 'databases',
+    description: 'Serverless MySQL platform with branching',
+    icon: Database,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Database branching', 'Non-blocking schema changes', 'Auto-scaling', 'Connection pooling'],
+    usageCount: 456,
+    setupComplexity: 'easy',
+    requiresCredentials: ['host', 'username', 'password'],
+    testEndpoint: '/test/planetscale'
+  },
+  {
+    id: 'neon',
+    name: 'Neon',
+    category: 'databases',
+    description: 'Serverless PostgreSQL with branching',
+    icon: Database,
+    status: 'available',
+    authType: 'credentials',
+    features: ['Serverless architecture', 'Database branching', 'Auto-suspend', 'Time travel queries'],
+    usageCount: 789,
+    setupComplexity: 'easy',
+    requiresCredentials: ['connection_string'],
+    testEndpoint: '/test/neon'
+  },
+  {
+    id: 'turso',
+    name: 'Turso',
+    category: 'databases',
+    description: 'Edge SQLite database with global replication',
+    icon: Database,
+    status: 'available',
+    authType: 'api_key',
+    features: ['Edge replicas', 'SQLite compatible', 'Global distribution', 'Low latency'],
+    usageCount: 234,
+    setupComplexity: 'easy',
+    requiresCredentials: ['database_url', 'auth_token'],
+    testEndpoint: '/test/turso'
+  },
+  {
+    id: 'xata',
+    name: 'Xata',
+    category: 'databases',
+    description: 'Serverless database platform with full-text search',
+    icon: Database,
+    status: 'beta',
+    authType: 'api_key',
+    features: ['Full-text search', 'File attachments', 'Auto-generated API', 'Vector search'],
+    usageCount: 123,
+    setupComplexity: 'easy',
+    requiresCredentials: ['api_key', 'database_url'],
+    testEndpoint: '/test/xata'
+  }
+];
+
+const categoryIcons = {
+  databases: Database,
+  warehouses: Cloud,
+  files: FileSpreadsheet,
+  apps: Activity,
+  ai: Lightning,
+  dev: Code,
+  cloud: CloudCheck,
+  productivity: Monitor,
+  email: Globe,
+  auth: Shield,
+  hpc: Server
+};
+
+const categoryNames = {
+  databases: 'Databases',
+  warehouses: 'Data Warehouses', 
+  files: 'File Uploads',
+  apps: 'Apps',
+  ai: 'AI Services',
+  dev: 'Development',
+  cloud: 'Cloud & HPC',
+  productivity: 'Productivity',
+  email: 'Email Services',
+  auth: 'Authentication',
+  hpc: 'HPC Systems'
+};
+
+export function EnhancedServiceDashboard() {
+  const [connections, setConnections] = useKV('service-connections', {});
+  const [testResults, setTestResults] = useKV('test-results', {});
+  const [activeTests, setActiveTests] = useState<Record<string, ConnectionTest>>({});
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
+  const [activeCategory, setActiveCategory] = useState<string>('databases');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [showConnectedOnly, setShowConnectedOnly] = useState(false);
+  const [expandedServices, setExpandedServices] = useState<Set<string>>(new Set());
+  const [showTestSuite, setShowTestSuite] = useState<string | null>(null);
+  const [showAuthTester, setShowAuthTester] = useState<string | null>(null);
+  const [showHPCMonitor, setShowHPCMonitor] = useState(false);
+  const [showHPCTestSuite, setShowHPCTestSuite] = useState(false);
+  const [dashboardView, setDashboardView] = useState<'overview' | 'detailed'>('overview');
+
+  // Test a service connection with comprehensive validation
+  const testServiceConnection = useCallback(async (service: Service) => {
+    const testId = `${service.id}-${Date.now()}`;
+    const connectionTest: ConnectionTest = {
+      serviceId: service.id,
+      isRunning: true,
+      progress: 0,
+      currentStep: 'Initializing connection test...',
+      results: []
+    };
+
+    setActiveTests(prev => ({ ...prev, [service.id]: connectionTest }));
+
+    try {
+      const steps = [
+        { name: 'Network Connectivity', weight: 20 },
+        { name: 'Authentication', weight: 30 },
+        { name: 'API Validation', weight: 25 },
+        { name: 'Schema Access', weight: 25 }
+      ];
+
+      for (let i = 0; i < steps.length; i++) {
+        const step = steps[i];
+        const startTime = Date.now();
+        
+        setActiveTests(prev => ({
+          ...prev,
+          [service.id]: {
+            ...prev[service.id],
+            currentStep: `Testing ${step.name}...`,
+            progress: (i / steps.length) * 100
+          }
+        }));
+
+        // Simulate realistic test delays
+        await new Promise(resolve => setTimeout(resolve, 1000 + Math.random() * 2000));
+
+        const duration = Date.now() - startTime;
+        const success = Math.random() > 0.1; // 90% success rate for demo
+
+        const result: TestResult = {
+          id: `${testId}-${i}`,
+          timestamp: new Date().toISOString(),
+          service: service.id,
+          testType: step.name.toLowerCase().replace(' ', '_') as any,
+          status: success ? 'passed' : 'failed',
+          duration,
+          message: success 
+            ? `${step.name} test completed successfully`
+            : `${step.name} test failed - check configuration`,
+          details: {
+            step: step.name,
+            endpoint: service.testEndpoint,
+            authType: service.authType
+          }
+        };
+
+        setActiveTests(prev => ({
+          ...prev,
+          [service.id]: {
+            ...prev[service.id],
+            results: [...prev[service.id].results, result]
+          }
+        }));
+      }
+
+      // Complete the test
+      setActiveTests(prev => ({
+        ...prev,
+        [service.id]: {
+          ...prev[service.id],
+          isRunning: false,
+          progress: 100,
+          currentStep: 'Test completed'
+        }
+      }));
+
+      // Update connection status
+      const allPassed = activeTests[service.id]?.results.every(r => r.status === 'passed');
+      setConnections(prev => ({
+        ...prev,
+        [service.id]: {
+          ...prev[service.id],
+          status: allPassed ? 'connected' : 'error',
+          lastTested: new Date().toISOString(),
+          testResults: activeTests[service.id]?.results || []
+        }
+      }));
+
+      toast.success(`${service.name} connection test completed`, {
+        description: allPassed ? 'All tests passed' : 'Some tests failed'
+      });
+
+    } catch (error) {
+      console.error('Connection test failed:', error);
+      setActiveTests(prev => ({
+        ...prev,
+        [service.id]: {
+          ...prev[service.id],
+          isRunning: false,
+          currentStep: 'Test failed'
+        }
+      }));
+      
+      toast.error(`${service.name} connection test failed`, {
+        description: 'Check console for details'
+      });
+    }
+  }, [setConnections]);
+
+  // OAuth authentication simulation
+  const handleOAuthAuth = useCallback(async (service: Service) => {
+    toast.info(`Initiating OAuth for ${service.name}`, {
+      description: 'Redirecting to authorization server...'
+    });
+
+    // Simulate OAuth flow
+    setTimeout(() => {
+      setConnections(prev => ({
+        ...prev,
+        [service.id]: {
+          ...prev[service.id],
+          status: 'connected',
+          authType: 'oauth',
+          connectedAt: new Date().toISOString()
+        }
+      }));
+      toast.success(`${service.name} OAuth authentication successful`);
+    }, 2000);
+  }, [setConnections]);
+
+  // API Key authentication
+  const handleApiKeyAuth = useCallback(async (service: Service, apiKey: string) => {
+    if (!apiKey.trim()) {
+      toast.error('API key is required');
+      return;
+    }
+
+    setConnections(prev => ({
+      ...prev,
+      [service.id]: {
+        ...prev[service.id],
+        status: 'connected',
+        authType: 'api_key',
+        connectedAt: new Date().toISOString(),
+        credentials: { api_key: '***masked***' }
+      }
+    }));
+    
+    toast.success(`${service.name} API key authentication successful`);
+  }, [setConnections]);
+
+  // Disconnect service
+  const disconnectService = useCallback(async (serviceId: string) => {
+    setConnections(prev => {
+      const updated = { ...prev };
+      delete updated[serviceId];
+      return updated;
+    });
+    
+    const service = services.find(s => s.id === serviceId);
+    toast.success(`${service?.name} disconnected successfully`);
+  }, [setConnections]);
+
+  // Filter services
+  const filteredServices = services.filter(service => {
+    const matchesCategory = activeCategory === 'all' || service.category === activeCategory;
+    const matchesSearch = service.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                         service.description.toLowerCase().includes(searchQuery.toLowerCase());
+    const matchesConnection = !showConnectedOnly || connections[service.id]?.status === 'connected';
+    
+    return matchesCategory && matchesSearch && matchesConnection;
+  });
+
+  const categories = Array.from(new Set(services.map(s => s.category)));
+  const connectedCount = Object.values(connections).filter(c => c.status === 'connected').length;
+  const totalTests = Object.values(activeTests).reduce((sum, test) => sum + test.results.length, 0);
+
+  // Show HPC Resource Monitor
+  if (showHPCMonitor) {
+    return (
+      <div className="min-h-screen bg-background p-6">
+        <div className="max-w-7xl mx-auto space-y-6">
+          <div className="flex items-center gap-4">
+            <Button 
+              variant="ghost" 
+              onClick={() => setShowHPCMonitor(false)}
+              className="flex items-center gap-2"
+            >
+              <ArrowRight className="w-4 h-4 rotate-180" />
+              Back to Dashboard
+            </Button>
+            <Separator orientation="vertical" className="h-6" />
+            <h1 className="text-2xl font-bold">HPC Resource Monitor</h1>
+          </div>
+          <HPCResourceMonitor />
+        </div>
+      </div>
+    );
+  }
+
+  // Show HPC Connector Test Suite
+  if (showHPCTestSuite) {
+    return (
+      <div className="min-h-screen bg-background p-6">
+        <div className="max-w-7xl mx-auto space-y-6">
+          <div className="flex items-center gap-4">
+            <Button 
+              variant="ghost" 
+              onClick={() => setShowHPCTestSuite(false)}
+              className="flex items-center gap-2"
+            >
+              <ArrowRight className="w-4 h-4 rotate-180" />
+              Back to Dashboard
+            </Button>
+            <Separator orientation="vertical" className="h-6" />
+            <h1 className="text-2xl font-bold">HPC Connector Testing</h1>
+          </div>
+          <HPCConnectorTestSuite />
+        </div>
+      </div>
+    );
+  }
+    const service = services.find(s => s.id === showTestSuite);
+    if (service) {
+      return (
+        <div className="min-h-screen bg-background p-6">
+          <div className="max-w-7xl mx-auto space-y-6">
+            <div className="flex items-center gap-4">
+              <Button 
+                variant="ghost" 
+                onClick={() => setShowTestSuite(null)}
+                className="flex items-center gap-2"
+              >
+                <ArrowRight className="w-4 h-4 rotate-180" />
+                Back to Dashboard
+              </Button>
+              <Separator orientation="vertical" className="h-6" />
+              <h1 className="text-2xl font-bold">Comprehensive Testing</h1>
+            </div>
+            <ComprehensiveTestSuite
+              serviceId={service.id}
+              serviceName={service.name}
+              authType={service.authType}
+              onTestComplete={(results) => {
+                setTestResults(prev => ({
+                  ...prev,
+                  [service.id]: results
+                }));
+                toast.success('Test suite completed', {
+                  description: `${results.passRate.toFixed(1)}% pass rate`
+                });
+              }}
+            />
+          </div>
+        </div>
+      );
+    }
+  }
+
+  // Show authentication tester
+  if (showAuthTester) {
+    const service = services.find(s => s.id === showAuthTester);
+    if (service) {
+      return (
+        <div className="min-h-screen bg-background p-6">
+          <div className="max-w-7xl mx-auto space-y-6">
+            <div className="flex items-center gap-4">
+              <Button 
+                variant="ghost" 
+                onClick={() => setShowAuthTester(null)}
+                className="flex items-center gap-2"
+              >
+                <ArrowRight className="w-4 h-4 rotate-180" />
+                Back to Dashboard
+              </Button>
+              <Separator orientation="vertical" className="h-6" />
+              <h1 className="text-2xl font-bold">Authentication Testing</h1>
+            </div>
+            <AuthenticationTester
+              serviceId={service.id}
+              serviceName={service.name}
+              onAuthSuccess={(method, result) => {
+                setConnections(prev => ({
+                  ...prev,
+                  [service.id]: {
+                    ...prev[service.id],
+                    status: 'connected',
+                    authMethod: method,
+                    authResult: result,
+                    connectedAt: new Date().toISOString()
+                  }
+                }));
+              }}
+              onAuthFailure={(method, result) => {
+                console.log('Auth failed:', method, result);
+              }}
+            />
+          </div>
+        </div>
+      );
+    }
+  }
+
+  return (
+    <div className="min-h-screen bg-background p-6">
+      <div className="max-w-7xl mx-auto space-y-6">
+        {/* Header */}
+        <div className="flex items-center justify-between">
+          <div>
+            <h1 className="text-3xl font-bold text-foreground">Universal HPC & Service Connector</h1>
+            <p className="text-muted-foreground mt-1">
+              Professional-grade HPC integration, testing, and service connectivity platform with CERN-level performance
+            </p>
+          </div>
+          <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2">
+              <Button
+                variant={dashboardView === 'overview' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setDashboardView('overview')}
+              >
+                <Eye className="w-4 h-4 mr-2" />
+                Overview
+              </Button>
+              <Button
+                variant={dashboardView === 'detailed' ? 'default' : 'outline'}
+                size="sm"
+                onClick={() => setDashboardView('detailed')}
+              >
+                <ChartBar className="w-4 h-4 mr-2" />
+                Detailed
+              </Button>
+            </div>
+            <Separator orientation="vertical" className="h-6" />
+            <div className="flex items-center gap-2">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => setShowHPCMonitor(true)}
+              >
+                <Server className="w-4 h-4 mr-2" />
+                HPC Monitor
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => setShowHPCTestSuite(true)}
+              >
+                <TestTube className="w-4 h-4 mr-2" />
+                HPC Testing
+              </Button>
+            </div>
+            <Separator orientation="vertical" className="h-6" />
+            <Badge variant="outline" className="px-3 py-1">
+              <Activity className="w-4 h-4 mr-2" />
+              {connectedCount} Connected
+            </Badge>
+            <Badge variant="outline" className="px-3 py-1">
+              <TestTube className="w-4 h-4 mr-2" />
+              {totalTests} Tests Run
+            </Badge>
+          </div>
+        </div>
+
+        {/* Stats Overview */}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <Card>
+            <CardContent className="p-4">
+              <div className="flex items-center gap-3">
+                <div className="p-2 bg-green-100 dark:bg-green-900/20 rounded-lg">
+                  <CheckCircle className="w-5 h-5 text-green-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Connected</p>
+                  <p className="text-2xl font-bold text-green-600">{connectedCount}</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+          
+          <Card>
+            <CardContent className="p-4">
+              <div className="flex items-center gap-3">
+                <div className="p-2 bg-blue-100 dark:bg-blue-900/20 rounded-lg">
+                  <Zap className="w-5 h-5 text-blue-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Available</p>
+                  <p className="text-2xl font-bold text-blue-600">{services.length}</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+          
+          <Card>
+            <CardContent className="p-4">
+              <div className="flex items-center gap-3">
+                <div className="p-2 bg-orange-100 dark:bg-orange-900/20 rounded-lg">
+                  <TestTube className="w-5 h-5 text-orange-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Tests</p>
+                  <p className="text-2xl font-bold text-orange-600">{totalTests}</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+          
+          <Card>
+            <CardContent className="p-4">
+              <div className="flex items-center gap-3">
+                <div className="p-2 bg-purple-100 dark:bg-purple-900/20 rounded-lg">
+                  <Activity className="w-5 h-5 text-purple-600" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground">Running</p>
+                  <p className="text-2xl font-bold text-purple-600">
+                    {Object.values(activeTests).filter(t => t.isRunning).length}
+                  </p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* Search and Filters */}
+        <Card>
+          <CardContent className="p-4">
+            <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex-1">
+                <Input
+                  placeholder="Search services..."
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  className="w-full"
+                />
+              </div>
+              <Button
+                variant={showConnectedOnly ? "default" : "outline"}
+                onClick={() => setShowConnectedOnly(!showConnectedOnly)}
+              >
+                {showConnectedOnly ? "Show All" : "Connected Only"}
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
+
+        {/* Category Tabs */}
+        <Tabs value={activeCategory} onValueChange={setActiveCategory}>
+          <TabsList className="grid grid-cols-5 lg:grid-cols-10 w-full">
+            <TabsTrigger value="all" className="text-xs">All</TabsTrigger>
+            {categories.map(category => {
+              const Icon = categoryIcons[category];
+              return (
+                <TabsTrigger key={category} value={category} className="text-xs">
+                  <Icon className="w-4 h-4 mr-1" />
+                  {categoryNames[category]}
+                </TabsTrigger>
+              );
+            })}
+          </TabsList>
+
+          <TabsContent value={activeCategory} className="mt-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <AnimatePresence>
+                {filteredServices.map((service) => {
+                  const connection = connections[service.id];
+                  const activeTest = activeTests[service.id];
+                  const isExpanded = expandedServices.has(service.id);
+                  const Icon = service.icon;
+
+                  return (
+                    <motion.div
+                      key={service.id}
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -20 }}
+                      transition={{ duration: 0.2 }}
+                    >
+                      <Card className="hover:shadow-lg transition-shadow">
+                        <CardHeader className="pb-3">
+                          <div className="flex items-start justify-between">
+                            <div className="flex items-center gap-3">
+                              <div className="p-2 bg-muted rounded-lg">
+                                <Icon className="w-6 h-6" />
+                              </div>
+                              <div>
+                                <CardTitle className="text-lg">{service.name}</CardTitle>
+                                <p className="text-sm text-muted-foreground">
+                                  {service.description}
+                                </p>
+                              </div>
+                            </div>
+                            <div className="flex items-center gap-2">
+                              {connection?.status === 'connected' && (
+                                <Badge variant="secondary" className="bg-green-100 text-green-800">
+                                  <CheckCircle className="w-3 h-3 mr-1" />
+                                  Connected
+                                </Badge>
+                              )}
+                              {service.status === 'beta' && (
+                                <Badge variant="outline">Beta</Badge>
+                              )}
+                              {service.status === 'premium' && (
+                                <Badge variant="outline" className="border-yellow-500 text-yellow-600">
+                                  Premium
+                                </Badge>
+                              )}
+                            </div>
+                          </div>
+                        </CardHeader>
+
+                        <CardContent className="space-y-4">
+                          {/* Service Info */}
+                          <div className="flex items-center justify-between text-sm">
+                            <span className="text-muted-foreground">Authentication:</span>
+                            <Badge variant="outline">{service.authType.toUpperCase()}</Badge>
+                          </div>
+                          
+                          <div className="flex items-center justify-between text-sm">
+                            <span className="text-muted-foreground">Usage:</span>
+                            <span>{service.usageCount.toLocaleString()} times</span>
+                          </div>
+
+                          {/* HPC Performance Metrics */}
+                          {service.category === 'cloud' && service.id.includes('hpc') && (
+                            <div className="space-y-2 p-2 bg-blue-50 dark:bg-blue-900/20 rounded-lg">
+                              <div className="flex items-center justify-between text-xs">
+                                <span className="font-medium text-blue-600">HPC Performance:</span>
+                                <Badge variant="outline" className="border-blue-500 text-blue-600">
+                                  CERN-level
+                                </Badge>
+                              </div>
+                              <div className="grid grid-cols-2 gap-2 text-xs">
+                                <div className="flex items-center gap-1">
+                                  <Cpu className="w-3 h-3 text-blue-500" />
+                                  <span>3GHz+ boost</span>
+                                </div>
+                                <div className="flex items-center gap-1">
+                                  <Lightning className="w-3 h-3 text-yellow-500" />
+                                  <span>GPU accel</span>
+                                </div>
+                                <div className="flex items-center gap-1">
+                                  <MemoryStick className="w-3 h-3 text-green-500" />
+                                  <span>TB RAM</span>
+                                </div>
+                                <div className="flex items-center gap-1">
+                                  <Wifi className="w-3 h-3 text-purple-500" />
+                                  <span>InfiniBand</span>
+                                </div>
+                              </div>
+                            </div>
+                          )}
+
+                          <div className="flex items-center justify-between text-sm">
+                            <span className="text-muted-foreground">Complexity:</span>
+                            <Badge 
+                              variant="outline"
+                              className={
+                                service.setupComplexity === 'easy' ? 'border-green-500 text-green-600' :
+                                service.setupComplexity === 'medium' ? 'border-yellow-500 text-yellow-600' :
+                                'border-red-500 text-red-600'
+                              }
+                            >
+                              {service.setupComplexity}
+                            </Badge>
+                          </div>
+
+                          {/* Active Test Progress */}
+                          {activeTest?.isRunning && (
+                            <div className="space-y-2">
+                              <div className="flex items-center gap-2">
+                                <Spinner className="w-4 h-4 animate-spin" />
+                                <span className="text-sm">{activeTest.currentStep}</span>
+                              </div>
+                              <Progress value={activeTest.progress} className="h-2" />
+                            </div>
+                          )}
+
+                          {/* Test Results Summary */}
+                          {activeTest?.results.length > 0 && (
+                            <div className="space-y-2">
+                              <div className="flex items-center justify-between">
+                                <span className="text-sm font-medium">Recent Tests</span>
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  onClick={() => {
+                                    const newExpanded = new Set(expandedServices);
+                                    if (isExpanded) {
+                                      newExpanded.delete(service.id);
+                                    } else {
+                                      newExpanded.add(service.id);
+                                    }
+                                    setExpandedServices(newExpanded);
+                                  }}
+                                >
+                                  {isExpanded ? <CaretDown className="w-4 h-4" /> : <CaretRight className="w-4 h-4" />}
+                                </Button>
+                              </div>
+                              
+                              <div className="flex gap-1">
+                                {activeTest.results.slice(-5).map((result, index) => (
+                                  <div
+                                    key={index}
+                                    className={`w-4 h-4 rounded-full ${
+                                      result.status === 'passed' ? 'bg-green-500' :
+                                      result.status === 'warning' ? 'bg-yellow-500' :
+                                      'bg-red-500'
+                                    }`}
+                                    title={`${result.testType}: ${result.message}`}
+                                  />
+                                ))}
+                              </div>
+
+                              {isExpanded && (
+                                <div className="space-y-2 mt-3 p-3 bg-muted rounded-lg">
+                                  {activeTest.results.map((result) => (
+                                    <div key={result.id} className="flex items-center justify-between text-xs">
+                                      <div className="flex items-center gap-2">
+                                        {result.status === 'passed' ? (
+                                          <CheckCircle className="w-3 h-3 text-green-500" />
+                                        ) : result.status === 'warning' ? (
+                                          <Warning className="w-3 h-3 text-yellow-500" />
+                                        ) : (
+                                          <AlertCircle className="w-3 h-3 text-red-500" />
+                                        )}
+                                        <span className="capitalize">{result.testType.replace('_', ' ')}</span>
+                                      </div>
+                                      <div className="text-muted-foreground">
+                                        {result.duration}ms
+                                      </div>
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+                            </div>
+                          )}
+
+                          {/* Action Buttons */}
+                          <div className="flex gap-2">
+                            {connection?.status === 'connected' ? (
+                              <>
+                                <Button
+                                  variant="outline"
+                                  size="sm"
+                                  onClick={() => testServiceConnection(service)}
+                                  disabled={activeTest?.isRunning}
+                                  className="flex-1"
+                                >
+                                  {activeTest?.isRunning ? (
+                                    <>
+                                      <Spinner className="w-3 h-3 mr-2 animate-spin" />
+                                      Testing...
+                                    </>
+                                  ) : (
+                                    <>
+                                      <TestTube className="w-3 h-3 mr-2" />
+                                      Test
+                                    </>
+                                  )}
+                                </Button>
+                                <Button
+                                  variant="outline"
+                                  size="sm"
+                                  onClick={() => disconnectService(service.id)}
+                                >
+                                  <X className="w-3 h-3" />
+                                </Button>
+                              </>
+                            ) : (
+                              <>
+                                {service.authType === 'oauth' ? (
+                                  <Button
+                                    onClick={() => handleOAuthAuth(service)}
+                                    className="flex-1"
+                                    size="sm"
+                                  >
+                                    <Lock className="w-3 h-3 mr-2" />
+                                    Connect with OAuth
+                                  </Button>
+                                ) : (
+                                  <Button
+                                    onClick={() => setSelectedService(service)}
+                                    className="flex-1"
+                                    size="sm"
+                                  >
+                                    <Settings className="w-3 h-3 mr-2" />
+                                    Configure
+                                  </Button>
+                                )}
+                                <Button
+                                  variant="outline"
+                                  size="sm"
+                                  onClick={() => testServiceConnection(service)}
+                                  disabled={activeTest?.isRunning}
+                                >
+                                  <TestTube className="w-3 h-3" />
+                                </Button>
+                              </>
+                            )}
+                          </div>
+
+                          {/* Enhanced Action Buttons for Detailed View */}
+                          {dashboardView === 'detailed' && (
+                            <div className="mt-3 pt-3 border-t space-y-2">
+                              <div className="flex gap-2">
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  onClick={() => setShowTestSuite(service.id)}
+                                  className="flex-1"
+                                >
+                                  <TestTube className="w-3 h-3 mr-2" />
+                                  Full Test Suite
+                                </Button>
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  onClick={() => setShowAuthTester(service.id)}
+                                  className="flex-1"
+                                >
+                                  <Shield className="w-3 h-3 mr-2" />
+                                  Auth Testing
+                                </Button>
+                              </div>
+                              
+                              {service.documentation && (
+                                <Button
+                                  variant="ghost"
+                                  size="sm"
+                                  className="w-full"
+                                  onClick={() => window.open(service.documentation, '_blank')}
+                                >
+                                  <Globe className="w-3 h-3 mr-2" />
+                                  View Documentation
+                                </Button>
+                              )}
+                            </div>
+                          )}
+                        </CardContent>
+                      </Card>
+                    </motion.div>
+                  );
+                })}
+              </AnimatePresence>
+            </div>
+          </TabsContent>
+        </Tabs>
+      </div>
+
+      {/* Configuration Dialog */}
+      {selectedService && (
+        <ServiceConfigDialog
+          service={selectedService}
+          onClose={() => setSelectedService(null)}
+          onConnect={(credentials) => {
+            setConnections(prev => ({
+              ...prev,
+              [selectedService.id]: {
+                status: 'connected',
+                authType: selectedService.authType,
+                connectedAt: new Date().toISOString(),
+                credentials: credentials
+              }
+            }));
+            setSelectedService(null);
+            toast.success(`${selectedService.name} connected successfully`);
+          }}
+        />
+      )}
+    </div>
+  );
+}
+
+// Service Configuration Dialog Component
+function ServiceConfigDialog({ 
+  service, 
+  onClose, 
+  onConnect 
+}: { 
+  service: Service; 
+  onClose: () => void;
+  onConnect: (credentials: any) => void;
+}) {
+  const [credentials, setCredentials] = useState<Record<string, string>>({});
+  const [isConnecting, setIsConnecting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setIsConnecting(true);
+    
+    // Simulate connection attempt
+    await new Promise(resolve => setTimeout(resolve, 1500));
+    
+    onConnect(credentials);
+    setIsConnecting(false);
+  };
+
+  return (
+    <div className="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
+      <Card className="w-full max-w-md">
+        <CardHeader>
+          <div className="flex items-center justify-between">
+            <CardTitle>Configure {service.name}</CardTitle>
+            <Button variant="ghost" size="sm" onClick={onClose}>
+              <X className="w-4 h-4" />
+            </Button>
+          </div>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            {service.requiresCredentials?.map((field) => (
+              <div key={field}>
+                <label className="text-sm font-medium mb-2 block capitalize">
+                  {field.replace('_', ' ')}
+                </label>
+                <Input
+                  type={field.includes('password') || field.includes('secret') ? 'password' : 'text'}
+                  value={credentials[field] || ''}
+                  onChange={(e) => setCredentials(prev => ({
+                    ...prev,
+                    [field]: e.target.value
+                  }))}
+                  placeholder={`Enter ${field.replace('_', ' ')}`}
+                  required
+                />
+              </div>
+            ))}
+            
+            <div className="flex gap-2 pt-4">
+              <Button type="button" variant="outline" onClick={onClose} className="flex-1">
+                Cancel
+              </Button>
+              <Button type="submit" disabled={isConnecting} className="flex-1">
+                {isConnecting ? (
+                  <>
+                    <Spinner className="w-3 h-3 mr-2 animate-spin" />
+                    Connecting...
+                  </>
+                ) : (
+                  'Connect'
+                )}
+              </Button>
+            </div>
+          </form>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
