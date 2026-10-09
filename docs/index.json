@@ -1,22 +1,22 @@
 {
-  "root": "13",
+  "root": "16",
   "generated_by": "tools/index_builder.py",
-  "files": 492,
+  "files": 513,
   "binary_files": 27,
-  "lines": 220003,
-  "code_lines": 199444,
-  "blank_lines": 20559,
-  "blocks": 19389,
-  "words": 802498,
-  "characters": 9247466,
-  "bytes": 12272355,
+  "lines": 223663,
+  "code_lines": 202664,
+  "blank_lines": 20999,
+  "blocks": 19769,
+  "words": 815020,
+  "characters": 9386739,
+  "bytes": 12412127,
   "by_category": {
     "root": {
-      "files": 127,
-      "lines": 124790,
-      "blocks": 9205,
-      "words": 355054,
-      "bytes": 4647344
+      "files": 138,
+      "lines": 125986,
+      "blocks": 9374,
+      "words": 358937,
+      "bytes": 4688025
     },
     "concept-corpus": {
       "files": 51,
@@ -26,18 +26,18 @@
       "bytes": 5322298
     },
     "documentation": {
-      "files": 26,
-      "lines": 34971,
-      "blocks": 375,
-      "words": 93084,
-      "bytes": 1514401
+      "files": 30,
+      "lines": 36552,
+      "blocks": 467,
+      "words": 98810,
+      "bytes": 1581758
     },
     "finance-core": {
-      "files": 55,
-      "lines": 6578,
-      "blocks": 900,
-      "words": 19373,
-      "bytes": 218472
+      "files": 57,
+      "lines": 6922,
+      "blocks": 946,
+      "words": 20417,
+      "bytes": 230588
     },
     "session-archives": {
       "files": 47,
@@ -54,25 +54,25 @@
       "bytes": 136684
     },
     "tests": {
-      "files": 15,
-      "lines": 2224,
-      "blocks": 329,
-      "words": 6056,
-      "bytes": 73108
+      "files": 18,
+      "lines": 2694,
+      "blocks": 393,
+      "words": 7640,
+      "bytes": 89971
     },
     "tooling": {
-      "files": 13,
-      "lines": 1959,
-      "blocks": 212,
-      "words": 6704,
-      "bytes": 65128
+      "files": 14,
+      "lines": 2023,
+      "blocks": 221,
+      "words": 6943,
+      "bytes": 67319
     },
     "deploy-pages": {
       "files": 7,
-      "lines": 1835,
+      "lines": 1840,
       "blocks": 130,
-      "words": 5608,
-      "bytes": 64925
+      "words": 5654,
+      "bytes": 65489
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -134,17 +134,17 @@
   "by_suffix": {
     ".json": {
       "files": 22,
-      "lines": 118037,
+      "lines": 118858,
       "blocks": 22,
-      "words": 241536,
-      "bytes": 3882011
+      "words": 242495,
+      "bytes": 3904509
     },
     ".md": {
-      "files": 68,
-      "lines": 27702,
-      "blocks": 7140,
-      "words": 145406,
-      "bytes": 1472173
+      "files": 71,
+      "lines": 27826,
+      "blocks": 7169,
+      "words": 146424,
+      "bytes": 1481971
     },
     ".txt": {
       "files": 10,
@@ -154,18 +154,18 @@
       "bytes": 1320772
     },
     ".py": {
-      "files": 184,
-      "lines": 21797,
-      "blocks": 2899,
-      "words": 70813,
-      "bytes": 766235
+      "files": 201,
+      "lines": 23871,
+      "blocks": 3187,
+      "words": 77563,
+      "bytes": 838086
     },
     ".html": {
-      "files": 34,
-      "lines": 21613,
-      "blocks": 1778,
-      "words": 180816,
-      "bytes": 1565563
+      "files": 35,
+      "lines": 22254,
+      "blocks": 1841,
+      "words": 184611,
+      "bytes": 1601188
     },
     ".sh": {
       "files": 105,
@@ -311,15 +311,15 @@
   "top_words": [
     [
       "https",
-      15077
+      15099
     ],
     [
       "code",
-      9820
+      9938
     ],
     [
       "com",
-      9761
+      9769
     ],
     [
       "www",
@@ -327,31 +327,31 @@
     ],
     [
       "url",
-      5150
+      5189
     ],
     [
       "strong",
-      4777
+      4859
     ],
     [
       "github",
-      4612
+      4617
     ],
     [
       "class",
-      4041
+      4090
     ],
     [
       "data",
-      3912
+      3928
     ],
     [
       "json",
-      3727
+      3742
     ],
     [
       "div",
-      3253
+      3269
     ],
     [
       "null",
@@ -359,55 +359,59 @@
     ],
     [
       "name",
-      3024
+      3119
     ],
     [
       "für",
-      2931
+      2954
     ],
     [
       "finance",
-      2814
+      2840
     ],
     [
       "type",
-      2629
+      2636
     ],
     [
       "ist",
-      2410
+      2420
     ],
     [
       "org",
-      2341
-    ],
-    [
-      "status",
-      2208
+      2347
     ],
     [
       "str",
-      2117
+      2262
     ],
     [
-      "src",
-      2018
+      "status",
+      2214
     ],
     [
       "return",
-      1949
+      2072
+    ],
+    [
+      "src",
+      2036
     ],
     [
       "ein",
-      1898
+      1900
+    ],
+    [
+      "mit",
+      1869
     ],
     [
       "license",
       1854
     ],
     [
-      "mit",
-      1848
+      "import",
+      1774
     ],
     [
       "account",
@@ -415,19 +419,23 @@
     ],
     [
       "auf",
-      1723
+      1729
     ],
     [
-      "import",
-      1687
+      "def",
+      1698
+    ],
+    [
+      "true",
+      1669
     ],
     [
       "oder",
-      1645
+      1650
     ],
     [
       "live",
-      1619
+      1621
     ],
     [
       "open-banking",
@@ -435,19 +443,11 @@
     ],
     [
       "eine",
-      1590
+      1591
     ],
     [
       "als",
-      1584
-    ],
-    [
-      "true",
-      1576
-    ],
-    [
-      "def",
-      1567
+      1590
     ],
     [
       "open-banking-tracker-data",
@@ -463,27 +463,27 @@
     ],
     [
       "agent",
-      1506
+      1524
     ],
     [
       "von",
-      1407
+      1411
     ],
     [
       "deploy",
-      1350
+      1358
     ],
     [
       "api",
-      1324
+      1335
     ],
     [
       "system",
-      1275
+      1298
     ],
     [
       "log",
-      1267
+      1269
     ],
     [
       "slice",
@@ -491,27 +491,35 @@
     ],
     [
       "domain",
-      1253
-    ],
-    [
-      "evidence",
-      1236
+      1254
     ],
     [
       "html",
-      1226
+      1243
+    ],
+    [
+      "evidence",
+      1237
+    ],
+    [
+      "jurisdiction",
+      1205
     ],
     [
       "source_file",
       1200
     ],
     [
-      "jurisdiction",
-      1183
+      "portal",
+      1179
     ],
     [
       "risk_tier",
       1179
+    ],
+    [
+      "app",
+      1173
     ],
     [
       "tags",
@@ -522,12 +530,12 @@
       1168
     ],
     [
-      "app",
-      1164
+      "corporate",
+      1163
     ],
     [
-      "corporate",
-      1162
+      "text",
+      1150
     ],
     [
       "data_types",
@@ -540,14 +548,6 @@
     [
       "last_verified_at",
       1146
-    ],
-    [
-      "text",
-      1141
-    ],
-    [
-      "tools",
-      1133
     ]
   ],
   "file_index": [
@@ -15401,23 +15401,23 @@
       "path": "deploy_complete/index.html",
       "category": "deploy-pages",
       "suffix": ".html",
-      "bytes": 3342,
-      "lines": 47,
-      "code_lines": 47,
+      "bytes": 3906,
+      "lines": 52,
+      "code_lines": 52,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 337,
-      "unique_words": 150,
-      "characters": 3335,
-      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73",
+      "words": 383,
+      "unique_words": 174,
+      "characters": 3899,
+      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 47,
-          "lines": 47,
-          "words": 337,
+          "end_line": 52,
+          "lines": 52,
+          "words": 383,
           "heading": "<!DOCTYPE html>"
         }
       ]
@@ -16183,6 +16183,55 @@
           "lines": 5,
           "words": 15,
           "heading": "1. Kandidaten-Generator mit Constraint-Filter."
+        }
+      ]
+    },
+    {
+      "path": "docs/BUILD_ALL_CONCEPTS.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 1936,
+      "lines": 13,
+      "code_lines": 10,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 219,
+      "unique_words": 155,
+      "characters": 1926,
+      "sha256": "303a41f248be90ddbd28852a0c2faace6a2f5ff4de193cc9f40605283da60031",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Build-All Concepts — source document map"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 21,
+          "heading": "Six concept documents were consolidated and implemented in this build. This file maps each source to the modules that im"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 11,
+          "lines": 7,
+          "words": 169,
+          "heading": "| Source document | Concept | Implementation |"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 24,
+          "heading": "All new modules are registered in `finance.complete_universe.CompleteBuild` (HTKTC, Wonnet, credit rotation, konzept) so"
         }
       ]
     },
@@ -17700,24 +17749,258 @@
       "path": "docs/audit.html",
       "category": "documentation",
       "suffix": ".html",
-      "bytes": 3589,
-      "lines": 50,
-      "code_lines": 50,
+      "bytes": 4183,
+      "lines": 55,
+      "code_lines": 55,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 485,
-      "unique_words": 162,
-      "characters": 3582,
-      "sha256": "ee605e72f0bb62bf4b3fbc0a196c99c904285fd1c07fe2ffdb12646853a3b37d",
+      "words": 556,
+      "unique_words": 186,
+      "characters": 4176,
+      "sha256": "1dabdacf6854a7191132ad097acb4886c84783718ac69a5f0189d6baabdac867",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 50,
-          "lines": 50,
-          "words": 485,
+          "end_line": 55,
+          "lines": 55,
+          "words": 556,
           "heading": "<!DOCTYPE html>"
+        }
+      ]
+    },
+    {
+      "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4504,
+      "lines": 52,
+      "code_lines": 41,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 460,
+      "unique_words": 267,
+      "characters": 4449,
+      "sha256": "639c50551a94d71da26dba7a61576e66f66cc31b2bdd4721bbe84636bc5c6ae2",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Audit-Report — Build-All-Konzepte (PR #16 Stand)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 19,
+          "heading": "Datum: 2026-09-24 · Branch geprüft: `devin/1790213381-build-all-concepts` · Framework: `docs/audit_system/FRAMEWORK.md` "
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Scope"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 11,
+          "lines": 4,
+          "words": 29,
+          "heading": "Audit der sechs eingebauten Konzept-Dokumente und ihrer Implementierungen:"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Kriterien-Bewertung"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 26,
+          "lines": 12,
+          "words": 151,
+          "heading": "| ID | Ergebnis | Nachweis |"
+        },
+        {
+          "index": 7,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Findings"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 38,
+          "lines": 9,
+          "words": 170,
+          "heading": "| # | Grad | Fundstelle | Beschreibung | Empfehlung |"
+        },
+        {
+          "index": 9,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bewertung nach Schweregrad"
+        },
+        {
+          "index": 10,
+          "start_line": 42,
+          "end_line": 44,
+          "lines": 3,
+          "words": 23,
+          "heading": "- K0/K1: 0 — kein Blocker, keine Compliance- oder Integritätslücke."
+        },
+        {
+          "index": 11,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Evidence-Anhang"
+        },
+        {
+          "index": 12,
+          "start_line": 48,
+          "end_line": 52,
+          "lines": 5,
+          "words": 57,
+          "heading": "- `tools/health_check.py --json` → alle Checks `passed: true` (pytest 127, ruff, ruff format, mypy, eu_act_check GREEN, "
+        }
+      ]
+    },
+    {
+      "path": "docs/audit_system/FRAMEWORK.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3358,
+      "lines": 59,
+      "code_lines": 47,
+      "blank_lines": 12,
+      "blocks": 13,
+      "words": 339,
+      "unique_words": 224,
+      "characters": 3294,
+      "sha256": "1dccc1507b7e9464cafa27a4e1c604204615304a69c8ab5c61c7e7bd8c54ab76",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Audit System — Framework (dokumentarisch, ohne Code)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 6,
+          "heading": "Version 1.0 · 2026-09-24 · Geltungsbereich: EU-UNION-AI-PACT Finance Systems Compliance"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 41,
+          "heading": "Dieses Audit-System ist **rein dokumentarisch**: es definiert Kriterien, Schweregrade,"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Audit-Ziele"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 20,
+          "lines": 9,
+          "words": 64,
+          "heading": "1. **Rückverfolgbarkeit** — jedes Konzept-Dokument ist einer Implementierung zugeordnet,"
+        },
+        {
+          "index": 6,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Kriterien-Katalog"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 35,
+          "lines": 12,
+          "words": 106,
+          "heading": "| ID | Kriterium | Nachweis | Prüfmethode |"
+        },
+        {
+          "index": 8,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Schweregrade"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 44,
+          "lines": 6,
+          "words": 32,
+          "heading": "| Stufe | Bedeutung | Behandlung |"
+        },
+        {
+          "index": 10,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Audit-Prozess"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 53,
+          "lines": 6,
+          "words": 55,
+          "heading": "1. **Scope festlegen** — geprüft wird der Stand des jeweiligen Branches/PRs."
+        },
+        {
+          "index": 12,
+          "start_line": 55,
+          "end_line": 55,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Berichtsformat"
+        },
+        {
+          "index": 13,
+          "start_line": 57,
+          "end_line": 59,
+          "lines": 3,
+          "words": 24,
+          "heading": "Der gefüllte Audit-Report liegt als `AUDIT_REPORT_<datum>.md` neben diesem"
         }
       ]
     },
@@ -17725,23 +18008,23 @@
       "path": "docs/build_complete_report.json",
       "category": "documentation",
       "suffix": ".json",
-      "bytes": 36593,
-      "lines": 1173,
-      "code_lines": 1173,
+      "bytes": 59091,
+      "lines": 1994,
+      "code_lines": 1994,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 2035,
-      "unique_words": 859,
-      "characters": 36593,
-      "sha256": "be4bca1b1f5f3185d58bc7231510cdceb7e2aff25ed18089441052a548256e9d",
+      "words": 2994,
+      "unique_words": 1027,
+      "characters": 59091,
+      "sha256": "39415d46b0eab4ee83ce3ce88122f9245a9fa530fa5e05eb721e19548e6b9185",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1173,
-          "lines": 1173,
-          "words": 2035,
+          "end_line": 1994,
+          "lines": 1994,
+          "words": 2994,
           "heading": "{"
         }
       ]
@@ -17750,23 +18033,23 @@
       "path": "docs/complete.html",
       "category": "documentation",
       "suffix": ".html",
-      "bytes": 3342,
-      "lines": 47,
-      "code_lines": 47,
+      "bytes": 3906,
+      "lines": 52,
+      "code_lines": 52,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 337,
-      "unique_words": 150,
-      "characters": 3335,
-      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73",
+      "words": 383,
+      "unique_words": 174,
+      "characters": 3899,
+      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 47,
-          "lines": 47,
-          "words": 337,
+          "end_line": 52,
+          "lines": 52,
+          "words": 383,
           "heading": "<!DOCTYPE html>"
         }
       ]
@@ -17793,6 +18076,527 @@
           "lines": 17309,
           "words": 38776,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "docs/finance_system_konzept.html",
+      "category": "documentation",
+      "suffix": ".html",
+      "bytes": 33903,
+      "lines": 626,
+      "code_lines": 564,
+      "blank_lines": 62,
+      "blocks": 63,
+      "words": 3632,
+      "unique_words": 962,
+      "characters": 33551,
+      "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 82,
+          "lines": 82,
+          "words": 458,
+          "heading": "<!DOCTYPE html>"
+        },
+        {
+          "index": 2,
+          "start_line": 84,
+          "end_line": 93,
+          "lines": 10,
+          "words": 48,
+          "heading": "<header>"
+        },
+        {
+          "index": 3,
+          "start_line": 95,
+          "end_line": 110,
+          "lines": 16,
+          "words": 65,
+          "heading": "<nav>"
+        },
+        {
+          "index": 4,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 3,
+          "heading": "<div class=\"container\">"
+        },
+        {
+          "index": 5,
+          "start_line": 114,
+          "end_line": 146,
+          "lines": 33,
+          "words": 160,
+          "heading": "<section id=\"ueberblick\">"
+        },
+        {
+          "index": 6,
+          "start_line": 148,
+          "end_line": 150,
+          "lines": 3,
+          "words": 32,
+          "heading": "<section id=\"strukturen\">"
+        },
+        {
+          "index": 7,
+          "start_line": 152,
+          "end_line": 180,
+          "lines": 29,
+          "words": 90,
+          "heading": "<h3>2.1 Verzeichnisstruktur</h3>"
+        },
+        {
+          "index": 8,
+          "start_line": 182,
+          "end_line": 193,
+          "lines": 12,
+          "words": 136,
+          "heading": "<h3>2.2 Dokumente & Konzept</h3>"
+        },
+        {
+          "index": 9,
+          "start_line": 195,
+          "end_line": 207,
+          "lines": 13,
+          "words": 124,
+          "heading": "<h3>2.3 Verzeichnisse & Inhalte</h3>"
+        },
+        {
+          "index": 10,
+          "start_line": 209,
+          "end_line": 211,
+          "lines": 3,
+          "words": 17,
+          "heading": "<section id=\"projektplan\">"
+        },
+        {
+          "index": 11,
+          "start_line": 213,
+          "end_line": 214,
+          "lines": 2,
+          "words": 19,
+          "heading": "<h3>3.1 Zielsetzung</h3>"
+        },
+        {
+          "index": 12,
+          "start_line": 216,
+          "end_line": 223,
+          "lines": 8,
+          "words": 102,
+          "heading": "<h3>3.2 Projektphasen</h3>"
+        },
+        {
+          "index": 13,
+          "start_line": 225,
+          "end_line": 230,
+          "lines": 6,
+          "words": 42,
+          "heading": "<h3>3.3 Ressourcen</h3>"
+        },
+        {
+          "index": 14,
+          "start_line": 232,
+          "end_line": 238,
+          "lines": 7,
+          "words": 48,
+          "heading": "<h3>3.4 Risiken & Massnahmen</h3>"
+        },
+        {
+          "index": 15,
+          "start_line": 240,
+          "end_line": 248,
+          "lines": 9,
+          "words": 30,
+          "heading": "<h3>3.5 Meilensteine</h3>"
+        },
+        {
+          "index": 16,
+          "start_line": 250,
+          "end_line": 252,
+          "lines": 3,
+          "words": 18,
+          "heading": "<section id=\"architektur\">"
+        },
+        {
+          "index": 17,
+          "start_line": 254,
+          "end_line": 260,
+          "lines": 7,
+          "words": 33,
+          "heading": "<h3>4.1 Prinzipien</h3>"
+        },
+        {
+          "index": 18,
+          "start_line": 262,
+          "end_line": 269,
+          "lines": 8,
+          "words": 46,
+          "heading": "<h3>4.2 Schichten</h3>"
+        },
+        {
+          "index": 19,
+          "start_line": 271,
+          "end_line": 284,
+          "lines": 14,
+          "words": 130,
+          "heading": "<h3>4.3 Komponenten</h3>"
+        },
+        {
+          "index": 20,
+          "start_line": 286,
+          "end_line": 293,
+          "lines": 8,
+          "words": 44,
+          "heading": "<h3>4.4 Event-Fluss (SAGA)</h3>"
+        },
+        {
+          "index": 21,
+          "start_line": 295,
+          "end_line": 301,
+          "lines": 7,
+          "words": 30,
+          "heading": "<h3>4.5 Bezugsrahmen</h3>"
+        },
+        {
+          "index": 22,
+          "start_line": 303,
+          "end_line": 305,
+          "lines": 3,
+          "words": 20,
+          "heading": "<section id=\"datenmodell\">"
+        },
+        {
+          "index": 23,
+          "start_line": 307,
+          "end_line": 320,
+          "lines": 14,
+          "words": 180,
+          "heading": "<h3>5.1 Kernentitäten</h3>"
+        },
+        {
+          "index": 24,
+          "start_line": 322,
+          "end_line": 334,
+          "lines": 13,
+          "words": 28,
+          "heading": "<h3>5.2 Audit-Ledger</h3>"
+        },
+        {
+          "index": 25,
+          "start_line": 336,
+          "end_line": 341,
+          "lines": 6,
+          "words": 37,
+          "heading": "<h3>5.3 Datenbank-Design</h3>"
+        },
+        {
+          "index": 26,
+          "start_line": 343,
+          "end_line": 354,
+          "lines": 12,
+          "words": 94,
+          "heading": "<h3>5.4 Seed-Daten (finance_system_seed.json)</h3>"
+        },
+        {
+          "index": 27,
+          "start_line": 356,
+          "end_line": 358,
+          "lines": 3,
+          "words": 16,
+          "heading": "<section id=\"sicherheit\">"
+        },
+        {
+          "index": 28,
+          "start_line": 360,
+          "end_line": 366,
+          "lines": 7,
+          "words": 49,
+          "heading": "<h3>6.1 Sicherheitsziele</h3>"
+        },
+        {
+          "index": 29,
+          "start_line": 368,
+          "end_line": 380,
+          "lines": 13,
+          "words": 124,
+          "heading": "<h3>6.2 Sicherheitskontrollen</h3>"
+        },
+        {
+          "index": 30,
+          "start_line": 382,
+          "end_line": 383,
+          "lines": 2,
+          "words": 23,
+          "heading": "<h3>6.3 Freeze-System</h3>"
+        },
+        {
+          "index": 31,
+          "start_line": 385,
+          "end_line": 392,
+          "lines": 8,
+          "words": 33,
+          "heading": "<h3>6.4 Schlüsselpraktiken</h3>"
+        },
+        {
+          "index": 32,
+          "start_line": 394,
+          "end_line": 396,
+          "lines": 3,
+          "words": 20,
+          "heading": "<section id=\"compliance\">"
+        },
+        {
+          "index": 33,
+          "start_line": 398,
+          "end_line": 407,
+          "lines": 10,
+          "words": 104,
+          "heading": "<h3>7.1 Regulatorische Anforderungen</h3>"
+        },
+        {
+          "index": 34,
+          "start_line": 409,
+          "end_line": 414,
+          "lines": 6,
+          "words": 30,
+          "heading": "<h3>7.2 KYC-Stufen</h3>"
+        },
+        {
+          "index": 35,
+          "start_line": 416,
+          "end_line": 421,
+          "lines": 6,
+          "words": 26,
+          "heading": "<h3>7.3 AML-Monitoring</h3>"
+        },
+        {
+          "index": 36,
+          "start_line": 423,
+          "end_line": 430,
+          "lines": 8,
+          "words": 41,
+          "heading": "<h3>7.4 Reporting & Audit-Trail</h3>"
+        },
+        {
+          "index": 37,
+          "start_line": 432,
+          "end_line": 433,
+          "lines": 2,
+          "words": 7,
+          "heading": "<section id=\"roadmap\">"
+        },
+        {
+          "index": 38,
+          "start_line": 435,
+          "end_line": 441,
+          "lines": 7,
+          "words": 30,
+          "heading": "<h3>8.1 Phase 0 — Foundation (Woche 1–4)</h3>"
+        },
+        {
+          "index": 39,
+          "start_line": 443,
+          "end_line": 451,
+          "lines": 9,
+          "words": 43,
+          "heading": "<h3>8.2 Phase 1 — MVP (Woche 5–16)</h3>"
+        },
+        {
+          "index": 40,
+          "start_line": 453,
+          "end_line": 460,
+          "lines": 8,
+          "words": 35,
+          "heading": "<h3>8.3 Phase 2 — Scale & Compliance (Monat 5–9)</h3>"
+        },
+        {
+          "index": 41,
+          "start_line": 462,
+          "end_line": 469,
+          "lines": 8,
+          "words": 32,
+          "heading": "<h3>8.4 Phase 3 — Advanced & Ecosystem (Monat 10–18)</h3>"
+        },
+        {
+          "index": 42,
+          "start_line": 471,
+          "end_line": 480,
+          "lines": 10,
+          "words": 86,
+          "heading": "<h3>8.5 Meilensteine</h3>"
+        },
+        {
+          "index": 43,
+          "start_line": 482,
+          "end_line": 484,
+          "lines": 3,
+          "words": 26,
+          "heading": "<section id=\"frameworks\">"
+        },
+        {
+          "index": 44,
+          "start_line": 486,
+          "end_line": 491,
+          "lines": 6,
+          "words": 47,
+          "heading": "<h3>9.1 SystemHeaven / Cornerstone-Methodology</h3>"
+        },
+        {
+          "index": 45,
+          "start_line": 493,
+          "end_line": 498,
+          "lines": 6,
+          "words": 43,
+          "heading": "<h3>9.2 HPS-Architecture (High-Potential-Scale)</h3>"
+        },
+        {
+          "index": 46,
+          "start_line": 500,
+          "end_line": 505,
+          "lines": 6,
+          "words": 36,
+          "heading": "<h3>9.3 Wallet & POS Concept</h3>"
+        },
+        {
+          "index": 47,
+          "start_line": 507,
+          "end_line": 513,
+          "lines": 7,
+          "words": 45,
+          "heading": "<h3>9.4 Asset Wonder Dashboard</h3>"
+        },
+        {
+          "index": 48,
+          "start_line": 515,
+          "end_line": 516,
+          "lines": 2,
+          "words": 8,
+          "heading": "<section id=\"code\">"
+        },
+        {
+          "index": 49,
+          "start_line": 518,
+          "end_line": 528,
+          "lines": 11,
+          "words": 84,
+          "heading": "<h3>10.1 Docker-Compose-Stack</h3>"
+        },
+        {
+          "index": 50,
+          "start_line": 530,
+          "end_line": 537,
+          "lines": 8,
+          "words": 53,
+          "heading": "<h3>10.2 Web-Portal (PORTAL/index.html)</h3>"
+        },
+        {
+          "index": 51,
+          "start_line": 539,
+          "end_line": 545,
+          "lines": 7,
+          "words": 47,
+          "heading": "<h3>10.3 System-Integration</h3>"
+        },
+        {
+          "index": 52,
+          "start_line": 547,
+          "end_line": 549,
+          "lines": 3,
+          "words": 12,
+          "heading": "<section id=\"inventory\">"
+        },
+        {
+          "index": 53,
+          "start_line": 551,
+          "end_line": 562,
+          "lines": 12,
+          "words": 105,
+          "heading": "<h3>11.1 Dokumente & Konzept</h3>"
+        },
+        {
+          "index": 54,
+          "start_line": 564,
+          "end_line": 575,
+          "lines": 12,
+          "words": 105,
+          "heading": "<h3>11.2 Verzeichnisse</h3>"
+        },
+        {
+          "index": 55,
+          "start_line": 577,
+          "end_line": 579,
+          "lines": 3,
+          "words": 12,
+          "heading": "<h3>11.3 Status</h3>"
+        },
+        {
+          "index": 56,
+          "start_line": 581,
+          "end_line": 582,
+          "lines": 2,
+          "words": 6,
+          "heading": "<section id=\"anhang\">"
+        },
+        {
+          "index": 57,
+          "start_line": 584,
+          "end_line": 597,
+          "lines": 14,
+          "words": 124,
+          "heading": "<h3>12.1 Glossar</h3>"
+        },
+        {
+          "index": 58,
+          "start_line": 599,
+          "end_line": 603,
+          "lines": 5,
+          "words": 35,
+          "heading": "<h3>12.2 Versionshistorie</h3>"
+        },
+        {
+          "index": 59,
+          "start_line": 605,
+          "end_line": 611,
+          "lines": 7,
+          "words": 36,
+          "heading": "<h3>12.3 Kontakt & Verantwortlichkeiten</h3>"
+        },
+        {
+          "index": 60,
+          "start_line": 613,
+          "end_line": 616,
+          "lines": 4,
+          "words": 54,
+          "heading": "<div class=\"highlight-box\">"
+        },
+        {
+          "index": 61,
+          "start_line": 618,
+          "end_line": 618,
+          "lines": 1,
+          "words": 1,
+          "heading": "</div>"
+        },
+        {
+          "index": 62,
+          "start_line": 620,
+          "end_line": 623,
+          "lines": 4,
+          "words": 18,
+          "heading": "<footer class=\"footer\">"
+        },
+        {
+          "index": 63,
+          "start_line": 625,
+          "end_line": 626,
+          "lines": 2,
+          "words": 2,
+          "heading": "</body>"
         }
       ]
     },
@@ -19164,7 +19968,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "0e20e796749f2aed5c803f99088d71bcd734fec344118c7ac6634f9574c161b5",
+      "sha256": "fe1e1a2025cb751bf04c335c8236fb91291ee107cb0e49595d3ff504e88e46a8",
       "binary": false,
       "block_index": [
         {
@@ -19181,7 +19985,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T02:49:19.304775+00:00."
+          "heading": "Generated at 2026-10-09T02:57:31.400165+00:00."
         },
         {
           "index": 3,
@@ -25702,7 +26506,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "e5abfafcb2f0509f1fcfba286444123276195916db5f0a82e7e35b6f5d987294",
+      "sha256": "6da0a9cf181eabb9504963eb9b862c52b286e9a34ddc91c3cf3f989052978df0",
       "binary": false,
       "block_index": [
         {
@@ -25719,7 +26523,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T02:49:19.304857+00:00."
+          "heading": "Last updated: 2026-10-09T02:57:31.400224+00:00."
         },
         {
           "index": 3,
@@ -149132,18 +149936,824 @@
       ]
     },
     {
+      "path": "src/deploy_agent/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 878,
+      "lines": 28,
+      "code_lines": 25,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 89,
+      "unique_words": 60,
+      "characters": 878,
+      "sha256": "c527d4fa9e3e6bece910ddcfa17b43f764ed24339c56d9a47ebcb8111aa102f1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Self-hosted PaaS deploy agent."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 47,
+          "heading": "Concept from the FinanceDr.Strange structure document: a lightweight,"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 26,
+          "heading": "from .agent import DeployAgent, DeployRunResult"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 28,
+          "lines": 13,
+          "words": 12,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/agent.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4422,
+      "lines": 128,
+      "code_lines": 110,
+      "blank_lines": 18,
+      "blocks": 17,
+      "words": 427,
+      "unique_words": 127,
+      "characters": 4416,
+      "sha256": "3266bd8777eadda50561e8fefdaf39dd586cc800f4ea08720dcb0d70cd2d3cc0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Deploy agent orchestration: manifest → workspaces → builds → routes.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 14,
+          "heading": "import time"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 20,
+          "heading": "from .build import BuildExecutor, BuildResult"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 4,
+          "heading": "DEFAULT_MANIFEST = \"repositories.md\""
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 27,
+          "lines": 5,
+          "words": 14,
+          "heading": "entries: int"
+        },
+        {
+          "index": 8,
+          "start_line": 29,
+          "end_line": 36,
+          "lines": 8,
+          "words": 32,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 50,
+          "lines": 8,
+          "words": 29,
+          "heading": "storage_root: Path | str"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 64,
+          "lines": 13,
+          "words": 49,
+          "heading": "def __post_init__(self) -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 66,
+          "end_line": 68,
+          "lines": 3,
+          "words": 12,
+          "heading": "@property"
+        },
+        {
+          "index": 13,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 19,
+          "heading": "def entries(self) -> list[RepositoryEntry]:"
+        },
+        {
+          "index": 14,
+          "start_line": 74,
+          "end_line": 106,
+          "lines": 33,
+          "words": 125,
+          "heading": "def run_once(self) -> DeployRunResult:"
+        },
+        {
+          "index": 15,
+          "start_line": 108,
+          "end_line": 117,
+          "lines": 10,
+          "words": 42,
+          "heading": "def run_daemon(self, stop_after: int | None = None) -> list[DeployRunResult]:"
+        },
+        {
+          "index": 16,
+          "start_line": 119,
+          "end_line": 122,
+          "lines": 4,
+          "words": 18,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 17,
+          "start_line": 124,
+          "end_line": 128,
+          "lines": 5,
+          "words": 18,
+          "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/build.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4343,
+      "lines": 133,
+      "code_lines": 114,
+      "blank_lines": 19,
+      "blocks": 17,
+      "words": 423,
+      "unique_words": 119,
+      "characters": 4343,
+      "sha256": "eabb9a6188cee0877197cb87523a6463eb8d166d9cb3fe16a5a99bc24a1dd3e7",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Container build and run executor for deployed workspaces."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 49,
+          "heading": "Prefers ``docker`` and falls back to ``podman``.  A workspace is built when"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 15,
+          "heading": "import shutil"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 18,
+          "lines": 2,
+          "words": 9,
+          "heading": "from .manifest import RepositoryEntry"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 3,
+          "heading": "RUNTIMES = (\"docker\", \"podman\")"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 28,
+          "lines": 6,
+          "words": 25,
+          "heading": "def detect_runtime() -> str | None:"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 33,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 40,
+          "lines": 6,
+          "words": 16,
+          "heading": "name: str"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 45,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 47,
+          "end_line": 48,
+          "lines": 2,
+          "words": 7,
+          "heading": "runner: Runner = _default_runner"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 54,
+          "lines": 5,
+          "words": 22,
+          "heading": "def resolved_runtime(self) -> str | None:"
+        },
+        {
+          "index": 13,
+          "start_line": 56,
+          "end_line": 57,
+          "lines": 2,
+          "words": 11,
+          "heading": "def image_tag(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 14,
+          "start_line": 59,
+          "end_line": 60,
+          "lines": 2,
+          "words": 10,
+          "heading": "def container_name(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 15,
+          "start_line": 62,
+          "end_line": 63,
+          "lines": 2,
+          "words": 10,
+          "heading": "def has_dockerfile(self, workspace: Path) -> bool:"
+        },
+        {
+          "index": 16,
+          "start_line": 65,
+          "end_line": 125,
+          "lines": 61,
+          "words": 176,
+          "heading": "def deploy(self, entry: RepositoryEntry, workspace: Path, port: int) -> BuildResult:"
+        },
+        {
+          "index": 17,
+          "start_line": 127,
+          "end_line": 133,
+          "lines": 7,
+          "words": 37,
+          "heading": "def stop(self, entry: RepositoryEntry) -> bool:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/manifest.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4594,
+      "lines": 128,
+      "code_lines": 110,
+      "blank_lines": 18,
+      "blocks": 15,
+      "words": 464,
+      "unique_words": 143,
+      "characters": 4594,
+      "sha256": "c538fc55a96ad0141d4ca114ea8672a8439acc2a8f65e8aef943d5c4b99cce5e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Parsing of the ``repositories.md`` deployment manifest."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 45,
+          "heading": "The manifest lives on the shared storage pool and lists one repository per"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 11,
+          "lines": 4,
+          "words": 10,
+          "heading": "[billing-api](https://github.com/org/billing-api.git)"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 17,
+          "lines": 3,
+          "words": 11,
+          "heading": "import re"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 22,
+          "lines": 4,
+          "words": 17,
+          "heading": "_LINK_RE = re.compile(r\"\\[([^\\]]+)\\]\\((https?://[^\\s)]+)\\)\")"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 28,
+          "lines": 4,
+          "words": 23,
+          "heading": "def slugify(value: str) -> str:"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 36,
+          "lines": 6,
+          "words": 31,
+          "heading": "def name_from_url(url: str) -> str:"
+        },
+        {
+          "index": 9,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 47,
+          "lines": 5,
+          "words": 17,
+          "heading": "name: str"
+        },
+        {
+          "index": 11,
+          "start_line": 49,
+          "end_line": 52,
+          "lines": 4,
+          "words": 17,
+          "heading": "@property"
+        },
+        {
+          "index": 12,
+          "start_line": 55,
+          "end_line": 56,
+          "lines": 2,
+          "words": 10,
+          "heading": "class ManifestParser:"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 64,
+          "lines": 7,
+          "words": 34,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 113,
+          "lines": 48,
+          "words": 164,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 15,
+          "start_line": 115,
+          "end_line": 128,
+          "lines": 14,
+          "words": 62,
+          "heading": "@classmethod"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/router.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4115,
+      "lines": 114,
+      "code_lines": 94,
+      "blank_lines": 20,
+      "blocks": 17,
+      "words": 385,
+      "unique_words": 133,
+      "characters": 4113,
+      "sha256": "fcbda240966defd5b837e055b0d51f275d2315aa1adf8698d13bf8d1bbb17f85",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Caddy reverse-proxy routing for side-by-side deployments."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 51,
+          "heading": "Each deployment gets a public wildcard hostname of the form"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 5,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 5,
+          "heading": "from .manifest import RepositoryEntry, slugify"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 17,
+          "lines": 2,
+          "words": 5,
+          "heading": "BASE_PORT = 9000"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 22,
+          "lines": 3,
+          "words": 15,
+          "heading": "def dashed_ip(ip: str) -> str:"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 27,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 31,
+          "lines": 3,
+          "words": 6,
+          "heading": "hostname: str"
+        },
+        {
+          "index": 10,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 38,
+          "end_line": 41,
+          "lines": 4,
+          "words": 20,
+          "heading": "public_ip: str = \"127.0.0.1\""
+        },
+        {
+          "index": 12,
+          "start_line": 43,
+          "end_line": 44,
+          "lines": 2,
+          "words": 14,
+          "heading": "def hostname_for(self, entry: RepositoryEntry) -> str:"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 50,
+          "lines": 5,
+          "words": 29,
+          "heading": "def port_for(self, entry: RepositoryEntry, index: int) -> int:"
+        },
+        {
+          "index": 14,
+          "start_line": 52,
+          "end_line": 67,
+          "lines": 16,
+          "words": 59,
+          "heading": "def plan("
+        },
+        {
+          "index": 15,
+          "start_line": 69,
+          "end_line": 81,
+          "lines": 13,
+          "words": 51,
+          "heading": "def render_caddyfile(self) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 83,
+          "end_line": 109,
+          "lines": 27,
+          "words": 73,
+          "heading": "def render_admin_json(self) -> dict:"
+        },
+        {
+          "index": 17,
+          "start_line": 112,
+          "end_line": 114,
+          "lines": 3,
+          "words": 21,
+          "heading": "def slug_hostnames(entries: list[RepositoryEntry]) -> list[str]:"
+        }
+      ]
+    },
+    {
+      "path": "src/deploy_agent/workspace.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4684,
+      "lines": 136,
+      "code_lines": 116,
+      "blank_lines": 20,
+      "blocks": 18,
+      "words": 470,
+      "unique_words": 135,
+      "characters": 4684,
+      "sha256": "882ce9066b1b41c1414a0b16328e02bb9e07ea693947caef6bc6cfff02b2b0c3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Local workspace management for deployed repositories."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 41,
+          "heading": "Every manifest entry is materialised under ``<storage>/workspaces/<slug>``"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 18,
+          "heading": "import shutil"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 4,
+          "heading": "from .manifest import RepositoryEntry"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 7,
+          "heading": "Runner = Callable[[Sequence[str]], \"subprocess.CompletedProcess[str]\"]"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 29,
+          "lines": 8,
+          "words": 26,
+          "heading": "def _default_runner(argv: Sequence[str]) -> subprocess.CompletedProcess[str]:"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 34,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 41,
+          "lines": 6,
+          "words": 16,
+          "heading": "name: str"
+        },
+        {
+          "index": 10,
+          "start_line": 44,
+          "end_line": 46,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 49,
+          "lines": 2,
+          "words": 6,
+          "heading": "storage_root: Path | str"
+        },
+        {
+          "index": 12,
+          "start_line": 51,
+          "end_line": 53,
+          "lines": 3,
+          "words": 10,
+          "heading": "@property"
+        },
+        {
+          "index": 13,
+          "start_line": 55,
+          "end_line": 56,
+          "lines": 2,
+          "words": 11,
+          "heading": "def workspace_for(self, entry: RepositoryEntry) -> Path:"
+        },
+        {
+          "index": 14,
+          "start_line": 58,
+          "end_line": 59,
+          "lines": 2,
+          "words": 10,
+          "heading": "def is_git_checkout(self, path: Path) -> bool:"
+        },
+        {
+          "index": 15,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 22,
+          "heading": "def revision_of(self, path: Path) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 65,
+          "end_line": 68,
+          "lines": 4,
+          "words": 28,
+          "heading": "def sync(self, entries: Sequence[RepositoryEntry]) -> list[SyncResult]:"
+        },
+        {
+          "index": 17,
+          "start_line": 70,
+          "end_line": 124,
+          "lines": 55,
+          "words": 181,
+          "heading": "def _sync_entry(self, entry: RepositoryEntry) -> SyncResult:"
+        },
+        {
+          "index": 18,
+          "start_line": 126,
+          "end_line": 136,
+          "lines": 11,
+          "words": 58,
+          "heading": "def remove_stale(self, keep: Sequence[RepositoryEntry]) -> list[Path]:"
+        }
+      ]
+    },
+    {
       "path": "src/finance/__init__.py",
       "category": "finance-core",
       "suffix": ".py",
-      "bytes": 1828,
-      "lines": 69,
-      "code_lines": 67,
+      "bytes": 2068,
+      "lines": 76,
+      "code_lines": 74,
       "blank_lines": 2,
       "blocks": 3,
-      "words": 121,
-      "unique_words": 68,
-      "characters": 1828,
-      "sha256": "c1f4671973ebd12b231c2c1e802af1cab6d10e6e14c245c0e03c108bdbcbdb2d",
+      "words": 135,
+      "unique_words": 73,
+      "characters": 2068,
+      "sha256": "56e5bf10e1f2c96a7e5dc4c15a8f0cbe55f9fbe9b600652585127bad6ad335d6",
       "binary": false,
       "block_index": [
         {
@@ -149157,17 +150767,17 @@
         {
           "index": 2,
           "start_line": 3,
-          "end_line": 22,
-          "lines": 20,
-          "words": 68,
+          "end_line": 24,
+          "lines": 22,
+          "words": 77,
           "heading": "from .ai_fraternity_network import ("
         },
         {
           "index": 3,
-          "start_line": 24,
-          "end_line": 69,
-          "lines": 46,
-          "words": 45,
+          "start_line": 26,
+          "end_line": 76,
+          "lines": 51,
+          "words": 50,
           "heading": "__all__ = ["
         }
       ]
@@ -150499,15 +152109,15 @@
       "path": "src/finance/complete_universe.py",
       "category": "finance-core",
       "suffix": ".py",
-      "bytes": 6407,
-      "lines": 150,
-      "code_lines": 130,
-      "blank_lines": 20,
-      "blocks": 17,
-      "words": 535,
-      "unique_words": 184,
-      "characters": 6405,
-      "sha256": "b2e7ca72ff4018af6b91f63423cf34db52bd80e0349b326dd5f62a3fd0340b60",
+      "bytes": 7041,
+      "lines": 163,
+      "code_lines": 142,
+      "blank_lines": 21,
+      "blocks": 18,
+      "words": 574,
+      "unique_words": 197,
+      "characters": 7039,
+      "sha256": "7b311a98a5c5c3e34009e73dd7355695beffbe2da97f9e52497cd29fcefd1449",
       "binary": false,
       "block_index": [
         {
@@ -150545,103 +152155,111 @@
         {
           "index": 5,
           "start_line": 14,
-          "end_line": 28,
-          "lines": 15,
-          "words": 72,
-          "heading": "from . import ai_fraternity_network as aifn"
+          "end_line": 14,
+          "lines": 1,
+          "words": 6,
+          "heading": "from htktc import AssetResilience, PortalMesh, WonnetModel"
         },
         {
           "index": 6,
-          "start_line": 31,
+          "start_line": 16,
           "end_line": 32,
+          "lines": 17,
+          "words": 80,
+          "heading": "from . import ai_fraternity_network as aifn"
+        },
+        {
+          "index": 7,
+          "start_line": 35,
+          "end_line": 36,
           "lines": 2,
           "words": 13,
           "heading": "def _data_for(instance: Any) -> dict[str, Any]:"
         },
         {
-          "index": 7,
-          "start_line": 34,
-          "end_line": 41,
+          "index": 8,
+          "start_line": 38,
+          "end_line": 45,
           "lines": 8,
           "words": 36,
           "heading": "Dataclasses are exported with ``asdict``; other objects are expected to"
         },
         {
-          "index": 8,
-          "start_line": 44,
-          "end_line": 85,
-          "lines": 42,
-          "words": 156,
+          "index": 9,
+          "start_line": 48,
+          "end_line": 98,
+          "lines": 51,
+          "words": 181,
           "heading": "def _default_factories() -> list[tuple[str, Callable[[], Any], Callable[[Any], str]]]:"
         },
         {
-          "index": 9,
-          "start_line": 88,
-          "end_line": 90,
+          "index": 10,
+          "start_line": 101,
+          "end_line": 103,
           "lines": 3,
           "words": 13,
           "heading": "@dataclass"
         },
         {
-          "index": 10,
-          "start_line": 92,
-          "end_line": 94,
+          "index": 11,
+          "start_line": 105,
+          "end_line": 107,
           "lines": 3,
           "words": 12,
           "heading": "module_factories: list[tuple[str, Callable[[], Any], Callable[[Any], str]]] = field("
         },
         {
-          "index": 11,
-          "start_line": 96,
-          "end_line": 104,
+          "index": 12,
+          "start_line": 109,
+          "end_line": 117,
           "lines": 9,
           "words": 37,
           "heading": "def summary(self) -> str:"
         },
         {
-          "index": 12,
-          "start_line": 106,
-          "end_line": 122,
+          "index": 13,
+          "start_line": 119,
+          "end_line": 135,
           "lines": 17,
           "words": 44,
           "heading": "def build_report(self) -> dict[str, Any]:"
         },
         {
-          "index": 13,
-          "start_line": 124,
-          "end_line": 125,
+          "index": 14,
+          "start_line": 137,
+          "end_line": 138,
           "lines": 2,
           "words": 22,
           "heading": "def build_and_save(self, project_root: Path | None = None) -> tuple[Path, dict[str, Any]]:"
         },
         {
-          "index": 14,
-          "start_line": 127,
-          "end_line": 134,
+          "index": 15,
+          "start_line": 140,
+          "end_line": 147,
           "lines": 8,
           "words": 37,
           "heading": "Returns the path to the generated report and the report dict."
         },
         {
-          "index": 15,
-          "start_line": 136,
-          "end_line": 137,
+          "index": 16,
+          "start_line": 149,
+          "end_line": 150,
           "lines": 2,
           "words": 11,
           "heading": "report_path.write_text(json.dumps(report, indent=2), encoding=\"utf-8\")"
         },
         {
-          "index": 16,
-          "start_line": 139,
-          "end_line": 147,
+          "index": 17,
+          "start_line": 152,
+          "end_line": 160,
           "lines": 9,
           "words": 29,
           "heading": "def add_module("
         },
         {
-          "index": 17,
-          "start_line": 150,
-          "end_line": 150,
+          "index": 18,
+          "start_line": 163,
+          "end_line": 163,
           "lines": 1,
           "words": 2,
           "heading": "__all__ = [\"CompleteBuild\"]"
@@ -151546,6 +153164,247 @@
           "lines": 1,
           "words": 2,
           "heading": "__all__ = [\"ResonanceContract\"]"
+        }
+      ]
+    },
+    {
+      "path": "src/finance/credit_rotation.py",
+      "category": "finance-core",
+      "suffix": ".py",
+      "bytes": 6431,
+      "lines": 187,
+      "code_lines": 156,
+      "blank_lines": 31,
+      "blocks": 28,
+      "words": 612,
+      "unique_words": 193,
+      "characters": 6427,
+      "sha256": "d0e570345f57c0b2897fdd9a4f1e8854959b5ee696c20c48ee107685427b14ae",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "\"\"\"MONEYFLUSS credit-rotation simulator."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 39,
+          "heading": "Models the \"credit rotation\" strategy from the Fahrrad Movements"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 12,
+          "lines": 5,
+          "words": 40,
+          "heading": "The simulation is deliberately honest: rotating debt between lines moves"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 17,
+          "lines": 2,
+          "words": 9,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 1,
+          "heading": "CYCLE_DAYS = 30"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 24,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 32,
+          "lines": 7,
+          "words": 23,
+          "heading": "name: str"
+        },
+        {
+          "index": 9,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 11,
+          "heading": "@property"
+        },
+        {
+          "index": 10,
+          "start_line": 38,
+          "end_line": 42,
+          "lines": 5,
+          "words": 25,
+          "heading": "def draw(self, amount: float) -> float:"
+        },
+        {
+          "index": 11,
+          "start_line": 44,
+          "end_line": 52,
+          "lines": 9,
+          "words": 32,
+          "heading": "def accrue(self) -> float:"
+        },
+        {
+          "index": 12,
+          "start_line": 54,
+          "end_line": 58,
+          "lines": 5,
+          "words": 24,
+          "heading": "def settle(self, amount: float) -> float:"
+        },
+        {
+          "index": 13,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 14,
+          "start_line": 65,
+          "end_line": 71,
+          "lines": 7,
+          "words": 14,
+          "heading": "cycle: int"
+        },
+        {
+          "index": 15,
+          "start_line": 74,
+          "end_line": 76,
+          "lines": 3,
+          "words": 8,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 16,
+          "start_line": 78,
+          "end_line": 78,
+          "lines": 1,
+          "words": 6,
+          "heading": "cycles: list[RotationSnapshot] = field(default_factory=list)"
+        },
+        {
+          "index": 17,
+          "start_line": 80,
+          "end_line": 83,
+          "lines": 4,
+          "words": 23,
+          "heading": "@property"
+        },
+        {
+          "index": 18,
+          "start_line": 85,
+          "end_line": 87,
+          "lines": 3,
+          "words": 13,
+          "heading": "@property"
+        },
+        {
+          "index": 19,
+          "start_line": 89,
+          "end_line": 93,
+          "lines": 5,
+          "words": 26,
+          "heading": "def debt_increased(self) -> bool:"
+        },
+        {
+          "index": 20,
+          "start_line": 95,
+          "end_line": 100,
+          "lines": 6,
+          "words": 19,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 21,
+          "start_line": 103,
+          "end_line": 105,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 22,
+          "start_line": 107,
+          "end_line": 109,
+          "lines": 3,
+          "words": 7,
+          "heading": "lines: list[CreditLine]"
+        },
+        {
+          "index": 23,
+          "start_line": 111,
+          "end_line": 125,
+          "lines": 15,
+          "words": 27,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 24,
+          "start_line": 127,
+          "end_line": 128,
+          "lines": 2,
+          "words": 13,
+          "heading": "def total_debt(self) -> float:"
+        },
+        {
+          "index": 25,
+          "start_line": 130,
+          "end_line": 131,
+          "lines": 2,
+          "words": 13,
+          "heading": "def total_available(self) -> float:"
+        },
+        {
+          "index": 26,
+          "start_line": 133,
+          "end_line": 172,
+          "lines": 40,
+          "words": 135,
+          "heading": "def run(self, cycles: int) -> RotationResult:"
+        },
+        {
+          "index": 27,
+          "start_line": 174,
+          "end_line": 181,
+          "lines": 8,
+          "words": 50,
+          "heading": "def _settle_oldest(self, amount: float, exclude: CreditLine) -> float:"
+        },
+        {
+          "index": 28,
+          "start_line": 183,
+          "end_line": 187,
+          "lines": 5,
+          "words": 14,
+          "heading": "def summary(self) -> str:"
         }
       ]
     },
@@ -153171,6 +155030,159 @@
           "lines": 5,
           "words": 23,
           "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
+      "path": "src/finance/finance_system_konzept.py",
+      "category": "finance-core",
+      "suffix": ".py",
+      "bytes": 4811,
+      "lines": 137,
+      "code_lines": 118,
+      "blank_lines": 19,
+      "blocks": 17,
+      "words": 379,
+      "unique_words": 162,
+      "characters": 4807,
+      "sha256": "a4648fce27c68e5d3e2c0b97c94c48244de4f8734cbc808d1c915cac23d8cb24",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Finance System Konzept — structured model of the 26.06.2026 concept."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 44,
+          "heading": "Mirrors the ``Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html``"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 9,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 4,
+          "heading": "from ._base import SummarisableDataclass"
+        },
+        {
+          "index": 6,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 7,
+          "heading": "COMPLIANCE_REGIMES = (\"MiCA\", \"PSD2\", \"DORA\", \"GDPR\", \"AML5\", \"GoBD\")"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 25,
+          "lines": 6,
+          "words": 27,
+          "heading": "CORE_PRINCIPLES = ("
+        },
+        {
+          "index": 8,
+          "start_line": 27,
+          "end_line": 32,
+          "lines": 6,
+          "words": 6,
+          "heading": "INTEGRATED_STRUCTURES = ("
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 37,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 43,
+          "lines": 5,
+          "words": 12,
+          "heading": "number: int"
+        },
+        {
+          "index": 11,
+          "start_line": 46,
+          "end_line": 48,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 59,
+          "lines": 10,
+          "words": 57,
+          "heading": "title: str = \"Finance System — Komplettes Projektkonzept\""
+        },
+        {
+          "index": 13,
+          "start_line": 61,
+          "end_line": 101,
+          "lines": 41,
+          "words": 93,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 14,
+          "start_line": 103,
+          "end_line": 108,
+          "lines": 6,
+          "words": 29,
+          "heading": "def phase(self, number: int) -> KonzeptPhase | None:"
+        },
+        {
+          "index": 15,
+          "start_line": 110,
+          "end_line": 122,
+          "lines": 13,
+          "words": 29,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 16,
+          "start_line": 124,
+          "end_line": 128,
+          "lines": 5,
+          "words": 20,
+          "heading": "def summary(self) -> str:"
+        },
+        {
+          "index": 17,
+          "start_line": 131,
+          "end_line": 137,
+          "lines": 7,
+          "words": 6,
+          "heading": "__all__ = ["
         }
       ]
     },
@@ -157267,6 +159279,739 @@
       ]
     },
     {
+      "path": "src/htktc/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 971,
+      "lines": 36,
+      "code_lines": 33,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 88,
+      "unique_words": 62,
+      "characters": 969,
+      "sha256": "82e454b5c690cb09d495731245c6119c54b1c9f773270e9cef6b0546b31d2cdb",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"HTKTC — Holy Three Kings Trees Crowns."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 43,
+          "heading": "Global infrastructure and asset-resilience layer: a 31-portal redundant"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 20,
+          "lines": 11,
+          "words": 25,
+          "heading": "from .asset_resilience import ("
+        },
+        {
+          "index": 4,
+          "start_line": 22,
+          "end_line": 36,
+          "lines": 15,
+          "words": 14,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/htktc/asset_resilience.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5955,
+      "lines": 173,
+      "code_lines": 139,
+      "blank_lines": 34,
+      "blocks": 29,
+      "words": 555,
+      "unique_words": 187,
+      "characters": 5955,
+      "sha256": "9855d551db7aebf4c751b249aa7bbdf6edd751a5d73afc8f080fb7c225a44408",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"RWA asset resilience: tokenised compute, coverage ratios, kill-switch."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 10,
+          "lines": 8,
+          "words": 61,
+          "heading": "Hardware capacities (GPU/CPU/RAM) are represented as ERC-1155-style token"
+        },
+        {
+          "index": 3,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 17,
+          "lines": 4,
+          "words": 15,
+          "heading": "import time"
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 23,
+          "lines": 5,
+          "words": 5,
+          "heading": "PHYSICAL_COVERAGE_TARGET = 0.40"
+        },
+        {
+          "index": 6,
+          "start_line": 26,
+          "end_line": 27,
+          "lines": 2,
+          "words": 11,
+          "heading": "class RwaKind(str, Enum):"
+        },
+        {
+          "index": 7,
+          "start_line": 29,
+          "end_line": 31,
+          "lines": 3,
+          "words": 6,
+          "heading": "GPU = \"gpu\""
+        },
+        {
+          "index": 8,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 6,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 38,
+          "end_line": 44,
+          "lines": 7,
+          "words": 17,
+          "heading": "token_id: int"
+        },
+        {
+          "index": 10,
+          "start_line": 47,
+          "end_line": 49,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 11,
+          "start_line": 51,
+          "end_line": 53,
+          "lines": 3,
+          "words": 15,
+          "heading": "name: str = \"regulatory-vault\""
+        },
+        {
+          "index": 12,
+          "start_line": 55,
+          "end_line": 59,
+          "lines": 5,
+          "words": 24,
+          "heading": "def absorb(self, assets: list[RwaAsset], reason: str) -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 62,
+          "end_line": 64,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 70,
+          "lines": 5,
+          "words": 22,
+          "heading": "threshold: int = MULTISIG_THRESHOLD"
+        },
+        {
+          "index": 15,
+          "start_line": 72,
+          "end_line": 78,
+          "lines": 7,
+          "words": 43,
+          "heading": "def approve(self, action: str, signer: str) -> bool:"
+        },
+        {
+          "index": 16,
+          "start_line": 80,
+          "end_line": 81,
+          "lines": 2,
+          "words": 14,
+          "heading": "def is_approved(self, action: str) -> bool:"
+        },
+        {
+          "index": 17,
+          "start_line": 84,
+          "end_line": 86,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 18,
+          "start_line": 88,
+          "end_line": 92,
+          "lines": 5,
+          "words": 21,
+          "heading": "vault: RegulatoryVault = field(default_factory=RegulatoryVault)"
+        },
+        {
+          "index": 19,
+          "start_line": 94,
+          "end_line": 111,
+          "lines": 18,
+          "words": 74,
+          "heading": "def trigger("
+        },
+        {
+          "index": 20,
+          "start_line": 113,
+          "end_line": 115,
+          "lines": 3,
+          "words": 18,
+          "heading": "def within_budget(self) -> bool:"
+        },
+        {
+          "index": 21,
+          "start_line": 118,
+          "end_line": 120,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 22,
+          "start_line": 122,
+          "end_line": 124,
+          "lines": 3,
+          "words": 12,
+          "heading": "assets: list[RwaAsset] = field(default_factory=list)"
+        },
+        {
+          "index": 23,
+          "start_line": 126,
+          "end_line": 141,
+          "lines": 16,
+          "words": 35,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 24,
+          "start_line": 143,
+          "end_line": 144,
+          "lines": 2,
+          "words": 11,
+          "heading": "def total_value(self) -> float:"
+        },
+        {
+          "index": 25,
+          "start_line": 146,
+          "end_line": 147,
+          "lines": 2,
+          "words": 15,
+          "heading": "def covered_value(self) -> float:"
+        },
+        {
+          "index": 26,
+          "start_line": 149,
+          "end_line": 151,
+          "lines": 3,
+          "words": 14,
+          "heading": "def physical_coverage_ratio(self) -> float:"
+        },
+        {
+          "index": 27,
+          "start_line": 153,
+          "end_line": 154,
+          "lines": 2,
+          "words": 9,
+          "heading": "def reserve_value(self) -> float:"
+        },
+        {
+          "index": 28,
+          "start_line": 156,
+          "end_line": 165,
+          "lines": 10,
+          "words": 36,
+          "heading": "def coverage_report(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 29,
+          "start_line": 167,
+          "end_line": 173,
+          "lines": 7,
+          "words": 18,
+          "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
+      "path": "src/htktc/compliance_map.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3107,
+      "lines": 104,
+      "code_lines": 86,
+      "blank_lines": 18,
+      "blocks": 13,
+      "words": 271,
+      "unique_words": 109,
+      "characters": 3107,
+      "sha256": "58695a52805a206f61eab89f38c81e286a6c76a3f18fac16db0fb19ead9549cc",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"International regulatory compliance map for the HTKTC infrastructure."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 32,
+          "heading": "Profiles each target jurisdiction from the international-integration"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 12,
+          "lines": 2,
+          "words": 8,
+          "heading": "from dataclasses import dataclass"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 17,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 20,
+          "lines": 2,
+          "words": 4,
+          "heading": "code: str"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 8,
+          "start_line": 27,
+          "end_line": 31,
+          "lines": 5,
+          "words": 11,
+          "heading": "jurisdiction: Jurisdiction"
+        },
+        {
+          "index": 9,
+          "start_line": 34,
+          "end_line": 37,
+          "lines": 4,
+          "words": 27,
+          "heading": "EU = Jurisdiction(code=\"EU\", name=\"European Union\")"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 69,
+          "lines": 31,
+          "words": 86,
+          "heading": "COMPLIANCE_MAP: tuple[ComplianceProfile, ...] = ("
+        },
+        {
+          "index": 11,
+          "start_line": 72,
+          "end_line": 75,
+          "lines": 4,
+          "words": 28,
+          "heading": "def profiles_for(framework: str) -> list[ComplianceProfile]:"
+        },
+        {
+          "index": 12,
+          "start_line": 78,
+          "end_line": 91,
+          "lines": 14,
+          "words": 30,
+          "heading": "def map_summary() -> dict[str, Any]:"
+        },
+        {
+          "index": 13,
+          "start_line": 94,
+          "end_line": 104,
+          "lines": 11,
+          "words": 10,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/htktc/portal_mesh.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4666,
+      "lines": 135,
+      "code_lines": 113,
+      "blank_lines": 22,
+      "blocks": 20,
+      "words": 451,
+      "unique_words": 133,
+      "characters": 4666,
+      "sha256": "0c4d81f26d1a034ed874f71e264f4f99427d471911405a36741a8e7c0857d8a5",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"The 31-portal redundant mesh."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 8,
+          "lines": 6,
+          "words": 44,
+          "heading": "Thirty-one identical, synchronised portals are operated worldwide across"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 15,
+          "heading": "import hashlib"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 18,
+          "lines": 2,
+          "words": 2,
+          "heading": "PORTAL_COUNT = 31"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 9,
+          "heading": "class PortalState(str, Enum):"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 26,
+          "lines": 3,
+          "words": 6,
+          "heading": "SYNCED = \"synced\""
+        },
+        {
+          "index": 8,
+          "start_line": 29,
+          "end_line": 31,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 37,
+          "lines": 5,
+          "words": 18,
+          "heading": "portal_id: str"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 44,
+          "lines": 6,
+          "words": 28,
+          "heading": "def ledger_digest(self) -> str:"
+        },
+        {
+          "index": 11,
+          "start_line": 47,
+          "end_line": 49,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 12,
+          "start_line": 51,
+          "end_line": 54,
+          "lines": 4,
+          "words": 21,
+          "heading": "portals: list[Portal] = field(default_factory=list)"
+        },
+        {
+          "index": 13,
+          "start_line": 56,
+          "end_line": 68,
+          "lines": 13,
+          "words": 34,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 14,
+          "start_line": 70,
+          "end_line": 75,
+          "lines": 6,
+          "words": 37,
+          "heading": "def record_event(self, event: str) -> None:"
+        },
+        {
+          "index": 15,
+          "start_line": 77,
+          "end_line": 87,
+          "lines": 11,
+          "words": 49,
+          "heading": "def deviation_of(self, portal: Portal) -> float:"
+        },
+        {
+          "index": 16,
+          "start_line": 89,
+          "end_line": 102,
+          "lines": 14,
+          "words": 58,
+          "heading": "def check_and_isolate(self) -> list[Portal]:"
+        },
+        {
+          "index": 17,
+          "start_line": 104,
+          "end_line": 111,
+          "lines": 8,
+          "words": 43,
+          "heading": "def reintegrate(self, portal_id: str) -> bool:"
+        },
+        {
+          "index": 18,
+          "start_line": 113,
+          "end_line": 114,
+          "lines": 2,
+          "words": 15,
+          "heading": "def healthy(self) -> int:"
+        },
+        {
+          "index": 19,
+          "start_line": 116,
+          "end_line": 120,
+          "lines": 5,
+          "words": 16,
+          "heading": "def summary(self) -> str:"
+        },
+        {
+          "index": 20,
+          "start_line": 122,
+          "end_line": 135,
+          "lines": 14,
+          "words": 29,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        }
+      ]
+    },
+    {
+      "path": "src/htktc/wonnet.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 2946,
+      "lines": 81,
+      "code_lines": 66,
+      "blank_lines": 15,
+      "blocks": 15,
+      "words": 260,
+      "unique_words": 98,
+      "characters": 2946,
+      "sha256": "2ef568ddbd05e666c5b05b9f47d1f706f3f30bb29cda2fa3693d2f8d3c8cc3de",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "\"\"\"Wonnet scaling model."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 9,
+          "lines": 7,
+          "words": 46,
+          "heading": "Cost/value matrix from the Asset-Gose briefing: one Wonnet instance"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 8,
+          "heading": "from dataclasses import dataclass"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 20,
+          "lines": 5,
+          "words": 8,
+          "heading": "DEFAULT_UNITS_PER_ASSET = 580"
+        },
+        {
+          "index": 6,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 7,
+          "start_line": 27,
+          "end_line": 31,
+          "lines": 5,
+          "words": 16,
+          "heading": "units_per_asset: int = DEFAULT_UNITS_PER_ASSET"
+        },
+        {
+          "index": 8,
+          "start_line": 33,
+          "end_line": 35,
+          "lines": 3,
+          "words": 7,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 9,
+          "start_line": 37,
+          "end_line": 39,
+          "lines": 3,
+          "words": 18,
+          "heading": "def units_per_wonnet(self) -> int:"
+        },
+        {
+          "index": 10,
+          "start_line": 41,
+          "end_line": 43,
+          "lines": 3,
+          "words": 16,
+          "heading": "def network_units(self) -> int:"
+        },
+        {
+          "index": 11,
+          "start_line": 45,
+          "end_line": 51,
+          "lines": 7,
+          "words": 30,
+          "heading": "def estimate_cost(self, unit_cost_eur: float) -> dict[str, float]:"
+        },
+        {
+          "index": 12,
+          "start_line": 53,
+          "end_line": 55,
+          "lines": 3,
+          "words": 21,
+          "heading": "def cost_matrix(self) -> list[dict[str, float]]:"
+        },
+        {
+          "index": 13,
+          "start_line": 57,
+          "end_line": 62,
+          "lines": 6,
+          "words": 29,
+          "heading": "def leverage_ratio(self, unit_cost_eur: float, asset_value_eur: float) -> float:"
+        },
+        {
+          "index": 14,
+          "start_line": 64,
+          "end_line": 75,
+          "lines": 12,
+          "words": 29,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 15,
+          "start_line": 77,
+          "end_line": 81,
+          "lines": 5,
+          "words": 16,
+          "heading": "def summary(self) -> str:"
+        }
+      ]
+    },
+    {
       "path": "src/mesh/__init__.py",
       "category": "agent-mesh",
       "suffix": ".py",
@@ -160028,6 +162773,279 @@
       ]
     },
     {
+      "path": "tests/test_deploy_agent.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 8002,
+      "lines": 215,
+      "code_lines": 170,
+      "blank_lines": 45,
+      "blocks": 32,
+      "words": 794,
+      "unique_words": 177,
+      "characters": 8002,
+      "sha256": "bacaf369c84bd634e014e2cf939dc03da352385f771bb4c4cf30ca535e547cc6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Tests for the self-hosted PaaS deploy agent.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 6,
+          "lines": 2,
+          "words": 6,
+          "heading": "import subprocess"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 17,
+          "lines": 10,
+          "words": 20,
+          "heading": "from deploy_agent import ("
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 2,
+          "heading": "MANIFEST = \"\"\"# repositories"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 10,
+          "heading": "[billing-api](https://github.com/org/billing-api.git)"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 27,
+          "lines": 3,
+          "words": 13,
+          "heading": "[shop](https://github.com/org/shop.git)"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 33,
+          "lines": 4,
+          "words": 27,
+          "heading": "def test_slugify_and_name_from_url() -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 44,
+          "lines": 9,
+          "words": 43,
+          "heading": "def test_manifest_parse_links_and_bare_urls() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 47,
+          "end_line": 49,
+          "lines": 3,
+          "words": 15,
+          "heading": "def test_manifest_deduplicates_urls() -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 53,
+          "lines": 2,
+          "words": 11,
+          "heading": "def test_manifest_missing_file(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 56,
+          "end_line": 59,
+          "lines": 4,
+          "words": 16,
+          "heading": "def test_manifest_render_roundtrip() -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 62,
+          "end_line": 64,
+          "lines": 3,
+          "words": 17,
+          "heading": "def test_workspace_clone_and_update(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 74,
+          "lines": 9,
+          "words": 52,
+          "heading": "def runner(argv):"
+        },
+        {
+          "index": 15,
+          "start_line": 76,
+          "end_line": 79,
+          "lines": 4,
+          "words": 22,
+          "heading": "manager = WorkspaceManager(storage_root=tmp_path, runner=runner)"
+        },
+        {
+          "index": 16,
+          "start_line": 81,
+          "end_line": 86,
+          "lines": 6,
+          "words": 32,
+          "heading": "calls.clear()"
+        },
+        {
+          "index": 17,
+          "start_line": 89,
+          "end_line": 90,
+          "lines": 2,
+          "words": 14,
+          "heading": "def test_workspace_sync_failure(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 92,
+          "end_line": 93,
+          "lines": 2,
+          "words": 11,
+          "heading": "def runner(argv):"
+        },
+        {
+          "index": 19,
+          "start_line": 95,
+          "end_line": 98,
+          "lines": 4,
+          "words": 21,
+          "heading": "manager = WorkspaceManager(storage_root=tmp_path, runner=runner)"
+        },
+        {
+          "index": 20,
+          "start_line": 101,
+          "end_line": 112,
+          "lines": 12,
+          "words": 54,
+          "heading": "def test_router_hostnames_and_ports() -> None:"
+        },
+        {
+          "index": 21,
+          "start_line": 115,
+          "end_line": 124,
+          "lines": 10,
+          "words": 50,
+          "heading": "def test_router_caddyfile_and_admin_json() -> None:"
+        },
+        {
+          "index": 22,
+          "start_line": 127,
+          "end_line": 131,
+          "lines": 5,
+          "words": 30,
+          "heading": "def test_router_static_route(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 23,
+          "start_line": 134,
+          "end_line": 140,
+          "lines": 7,
+          "words": 36,
+          "heading": "def test_build_static_without_dockerfile(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 24,
+          "start_line": 143,
+          "end_line": 148,
+          "lines": 6,
+          "words": 28,
+          "heading": "def test_build_container_path(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 25,
+          "start_line": 150,
+          "end_line": 152,
+          "lines": 3,
+          "words": 12,
+          "heading": "def runner(argv):"
+        },
+        {
+          "index": 26,
+          "start_line": 154,
+          "end_line": 161,
+          "lines": 8,
+          "words": 36,
+          "heading": "executor = BuildExecutor(runner=runner, runtime=\"docker\")"
+        },
+        {
+          "index": 27,
+          "start_line": 164,
+          "end_line": 165,
+          "lines": 2,
+          "words": 10,
+          "heading": "def test_agent_run_once(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 28,
+          "start_line": 167,
+          "end_line": 176,
+          "lines": 10,
+          "words": 49,
+          "heading": "def runner(argv):"
+        },
+        {
+          "index": 29,
+          "start_line": 178,
+          "end_line": 195,
+          "lines": 18,
+          "words": 77,
+          "heading": "agent = DeployAgent("
+        },
+        {
+          "index": 30,
+          "start_line": 198,
+          "end_line": 199,
+          "lines": 2,
+          "words": 12,
+          "heading": "def test_agent_daemon_bounded(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 31,
+          "start_line": 201,
+          "end_line": 207,
+          "lines": 7,
+          "words": 36,
+          "heading": "def runner(argv):"
+        },
+        {
+          "index": 32,
+          "start_line": 209,
+          "end_line": 215,
+          "lines": 7,
+          "words": 21,
+          "heading": "agent = DeployAgent("
+        }
+      ]
+    },
+    {
       "path": "tests/test_finance_system.py",
       "category": "tests",
       "suffix": ".py",
@@ -160649,6 +163667,175 @@
           "lines": 2,
           "words": 6,
           "heading": "def test_compliance_moment() -> None:"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_htktc.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 5456,
+      "lines": 159,
+      "code_lines": 126,
+      "blank_lines": 33,
+      "blocks": 19,
+      "words": 491,
+      "unique_words": 151,
+      "characters": 5456,
+      "sha256": "2824626d18d373f0466852d117993f23b1ef34c51a5b75ab7762f0db558ad727",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 9,
+          "heading": "\"\"\"Tests for the HTKTC global infrastructure & asset resilience layer.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 2,
+          "heading": "import pytest"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 20,
+          "lines": 14,
+          "words": 25,
+          "heading": "from htktc import ("
+        },
+        {
+          "index": 5,
+          "start_line": 23,
+          "end_line": 27,
+          "lines": 5,
+          "words": 25,
+          "heading": "def test_portal_mesh_default_has_31_portals() -> None:"
+        },
+        {
+          "index": 6,
+          "start_line": 30,
+          "end_line": 40,
+          "lines": 11,
+          "words": 46,
+          "heading": "def test_portal_mesh_sync_and_isolation() -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 43,
+          "end_line": 52,
+          "lines": 10,
+          "words": 46,
+          "heading": "def test_portal_mesh_small_drift_marks_drifting() -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 55,
+          "end_line": 65,
+          "lines": 11,
+          "words": 44,
+          "heading": "def test_isolated_portal_stops_syncing_and_can_reintegrate() -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 68,
+          "end_line": 69,
+          "lines": 2,
+          "words": 5,
+          "heading": "def test_deviation_threshold_is_half_percent() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 72,
+          "end_line": 78,
+          "lines": 7,
+          "words": 25,
+          "heading": "def test_asset_resilience_coverage() -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 81,
+          "end_line": 89,
+          "lines": 9,
+          "words": 37,
+          "heading": "def test_multisig_threshold() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 92,
+          "end_line": 103,
+          "lines": 12,
+          "words": 48,
+          "heading": "def test_kill_switch_requires_multisig_and_is_fast() -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 106,
+          "end_line": 111,
+          "lines": 6,
+          "words": 22,
+          "heading": "def test_kill_switch_disarmed() -> None:"
+        },
+        {
+          "index": 14,
+          "start_line": 114,
+          "end_line": 122,
+          "lines": 9,
+          "words": 42,
+          "heading": "def test_compliance_map_coverage() -> None:"
+        },
+        {
+          "index": 15,
+          "start_line": 125,
+          "end_line": 130,
+          "lines": 6,
+          "words": 22,
+          "heading": "def test_wonnet_model_math() -> None:"
+        },
+        {
+          "index": 16,
+          "start_line": 133,
+          "end_line": 139,
+          "lines": 7,
+          "words": 29,
+          "heading": "def test_wonnet_cost_matrix() -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 142,
+          "end_line": 145,
+          "lines": 4,
+          "words": 15,
+          "heading": "def test_wonnet_custom_parameters() -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 148,
+          "end_line": 153,
+          "lines": 6,
+          "words": 22,
+          "heading": "def test_portal_digest_changes_with_events() -> None:"
+        },
+        {
+          "index": 19,
+          "start_line": 156,
+          "end_line": 159,
+          "lines": 4,
+          "words": 23,
+          "heading": "def test_rwa_asset_kinds() -> None:"
         }
       ]
     },
@@ -161341,6 +164528,127 @@
           "lines": 23,
           "words": 82,
           "heading": "def test_provenance_verify_reports_changed_path(tmp_path: Path) -> None:"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_rotation_and_konzept.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 3405,
+      "lines": 96,
+      "code_lines": 74,
+      "blank_lines": 22,
+      "blocks": 13,
+      "words": 299,
+      "unique_words": 110,
+      "characters": 3405,
+      "sha256": "2b2521e860e55abcfe1e41792988baa37bf0c34904720b6b531f76d234424f24",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 10,
+          "heading": "\"\"\"Tests for the MONEYFLUSS credit-rotation simulator and the Konzept model.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 9,
+          "lines": 5,
+          "words": 12,
+          "heading": "from finance.credit_rotation import CreditLine, RotationSimulator"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 16,
+          "lines": 5,
+          "words": 19,
+          "heading": "def _lines(n: int, limit: float = 500_000.0) -> list[CreditLine]:"
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 26,
+          "lines": 8,
+          "words": 28,
+          "heading": "def test_credit_line_draw_and_accrue() -> None:"
+        },
+        {
+          "index": 6,
+          "start_line": 29,
+          "end_line": 34,
+          "lines": 6,
+          "words": 31,
+          "heading": "def test_rotation_never_reduces_debt_without_income() -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 37,
+          "end_line": 42,
+          "lines": 6,
+          "words": 32,
+          "heading": "def test_rotation_deadlocks_when_limits_exhausted() -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 45,
+          "end_line": 50,
+          "lines": 6,
+          "words": 26,
+          "heading": "def test_rotation_liquidity_shrinks_over_time() -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 53,
+          "end_line": 63,
+          "lines": 11,
+          "words": 39,
+          "heading": "def test_external_income_extends_rotation() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 66,
+          "end_line": 71,
+          "lines": 6,
+          "words": 21,
+          "heading": "def test_interest_free_cycles() -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 74,
+          "end_line": 77,
+          "lines": 4,
+          "words": 14,
+          "heading": "def test_moneyfluss_default_scenario() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 80,
+          "end_line": 89,
+          "lines": 10,
+          "words": 41,
+          "heading": "def test_konzept_default_model() -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 92,
+          "end_line": 96,
+          "lines": 5,
+          "words": 22,
+          "heading": "def test_konzept_phase_lookup_and_summary() -> None:"
         }
       ]
     },
@@ -162666,6 +165974,95 @@
           "index": 7,
           "start_line": 88,
           "end_line": 89,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/deploy_agent.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 2191,
+      "lines": 64,
+      "code_lines": 53,
+      "blank_lines": 11,
+      "blocks": 9,
+      "words": 239,
+      "unique_words": 111,
+      "characters": 2191,
+      "sha256": "ee3fb71a41bb83232a5f23393810b19a89993978a430fa8d537404f342b92665",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 11,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 8,
+          "lines": 5,
+          "words": 26,
+          "heading": "Examples:"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 15,
+          "lines": 4,
+          "words": 10,
+          "heading": "import argparse"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 9,
+          "heading": "sys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 6,
+          "heading": "from deploy_agent import DeployAgent  # noqa: E402"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 38,
+          "lines": 17,
+          "words": 104,
+          "heading": "def build_parser() -> argparse.ArgumentParser:"
+        },
+        {
+          "index": 8,
+          "start_line": 41,
+          "end_line": 60,
+          "lines": 20,
+          "words": 63,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 9,
+          "start_line": 63,
+          "end_line": 64,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

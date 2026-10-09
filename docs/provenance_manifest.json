@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-CB506E7B2830",
-  "merkle_root": "cb506e7b2830bcd8c87ec2217cbc202be26bc6286cc297c4d32899e5a3e089dd",
+  "production_id": "EUU-DP-20261009-3876E88DF7B4",
+  "merkle_root": "3876e88df7b4e3a68e6ceb2dae3dda8c1e818fbd796faf1673952edee0d9ce90",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -929,8 +929,8 @@
     },
     {
       "path": "deploy_complete/index.html",
-      "bytes": 3342,
-      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73"
+      "bytes": 3906,
+      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -953,14 +953,19 @@
       "sha256": "c539bfe26cef8827405c2e06e706f37c1bbcb5b8f28852e5539c4d416b984060"
     },
     {
+      "path": "docs/BUILD_ALL_CONCEPTS.md",
+      "bytes": 1936,
+      "sha256": "303a41f248be90ddbd28852a0c2faace6a2f5ff4de193cc9f40605283da60031"
+    },
+    {
       "path": "docs/CONVERGENCE_INDEX.md",
       "bytes": 9744,
       "sha256": "151008601a642e7ea8bb5c5fffb564e57206646fc648747f00af9f6aa9425447"
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 50371,
-      "sha256": "5548f1770e717ddd6407a3adc84012b4f4d66b8ff255ef53045000912cffad7d"
+      "bytes": 52089,
+      "sha256": "41e93758a1e0fee570582586e56f3e97e26e3530cdc659c717f97cda8e4a05b6"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1029,18 +1034,28 @@
     },
     {
       "path": "docs/audit.html",
-      "bytes": 3589,
-      "sha256": "ee605e72f0bb62bf4b3fbc0a196c99c904285fd1c07fe2ffdb12646853a3b37d"
+      "bytes": 4183,
+      "sha256": "1dabdacf6854a7191132ad097acb4886c84783718ac69a5f0189d6baabdac867"
+    },
+    {
+      "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
+      "bytes": 4504,
+      "sha256": "639c50551a94d71da26dba7a61576e66f66cc31b2bdd4721bbe84636bc5c6ae2"
+    },
+    {
+      "path": "docs/audit_system/FRAMEWORK.md",
+      "bytes": 3358,
+      "sha256": "1dccc1507b7e9464cafa27a4e1c604204615304a69c8ab5c61c7e7bd8c54ab76"
     },
     {
       "path": "docs/build_complete_report.json",
-      "bytes": 36593,
-      "sha256": "be4bca1b1f5f3185d58bc7231510cdceb7e2aff25ed18089441052a548256e9d"
+      "bytes": 59091,
+      "sha256": "39415d46b0eab4ee83ce3ce88122f9245a9fa530fa5e05eb721e19548e6b9185"
     },
     {
       "path": "docs/complete.html",
-      "bytes": 3342,
-      "sha256": "0b8ab8ddb8bcb465c202dcdc1fecc97257d70a6b0e1decc4b2ee07331240db73"
+      "bytes": 3906,
+      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1048,9 +1063,14 @@
       "sha256": "74550017d54116887d4c63d818fbcaaf0acc2256c3a3757b5b3878eeca9bba29"
     },
     {
+      "path": "docs/finance_system_konzept.html",
+      "bytes": 33903,
+      "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac"
+    },
+    {
       "path": "docs/index.json",
-      "bytes": 4496905,
-      "sha256": "e1812e95914e626103ccfc64625ba6026e268df547a1a5ecc787f23a9765288c"
+      "bytes": 4583565,
+      "sha256": "bb92f946d207e94601b22f939cdd7a82ca6a3ee8d7f9dd07ac61a05899e25817"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1075,7 +1095,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "0e20e796749f2aed5c803f99088d71bcd734fec344118c7ac6634f9574c161b5"
+      "sha256": "fe1e1a2025cb751bf04c335c8236fb91291ee107cb0e49595d3ff504e88e46a8"
     },
     {
       "path": "docs/tinkerbell/README.md",
@@ -1480,7 +1500,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "e5abfafcb2f0509f1fcfba286444123276195916db5f0a82e7e35b6f5d987294"
+      "sha256": "6da0a9cf181eabb9504963eb9b862c52b286e9a34ddc91c3cf3f989052978df0"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1968,9 +1988,39 @@
       "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
     },
     {
+      "path": "src/deploy_agent/__init__.py",
+      "bytes": 878,
+      "sha256": "c527d4fa9e3e6bece910ddcfa17b43f764ed24339c56d9a47ebcb8111aa102f1"
+    },
+    {
+      "path": "src/deploy_agent/agent.py",
+      "bytes": 4422,
+      "sha256": "3266bd8777eadda50561e8fefdaf39dd586cc800f4ea08720dcb0d70cd2d3cc0"
+    },
+    {
+      "path": "src/deploy_agent/build.py",
+      "bytes": 4343,
+      "sha256": "eabb9a6188cee0877197cb87523a6463eb8d166d9cb3fe16a5a99bc24a1dd3e7"
+    },
+    {
+      "path": "src/deploy_agent/manifest.py",
+      "bytes": 4594,
+      "sha256": "c538fc55a96ad0141d4ca114ea8672a8439acc2a8f65e8aef943d5c4b99cce5e"
+    },
+    {
+      "path": "src/deploy_agent/router.py",
+      "bytes": 4115,
+      "sha256": "fcbda240966defd5b837e055b0d51f275d2315aa1adf8698d13bf8d1bbb17f85"
+    },
+    {
+      "path": "src/deploy_agent/workspace.py",
+      "bytes": 4684,
+      "sha256": "882ce9066b1b41c1414a0b16328e02bb9e07ea693947caef6bc6cfff02b2b0c3"
+    },
+    {
       "path": "src/finance/__init__.py",
-      "bytes": 1828,
-      "sha256": "c1f4671973ebd12b231c2c1e802af1cab6d10e6e14c245c0e03c108bdbcbdb2d"
+      "bytes": 2068,
+      "sha256": "56e5bf10e1f2c96a7e5dc4c15a8f0cbe55f9fbe9b600652585127bad6ad335d6"
     },
     {
       "path": "src/finance/_base.py",
@@ -2029,8 +2079,8 @@
     },
     {
       "path": "src/finance/complete_universe.py",
-      "bytes": 6407,
-      "sha256": "b2e7ca72ff4018af6b91f63423cf34db52bd80e0349b326dd5f62a3fd0340b60"
+      "bytes": 7041,
+      "sha256": "7b311a98a5c5c3e34009e73dd7355695beffbe2da97f9e52497cd29fcefd1449"
     },
     {
       "path": "src/finance/compliance_risk.py",
@@ -2056,6 +2106,11 @@
       "path": "src/finance/contract.py",
       "bytes": 797,
       "sha256": "a8042e2392bd30fff99b56293e559a58d450c5e1969b9c899203b8943130dd5a"
+    },
+    {
+      "path": "src/finance/credit_rotation.py",
+      "bytes": 6431,
+      "sha256": "d0e570345f57c0b2897fdd9a4f1e8854959b5ee696c20c48ee107685427b14ae"
     },
     {
       "path": "src/finance/crypto_fiat.py",
@@ -2101,6 +2156,11 @@
       "path": "src/finance/eu_dashboard.py",
       "bytes": 6029,
       "sha256": "c02fc03734bde64fb37dd6a0cd66e50a2c0fa58008c4e6d0f4f1ea2c405dc70c"
+    },
+    {
+      "path": "src/finance/finance_system_konzept.py",
+      "bytes": 4811,
+      "sha256": "a4648fce27c68e5d3e2c0b97c94c48244de4f8734cbc808d1c915cac23d8cb24"
     },
     {
       "path": "src/finance/identity_service.py",
@@ -2243,6 +2303,31 @@
       "sha256": "85d761a2a763bedeffc95a7346a71e608a2b6796595977b871a8a782a9dc834b"
     },
     {
+      "path": "src/htktc/__init__.py",
+      "bytes": 971,
+      "sha256": "82e454b5c690cb09d495731245c6119c54b1c9f773270e9cef6b0546b31d2cdb"
+    },
+    {
+      "path": "src/htktc/asset_resilience.py",
+      "bytes": 5955,
+      "sha256": "9855d551db7aebf4c751b249aa7bbdf6edd751a5d73afc8f080fb7c225a44408"
+    },
+    {
+      "path": "src/htktc/compliance_map.py",
+      "bytes": 3107,
+      "sha256": "58695a52805a206f61eab89f38c81e286a6c76a3f18fac16db0fb19ead9549cc"
+    },
+    {
+      "path": "src/htktc/portal_mesh.py",
+      "bytes": 4666,
+      "sha256": "0c4d81f26d1a034ed874f71e264f4f99427d471911405a36741a8e7c0857d8a5"
+    },
+    {
+      "path": "src/htktc/wonnet.py",
+      "bytes": 2946,
+      "sha256": "2ef568ddbd05e666c5b05b9f47d1f706f3f30bb29cda2fa3693d2f8d3c8cc3de"
+    },
+    {
       "path": "src/mesh/__init__.py",
       "bytes": 203,
       "sha256": "63c7eebf624d719dea9ddf9e9dd93d362d22413e04b007462b7628fd6c123b02"
@@ -2368,9 +2453,19 @@
       "sha256": "1a56dd0520a41eec3609ac4afa7d4d6e2e5b2a6c33a1058767e8ae790993dc55"
     },
     {
+      "path": "tests/test_deploy_agent.py",
+      "bytes": 8002,
+      "sha256": "bacaf369c84bd634e014e2cf939dc03da352385f771bb4c4cf30ca535e547cc6"
+    },
+    {
       "path": "tests/test_finance_system.py",
       "bytes": 15892,
       "sha256": "b2d04f99f5569c76d887b42b74309f35b88e0338cc80cb763e959549e5068f88"
+    },
+    {
+      "path": "tests/test_htktc.py",
+      "bytes": 5456,
+      "sha256": "2824626d18d373f0466852d117993f23b1ef34c51a5b75ab7762f0db558ad727"
     },
     {
       "path": "tests/test_ma_tis.py",
@@ -2391,6 +2486,11 @@
       "path": "tests/test_partner_decoupling.py",
       "bytes": 6218,
       "sha256": "ca3661854a27bcb4da6408c221d49d4201e829dc9c6acf2ad670c8dc3d01947a"
+    },
+    {
+      "path": "tests/test_rotation_and_konzept.py",
+      "bytes": 3405,
+      "sha256": "2b2521e860e55abcfe1e41792988baa37bf0c34904720b6b531f76d234424f24"
     },
     {
       "path": "tests/test_since.py",
@@ -2431,6 +2531,11 @@
       "path": "tools/decouple_check.py",
       "bytes": 3496,
       "sha256": "9b90f56abb9e5ec16ec3929a8159c5356aebdac2e43f509c9d888da74dffc5b3"
+    },
+    {
+      "path": "tools/deploy_agent.py",
+      "bytes": 2191,
+      "sha256": "ee3fb71a41bb83232a5f23393810b19a89993978a430fa8d537404f342b92665"
     },
     {
       "path": "tools/extract_sources.py",
