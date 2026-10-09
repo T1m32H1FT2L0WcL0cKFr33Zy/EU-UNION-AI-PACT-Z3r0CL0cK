@@ -53,6 +53,8 @@ def main() -> int:
     for path in sorted(root.rglob("*")):
         if not path.is_file() or not redactable(path, root):
             continue
+        if ".git" in path.parts:
+            continue
         try:
             original = path.read_text(encoding="utf-8")
             encoding = "utf-8"

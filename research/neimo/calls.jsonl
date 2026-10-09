@@ -1,0 +1,26 @@
+{"ts": "2026-10-09T03:51:42+0100", "tool": "discover_sections", "args": {"market": "DE"}, "isError": false}
+{"ts": "2026-10-09T03:51:54+0100", "tool": "get_metric_glossary", "args": {}, "isError": false}
+{"ts": "2026-10-09T03:51:56+0100", "tool": "lookup_state_laws", "args": {}, "isError": false}
+{"ts": "2026-10-09T03:51:58+0100", "tool": "lookup_recent_updates", "args": {}, "isError": false}
+{"ts": "2026-10-09T03:52:00+0100", "tool": "lookup_legal_horizons", "args": {}, "isError": true}
+{"ts": "2026-10-09T03:52:02+0100", "tool": "market_profile", "args": {"market": "DE"}, "isError": false}
+{"ts": "2026-10-09T03:52:16+0100", "tool": "lookup_legal_horizons", "args": {"query": "age verification"}, "isError": false}
+{"ts": "2026-10-09T03:52:52+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "age-threshold"}, "isError": false}
+{"ts": "2026-10-09T03:53:18+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "parental-consent"}, "isError": false}
+{"ts": "2026-10-09T03:53:20+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "age-assurance"}, "isError": false}
+{"ts": "2026-10-09T03:53:23+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "monetization-model-s"}, "isError": false}
+{"ts": "2026-10-09T03:53:26+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "trust-and-safety"}, "isError": false}
+{"ts": "2026-10-09T03:53:29+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "data-subject-rights"}, "isError": false}
+{"ts": "2026-10-09T03:53:31+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "penalties-and-enforcement"}, "isError": false}
+{"ts": "2026-10-09T03:55:29+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "special-privacy-policy-for-kids-teens"}, "isError": false}
+{"ts": "2026-10-09T03:55:32+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "changes-to-eula-and-privacy-policy"}, "isError": false}
+{"ts": "2026-10-09T03:55:34+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "game-notice-s"}, "isError": false}
+{"ts": "2026-10-09T03:55:37+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "record-keeping-and-audit"}, "isError": false}
+{"ts": "2026-10-09T03:55:41+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "settings"}, "isError": false}
+{"ts": "2026-10-09T03:55:43+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "gaming-restrictions"}, "isError": false}
+{"ts": "2026-10-09T03:55:46+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "processing-requirements-for-kids-teens-personal-data"}, "isError": false}
+{"ts": "2026-10-09T03:55:48+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "most-common-compliance-errors"}, "isError": false}
+{"ts": "2026-10-09T03:55:51+0100", "tool": "compare_regulations", "args": {"markets": ["*"], "domain": "upcoming-changes"}, "isError": false}
+{"ts": "2026-10-09T03:56:26+0100", "tool": "lookup_regulation", "args": {"market": "BR", "domain": "parental-consent"}, "isError": false}
+{"ts": "2026-10-09T03:56:28+0100", "tool": "lookup_regulation", "args": {"market": "BR", "domain": "age-threshold"}, "isError": false}
+{"ts": "2026-10-09T03:56:30+0100", "tool": "lookup_regulation", "args": {"market": "BR", "domain": "upcoming-changes"}, "isError": false}
