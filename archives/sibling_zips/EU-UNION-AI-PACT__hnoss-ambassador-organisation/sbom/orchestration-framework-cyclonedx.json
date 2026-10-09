@@ -1,0 +1,60 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "serialNumber": "urn:uuid:a85bdfe2-76c3-4ab2-8f9a-5ecd2968366d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-08-25T20:19:09Z",
+    "tools": [
+      {
+        "vendor": "EU-UNION-AI-PACT",
+        "name": "orchestration-sbom-generator",
+        "version": "1.0.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "bom-ref": "orchestration-framework@1.0.0",
+      "name": "Orchestration Framework",
+      "version": "1.0.0",
+      "description": "Enterprise-grade orchestration framework with comprehensive IP protection",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "copyright": "Copyright (c) 2025 EU-UNION-AI-PACT",
+      "supplier": {
+        "name": "EU-UNION-AI-PACT",
+        "url": ["https://eu-union-ai-pact.org"]
+      }
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "bom-ref": "microsoft-netcore@8.0.0",
+      "name": "Microsoft .NET Core",
+      "version": "8.0.0",
+      "description": ".NET runtime framework",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "supplier": {
+        "name": "Microsoft Corporation"
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "orchestration-framework@1.0.0",
+      "dependsOn": ["microsoft-netcore@8.0.0"]
+    }
+  ]
+}

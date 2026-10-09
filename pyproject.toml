@@ -20,6 +20,8 @@ dependencies = [
   "pyarrow>=15.0.0",
   "pandas>=2.0.0",
   "base91>=1.0.1",
+  "Pillow>=10.0.0",
+  "numpy>=1.26.0",
 ]
 
 [project.optional-dependencies]
@@ -29,6 +31,7 @@ dev = ["pytest>=7.4", "ruff>=0.6.0", "mypy>=1.7", "tomli>=2.0.0"]
 finance-compliance-build = "tools.build_complete:main"
 finance-health-check = "tools.health_check:main"
 tinkerbell-proof = "tinkerbell_proof.cli:main"
+xgraph-video = "xgraph_video.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

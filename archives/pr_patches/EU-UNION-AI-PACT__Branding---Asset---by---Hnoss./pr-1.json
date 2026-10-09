@@ -1,0 +1,15 @@
+{
+ "number": 1,
+ "title": "Initialize branding repository structure and documentation",
+ "state": "open",
+ "user": "Copilot",
+ "created_at": "2025-10-31T14:32:15Z",
+ "merged_at": null,
+ "merge_commit_sha": null,
+ "body": "Established foundational structure for the Hnoss branding asset repository.\n\n## Changes\n\n**Repository Structure**\n- Created organized directory hierarchy: `assets/{logos,images,fonts,colors}`, `guidelines/`, `templates/`\n- Added `.gitignore` for common artifacts\n\n**Brand System Documentation**\n- `guidelines/BRAND_GUIDELINES.md`: Logo usage, color palette (HEX/RGB/CMYK), typography scale, imagery style, voice/tone\n- Asset-specific READMEs with usage guidelines and file naming conventions\n\n**Developer Resources**\n- Color definitions in CSS variables, SCSS, and JSON formats\n- Primary: Hnoss Blue (#0066CC), Hnoss Gold (#FFD700)\n- Secondary/accent colors with full specifications\n\n**Contribution Framework**\n- `CONTRIBUTING.md`: Asset submission workflow, quality standards, PR checklist\n- `LICENSE`: MIT with branding usage terms\n\n```json\n// assets/colors/colors.json\n{\n  \"colors\": {\n    \"primary\": {\n      \"hnoss-blue\": {\n        \"hex\": \"#0066CC\",\n        \"rgb\": [0, 102, 204],\n        \"cmyk\": [100, 50, 0, 20]\n      }\n    }\n  }\n}\n```\n\nRepository ready to receive brand assets.\n\n<!-- START COPILOT CODING AGENT SUFFIX -->\n\n\n\n<details>\n\n<summary>Original prompt</summary>\n\n> *\n> Branding---Asset---by---Hnoss\n> *\n\n\n</details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+ "changed_files": 13,
+ "additions": 1210,
+ "deletions": 2,
+ "base": "main",
+ "head": "copilot/update-branding-assets"
+}
