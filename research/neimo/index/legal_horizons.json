@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "At least one of jurisdiction, query, or publishMonth is required"
+    }
+  ],
+  "isError": true
+}

@@ -5,15 +5,28 @@ description: How to test the consolidated "Finance Systems Compliance" Python pr
 
 # Testing Finance Systems Compliance
 
-Project root: `/home/ubuntu/bundle/project` (PR branch `devin/consolidate-finance-bundle`).
-Prebuilt venv: `/home/ubuntu/bundle/venv` (project installed editable + pytest/ruff/mypy).
+Project root: the repo checkout, e.g. `/home/ubuntu/repos/EU-UNION-AI-PACT-Z3r0CL0cK`
+(older sessions used `/home/ubuntu/bundle/project` with a prebuilt venv at
+`/home/ubuntu/bundle/venv` — verify which layout applies before running anything).
+
+## Environment gotcha: oversized session env (E2BIG)
+In sessions with many injected secrets, the environment block can exceed the
+execve limit: every external command fails with `Argument list too long`
+(pyenv shims, /usr/bin/env, even curl) and the exec tool may fail entirely.
+Workaround — use the bash builtin `exec -c` (runs a command with an EMPTY
+environment) inside a GUI terminal such as Konsole:
+- `(exec -c /usr/bin/python3 server.py) > /tmp/server.log 2>&1 &`
+- `(exec -c /usr/bin/env PYTHONPATH=<repo>/src /usr/bin/python3 -c "...")`
+- `(exec -c /usr/bin/curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:8081/)`
+Running commands in a visible terminal also makes outputs readable in screen
+recordings.
 
 ## Quality gate (all should be green)
-Run from the project root with the venv python:
-- `python -m pytest -q` → 12 passed
+Run from the project root:
+- `python -m pytest -q` → all tests pass (count grows with each PR)
 - `python -m ruff check src tests tools` → clean
 - `python -m ruff format --check src tests tools` → all formatted
-- `python -m mypy src` → no issues (26 source files)
+- `python -m mypy src` → no issues
 - `python tools/build_complete.py` → writes `docs/build_complete_report.json`
 - `python src/compliance/eu_act_check.py .` → PASS
 - `python tools/health_check.py --json` → `"status": "GREEN"`, `"module_count": 26`
@@ -32,6 +45,21 @@ Verify each page renders (dashboard/premium content is JS-injected — confirm c
 - `deploy_complete/eu_trading_landing.html` CTA `href="dashboard.html"` 404s on the server (routed dashboard is `/dashboard`; no `dashboard.html` file exists).
 - `index.html` has no `<a>` links to sub-pages — it is a static module summary only.
 - Type URLs into Chrome's omnibox without the `http://` prefix (e.g. `127.0.0.1:8081/dashboard`) — pasting the full `http://...` sometimes gets misparsed as a search.
+
+## Broken shell / "Argument list too long" workaround
+Session secrets are injected as exported env vars; when one or more are very large
+(e.g. >1 MB each), every spawned subprocess fails with
+`bash: /usr/bin/<cmd>: Argument list too long` — this can break the exec tool
+entirely and every external command in GUI terminals (builtins like `cd` still work).
+Diagnose with builtins only:
+`for v in $(compgen -e); do l=${!v}; [ ${#l} -gt 1000 ] && echo "BIGVAR $v ${#l}"; done`
+Then in a GUI terminal (Konsole, via app launcher → "terminal") run:
+`PROMPT_COMMAND=""; trap - DEBUG; unset <big-var-names>` — clearing PROMPT_COMMAND
+stops a preexec hook from re-injecting the vars on the next prompt. Unset only the
+huge vars (the ~MB-sized ones); normal-sized secrets can stay. Afterwards
+`python`/`git`/`curl` spawn normally. Unsetting in one terminal does not leak or
+delete the secrets for other sessions — but if the exec tool is broken for this
+reason, the lead's exec calls fail too, so flag it in the report.
 
 ## Devin Secrets Needed
 None for deploy-page or quality-gate testing.
