@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-5B6BAC8DB034",
-  "merkle_root": "5b6bac8db034a00f73bc108413d04e1ab5b0376c6e3684dacae96c9c025558d9",
+  "production_id": "EUU-DP-20261009-DAB493AC5EAE",
+  "merkle_root": "dab493ac5eae16bbf347772a5309e36882188cb01360e3b7681be0333fa27ae9",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -959,8 +959,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 55679,
-      "sha256": "7494d3e62bcf45edce683c49b48b5ef21777e05ef653d9e6cce79037336b6cc8"
+      "bytes": 55128,
+      "sha256": "7bdfadaba643688f9171be3482cc5777777eff1f8e76d949aec71a7bfd951360"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1049,8 +1049,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 4618472,
-      "sha256": "47f71eda22ccbb3d8a2c9503f053bfacba767288f9bfbe2ccd1687acef69bd2a"
+      "bytes": 4614789,
+      "sha256": "b6323c3ea6af2ca481bb85a329383de7935f3180e4463226d10e1e70256bbe2c"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -2216,36 +2216,6 @@
       "path": "src/compliance/guard.py",
       "bytes": 4754,
       "sha256": "22f4aca57fd32066a94c20ec3217163c701eb4dd6f6c661757c9289629f6e0de"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/PKG-INFO",
-      "bytes": 729,
-      "sha256": "d3999cf8a3a95ddce54de13b1d48183f5d68d8d12b91b72d120fdbcbd11b981b"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/SOURCES.txt",
-      "bytes": 3383,
-      "sha256": "d67a398f90c85180f35e45f9bce85d650439262d578d330a8bac99b310f355da"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/dependency_links.txt",
-      "bytes": 1,
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/entry_points.txt",
-      "bytes": 163,
-      "sha256": "41e5a83da4fde949778169bfafd41e30816f11e4a934cc46ff7d74b00d484289"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/requires.txt",
-      "bytes": 272,
-      "sha256": "66e652714a5afbba579b40556c14988a4498fab5ad656e24deb39dd103a192a2"
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/top_level.txt",
-      "bytes": 90,
-      "sha256": "1b598dbfd66491f8f6032bafd0f0b6be6de542c68aef23b1d2185455693e3455"
     },
     {
       "path": "src/finance/__init__.py",

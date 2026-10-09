@@ -1,22 +1,22 @@
 {
   "root": "eu-union-ai-pact-solid-fiesta",
   "generated_by": "tools/index_builder.py",
-  "files": 548,
+  "files": 542,
   "binary_files": 27,
-  "lines": 225174,
-  "code_lines": 204211,
-  "blank_lines": 20963,
-  "blocks": 19849,
-  "words": 1047377,
-  "characters": 11900019,
-  "bytes": 14931116,
+  "lines": 225003,
+  "code_lines": 204042,
+  "blank_lines": 20961,
+  "blocks": 19843,
+  "words": 1046823,
+  "characters": 11895381,
+  "bytes": 14926478,
   "by_category": {
     "root": {
-      "files": 171,
-      "lines": 129131,
-      "blocks": 9423,
-      "words": 594174,
-      "bytes": 7251492
+      "files": 165,
+      "lines": 128960,
+      "blocks": 9417,
+      "words": 593620,
+      "bytes": 7246854
     },
     "concept-corpus": {
       "files": 51,
@@ -147,11 +147,11 @@
       "bytes": 1576683
     },
     ".txt": {
-      "files": 15,
-      "lines": 25793,
-      "blocks": 6700,
-      "words": 135617,
-      "bytes": 1324681
+      "files": 10,
+      "lines": 25644,
+      "blocks": 6695,
+      "words": 135119,
+      "bytes": 1320772
     },
     ".py": {
       "files": 188,
@@ -175,11 +175,11 @@
       "bytes": 106757
     },
     "<none>": {
-      "files": 9,
-      "lines": 733,
-      "blocks": 226,
-      "words": 3959,
-      "bytes": 38814
+      "files": 8,
+      "lines": 711,
+      "blocks": 225,
+      "words": 3903,
+      "bytes": 38085
     },
     ".yml": {
       "files": 13,
@@ -403,7 +403,7 @@
     ],
     [
       "name",
-      3140
+      3139
     ],
     [
       "kid-reviewed",
@@ -414,12 +414,12 @@
       2947
     ],
     [
-      "finance",
-      2824
-    ],
-    [
       "type",
       2784
+    ],
+    [
+      "finance",
+      2774
     ],
     [
       "org",
@@ -431,7 +431,7 @@
     ],
     [
       "src",
-      2251
+      2151
     ],
     [
       "str",
@@ -153938,155 +153938,6 @@
           "lines": 17,
           "words": 70,
           "heading": "def guarded_write_bytes("
-        }
-      ]
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/PKG-INFO",
-      "category": "root",
-      "suffix": "<none>",
-      "bytes": 729,
-      "lines": 22,
-      "code_lines": 22,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 56,
-      "unique_words": 33,
-      "characters": 729,
-      "sha256": "d3999cf8a3a95ddce54de13b1d48183f5d68d8d12b91b72d120fdbcbd11b981b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 22,
-          "lines": 22,
-          "words": 56,
-          "heading": "Metadata-Version: 2.4"
-        }
-      ]
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/SOURCES.txt",
-      "category": "root",
-      "suffix": ".txt",
-      "bytes": 3383,
-      "lines": 118,
-      "code_lines": 118,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 459,
-      "unique_words": 119,
-      "characters": 3383,
-      "sha256": "d67a398f90c85180f35e45f9bce85d650439262d578d330a8bac99b310f355da",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 118,
-          "lines": 118,
-          "words": 459,
-          "heading": "README.md"
-        }
-      ]
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/dependency_links.txt",
-      "category": "root",
-      "suffix": ".txt",
-      "bytes": 1,
-      "lines": 1,
-      "code_lines": 0,
-      "blank_lines": 1,
-      "blocks": 0,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 1,
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
-      "binary": false,
-      "block_index": []
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/entry_points.txt",
-      "category": "root",
-      "suffix": ".txt",
-      "bytes": 163,
-      "lines": 4,
-      "code_lines": 4,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 13,
-      "unique_words": 10,
-      "characters": 163,
-      "sha256": "41e5a83da4fde949778169bfafd41e30816f11e4a934cc46ff7d74b00d484289",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 4,
-          "lines": 4,
-          "words": 13,
-          "heading": "[console_scripts]"
-        }
-      ]
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/requires.txt",
-      "category": "root",
-      "suffix": ".txt",
-      "bytes": 272,
-      "lines": 18,
-      "code_lines": 17,
-      "blank_lines": 1,
-      "blocks": 2,
-      "words": 18,
-      "unique_words": 18,
-      "characters": 272,
-      "sha256": "66e652714a5afbba579b40556c14988a4498fab5ad656e24deb39dd103a192a2",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 12,
-          "lines": 12,
-          "words": 13,
-          "heading": "fastapi>=0.100.0"
-        },
-        {
-          "index": 2,
-          "start_line": 14,
-          "end_line": 18,
-          "lines": 5,
-          "words": 5,
-          "heading": "[dev]"
-        }
-      ]
-    },
-    {
-      "path": "src/eu_union_ai_pact.egg-info/top_level.txt",
-      "category": "root",
-      "suffix": ".txt",
-      "bytes": 90,
-      "lines": 8,
-      "code_lines": 8,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 8,
-      "unique_words": 8,
-      "characters": 90,
-      "sha256": "1b598dbfd66491f8f6032bafd0f0b6be6de542c68aef23b1d2185455693e3455",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 8,
-          "lines": 8,
-          "words": 8,
-          "heading": "agentic_grid"
         }
       ]
     },
