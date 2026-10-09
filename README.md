@@ -58,6 +58,10 @@
 - [Integrations-Mapping](#integrations-mapping)
 - [Universal Open Compliance Tech Stack](#universal-open-compliance-tech-stack)
 - [Technology Audit System](#technology-audit-system)
+- [DataCenter-IBXs-Engines-und-Daten-Mappings](#datacenter-ibxs-engines-und-daten-mappings)
+- [10²⁴ Exascale Namespace](#1024-exascale-namespace)
+- [Spatial State Machine & Intent-to-Production](#spatial-state-machine--intent-to-production)
+- [Referenzquellen & Konzept-Dokumente](#referenzquellen--konzept-dokumente)
 - [Security & Governance](#security--governance)
 - [Prozess-Timeline](#prozess-timeline)
 - [Compliance & Release Roadmap](#compliance--release-roadmap)
@@ -298,6 +302,19 @@ mindmap
 ---
 
 ## Modul-Informationen
+
+### L8: Infrastructure & Reference Mappings (neu)
+
+| Modul | Datei | Beschreibung |
+|-------|-------|--------------|
+| **Data Sources Catalog** | `src/datacenter/data_sources.py` | 831 kuratierte Datenquellen in 84 Kategorien (DC-Mappings, IXPs, IP-Ranges, HPC, Towers, Telemetrie) |
+| **Connector Layer** | `src/datacenter/connector_layer.py` | Schicht 1: Infrastruktur-Knoten (DC, IBX, IXP, Mast, Satellite, HPC) + Connectors als Graph mit Pfadsuche |
+| **Evidence Lanes** | `src/datacenter/evidence_lanes.py` | Drei parallele Lanes True/Evidence/Trace mit Evidence-Score, Provenance-Kette, SHA-256-Proof-Hash |
+| **Mapping Pipelines** | `src/datacenter/pipelines.py` | 6 Mapping-Pipelines (PeeringDB→GeoJSON, ATLAS→Hyperscale, OpenCellID→Towers, RIPE Atlas→Telemetrie, IP-Ranges→DC, TOP500→HPC) |
+| **Exascale Namespace** | `src/exascale/namespace_tiers.py` | 79 Storage-Systeme in 15 Tiers, 10²⁴-Klassifikation + 8-Layer Quick-Reference-Stack |
+| **Spatial State Machine** | `src/spatial_state_machine/machine.py` | Maybe-Prinzip: MAYBE → APPROVED (SHA-256-Siegel) / REJECTED (Quarantäne), 4 Check-Arten, Block-Container |
+| **Intent-to-Production** | `src/intent_to_production/project_model.py` | Semantischer Graph über 8 Schichten (L0–L4) mit Traceability, Impact Analysis, Digital Thread |
+| **Chain of Custody** | `src/chain_of_custody/custody.py` | Code-Implementierung der Six-Layer-Matrix (L0–L6) mit Hash-Kette über alle Schichten |
 
 ### L7: Governance & Compliance
 
@@ -910,6 +927,251 @@ sha256sum docs/evidence/evidence_bundle_*.tar.gz
 
 ---
 
+## DataCenter-IBXs-Engines-und-Daten-Mappings
+
+Analytisches Bare-Metal Data Center, das die reale Internet-Infrastruktur
+kennt, nachweist und aktiv nutzt: Data Centers, IBXs, IXPs, Internet-Knoten,
+digitale Masten, Telemetrie-Empfänger, Satellite-Ground-Stations und
+HPC-Cluster — als adressierbare Objekte mit Live-Synchronisation.
+
+### Schichten-Architektur
+
+```mermaid
+graph TB
+    subgraph "Schicht 0 — Bare-Metal-Fundament"
+        TINK[Tinkerbell-Provisionierung]
+        HW[Hardware-Inventarisierung<br/>BMC, Seriennummern, MAC,<br/>PCIe/Netzwerk-Steckplätze]
+        TINK --> HW
+    end
+
+    subgraph "Schicht 1 — Connector-Layer"
+        DC[Data Center]
+        IBX[IBX / Equinix]
+        IXP[IXP / DE-CIX]
+        TOWER[Cell Tower / Mast]
+        SAT[Satellite Ground Station]
+        HPC[HPC Cluster]
+        DC <-->|Cross-Connect| IBX
+        IBX <-->|Peering| IXP
+        TOWER <-->|Backhaul| IBX
+        SAT <-->|Satellite-Link| DC
+        HPC <-->|Interconnect| DC
+    end
+
+    subgraph "Schicht 2 — Evidence-Lanes & Orchestrierung"
+        TRUE[True-Lane<br/>Monopol-Wahrheit]
+        EVID[Evidence-Lane<br/>Provenance + Nachweise]
+        TRACE[Trace-Lane<br/>Audit-Trail]
+        VDB[(Virtuelle DB +<br/>Orchestrierungs-Pipeline)]
+        TRUE --> VDB
+        EVID --> VDB
+        TRACE --> VDB
+    end
+
+    HW --> DC
+    HW --> IBX
+    DC --> TRUE
+    DC --> EVID
+    DC --> TRACE
+```
+
+### Die drei parallelen Daten-Lanes
+
+| Lane | Inhalt | Eigenschaft |
+|------|--------|-------------|
+| **True-Lane** | Verdichtete analytische „Monopol-Wahrheit“ | Nur Assertions mit Evidence-Score ≥ 0.5 |
+| **Evidence-Lane** | Nachweise (Quellen, Messungen, Zitate) | Gewichtet, mit Fingerprint |
+| **Trace-Lane** | Vollständiger Audit-Trail | Unveränderlich, wer/was/wann |
+
+### Die 6 Mapping-Pipelines
+
+| # | Pipeline | Quellen | Ausgabe |
+|---|----------|---------|---------|
+| 1 | Facility/IXP-GeoJSON | PeeringDB API + IXPDB + CAIDA IXPs | GeoJSON |
+| 2 | Hyperscale/AI-Layer | ATLAS (Ringmast4r) + Epoch AI + FracTracker | GeoJSON |
+| 3 | Mast-/Tower-Overlay | OpenCellID + OSM Telecom-Tags | GeoJSON |
+| 4 | Connectivity/Telemetry | RIPE Atlas Anchors + Root-RTT | JSON |
+| 5 | IP-to-DC-Mapping | hexydec/ip-ranges + ASN-Listen + bgp.he.net | CSV |
+| 6 | HPC-Overlay | TOP500 + Epoch GPU-Clusters | GeoJSON |
+
+### Datenquellen-Katalog
+
+**831 kuratierte Quellen in 84 Kategorien** — vollständig in
+`src/datacenter/data_sources.py` (suchbar via `search(query, category)`).
+
+| Kategorie (Auszug) | Quellen |
+|--------------------|---------|
+| Top Data-Center-Mappings & Facility-Registries | 15 |
+| Cell Towers / Mobile Masts / Geolocation | 15 |
+| IXPs / Internet Exchange Points / Interconnection | 8 |
+| IP-Ranges, ASN, Datacenter-IPs, Hosting-Listen | 8 |
+| HPC / Supercomputer / GPU-Cluster | 3 |
+| Telemetrie, Probes, Connectivity-Messungen | 3 |
+
+---
+
+## 10²⁴ Exascale Namespace
+
+79 Storage-Systeme in 15 Tiers, klassifiziert nach Namespace-Skalierbarkeit
+(Quelle: EXASCALE_10_24_NAMESPACE, 2026-10-06, CC0, Maintained by
+EU-UNION-AI-PACT). Vollständig in `src/exascale/namespace_tiers.py`.
+
+### Klassifikation
+
+| Skalierbarkeit | Systeme |
+|----------------|---------|
+| **10²⁴** (true Exascale) | 34 |
+| **10¹⁸** | 30 |
+| **10²⁰** | 5 |
+| **10¹⁵** | 4 |
+| **2⁶⁴** | 4 |
+| **Limited** (10¹²) | 3 |
+
+### Die 15 Tiers
+
+| Tier | Titel | Beispiele |
+|------|-------|-----------|
+| T1 | DHT & Consistent Hashing | IPFS, Libp2p, Kademlia, Chord, CAN, Pastry, Tapestry |
+| T2 | Content-Addressed Storage | IPFS Core/Cluster, Filecoin, Arweave, Ceph, SeaweedFS |
+| T3 | Distributed Key-Value | Cassandra, DynamoDB, S3, Riak, HBase, Bigtable |
+| T4 | Blockchain / Merkle | Ethereum, Bitcoin, Polkadot, Tezos |
+| T5 | Hierarchical Namespace | IPLD, HAMT, ZooKeeper, etcd, Consul |
+| T6 | Sparse Address Space | LevelDB, RocksDB, LMDB, BadgerDB, SQLite |
+| T7 | Graph Storage | HugeGraph, JanusGraph, TigerGraph, Neo4j, dgraph |
+| T8 | Multi-Tier Caching | Ceph, Alluxio, Varnish, Memcached, Redis |
+| T9 | Blockchain Storage | Filecoin-spec, Swarm, Sia, Storj |
+| T10 | P2P Networks | Libp2p, GnuNet, Syncthing, BitTorrent DHT, ZeroNet |
+| T11 | Time-Series / Append-Only | InfluxDB, TimescaleDB, Kafka, Pulsar, EventStoreDB |
+| T12 | Vector Databases | Milvus, Qdrant, Weaviate, Vespa, OpenSearch |
+| T13 | Distributed Compute | Spark, Flink, Dask, Ray |
+| T14 | Virtualization | QEMU, Xen, KVM, LVM2 |
+| T15 | Immutable / LSM | RocksDB, LevelDB, BadgerDB, WAL |
+
+### 8-Layer Quick-Reference-Stack (true Exascale)
+
+```mermaid
+graph LR
+    L1[L1 Addressing & DHT<br/>IPFS, Libp2p, Ethereum Trie] --> L2[L2 Content-Addressed<br/>IPFS Cluster, Filecoin, Arweave]
+    L2 --> L3[L3 Logical-to-Physical<br/>Ceph CRUSH, Alluxio, RocksDB]
+    L3 --> L4[L4 Query & Access<br/>Cassandra, HBase, Kafka]
+    L4 --> L5[L5 Verification & Consensus<br/>Ethereum, Bitcoin, Merkle]
+    L5 --> L6[L6 Analytics & Search<br/>OpenSearch, Milvus, InfluxDB]
+    L6 --> L7[L7 Compute<br/>Spark, Ray, Flink]
+    L7 --> L8[L8 Networking<br/>Libp2p, Swarm]
+```
+
+---
+
+## Spatial State Machine & Intent-to-Production
+
+### Spatial State Machine (Maybe-Prinzip)
+
+Jedes physisch-digitale Asset (z. B. Block-Container mit Pflasterstein-
+Paletten, NFC-Tag als physischer Anker) durchläuft die Zustandsmaschine,
+bevor es in die digitale Welt übernommen wird. Implementierung:
+`src/spatial_state_machine/machine.py`.
+
+```mermaid
+stateDiagram-v2
+    [*] --> MAYBE: Erfassung (Pending/Unverified)
+    MAYBE --> MAYBE: Checks unvollständig
+    MAYBE --> APPROVED: Alle Checks bestanden<br/>SHA-256-Siegel gesetzt
+    MAYBE --> REJECTED: Check fehlgeschlagen<br/>Audit-Trail rot
+    APPROVED --> [*]: Released/Cleared
+    REJECTED --> [*]: Quarantäne
+```
+
+| Zustand | Bedeutung | Bedingung |
+|---------|-----------|-----------|
+| **MAYBE** | Pending/Unverified | Im Erfassungsraum, sensorische Validierung ausstehend |
+| **APPROVED** | Released/Cleared | Schema + Plausibilität + Sensor + Provenance bestanden, SHA-256-Siegel |
+| **REJECTED** | Exception | Mindestens ein Check fehlgeschlagen, Quarantäne-Bericht |
+
+Beispiel: Berkemann Baustoffe Detmold, EU-REF `EX2025D1218310`,
+Block 19 (Pflasterstein-Paletten), Block 42 (3D-Container).
+
+### Intent-to-Production („Idee → KI schreibt Code → fertig.“)
+
+Versionierter semantischer Graph über 8 Schichten mit Traceability,
+Impact Analysis und Digital Thread. Implementierung:
+`src/intent_to_production/project_model.py`.
+
+```mermaid
+graph TB
+    L0[Layer 0 — Intent & Idee<br/>NL, Ziele, Visionen, kreative Variablen] --> L1[Layer 1 — Semantisches Projektmodell<br/>Begriffe, Beziehungen, Regeln, Abhängigkeiten,<br/>Einschränkungen, offene Fragen]
+    L1 --> L2A[Layer 2A — Dokumentation<br/>Technical Paper, MVP-Spezifikation,<br/>ADRs, API-Verträge]
+    L1 --> L2B[Layer 2B — Assurance<br/>Audit, Compliance, Risiken,<br/>Nachweise, Freigaben]
+    L1 --> L2C[Layer 2C — Engineering<br/>Quellcode, Tests, Datenmodelle,<br/>APIs, Infrastruktur]
+    L1 --> L2D[Layer 2D — Creative Design<br/>UI, Visualisierung, Varianten]
+    L2A --> L3[Layer 3 — Orchestrierung & Integration<br/>MCP-Tools, Agenten, Build-Pipelines, Freigaben]
+    L2B --> L3
+    L2C --> L3
+    L2D --> L3
+    L3 --> L4[Layer 4 — Production & Operations<br/>Validierung, Deployment, Monitoring,<br/>Audit-Trail, Rückkopplung]
+    L4 -.->|bidirektionale Rückkopplung| L0
+```
+
+| Schicht | Inhalt |
+|---------|--------|
+| **L0 Intent** | Natürliche Sprache, Ziele, Visionen, kreative Variablen |
+| **L1 Semantisches Modell** | Begriffe, Beziehungen, Regeln, Abhängigkeiten, Einschränkungen, offene Fragen |
+| **L2A Dokumentation** | Technical Paper, MVP-Spezifikation, ADRs, API-Verträge |
+| **L2B Assurance** | Audit, Compliance, Risiken, Nachweise, Freigaben |
+| **L2C Engineering** | Quellcode, Tests, Datenmodelle, APIs, Infrastruktur |
+| **L2D Creative Design** | UI, Visualisierung, Varianten |
+| **L3 Orchestrierung** | MCP-Tools, Agenten, Build-Pipelines, Freigaben |
+| **L4 Production** | Validierung, Deployment, Monitoring, Audit-Trail, Rückkopplung |
+
+Kernprinzipien: **Traceability** (Idee → Artefakt), **Impact Analysis**
+(welche Artefakte berührt eine Änderung?), **Digital Thread** (lückenlose
+Fingerprint-Kette über alle Schichten).
+
+---
+
+## Referenzquellen & Konzept-Dokumente
+
+Analyse von ~27 Referenzdateien (PDFs, HTML, ZIP, Markdown, PNGs) —
+vollständiger Bericht: [`docs/reference_sources/ANALYSIS_REPORT.md`](docs/reference_sources/ANALYSIS_REPORT.md).
+
+### Konzept-Dokumente
+
+| Dokument | Ort | Kern |
+|----------|-----|------|
+| Light City of Code of Conduct | `docs/reference_sources/concepts/light_city_of_code.md` | Stadt als Live-Asset, City-Wallet, Proof-of-Conduct-Mining |
+| Zukunftssicherungsrahmen 2040 | `docs/reference_sources/concepts/zukunftssicherungsrahmen_2040.md` | AHNEN/GEGENWART/KINDER, 4 Megatrends |
+| AstroLex DAO | `docs/reference_sources/concepts/astrolex_dao.md` | LEX AETHERIS, ASTRX-Governance, Orbit-Nodes |
+| Humanitarian Asset Management | `docs/reference_sources/concepts/humanitarian_asset_management.md` | Red/Black/Blue Book, NFT-Provenance, Global Heritage Registry |
+| Hnoss MOSTVALUE Portfolio | `docs/reference_sources/concepts/hnoss_portfolio.md` | 4 Domänen + Registry-IDs (D-U-N-S, LEI, VAT) |
+| FinanceDr.Strange | `docs/reference_sources/concepts/finance_dr_strange.md` | Docker side-by-side, atomare Resonanz-Simulation |
+| RunPod SDKs | `docs/reference_sources/concepts/runpod_sdks.md` | GPU-Cloud SDKs |
+| Stellar Identity Portal | `docs/reference_sources/concepts/stellar_identity_portal.md` | Identity Portal Card auf Stellar-Basis |
+
+### Visualisierungen
+
+| Bild | Ort |
+|------|-----|
+| WorldBankEyes AeTHer (1) | `docs/assets/worldbank-eyes-aether-1.png` |
+| WorldBankEyes AeTHer (2) | `docs/assets/worldbank-eyes-aether-2.png` |
+
+### Top-Quellen (Auszug aus dem 831-Quellen-Katalog)
+
+| Quelle | URL | Zweck |
+|--------|-----|-------|
+| ATLAS (Ringmast4r) | https://github.com/ringmast4r/Global-Data-Center-Map | ~18k DCs, 116 Länder, CSV/GeoJSON |
+| PeeringDB API | https://api.peeringdb.com/ | Facilities, IXPs, Networks |
+| IXPDB (Euro-IX) | https://ixpdb.euro-ix.net | IXP-Member-Counts, Traffic |
+| CAIDA IXP-Dataset | https://publicdata.caida.org/datasets/ixps/ | PeeringDB + HE + PCH |
+| Epoch AI Data Centers | https://epoch.ai/data/data-centers | Frontier-DCs, GPU-Clusters |
+| FracTracker Alliance | https://fractracker.org | US-Siting-Daten |
+| OpenCellID | https://opencellid.org | 55M+ Cells |
+| RIPE Atlas | https://atlas.ripe.net/ | Anchors, Probes, RTT |
+| hexydec/ip-ranges | https://github.com/hexydec/ip-ranges | Datacenter-IP-Ranges |
+| TOP500 | https://www.top500.org | Supercomputer-Liste |
+| O-X-L risk-db-lists | https://github.com/O-X-L/risk-db-lists | ASN-Klassifikationen |
+| bgp.he.net | https://bgp.he.net | BGP/ASN-Informationen |
+
+---
+
 ## Security & Governance
 
 ### Security Boundaries & Threat Model
@@ -953,6 +1215,10 @@ zum Application/Policy Audit.
 | **L4** | Service & Orchestration | Agentic execution grid (6x111 mesh) coordination | MCP Protocol State Check |
 | **L5** | Data & Ethics Pipeline | Partner ID decoupling, PII scrub, DORA & GDPR gates | Atomic Code Inspector |
 | **L6** | Governance & Policy | Automated compliance evaluation against EU-AI Act | Resonance Ledger Audit |
+
+> **Code-Implementierung:** `src/chain_of_custody/custody.py` — die Matrix als
+> ausführbares Modul mit `CustodyChain` (Hash-Kette über alle Schichten),
+> `verify_layer()` / `fail_layer()` und `report()`.
 
 ### Compliance & Regulatory Attestation
 
