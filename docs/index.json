@@ -1,5 +1,5 @@
 {
-  "root": "syncflow",
+  "root": "eu-union-ai-pact-glowing-goggles",
   "generated_by": "tools/index_builder.py",
   "files": 582,
   "binary_files": 29,
@@ -16053,7 +16053,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85",
+      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad",
       "binary": false,
       "block_index": [
         {
@@ -18699,7 +18699,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "460f777c2eec897d73647cb0cbf5f7991d0de9bba0c7d2ccd355592bfee01a87",
+      "sha256": "dfbf70ad49f57c3e7f9336b32b5fd03ec992c525ee67ffa3eaa64ebe0ab2e40b",
       "binary": false,
       "block_index": [
         {
@@ -18983,7 +18983,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "efd20fe03c2cfe4e1e466c52b3f95fe06fafb5920f64efe83bf975bef25c0a85",
+      "sha256": "1302f6cce093f5e660ebc80e67ed111adc60254cd908a1b5991e0f20237c54ad",
       "binary": false,
       "block_index": [
         {
@@ -20910,7 +20910,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "0c8dfeac02303a6338fc6644f151b388983c009ff8ffea7ed4752cc3c8773ab9",
+      "sha256": "fea2503c4b1621cc21e4e093659949953ea1f404d7a5f3a168d4af0d1c31b27e",
       "binary": false,
       "block_index": [
         {
@@ -20927,7 +20927,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T03:09:35.287078+00:00."
+          "heading": "Generated at 2026-10-09T03:11:29.965846+00:00."
         },
         {
           "index": 3,
@@ -28731,7 +28731,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "6a59761a7d8eb3ac7277c219f32daf7d51ef0b81fa7b73694d0e759412dbfecc",
+      "sha256": "dd07cb7bc5fd7a63f302f3f6d2431ac0f1c604804131334ae5db0da94c931fa7",
       "binary": false,
       "block_index": [
         {
@@ -28748,7 +28748,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T03:09:35.287138+00:00."
+          "heading": "Last updated: 2026-10-09T03:11:29.965955+00:00."
         },
         {
           "index": 3,
