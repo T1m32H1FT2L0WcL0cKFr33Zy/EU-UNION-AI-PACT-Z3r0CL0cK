@@ -10,9 +10,11 @@
 ## 1. Concept
 
 neimo. is not a chatbot to be asked random questions. It is a **versioned,
-cited, practitioner-reviewed regulatory knowledge base** (202 markets, 16
-sections, ~17,000 KB rows, 127 US state laws, 61 pre-computed metrics) exposed
-through 17 MCP tools. In the HNOSS architecture it occupies exactly one slot:
+cited, practitioner-reviewed regulatory knowledge base** spanning **multiple
+governance levels** — 202 markets (country), 127 US state/federal laws
+(state), and the trial docs explicitly call out municipalities/cities
+(Gemeinden/Städte) as validation levels — exposed through 17 MCP tools.
+In the HNOSS architecture it occupies exactly one slot:
 
 ```
 1. Semantic Project Construction      → idea, requirements, project variables
@@ -33,29 +35,43 @@ for other official sources without touching the layers above.
 |---|---|---|
 | MCP client | `mcp/neimo_client.py` | Streamable-HTTP client, Bearer auth via `NEIMO_API_KEY`, call audit log |
 | Index builder | `mcp/build_neimo_index.py` | Rebuilds the content index from raw responses |
-| Content index | `research/neimo/INDEX.md` + `index.json` | 202 markets, 16 sections w/ field taxonomy, 127 US laws, 61 metrics, live change feed, horizons |
+| Content index | `research/neimo/INDEX.md` + `index.json` | 202 markets (country) · 127 US state/federal laws (state) · 16 sections w/ field taxonomy · 61 metrics · **multi-level governance** (country → state → city → municipality) · live change feed · horizons |
 | Raw evidence | `research/neimo/index/*.json` | 23 raw tool responses (reproducible) |
 | Pilot research | `research/neimo/RESEARCH.md` + `research/*.json` | Brazil parental-consent threshold, fully cited |
 | Audit trail | `research/neimo/calls.jsonl` | Every call: timestamp, tool, args, status |
 | Budget state | 26 / 100 calls consumed | 74 remaining (conservative count) |
 
-## 3. Request-budget strategy (the 100)
+## 3. Single-Call Integration Strategy (the 100)
 
 The 100 free research requests are **not** 100 countries. They are 100
-*question slots*. Strategy:
+*question slots*. The integration is designed around a **single, unified
+call strategy** — not 26+ separate ad-hoc calls:
 
-1. **Metadata calls are cheap** — `discover_sections`, `get_metric_glossary`,
+**The "1 call" principle:** The entire KB structure is captured in a single
+pass of **global sweeps** — one `compare_regulations` with `markets:["*"]`
+per section (16 sections = 16 calls total, already done in Phase 0). Each
+sweep returns up to 200 rows across all 202 markets for that section, so the
+full section/field taxonomy is indexed in one bulk pass. This is the closest
+the API gets to a "fetch everything in 1 call" — there is no literal
+single-call "dump the entire KB" endpoint, but the global sweeps are the
+maximum-data-per-call primitive.
+
+**Strategy:**
+1. **Bulk structure via global sweeps (done)** — 16 `compare_regulations
+   markets=["*"]` calls indexed the entire section/field taxonomy across all
+   202 markets. This is the "1 call" integration of the KB structure.
+2. **Metadata calls are cheap** — `discover_sections`, `get_metric_glossary`,
    `lookup_state_laws`, `lookup_recent_updates`, `lookup_legal_horizons`
    enumerate structure without consuming a "research question".
-2. **Global sweeps are force multipliers** — one `compare_regulations` with
-   `markets:["*"]` covers all 202 markets for one section (200-row page).
-   16 sweeps already indexed the entire section/field taxonomy.
-3. **Spend the rest on prioritised questions**, each producing a reusable
-   jurisdiction module (see §5 queue).
+3. **Spend the rest on prioritised questions** — each producing a reusable
+   jurisdiction module (see §5 queue). Targeted, not ad-hoc.
 4. **Cache everything** — every response is stored under `research/neimo/`;
    a question is never asked twice.
 5. **Monitor, don't re-query** — `lookup_recent_updates` + `lookup_legal_horizons`
    tell us *what changed* so we only re-pull affected (market, section) pairs.
+
+**Budget state:** 26 / 100 calls consumed (16 global sweeps + 10 metadata/
+pilot calls). 74 remaining for targeted, prioritised questions.
 
 ## 4. Phases
 
