@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics &amp; Health — EU-UNION-AI-PACT</title>
+  <style>
+    :root {
+      --eu-blue: #003399;
+      --eu-gold: #ffcc00;
+      --navy: #030712;
+      --panel: rgba(10, 20, 60, 0.72);
+      --panel-2: rgba(15, 30, 80, 0.55);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --radius: 1.25rem;
+      --gutter: 1rem;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; min-height: 100%;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text); background: var(--navy); }
+    #starfield { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; }
+    .app { position: relative; z-index: 1; display: flex; flex-direction: column; min-height: 100vh; }
+    .ticker { background: linear-gradient(90deg, rgba(0,51,153,0.9), rgba(0,30,90,0.9));
+      border-bottom: 1px solid rgba(255,204,0,0.35); padding: 0.5rem 0; overflow: hidden; white-space: nowrap; flex: 0 0 auto; }
+    .ticker-track { display: inline-flex; animation: ticker 90s linear infinite; will-change: transform; }
+    .ticker:hover .ticker-track { animation-play-state: paused; }
+    .ticker-item { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0 1.25rem; font-size: 0.85rem; font-weight: 600; }
+    .ticker-item .dot { color: var(--eu-gold); }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    .main { flex: 1 1 auto; padding: var(--gutter); padding-bottom: 4rem; max-width: 1200px; width: 100%; margin: 0 auto; }
+    .hero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 1.5rem 0 1.25rem; }
+    .hero h1 { font-size: clamp(1.5rem, 4vw, 2.4rem); margin: 0 0 0.25rem; letter-spacing: -0.02em; }
+    .hero h1 .gold { color: var(--eu-gold); }
+    .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .eu-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,204,0,0.12);
+      border: 1px solid rgba(255,204,0,0.4); color: var(--eu-gold); border-radius: 999px;
+      padding: 0.25rem 0.9rem; font-size: 0.8rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; margin: 1rem 0; }
+    .stat { background: var(--panel); border: 1px solid rgba(255,204,0,0.25); border-radius: var(--radius);
+      padding: 0.9rem 1rem; text-align: center; }
+    .stat .num { font-size: 1.6rem; font-weight: 800; color: var(--eu-gold); }
+    .stat .lbl { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
+    .section { margin-top: 2.25rem; }
+    .section h2 { color: var(--eu-gold); font-size: 1.15rem; margin: 0 0 0.3rem; }
+    .section .sub { color: var(--muted); font-size: 0.85rem; margin: 0 0 1rem; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0 0 1rem; }
+    .controls input[type="search"] { flex: 1 1 260px; background: var(--panel-2); color: var(--text);
+      border: 1px solid rgba(255,204,0,0.3); border-radius: 0.75rem; padding: 0.6rem 1rem; font-size: 0.95rem; outline: none; }
+    .controls input[type="search"]:focus { border-color: var(--eu-gold); }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .chip { background: var(--panel-2); border: 1px solid rgba(148,163,184,0.35); color: var(--muted);
+      border-radius: 999px; padding: 0.3rem 0.85rem; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+      transition: all 0.15s ease; user-select: none; }
+    .chip:hover { border-color: var(--eu-gold); color: var(--text); }
+    .chip.active { background: rgba(255,204,0,0.15); border-color: var(--eu-gold); color: var(--eu-gold); }
+    .bar-row { display: grid; grid-template-columns: 110px 1fr 110px; gap: 0.75rem; align-items: center;
+      padding: 0.35rem 0; font-size: 0.85rem; }
+    .bar-row .lbl { color: var(--muted); font-family: ui-monospace, monospace; text-align: right; overflow: hidden; text-overflow: ellipsis; }
+    .bar-track { background: rgba(148,163,184,0.12); border-radius: 999px; height: 14px; overflow: hidden; }
+    .bar-fill { height: 100%; width: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--eu-blue), var(--eu-gold));
+      transform-origin: left center; transform: scaleX(0); transition: transform 0.6s ease; }
+    .bar-fill.on { transform: scaleX(var(--w, 1)); }
+    .bar-row .val { color: var(--text); font-variant-numeric: tabular-nums; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1rem; }
+    .card { background: var(--panel); border: 1px solid rgba(255,204,0,0.22); border-radius: var(--radius);
+      padding: 1rem 1.1rem; }
+    .card h3 { margin: 0 0 0.6rem; font-size: 0.95rem; color: var(--eu-gold); }
+    .gate { display: flex; align-items: center; gap: 0.7rem; padding: 0.5rem 0; border-bottom: 1px solid rgba(148,163,184,0.12); font-size: 0.85rem; }
+    .gate:last-child { border-bottom: none; }
+    .gate .ico { flex: 0 0 auto; width: 1.5rem; height: 1.5rem; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 800; }
+    .gate .ico.pass { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.4); }
+    .gate .ico.fail { background: rgba(239,68,68,0.15); color: #fca5a5; border: 1px solid rgba(239,68,68,0.4); }
+    .gate .name { font-weight: 700; }
+    .gate .detail { color: var(--muted); font-size: 0.78rem; }
+    .pr-item { background: var(--panel-2); border: 1px solid rgba(148,163,184,0.25); border-radius: 10px;
+      padding: 0.7rem 1rem; margin-bottom: 0.5rem; font-size: 0.85rem; display: flex; gap: 0.8rem; align-items: baseline; flex-wrap: wrap; }
+    .pr-item .pr-state { font-size: 0.7rem; font-weight: 700; border-radius: 999px; padding: 0.15rem 0.6rem; white-space: nowrap; }
+    .pr-item .pr-state.OPEN { background: rgba(34,197,94,0.15); color: #4ade80; border: 1px solid rgba(34,197,94,0.4); }
+    .pr-item .pr-state.MERGED { background: rgba(139,92,246,0.15); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.4); }
+    .pr-item .pr-state.CLOSED { background: rgba(239,68,68,0.15); color: #fca5a5; border: 1px solid rgba(239,68,68,0.4); }
+    .pr-item a { color: var(--eu-gold); text-decoration: none; font-weight: 700; }
+    .pr-item .meta { color: var(--muted); font-size: 0.75rem; }
+    .branch-list { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .branch { background: var(--panel-2); border: 1px solid rgba(148,163,184,0.3); border-radius: 999px;
+      padding: 0.3rem 0.85rem; font-size: 0.78rem; font-family: ui-monospace, monospace; color: var(--muted); }
+    .branch.main { border-color: var(--eu-gold); color: var(--eu-gold); font-weight: 700; }
+    .org-row { display: flex; justify-content: space-between; align-items: center; padding: 0.45rem 0;
+      border-bottom: 1px solid rgba(148,163,184,0.12); font-size: 0.85rem; }
+    .org-row:last-child { border-bottom: none; }
+    .org-row .n { font-weight: 700; }
+    .org-row .c { color: var(--muted); font-size: 0.78rem; font-variant-numeric: tabular-nums; }
+    .footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.75rem; }
+    .footer a { color: var(--eu-gold); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <div class="app">
+    <div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+    <div class="main">
+      <div class="hero">
+        <div class="eu-badge">★ EU-UNION-AI-PACT · Analytics &amp; Health</div>
+        <h1>Repository-<span class="gold">Analytics</span> &amp; Quality Gates</h1>
+        <p id="subtitle">Konsolidierung: 120 Schwesterrepos · 13 PR-Patches · 7 Organisationen</p>
+      </div>
+      <div class="stats" id="stats"></div>
+
+      <div class="section">
+        <h2>Quality Gates</h2>
+        <p class="sub">Alle Prüfungen des Zero-Fails-Gates — live aus <code>docs/analytics.json</code></p>
+        <div class="card" id="gates"></div>
+      </div>
+
+      <div class="section">
+        <h2>Dateitypen</h2>
+        <p class="sub">Dateien und Größe nach Endung (Working Tree, ohne .git)</p>
+        <div class="card" id="exts"></div>
+      </div>
+
+      <div class="section">
+        <h2>Archivierte Schwesterrepos</h2>
+        <p class="sub">Verteilung über die 7 Quell-Organisationen</p>
+        <div class="grid2">
+          <div class="card" id="orgs"></div>
+          <div class="card">
+            <h3>Archiv-Statistik</h3>
+            <div id="archstats"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Pull Requests</h2>
+        <p class="sub">Alle PRs des Repositories — filterbar nach Status</p>
+        <div class="chips" id="prchips"></div>
+        <div id="prs"></div>
+      </div>
+
+      <div class="section">
+        <h2>Branches &amp; Commits</h2>
+        <p class="sub" id="commit-sub"></p>
+        <div class="grid2">
+          <div class="card"><h3>Branches (<span id="branch-count"></span>)</h3><div class="branch-list" id="branches"></div></div>
+          <div class="card"><h3>Commits nach Autor</h3><div id="authors"></div></div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <p>Generiert: <span id="genat"></span> · Datenquelle: <code>docs/analytics.json</code></p>
+        <p><a href="/sibling-repos">→ Schwesterrepos-Explorer</a> · <a href="/">→ Startseite</a></p>
+      </div>
+    </div>
+  </div>
+<script>
+const DATA = {
+  "generated_at": "2026-10-09T22:14:41+00:00",
+  "repo": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+  "files": {
+    "total": 10884,
+    "total_bytes": 1075465437,
+    "by_extension": [
+      {
+        "ext": ".tsx",
+        "count": 2521,
+        "bytes": 12121111
+      },
+      {
+        "ext": ".py",
+        "count": 1217,
+        "bytes": 8046212
+      },
+      {
+        "ext": "(none)",
+        "count": 1212,
+        "bytes": 211886250
+      },
+      {
+        "ext": ".ts",
+        "count": 938,
+        "bytes": 4537750
+      },
+      {
+        "ext": ".md",
+        "count": 899,
+        "bytes": 16884700
+      },
+      {
+        "ext": ".json",
+        "count": 530,
+        "bytes": 107112905
+      },
+      {
+        "ext": ".jsx",
+        "count": 462,
+        "bytes": 2332207
+      },
+      {
+        "ext": ".png",
+        "count": 414,
+        "bytes": 436463955
+      },
+      {
+        "ext": ".html",
+        "count": 323,
+        "bytes": 29569138
+      },
+      {
+        "ext": ".mdx",
+        "count": 303,
+        "bytes": 2228620
+      },
+      {
+        "ext": ".pyc",
+        "count": 261,
+        "bytes": 2674968
+      },
+      {
+        "ext": ".sh",
+        "count": 205,
+        "bytes": 410097
+      },
+      {
+        "ext": ".js",
+        "count": 192,
+        "bytes": 689912
+      },
+      {
+        "ext": ".txt",
+        "count": 157,
+        "bytes": 22843668
+      },
+      {
+        "ext": ".rst",
+        "count": 139,
+        "bytes": 47550
+      },
+      {
+        "ext": ".css",
+        "count": 101,
+        "bytes": 573507
+      },
+      {
+        "ext": ".astro",
+        "count": 89,
+        "bytes": 157422
+      },
+      {
+        "ext": ".toml",
+        "count": 85,
+        "bytes": 47741
+      },
+      {
+        "ext": ".jpg",
+        "count": 79,
+        "bytes": 9018867
+      },
+      {
+        "ext": ".yml",
+        "count": 72,
+        "bytes": 113531
+      },
+      {
+        "ext": ".sql",
+        "count": 64,
+        "bytes": 281749
+      },
+      {
+        "ext": ".pdf",
+        "count": 51,
+        "bytes": 61671720
+      },
+      {
+        "ext": ".yaml",
+        "count": 50,
+        "bytes": 1140190
+      },
+      {
+        "ext": ".mjs",
+        "count": 33,
+        "bytes": 64231
+      },
+      {
+        "ext": ".lock",
+        "count": 31,
+        "bytes": 6272953
+      }
+    ],
+    "by_top_dir": [
+      {
+        "dir": "archives",
+        "bytes": 949578345,
+        "files": null
+      },
+      {
+        "dir": "docs",
+        "bytes": 83444746,
+        "files": null
+      },
+      {
+        "dir": ".mypy_cache",
+        "bytes": 24064224,
+        "files": null
+      },
+      {
+        "dir": "research",
+        "bytes": 10417233,
+        "files": null
+      },
+      {
+        "dir": "src",
+        "bytes": 2159671,
+        "files": null
+      },
+      {
+        "dir": "proof_tool",
+        "bytes": 1652511,
+        "files": null
+      },
+      {
+        "dir": "tests",
+        "bytes": 1231853,
+        "files": null
+      },
+      {
+        "dir": "deploy_complete",
+        "bytes": 713842,
+        "files": null
+      },
+      {
+        "dir": "website",
+        "bytes": 671287,
+        "files": null
+      },
+      {
+        "dir": "freezy-cloud",
+        "bytes": 529243,
+        "files": null
+      },
+      {
+        "dir": ".ruff_cache",
+        "bytes": 276802,
+        "files": null
+      },
+      {
+        "dir": "tools",
+        "bytes": 212567,
+        "files": null
+      },
+      {
+        "dir": "deploy",
+        "bytes": 151853,
+        "files": null
+      },
+      {
+        "dir": "(root)",
+        "bytes": 133875,
+        "files": null
+      },
+      {
+        "dir": "logs",
+        "bytes": 94953,
+        "files": null
+      }
+    ]
+  },
+  "archives": {
+    "repos": 120,
+    "files": 9231,
+    "empty_repos": 10,
+    "pr_patches": 13,
+    "by_org": [
+      {
+        "org": "EU-UNION-AI-PACT",
+        "repos": 50,
+        "files": 4511
+      },
+      {
+        "org": "STarLighTsMoveMenTs",
+        "repos": 19,
+        "files": 1208
+      },
+      {
+        "org": "sTarLighTsMoveMenTzWorldBankEyes",
+        "repos": 16,
+        "files": 548
+      },
+      {
+        "org": "WeAre-TrusTed-ThrusT-x4T2xRu2s2",
+        "repos": 10,
+        "files": 586
+      },
+      {
+        "org": "WorldWide-Since-2026-We-Trusted-Since",
+        "repos": 10,
+        "files": 842
+      },
+      {
+        "org": "Z3r0CL0cK-R0cK2",
+        "repos": 8,
+        "files": 954
+      },
+      {
+        "org": "wEaRe-TrusTedThrusTe-Trust-True-Trustee",
+        "repos": 7,
+        "files": 582
+      }
+    ]
+  },
+  "prs": {
+    "total": 46,
+    "by_state": {
+      "MERGED": 38,
+      "CLOSED": 8
+    },
+    "items": [
+      {
+        "number": 1,
+        "title": "Initial: Finance Systems Compliance Framework mit EU AI Act/DSA und Agent Mesh Fabric",
+        "state": "MERGED",
+        "created_at": "2026-07-11T16:34:32Z",
+        "merged_at": "2026-07-11T16:46:15Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 2,
+        "title": "Follow-up: Integrate Finance Systems sources (HTML/PDF/TXT) into src/finance",
+        "state": "MERGED",
+        "created_at": "2026-07-11T17:30:13Z",
+        "merged_at": "2026-07-12T14:21:14Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 3,
+        "title": "docs: add comprehensive project summary (PR #1 + PR #2)",
+        "state": "MERGED",
+        "created_at": "2026-07-12T14:46:59Z",
+        "merged_at": "2026-07-13T06:56:20Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 4,
+        "title": "feat(system-audit): connectors, health_check, audit_report and docs/audit.html",
+        "state": "MERGED",
+        "created_at": "2026-07-12T15:33:43Z",
+        "merged_at": "2026-07-13T06:56:18Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 5,
+        "title": "Add AI Skill Fabric: 10M×3×6 skill generation & network pipeline",
+        "state": "MERGED",
+        "created_at": "2026-08-22T14:08:29Z",
+        "merged_at": "2026-08-22T14:14:41Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 6,
+        "title": "Unify both projects, decouple retired market-infrastructure partner, add index and production identity",
+        "state": "MERGED",
+        "created_at": "2026-08-24T14:43:50Z",
+        "merged_at": "2026-08-24T14:47:26Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 7,
+        "title": "Agentic Execution Grid: 6×111 agent orchestrator, per-tool deploy scripts, evidence run, assistant framework",
+        "state": "MERGED",
+        "created_at": "2026-09-02T09:32:26Z",
+        "merged_at": "2026-09-02T17:44:53Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 8,
+        "title": "Add Tinkerbell function-proof provisioning tool with notification hooks and evidence run",
+        "state": "MERGED",
+        "created_at": "2026-09-16T03:39:39Z",
+        "merged_at": "2026-09-25T10:21:40Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 9,
+        "title": "Add Proof Tool: URL reachability, duplicate and scenario verification for MONEYFLUSS concept docs",
+        "state": "MERGED",
+        "created_at": "2026-09-16T03:41:15Z",
+        "merged_at": "2026-09-25T10:21:50Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 10,
+        "title": "Add Tinkerbell reference implementation and full-function proof tool",
+        "state": "CLOSED",
+        "created_at": "2026-09-16T03:44:36Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 11,
+        "title": "FreeZy Cloud: Meta-Registry-Konzept, Papers, Index-PoC und lauffähiger Registry-Stack",
+        "state": "MERGED",
+        "created_at": "2026-09-23T00:36:02Z",
+        "merged_at": "2026-09-25T10:22:08Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 12,
+        "title": "Universal compliance orchestrator: catalog-driven six-layer chain of custody",
+        "state": "CLOSED",
+        "created_at": "2026-09-23T08:57:31Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 13,
+        "title": "Add Finance Datapipe (Atomic Code Projector): ingestion registry, atomic inspector, resonance ledger, twin assets, edge plans",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:11:38Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 14,
+        "title": "Add EU-compliant Finance Datapipe (AI Act / GDPR / DSA / Data Act / DORA / MiCA / PSD2 / AMLD / eIDAS)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:30:27Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 15,
+        "title": "Add EU-regulated Finance Datapipe (AI Act, GDPR ethics, DORA gates)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T00:33:20Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 16,
+        "title": "Build all concept documents: PaaS deploy agent, HTKTC mesh, Wonnet model, credit rotation, Finance Konzept",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T01:30:08Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 17,
+        "title": "Document-only audit system: framework + filled audit report",
+        "state": "MERGED",
+        "created_at": "2026-09-24T01:47:34Z",
+        "merged_at": "2026-09-25T10:23:02Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 18,
+        "title": "Code-based audit system: src/audit engine + tools/audit.py CLI + tests",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T01:51:42Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 19,
+        "title": "Add X-Graph video engine (time-remapped door renderer → ffmpeg)",
+        "state": "CLOSED",
+        "created_at": "2026-09-24T16:29:27Z",
+        "merged_at": null,
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 20,
+        "title": "Add German Open Banking observability platform",
+        "state": "MERGED",
+        "created_at": "2026-09-25T03:25:50Z",
+        "merged_at": "2026-09-25T03:46:19Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 21,
+        "title": "Integrate missing EU-UNION-AI-PACT commits (NEIMO, decoupling, EU datapipe)",
+        "state": "MERGED",
+        "created_at": "2026-10-09T03:50:36Z",
+        "merged_at": "2026-10-09T21:17:21Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 22,
+        "title": "Eu union ai pact veredelungsarchitektur",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:20:41Z",
+        "merged_at": "2026-10-09T21:17:21Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 23,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:22:45Z",
+        "merged_at": "2026-10-09T22:01:45Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 25,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:23:22Z",
+        "merged_at": "2026-10-09T21:58:38Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 26,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:23:54Z",
+        "merged_at": "2026-10-09T21:58:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 27,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:24Z",
+        "merged_at": "2026-10-09T22:00:28Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 28,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:38Z",
+        "merged_at": "2026-10-09T22:00:33Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 29,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:24:50Z",
+        "merged_at": "2026-10-09T22:00:25Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 30,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:25:05Z",
+        "merged_at": "2026-10-09T22:01:33Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 31,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:25:18Z",
+        "merged_at": "2026-10-09T21:59:42Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 32,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:26:36Z",
+        "merged_at": "2026-10-09T22:00:10Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 33,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:26:49Z",
+        "merged_at": "2026-10-09T22:01:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 34,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:27:03Z",
+        "merged_at": "2026-10-09T22:00:18Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 35,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:27:54Z",
+        "merged_at": "2026-10-09T21:58:29Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 36,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:06Z",
+        "merged_at": "2026-10-09T21:58:25Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 37,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:19Z",
+        "merged_at": "2026-10-09T21:58:22Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 38,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:31Z",
+        "merged_at": "2026-10-09T22:01:23Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 39,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:44Z",
+        "merged_at": "2026-10-09T21:58:17Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 40,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:28:56Z",
+        "merged_at": "2026-10-09T21:58:13Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 41,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:29:39Z",
+        "merged_at": "2026-10-09T21:58:09Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 42,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:29:54Z",
+        "merged_at": "2026-10-09T21:58:04Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 43,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:30:16Z",
+        "merged_at": "2026-10-09T21:57:58Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 44,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:30:39Z",
+        "merged_at": "2026-10-09T21:57:55Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 45,
+        "title": "HeavenLove",
+        "state": "MERGED",
+        "created_at": "2026-10-09T20:31:00Z",
+        "merged_at": "2026-10-09T21:57:50Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 46,
+        "title": "fix: zero-fails quality gate + website analytics/debug/ESLint",
+        "state": "MERGED",
+        "created_at": "2026-10-09T22:01:38Z",
+        "merged_at": "2026-10-09T22:03:44Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      },
+      {
+        "number": 47,
+        "title": "fix: regenerate provenance manifest (restore-test S10)",
+        "state": "MERGED",
+        "created_at": "2026-10-09T22:10:59Z",
+        "merged_at": "2026-10-09T22:13:34Z",
+        "additions": 0,
+        "deletions": 0,
+        "changed_files": 0
+      }
+    ]
+  },
+  "branches": {
+    "count": 25,
+    "names": [
+      "devin/1787578364-unify-decouple-deutsche-boerse",
+      "devin/1787580841-unify-decouple-partner",
+      "devin/1788341505-agentic-grid",
+      "devin/1789529221-syncflow-proof-tool",
+      "devin/1789529326-tinkerbell-proof-tool",
+      "devin/1789529499-tinkerbell-proof-tool",
+      "devin/1790123742-freezy-cloud",
+      "devin/1790153824-compliance-orchestrator",
+      "devin/1790208660-finance-datapipe",
+      "devin/1790209814-finance-datapipe",
+      "devin/1790209985-finance-datapipe",
+      "devin/1790213381-build-all-concepts",
+      "devin/1790214344-docs-audit",
+      "devin/1790214473-code-audit",
+      "devin/1790267327-xgraph-video-engine",
+      "devin/finance-systems-compliance-2026-07-11",
+      "devin/finance-systems-compliance-2026-07-11-followup",
+      "devin/proof-tool",
+      "devin/summary-2026-07-11",
+      "devin/system-audit-2026-07-12",
+      "eu-union-ai-pact-consolidate-repos-push",
+      "eu-union-ai-pact-silver-goggles",
+      "eu-union-ai-pact-veredelungsarchitektur",
+      "fix/quality-gate-zero-fails",
+      "main"
+    ]
+  },
+  "commits": {
+    "count": 138,
+    "first": "2025-07-26 15:19:05 +0200",
+    "last": "2026-10-09 23:03:44 +0100",
+    "authors": [
+      {
+        "name": "56\tDevin AI",
+        "commits": 1
+      },
+      {
+        "name": "    44\tCopilot",
+        "commits": 1
+      },
+      {
+        "name": "    18\tDaniel Pohl",
+        "commits": 1
+      },
+      {
+        "name": "    13\tEU-UNION Schirmherr - Z3r0CL0cK",
+        "commits": 1
+      },
+      {
+        "name": "     3\tDevin",
+        "commits": 1
+      },
+      {
+        "name": "     3\tEU-UNION-AI-PACT",
+        "commits": 1
+      },
+      {
+        "name": "     1\tZ3r0CL0cK",
+        "commits": 1
+      }
+    ]
+  },
+  "quality_gates": [
+    {
+      "name": "anchor_check",
+      "tool": "tools/anchor_check.py",
+      "status": "pass",
+      "detail": "ANCHOR CHECK: PASS (anchor_version 1, 13 protected files, core root bbe189b2bcb3ee56…)"
+    },
+    {
+      "name": "eu_act_check",
+      "tool": "src/compliance/eu_act_check.py",
+      "status": "pass",
+      "detail": "no sovereignty violations"
+    },
+    {
+      "name": "ruff_check",
+      "tool": "ruff check .",
+      "status": "pass",
+      "detail": "All checks passed!"
+    },
+    {
+      "name": "ruff_format",
+      "tool": "ruff format --check .",
+      "status": "pass",
+      "detail": "240 files already formatted"
+    },
+    {
+      "name": "mypy",
+      "tool": "mypy (src)",
+      "status": "pass",
+      "detail": "Success: no issues found in 182 source files"
+    },
+    {
+      "name": "pytest",
+      "tool": "pytest (307 tests)",
+      "status": "pass",
+      "detail": "307 passed, 1 deselected, 1 warning in 36.35s"
+    },
+    {
+      "name": "decouple_check",
+      "tool": "tools/decouple_check.py",
+      "status": "fail",
+      "detail": "docs/analytics.json:831: deutsche-boerse"
+    }
+  ],
+  "server_routes": [
+    "/",
+    "/dashboard",
+    "/datapipe",
+    "/premium",
+    "/financeconcept",
+    "/zeptar",
+    "/matis",
+    "/sibling-repos",
+    "/analytics"
+  ]
+};
+
+/* ---------- starfield ---------- */
+(function () {
+  const c = document.getElementById('starfield');
+  const ctx = c.getContext('2d');
+  let stars = [];
+  function resize() {
+    c.width = innerWidth; c.height = innerHeight;
+    stars = Array.from({ length: 160 }, () => ({
+      x: Math.random() * c.width, y: Math.random() * c.height,
+      r: Math.random() * 1.4 + 0.2, s: Math.random() * 0.35 + 0.05,
+      tw: Math.random() * Math.PI * 2
+    }));
+  }
+  resize(); addEventListener('resize', resize);
+  (function tick() {
+    ctx.clearRect(0, 0, c.width, c.height);
+    for (const st of stars) {
+      st.y -= st.s; st.tw += 0.02;
+      if (st.y < -2) { st.y = c.height + 2; st.x = Math.random() * c.width; }
+      const a = 0.35 + 0.45 * Math.abs(Math.sin(st.tw));
+      ctx.beginPath(); ctx.arc(st.x, st.y, st.r, 0, 7);
+      ctx.fillStyle = 'rgba(255,220,120,' + a.toFixed(2) + ')'; ctx.fill();
+    }
+    requestAnimationFrame(tick);
+  })();
+})();
+
+/* ---------- helpers ---------- */
+const fmt = n => n >= 1e6 ? (n / 1e6).toFixed(1) + ' MB' : n >= 1e3 ? (n / 1e3).toFixed(1) + ' KB' : n + ' B';
+const esc = s => String(s).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+
+/* ---------- ticker ---------- */
+(function () {
+  const items = [
+    '★ ' + DATA.archives.repos + ' Schwesterrepos archiviert',
+    '★ ' + DATA.archives.files.toLocaleString('de-DE') + ' Archiv-Dateien verifiziert',
+    '★ ' + DATA.quality_gates.filter(g => g.status === 'pass').length + '/' + DATA.quality_gates.length + ' Quality Gates grün',
+    '★ ' + DATA.prs.by_state.MERGED + ' PRs gemerged',
+    '★ ' + DATA.commits.count + ' Commits',
+    '★ ' + DATA.branches.count + ' Branches'
+  ];
+  const html = items.map(t => '<span class="ticker-item"><span class="dot">✦</span>' + esc(t) + '</span>').join('');
+  document.getElementById('ticker').innerHTML = html + html;
+})();
+
+/* ---------- stats ---------- */
+(function () {
+  const s = DATA;
+  const cells = [
+    [s.files.total.toLocaleString('de-DE'), 'Dateien gesamt'],
+    [fmt(s.files.total_bytes), 'Repo-Größe'],
+    [s.archives.repos, 'Schwesterrepos'],
+    [s.archives.files.toLocaleString('de-DE'), 'Archiv-Dateien'],
+    [s.prs.total, 'Pull Requests'],
+    [s.commits.count, 'Commits'],
+    [s.branches.count, 'Branches'],
+    [s.quality_gates.filter(g => g.status === 'pass').length + '/' + s.quality_gates.length, 'Gates grün']
+  ];
+  document.getElementById('stats').innerHTML = cells.map(c =>
+    '<div class="stat"><div class="num">' + c[0] + '</div><div class="lbl">' + c[1] + '</div></div>').join('');
+})();
+
+/* ---------- gates ---------- */
+(function () {
+  document.getElementById('gates').innerHTML = DATA.quality_gates.map(g =>
+    '<div class="gate"><div class="ico ' + (g.status === 'pass' ? 'pass' : 'fail') + '">' +
+    (g.status === 'pass' ? '✓' : '✗') + '</div><div><div class="name">' + esc(g.name) +
+    ' <span class="detail">· ' + esc(g.tool) + '</span></div><div class="detail">' + esc(g.detail) + '</div></div></div>'
+  ).join('');
+})();
+
+/* ---------- extensions ---------- */
+(function () {
+  const exts = DATA.files.by_extension.slice(0, 14);
+  const max = Math.max(...exts.map(e => e.count));
+  document.getElementById('exts').innerHTML = exts.map(e =>
+    '<div class="bar-row"><div class="lbl">' + esc(e.ext) + '</div><div class="bar-track"><div class="bar-fill" style="--w:' +
+    Math.max(0.02, e.count / max).toFixed(3) + '"></div></div><div class="val">' +
+    e.count.toLocaleString('de-DE') + ' · ' + fmt(e.bytes) + '</div></div>').join('');
+  requestAnimationFrame(() => document.querySelectorAll('#exts .bar-fill').forEach(b => b.classList.add('on')));
+})();
+
+/* ---------- orgs ---------- */
+(function () {
+  const orgs = DATA.archives.by_org;
+  const max = Math.max(...orgs.map(o => o.repos));
+  document.getElementById('orgs').innerHTML = '<h3>Repos je Organisation</h3>' + orgs.map(o =>
+    '<div class="bar-row"><div class="lbl" style="max-width:110px">' + esc(o.org) + '</div><div class="bar-track"><div class="bar-fill" style="--w:' +
+    Math.max(0.03, o.repos / max).toFixed(3) + '"></div></div><div class="val">' + o.repos + ' Repos · ' +
+    o.files.toLocaleString('de-DE') + ' Dateien</div></div>').join('');
+  requestAnimationFrame(() => document.querySelectorAll('#orgs .bar-fill').forEach(b => b.classList.add('on')));
+  const a = DATA.archives;
+  document.getElementById('archstats').innerHTML = [
+    ['Archivierte Repos', a.repos],
+    ['Archiv-Dateien (verifiziert)', a.files.toLocaleString('de-DE')],
+    ['Leere Repos (nur Metadaten)', a.empty_repos],
+    ['PR-Patches archiviert', a.pr_patches]
+  ].map(r => '<div class="org-row"><span class="n">' + r[0] + '</span><span class="c">' + r[1] + '</span></div>').join('');
+})();
+
+/* ---------- PRs ---------- */
+(function () {
+  const states = ['ALL', 'OPEN', 'MERGED', 'CLOSED'];
+  let active = 'ALL';
+  const chips = document.getElementById('prchips');
+  const box = document.getElementById('prs');
+  function render() {
+    chips.innerHTML = states.map(s =>
+      '<span class="chip' + (s === active ? ' active' : '') + '" data-s="' + s + '">' + s +
+      (s === 'ALL' ? ' (' + DATA.prs.items.length + ')' : ' (' + (DATA.prs.by_state[s] || 0) + ')') + '</span>').join('');
+    chips.querySelectorAll('.chip').forEach(ch => ch.onclick = () => { active = ch.dataset.s; render(); });
+    const items = DATA.prs.items.filter(p => active === 'ALL' || p.state === active);
+    box.innerHTML = items.map(p =>
+      '<div class="pr-item"><span class="pr-state ' + p.state + '">' + p.state + '</span>' +
+      '<a href="https://github.com/' + esc(DATA.repo) + '/pull/' + p.number + '">#' + p.number + '</a>' +
+      '<span>' + esc(p.title) + '</span><span class="meta">' +
+      (p.merged_at ? 'merged ' + p.merged_at.slice(0, 10) : 'created ' + p.created_at.slice(0, 10)) +
+      ' · +' + p.additions + ' / −' + p.deletions + ' · ' + p.changed_files + ' Dateien</span></div>').join('') ||
+      '<p class="sub">Keine PRs in diesem Status.</p>';
+  }
+  render();
+})();
+
+/* ---------- branches & commits ---------- */
+(function () {
+  document.getElementById('branch-count').textContent = DATA.branches.count;
+  document.getElementById('branches').innerHTML = DATA.branches.names.map(b =>
+    '<span class="branch' + (b === 'main' ? ' main' : '') + '">' + esc(b) + '</span>').join('');
+  const c = DATA.commits;
+  document.getElementById('commit-sub').textContent =
+    c.count + ' Commits · ' + c.first.slice(0, 10) + ' → ' + c.last.slice(0, 10);
+  const max = Math.max(...c.authors.map(a => a.commits));
+  document.getElementById('authors').innerHTML = c.authors.map(a =>
+    '<div class="bar-row"><div class="lbl">' + esc(a.name) + '</div><div class="bar-track"><div class="bar-fill" style="--w:' +
+    Math.max(0.03, a.commits / max).toFixed(3) + '"></div></div><div class="val">' + a.commits + '</div></div>').join('');
+  requestAnimationFrame(() => document.querySelectorAll('#authors .bar-fill').forEach(b => b.classList.add('on')));
+})();
+
+/* ---------- footer ---------- */
+document.getElementById('genat').textContent = DATA.generated_at.replace('T', ' ').replace('Z', ' UTC');
+</script>
+</body>
+</html>

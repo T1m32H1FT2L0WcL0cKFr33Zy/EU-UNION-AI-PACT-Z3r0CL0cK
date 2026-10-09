@@ -21,7 +21,6 @@ from __future__ import annotations
 import argparse
 import json
 import os
-import sys
 import time
 import urllib.error
 import urllib.request
@@ -54,7 +53,6 @@ def _post(payload: dict, api_key: str) -> dict:
     try:
         with urllib.request.urlopen(request, timeout=120) as response:
             body = response.read().decode()
-            status = response.status
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode(errors="replace")[:500]
         raise NeimoMCPError(f"HTTP {exc.code}: {detail}") from exc
@@ -65,7 +63,7 @@ def _post(payload: dict, api_key: str) -> dict:
     if "data:" in body:
         for line in body.splitlines():
             if line.startswith("data:"):
-                return json.loads(line[len("data:"):].strip())
+                return json.loads(line[len("data:") :].strip())
         raise NeimoMCPError(f"no data frame in SSE response: {body[:300]}")
     return json.loads(body)
 
@@ -74,9 +72,7 @@ class NeimoClient:
     def __init__(self, api_key: str | None = None):
         self.api_key = api_key or os.getenv("NEIMO_API_KEY", "")
         if not self.api_key:
-            raise NeimoMCPError(
-                "NEIMO_API_KEY is not set. Export your neimo. API key first."
-            )
+            raise NeimoMCPError("NEIMO_API_KEY is not set. Export your neimo. API key first.")
         self._initialized = False
 
     def _rpc(self, method: str, params: dict | None = None, notify: bool = False):
