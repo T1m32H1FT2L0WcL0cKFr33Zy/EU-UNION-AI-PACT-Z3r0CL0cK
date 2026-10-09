@@ -18,6 +18,18 @@ This repository unifies two complementary halves:
 * `research/`, `archives/`, `deploy_complete/` — source research, sibling
   deliverables, and generated deployment pages.
 
+## Archived Sibling Repos (sTarLighTsMoveMenTzWorldBankEyes)
+
+16 concept / web-app / codex repositories from the
+`sTarLighTsMoveMenTzWorldBankEyes` organisation are archived as full `main`
+snapshots under `archives/sibling_zips/<repo-name>/` (2026-10-09).
+
+* Detailed documentation: `docs/sibling_repos.md`
+* Machine-readable manifest: `docs/sibling_repos_manifest.json`
+* Interactive explorer (search, category filter, sort, file trees):
+  `deploy_complete/sibling_repos.html` — serve with `python server.py` and
+  open `/sibling-repos`.
+
 ## Agentic Execution Grid
 
 `src/agentic_grid` catalogues the agent / browser / computer-use / workspace /

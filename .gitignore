@@ -29,3 +29,4 @@ work/
 .venv/
 output/
 logs/test_ledger*.jsonl
+.impeccable/
