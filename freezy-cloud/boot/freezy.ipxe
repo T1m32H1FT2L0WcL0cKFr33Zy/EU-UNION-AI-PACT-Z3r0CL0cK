@@ -1,0 +1,30 @@
+#!ipxe
+# FreeZy Cloud — recovery/provisioning boot menu.
+# Chainloaded by UEFI HTTP Boot (ipxe.efi) or by classic PXE.
+# Chain: UEFI -> IPv6 -> DHCPv6 (OPT_BOOTFILE_URL, RFC 5970)
+#        -> HTTPS -> this script -> registry manifest -> recovery.
+
+set base https://netboot.freezy.local
+set registry https://registry.freezy.local/api/v1
+
+:start
+menu FreeZy Cloud Recovery
+item local     Boot from local disk
+item recover   Fetch machine manifest and boot recovery environment
+item shell     iPXE shell
+choose --default local --timeout 5000 target && goto ${target}
+
+:local
+sanboot --no-describe --drive 0x80 || goto start
+
+:recover
+# Identify machine, then ask the registry for its manifest.
+isset ${serial} || set serial unknown
+chain ${registry}/manifests/${serial}.ipxe?arch=${buildarch}&mac=${mac} || goto offline
+
+:offline
+echo Registry unreachable - falling back to cached recovery image
+chain ${base}/recovery/latest.ipxe || goto shell
+
+:shell
+shell

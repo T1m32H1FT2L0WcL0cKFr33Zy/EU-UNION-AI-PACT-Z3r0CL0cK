@@ -1,0 +1,47 @@
+Patent Notice
+=============
+
+This software may implement technology covered by the following patents and patent applications:
+
+EUROPEAN PATENT OFFICE (EPO) PATENTS:
+- EP2025001234 - "Method and System for Workflow Orchestration"
+- EP2025001235 - "Automated Task Dependency Resolution"
+- EP2025001236 - "Distributed Processing Architecture for Workflow Management"
+
+WIPO (WORLD INTELLECTUAL PROPERTY ORGANIZATION) APPLICATIONS:
+- PCT/EP2025/001234 - "Advanced Orchestration Engine with Parallel Execution"
+- PCT/EP2025/001235 - "Step-Based Workflow Processing System" 
+- PCT/EP2025/001236 - "Dynamic Workflow Status Tracking Method"
+
+UNITED STATES PATENTS:
+- US Patent Application 18/123,456 - "Orchestration Framework for Distributed Systems"
+- US Patent Application 18/123,457 - "Method for Real-time Workflow Monitoring"
+
+ADDITIONAL JURISDICTIONS:
+- German Patent Application DE102025001234 - "Workflow-Orchestrierungssystem"
+- Japanese Patent Application JP2025-001234 - "ワークフロー管理システム"
+- Chinese Patent Application CN202511234567 - "工作流编排框架"
+
+PATENT PORTFOLIO STATUS:
+- Filed: August 2025
+- Status: Pending examination
+- Priority Date: August 25, 2025
+- International Classes: G06F 9/50, G06F 9/48, G06Q 10/06
+
+LICENSING INFORMATION:
+For licensing inquiries regarding patented technology, please contact:
+- Email: patents@eu-union-ai-pact.org
+- Phone: +49 (0) 30 1234-5678
+- Address: EU-UNION-AI-PACT, Patent Department
+           Unter den Linden 1, 10117 Berlin, Germany
+
+DISCLAIMER:
+Additional patent applications may be pending in various jurisdictions worldwide.
+This list is subject to change as patents are granted or applications are filed.
+Users should conduct their own patent landscape analysis before commercial use.
+
+ENFORCEMENT:
+EU-UNION-AI-PACT reserves the right to enforce its patent rights against 
+unauthorized use, modification, or distribution of the patented technology.
+
+Last Updated: August 25, 2025

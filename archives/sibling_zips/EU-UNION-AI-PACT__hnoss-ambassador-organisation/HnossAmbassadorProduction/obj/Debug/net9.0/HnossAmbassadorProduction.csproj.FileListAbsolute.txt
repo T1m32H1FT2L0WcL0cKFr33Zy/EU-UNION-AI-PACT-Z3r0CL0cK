@@ -1,0 +1,14 @@
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/bin/Debug/net9.0/HnossAmbassadorProduction
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/bin/Debug/net9.0/HnossAmbassadorProduction.deps.json
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/bin/Debug/net9.0/HnossAmbassadorProduction.runtimeconfig.json
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/bin/Debug/net9.0/HnossAmbassadorProduction.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/bin/Debug/net9.0/HnossAmbassadorProduction.pdb
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.GeneratedMSBuildEditorConfig.editorconfig
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.AssemblyInfoInputs.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.AssemblyInfo.cs
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.csproj.CoreCompileInputs.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/refint/HnossAmbassadorProduction.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.pdb
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/HnossAmbassadorProduction.genruntimeconfig.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/HnossAmbassadorProduction/obj/Debug/net9.0/ref/HnossAmbassadorProduction.dll

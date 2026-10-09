@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../files"
+		},
+		{
+			"path": "../OrchestrationFramework"
+		}
+	],
+	"settings": {
+		"workbench.enableExperiments": false,
+		"extensions.autoCheckUpdates": false,
+		"telemetry.telemetryLevel": "off"
+	}
+}

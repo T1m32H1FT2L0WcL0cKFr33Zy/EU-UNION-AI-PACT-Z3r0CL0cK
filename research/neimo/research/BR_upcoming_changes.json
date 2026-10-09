@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"rows\": [\n    {\n      \"market\": \"BR\",\n      \"section\": \"Upcoming Changes\",\n      \"sectionKey\": \"upcoming-changes\",\n      \"field\": \"Law(s)\",\n      \"column\": \"Response\",\n      \"value\": \"N/A\",\n      \"reference\": null,\n      \"necessity\": \"not_applicable\",\n      \"status\": null,\n      \"verificationStatus\": \"kid-reviewed\"\n    }\n  ],\n  \"metadata\": {\n    \"totalResults\": 1,\n    \"query\": {\n      \"type\": \"lookup\",\n      \"market\": \"BR\",\n      \"domain\": \"upcoming-changes\"\n    },\n    \"executionTimeMs\": 10\n  }\n}"
+    }
+  ]
+}

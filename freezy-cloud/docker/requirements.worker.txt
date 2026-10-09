@@ -1,0 +1,4 @@
+# Pinned releases (>7 days old at commit) — supply-chain safe builds.
+mcp[cli]==1.30.0
+requests==2.32.5
+urllib3==2.5.0

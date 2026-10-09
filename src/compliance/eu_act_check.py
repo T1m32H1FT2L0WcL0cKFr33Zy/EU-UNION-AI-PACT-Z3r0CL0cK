@@ -92,6 +92,7 @@ class EUActSovereigntyCheck:
             ".pytest_cache",
             ".ruff_cache",
             "tests",
+            "archives",  # Archived sibling-repo snapshots (historical records).
         }
         for py_file in self.project_root.rglob("*.py"):
             if py_file.name == "eu_act_check.py":
