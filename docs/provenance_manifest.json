@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-7FFFC892F408",
-  "merkle_root": "7fffc892f4082d81f8ba3f680157136d00143bbf45281d19d6d66823e6cc015d",
+  "production_id": "EUU-DP-20261009-82A5ACAAC49D",
+  "merkle_root": "82a5acaac49d1aed7e918e08e2829db1f4b441ebba10d87ce45c5b64f88042cf",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1101,6 +1101,11 @@
       "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
       "bytes": 5646,
       "sha256": "6df47cc07f9ff6b6eba8ddbcdc7663eaf53db05e6e66b36379f8d6d265150b3f"
+    },
+    {
+      "path": "docs/veredelung/INSTALL_RESTORE.md",
+      "bytes": 4659,
+      "sha256": "864699bc822e008e8aa07aef93f207f7c7f3fb49aeed252c58231756196a42e4"
     },
     {
       "path": "docs/veredelung/REFERENCE_ANCHOR.md",
@@ -2611,6 +2616,11 @@
       "path": "tests/test_partner_decoupling.py",
       "bytes": 6218,
       "sha256": "ca3661854a27bcb4da6408c221d49d4201e829dc9c6acf2ad670c8dc3d01947a"
+    },
+    {
+      "path": "tests/test_restore.py",
+      "bytes": 3158,
+      "sha256": "27c5f9758c50f94473e5e9ef22b02552b6650c11199f97de60dd346b2fe3dd43"
     },
     {
       "path": "tests/test_since.py",
