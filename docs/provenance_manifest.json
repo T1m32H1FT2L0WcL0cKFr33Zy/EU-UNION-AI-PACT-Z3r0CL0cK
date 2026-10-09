@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-82A5ACAAC49D",
-  "merkle_root": "82a5acaac49d1aed7e918e08e2829db1f4b441ebba10d87ce45c5b64f88042cf",
+  "production_id": "EUU-DP-20261009-E9635234F125",
+  "merkle_root": "e9635234f125ff3a119ce160890ab38c8632f2cc51bf0f2c4f990732be5f3f48",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1101,6 +1101,11 @@
       "path": "docs/veredelung/FUNCTIONAL_IDENTITIES.md",
       "bytes": 5646,
       "sha256": "6df47cc07f9ff6b6eba8ddbcdc7663eaf53db05e6e66b36379f8d6d265150b3f"
+    },
+    {
+      "path": "docs/veredelung/HANDOVER.md",
+      "bytes": 6614,
+      "sha256": "714d5d68da4236556b9ea1dbef0fe6ffce3692edcce914fca590551ef51a97e6"
     },
     {
       "path": "docs/veredelung/INSTALL_RESTORE.md",
