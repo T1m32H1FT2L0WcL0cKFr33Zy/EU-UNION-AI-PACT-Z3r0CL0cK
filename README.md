@@ -56,6 +56,7 @@ Docs: `docs/tinkerbell/README.md`. Notification sinks:
 ## Quality gate
 
 ```bash
+python tools/anchor_check.py
 python -m pytest -q
 python -m ruff check src tests tools
 python -m ruff format --check src tests tools
@@ -66,9 +67,17 @@ python tools/decouple_check.py
 python tools/build_complete.py
 ```
 
-Run the gate in this order: redaction, complete build, index generation and
-fixed-point check, provenance generation and verification, then the tests,
-static checks, EU Act check, decoupling scan, and health check.
+Run the gate in this order: reference anchor check (L0, HCR-FA), redaction,
+complete build, index generation and fixed-point check, provenance generation
+and verification, then the tests, static checks, EU Act check, decoupling
+scan, and health check.
+
+The reference anchor check (`tools/anchor_check.py`) verifies that the
+protected core paths listed in `docs/veredelung/REFERENCE_ANCHOR.md` are
+unchanged. A change to a protected core path is only admissible when
+`docs/veredelung/core_anchor.json` is updated in the same pull request
+(`python tools/anchor_check.py --generate`) — see
+`docs/veredelung/REFERENCE_ANCHOR.md` for the versioning rules.
 
 Runtime credentials are read from the environment and never serialized into
 reports. The provider registry exposes active capabilities only; retired
