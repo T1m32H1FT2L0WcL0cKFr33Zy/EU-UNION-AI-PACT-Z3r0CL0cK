@@ -1,0 +1,72 @@
+# Multi-stage build for security
+FROM mcr.microsoft.com/dotnet/sdk:8.0-alpine AS build
+
+# Security: Create non-root user for build
+RUN adduser -D -s /bin/sh appuser
+
+# Build arguments for provenance
+ARG BUILD_DATE
+ARG VCS_REF
+ARG VERSION
+
+WORKDIR /src
+
+# Copy project files
+COPY OrchestrationDemo/*.csproj ./OrchestrationDemo/
+RUN dotnet restore OrchestrationDemo/OrchestrationDemo.csproj
+
+# Copy source code
+COPY OrchestrationDemo/ ./OrchestrationDemo/
+
+# Build application
+RUN dotnet build OrchestrationDemo/OrchestrationDemo.csproj -c Release -o /app/build
+RUN dotnet publish OrchestrationDemo/OrchestrationDemo.csproj -c Release -o /app/publish
+
+# Runtime stage - use minimal alpine image
+FROM mcr.microsoft.com/dotnet/runtime:8.0-alpine AS runtime
+
+# Security labels and metadata
+LABEL org.opencontainers.image.title="Orchestration Framework"
+LABEL org.opencontainers.image.description="Secure orchestration framework for EU-UNION-AI-PACT"
+LABEL org.opencontainers.image.vendor="EU-UNION-AI-PACT"
+LABEL org.opencontainers.image.licenses="MIT"
+LABEL org.opencontainers.image.created=$BUILD_DATE
+LABEL org.opencontainers.image.revision=$VCS_REF
+LABEL org.opencontainers.image.version=$VERSION
+LABEL org.opencontainers.image.source="https://github.com/eu-union-ai-pact/orchestration-framework"
+LABEL eu-union-ai-pact.copyright="Copyright (c) 2025 EU-UNION-AI-PACT"
+LABEL eu-union-ai-pact.patents="EP2025001234-001236,PCT/EP2025/001234-001236"
+LABEL eu-union-ai-pact.security.classification="Internal"
+LABEL eu-union-ai-pact.compliance.gdpr="true"
+LABEL eu-union-ai-pact.compliance.iso27001="true"
+
+# Security: Install security updates
+RUN apk --no-cache upgrade
+
+# Security: Create non-root user
+RUN adduser -D -s /bin/sh -u 1001 appuser
+
+# Create application directory
+WORKDIR /app
+
+# Copy published application
+COPY --from=build --chown=appuser:appuser /app/publish .
+
+# Security: Set proper permissions
+RUN chmod -R 755 /app
+
+# Security: Switch to non-root user
+USER appuser
+
+# Security: Use non-root port
+EXPOSE 8080
+
+# Security: Set read-only filesystem (except for tmp)
+VOLUME ["/tmp"]
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+    CMD dotnet OrchestrationDemo.dll --health-check || exit 1
+
+# Run application
+ENTRYPOINT ["dotnet", "OrchestrationDemo.dll"]

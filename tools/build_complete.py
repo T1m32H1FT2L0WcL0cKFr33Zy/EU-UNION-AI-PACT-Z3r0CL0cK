@@ -121,6 +121,8 @@ Generated at {_now()}.
 - Finance API gateway (`src/finance/api_gateway.py`)
 - Webhook registry (`src/finance/webhooks.py`)
 - Nextcloud WebDAV index (`src/finance/nextcloud_index.py`)
+- Finance Datapipe / Atomic Code Projector concept document
+  (`src/finance/datapipe/`)
 
 ## Module Mapping
 
@@ -135,6 +137,7 @@ Generated at {_now()}.
 | API gateway | `src/finance/api_gateway.py` | Finance API endpoint configuration summary |
 | Webhooks | `src/finance/webhooks.py` | Webhook endpoint registry |
 | Nextcloud | `src/finance/nextcloud_index.py` | WebDAV sync index and local mirror |
+| Finance Datapipe concept | `src/finance/datapipe/` | Registry ingestion, atomic code inspector, ping-resonance ledger, twin assets and edge routing plans |
 
 ## Notes
 
@@ -169,14 +172,34 @@ Last updated: {_now()}.
      gateway, connector, webhook, Nextcloud, MA-TIS, premium glob, EU dashboard
      and Zeptar scanner modules.
 
-4. **Regenerate build artefacts**
+4. **Add the Finance Datapipe (Atomic Code Projector)**
+   - New `src/finance/datapipe/` package: registry-driven ingestion with a
+     source policy, atomic code inspector with ping-resonance scoring,
+     hash-chained resonance ledger, twin assets with a simulated financial
+     matrix and entity identifiers (LEI/DUNS/PIC), and declarative
+     Caddy/wildcard-DNS edge routing plans.
+   - Source: user-provided "FinanceDr.Strange New Structur" concept PDF
+     (2026-09-24); hardened per SYSTEM_CONSTITUTION section 3 — no
+     container execution, no network access, bounded multipliers,
+     simulated ledger only.
+
+5. **Regenerate build artefacts**
    - Ran `tools/build_complete.py` and `src/finance/build_complete.py`.
    - Produced `docs/build_complete_report.json`, `docs/complete.html`,
      `docs/audit.html`, `docs/source_manifest.md` and `logs/decision_log.md`.
 
-5. **Validation**
+6. **Validation**
    - `pytest`, `ruff check/format`, `mypy src`, `eu_act_check.py` and
      `tools/health_check.py --json` executed.
+
+7. **Regenerate HCR-FA core reference anchor (2026-10-09)**
+   - Excluded `archives/` (archived sibling-repo snapshots) from the
+     `eu_act_check.py` sovereignty scan: the archived historical records
+     contain benign pattern matches (e.g. a tensor-operations tutorial,
+     a base64 blob in get-pip.py) that are not runtime code.
+   - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
+     6fcb70a33baa2b61069ea011ba01c4df73a46a2ca0a15daa756d8bb9b237b16d),
+     per REFERENCE_ANCHOR.md section 3.4.
 """
     logs_dir.mkdir(parents=True, exist_ok=True)
     guarded_write(

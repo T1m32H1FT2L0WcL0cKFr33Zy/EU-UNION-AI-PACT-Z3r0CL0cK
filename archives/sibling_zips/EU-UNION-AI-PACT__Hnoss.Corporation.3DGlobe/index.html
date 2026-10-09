@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holographic Earth 3D</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        html, body, #root {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #050505;
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        /* --- UI ANIMATIONS --- */
+        @keyframes bubbleIn {
+            from { opacity: 0; transform: translateY(10px) scale(0.95); }
+            to   { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .animate-bubble {
+            animation: bubbleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+        
+        .scan-overlay {
+            background: linear-gradient(to bottom, transparent, rgba(34, 211, 238, 0.1), transparent);
+            animation: scanline 3s linear infinite;
+        }
+
+        /* --- MICRO ANIMATIONS (The "Breath" of the System) --- */
+        
+        /* Wave Breathing */
+        @keyframes wave-breathe {
+            0%, 100% { transform: scaleY(1); }
+            50%      { transform: scaleY(1.05); }
+        }
+        .animate-wave-breath {
+            transform-origin: bottom center;
+            animation: wave-breathe 6s ease-in-out infinite;
+        }
+
+        /* Slow Pulse for UI Borders - BRIGHTENED */
+        @keyframes border-pulse {
+            0%, 100% { border-color: rgba(255, 255, 255, 0.15); }
+            50%      { border-color: rgba(255, 255, 255, 0.4); }
+        }
+        .animate-border-pulse {
+            animation: border-pulse 4s ease-in-out infinite;
+        }
+
+        /* --- CODE AGENT CLI STYLES --- */
+
+        /* TOGGLE BUTTON LINKS */
+        .cli-toggle {
+            position: absolute;
+            left: 40px;
+            top: 50%;
+            transform: translateY(-50%);
+            padding: 8px 14px;
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border-radius: 999px;
+            border: 1px solid rgba(0,255,255,0.4);
+            background: radial-gradient(circle at top, rgba(0,255,255,0.28), rgba(0,0,20,0.95));
+            color: #dffeff;
+            cursor: pointer;
+            box-shadow: 0 0 14px rgba(0,255,255,0.35);
+            z-index: 60; /* Higher than UIOverlay footer */
+            transition: all 0.3s ease;
+        }
+        .cli-toggle:hover {
+            box-shadow: 0 0 20px rgba(0,255,255,0.6);
+            background: radial-gradient(circle at top, rgba(0,255,255,0.4), rgba(0,0,30,0.95));
+        }
+
+        /* CLI PANEL */
+        .cli-panel {
+            position: absolute;
+            left: 80px;
+            top: 50%;
+            transform: translate(-40px, -50%); /* Start slightly left */
+            width: 360px;
+            height: 420px;
+            padding: 14px 16px;
+            border-radius: 14px;
+            background: rgba(5,10,25,0.88);
+            border: 1px solid rgba(0,255,255,0.3);
+            backdrop-filter: blur(12px);
+            box-shadow:
+                0 0 26px rgba(0,255,255,0.25),
+                0 0 60px rgba(0,0,0,0.8);
+            color: #e9f9ff;
+            font-family: "JetBrains Mono", "Fira Code", monospace;
+            font-size: 11px;
+            display: none;
+            z-index: 60;
+            flex-direction: column;
+        }
+
+        /* Slide-In Animation */
+        .cli-panel.open {
+            display: flex;
+            animation: cliSlideIn 260ms ease-out forwards;
+        }
+
+        .cli-panel.closing {
+            display: flex; /* Keep flex during close */
+            animation: cliSlideOut 200ms ease-in forwards;
+        }
+
+        @keyframes cliSlideIn {
+            from { opacity:0; transform: translate(-80px,-50%); }
+            to   { opacity:1; transform: translate(0,-50%); }
+        }
+
+        @keyframes cliSlideOut {
+            from { opacity:1; transform: translate(0,-50%); }
+            to   { opacity:0; transform: translate(-80px,-50%); }
+        }
+
+        /* HEADER */
+        .cli-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-shrink: 0;
+        }
+
+        .cli-title {
+            font-size: 11px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #bff8ff;
+        }
+
+        .cli-status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #3aff9a;
+            box-shadow: 0 0 12px rgba(58,255,154,0.9);
+        }
+
+        .cli-status-text {
+            font-size: 9px;
+            text-transform: uppercase;
+            color: #6ef7c4;
+        }
+
+        /* SERVICE BUTTONS */
+        .cli-services {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 8px;
+            flex-shrink: 0;
+        }
+
+        .cli-services button {
+            flex: 1;
+            border-radius: 999px;
+            border: 1px solid rgba(0,255,255,0.3);
+            background: rgba(0,20,40,0.9);
+            color: #c7faff;
+            font-size: 9px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 5px 0;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .cli-services button:hover {
+            background: rgba(0,255,255,0.12);
+            box-shadow: 0 0 12px rgba(0,255,255,0.45);
+        }
+
+        /* Active State for Service Buttons */
+        .cli-services button.active {
+            background: rgba(34, 211, 238, 0.2);
+            box-shadow: 0 0 15px rgba(34, 211, 238, 0.4);
+            border-color: #22d3ee;
+            color: #ffffff;
+            text-shadow: 0 0 5px rgba(34, 211, 238, 0.8);
+        }
+
+        /* LOG / TERMINAL */
+        .cli-log {
+            margin-top: 4px;
+            padding: 8px;
+            background: radial-gradient(circle at top, rgba(0,255,255,0.13), rgba(0,0,0,0.9));
+            border-radius: 8px;
+            flex: 1;
+            overflow-y: auto;
+            border: 1px solid rgba(0,255,255,0.22);
+            min-height: 0; /* Flexbox scroll fix */
+        }
+
+        .cli-line {
+            white-space: pre-wrap;
+            margin-bottom: 2px;
+            color: #a3f2ff;
+        }
+
+        .cli-line.system { color: #6ef7c4; }
+        .cli-line.error  { color: #ff708a; }
+        .cli-line.info   { color: #60a5fa; }
+        .cli-line.success { color: #34d399; }
+
+        /* INPUT-ZEILE */
+        .cli-input-row {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+            padding: 6px 8px;
+            border-radius: 8px;
+            background: rgba(0,0,0,0.75);
+            border: 1px solid rgba(0,255,255,0.35);
+            flex-shrink: 0;
+        }
+
+        .cli-prompt {
+            color: #00ffd5;
+            margin-right: 6px;
+        }
+
+        #cli-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #e9f9ff;
+            font-family: inherit;
+            font-size: 11px;
+        }
+
+        /* Custom Scrollbar */
+        .cli-log::-webkit-scrollbar {
+            width: 4px;
+        }
+        .cli-log::-webkit-scrollbar-thumb {
+            background: rgba(0,255,255,0.4);
+            border-radius: 999px;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@react-three/fiber": "https://aistudiocdn.com/@react-three/fiber@^9.4.2",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "@react-three/drei": "https://aistudiocdn.com/@react-three/drei@^10.7.7",
+    "three": "https://aistudiocdn.com/three@^0.181.2",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0"
+  }
+}
+</script>
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
