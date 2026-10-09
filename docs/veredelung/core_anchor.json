@@ -1,0 +1,90 @@
+{
+  "anchor_version": 1,
+  "created_on": "2026-10-09",
+  "created_by": "Realisierungs Plan Phase 02 (S2) — docs/veredelung/REFERENCE_ANCHOR.md",
+  "algorithm": "sha256/domain-separated-binary-merkle (iholylac:core-leaf:/iholylac:core-node:)",
+  "specification": "docs/veredelung/REFERENCE_ANCHOR.md",
+  "protected_paths": [
+    "SOP_DEEP_RESEARCH.md",
+    "SYSTEM_CONSTITUTION.md",
+    "src/compliance/__init__.py",
+    "src/compliance/compliance_alert.py",
+    "src/compliance/compliance_engine.py",
+    "src/compliance/eu_act_check.py",
+    "src/mesh/__init__.py",
+    "src/mesh/control_plane.py",
+    "src/mesh/explainability_ledger.py",
+    "src/mesh/identity.py",
+    "src/mesh/policy_engine.py",
+    "src/mesh/tool_registry.py",
+    "tools/provenance.py"
+  ],
+  "core_merkle_root": "88f61470c85b5dc7fac8951c83ddaf750b4298ca229d9179db93110a70bdbc3a",
+  "files": [
+    {
+      "path": "SOP_DEEP_RESEARCH.md",
+      "bytes": 3253,
+      "sha256": "9dac1fbd7a43dd261907ec8f1e0b39f300678b2d59bbcc46478e07ce1866b44d"
+    },
+    {
+      "path": "SYSTEM_CONSTITUTION.md",
+      "bytes": 2599,
+      "sha256": "2100c1d7167c0d9cd66cc38f15ae70c8bc8e229c03dd5e7945e1e50f84c537c2"
+    },
+    {
+      "path": "src/compliance/__init__.py",
+      "bytes": 153,
+      "sha256": "42590e5e0b2bc2f6a75e82005ee5da380752bdac71c9b608ff95cbc5b2399aab"
+    },
+    {
+      "path": "src/compliance/compliance_alert.py",
+      "bytes": 1607,
+      "sha256": "a46f42b879e1eb63a18e1c76b1f6a3cce5d3ce6b4ab877337e24f229bf190b29"
+    },
+    {
+      "path": "src/compliance/compliance_engine.py",
+      "bytes": 4086,
+      "sha256": "e3414269c30c30517027e832c46eb465e71a34cd392ae65a7d2877d7de6d8da5"
+    },
+    {
+      "path": "src/compliance/eu_act_check.py",
+      "bytes": 4427,
+      "sha256": "b087913f82286dfce6d8e6a56d92079d4c954bb9e366ae43b48fd4bbc54e3e5a"
+    },
+    {
+      "path": "src/mesh/__init__.py",
+      "bytes": 203,
+      "sha256": "63c7eebf624d719dea9ddf9e9dd93d362d22413e04b007462b7628fd6c123b02"
+    },
+    {
+      "path": "src/mesh/control_plane.py",
+      "bytes": 3372,
+      "sha256": "71050b604709bb67482adf1ef1ad3709957a935cdbab81bd815527f205bf170e"
+    },
+    {
+      "path": "src/mesh/explainability_ledger.py",
+      "bytes": 1984,
+      "sha256": "c2023e123e0a266f49d618e900d79dc45154e772e0f015241265bbf779f2c9aa"
+    },
+    {
+      "path": "src/mesh/identity.py",
+      "bytes": 1411,
+      "sha256": "99878ca3ecc3d773ac03784da8931a7d63fbfa5e5958afce218d036624d91de9"
+    },
+    {
+      "path": "src/mesh/policy_engine.py",
+      "bytes": 2212,
+      "sha256": "fcf33aafa1d8be5d0c715011073832fc9f57e82a6424cdd3b3e69886145052b3"
+    },
+    {
+      "path": "src/mesh/tool_registry.py",
+      "bytes": 1227,
+      "sha256": "b91d5b8d9b8def52301e620dbce0d2496063f0a78077c302ee89e60383e6ee92"
+    },
+    {
+      "path": "tools/provenance.py",
+      "bytes": 11110,
+      "sha256": "fd2ad03b3f503f6818a15be4cc930b19e5dcb119a4939d80f15b2b25785cea5c"
+    }
+  ]
+}
