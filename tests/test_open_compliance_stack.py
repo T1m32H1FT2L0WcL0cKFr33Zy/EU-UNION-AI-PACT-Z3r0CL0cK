@@ -76,7 +76,7 @@ def test_tech_stack_has_five_layers():
     stack = UniversalOpenComplianceStack()
     layers = stack.all_layers()
     assert len(layers) == 5
-    assert [ly.layer.value for ly in layers] == [1, 2, 3, 4, 5]
+    assert [layer.layer.value for layer in layers] == [1, 2, 3, 4, 5]
 
 
 def test_tech_stack_find_component():

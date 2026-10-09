@@ -192,10 +192,9 @@ class ISO20022Parser:
         if amount_node is None:
             raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> fehlt.")
 
-        raw_amount = (amount_node.text or "").strip()
-        if not raw_amount:
-            raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> ist leer.")
-        amount = Decimal(raw_amount)
+        if not amount_node.text or not amount_node.text.strip():
+            raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> ohne Betrag.")
+        amount = Decimal(amount_node.text.strip())
         currency = amount_node.get("Ccy", "")
 
         return PaymentInstruction(
@@ -226,10 +225,9 @@ class ISO20022Parser:
         if amt_node is None:
             raise ISO20022ParseError("camt.050: <Amt> fehlt.")
 
-        raw_amount = (amt_node.text or "").strip()
-        if not raw_amount:
-            raise ISO20022ParseError("camt.050: <Amt> ist leer.")
-        amount = Decimal(raw_amount)
+        if not amt_node.text or not amt_node.text.strip():
+            raise ISO20022ParseError("camt.050: <Amt> ohne Betrag.")
+        amount = Decimal(amt_node.text.strip())
         currency = amt_node.get("WthCcy", "")
 
         return LiquidityTransfer(
