@@ -1,0 +1,49 @@
+diff --git a/BRANDING.md b/BRANDING.md
+new file mode 100644
+index 0000000..b6b02da
+--- /dev/null
++++ b/BRANDING.md
+@@ -0,0 +1,29 @@
++# Branding Concept: Saints Since Sankt
++
++## Core Message
++**SaintsSinceSanktWeAreUsTrustTrustUsWeTrustedSun!**
++
++## Vision
++This branding concept embodies unity, trust, and enlightenment through the symbolism of saints and the sun.
++
++### Key Elements
++
++#### Saints Since Sankt
++- Heritage and continuity from Sankt (Saint/Sacred origins)
++- A lineage of virtue and dedication
++
++#### We Are Us Trust
++- Unity and collective identity
++- Trust as a foundational principle
++- Community and togetherness
++
++#### Trust Us We Trusted Sun
++- Reliability and faith
++- The sun as a symbol of light, truth, and warmth
++- Historical trust in natural constants
++
++## Tagline
++*SaintsSinceSanktWeAreUsTrustTrustUsWeTrustedSun!*
++
++## Application
++This branding concept is part of the "Back2Future 4 Back2Reality" initiative, connecting AI and traditional values through the symbolic language of saints and cosmic trust.
+diff --git a/README.md b/README.md
+index 5d51ec9..60fb8b3 100644
+--- a/README.md
++++ b/README.md
+@@ -1,2 +1,9 @@
+ # Branding---Asset---by---Hnoss
+ Back2Future 4 Back2Reality - Branding Concept. Al KI Since Saints!.
++
++## SaintsSinceSanktWeAreUsTrustTrustUsWeTrustedSun!
++
++This repository contains branding assets and concepts for the EU-UNION AI PACT initiative.
++
++### Contents
++- [BRANDING.md](BRANDING.md) - Core branding concept and vision
