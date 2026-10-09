@@ -1,0 +1,15 @@
+{
+ "number": 1,
+ "title": "Implement UNGM Hnoss Policy Framework documentation",
+ "state": "open",
+ "user": "Copilot",
+ "created_at": "2026-02-21T14:07:10Z",
+ "merged_at": null,
+ "merge_commit_sha": "94c15b02a5b5d68dbea5019b1d51f21623835f5f",
+ "body": "Expands placeholder text into comprehensive policy framework for United Nations Global Marketplace (UNGM) aligned with EU procurement standards.\n\n## Changes\n\n- **Policy Structure**: Overview, objectives, and three-pillar framework (UNGM Integration, EU Compliance, Hnoss Principles)\n- **Implementation**: Guidelines for procuring entities and suppliers with registration, verification, and compliance workflows\n- **Governance**: Standards (anti-corruption, labor rights, environmental protection, GDPR), documentation requirements, oversight structure\n- **Resources**: Platform links (UNGM, TED, EU Single Market) and support contacts\n\n## Framework Principles\n\nNamed after Hnoss (Norse goddess of treasure/value), establishes four core principles:\n- **Transparency**: Open procurement information and evaluation criteria\n- **Equity**: Non-discriminatory supplier access and fair competition\n- **Sustainability**: Environmental/social impact requirements\n- **Efficiency**: Streamlined digital processes\n\nDocument structure follows international procurement policy standards with version tracking and CC BY 4.0 licensing.\n\n<!-- START COPILOT CODING AGENT SUFFIX -->\n\n\n\n<!-- START COPILOT ORIGINAL PROMPT -->\n\n\n\n<details>\n\n<summary>Original prompt</summary>\n\n> *United-Nation*European-Union*UNGM*by*Hnoss*Policy*\n\n\n</details>\n\n\n\n<!-- START COPILOT CODING AGENT TIPS -->\n---\n\n💡 You can make Copilot smarter by setting up custom instructions, customizing its development environment and configuring Model Context Protocol (MCP) servers. Learn more [Copilot coding agent tips](https://gh.io/copilot-coding-agent-tips) in the docs.",
+ "changed_files": 1,
+ "additions": 143,
+ "deletions": 2,
+ "base": "main",
+ "head": "copilot/update-hnoss-policy"
+}

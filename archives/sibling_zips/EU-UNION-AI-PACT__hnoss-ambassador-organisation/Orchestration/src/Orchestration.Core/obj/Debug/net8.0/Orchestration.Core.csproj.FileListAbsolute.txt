@@ -1,0 +1,12 @@
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/bin/Debug/net8.0/Orchestration.Core.deps.json
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/bin/Debug/net8.0/Orchestration.Core.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/bin/Debug/net8.0/Orchestration.Core.pdb
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.csproj.AssemblyReference.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.AssemblyInfoInputs.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.AssemblyInfo.cs
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.csproj.CoreCompileInputs.cache
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/refint/Orchestration.Core.dll
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/Orchestration.Core.pdb
+/home/holythreekingstreescrowns/Schreibtisch/-|L|C|L|-/Orchestration/src/Orchestration.Core/obj/Debug/net8.0/ref/Orchestration.Core.dll

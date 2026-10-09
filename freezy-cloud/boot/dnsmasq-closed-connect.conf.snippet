@@ -1,0 +1,33 @@
+# dnsmasq snippet — Close Single Sign Connect at the pre-OS layer.
+# Only registered hardware identities receive a boot answer; unknown
+# firmware gets nothing. Run on the isolated DEV segment
+# (dedicated VLAN and/or IPv6 ULA fd00::/8 — never routed externally).
+
+domain-needed
+bogus-priv
+bind-interfaces
+interface=devlan0
+
+# --- IPv4 path: static leases keyed on client MAC --------------------
+dhcp-range=set:devlan,10.77.0.50,10.77.0.99,255.255.255.0,12h
+dhcp-host=aa:bb:cc:dd:ee:ff,10.77.0.11,node-001
+# Option 66/67 (legacy PXE path for the IPv4 side)
+dhcp-boot=tag:ipxe4,freezy.ipxe,netboot.devlan,10.77.0.2
+
+# --- IPv6 path: ULA + DHCPv6, keyed on client DUID --------------------
+dhcp-range=set:devlan6,fd00:77::100,fd00:77::1ff,64,12h
+enable-ra
+dhcp-host=id:00:01:00:01:aa:bb:cc:dd,node-001
+# RFC 5970: bootfile URL points at the TLS-terminated internal boot host
+dhcp-option=option6:bootfile-url,https://netboot.devlan.internal/ipxe.efi
+dhcp-option=option6:bootfile-param,freezy.ipxe
+
+# --- Attestation gate -------------------------------------------------
+# Firmware UUID/MAC/DUID presented by the UEFI network stack must match
+# a dhcp-host entry (and, in the freezy_cloud registry, the stored `hw`
+# block via Registry.attest). Everything else is ignored:
+dhcp-ignore=tag:!known
+
+# Seamless handover: the lease + boot manifest the firmware negotiated
+# is handed to the OS kernel at kexec/boot transition, so the node stays
+# authenticated without any second login.
