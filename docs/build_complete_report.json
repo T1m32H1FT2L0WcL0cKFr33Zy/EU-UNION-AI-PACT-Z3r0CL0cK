@@ -1128,6 +1128,48 @@
       }
     },
     {
+      "name": "finance_datapipe",
+      "summary": "FinanceDatapipe: Finance Datapipe",
+      "data": {
+        "name": "Finance Datapipe",
+        "description": "Registry-driven pipeline turning repositories into inspected, resonating twin assets with declarative edge deployment plans.",
+        "policy": {
+          "allowed_hosts": {
+            "github": [
+              "github.com",
+              "www.github.com"
+            ],
+            "gitlab": [
+              "gitlab.com",
+              "www.gitlab.com"
+            ],
+            "huggingface": [
+              "huggingface.co",
+              "www.huggingface.co"
+            ],
+            "radicle": [
+              "radicle.xyz",
+              "app.radicle.xyz"
+            ],
+            "self_hosted": []
+          },
+          "allowed_self_hosted_suffixes": [
+            ".internal",
+            ".local",
+            ".corp"
+          ]
+        },
+        "entity": {
+          "entity_name": "EU-UNION-AI-PACT",
+          "lei": "529900-EU-UNION-AI-PACT",
+          "duns": "",
+          "pic": "999999999"
+        },
+        "public_ip": "127.0.0.1",
+        "dns_provider": "sslip.io"
+      }
+    },
+    {
       "name": "htktc_portal_mesh",
       "summary": "PortalMesh: 31/31 synced, 0 isolations",
       "data": {
