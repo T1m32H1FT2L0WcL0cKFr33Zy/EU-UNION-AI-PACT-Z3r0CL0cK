@@ -27,7 +27,9 @@ def write_tool_scripts(registry: Registry, out_dir: Path) -> list[Path]:
     written: list[Path] = []
     for tool in registry.tools:
         path = tools_dir / f"{tool.slug}.sh"
-        guarded_write(path, StubAgent(tool).deploy_script(), f"deploygen:tool_script:{tool.slug}", "deploygen")
+        guarded_write(
+            path, StubAgent(tool).deploy_script(), f"deploygen:tool_script:{tool.slug}", "deploygen"
+        )
         path.chmod(0o755)
         written.append(path)
     return written

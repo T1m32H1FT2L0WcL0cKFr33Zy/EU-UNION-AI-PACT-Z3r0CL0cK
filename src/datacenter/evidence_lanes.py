@@ -54,8 +54,13 @@ class Evidence:
     def fingerprint(self) -> str:
         """Stabiler Hash über den Nachweis (fälschungssicher)."""
         canonical = json.dumps(
-            {"id": self.evidence_id, "url": self.source_url,
-             "at": self.observed_at, "payload": self.payload, "w": self.weight},
+            {
+                "id": self.evidence_id,
+                "url": self.source_url,
+                "at": self.observed_at,
+                "payload": self.payload,
+                "w": self.weight,
+            },
             sort_keys=True,
             ensure_ascii=False,
         )
@@ -71,9 +76,7 @@ class Assertion:
     predicate: str  # z. B. "has_capacity_gw"
     value: Any
     evidence: list[Evidence] = field(default_factory=list)
-    created_at: str = field(
-        default_factory=lambda: datetime.now(timezone.utc).isoformat()
-    )
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
 
     def evidence_score(self) -> float:
         """Evidence-Score: gewichtete Summe der Nachweise, gedeckelt bei 1.0.
@@ -141,12 +144,18 @@ class EvidenceLanes:
 
         if assertion.evidence_score() >= self.true_threshold:
             self._true_lane[assertion.assertion_id] = assertion
-            self._trace("true_lane_upsert", assertion.assertion_id,
-                        f"score={assertion.evidence_score():.2f}")
+            self._trace(
+                "true_lane_upsert",
+                assertion.assertion_id,
+                f"score={assertion.evidence_score():.2f}",
+            )
             return True
 
-        self._trace("evidence_only", assertion.assertion_id,
-                    f"score={assertion.evidence_score():.2f} < {self.true_threshold}")
+        self._trace(
+            "evidence_only",
+            assertion.assertion_id,
+            f"score={assertion.evidence_score():.2f} < {self.true_threshold}",
+        )
         return False
 
     def true_state(self) -> dict[str, Assertion]:
@@ -171,8 +180,7 @@ class EvidenceLanes:
             "evidence_lane": len(self._evidence_lane),
             "trace_lane": len(self._trace_lane),
             "avg_evidence_score": (
-                sum(a.evidence_score() for a in self._true_lane.values())
-                / len(self._true_lane)
+                sum(a.evidence_score() for a in self._true_lane.values()) / len(self._true_lane)
                 if self._true_lane
                 else 0.0
             ),
@@ -209,17 +217,19 @@ def main() -> None:
     )
     accepted = lanes.submit(assertion)
 
-    print(_json.dumps(
-        {
-            "accepted_into_true_lane": accepted,
-            "evidence_score": assertion.evidence_score(),
-            "proof_hash": assertion.proof_hash(),
-            "provenance_chain": assertion.provenance_chain(),
-            "lanes": lanes.stats(),
-        },
-        indent=2,
-        ensure_ascii=False,
-    ))
+    print(
+        _json.dumps(
+            {
+                "accepted_into_true_lane": accepted,
+                "evidence_score": assertion.evidence_score(),
+                "proof_hash": assertion.proof_hash(),
+                "provenance_chain": assertion.provenance_chain(),
+                "lanes": lanes.stats(),
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":

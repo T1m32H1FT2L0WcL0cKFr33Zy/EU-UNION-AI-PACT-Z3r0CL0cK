@@ -47,6 +47,10 @@ EXCLUDED_DIRS = frozenset(
         "node_modules",
         ".venv",
         "work",
+        # Append-only runtime logs (e.g. write_guard_audit.jsonl) change on
+        # every run; indexing them would prevent --check from ever reaching a
+        # fixed point. Mirrors the provenance tool's exclusion.
+        "logs",
     }
 )
 
@@ -204,9 +208,7 @@ def _gitignored_files(root: Path) -> frozenset[str]:
         )
     except (OSError, subprocess.CalledProcessError):
         return frozenset()
-    return frozenset(
-        entry for entry in result.stdout.split("\0") if entry
-    )
+    return frozenset(entry for entry in result.stdout.split("\0") if entry)
 
 
 def _iter_files(root: Path) -> list[Path]:

@@ -92,6 +92,8 @@ class EUActSovereigntyCheck:
             ".pytest_cache",
             ".ruff_cache",
             "tests",
+            # Third-party sibling-repo snapshots are not project code.
+            "archives",
         }
         for py_file in self.project_root.rglob("*.py"):
             if py_file.name == "eu_act_check.py":

@@ -11,7 +11,7 @@ atomares Settlement auf der DLT-Ebene ausgeführt werden.
 
 Unterstützte Nachrichten:
     - pacs.008.001.08  (FIToFICstmrCdtTrf)  — Interbank-Kundenüberweisung
-    - camt.050.001.05  (LqdtyTrf)           — Liquiditätsübertragung (T2 <-> T2S)
+    - camt.050.001.05  (LqdtyTrf)           — Liquiditätsübertragung (T2 <-> TARGET2-Securities)
 
 Nur die Python-Standardbibliothek (xml.etree.ElementTree) wird verwendet.
 """
@@ -23,7 +23,6 @@ from dataclasses import dataclass, field
 from datetime import datetime
 from decimal import Decimal
 from typing import Any
-
 
 # ---------------------------------------------------------------------------
 # Namespace-Konstanten
@@ -133,9 +132,7 @@ def _find_text(element: ET.Element, path: str) -> str | None:
     for part in path.split("/"):
         if current is None:
             return None
-        current = next(
-            (child for child in current if _localname(child.tag) == part), None
-        )
+        current = next((child for child in current if _localname(child.tag) == part), None)
     if current is None or current.text is None:
         return None
     return current.text.strip()
@@ -180,9 +177,7 @@ class ISO20022Parser:
     def parse_pacs008(cls, xml: str) -> PaymentInstruction:
         """Parst eine pacs.008.001.08-Nachricht (FIToFICstmrCdtTrf)."""
         root = cls._root(xml)
-        cdt = next(
-            (el for el in root.iter() if _localname(el.tag) == "CdtTrfTxInf"), None
-        )
+        cdt = next((el for el in root.iter() if _localname(el.tag) == "CdtTrfTxInf"), None)
         if cdt is None:
             raise ISO20022ParseError("pacs.008: <CdtTrfTxInf> fehlt.")
         # GrpHdr ist Kind von FIToFICstmrCdtTrf (nicht von Document)
@@ -197,7 +192,10 @@ class ISO20022Parser:
         if amount_node is None:
             raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> fehlt.")
 
-        amount = Decimal(amount_node.text.strip())
+        amount_text = (amount_node.text or "").strip()
+        if not amount_text:
+            raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> ist leer.")
+        amount = Decimal(amount_text)
         currency = amount_node.get("Ccy", "")
 
         return PaymentInstruction(
@@ -220,19 +218,18 @@ class ISO20022Parser:
     def parse_camt050(cls, xml: str) -> LiquidityTransfer:
         """Parst eine camt.050.001.05-Nachricht (LqdtyTrf)."""
         root = cls._root(xml)
-        lqd = next(
-            (el for el in root.iter() if _localname(el.tag) == "LqdtyTrf"), None
-        )
+        lqd = next((el for el in root.iter() if _localname(el.tag) == "LqdtyTrf"), None)
         if lqd is None:
             raise ISO20022ParseError("camt.050: <LqdtyTrf> fehlt.")
 
-        amt_node = next(
-            (el for el in lqd.iter() if _localname(el.tag) == "Amt"), None
-        )
+        amt_node = next((el for el in lqd.iter() if _localname(el.tag) == "Amt"), None)
         if amt_node is None:
             raise ISO20022ParseError("camt.050: <Amt> fehlt.")
 
-        amount = Decimal(amt_node.text.strip())
+        amount_text = (amt_node.text or "").strip()
+        if not amount_text:
+            raise ISO20022ParseError("camt.050: <Amt> ist leer.")
+        amount = Decimal(amount_text)
         currency = amt_node.get("WthCcy", "")
 
         return LiquidityTransfer(
@@ -258,9 +255,7 @@ class ISO20022Parser:
             return cls.parse_pacs008(xml)
         if ns == CAMT_050_NS or doc_tag == "LqdtyTrf":
             return cls.parse_camt050(xml)
-        raise ISO20022ParseError(
-            f"Unbekannter ISO 20022-Nachrichtentyp: {ns or doc_tag}"
-        )
+        raise ISO20022ParseError(f"Unbekannter ISO 20022-Nachrichtentyp: {ns or doc_tag}")
 
 
 def main() -> None:

@@ -828,7 +828,7 @@ graph BT
         L1A["EZB Pontes (DvP)"]
         L1B["Hyperledger Besu"]
         L1C["Canton Network"]
-        L1D["T2S / T2 (Zentralbankgeld)"]
+        L1D["TARGET2-Securities / T2 (Zentralbankgeld)"]
     end
     L1 --> L2 --> L3 --> L4 --> L5
 ```
@@ -838,7 +838,7 @@ graph BT
 | Institution | Rolle | Kern-Systeme | Schnittstellen |
 |-------------|-------|--------------|----------------|
 | **DTCC** (US) | Post-Trade / Clearing | DTC (CSD), NSCC (CCP Equities), FICC (CCP Fixed Income) | ACATS, ALERT, ClaimConnect, FICC Risk |
-| **EZB** (EU) | Zentralbank-Abwicklung | T2 (RTGS), T2S (Wertpapiere), TIPS (Instant), ECMS (Collateral) | ESMIG, NSP (SWIFT/SIA-Colt), ISO 20022 |
+| **EZB** (EU) | Zentralbank-Abwicklung | T2 (RTGS), TARGET2-Securities (Wertpapiere), TIPS (Instant), ECMS (Collateral) | ESMIG, NSP (SWIFT/SIA-Colt), ISO 20022 |
 | **BIS** (Global) | Cross-Border / Innovation | Project Nexus, Mariana/Agorá (wCBDC), Tourbillon | REST/JSON + ISO 20022, FX Quotes |
 | **Fed** (US) | Nationale Zentralbank | FedLine, FedNow, HSM | FedNow API |
 | **Bundesbank** (DE) | Nationale Zentralbank | ExtraNet, TARGET2 | ESMIG, SIA |
@@ -1140,21 +1140,21 @@ EU-UNION-AI-PACT). Vollständig in `src/exascale/namespace_tiers.py`.
 
 | Tier | Titel | Beispiele |
 |------|-------|-----------|
-| T1 | DHT & Consistent Hashing | IPFS, Libp2p, Kademlia, Chord, CAN, Pastry, Tapestry |
-| T2 | Content-Addressed Storage | IPFS Core/Cluster, Filecoin, Arweave, Ceph, SeaweedFS |
-| T3 | Distributed Key-Value | Cassandra, DynamoDB, S3, Riak, HBase, Bigtable |
-| T4 | Blockchain / Merkle | Ethereum, Bitcoin, Polkadot, Tezos |
-| T5 | Hierarchical Namespace | IPLD, HAMT, ZooKeeper, etcd, Consul |
-| T6 | Sparse Address Space | LevelDB, RocksDB, LMDB, BadgerDB, SQLite |
-| T7 | Graph Storage | HugeGraph, JanusGraph, TigerGraph, Neo4j, dgraph |
-| T8 | Multi-Tier Caching | Ceph, Alluxio, Varnish, Memcached, Redis |
-| T9 | Blockchain Storage | Filecoin-spec, Swarm, Sia, Storj |
-| T10 | P2P Networks | Libp2p, GnuNet, Syncthing, BitTorrent DHT, ZeroNet |
-| T11 | Time-Series / Append-Only | InfluxDB, TimescaleDB, Kafka, Pulsar, EventStoreDB |
-| T12 | Vector Databases | Milvus, Qdrant, Weaviate, Vespa, OpenSearch |
-| T13 | Distributed Compute | Spark, Flink, Dask, Ray |
-| T14 | Virtualization | QEMU, Xen, KVM, LVM2 |
-| T15 | Immutable / LSM | RocksDB, LevelDB, BadgerDB, WAL |
+| Tier 1 | DHT & Consistent Hashing | IPFS, Libp2p, Kademlia, Chord, CAN, Pastry, Tapestry |
+| Tier 2 | Content-Addressed Storage | IPFS Core/Cluster, Filecoin, Arweave, Ceph, SeaweedFS |
+| Tier 3 | Distributed Key-Value | Cassandra, DynamoDB, S3, Riak, HBase, Bigtable |
+| Tier 4 | Blockchain / Merkle | Ethereum, Bitcoin, Polkadot, Tezos |
+| Tier 5 | Hierarchical Namespace | IPLD, HAMT, ZooKeeper, etcd, Consul |
+| Tier 6 | Sparse Address Space | LevelDB, RocksDB, LMDB, BadgerDB, SQLite |
+| Tier 7 | Graph Storage | HugeGraph, JanusGraph, TigerGraph, Neo4j, dgraph |
+| Tier 8 | Multi-Tier Caching | Ceph, Alluxio, Varnish, Memcached, Redis |
+| Tier 9 | Blockchain Storage | Filecoin-spec, Swarm, Sia, Storj |
+| Tier 10 | P2P Networks | Libp2p, GnuNet, Syncthing, BitTorrent DHT, ZeroNet |
+| Tier 11 | Time-Series / Append-Only | InfluxDB, TimescaleDB, Kafka, Pulsar, EventStoreDB |
+| Tier 12 | Vector Databases | Milvus, Qdrant, Weaviate, Vespa, OpenSearch |
+| Tier 13 | Distributed Compute | Spark, Flink, Dask, Ray |
+| Tier 14 | Virtualization | QEMU, Xen, KVM, LVM2 |
+| Tier 15 | Immutable / LSM | RocksDB, LevelDB, BadgerDB, WAL |
 
 ### 8-Layer Quick-Reference-Stack (true Exascale)
 

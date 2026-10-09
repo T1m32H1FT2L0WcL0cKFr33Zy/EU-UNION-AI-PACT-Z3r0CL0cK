@@ -69,7 +69,7 @@ _CORE_LEDGER = StackLayerSpec(
         StackComponent(
             name="EZB Pontes",
             framework="EZB Pontes (seit Sept. 2026)",
-            function="Kopplung von DLT mit TARGET2/T2S für atomares DvP",
+            function="Kopplung von DLT mit TARGET2/TARGET2-Securities für atomares DvP",
             url="https://www.ecb.europa.eu/",
         ),
         StackComponent(
@@ -91,8 +91,8 @@ _CORE_LEDGER = StackLayerSpec(
             url="https://www.canton.network/",
         ),
         StackComponent(
-            name="T2S",
-            framework="TARGET2-Securities",
+            name="TARGET2-Securities",
+            framework="TARGET2-Securities (EZB)",
             function="Wertpapierabwicklung in Zentralbankgeld (europäisches DTC)",
             url="https://www.ecb.europa.eu/paym/target/html/",
         ),
@@ -261,7 +261,7 @@ class UniversalOpenComplianceStack:
 
     def all_layers(self) -> list[StackLayerSpec]:
         """Alle Schichten in der Reihenfolge von unten (1) nach oben (5)."""
-        return [self._layers[l] for l in sorted(self._layers)]
+        return [self._layers[layer_key] for layer_key in sorted(self._layers)]
 
     def components(self, layer: StackLayer | int) -> list[StackComponent]:
         """Alle Komponenten einer Schicht."""

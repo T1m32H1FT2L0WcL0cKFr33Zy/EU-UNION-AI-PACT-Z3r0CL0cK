@@ -59,7 +59,9 @@ def _write_complete_html(docs_dir: Path, report: dict[str, Any]) -> None:
 </body>
 </html>
 """
-    guarded_write(docs_dir / "complete.html", content, "build_complete:complete_html", "build_complete")
+    guarded_write(
+        docs_dir / "complete.html", content, "build_complete:complete_html", "build_complete"
+    )
 
 
 def _write_audit_html(docs_dir: Path, report: dict[str, Any]) -> None:
@@ -143,7 +145,9 @@ Generated at {_now()}.
 - Secret values are never serialised; only configured flags and file names are stored.
 - All content is modelled as typed, serialisable dataclasses.
 """
-    guarded_write(docs_dir / "source_manifest.md", content, "build_complete:source_manifest", "build_complete")
+    guarded_write(
+        docs_dir / "source_manifest.md", content, "build_complete:source_manifest", "build_complete"
+    )
 
 
 def _write_decision_log(logs_dir: Path) -> None:
@@ -189,7 +193,9 @@ Last updated: {_now()}.
      `tools/health_check.py --json` executed.
 """
     logs_dir.mkdir(parents=True, exist_ok=True)
-    guarded_write(logs_dir / "decision_log.md", content, "build_complete:decision_log", "build_complete")
+    guarded_write(
+        logs_dir / "decision_log.md", content, "build_complete:decision_log", "build_complete"
+    )
 
 
 def _sync_deploy_index(project_root: Path) -> None:

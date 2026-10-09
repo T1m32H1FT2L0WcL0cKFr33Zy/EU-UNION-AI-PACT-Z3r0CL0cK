@@ -62,16 +62,20 @@ class ProjectNode:
     title: str
     content: str = ""
     version: int = 1
-    created_at: str = field(
-        default_factory=lambda: datetime.now(timezone.utc).isoformat()
-    )
+    created_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     attributes: dict[str, Any] = field(default_factory=dict)
 
     def fingerprint(self) -> str:
         """Stabiler Hash über Inhalt und Version (Digital Thread)."""
         canonical = json.dumps(
-            {"id": self.node_id, "kind": self.kind.value, "layer": self.layer.value,
-             "title": self.title, "content": self.content, "v": self.version},
+            {
+                "id": self.node_id,
+                "kind": self.kind.value,
+                "layer": self.layer.value,
+                "title": self.title,
+                "content": self.content,
+                "v": self.version,
+            },
             sort_keys=True,
             ensure_ascii=False,
         )
@@ -177,16 +181,27 @@ def main() -> None:
     import json as _json
 
     pm = ProjectModel("EU-UNION-AI-PACT")
-    idea = ProjectNode("n-idea", NodeKind.CONCEPT, Layer.L0_INTENT,
-                       "Governance-first Finance-Stack für die EU")
-    rule = ProjectNode("n-rule", NodeKind.RULE, Layer.L1_SEMANTIC_MODEL,
-                       "Alle Finanzdaten unterliegen DORA/GDPR-Gates")
-    spec = ProjectNode("n-spec", NodeKind.ARTIFACT, Layer.L2A_DOCUMENTATION,
-                       "MVP-Spezifikation: Compliance-Pipeline")
-    code = ProjectNode("n-code", NodeKind.ARTIFACT, Layer.L2C_ENGINEERING,
-                       "src/compliance/open_compliance")
-    deploy = ProjectNode("n-deploy", NodeKind.ARTIFACT, Layer.L4_PRODUCTION,
-                         "Deployment + Monitoring")
+    idea = ProjectNode(
+        "n-idea", NodeKind.CONCEPT, Layer.L0_INTENT, "Governance-first Finance-Stack für die EU"
+    )
+    rule = ProjectNode(
+        "n-rule",
+        NodeKind.RULE,
+        Layer.L1_SEMANTIC_MODEL,
+        "Alle Finanzdaten unterliegen DORA/GDPR-Gates",
+    )
+    spec = ProjectNode(
+        "n-spec",
+        NodeKind.ARTIFACT,
+        Layer.L2A_DOCUMENTATION,
+        "MVP-Spezifikation: Compliance-Pipeline",
+    )
+    code = ProjectNode(
+        "n-code", NodeKind.ARTIFACT, Layer.L2C_ENGINEERING, "src/compliance/open_compliance"
+    )
+    deploy = ProjectNode(
+        "n-deploy", NodeKind.ARTIFACT, Layer.L4_PRODUCTION, "Deployment + Monitoring"
+    )
     for n in (idea, rule, spec, code, deploy):
         pm.add_node(n)
     pm.link("n-idea", "n-rule", "refines")
@@ -194,16 +209,18 @@ def main() -> None:
     pm.link("n-spec", "n-code", "implements")
     pm.link("n-code", "n-deploy", "deploys")
 
-    print(_json.dumps(
-        {
-            "stats": pm.stats(),
-            "trace_deploy": [n.title for n in pm.trace("n-deploy")],
-            "impact_idea": [n.title for n in pm.impact("n-idea")],
-            "digital_thread_deploy": pm.digital_thread("n-deploy"),
-        },
-        indent=2,
-        ensure_ascii=False,
-    ))
+    print(
+        _json.dumps(
+            {
+                "stats": pm.stats(),
+                "trace_deploy": [n.title for n in pm.trace("n-deploy")],
+                "impact_idea": [n.title for n in pm.impact("n-idea")],
+                "digital_thread_deploy": pm.digital_thread("n-deploy"),
+            },
+            indent=2,
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":

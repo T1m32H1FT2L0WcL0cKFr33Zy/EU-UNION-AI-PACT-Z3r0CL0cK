@@ -57,10 +57,7 @@ def _is_valid_isin(value: str) -> bool:
     if not _ISIN_RE.match(value):
         return False
     # Luhn-Check über alle 12 Zeichen (inkl. Checkziffer)
-    digits = [
-        int(d)
-        for d in "".join(str(ord(c) - 55) if c.isalpha() else c for c in value)
-    ]
+    digits = [int(d) for d in "".join(str(ord(c) - 55) if c.isalpha() else c for c in value)]
     total = 0
     for i, d in enumerate(reversed(digits)):
         if i % 2 == 1:

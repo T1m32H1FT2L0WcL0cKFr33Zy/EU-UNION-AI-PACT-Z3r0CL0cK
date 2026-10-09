@@ -65,7 +65,8 @@ def test_default_audit_on_repo() -> None:
     assert worst not in (Severity.BLOCKER, Severity.HIGH)
     # Known documented gaps are reported as findings.
     rule_ids = {f.rule_id for f in report.findings}
-    assert "PROC-ci" in rule_ids  # no CI on the repo
+    # CI now exists (.github/workflows/quality-gate.yml), so PROC-ci must NOT fire.
+    assert "PROC-ci" not in rule_ids
     assert "A2-deploy-agent" in rule_ids  # DeployAgent intentionally not registered
     assert "A9-rotation" in rule_ids  # MONEYFLUSS non-viability documented
 
