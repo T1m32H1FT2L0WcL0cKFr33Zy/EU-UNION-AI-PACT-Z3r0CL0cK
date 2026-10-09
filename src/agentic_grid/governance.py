@@ -106,9 +106,7 @@ class GridGovernance:
         ``UNAUTHORIZED_ATTEMPT`` and the process is terminated (§2).
         """
         try:
-            return self.control_plane.execute(
-                tool_name, action, input_summary, context or {}
-            )
+            return self.control_plane.execute(tool_name, action, input_summary, context or {})
         except PermissionError as exc:
             self._log_unauthorized(tool_name, str(exc))
             self.terminate(str(exc))
