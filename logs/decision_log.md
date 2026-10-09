@@ -1,6 +1,6 @@
 # Decision Log
 
-Last updated: 2026-10-09T21:02:29.316151+00:00.
+Last updated: 2026-10-09T21:14:52.007390+00:00.
 
 1. **Consolidate child deliverables**
    - Merged `premium_glob_concept`, `eu_trading_dashboard` and `ma_tis_zeptar`
@@ -37,3 +37,12 @@ Last updated: 2026-10-09T21:02:29.316151+00:00.
 6. **Validation**
    - `pytest`, `ruff check/format`, `mypy src`, `eu_act_check.py` and
      `tools/health_check.py --json` executed.
+
+7. **Regenerate HCR-FA core reference anchor (2026-10-09)**
+   - Excluded `archives/` (archived sibling-repo snapshots) from the
+     `eu_act_check.py` sovereignty scan: the archived historical records
+     contain benign pattern matches (e.g. a tensor-operations tutorial,
+     a base64 blob in get-pip.py) that are not runtime code.
+   - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
+     6fcb70a33baa2b61069ea011ba01c4df73a46a2ca0a15daa756d8bb9b237b16d),
+     per REFERENCE_ANCHOR.md section 3.4.

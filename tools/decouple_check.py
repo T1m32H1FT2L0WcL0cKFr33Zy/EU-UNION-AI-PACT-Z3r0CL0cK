@@ -22,6 +22,10 @@ ALLOWLISTED_PATHS = frozenset(
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
     "README.md",  # Documentation: Institutionen-Mapping / Tech-Stack references.
+    # Sibling-archive documentation echoes archived repo names (historical record).
+    "docs/sibling_repos.md",
+    "docs/sibling_repos_manifest.json",
+    "deploy_complete/sibling_repos.html",
 }
 )
 # Historical scopes that legitimately contain retired-partner references.
