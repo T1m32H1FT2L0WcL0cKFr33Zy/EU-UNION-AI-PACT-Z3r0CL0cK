@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-AFF974E8BE47",
-  "merkle_root": "aff974e8be47959ff825facc2170d36ce2e4331c513e243e45a686a5d281871f",
+  "production_id": "EUU-DP-20261009-26331473BEE8",
+  "merkle_root": "26331473bee810e889891a1a979881961addcb9c57617222df8f968d82525da9",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -34,8 +34,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 323,
-      "sha256": "194b6fee09bac35fff207a723bcd079f619295f3a7d8ba881b20113607e24fac"
+      "bytes": 338,
+      "sha256": "fa5937b1f115c842f5d2bfba366efb158658ebdb60ea96ffd50648f23ea122b8"
     },
     {
       "path": "<3LICENSE",
@@ -995,7 +995,7 @@
     {
       "path": "deploy_complete/index.html",
       "bytes": 3906,
-      "sha256": "1d4e104c5be27c6e24c496cc785d9c734f49b23be2a0cdef64432466a796cc9e"
+      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412"
     },
     {
       "path": "deploy_complete/ma_tis_zeptar.html",
@@ -1006,6 +1006,11 @@
       "path": "deploy_complete/premium_glob.html",
       "bytes": 18206,
       "sha256": "b40266f2f1d2cb6e22cd4d52a1d091f8d82e85c6d2c563a897357798b7cf5eaf"
+    },
+    {
+      "path": "deploy_complete/xgraph_door_preview.html",
+      "bytes": 10593,
+      "sha256": "27806752fa09764ca7053acd2a4a56546c93b1d60b44ba187fd002a16a38d0a1"
     },
     {
       "path": "deploy_complete/zeptar.html",
@@ -1029,8 +1034,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 54706,
-      "sha256": "158dec0425f6780ccfd8de4fe845f4b888f6b0fd73132b39f1509613afdd23a1"
+      "bytes": 55979,
+      "sha256": "a89229512ce11c16c6e6ed0ab1d9863da86327b2a2d0e19d999d3b8b5842808a"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -1105,7 +1110,7 @@
     {
       "path": "docs/audit.html",
       "bytes": 4183,
-      "sha256": "49c7846699e96ea9996ad718bd6b9d9f926e83d5fbd6a36ebb2d6b385bbb3fdc"
+      "sha256": "74822d42020ba56a8ebe5eaefeab3e3c39e1c248f35f2c9a6ce0c591fafcfb4a"
     },
     {
       "path": "docs/audit_system/AUDIT_REPORT_2026-09-24.md",
@@ -1125,7 +1130,7 @@
     {
       "path": "docs/complete.html",
       "bytes": 3906,
-      "sha256": "1d4e104c5be27c6e24c496cc785d9c734f49b23be2a0cdef64432466a796cc9e"
+      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412"
     },
     {
       "path": "docs/convergence_index.json",
@@ -1139,8 +1144,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 4683749,
-      "sha256": "ab65afe340e8a462261abd6d7a7277fe678619ad8732bcadc697d9c88bc49e48"
+      "bytes": 4734631,
+      "sha256": "e5d3f7004e02f8a0aa27692045df3528993646e84808b44b68988bc4f4f1e5c7"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -1165,7 +1170,7 @@
     {
       "path": "docs/source_manifest.md",
       "bytes": 2351,
-      "sha256": "569a2142529a31e617bee5398321db68902594b08b9cc080d771b34b6683db31"
+      "sha256": "3be11e3951c951b4b98891b94f9cf82ad5f3cd02f362398459939873a827a4a4"
     },
     {
       "path": "docs/tinkerbell/README.md",
@@ -1570,7 +1575,7 @@
     {
       "path": "logs/decision_log.md",
       "bytes": 1999,
-      "sha256": "1d74c5be1f165fab8f7b632f777e5c303fe9a89476c32d32685f1c996870d7c3"
+      "sha256": "c398d075f41ba5b6b6f7bf09c0e67ab0b20b5af72ccc40f41c113fb36e326cdd"
     },
     {
       "path": "logs/grid_run_final.log",
@@ -1659,8 +1664,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1239,
-      "sha256": "f65cf7724828716e6f88a28994f8139dbcf6522ff4439b239d84d4d93d66b0bc"
+      "bytes": 1317,
+      "sha256": "2fd104b9a88f546115b139a6c3b4f3868a7f02274c7ec2ead9a329076063c48c"
     },
     {
       "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
@@ -1931,6 +1936,11 @@
       "path": "research/datasets/open_banking_catalog_777.json",
       "bytes": 1265963,
       "sha256": "91f3c0d2a021623f4845d8e5dfaebf6162ddd6f49d5f4f9100e43f0bdede39d3"
+    },
+    {
+      "path": "scripts/render_xgraph_video.py",
+      "bytes": 3121,
+      "sha256": "8931902e781e55f644f9ea0d0d965636ab58c6bb706da82ba68b6540c3bd17da"
     },
     {
       "path": "server.py",
@@ -2563,6 +2573,71 @@
       "sha256": "318e040630f373c0a8ba7cce74cb1ccfd24b3a6680b6401be69f8821d64353a8"
     },
     {
+      "path": "src/xgraph_video/__init__.py",
+      "bytes": 1068,
+      "sha256": "d736920b6de8784ba26e144aa8f785a0d53512b97dbb6854d07b217c8588a94b"
+    },
+    {
+      "path": "src/xgraph_video/cli.py",
+      "bytes": 3495,
+      "sha256": "14913e5f255b522b3db3064b6040120aae7978eb368f7bf3bf50c9d28b23bfd4"
+    },
+    {
+      "path": "src/xgraph_video/door_state.py",
+      "bytes": 2117,
+      "sha256": "ad5e019351f731d2a7ec0b382c08d6a709cb42ce6818c39e258cc1aea550f24c"
+    },
+    {
+      "path": "src/xgraph_video/easing.py",
+      "bytes": 1278,
+      "sha256": "ca9c899d9ccfaebe89e0c90bbd873bac3feec5047e4735fb29f666a709a51c22"
+    },
+    {
+      "path": "src/xgraph_video/effects.py",
+      "bytes": 7455,
+      "sha256": "42c86392e58d98511d4d29aedeadff33ec36551f14871451026af5ad3caff445"
+    },
+    {
+      "path": "src/xgraph_video/encoder.py",
+      "bytes": 2235,
+      "sha256": "8a6fa60d09b1d7460f7fff06f110c85eb978cad3ec524aaf12883bae16f16566"
+    },
+    {
+      "path": "src/xgraph_video/engine.py",
+      "bytes": 5171,
+      "sha256": "fcbd196b8a3329f8b83192fe0a9035659b628fe274c2a6e776009f7a9601667d"
+    },
+    {
+      "path": "src/xgraph_video/renderer.py",
+      "bytes": 14299,
+      "sha256": "8f3f5904f12bf2532e1ee8104a8e2a9f657f6aff6481e5a7c1bc43935ff90d07"
+    },
+    {
+      "path": "src/xgraph_video/sampler.py",
+      "bytes": 3749,
+      "sha256": "829cec5b125c553d4a5a4dbc3d7d7d34dddd720c4d5ff526c254d97345bbc65a"
+    },
+    {
+      "path": "src/xgraph_video/srt.py",
+      "bytes": 1371,
+      "sha256": "7f3f073939e7ef497db26abfa8e969b5abd3d8ac9df3667144107d0f21dd5538"
+    },
+    {
+      "path": "src/xgraph_video/time_mapper.py",
+      "bytes": 891,
+      "sha256": "7ac0636a1e6c55b8569ff5af2e413be244c7e177a18effe1a4f413c5482e6438"
+    },
+    {
+      "path": "src/xgraph_video/timeline.py",
+      "bytes": 824,
+      "sha256": "88a9a17ca2df7a170b9fd118a8016a354edd9aac755189672477a17db1521234"
+    },
+    {
+      "path": "src/xgraph_video/xgraph.py",
+      "bytes": 2392,
+      "sha256": "36173df8db656bbb0ef45c3c90d4d5e4ea3d089f18b9ed175c83fb3454c38880"
+    },
+    {
       "path": "tests/__init__.py",
       "bytes": 56,
       "sha256": "f4b719d4d990e38845a075d6a041d95ffe41e0fec957d030f6b50a33d7f351a4"
@@ -2656,6 +2731,11 @@
       "path": "tests/test_tinkerbell_proof.py",
       "bytes": 11081,
       "sha256": "f66a9bf385071edd3c4b4a9e88e94f3e68fab46e77c0b502d2354a0d658d1424"
+    },
+    {
+      "path": "tests/test_xgraph_video.py",
+      "bytes": 4992,
+      "sha256": "cfa31f3f9788c6d55e050e9afdaaaf86b1562e01f1d3e4d4f0f12d3a58f46db5"
     },
     {
       "path": "tests/test_zeptar.py",

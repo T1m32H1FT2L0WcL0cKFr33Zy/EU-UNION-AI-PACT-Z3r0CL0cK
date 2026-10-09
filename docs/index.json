@@ -1,22 +1,22 @@
 {
-  "root": "12",
+  "root": "19",
   "generated_by": "tools/index_builder.py",
-  "files": 545,
+  "files": 561,
   "binary_files": 27,
-  "lines": 227063,
-  "code_lines": 205567,
-  "blank_lines": 21496,
-  "blocks": 20179,
-  "words": 829402,
-  "characters": 9543763,
-  "bytes": 12569311,
+  "lines": 228831,
+  "code_lines": 207089,
+  "blank_lines": 21742,
+  "blocks": 20393,
+  "words": 835793,
+  "characters": 9608812,
+  "bytes": 12634455,
   "by_category": {
     "root": {
-      "files": 166,
-      "lines": 128796,
-      "blocks": 9691,
-      "words": 371299,
-      "bytes": 4823164
+      "files": 180,
+      "lines": 130196,
+      "blocks": 9879,
+      "words": 376163,
+      "bytes": 4872723
     },
     "concept-corpus": {
       "files": 51,
@@ -54,11 +54,11 @@
       "bytes": 136684
     },
     "tests": {
-      "files": 20,
-      "lines": 3080,
-      "blocks": 447,
-      "words": 8868,
-      "bytes": 103973
+      "files": 21,
+      "lines": 3220,
+      "blocks": 470,
+      "words": 9266,
+      "bytes": 108965
     },
     "tooling": {
       "files": 15,
@@ -68,11 +68,11 @@
       "bytes": 69798
     },
     "deploy-pages": {
-      "files": 7,
-      "lines": 1840,
-      "blocks": 130,
-      "words": 5654,
-      "bytes": 65489
+      "files": 8,
+      "lines": 2068,
+      "blocks": 133,
+      "words": 6783,
+      "bytes": 76082
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -139,19 +139,19 @@
       "words": 242495,
       "bytes": 3904509
     },
+    ".py": {
+      "files": 234,
+      "lines": 28154,
+      "blocks": 3743,
+      "words": 91551,
+      "bytes": 986873
+    },
     ".md": {
       "files": 72,
       "lines": 27975,
       "blocks": 7204,
       "words": 147078,
       "bytes": 1488649
-    },
-    ".py": {
-      "files": 219,
-      "lines": 26619,
-      "blocks": 3532,
-      "words": 86297,
-      "bytes": 932415
     },
     ".txt": {
       "files": 10,
@@ -161,11 +161,11 @@
       "bytes": 1320772
     },
     ".html": {
-      "files": 35,
-      "lines": 22254,
-      "blocks": 1841,
-      "words": 184611,
-      "bytes": 1601188
+      "files": 36,
+      "lines": 22482,
+      "blocks": 1844,
+      "words": 185740,
+      "bytes": 1611781
     },
     ".sh": {
       "files": 105,
@@ -183,10 +183,10 @@
     },
     "<none>": {
       "files": 8,
-      "lines": 712,
+      "lines": 714,
       "blocks": 225,
-      "words": 3904,
-      "bytes": 38091
+      "words": 3906,
+      "bytes": 38106
     },
     ".yml": {
       "files": 12,
@@ -204,10 +204,10 @@
     },
     ".toml": {
       "files": 3,
-      "lines": 120,
+      "lines": 123,
       "blocks": 23,
-      "words": 213,
-      "bytes": 2575
+      "words": 219,
+      "bytes": 2653
     },
     ".tpl": {
       "files": 1,
@@ -339,7 +339,7 @@
     ],
     [
       "class",
-      4131
+      4151
     ],
     [
       "data",
@@ -347,15 +347,15 @@
     ],
     [
       "json",
-      3804
+      3813
     ],
     [
       "div",
-      3269
+      3275
     ],
     [
       "name",
-      3165
+      3177
     ],
     [
       "null",
@@ -371,11 +371,11 @@
     ],
     [
       "type",
-      2732
+      2739
     ],
     [
       "str",
-      2498
+      2545
     ],
     [
       "ist",
@@ -386,24 +386,28 @@
       2356
     ],
     [
+      "return",
+      2277
+    ],
+    [
       "status",
       2273
     ],
     [
-      "return",
-      2198
-    ],
-    [
       "src",
-      2073
+      2081
     ],
     [
       "import",
-      1914
+      1999
     ],
     [
       "ein",
       1909
+    ],
+    [
+      "def",
+      1889
     ],
     [
       "mit",
@@ -415,11 +419,7 @@
     ],
     [
       "true",
-      1827
-    ],
-    [
-      "def",
-      1809
+      1852
     ],
     [
       "account",
@@ -479,31 +479,31 @@
     ],
     [
       "system",
-      1315
+      1317
     ],
     [
       "log",
       1269
     ],
     [
+      "path",
+      1267
+    ],
+    [
       "evidence",
       1264
     ],
     [
-      "slice",
-      1255
+      "domain",
+      1258
     ],
     [
-      "domain",
-      1254
+      "slice",
+      1256
     ],
     [
       "html",
-      1246
-    ],
-    [
-      "path",
-      1226
+      1250
     ],
     [
       "jurisdiction",
@@ -514,8 +514,12 @@
       1200
     ],
     [
+      "text",
+      1194
+    ],
+    [
       "portal",
-      1179
+      1183
     ],
     [
       "risk_tier",
@@ -536,10 +540,6 @@
     [
       "corporate",
       1163
-    ],
-    [
-      "text",
-      1162
     ],
     [
       "tools",
@@ -1152,23 +1152,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 323,
-      "lines": 28,
-      "code_lines": 28,
+      "bytes": 338,
+      "lines": 30,
+      "code_lines": 30,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 37,
-      "unique_words": 31,
-      "characters": 323,
-      "sha256": "194b6fee09bac35fff207a723bcd079f619295f3a7d8ba881b20113607e24fac",
+      "words": 39,
+      "unique_words": 33,
+      "characters": 338,
+      "sha256": "fa5937b1f115c842f5d2bfba366efb158658ebdb60ea96ffd50648f23ea122b8",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 28,
-          "lines": 28,
-          "words": 37,
+          "end_line": 30,
+          "lines": 30,
+          "words": 39,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -15910,7 +15910,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "1d4e104c5be27c6e24c496cc785d9c734f49b23be2a0cdef64432466a796cc9e",
+      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412",
       "binary": false,
       "block_index": [
         {
@@ -16418,6 +16418,47 @@
           "lines": 5,
           "words": 5,
           "heading": "requestAnimationFrame(render);"
+        }
+      ]
+    },
+    {
+      "path": "deploy_complete/xgraph_door_preview.html",
+      "category": "deploy-pages",
+      "suffix": ".html",
+      "bytes": 10593,
+      "lines": 228,
+      "code_lines": 226,
+      "blank_lines": 2,
+      "blocks": 3,
+      "words": 1129,
+      "unique_words": 278,
+      "characters": 10581,
+      "sha256": "27806752fa09764ca7053acd2a4a56546c93b1d60b44ba187fd002a16a38d0a1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 76,
+          "lines": 76,
+          "words": 377,
+          "heading": "<!DOCTYPE html>"
+        },
+        {
+          "index": 2,
+          "start_line": 78,
+          "end_line": 102,
+          "lines": 25,
+          "words": 113,
+          "heading": "function evalCurve(keys, t) {"
+        },
+        {
+          "index": 3,
+          "start_line": 104,
+          "end_line": 228,
+          "lines": 125,
+          "words": 639,
+          "heading": "function drawFrame(rt) {"
         }
       ]
     },
@@ -18515,7 +18556,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "49c7846699e96ea9996ad718bd6b9d9f926e83d5fbd6a36ebb2d6b385bbb3fdc",
+      "sha256": "74822d42020ba56a8ebe5eaefeab3e3c39e1c248f35f2c9a6ce0c591fafcfb4a",
       "binary": false,
       "block_index": [
         {
@@ -18799,7 +18840,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "1d4e104c5be27c6e24c496cc785d9c734f49b23be2a0cdef64432466a796cc9e",
+      "sha256": "80ed7907236b07e70d5396d5767a0a15958eaa24be6ee45f2a29c9d4e5116412",
       "binary": false,
       "block_index": [
         {
@@ -20726,7 +20767,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "569a2142529a31e617bee5398321db68902594b08b9cc080d771b34b6683db31",
+      "sha256": "3be11e3951c951b4b98891b94f9cf82ad5f3cd02f362398459939873a827a4a4",
       "binary": false,
       "block_index": [
         {
@@ -20743,7 +20784,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T03:04:24.066624+00:00."
+          "heading": "Generated at 2026-10-09T03:06:08.528807+00:00."
         },
         {
           "index": 3,
@@ -27264,7 +27305,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "1d74c5be1f165fab8f7b632f777e5c303fe9a89476c32d32685f1c996870d7c3",
+      "sha256": "c398d075f41ba5b6b6f7bf09c0e67ab0b20b5af72ccc40f41c113fb36e326cdd",
       "binary": false,
       "block_index": [
         {
@@ -27281,7 +27322,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T03:04:24.066676+00:00."
+          "heading": "Last updated: 2026-10-09T03:06:08.528860+00:00."
         },
         {
           "index": 3,
@@ -77023,15 +77064,15 @@
       "path": "pyproject.toml",
       "category": "root",
       "suffix": ".toml",
-      "bytes": 1239,
-      "lines": 53,
-      "code_lines": 45,
+      "bytes": 1317,
+      "lines": 56,
+      "code_lines": 48,
       "blank_lines": 8,
       "blocks": 9,
-      "words": 99,
-      "unique_words": 75,
-      "characters": 1239,
-      "sha256": "f65cf7724828716e6f88a28994f8139dbcf6522ff4439b239d84d4d93d66b0bc",
+      "words": 105,
+      "unique_words": 79,
+      "characters": 1317,
+      "sha256": "2fd104b9a88f546115b139a6c3b4f3868a7f02274c7ec2ead9a329076063c48c",
       "binary": false,
       "block_index": [
         {
@@ -77045,63 +77086,63 @@
         {
           "index": 2,
           "start_line": 5,
-          "end_line": 23,
-          "lines": 19,
-          "words": 27,
+          "end_line": 25,
+          "lines": 21,
+          "words": 29,
           "heading": "[project]"
         },
         {
           "index": 3,
-          "start_line": 25,
-          "end_line": 26,
+          "start_line": 27,
+          "end_line": 28,
           "lines": 2,
           "words": 7,
           "heading": "[project.optional-dependencies]"
         },
         {
           "index": 4,
-          "start_line": 28,
-          "end_line": 31,
-          "lines": 4,
-          "words": 14,
+          "start_line": 30,
+          "end_line": 34,
+          "lines": 5,
+          "words": 18,
           "heading": "[project.scripts]"
         },
         {
           "index": 5,
-          "start_line": 33,
-          "end_line": 34,
+          "start_line": 36,
+          "end_line": 37,
           "lines": 2,
           "words": 6,
           "heading": "[tool.setuptools.packages.find]"
         },
         {
           "index": 6,
-          "start_line": 36,
-          "end_line": 39,
+          "start_line": 39,
+          "end_line": 42,
           "lines": 4,
           "words": 14,
           "heading": "[tool.pytest.ini_options]"
         },
         {
           "index": 7,
-          "start_line": 41,
-          "end_line": 43,
+          "start_line": 44,
+          "end_line": 46,
           "lines": 3,
           "words": 5,
           "heading": "[tool.ruff]"
         },
         {
           "index": 8,
-          "start_line": 45,
-          "end_line": 47,
+          "start_line": 48,
+          "end_line": 50,
           "lines": 3,
           "words": 11,
           "heading": "[tool.ruff.lint]"
         },
         {
           "index": 9,
-          "start_line": 49,
-          "end_line": 53,
+          "start_line": 52,
+          "end_line": 56,
           "lines": 5,
           "words": 9,
           "heading": "[tool.mypy]"
@@ -147469,6 +147510,167 @@
       ]
     },
     {
+      "path": "scripts/render_xgraph_video.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3121,
+      "lines": 106,
+      "code_lines": 87,
+      "blank_lines": 19,
+      "blocks": 18,
+      "words": 293,
+      "unique_words": 131,
+      "characters": 3120,
+      "sha256": "8931902e781e55f644f9ea0d0d965636ab58c6bb706da82ba68b6540c3bd17da",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 13,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 9,
+          "heading": "Usage:"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 9,
+          "lines": 3,
+          "words": 13,
+          "heading": "Writes MP4/WebM/GIF plus preview_spec.json (consumed verbatim by"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 15,
+          "lines": 3,
+          "words": 8,
+          "heading": "import argparse"
+        },
+        {
+          "index": 6,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 10,
+          "heading": "sys.path.insert(0, str(Path(__file__).resolve().parent.parent / \"src\"))"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 27,
+          "lines": 9,
+          "words": 18,
+          "heading": "from xgraph_video import (  # noqa: E402"
+        },
+        {
+          "index": 8,
+          "start_line": 29,
+          "end_line": 45,
+          "lines": 17,
+          "words": 43,
+          "heading": "# The 10 s / 60 fps remap from the design notes: creep in, slam through,"
+        },
+        {
+          "index": 9,
+          "start_line": 47,
+          "end_line": 52,
+          "lines": 6,
+          "words": 21,
+          "heading": "DEMO_CUES = ["
+        },
+        {
+          "index": 10,
+          "start_line": 55,
+          "end_line": 60,
+          "lines": 6,
+          "words": 33,
+          "heading": "def main() -> int:"
+        },
+        {
+          "index": 11,
+          "start_line": 62,
+          "end_line": 65,
+          "lines": 4,
+          "words": 6,
+          "heading": "if args.fast:"
+        },
+        {
+          "index": 12,
+          "start_line": 67,
+          "end_line": 71,
+          "lines": 5,
+          "words": 17,
+          "heading": "sampler = Sampler.normal()"
+        },
+        {
+          "index": 13,
+          "start_line": 73,
+          "end_line": 84,
+          "lines": 12,
+          "words": 16,
+          "heading": "engine = XGraphVideoEngine("
+        },
+        {
+          "index": 14,
+          "start_line": 86,
+          "end_line": 88,
+          "lines": 3,
+          "words": 15,
+          "heading": "out = Path(args.out)"
+        },
+        {
+          "index": 15,
+          "start_line": 90,
+          "end_line": 91,
+          "lines": 2,
+          "words": 11,
+          "heading": "n = engine.timeline.frame_count"
+        },
+        {
+          "index": 16,
+          "start_line": 93,
+          "end_line": 95,
+          "lines": 3,
+          "words": 19,
+          "heading": "def progress(done: int, total: int) -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 97,
+          "end_line": 102,
+          "lines": 6,
+          "words": 31,
+          "heading": "formats = (\"mp4\", \"webm\", \"gif\") if not args.fast else (\"mp4\",)"
+        },
+        {
+          "index": 18,
+          "start_line": 105,
+          "end_line": 106,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
       "path": "server.py",
       "category": "root",
       "suffix": ".py",
@@ -165211,6 +165413,1587 @@
       ]
     },
     {
+      "path": "src/xgraph_video/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1068,
+      "lines": 34,
+      "code_lines": 30,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 115,
+      "unique_words": 59,
+      "characters": 1068,
+      "sha256": "d736920b6de8784ba26e144aa8f785a0d53512b97dbb6854d07b217c8588a94b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "\"\"\"X-Graph Video Engine."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 17,
+          "heading": "Timeline -> X-Graph time remapping -> virtual time -> 3D door state ->"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 10,
+          "lines": 5,
+          "words": 40,
+          "heading": "The X-Graph curve is the actual timeline: every output frame asks the"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 18,
+          "lines": 7,
+          "words": 41,
+          "heading": "from xgraph_video.door_state import DoorController, DoorState, DoorStateResult"
+        },
+        {
+          "index": 5,
+          "start_line": 20,
+          "end_line": 34,
+          "lines": 15,
+          "words": 14,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/cli.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3495,
+      "lines": 96,
+      "code_lines": 81,
+      "blank_lines": 15,
+      "blocks": 12,
+      "words": 340,
+      "unique_words": 129,
+      "characters": 3495,
+      "sha256": "14913e5f255b522b3db3064b6040120aae7978eb368f7bf3bf50c9d28b23bfd4",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"CLI: python -m xgraph_video.cli --duration 10 --fps 60 --out out/\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 8,
+          "heading": "import argparse"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 22,
+          "heading": "from xgraph_video.door_state import DoorController"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 22,
+          "lines": 8,
+          "words": 35,
+          "heading": "def _curve(spec: str) -> XGraphCurve:"
+        },
+        {
+          "index": 6,
+          "start_line": 25,
+          "end_line": 35,
+          "lines": 11,
+          "words": 42,
+          "heading": "def _sampler(name: str, interval: int, varspec: str) -> Sampler:"
+        },
+        {
+          "index": 7,
+          "start_line": 38,
+          "end_line": 58,
+          "lines": 21,
+          "words": 112,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 8,
+          "start_line": 60,
+          "end_line": 72,
+          "lines": 13,
+          "words": 40,
+          "heading": "w, h = (int(x) for x in args.size.lower().split(\"x\"))"
+        },
+        {
+          "index": 9,
+          "start_line": 74,
+          "end_line": 76,
+          "lines": 3,
+          "words": 12,
+          "heading": "if args.preview_spec:"
+        },
+        {
+          "index": 10,
+          "start_line": 78,
+          "end_line": 79,
+          "lines": 2,
+          "words": 14,
+          "heading": "def progress(done: int, total: int) -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 81,
+          "end_line": 92,
+          "lines": 12,
+          "words": 37,
+          "heading": "out = Path(args.out)"
+        },
+        {
+          "index": 12,
+          "start_line": 95,
+          "end_line": 96,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/door_state.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 2117,
+      "lines": 71,
+      "code_lines": 56,
+      "blank_lines": 15,
+      "blocks": 13,
+      "words": 200,
+      "unique_words": 69,
+      "characters": 2057,
+      "sha256": "ad5e019351f731d2a7ec0b382c08d6a709cb42ce6818c39e258cc1aea550f24c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Door state machine driven by virtual time."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 22,
+          "heading": "The X-Graph hands each frame a virtual instant ``vt`` in [0, 1]; the"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 13,
+          "lines": 7,
+          "words": 6,
+          "heading": "0.00 ───── CLOSED"
+        },
+        {
+          "index": 4,
+          "start_line": 15,
+          "end_line": 15,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 18,
+          "lines": 2,
+          "words": 8,
+          "heading": "from dataclasses import dataclass"
+        },
+        {
+          "index": 6,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 5,
+          "heading": "from xgraph_video.easing import apply_easing"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 28,
+          "lines": 6,
+          "words": 13,
+          "heading": "class DoorState(Enum):"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 34,
+          "lines": 4,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 9,
+          "start_line": 37,
+          "end_line": 39,
+          "lines": 3,
+          "words": 6,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 10,
+          "start_line": 41,
+          "end_line": 43,
+          "lines": 3,
+          "words": 14,
+          "heading": "Thresholds are virtual-time positions where the state changes;"
+        },
+        {
+          "index": 11,
+          "start_line": 45,
+          "end_line": 50,
+          "lines": 6,
+          "words": 13,
+          "heading": "opening_start: float = 0.20"
+        },
+        {
+          "index": 12,
+          "start_line": 52,
+          "end_line": 68,
+          "lines": 17,
+          "words": 82,
+          "heading": "def evaluate(self, vt: float) -> DoorStateResult:"
+        },
+        {
+          "index": 13,
+          "start_line": 70,
+          "end_line": 71,
+          "lines": 2,
+          "words": 11,
+          "heading": "def state_at(self, vt: float) -> DoorState:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/easing.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1278,
+      "lines": 45,
+      "code_lines": 37,
+      "blank_lines": 8,
+      "blocks": 7,
+      "words": 100,
+      "unique_words": 54,
+      "characters": 1278,
+      "sha256": "ca9c899d9ccfaebe89e0c90bbd873bac3feec5047e4735fb29f666a709a51c22",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Easing functions for X-Graph keyframe interpolation.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 5,
+          "heading": "from typing import Callable, Literal"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 17,
+          "lines": 11,
+          "words": 11,
+          "heading": "Easing = Literal["
+        },
+        {
+          "index": 5,
+          "start_line": 19,
+          "end_line": 32,
+          "lines": 14,
+          "words": 38,
+          "heading": "_EASINGS: dict[str, Callable[[float], float]] = {"
+        },
+        {
+          "index": 6,
+          "start_line": 35,
+          "end_line": 41,
+          "lines": 7,
+          "words": 29,
+          "heading": "def apply_easing(name: str, t: float) -> float:"
+        },
+        {
+          "index": 7,
+          "start_line": 44,
+          "end_line": 45,
+          "lines": 2,
+          "words": 7,
+          "heading": "def available_easings() -> list[str]:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/effects.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 7455,
+      "lines": 207,
+      "code_lines": 178,
+      "blank_lines": 29,
+      "blocks": 18,
+      "words": 775,
+      "unique_words": 198,
+      "characters": 7449,
+      "sha256": "42c86392e58d98511d4d29aedeadff33ec36551f14871451026af5ad3caff445",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 9,
+          "heading": "\"\"\"Reusable PIL effect helpers for the X-Graph door scene."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 29,
+          "heading": "Everything here is a pure function of (size, seed, params) or of the"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 4,
+          "heading": "import math"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 11,
+          "heading": "import numpy as np"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 4,
+          "heading": "RED = (255, 30, 40)"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 27,
+          "lines": 6,
+          "words": 39,
+          "heading": "def radial_glow(size: int, inner: int = 255, outer: int = 0, power: float = 2.2) -> Image.Image:"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 33,
+          "lines": 4,
+          "words": 24,
+          "heading": "def tint_glow(alpha: Image.Image, rgb: tuple[int, int, int]) -> Image.Image:"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 50,
+          "lines": 15,
+          "words": 56,
+          "heading": "def starfield(w: int, h: int, n: int, seed: int) -> Image.Image:"
+        },
+        {
+          "index": 10,
+          "start_line": 53,
+          "end_line": 66,
+          "lines": 14,
+          "words": 64,
+          "heading": "def _octave_noise(w: int, h: int, seed: int, octaves: int = 5) -> np.ndarray:"
+        },
+        {
+          "index": 11,
+          "start_line": 69,
+          "end_line": 77,
+          "lines": 9,
+          "words": 46,
+          "heading": "def nebula(w: int, h: int, seed: int) -> Image.Image:"
+        },
+        {
+          "index": 12,
+          "start_line": 80,
+          "end_line": 86,
+          "lines": 7,
+          "words": 39,
+          "heading": "def vignette(w: int, h: int, strength: int = 130) -> Image.Image:"
+        },
+        {
+          "index": 13,
+          "start_line": 89,
+          "end_line": 94,
+          "lines": 6,
+          "words": 26,
+          "heading": "def scanlines(w: int, h: int, spacing: int = 3, alpha: int = 14) -> Image.Image:"
+        },
+        {
+          "index": 14,
+          "start_line": 97,
+          "end_line": 110,
+          "lines": 14,
+          "words": 68,
+          "heading": "def glass_panel("
+        },
+        {
+          "index": 15,
+          "start_line": 113,
+          "end_line": 128,
+          "lines": 16,
+          "words": 73,
+          "heading": "def draw_tracked_text("
+        },
+        {
+          "index": 16,
+          "start_line": 131,
+          "end_line": 157,
+          "lines": 27,
+          "words": 114,
+          "heading": "def glow_text("
+        },
+        {
+          "index": 17,
+          "start_line": 160,
+          "end_line": 189,
+          "lines": 30,
+          "words": 95,
+          "heading": "def ember_particles("
+        },
+        {
+          "index": 18,
+          "start_line": 192,
+          "end_line": 207,
+          "lines": 16,
+          "words": 70,
+          "heading": "def spotlight_sweep("
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/encoder.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 2235,
+      "lines": 63,
+      "code_lines": 54,
+      "blank_lines": 9,
+      "blocks": 8,
+      "words": 223,
+      "unique_words": 78,
+      "characters": 2235,
+      "sha256": "8a6fa60d09b1d7460f7fff06f110c85eb978cad3ec524aaf12883bae16f16566",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 10,
+          "heading": "\"\"\"FFmpeg assembly: PNG/EXR frame sequences -> MP4 / WebM / MOV / GIF.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 8,
+          "heading": "import shutil"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 20,
+          "heading": "def _check_ffmpeg() -> str:"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 24,
+          "lines": 8,
+          "words": 25,
+          "heading": "def encode_frames("
+        },
+        {
+          "index": 6,
+          "start_line": 26,
+          "end_line": 34,
+          "lines": 9,
+          "words": 33,
+          "heading": "Supported: .mp4 (libx264), .webm (libvpx-vp9), .mov (prores_ks),"
+        },
+        {
+          "index": 7,
+          "start_line": 36,
+          "end_line": 60,
+          "lines": 25,
+          "words": 114,
+          "heading": "if ext == \".mp4\":"
+        },
+        {
+          "index": 8,
+          "start_line": 62,
+          "end_line": 63,
+          "lines": 2,
+          "words": 9,
+          "heading": "subprocess.run(cmd, check=True, capture_output=True)"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/engine.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 5171,
+      "lines": 153,
+      "code_lines": 135,
+      "blank_lines": 18,
+      "blocks": 16,
+      "words": 489,
+      "unique_words": 152,
+      "characters": 5171,
+      "sha256": "fcbd196b8a3329f8b83192fe0a9035659b628fe274c2a6e776009f7a9601667d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"X-Graph Video Engine: orchestrates timeline -> frames -> video."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 18,
+          "heading": "Real Time -> Video Timeline -> X-Graph (time remap) -> Virtual Time"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 16,
+          "heading": "import json"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 4,
+          "heading": "from PIL import Image"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 23,
+          "lines": 8,
+          "words": 42,
+          "heading": "from xgraph_video.door_state import DoorController, DoorStateResult"
+        },
+        {
+          "index": 7,
+          "start_line": 26,
+          "end_line": 38,
+          "lines": 13,
+          "words": 44,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 41,
+          "end_line": 46,
+          "lines": 6,
+          "words": 13,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 9,
+          "start_line": 49,
+          "end_line": 50,
+          "lines": 2,
+          "words": 11,
+          "heading": "class XGraphVideoEngine:"
+        },
+        {
+          "index": 10,
+          "start_line": 52,
+          "end_line": 67,
+          "lines": 16,
+          "words": 59,
+          "heading": "def __init__(self, config: EngineConfig):"
+        },
+        {
+          "index": 11,
+          "start_line": 69,
+          "end_line": 80,
+          "lines": 12,
+          "words": 44,
+          "heading": "def frame_plan(self) -> list[FramePlan]:"
+        },
+        {
+          "index": 12,
+          "start_line": 82,
+          "end_line": 86,
+          "lines": 5,
+          "words": 28,
+          "heading": "def iter_frames(self) -> Iterator[tuple[FramePlan, Image.Image]]:"
+        },
+        {
+          "index": 13,
+          "start_line": 88,
+          "end_line": 103,
+          "lines": 16,
+          "words": 54,
+          "heading": "def render_frames("
+        },
+        {
+          "index": 14,
+          "start_line": 105,
+          "end_line": 125,
+          "lines": 21,
+          "words": 69,
+          "heading": "def render_video("
+        },
+        {
+          "index": 15,
+          "start_line": 127,
+          "end_line": 148,
+          "lines": 22,
+          "words": 57,
+          "heading": "def preview_spec(self) -> dict:"
+        },
+        {
+          "index": 16,
+          "start_line": 150,
+          "end_line": 153,
+          "lines": 4,
+          "words": 19,
+          "heading": "def write_preview_spec(self, path: str | Path) -> Path:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/renderer.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 14299,
+      "lines": 334,
+      "code_lines": 299,
+      "blank_lines": 35,
+      "blocks": 32,
+      "words": 1327,
+      "unique_words": 328,
+      "characters": 14291,
+      "sha256": "8f3f5904f12bf2532e1ee8104a8e2a9f657f6aff6481e5a7c1bc43935ff90d07",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Door-scene frame renderer (PIL)."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 9,
+          "heading": "One frame is a pure function of virtual time ``vt``:"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 20,
+          "heading": "bg parallax -> plasma core -> aperture door panels -> segmented ring"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 32,
+          "heading": "Visual language follows the Freezy Cloudy flag (black/white checker,"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 18,
+          "lines": 3,
+          "words": 11,
+          "heading": "import math"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 21,
+          "lines": 2,
+          "words": 11,
+          "heading": "import numpy as np"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 42,
+          "lines": 20,
+          "words": 35,
+          "heading": "from xgraph_video.door_state import DoorState, DoorStateResult"
+        },
+        {
+          "index": 9,
+          "start_line": 44,
+          "end_line": 46,
+          "lines": 3,
+          "words": 24,
+          "heading": "FONT_BOLD = \"/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf\""
+        },
+        {
+          "index": 10,
+          "start_line": 48,
+          "end_line": 54,
+          "lines": 7,
+          "words": 16,
+          "heading": "_STATE_COLOR = {"
+        },
+        {
+          "index": 11,
+          "start_line": 57,
+          "end_line": 61,
+          "lines": 5,
+          "words": 22,
+          "heading": "def _font(path: str, size: int) -> ImageFont.FreeTypeFont:"
+        },
+        {
+          "index": 12,
+          "start_line": 64,
+          "end_line": 69,
+          "lines": 6,
+          "words": 45,
+          "heading": "def _vgrad(w: int, h: int, top: tuple[int, int, int], bottom: tuple[int, int, int]) -> Image.Image:"
+        },
+        {
+          "index": 13,
+          "start_line": 72,
+          "end_line": 77,
+          "lines": 6,
+          "words": 25,
+          "heading": "def _circle_mask(size: int, radius: float) -> Image.Image:"
+        },
+        {
+          "index": 14,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 15,
+          "start_line": 84,
+          "end_line": 96,
+          "lines": 13,
+          "words": 63,
+          "heading": "width: int = 1920"
+        },
+        {
+          "index": 16,
+          "start_line": 98,
+          "end_line": 106,
+          "lines": 9,
+          "words": 38,
+          "heading": "def __post_init__(self) -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 108,
+          "end_line": 111,
+          "lines": 4,
+          "words": 24,
+          "heading": "@property"
+        },
+        {
+          "index": 18,
+          "start_line": 113,
+          "end_line": 129,
+          "lines": 17,
+          "words": 94,
+          "heading": "def _make_plasma(self) -> Image.Image:"
+        },
+        {
+          "index": 19,
+          "start_line": 131,
+          "end_line": 133,
+          "lines": 3,
+          "words": 2,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 20,
+          "start_line": 135,
+          "end_line": 158,
+          "lines": 24,
+          "words": 106,
+          "heading": "def _draw_ring(self, img: Image.Image, vt: float) -> None:"
+        },
+        {
+          "index": 21,
+          "start_line": 160,
+          "end_line": 165,
+          "lines": 6,
+          "words": 29,
+          "heading": "def _draw_door(self, img: Image.Image, open_amount: float, vt: float) -> None:"
+        },
+        {
+          "index": 22,
+          "start_line": 167,
+          "end_line": 200,
+          "lines": 34,
+          "words": 154,
+          "heading": "panels = Image.new(\"RGBA\", (size, size), (0, 0, 0, 0))"
+        },
+        {
+          "index": 23,
+          "start_line": 202,
+          "end_line": 246,
+          "lines": 45,
+          "words": 152,
+          "heading": "def _draw_hud(self, img: Image.Image, door: DoorStateResult, vt: float, real_s: float) -> None:"
+        },
+        {
+          "index": 24,
+          "start_line": 248,
+          "end_line": 260,
+          "lines": 13,
+          "words": 80,
+          "heading": "def _draw_caption(self, img: Image.Image, vt: float, cues: list[Cue], real_s: float) -> None:"
+        },
+        {
+          "index": 25,
+          "start_line": 262,
+          "end_line": 281,
+          "lines": 20,
+          "words": 91,
+          "heading": "def _draw_brand(self, img: Image.Image, vt: float) -> None:"
+        },
+        {
+          "index": 26,
+          "start_line": 283,
+          "end_line": 283,
+          "lines": 1,
+          "words": 0,
+          "heading": "# ------------------------------------------------------------------"
+        },
+        {
+          "index": 27,
+          "start_line": 285,
+          "end_line": 298,
+          "lines": 14,
+          "words": 57,
+          "heading": "def render("
+        },
+        {
+          "index": 28,
+          "start_line": 300,
+          "end_line": 310,
+          "lines": 11,
+          "words": 52,
+          "heading": "cx, cy, r = self.aperture"
+        },
+        {
+          "index": 29,
+          "start_line": 312,
+          "end_line": 313,
+          "lines": 2,
+          "words": 10,
+          "heading": "self._draw_door(frame, door.open_amount, vt)"
+        },
+        {
+          "index": 30,
+          "start_line": 315,
+          "end_line": 320,
+          "lines": 6,
+          "words": 36,
+          "heading": "# core glow burst on top of the ring while open"
+        },
+        {
+          "index": 31,
+          "start_line": 322,
+          "end_line": 328,
+          "lines": 7,
+          "words": 35,
+          "heading": "frame.alpha_composite(ember_particles(vt, w, h, color=CYAN))"
+        },
+        {
+          "index": 32,
+          "start_line": 330,
+          "end_line": 334,
+          "lines": 5,
+          "words": 35,
+          "heading": "# camera push-in: crop to centre, zoom 1.00 -> 1.14"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/sampler.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 3749,
+      "lines": 100,
+      "code_lines": 83,
+      "blank_lines": 17,
+      "blocks": 16,
+      "words": 388,
+      "unique_words": 110,
+      "characters": 3745,
+      "sha256": "829cec5b125c553d4a5a4dbc3d7d7d34dddd720c4d5ff526c254d97345bbc65a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "\"\"\"Sampling profiles — the intervallometer."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 22,
+          "heading": "Instead of \"every N seconds one picture\", a profile decides at which"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 10,
+          "lines": 2,
+          "words": 9,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 5,
+          "heading": "from xgraph_video.timeline import Timeline"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 18,
+          "lines": 4,
+          "words": 9,
+          "heading": "class SamplingProfile(Enum):"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 12,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 32,
+          "lines": 8,
+          "words": 57,
+          "heading": "- ``NORMAL``: every output frame samples a new instant (full fps)."
+        },
+        {
+          "index": 9,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 14,
+          "heading": "profile: SamplingProfile = SamplingProfile.NORMAL"
+        },
+        {
+          "index": 10,
+          "start_line": 38,
+          "end_line": 40,
+          "lines": 3,
+          "words": 9,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 11,
+          "start_line": 42,
+          "end_line": 45,
+          "lines": 4,
+          "words": 20,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 12,
+          "start_line": 47,
+          "end_line": 49,
+          "lines": 3,
+          "words": 17,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 13,
+          "start_line": 51,
+          "end_line": 65,
+          "lines": 15,
+          "words": 82,
+          "heading": "def effective_fps(self, index: int, timeline: Timeline) -> float:"
+        },
+        {
+          "index": 14,
+          "start_line": 67,
+          "end_line": 71,
+          "lines": 5,
+          "words": 29,
+          "heading": "def sample_times(self, timeline: Timeline) -> list[float]:"
+        },
+        {
+          "index": 15,
+          "start_line": 73,
+          "end_line": 81,
+          "lines": 9,
+          "words": 27,
+          "heading": "times: list[float] = []"
+        },
+        {
+          "index": 16,
+          "start_line": 83,
+          "end_line": 100,
+          "lines": 18,
+          "words": 68,
+          "heading": "# VARIABLE: per segment emit ``seg_fps`` distinct samples stretched"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/srt.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1371,
+      "lines": 49,
+      "code_lines": 37,
+      "blank_lines": 12,
+      "blocks": 9,
+      "words": 151,
+      "unique_words": 60,
+      "characters": 1371,
+      "sha256": "7f3f073939e7ef497db26abfa8e969b5abd3d8ac9df3667144107d0f21dd5538",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 10,
+          "heading": "\"\"\"Minimal SRT subtitle parser -> timed text cues for kinetic typography.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 10,
+          "heading": "import re"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 11,
+          "lines": 3,
+          "words": 4,
+          "heading": "_TS = re.compile("
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 16,
+          "lines": 3,
+          "words": 14,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 6,
+          "start_line": 18,
+          "end_line": 20,
+          "lines": 3,
+          "words": 6,
+          "heading": "start_s: float"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 29,
+          "lines": 7,
+          "words": 23,
+          "heading": "def _ts_to_seconds(ts: str) -> float:"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 45,
+          "lines": 14,
+          "words": 66,
+          "heading": "def parse_srt(text: str) -> list[Cue]:"
+        },
+        {
+          "index": 9,
+          "start_line": 48,
+          "end_line": 49,
+          "lines": 2,
+          "words": 14,
+          "heading": "def load_srt(path: str | Path) -> list[Cue]:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/time_mapper.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 891,
+      "lines": 28,
+      "code_lines": 19,
+      "blank_lines": 9,
+      "blocks": 9,
+      "words": 110,
+      "unique_words": 55,
+      "characters": 891,
+      "sha256": "7ac0636a1e6c55b8569ff5af2e413be244c7e177a18effe1a4f413c5482e6438",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 10,
+          "heading": "\"\"\"Time remapping: real video seconds -> virtual seconds via the X-Graph.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 4,
+          "heading": "from dataclasses import dataclass"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 5,
+          "heading": "from xgraph_video.xgraph import XGraphCurve"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 18,
+          "lines": 5,
+          "words": 39,
+          "heading": "``curve`` is evaluated on the normalized domain [0, 1] = the whole"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 21,
+          "lines": 2,
+          "words": 4,
+          "heading": "curve: XGraphCurve"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 17,
+          "heading": "def virtual_time(self, real_s: float) -> float:"
+        },
+        {
+          "index": 9,
+          "start_line": 27,
+          "end_line": 28,
+          "lines": 2,
+          "words": 14,
+          "heading": "def virtual_times(self, real_times: list[float]) -> list[float]:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/timeline.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 824,
+      "lines": 31,
+      "code_lines": 22,
+      "blank_lines": 9,
+      "blocks": 9,
+      "words": 97,
+      "unique_words": 51,
+      "characters": 822,
+      "sha256": "88a9a17ca2df7a170b9fd118a8016a354edd9aac755189672477a17db1521234",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "\"\"\"Video timeline in real seconds / frame indices.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 4,
+          "heading": "from dataclasses import dataclass"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 10,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 14,
+          "lines": 3,
+          "words": 17,
+          "heading": "Real time only — which *virtual* instant each frame shows is decided"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 17,
+          "lines": 2,
+          "words": 4,
+          "heading": "duration_s: float"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 23,
+          "lines": 5,
+          "words": 20,
+          "heading": "def __post_init__(self) -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 27,
+          "lines": 3,
+          "words": 12,
+          "heading": "@property"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 31,
+          "lines": 3,
+          "words": 16,
+          "heading": "def frame_time(self, index: int) -> float:"
+        }
+      ]
+    },
+    {
+      "path": "src/xgraph_video/xgraph.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 2392,
+      "lines": 78,
+      "code_lines": 61,
+      "blank_lines": 17,
+      "blocks": 16,
+      "words": 248,
+      "unique_words": 88,
+      "characters": 2390,
+      "sha256": "36173df8db656bbb0ef45c3c90d4d5e4ea3d089f18b9ed175c83fb3454c38880",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"X-Graph curve: keyframed value function with per-segment easing.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 5,
+          "heading": "from dataclasses import dataclass, field"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 5,
+          "heading": "from xgraph_video.easing import apply_easing"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 14,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 16,
+          "lines": 3,
+          "words": 6,
+          "heading": "t: float"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 6,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 27,
+          "lines": 5,
+          "words": 29,
+          "heading": "``points`` are sorted by ``t``; :meth:`evaluate` clamps outside the"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 6,
+          "heading": "points: list[KeyPoint] = field(default_factory=list)"
+        },
+        {
+          "index": 10,
+          "start_line": 31,
+          "end_line": 34,
+          "lines": 4,
+          "words": 23,
+          "heading": "def __post_init__(self) -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 36,
+          "end_line": 40,
+          "lines": 5,
+          "words": 20,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 12,
+          "start_line": 42,
+          "end_line": 44,
+          "lines": 3,
+          "words": 11,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 48,
+          "lines": 3,
+          "words": 10,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 14,
+          "start_line": 50,
+          "end_line": 67,
+          "lines": 18,
+          "words": 55,
+          "heading": "def evaluate(self, t: float) -> float:"
+        },
+        {
+          "index": 15,
+          "start_line": 69,
+          "end_line": 70,
+          "lines": 2,
+          "words": 14,
+          "heading": "def sample(self, times: list[float]) -> list[float]:"
+        },
+        {
+          "index": 16,
+          "start_line": 72,
+          "end_line": 78,
+          "lines": 7,
+          "words": 32,
+          "heading": "def normalized(self) -> \"XGraphCurve\":"
+        }
+      ]
+    },
+    {
       "path": "tests/__init__.py",
       "category": "tests",
       "suffix": ".py",
@@ -169010,6 +170793,207 @@
           "lines": 19,
           "words": 73,
           "heading": "def test_run_proof_end_to_end(tmp_path: Path):"
+        }
+      ]
+    },
+    {
+      "path": "tests/test_xgraph_video.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 4992,
+      "lines": 140,
+      "code_lines": 112,
+      "blank_lines": 28,
+      "blocks": 23,
+      "words": 398,
+      "unique_words": 104,
+      "characters": 4992,
+      "sha256": "cfa31f3f9788c6d55e050e9afdaaaf86b1562e01f1d3e4d4f0f12d3a58f46db5",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Unit tests for the X-Graph video engine core.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 2,
+          "heading": "import pytest"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 13,
+          "lines": 7,
+          "words": 39,
+          "heading": "from xgraph_video.door_state import DoorController, DoorState"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 20,
+          "lines": 5,
+          "words": 16,
+          "heading": "class TestXGraphCurve:"
+        },
+        {
+          "index": 6,
+          "start_line": 22,
+          "end_line": 24,
+          "lines": 3,
+          "words": 12,
+          "heading": "def test_linear_midpoint(self) -> None:"
+        },
+        {
+          "index": 7,
+          "start_line": 26,
+          "end_line": 29,
+          "lines": 4,
+          "words": 14,
+          "heading": "def test_clamps_outside_domain(self) -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 34,
+          "lines": 4,
+          "words": 16,
+          "heading": "def test_hold_is_step(self) -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 38,
+          "lines": 3,
+          "words": 10,
+          "heading": "def test_unsorted_points(self) -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 40,
+          "end_line": 42,
+          "lines": 3,
+          "words": 9,
+          "heading": "def test_ease_in_out_endpoints_match(self) -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 45,
+          "end_line": 48,
+          "lines": 4,
+          "words": 14,
+          "heading": "class TestTimeMapper:"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 54,
+          "lines": 5,
+          "words": 15,
+          "heading": "def test_remap_holds_end(self) -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 57,
+          "end_line": 58,
+          "lines": 2,
+          "words": 3,
+          "heading": "class TestDoorController:"
+        },
+        {
+          "index": 14,
+          "start_line": 60,
+          "end_line": 66,
+          "lines": 7,
+          "words": 40,
+          "heading": "def test_states(self) -> None:"
+        },
+        {
+          "index": 15,
+          "start_line": 68,
+          "end_line": 74,
+          "lines": 7,
+          "words": 23,
+          "heading": "def test_open_amount_bounds(self) -> None:"
+        },
+        {
+          "index": 16,
+          "start_line": 77,
+          "end_line": 78,
+          "lines": 2,
+          "words": 4,
+          "heading": "class TestSampler:"
+        },
+        {
+          "index": 17,
+          "start_line": 80,
+          "end_line": 84,
+          "lines": 5,
+          "words": 19,
+          "heading": "def test_normal_full_fps(self) -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 86,
+          "end_line": 91,
+          "lines": 6,
+          "words": 23,
+          "heading": "def test_interval_repeats(self) -> None:"
+        },
+        {
+          "index": 19,
+          "start_line": 93,
+          "end_line": 98,
+          "lines": 6,
+          "words": 17,
+          "heading": "def test_variable_count(self) -> None:"
+        },
+        {
+          "index": 20,
+          "start_line": 101,
+          "end_line": 110,
+          "lines": 10,
+          "words": 28,
+          "heading": "class TestSrt:"
+        },
+        {
+          "index": 21,
+          "start_line": 113,
+          "end_line": 127,
+          "lines": 15,
+          "words": 35,
+          "heading": "class TestEngine:"
+        },
+        {
+          "index": 22,
+          "start_line": 129,
+          "end_line": 134,
+          "lines": 6,
+          "words": 24,
+          "heading": "def test_preview_spec_shape(self) -> None:"
+        },
+        {
+          "index": 23,
+          "start_line": 136,
+          "end_line": 140,
+          "lines": 5,
+          "words": 23,
+          "heading": "def test_renders_a_frame(self) -> None:"
         }
       ]
     },
