@@ -932,6 +932,60 @@
       }
     },
     {
+      "name": "finance_datapipe",
+      "summary": "Finance Datapipe: 5 pipes, 0 audit entries, 9 EU acts covered",
+      "data": {
+        "pipes": [
+          {
+            "pipe_id": "pipe-payments",
+            "name": "Payments Datapipe",
+            "source_system": "wallet_pos",
+            "sink_system": "settlement",
+            "categories": [
+              "PAYMENT"
+            ]
+          },
+          {
+            "pipe_id": "pipe-ledger",
+            "name": "Ledger Datapipe",
+            "source_system": "settlement",
+            "sink_system": "ledger_audit",
+            "categories": [
+              "LEDGER"
+            ]
+          },
+          {
+            "pipe_id": "pipe-identity",
+            "name": "Identity Datapipe",
+            "source_system": "kyc_onboarding",
+            "sink_system": "identity_service",
+            "categories": [
+              "IDENTITY"
+            ]
+          },
+          {
+            "pipe_id": "pipe-compliance",
+            "name": "Compliance Datapipe",
+            "source_system": "compliance_alerts",
+            "sink_system": "compliance_cases",
+            "categories": [
+              "COMPLIANCE"
+            ]
+          },
+          {
+            "pipe_id": "pipe-analytics",
+            "name": "Analytics Datapipe",
+            "source_system": "ai_scoring",
+            "sink_system": "explainability_ledger",
+            "categories": [
+              "ANALYTICS"
+            ]
+          }
+        ],
+        "audit_entries": []
+      }
+    },
+    {
       "name": "resonance_contract",
       "summary": "ResonanceContract: AI Fraternity Resonance Contract",
       "data": {
