@@ -187,6 +187,15 @@ Last updated: {_now()}.
 6. **Validation**
    - `pytest`, `ruff check/format`, `mypy src`, `eu_act_check.py` and
      `tools/health_check.py --json` executed.
+
+7. **Regenerate HCR-FA core reference anchor (2026-10-09)**
+   - Excluded `archives/` (archived sibling-repo snapshots) from the
+     `eu_act_check.py` sovereignty scan: the archived historical records
+     contain benign pattern matches (e.g. a tensor-operations tutorial,
+     a base64 blob in get-pip.py) that are not runtime code.
+   - Regenerated `docs/veredelung/core_anchor.json` (new core merkle root
+     6fcb70a33baa2b61069ea011ba01c4df73a46a2ca0a15daa756d8bb9b237b16d),
+     per REFERENCE_ANCHOR.md section 3.4.
 """
     logs_dir.mkdir(parents=True, exist_ok=True)
     guarded_write(logs_dir / "decision_log.md", content, "build_complete:decision_log", "build_complete")
