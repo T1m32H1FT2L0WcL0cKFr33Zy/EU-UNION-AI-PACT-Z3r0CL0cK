@@ -1,22 +1,22 @@
 {
-  "root": "16",
+  "root": "18",
   "generated_by": "tools/index_builder.py",
-  "files": 513,
+  "files": 519,
   "binary_files": 27,
-  "lines": 223663,
-  "code_lines": 202664,
-  "blank_lines": 20999,
-  "blocks": 19769,
-  "words": 815020,
-  "characters": 9386739,
-  "bytes": 12412127,
+  "lines": 224361,
+  "code_lines": 203247,
+  "blank_lines": 21114,
+  "blocks": 19858,
+  "words": 817404,
+  "characters": 9411030,
+  "bytes": 12436442,
   "by_category": {
     "root": {
-      "files": 138,
-      "lines": 125986,
-      "blocks": 9374,
-      "words": 358937,
-      "bytes": 4688025
+      "files": 142,
+      "lines": 126520,
+      "blocks": 9437,
+      "words": 360683,
+      "bytes": 4706526
     },
     "concept-corpus": {
       "files": 51,
@@ -54,18 +54,18 @@
       "bytes": 136684
     },
     "tests": {
-      "files": 18,
-      "lines": 2694,
-      "blocks": 393,
-      "words": 7640,
-      "bytes": 89971
+      "files": 19,
+      "lines": 2797,
+      "blocks": 410,
+      "words": 8033,
+      "bytes": 93727
     },
     "tooling": {
-      "files": 14,
-      "lines": 2023,
-      "blocks": 221,
-      "words": 6943,
-      "bytes": 67319
+      "files": 15,
+      "lines": 2084,
+      "blocks": 230,
+      "words": 7188,
+      "bytes": 69377
     },
     "deploy-pages": {
       "files": 7,
@@ -154,11 +154,11 @@
       "bytes": 1320772
     },
     ".py": {
-      "files": 201,
-      "lines": 23871,
-      "blocks": 3187,
-      "words": 77563,
-      "bytes": 838086
+      "files": 207,
+      "lines": 24569,
+      "blocks": 3276,
+      "words": 79947,
+      "bytes": 862401
     },
     ".html": {
       "files": 35,
@@ -315,7 +315,7 @@
     ],
     [
       "code",
-      9938
+      9939
     ],
     [
       "com",
@@ -335,31 +335,31 @@
     ],
     [
       "github",
-      4617
+      4620
     ],
     [
       "class",
-      4090
+      4100
     ],
     [
       "data",
-      3928
+      3932
     ],
     [
       "json",
-      3742
+      3753
     ],
     [
       "div",
       3269
     ],
     [
-      "null",
-      3123
+      "name",
+      3126
     ],
     [
-      "name",
-      3119
+      "null",
+      3123
     ],
     [
       "für",
@@ -367,7 +367,7 @@
     ],
     [
       "finance",
-      2840
+      2845
     ],
     [
       "type",
@@ -383,7 +383,7 @@
     ],
     [
       "str",
-      2262
+      2295
     ],
     [
       "status",
@@ -391,11 +391,11 @@
     ],
     [
       "return",
-      2072
+      2115
     ],
     [
       "src",
-      2036
+      2055
     ],
     [
       "ein",
@@ -411,23 +411,23 @@
     ],
     [
       "import",
-      1774
+      1819
     ],
     [
       "account",
       1747
     ],
     [
+      "def",
+      1735
+    ],
+    [
       "auf",
       1729
     ],
     [
-      "def",
-      1698
-    ],
-    [
       "true",
-      1669
+      1674
     ],
     [
       "oder",
@@ -463,7 +463,7 @@
     ],
     [
       "agent",
-      1524
+      1525
     ],
     [
       "von",
@@ -479,11 +479,15 @@
     ],
     [
       "system",
-      1298
+      1301
     ],
     [
       "log",
       1269
+    ],
+    [
+      "evidence",
+      1257
     ],
     [
       "slice",
@@ -498,12 +502,8 @@
       1243
     ],
     [
-      "evidence",
-      1237
-    ],
-    [
       "jurisdiction",
-      1205
+      1206
     ],
     [
       "source_file",
@@ -535,7 +535,11 @@
     ],
     [
       "text",
-      1150
+      1153
+    ],
+    [
+      "tools",
+      1152
     ],
     [
       "data_types",
@@ -544,10 +548,6 @@
     [
       "repository_url",
       1147
-    ],
-    [
-      "last_verified_at",
-      1146
     ]
   ],
   "file_index": [
@@ -15409,7 +15409,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99",
+      "sha256": "aec6ab15463c522160cc7f16b76bcba6e17c55ed943f26b19c8914574816f5e1",
       "binary": false,
       "block_index": [
         {
@@ -17757,7 +17757,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "1dabdacf6854a7191132ad097acb4886c84783718ac69a5f0189d6baabdac867",
+      "sha256": "13389cb26d0f8d5bea80a94bc68aefe6a38624ac46a53e028fae56e50b91bd22",
       "binary": false,
       "block_index": [
         {
@@ -18041,7 +18041,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "92a9585d45444732acfc1b943c57945c5922c3c2b3d3faad05e0744648f42b99",
+      "sha256": "aec6ab15463c522160cc7f16b76bcba6e17c55ed943f26b19c8914574816f5e1",
       "binary": false,
       "block_index": [
         {
@@ -19968,7 +19968,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "fe1e1a2025cb751bf04c335c8236fb91291ee107cb0e49595d3ff504e88e46a8",
+      "sha256": "1ff5c3b979b279c626b835034e651792e1ddeac416dbcac10af03dc2949a8a5b",
       "binary": false,
       "block_index": [
         {
@@ -19985,7 +19985,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T02:57:31.400165+00:00."
+          "heading": "Generated at 2026-10-09T03:00:46.000603+00:00."
         },
         {
           "index": 3,
@@ -26506,7 +26506,7 @@
       "words": 221,
       "unique_words": 143,
       "characters": 1997,
-      "sha256": "6da0a9cf181eabb9504963eb9b862c52b286e9a34ddc91c3cf3f989052978df0",
+      "sha256": "7c409ff87f6fd2753bbeefc2067b0dcc4ba10ae6dd7f533c8e5fb42f725500de",
       "binary": false,
       "block_index": [
         {
@@ -26523,7 +26523,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Last updated: 2026-10-09T02:57:31.400224+00:00."
+          "heading": "Last updated: 2026-10-09T03:00:46.000656+00:00."
         },
         {
           "index": 3,
@@ -149420,6 +149420,578 @@
       ]
     },
     {
+      "path": "src/audit/__init__.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 653,
+      "lines": 23,
+      "code_lines": 20,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 65,
+      "unique_words": 38,
+      "characters": 651,
+      "sha256": "ac90046d42b62f657dce95557cefc6ab898189b063992afb0b91a9c8af0ae6ee",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "\"\"\"Code-based audit system."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 7,
+          "lines": 5,
+          "words": 34,
+          "heading": "Executable counterpart to the document-only audit framework in"
+        },
+        {
+          "index": 3,
+          "start_line": 9,
+          "end_line": 11,
+          "lines": 3,
+          "words": 18,
+          "heading": "from .engine import Auditor, AuditReport, Severity, SeverityOrder"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 23,
+          "lines": 11,
+          "words": 10,
+          "heading": "__all__ = ["
+        }
+      ]
+    },
+    {
+      "path": "src/audit/engine.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 4957,
+      "lines": 142,
+      "code_lines": 117,
+      "blank_lines": 25,
+      "blocks": 23,
+      "words": 484,
+      "unique_words": 125,
+      "characters": 4951,
+      "sha256": "c0265ae546d9f9f505fd0396c6337e94f6bd1161091efe7c4e850d5717ce80d1",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 9,
+          "heading": "\"\"\"Audit engine: runs rules, aggregates findings, emits the verdict.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 10,
+          "lines": 6,
+          "words": 23,
+          "heading": "import json"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 7,
+          "heading": "from .findings import AuditRule, Finding, RuleContext, Severity"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 15,
+          "lines": 2,
+          "words": 18,
+          "heading": "# Ordering for verdict computation and report sorting (worst first)."
+        },
+        {
+          "index": 6,
+          "start_line": 18,
+          "end_line": 19,
+          "lines": 2,
+          "words": 13,
+          "heading": "class Verdict(str, Enum):"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 18,
+          "heading": "GREEN = \"green\"  # no blocker/high findings"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 13,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 30,
+          "end_line": 33,
+          "lines": 4,
+          "words": 12,
+          "heading": "scope: str"
+        },
+        {
+          "index": 10,
+          "start_line": 35,
+          "end_line": 42,
+          "lines": 8,
+          "words": 28,
+          "heading": "@property"
+        },
+        {
+          "index": 11,
+          "start_line": 44,
+          "end_line": 48,
+          "lines": 5,
+          "words": 22,
+          "heading": "def worst_severity(self) -> Severity | None:"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 54,
+          "lines": 5,
+          "words": 22,
+          "heading": "def by_severity(self) -> dict[str, int]:"
+        },
+        {
+          "index": 13,
+          "start_line": 56,
+          "end_line": 73,
+          "lines": 18,
+          "words": 45,
+          "heading": "def to_dict(self) -> dict[str, Any]:"
+        },
+        {
+          "index": 14,
+          "start_line": 75,
+          "end_line": 76,
+          "lines": 2,
+          "words": 13,
+          "heading": "def to_json(self, indent: int = 2) -> str:"
+        },
+        {
+          "index": 15,
+          "start_line": 78,
+          "end_line": 99,
+          "lines": 22,
+          "words": 79,
+          "heading": "def render_markdown(self) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 101,
+          "end_line": 105,
+          "lines": 5,
+          "words": 18,
+          "heading": "def summary(self) -> str:"
+        },
+        {
+          "index": 17,
+          "start_line": 108,
+          "end_line": 110,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 18,
+          "start_line": 112,
+          "end_line": 114,
+          "lines": 3,
+          "words": 12,
+          "heading": "root: Path | str"
+        },
+        {
+          "index": 19,
+          "start_line": 116,
+          "end_line": 119,
+          "lines": 4,
+          "words": 23,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 20,
+          "start_line": 121,
+          "end_line": 122,
+          "lines": 2,
+          "words": 18,
+          "heading": "repo_root = Path(root) if root else Path(__file__).resolve().parents[2]"
+        },
+        {
+          "index": 21,
+          "start_line": 124,
+          "end_line": 127,
+          "lines": 4,
+          "words": 21,
+          "heading": "@classmethod"
+        },
+        {
+          "index": 22,
+          "start_line": 129,
+          "end_line": 130,
+          "lines": 2,
+          "words": 19,
+          "heading": "repo_root = Path(root) if root else Path(__file__).resolve().parents[2]"
+        },
+        {
+          "index": 23,
+          "start_line": 132,
+          "end_line": 142,
+          "lines": 11,
+          "words": 38,
+          "heading": "def run(self) -> AuditReport:"
+        }
+      ]
+    },
+    {
+      "path": "src/audit/findings.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 1359,
+      "lines": 56,
+      "code_lines": 39,
+      "blank_lines": 17,
+      "blocks": 14,
+      "words": 167,
+      "unique_words": 73,
+      "characters": 1357,
+      "sha256": "90be6c97bdb335957c3a54d6e0f261876eaa27c1a003b3a80b52263edc5465cc",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "\"\"\"Findings, rules and context for the audit engine.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 9,
+          "lines": 5,
+          "words": 22,
+          "heading": "from collections.abc import Callable"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 16,
+          "heading": "class Severity(str, Enum):"
+        },
+        {
+          "index": 5,
+          "start_line": 15,
+          "end_line": 18,
+          "lines": 4,
+          "words": 12,
+          "heading": "BLOCKER = \"blocker\"  # K0"
+        },
+        {
+          "index": 6,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 7,
+          "start_line": 25,
+          "end_line": 29,
+          "lines": 5,
+          "words": 10,
+          "heading": "rule_id: str"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 34,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass"
+        },
+        {
+          "index": 9,
+          "start_line": 36,
+          "end_line": 37,
+          "lines": 2,
+          "words": 9,
+          "heading": "root: Path"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 40,
+          "lines": 2,
+          "words": 10,
+          "heading": "def path(self, relative: str) -> Path:"
+        },
+        {
+          "index": 11,
+          "start_line": 42,
+          "end_line": 43,
+          "lines": 2,
+          "words": 11,
+          "heading": "def exists(self, relative: str) -> bool:"
+        },
+        {
+          "index": 12,
+          "start_line": 45,
+          "end_line": 47,
+          "lines": 3,
+          "words": 19,
+          "heading": "def read_text(self, relative: str) -> str:"
+        },
+        {
+          "index": 13,
+          "start_line": 50,
+          "end_line": 52,
+          "lines": 3,
+          "words": 16,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 14,
+          "start_line": 54,
+          "end_line": 56,
+          "lines": 3,
+          "words": 9,
+          "heading": "rule_id: str"
+        }
+      ]
+    },
+    {
+      "path": "src/audit/rules_default.py",
+      "category": "root",
+      "suffix": ".py",
+      "bytes": 11532,
+      "lines": 313,
+      "code_lines": 280,
+      "blank_lines": 33,
+      "blocks": 22,
+      "words": 1030,
+      "unique_words": 325,
+      "characters": 11518,
+      "sha256": "abfd5a3c0f53113c33f78cc442fe44055c90307bc801a62ee3808e9748f63e20",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 10,
+          "heading": "\"\"\"Default audit rules mirroring the document framework's criteria (A1–A10)."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 15,
+          "heading": "Structural rules run in-process and need no subprocesses; ``slow_rules``"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 12,
+          "lines": 4,
+          "words": 8,
+          "heading": "import os"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 7,
+          "heading": "from .findings import AuditRule, Finding, RuleContext, Severity"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 22,
+          "lines": 7,
+          "words": 6,
+          "heading": "EXPECTED_MODULES = ("
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 29,
+          "lines": 6,
+          "words": 25,
+          "heading": "MODULE_TEST_MAP = {"
+        },
+        {
+          "index": 8,
+          "start_line": 31,
+          "end_line": 32,
+          "lines": 2,
+          "words": 12,
+          "heading": "EXPECTED_JURISDICTIONS = {\"EU\", \"US\", \"CH\", \"GLOBAL\"}"
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 41,
+          "lines": 7,
+          "words": 40,
+          "heading": "def _build_report(ctx: RuleContext) -> dict:"
+        },
+        {
+          "index": 10,
+          "start_line": 43,
+          "end_line": 44,
+          "lines": 2,
+          "words": 9,
+          "heading": "ctx.cache[\"build_report\"] = CompleteBuild().build_report()"
+        },
+        {
+          "index": 11,
+          "start_line": 47,
+          "end_line": 76,
+          "lines": 30,
+          "words": 118,
+          "heading": "def _check_traceability(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 12,
+          "start_line": 79,
+          "end_line": 105,
+          "lines": 27,
+          "words": 97,
+          "heading": "def _check_registry(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 13,
+          "start_line": 108,
+          "end_line": 122,
+          "lines": 15,
+          "words": 58,
+          "heading": "def _check_tests_present(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 14,
+          "start_line": 125,
+          "end_line": 168,
+          "lines": 44,
+          "words": 140,
+          "heading": "def _check_compliance(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 15,
+          "start_line": 171,
+          "end_line": 176,
+          "lines": 6,
+          "words": 36,
+          "heading": "def _check_rotation_viability(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 16,
+          "start_line": 178,
+          "end_line": 213,
+          "lines": 36,
+          "words": 100,
+          "heading": "sim = RotationSimulator("
+        },
+        {
+          "index": 17,
+          "start_line": 216,
+          "end_line": 231,
+          "lines": 16,
+          "words": 66,
+          "heading": "def _check_ci_config(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 18,
+          "start_line": 234,
+          "end_line": 250,
+          "lines": 17,
+          "words": 69,
+          "heading": "def _check_deploy_agent_registered(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 19,
+          "start_line": 253,
+          "end_line": 267,
+          "lines": 15,
+          "words": 69,
+          "heading": "def _check_env_size(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 20,
+          "start_line": 270,
+          "end_line": 290,
+          "lines": 21,
+          "words": 71,
+          "heading": "def _check_provenance(ctx: RuleContext) -> list[Finding]:"
+        },
+        {
+          "index": 21,
+          "start_line": 293,
+          "end_line": 306,
+          "lines": 14,
+          "words": 56,
+          "heading": "def default_rules() -> list[AuditRule]:"
+        },
+        {
+          "index": 22,
+          "start_line": 309,
+          "end_line": 313,
+          "lines": 5,
+          "words": 14,
+          "heading": "def slow_rules() -> list[AuditRule]:"
+        }
+      ]
+    },
+    {
       "path": "src/compliance/__init__.py",
       "category": "compliance",
       "suffix": ".py",
@@ -162177,6 +162749,159 @@
       ]
     },
     {
+      "path": "tests/test_audit.py",
+      "category": "tests",
+      "suffix": ".py",
+      "bytes": 3756,
+      "lines": 103,
+      "code_lines": 77,
+      "blank_lines": 26,
+      "blocks": 17,
+      "words": 393,
+      "unique_words": 128,
+      "characters": 3756,
+      "sha256": "247b3cc5346a0d4a1728d64fbb832eb6ce075b6686a5392a906995c7528de973",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "\"\"\"Tests for the code-based audit system.\"\"\""
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 6,
+          "lines": 2,
+          "words": 6,
+          "heading": "import json"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 10,
+          "lines": 3,
+          "words": 19,
+          "heading": "from audit import Auditor, AuditRule, Finding, RuleContext, Severity"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 5,
+          "heading": "REPO_ROOT = Path(__file__).resolve().parents[1]"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 21,
+          "lines": 7,
+          "words": 18,
+          "heading": "def _report_with(*severities: Severity) -> AuditReport:"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 29,
+          "lines": 6,
+          "words": 43,
+          "heading": "def test_verdict_levels() -> None:"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 37,
+          "lines": 6,
+          "words": 32,
+          "heading": "def test_report_serialisable() -> None:"
+        },
+        {
+          "index": 9,
+          "start_line": 40,
+          "end_line": 44,
+          "lines": 5,
+          "words": 21,
+          "heading": "def test_markdown_render() -> None:"
+        },
+        {
+          "index": 10,
+          "start_line": 47,
+          "end_line": 56,
+          "lines": 10,
+          "words": 33,
+          "heading": "def test_engine_runs_rules() -> None:"
+        },
+        {
+          "index": 11,
+          "start_line": 59,
+          "end_line": 70,
+          "lines": 12,
+          "words": 84,
+          "heading": "def test_default_audit_on_repo() -> None:"
+        },
+        {
+          "index": 12,
+          "start_line": 73,
+          "end_line": 77,
+          "lines": 5,
+          "words": 25,
+          "heading": "def test_traceability_catches_missing_path(tmp_path: Path) -> None:"
+        },
+        {
+          "index": 13,
+          "start_line": 79,
+          "end_line": 81,
+          "lines": 3,
+          "words": 12,
+          "heading": "findings = _check_traceability(ctx)"
+        },
+        {
+          "index": 14,
+          "start_line": 84,
+          "end_line": 86,
+          "lines": 3,
+          "words": 21,
+          "heading": "def test_registry_catches_missing_module(tmp_path: Path, monkeypatch) -> None:"
+        },
+        {
+          "index": 15,
+          "start_line": 88,
+          "end_line": 91,
+          "lines": 4,
+          "words": 28,
+          "heading": "monkeypatch.setattr(rules, \"_build_report\", lambda ctx: {\"modules\": []})"
+        },
+        {
+          "index": 16,
+          "start_line": 94,
+          "end_line": 97,
+          "lines": 4,
+          "words": 17,
+          "heading": "def test_summary_string() -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 100,
+          "end_line": 103,
+          "lines": 4,
+          "words": 19,
+          "heading": "def test_report_data_is_json_safe() -> None:"
+        }
+      ]
+    },
+    {
       "path": "tests/test_complete.py",
       "category": "tests",
       "suffix": ".py",
@@ -165388,6 +166113,95 @@
           "lines": 4,
           "words": 19,
           "heading": "with tempfile.TemporaryDirectory() as tmp:"
+        }
+      ]
+    },
+    {
+      "path": "tools/audit.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 2058,
+      "lines": 61,
+      "code_lines": 50,
+      "blank_lines": 11,
+      "blocks": 9,
+      "words": 245,
+      "unique_words": 95,
+      "characters": 2058,
+      "sha256": "15ae0e404be4e317d7b7b02def32bbc8d2f861c88a193d2b4adf0a868101cf0c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 10,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 9,
+          "lines": 6,
+          "words": 36,
+          "heading": "Examples:"
+        },
+        {
+          "index": 3,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 4,
+          "start_line": 13,
+          "end_line": 15,
+          "lines": 3,
+          "words": 8,
+          "heading": "import argparse"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 9,
+          "heading": "sys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 20,
+          "lines": 2,
+          "words": 13,
+          "heading": "from audit import Auditor  # noqa: E402"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 39,
+          "lines": 17,
+          "words": 80,
+          "heading": "def build_parser() -> argparse.ArgumentParser:"
+        },
+        {
+          "index": 8,
+          "start_line": 42,
+          "end_line": 57,
+          "lines": 16,
+          "words": 79,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 9,
+          "start_line": 60,
+          "end_line": 61,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
         }
       ]
     },
