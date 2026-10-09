@@ -1,0 +1,62 @@
+# SystemHeaven Framework - Git Ignore
+# Protect sensitive files from being committed
+
+# GitHub Tokens and Secrets
+GitHub Token
+GitHub-Token
+Token API
+token-api
+github_token
+token
+*.token
+*.key
+.env
+.env.local
+secrets/
+
+# Netlify Tokens and Secrets
+Netlify Token
+Netlify Token personal
+Netlify Token personal netlify
+Netlify Deployment Token
+netlify_token
+netlify_deployment_token
+.netlify
+tokens/
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp

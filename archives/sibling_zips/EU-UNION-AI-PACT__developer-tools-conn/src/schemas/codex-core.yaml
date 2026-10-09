@@ -1,0 +1,96 @@
+codex_id: "EU-AI-PACT-CODEX-001"
+title: "Orbit-Level Codex für Agenten-Ethik"
+version: "0.1-alpha"
+last_updated: "2025-01-25"
+description: "Multi-layered ethical rule system for AI agents within the EU-UNION-AI-PACT framework"
+
+# Core ethical principles aligned with EU AI Act and EIT Ethics
+orbits:
+  - level: "Core-Ethic"
+    description: "Fundamental ethical principles that cannot be overridden"
+    principles:
+      - "Human Oversight"
+      - "Transparency"
+      - "Accountability"
+      - "Fairness"
+      - "Robustness"
+      - "Privacy Protection"
+    binding: true
+    eu_compliance:
+      - "EU AI Act Article 4"
+      - "GDPR Compliance"
+      - "EIT Ethics Code"
+    
+  - level: "Orbit-1: Trusted Agent"
+    description: "Basic operational permissions for autonomous agents"
+    permissions:
+      - "Autonome Entscheidung in vorgegebenen Sandboxen"
+      - "Data processing within scope"
+      - "Basic task execution"
+    restrictions:
+      - "Keine vollständige Entscheidungsdelegation ohne audit trail"
+      - "No critical system modifications"
+      - "Human approval required for policy changes"
+    compliance_requirements:
+      - audit_trail: true
+      - human_oversight: "required"
+      - data_logging: "mandatory"
+    
+  - level: "Orbit-2: Kooperationsagent"
+    description: "Enhanced permissions for collaborative AI systems"
+    conditions:
+      - requires_human_agreement: true
+      - license_scope: "temporal"
+      - multi_agent_coordination: "enabled"
+    permissions:
+      - "Cross-agent communication"
+      - "Shared resource access"
+      - "Dynamic task allocation"
+    restrictions:
+      - "Collaborative decisions must be auditable"
+      - "No autonomous policy creation"
+      - "Regular compliance validation required"
+      
+  - level: "Orbit-3: Sovereign Agent"
+    description: "Advanced autonomous operations with strict oversight"
+    conditions:
+      - certification_required: true
+      - continuous_monitoring: true
+      - legal_liability_framework: "defined"
+    permissions:
+      - "Policy recommendation generation"
+      - "System optimization suggestions"
+      - "Predictive compliance analysis"
+    restrictions:
+      - "No direct policy enforcement"
+      - "All actions subject to audit"
+      - "Immediate shutdown capability required"
+
+# Legal and regulatory framework
+legal_framework:
+  jurisdiction: "European Union"
+  applicable_laws:
+    - "EU Artificial Intelligence Act"
+    - "General Data Protection Regulation (GDPR)"
+    - "Digital Services Act"
+    - "Cybersecurity Act"
+  
+  compliance_levels:
+    minimal_risk: "Orbit-1"
+    limited_risk: "Orbit-2"  
+    high_risk: "Orbit-3"
+    unacceptable_risk: "prohibited"
+
+# Enforcement mechanisms
+enforcement:
+  validation_frequency: "real-time"
+  audit_retention: "7_years"
+  incident_reporting: "mandatory"
+  compliance_dashboard: "enabled"
+  
+# Integration points
+integration:
+  policy_loader: "orbit-engine"
+  validator: "codex-validator"
+  dashboard: "service-connector-ui"
+  api_endpoints: "/api/codex"

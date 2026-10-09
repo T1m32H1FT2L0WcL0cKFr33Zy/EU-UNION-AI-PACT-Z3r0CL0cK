@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EU-Union AI Trading Dashboard</title>
+  <style>
+    :root {
+      --eu-blue: #003399;
+      --eu-gold: #ffcc00;
+      --navy: #030712;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background: radial-gradient(circle at 50% 40%, #0f1f50 0%, var(--navy) 70%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    .landing {
+      max-width: 520px;
+      padding: 2rem;
+      background: rgba(0, 51, 153, 0.18);
+      border: 1px solid rgba(255, 204, 0, 0.28);
+      border-radius: 1.5rem;
+      backdrop-filter: blur(12px);
+    }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0.25rem 0; }
+    p { color: var(--muted); margin: 0.5rem 0 1.5rem; line-height: 1.5; }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 204, 0, 0.12);
+      color: var(--eu-gold);
+      border: 1px solid rgba(255, 204, 0, 0.35);
+      border-radius: 999px;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--eu-gold);
+      color: var(--eu-blue);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.9rem 1.6rem;
+      border-radius: 999px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 0 18px rgba(255, 204, 0, 0.35);
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 0 26px rgba(255, 204, 0, 0.55); }
+    .stars {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        radial-gradient(2px 2px at 20px 30px, #fff, transparent),
+        radial-gradient(2px 2px at 40px 70px, #ffcc00, transparent),
+        radial-gradient(1.5px 1.5px at 90px 40px, #fff, transparent),
+        radial-gradient(2px 2px at 130px 80px, #fff, transparent),
+        radial-gradient(1.5px 1.5px at 160px 120px, #ffcc00, transparent);
+      background-size: 200px 200px;
+      opacity: 0.25;
+    }
+    .footer { margin-top: 1.5rem; font-size: 0.7rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="landing">
+    <span class="badge">EU-Union AI Pact Concept</span>
+    <h1>EU Trading Dashboard</h1>
+    <p>Atlas Concept-Flow, live pulse ticker, portfolio quadrants, EU prediction market, and the 3D EU-Glob mascot.</p>
+    <a class="cta" href="dashboard.html">Open Dashboard →</a>
+    <div class="footer">Self-contained concept prototype · no external dependencies</div>
+  </main>
+</body>
+</html>
