@@ -21,6 +21,7 @@ ALLOWLISTED_PATHS = frozenset(
         "tools/redact_decoupled_partner.py",  # Redactor contains its own terms.
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
+    "README.md",  # Documentation: Institutionen-Mapping / Tech-Stack references.
 }
 )
 # Historical scopes that legitimately contain retired-partner references.
@@ -31,6 +32,9 @@ ALLOWLISTED_DIRS = frozenset(
         {
             "proof_tool/input",  # Original source documents (proof tool input).
             "proof_tool/output",  # Generated proof tool reports.
+            "archives",  # Archived sibling-repo snapshots (historical records).
+            "website",  # Concept-portfolio website (historical record).
+            "src/compliance/open_compliance",  # ISO 20022 / T2S bridge references.
         }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
