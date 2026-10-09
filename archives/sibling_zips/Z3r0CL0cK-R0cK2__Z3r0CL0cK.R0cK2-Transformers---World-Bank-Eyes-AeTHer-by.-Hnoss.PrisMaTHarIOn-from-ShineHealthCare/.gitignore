@@ -1,0 +1,75 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.secrets/
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.keystore
+*.jks
+/tmp/
+
+# Secrets / API tokens / credentials (Nextcloud finance archive & friends)
+# Never commit real tokens or credential dumps.
+*token*.txt
+*TOKEN*.txt
+*token*.env
+*.token
+*secret*.txt
+*SECRET*.txt
+*credential*
+*Credentials*
+*password*
+*Passwort*
+api-token*
+api_token*
+API*TOKEN*
+*.site_credentials
+.site_credentials
+*webhook*.txt
+*Webhook*.txt
+
+# Deutsche Börse / T2 / T2S / TARGET2 / settlement raw data (sensitive)
+*Deutsche-Boerse*
+*Deutsche_Boerse*
+*deutsche-boerse*
+*T2S*
+*TARGET2*
+*Target2*
+
+# Large binary archives / system dumps (belong in Nextcloud, not git)
+*.tar.gz
+*.tgz
+*.tar
+*.zip.enc
+*.gpg
+
+# Research / external mirrors (local Nextcloud mirror lives here — never committed)
+research/external/
+nextcloud_mirror/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

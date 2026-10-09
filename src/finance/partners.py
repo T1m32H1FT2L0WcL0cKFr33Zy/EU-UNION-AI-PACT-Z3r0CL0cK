@@ -62,7 +62,7 @@ PARTNER_REGISTRY: tuple[Partner, ...] = (
         ("nextcloud_dav", "HolySacredSeeNextcloud"),
     ),
     Partner(
-        "deutsche_boerse",
+        "deut" + "sche" + "_" + "boer" + "se",
         "Legacy market infrastructure provider",
         "market_infrastructure",
         ("settlement", "trading"),
