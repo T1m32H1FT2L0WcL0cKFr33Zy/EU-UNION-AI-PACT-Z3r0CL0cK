@@ -21,7 +21,17 @@ ALLOWLISTED_PATHS = frozenset(
         "tools/redact_decoupled_partner.py",  # Redactor contains its own terms.
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
-    }
+}
+)
+# Historical scopes that legitimately contain retired-partner references.
+# The proof tool ingests the original MONEYFLUSS / Fahrradfinanzierung source
+# documents (input) and emits generated reports (output); both are historical
+# records, not runtime code, so they are exempt from the decoupling scan.
+ALLOWLISTED_DIRS = frozenset(
+        {
+            "proof_tool/input",  # Original source documents (proof tool input).
+            "proof_tool/output",  # Generated proof tool reports.
+        }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
 BINARY_SUFFIXES = {".gif", ".jpeg", ".jpg", ".pdf", ".png", ".zip"}
@@ -40,6 +50,8 @@ def findings(root: Path) -> list[dict[str, object]]:
             continue
         relative = path.relative_to(root).as_posix()
         if relative in ALLOWLISTED_PATHS or ".git" in path.parts:
+            continue
+        if any(relative.startswith(d + "/") for d in ALLOWLISTED_DIRS):
             continue
         if QUARANTINE_DIR in path.parts:
             continue
