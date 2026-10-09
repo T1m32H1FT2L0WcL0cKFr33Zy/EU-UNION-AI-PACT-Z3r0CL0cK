@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-4750F6D0103E",
-  "merkle_root": "4750f6d0103ea4c4711c26fb055efe03437c95794f8b08ba13962222fadb52cd",
+  "production_id": "EUU-DP-20261009-7FFFC892F408",
+  "merkle_root": "7fffc892f4082d81f8ba3f680157136d00143bbf45281d19d6d66823e6cc015d",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -1111,6 +1111,26 @@
       "path": "docs/veredelung/core_anchor.json",
       "bytes": 2964,
       "sha256": "d1799d496da5e4b08862389a6676b31b228e93046098d051d93ca1039fd6f391"
+    },
+    {
+      "path": "docs/veredelung/evidence/01_gate_runs.md",
+      "bytes": 2223,
+      "sha256": "bd6cf174a9951ddc7fbcc6968dbd4758c99b1ef8937c2bc7dfd4fe5ec8f761aa"
+    },
+    {
+      "path": "docs/veredelung/evidence/02_negative_tests.md",
+      "bytes": 3827,
+      "sha256": "e5712b36986fe59f5b2ec778afca8b4e48db68d33c281b91895cbb397fca7044"
+    },
+    {
+      "path": "docs/veredelung/evidence/03_anchor_verification.md",
+      "bytes": 3184,
+      "sha256": "2d03c34ad24de72bd4cda161f8b6383eca99d583e8cd40a3ec0d60fa0e6253e1"
+    },
+    {
+      "path": "docs/veredelung/evidence/README.md",
+      "bytes": 1895,
+      "sha256": "5d662c91b4a5f4e04b050751d70f5a5c18cb9dbad8cdb5c5d25b889ca905d0bd"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
