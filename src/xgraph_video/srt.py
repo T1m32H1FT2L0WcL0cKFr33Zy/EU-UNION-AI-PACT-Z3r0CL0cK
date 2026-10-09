@@ -6,9 +6,7 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
-_TS = re.compile(
-    r"(?P<h>\d{1,2}):(?P<m>\d{2}):(?P<s>\d{2})[,.](?P<ms>\d{3})"
-)
+_TS = re.compile(r"(?P<h>\d{1,2}):(?P<m>\d{2}):(?P<s>\d{2})[,.](?P<ms>\d{3})")
 
 
 @dataclass(frozen=True)
@@ -24,9 +22,7 @@ def _ts_to_seconds(ts: str) -> float:
     m = _TS.match(ts.strip())
     if not m:
         raise ValueError(f"bad SRT timestamp: {ts!r}")
-    return (
-        int(m["h"]) * 3600 + int(m["m"]) * 60 + int(m["s"]) + int(m["ms"]) / 1000.0
-    )
+    return int(m["h"]) * 3600 + int(m["m"]) * 60 + int(m["s"]) + int(m["ms"]) / 1000.0
 
 
 def parse_srt(text: str) -> list[Cue]:

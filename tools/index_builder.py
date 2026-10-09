@@ -204,9 +204,7 @@ def _gitignored_files(root: Path) -> frozenset[str]:
         )
     except (OSError, subprocess.CalledProcessError):
         return frozenset()
-    return frozenset(
-        entry for entry in result.stdout.split("\0") if entry
-    )
+    return frozenset(entry for entry in result.stdout.split("\0") if entry)
 
 
 def _iter_files(root: Path) -> list[Path]:

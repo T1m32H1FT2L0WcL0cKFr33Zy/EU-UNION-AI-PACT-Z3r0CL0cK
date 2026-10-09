@@ -261,7 +261,7 @@ class UniversalOpenComplianceStack:
 
     def all_layers(self) -> list[StackLayerSpec]:
         """Alle Schichten in der Reihenfolge von unten (1) nach oben (5)."""
-        return [self._layers[l] for l in sorted(self._layers)]
+        return [self._layers[key] for key in sorted(self._layers)]
 
     def components(self, layer: StackLayer | int) -> list[StackComponent]:
         """Alle Komponenten einer Schicht."""

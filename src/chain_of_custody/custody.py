@@ -17,7 +17,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from enum import Enum
 from typing import Any
@@ -95,7 +95,7 @@ CUSTODY_MATRIX: tuple[LayerSpec, ...] = (
         layer=CustodyLayer.L5_DATA_ETHICS,
         name="Data & Ethics Pipeline",
         verification_protocol="Partner-ID-Entkopplung, PII-Scrub, DORA/GDPR-Gates "
-                              "(Atomic Code Inspector)",
+        "(Atomic Code Inspector)",
         tools=("pii-scrub", "partner-redaction", "atomic-code-inspector"),
         compliance_refs=("GDPR", "DORA", "MiCA"),
     ),
@@ -121,8 +121,12 @@ class LayerVerification:
     def fingerprint(self) -> str:
         """Stabiler Hash über die Verifikation (Ketten-Element)."""
         canonical = json.dumps(
-            {"layer": self.layer.value, "status": self.status.value,
-             "evidence": self.evidence, "at": self.verified_at},
+            {
+                "layer": self.layer.value,
+                "status": self.status.value,
+                "evidence": self.evidence,
+                "at": self.verified_at,
+            },
             sort_keys=True,
             ensure_ascii=False,
         )
@@ -172,10 +176,7 @@ class CustodyChain:
 
     def is_complete(self) -> bool:
         """True, wenn alle Schichten verifiziert sind."""
-        return all(
-            v.status == VerificationStatus.VERIFIED
-            for v in self._verifications.values()
-        )
+        return all(v.status == VerificationStatus.VERIFIED for v in self._verifications.values())
 
     def report(self) -> dict[str, Any]:
         """Vollständiger Custody-Bericht."""

@@ -74,8 +74,9 @@ PIPELINES: tuple[Pipeline, ...] = (
         sources=[
             PipelineSource("PeeringDB API", "https://api.peeringdb.com/", "api"),
             PipelineSource("IXPDB (Euro-IX)", "https://ixpdb.euro-ix.net", "api"),
-            PipelineSource("CAIDA IXP-Dataset", "https://publicdata.caida.org/datasets/ixps/",
-                           "open_data"),
+            PipelineSource(
+                "CAIDA IXP-Dataset", "https://publicdata.caida.org/datasets/ixps/", "open_data"
+            ),
         ],
         output_format=OutputFormat.GEOJSON,
         output_layer="facility-ixp",
@@ -91,10 +92,14 @@ PIPELINES: tuple[Pipeline, ...] = (
         name="Hyperscale/AI-Layer",
         description="ATLAS + Epoch AI + FracTracker → AI/Hyperscale-Data-Center-Layer.",
         sources=[
-            PipelineSource("ATLAS (Ringmast4r)",
-                           "https://github.com/ringmast4r/Global-Data-Center-Map", "download"),
-            PipelineSource("Epoch AI Data Centers", "https://epoch.ai/data/data-centers",
-                           "open_data"),
+            PipelineSource(
+                "ATLAS (Ringmast4r)",
+                "https://github.com/ringmast4r/Global-Data-Center-Map",
+                "download",
+            ),
+            PipelineSource(
+                "Epoch AI Data Centers", "https://epoch.ai/data/data-centers", "open_data"
+            ),
             PipelineSource("FracTracker Alliance", "https://fractracker.org", "open_data"),
         ],
         output_format=OutputFormat.GEOJSON,
@@ -112,8 +117,9 @@ PIPELINES: tuple[Pipeline, ...] = (
         description="OpenCellID + OSM Telecom-Tags → Cell-Tower-Overlay.",
         sources=[
             PipelineSource("OpenCellID", "https://opencellid.org", "download"),
-            PipelineSource("OSM Telecoms-Tagging",
-                           "https://wiki.openstreetmap.org/wiki/Telecoms", "open_data"),
+            PipelineSource(
+                "OSM Telecoms-Tagging", "https://wiki.openstreetmap.org/wiki/Telecoms", "open_data"
+            ),
         ],
         output_format=OutputFormat.GEOJSON,
         output_layer="cell-towers",
@@ -144,10 +150,10 @@ PIPELINES: tuple[Pipeline, ...] = (
         name="IP-to-DC-Mapping",
         description="hexydec/ip-ranges + ASN-Listen → IP-zu-Data-Center-Mapping.",
         sources=[
-            PipelineSource("hexydec/ip-ranges",
-                           "https://github.com/hexydec/ip-ranges", "download"),
-            PipelineSource("O-X-L risk-db-lists",
-                           "https://github.com/O-X-L/risk-db-lists", "download"),
+            PipelineSource("hexydec/ip-ranges", "https://github.com/hexydec/ip-ranges", "download"),
+            PipelineSource(
+                "O-X-L risk-db-lists", "https://github.com/O-X-L/risk-db-lists", "download"
+            ),
             PipelineSource("bgp.he.net", "https://bgp.he.net", "api"),
         ],
         output_format=OutputFormat.CSV,
@@ -164,10 +170,14 @@ PIPELINES: tuple[Pipeline, ...] = (
         description="TOP500 + Epoch GPU-Clusters → HPC-Overlay.",
         sources=[
             PipelineSource("TOP500", "https://www.top500.org", "open_data"),
-            PipelineSource("top500-data (Klockwood)",
-                           "https://github.com/glennklockwood/top500-data", "download"),
-            PipelineSource("Epoch AI GPU-Clusters", "https://epoch.ai/data/gpu-clusters",
-                           "open_data"),
+            PipelineSource(
+                "top500-data (Klockwood)",
+                "https://github.com/glennklockwood/top500-data",
+                "download",
+            ),
+            PipelineSource(
+                "Epoch AI GPU-Clusters", "https://epoch.ai/data/gpu-clusters", "open_data"
+            ),
         ],
         output_format=OutputFormat.GEOJSON,
         output_layer="hpc",
@@ -192,11 +202,13 @@ def main() -> None:
     """CLI: Alle Pipelines als JSON ausgeben."""
     import json
 
-    print(json.dumps(
-        {"pipelines": [p.to_dict() for p in PIPELINES], "total": len(PIPELINES)},
-        indent=2,
-        ensure_ascii=False,
-    ))
+    print(
+        json.dumps(
+            {"pipelines": [p.to_dict() for p in PIPELINES], "total": len(PIPELINES)},
+            indent=2,
+            ensure_ascii=False,
+        )
+    )
 
 
 if __name__ == "__main__":

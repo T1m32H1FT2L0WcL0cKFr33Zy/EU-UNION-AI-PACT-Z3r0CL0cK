@@ -83,9 +83,7 @@ def main(argv: list[str] | None = None) -> int:
         engine.render_frames(out / "frames", on_progress=progress)
         print()
         return 0
-    outputs = engine.render_video(
-        out, formats=tuple(args.formats.split(",")), on_progress=progress
-    )
+    outputs = engine.render_video(out, formats=tuple(args.formats.split(",")), on_progress=progress)
     print()
     for fmt, path in outputs.items():
         print(f"{fmt}: {path}")

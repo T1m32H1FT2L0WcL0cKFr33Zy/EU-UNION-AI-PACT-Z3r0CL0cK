@@ -16,7 +16,6 @@ Run standalone (no pytest required)::
 
 from __future__ import annotations
 
-import shutil
 import subprocess
 import sys
 import tempfile
@@ -26,9 +25,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
 def _run(cmd: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
-        cmd, cwd=cwd, capture_output=True, text=True, check=False
-    )
+    return subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, check=False)
 
 
 def _repo_root() -> Path:
@@ -52,9 +49,7 @@ def test_restore_from_bundle() -> None:
 
         # 2. Verify the bundle is complete.
         verify_bundle = _run(["git", "bundle", "verify", str(bundle)], cwd=root)
-        assert verify_bundle.returncode == 0, (
-            f"bundle verify failed: {verify_bundle.stderr}"
-        )
+        assert verify_bundle.returncode == 0, f"bundle verify failed: {verify_bundle.stderr}"
         assert "complete history" in verify_bundle.stdout
 
         # 3. Clone the bundle into a fresh directory.
@@ -64,9 +59,7 @@ def test_restore_from_bundle() -> None:
         assert (restored / "tools" / "anchor_check.py").exists()
 
         # 4. Core anchor must PASS on the restored tree.
-        anchor = _run(
-            [sys.executable, "tools/anchor_check.py"], cwd=restored
-        )
+        anchor = _run([sys.executable, "tools/anchor_check.py"], cwd=restored)
         assert anchor.returncode == 0, (
             f"anchor_check failed on restored repo:\n{anchor.stdout}\n{anchor.stderr}"
         )
