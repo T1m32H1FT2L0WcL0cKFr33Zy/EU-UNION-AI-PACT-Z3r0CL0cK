@@ -1,15 +1,15 @@
 {
-  "root": "eu-union-ai-pact-solid-succotash",
+  "root": "eu-ai-pact",
   "generated_by": "tools/index_builder.py",
   "files": 9964,
   "binary_files": 5536,
-  "lines": 1894099,
-  "code_lines": 1558955,
+  "lines": 1894110,
+  "code_lines": 1558966,
   "blank_lines": 335144,
   "blocks": 305753,
-  "words": 18980257,
-  "characters": 260775178,
-  "bytes": 970992650,
+  "words": 18980315,
+  "characters": 260775702,
+  "bytes": 970993178,
   "by_category": {
     "session-archives": {
       "files": 9303,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 259,
-      "lines": 147080,
+      "lines": 147091,
       "blocks": 11165,
-      "words": 663660,
-      "bytes": 8488136
+      "words": 663718,
+      "bytes": 8488664
     },
     "documentation": {
       "files": 67,
@@ -204,10 +204,10 @@
     },
     ".yml": {
       "files": 72,
-      "lines": 3752,
+      "lines": 3763,
       "blocks": 432,
-      "words": 10263,
-      "bytes": 113531
+      "words": 10321,
+      "bytes": 114059
     },
     ".toml": {
       "files": 85,
@@ -1022,7 +1022,7 @@
     ],
     [
       "provenance",
-      41577
+      41578
     ],
     [
       "ein",
@@ -1752,15 +1752,15 @@
       "path": ".github/workflows/quality-gate.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 3172,
-      "lines": 98,
-      "code_lines": 79,
+      "bytes": 3700,
+      "lines": 109,
+      "code_lines": 90,
       "blank_lines": 19,
       "blocks": 20,
-      "words": 347,
-      "unique_words": 133,
-      "characters": 3168,
-      "sha256": "8b59145a286db212823f9b57c884e6e00728c3f514f2cfe1794df06e8af3a058",
+      "words": 405,
+      "unique_words": 157,
+      "characters": 3692,
+      "sha256": "ffe7fd6ae973948492d67dc3b0942ce3996decf6d69867bd12d59f7bbd46aeef",
       "binary": false,
       "block_index": [
         {
@@ -1790,135 +1790,135 @@
         {
           "index": 4,
           "start_line": 27,
-          "end_line": 32,
-          "lines": 6,
-          "words": 15,
+          "end_line": 39,
+          "lines": 13,
+          "words": 58,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 34,
-          "end_line": 36,
+          "start_line": 41,
+          "end_line": 43,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 6,
-          "start_line": 38,
-          "end_line": 41,
+          "start_line": 45,
+          "end_line": 48,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 7,
-          "start_line": 43,
-          "end_line": 47,
+          "start_line": 50,
+          "end_line": 54,
           "lines": 5,
           "words": 40,
           "heading": "# L0 reference anchor (HCR-FA): the protected core must be intact."
         },
         {
           "index": 8,
-          "start_line": 49,
-          "end_line": 50,
+          "start_line": 56,
+          "end_line": 57,
           "lines": 2,
           "words": 12,
           "heading": "- name: EU AI Act sovereignty check"
         },
         {
           "index": 9,
-          "start_line": 52,
-          "end_line": 53,
+          "start_line": 59,
+          "end_line": 60,
           "lines": 2,
           "words": 10,
           "heading": "- name: Ruff lint"
         },
         {
           "index": 10,
-          "start_line": 55,
-          "end_line": 56,
+          "start_line": 62,
+          "end_line": 63,
           "lines": 2,
           "words": 11,
           "heading": "- name: Ruff format"
         },
         {
           "index": 11,
-          "start_line": 58,
-          "end_line": 59,
+          "start_line": 65,
+          "end_line": 66,
           "lines": 2,
           "words": 6,
           "heading": "- name: Mypy"
         },
         {
           "index": 12,
-          "start_line": 61,
-          "end_line": 62,
+          "start_line": 68,
+          "end_line": 69,
           "lines": 2,
           "words": 5,
           "heading": "- name: Tests"
         },
         {
           "index": 13,
-          "start_line": 64,
-          "end_line": 65,
+          "start_line": 71,
+          "end_line": 72,
           "lines": 2,
           "words": 8,
           "heading": "- name: Decouple check"
         },
         {
           "index": 14,
-          "start_line": 67,
-          "end_line": 74,
-          "lines": 8,
-          "words": 43,
+          "start_line": 74,
+          "end_line": 85,
+          "lines": 12,
+          "words": 58,
           "heading": "release-gate:"
         },
         {
           "index": 15,
-          "start_line": 76,
-          "end_line": 78,
+          "start_line": 87,
+          "end_line": 89,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 16,
-          "start_line": 80,
-          "end_line": 83,
+          "start_line": 91,
+          "end_line": 94,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 17,
-          "start_line": 85,
-          "end_line": 87,
+          "start_line": 96,
+          "end_line": 98,
           "lines": 3,
           "words": 19,
           "heading": "# Regenerate the generated artifacts so the tree is at a fixed point."
         },
         {
           "index": 18,
-          "start_line": 89,
-          "end_line": 90,
+          "start_line": 100,
+          "end_line": 101,
           "lines": 2,
           "words": 9,
           "heading": "- name: Regenerate provenance snapshot"
         },
         {
           "index": 19,
-          "start_line": 92,
-          "end_line": 95,
+          "start_line": 103,
+          "end_line": 106,
           "lines": 4,
           "words": 25,
           "heading": "# Full health gate: includes index_builder --check and"
         },
         {
           "index": 20,
-          "start_line": 97,
-          "end_line": 98,
+          "start_line": 108,
+          "end_line": 109,
           "lines": 2,
           "words": 10,
           "heading": "- name: Reference anchor check (L0)"
