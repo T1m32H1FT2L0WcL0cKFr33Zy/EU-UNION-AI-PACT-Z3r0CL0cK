@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = ".netlify/functions-internal"
+
+# The Vite dev server (via the Lovable sandbox tooling) always listens on
+# 8080, not Netlify Dev's default target of 3000 — without this override
+# `netlify dev` times out waiting for port 3000 and the whole local preview
+# fails to start.
+[dev]
+  targetPort = 8080
+
+# Override the generated _redirects to use correct Netlify function path
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions-internal/server"
+  status = 200
+  force = true
+
+[functions]
+  node_bundler = "esbuild"

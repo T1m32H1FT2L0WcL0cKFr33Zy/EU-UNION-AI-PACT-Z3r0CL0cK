@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 40% 3%;
+    --foreground: 180 100% 95%;
+
+    --card: 220 40% 5%;
+    --card-foreground: 180 100% 95%;
+
+    --popover: 220 40% 5%;
+    --popover-foreground: 180 100% 95%;
+
+    --primary: 180 100% 50%;
+    --primary-foreground: 220 40% 3%;
+    --primary-glow: 180 100% 60%;
+
+    --secondary: 280 100% 65%;
+    --secondary-foreground: 220 40% 3%;
+    --secondary-glow: 280 100% 75%;
+
+    --muted: 220 40% 15%;
+    --muted-foreground: 180 50% 70%;
+
+    --accent: 120 100% 50%;
+    --accent-foreground: 220 40% 3%;
+    --accent-glow: 120 100% 60%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 180 50% 20%;
+    --input: 220 40% 10%;
+    --ring: 180 100% 50%;
+
+    --radius: 0.75rem;
+
+    --neon-cyan: 180 100% 50%;
+    --neon-purple: 280 100% 65%;
+    --neon-green: 120 100% 50%;
+    --space-dark: 220 40% 3%;
+    --space-blue: 220 60% 10%;
+
+    --glow-sm: 0 0 10px hsl(var(--primary));
+    --glow-md: 0 0 20px hsl(var(--primary));
+    --glow-lg: 0 0 40px hsl(var(--primary));
+    --glow-xl: 0 0 60px hsl(var(--primary));
+
+    --sidebar-background: 220 40% 5%;
+    --sidebar-foreground: 180 100% 95%;
+    --sidebar-primary: 180 100% 50%;
+    --sidebar-primary-foreground: 220 40% 3%;
+    --sidebar-accent: 220 40% 10%;
+    --sidebar-accent-foreground: 180 100% 95%;
+    --sidebar-border: 180 50% 20%;
+    --sidebar-ring: 180 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

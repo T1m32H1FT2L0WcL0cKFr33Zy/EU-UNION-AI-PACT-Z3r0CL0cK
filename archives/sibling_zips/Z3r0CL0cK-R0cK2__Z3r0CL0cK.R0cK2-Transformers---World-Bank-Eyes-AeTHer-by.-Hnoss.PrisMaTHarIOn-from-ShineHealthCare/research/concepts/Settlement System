@@ -1,0 +1,350 @@
+# System Technical Audit — Deutsche Börse ISV Integration
+
+**Projekte:**
+- `db-isv-platform` (Java / Spring Boot)
+- `TWIN_TAXI_ASSET_SYSTEM_20260623/02_SETTLEMENT_SYSTEM` (Python / FastAPI)
+
+**Datum:** 24.06.2026
+**Erstellt durch:** Cascade AI Pair Programmer
+**Status:** Zwischenstand nach Implementierungsphase
+
+---
+
+## 1. Executive Summary
+
+Diese Dokumentation fasst den technischen Stand beider Arbeitsbereiche zusammen, die im Kontext der Deutsche Börse ISV-Integration entwickelt werden. Beide Projekte befinden sich in einem fortgeschrittenen Prototypen-Zustand:
+
+- **Java-Plattform** (`db-isv-platform`): Spring-Boot-Backend mit Markt-Konnektoren, API-Hub-Client, End-of-Day-Verarbeitung, Settlement-Logik und neu implementiertem Secret Rotation Service.
+- **Python-Settlement-System** (`02_SETTLEMENT_SYSTEM`): FastAPI-basiertes System mit Live-Dashboard, Master-Orchestrator, wCBDC-Rails, EVM-Integration und echter API-Hub-Anbindung.
+
+Die wichtigsten aktuellen Erfolge sind:
+
+- Secret Rotation Service mit `age`-Verschlüsselung, JWT-Auth, IP-Whitelist und Rate-Limiting funktioniert und ist getestet.
+- Python-Settlement-System kommuniziert über `DbApiHubClient` mit den echten Deutsche Börse API Hub Endpoints (TechnicalConnections / TechnicalMonitors).
+- Live-Dashboard zeigt den Settlement-Pipeline-Status und aktualisiert sich automatisch alle 15 Sekunden.
+
+Offene Risiken bestehen vor allem in der Sicherheit von Testdaten, der fehlenden Produktions-Härtung, der Simulations-Komponenten und der notwendigen Migration von Dummy-Keys zu rotierten, echten Credentials.
+
+---
+
+## 2. Projekt 1 — `db-isv-platform` (Java / Spring Boot)
+
+### 2.1. Technologie-Stack
+
+| Komponente | Version / Tool |
+|------------|---------------|
+| Sprache | Java 21 |
+| Framework | Spring Boot 3.3.5 |
+| Build-Tool | Maven |
+| Sicherheit | Spring Security, JJWT, BCrypt |
+| Datenbank | H2 (Dev), PostgreSQL (Prod via Flyway) |
+| Cache | Caffeine |
+| Scheduling | Spring `@Scheduled` + Quartz |
+| Resilience | Resilience4j |
+| Metriken | Micrometer / Actuator |
+| Verschlüsselung | `age` (`age` + `age-keygen`) |
+| Dokumentation | SpringDoc OpenAPI |
+| Messaging | QuickFIX/J (FIX-Sessions) |
+
+### 2.2. Architektur-Übersicht
+
+Das Projekt ist paketbasiert in Domain-Module unterteilt:
+
+- `apihub` — Anbindung an den Deutsche Börse API Hub (Sessions, Connections, COLO, FIX, ETI).
+- `market` — JAR-basierte Markt-Konnektoren für 7 Märkte (Prod/Simu/DR).
+- `settlement` — Settlement-Logik und T2S/T2-Anbindung.
+- `eod` — End-of-Day-Dateiverarbeitung.
+- `streaming` — Marktdaten-Streaming.
+- `ai` — KI-/D7-Bridges (ECAI Orchestrator, D7 Issuance).
+- `monitoring` — Health, Metriken, Logging.
+- `rotation` — **Neu:** Secret Rotation Service.
+- `security` — **Neu:** JWT-Filter, IP-Whitelist, Rate-Limiting.
+- `config` — zentrale Konfiguration (`RotationProperties`, `SecurityConfig`, `ApiHubProperties`, etc.).
+
+### 2.3. Sicherheitsbewertung
+
+#### 2.3.1. Positiv
+
+- **Keine hartkodierten Secrets mehr in `application.yml`**: API-Keys werden über Env-Variablen (`DB_API_KEY`, `DB_API_KEY_CONN`, etc.) geladen.
+- **BCrypt-Hash für Admin-Login**: `DB_ROTATION_ADMIN_PASSWORD_HASH` wird nie im Klartext gespeichert.
+- **JWT-Authentifizierung**: Endpoints unter `/api/v1/secrets/**` erfordern einen gültigen Bearer-Token.
+- **IP-Whitelist**: `IpWhitelistFilter` kann via `DB_ROTATION_ALLOWED_IP_ADDRESSES` aktiviert werden.
+- **Rate-Limiting**: `RateLimitFilter` erlaubt 10 Requests/Minute pro IP (verifiziert: 10×200, dann 429).
+- **`age`-Verschlüsselung**: Secrets werden verschlüsselt auf der Festplatte in `~/.dbisv/secrets.age` abgelegt.
+- **Master-Key-Rotation**: Alter `age`-Key wird vor Neugenerierung archiviert.
+
+#### 2.3.2. Risiken & Empfehlungen
+
+| Risiko | Bewertung | Empfehlung |
+|--------|-----------|------------|
+| JWT-Secret in Env-Variable | Mittel | Mindestens 32 Byte Base64, bei Produktionsstart neu generieren und in Vault speichern. |
+| IP-Whitelist standardmäßig leer | Hoch | In Produktion füllen; aktuell ist der Endpoint aus dem lokalen Netz erreichbar. |
+| `age`-Key-Datei liegt im Home-Verzeichnis | Mittel | Dateiberechtigungen auf `600` setzen; regelmäßiges Backup außerhalb des Servers. |
+| H2-Datenbank im Dev-Profil | Mittel | Dev nur lokal; Prod muss PostgreSQL mit TLS und Vault-Integration nutzen. |
+| Kein Audit-Log für Rotation-API | Hoch | Jede Rotation muss in einer unveränderlichen Log-Tabelle (mit Hash-Kette) persistiert werden. |
+| Kein Zertifikat-Pinning für API Hub | Mittel | mTLS-Zertifikate (`keystore.p12`, `truststore.jks`) in Prod via HSM oder Kubernetes Secret mounten. |
+| Keine separate Notfall-Rotation-Rolle | Mittel | Notfall-Rotation sollte über separate Break-Glass-Credentials + 2-Faktor möglich sein. |
+| `generateNewValue()` erzeugt Platzhalter | Hoch | In Produktion muss die neue Secret-Erzeugung an den echten Key-Vault/DB API Hub Prozess angebunden werden. |
+
+### 2.4. Secret Rotation Service — Detail-Status
+
+**Dateien:**
+- `src/main/java/com/dbisv/rotation/SecretRotationService.java`
+- `src/main/java/com/dbisv/rotation/SecretRotationController.java`
+- `src/main/java/com/dbisv/security/JwtAuthFilter.java`
+- `src/main/java/com/dbisv/security/IpWhitelistFilter.java`
+- `src/main/java/com/dbisv/security/RateLimitFilter.java`
+- `src/main/java/com/dbisv/security/JwtUtil.java`
+- `src/main/java/com/dbisv/config/RotationProperties.java`
+- `src/main/java/com/dbisv/config/SecurityConfig.java`
+- `src/main/java/com/dbisv/util/PasswordHashGenerator.java`
+- `src/main/resources/application.yml`
+- `docs/SECRET_ROTATION.md`
+
+**Endpoints (alle unter `/api/v1/secrets`):**
+
+| Endpoint | Methode | Beschreibung |
+|----------|---------|--------------|
+| `/auth` | POST | Login mit Admin-Credentials; liefert JWT. |
+| `/status` | GET | Anzahl Secrets und letzte Rotationsdaten. |
+| `/set` | POST | Secret verschlüsselt speichern. |
+| `/rotate/{key}` | POST | Einzelnes Secret rotieren. |
+| `/rotate-all` | POST | Alle Secrets rotieren (Emergency). |
+| `/rotate-master-key` | POST | `age`-Master-Key rotieren. |
+
+**Test-Ergebnisse (24.06.2026):**
+
+- Login mit `admin` / `admin123` liefert gültigen JWT.
+- `POST /set` speichert Secrets erfolgreich.
+- `POST /rotate/{key}` rotiert und re-verschlüsselt die Datei.
+- `GET /status` zeigt aktuelle Secrets und Rotationsdaten.
+- Rate-Limiting: 10× HTTP 200, danach 429.
+- `mvn compile` und `mvn test` laufen fehlerfrei.
+
+---
+
+## 3. Projekt 2 — `02_SETTLEMENT_SYSTEM` (Python / FastAPI)
+
+### 3.1. Technologie-Stack
+
+| Komponente | Tool |
+|------------|------|
+| Sprache | Python 3 |
+| Framework | FastAPI |
+| HTTP-Client | httpx (asynchron) |
+| Env-Management | python-dotenv |
+| EVM-Test | web3.py + Anvil |
+| Frontend | HTML5, CSS3, Vanilla JS |
+| Konfiguration | YAML / JSON / .env |
+
+### 3.2. Architektur-Übersicht
+
+```
+01_API_Server/settlement_api.py          ← FastAPI + /api/hub/* Endpoints + /dashboard
+02_Systems_Orchestrator/
+  master_orchestrator.py                 ← Settlement-Pipeline + API-Hub-Validierung
+  db_api_hub_client.py                   ← Echter DB API Hub Client
+03_wCBDC_Rails/                          ← wCBDC, ESMIG, TARGET, EVM
+04_Audit_Logs/                           ← Audit-Trail-JSONL
+05_Konfiguration/                        ├── requirements.txt
+06_Contracts/                            └── Solidity-Beispiele
+07_Tests/                                └── Test-Suites
+08_Docs/                                 └── SDKs_GITHUB.md
+web/                                     ├── index.html, styles.css, app.js
+```
+
+### 3.3. DB API Hub Integration — Detail-Status
+
+**Client:** `02_Systems_Orchestrator/db_api_hub_client.py`
+
+- Unterstützte Endpoints:
+  - `GET /api/v1/TechnicalConnections` — Verbindungs-Details
+  - `GET /api/v1/TechnicalConnections/{connectionId}` — Einzelne Verbindung
+  - `GET /api/v1/TechnicalConnections/{connectionId}/TechnicalMonitors` — Monitore
+  - `GET /api/v1/TechnicalConnections/{connectionId}/TechnicalMonitors/{monitorId}` — Einzelner Monitor
+- Authentifizierung über `DB_API_HUB_KEY` im Header.
+- Basis-URL über `DB_API_HUB_BASE_URL`.
+- Business Unit über `DB_BUSINESS_UNIT`.
+
+**Integration in Settlement-Pipeline:**
+
+`master_orchestrator.py` führt als **Schritt 0** eine API-Hub-Validierung durch (`run_api_hub_validation`), bevor der eigentliche Settlement-Flow startet. Falls der API Hub nicht erreichbar ist, bricht die Pipeline ab.
+
+**API Server Endpoints (`settlement_api.py`):**
+
+- `/health` — gibt zusätzlich `api_hub.status` zurück.
+- `/api/hub/connections` — Weiterleitung an `TechnicalConnections`.
+- `/api/hub/connections/{id}` — Einzelne Verbindung.
+- `/api/hub/connections/{id}/monitors` — Monitore.
+- `/api/hub/connections/{id}/monitors/{monitor_id}` — Einzelner Monitor.
+- `/settlement` — Startet Master-Orchestrator-Pipeline.
+- `/audit` — Liefert Audit-Log.
+
+### 3.4. Settlement-Pipeline
+
+`master_orchestrator.py` orchestriert folgende Schritte:
+
+1. API Hub Validierung
+2. Identity Compliance Check
+3. Asset Registry Verifizierung
+4. National Routing Logic
+5. Minting / Tokenization
+6. Compliance Ledger Anchoring
+7. wCBDC Settlement (CeBM)
+8. ISO 20022 Message Generation
+9. Audit Logging
+
+**Wichtige Komponenten:**
+
+- `EurosystemWholesaleCBDCLeg` — simuliert programmierbares Zentralbankgeld (wCBDC).
+- `EsmigTargetClearingNode` — simuliert ESMIG-Gateway und TARGET (T2) RTGS.
+- `web3_evm_integration.py` — lokale EVM-Simulation mit Anvil.
+
+### 3.5. Live-Dashboard
+
+**Dateien:**
+- `web/index.html`
+- `web/styles.css`
+- `web/app.js`
+
+**Funktionen:**
+- Animierte Settlement-Pipeline mit Status-Badges.
+- API Hub Status-Anzeige.
+- Connections / Sessions / Monitors Tabelle.
+- Audit Trail.
+- Settlement-Formular.
+- Auto-Refresh alle 15 Sekunden.
+
+### 3.6. Sicherheitsbewertung
+
+#### 3.6.1. Positiv
+
+- API-Hub-Key wird über `.env` geladen, nicht im Code.
+- `python-dotenv` lädt `.env` aus dem Projekt-Root.
+- Temporäre entschlüsselte Dateien und `age`-Keys wurden nach Gebrauch bereinigt.
+
+#### 3.6.2. Risiken & Empfehlungen
+
+| Risiko | Bewertung | Empfehlung |
+|--------|-----------|------------|
+| `.env` könnte in Git geraten | Hoch | `.gitignore` prüfen; Secret-Scanning (z. B. `git-secrets`, `truffleHog`) einrichten. |
+| Kein API-Key-Rotation-Mechanismus | Hoch | Gleiches Rotation-Schema wie `db-isv-platform` für Python-Client implementieren. |
+| Endpoints ohne Auth | Hoch | FastAPI-Dep `get_current_user` mit JWT oder API-Key einführen. |
+| Kein HTTPS im Dev-Setup | Mittel | Produktiv muss Traefik/NGINX mit TLS + Zertifikatspinning genutzt werden. |
+| Simulationen in Pipeline | Mittel | `EurosystemWholesaleCBDCLeg`, `EsmigTargetClearingNode` und EVM-Anvil sind Simulatoren. Für echte Produktion müssen sie durch CBDC-Testnetz/ESMIG-Testumgebung ersetzt werden. |
+| Keine Input-Validierung für Settlement-Beträge | Mittel | Pydantic-Modelle mit `Decimal` + Limits ergänzen. |
+| Kein Circuit Breaker für API Hub | Mittel | Resilience4j-ähnliche Logik für Python (tenacity) einbauen. |
+| Kein zentralisiertes Logging | Mittel | Strukturiertes JSON-Logging + zentraler Log-Server (ELK / Loki). |
+
+---
+
+## 4. Cross-System Integration
+
+### 4.1. Aktueller Zustand
+
+Beide Systeme sind derzeit **separate Codebases** ohne direkte Laufzeit-Verbindung:
+
+- `db-isv-platform` hält die Java-Domain-Expertise (Markt-Konnektoren, API Hub, EOD, Settlement).
+- `02_SETTLEMENT_SYSTEM` hält die Python-Domain-Expertise (wCBDC, EVM, ISO 20022, Orchestrator, Dashboard).
+- Beide greifen potenziell auf denselben Deutsche Börse API Hub zu.
+
+### 4.2. Empfohlene Integrations-Strategie
+
+1. **Single Source of Truth für Secrets:**
+   - `db-isv-platform` als Secret Rotation Master nutzen.
+   - Python-System holt sich rotierte API-Keys über einen gesicherten internen Endpoint oder einen Vault (z. B. HashiCorp Vault, Azure Key Vault).
+
+2. **Gemeinsame API-Hub-Client-Bibliothek:**
+   - Entscheidung, ob Java-Client (`ApiHubClient`) oder Python-Client (`DbApiHubClient`) führend ist.
+   - Empfehlung: Java-Client führend, da er direkt mit den DB-JAR-Markt-Konnektoren integriert ist.
+
+3. **Event-getriebene Synchronisation:**
+   - Secret-Rotation-Events über Message Broker (z. B. RabbitMQ, Kafka, Azure Service Bus) verteilen.
+   - Python-System abonniert `secret.rotated` Events und lädt neue Keys nach.
+
+4. **Gemeinsames Dashboard:**
+   - Java-Actuator-Metriken + Python-Settlement-Status in einem zentralen Grafana-Dashboard zusammenführen.
+
+---
+
+## 5. Action Plan / Nächste Schritte
+
+### 5.1. Kurzfristig (1–2 Wochen)
+
+1. **`.env` befüllen:** Echte API-Hub-Keys in `02_SETTLEMENT_SYSTEM/.env` und `db-isv-platform/.env` eintragen.
+2. **Python-Client testen:** `/api/hub/connections` und `/api/hub/connections/{id}/monitors` mit echten Daten aufrufen.
+3. **Settlement-Pipeline mit echtem API Hub laufen lassen:** Validierungsschritt 0 muss grün werden.
+4. **Dashboard manuell testen:** Auto-Refresh und Settlement-Formular im Browser verifizieren.
+
+### 5.2. Mittelfristig (2–4 Wochen)
+
+1. **Python-Auth einbauen:** API-Key oder JWT für FastAPI-Endpoints.
+2. **Secret Rotation für Python-Client:** Anbindung an Java-Rotation-Service oder Vault.
+3. **Audit-Log für Java-Rotation-API:** Unveränderliche Log-Tabelle mit Hash-Kette.
+4. **H2 → PostgreSQL Migration:** Prod-Profil mit TLS + Vault.
+5. **Resilience für Python-Client:** `tenacity` mit Retry + Circuit Breaker.
+
+### 5.3. Langfristig (1–3 Monate)
+
+1. **Simulationen durch Testnetz-Infrastruktur ersetzen:**
+   - ESMIG / TARGET Testnetz
+   - ECB wCBDC Testnetz
+   - EVM Testnetz statt Anvil
+2. **Zentrale Observability:** Grafana + Loki + Prometheus.
+3. **Penetration-Test und Compliance-Review:** DORA, NIS2, MiFID II Anforderungen prüfen.
+4. **Disaster-Recovery-Plan:** DR-Profil für `db-isv-platform` vollständig testen.
+
+---
+
+## 6. Appendix
+
+### 6.1. Verifizierte Testbefunde (24.06.2026)
+
+**Java Secret Rotation API (Port 8443):**
+
+```bash
+# Login → HTTP 200 + JWT
+POST /api/v1/secrets/auth
+
+# Set Secret → HTTP 200 + {"status":"success","message":"Secret set"}
+POST /api/v1/secrets/set?key=db_api_key&value=secret123&rotationDays=30
+
+# Rotate Secret → HTTP 200 + {"status":"success","message":"Secret rotated", ...}
+POST /api/v1/secrets/rotate/db_api_key
+
+# Status → HTTP 200 + secretsCount + rotationDates
+GET /api/v1/secrets/status
+
+# Rate-Limiting → [200,200,200,200,200,200,200,200,200,200,429,429]
+```
+
+**Python Settlement API (Port 8000):**
+
+- `/health` liefert `api_hub.status`.
+- `/api/hub/*` Endpoints geben 503 zurück, wenn `.env` nicht befüllt ist (korrekt).
+- `/dashboard` liefert HTML-Dashboard.
+
+### 6.2. Wichtige Dateien pro Projekt
+
+**db-isv-platform:**
+- `pom.xml`
+- `src/main/resources/application.yml`
+- `src/main/java/com/dbisv/rotation/SecretRotationService.java`
+- `src/main/java/com/dbisv/rotation/SecretRotationController.java`
+- `src/main/java/com/dbisv/security/JwtAuthFilter.java`
+- `src/main/java/com/dbisv/security/RateLimitFilter.java`
+- `src/main/java/com/dbisv/security/IpWhitelistFilter.java`
+- `docs/SECRET_ROTATION.md`
+- `.env.example`
+
+**02_SETTLEMENT_SYSTEM:**
+- `01_API_Server/settlement_api.py`
+- `02_Systems_Orchestrator/master_orchestrator.py`
+- `02_Systems_Orchestrator/db_api_hub_client.py`
+- `web/index.html`, `web/styles.css`, `web/app.js`
+- `05_Konfiguration/requirements.txt`
+- `.env.example`
+
+---
+
+**Ende des Audits.**

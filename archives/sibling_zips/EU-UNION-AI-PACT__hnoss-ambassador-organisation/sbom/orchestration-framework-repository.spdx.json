@@ -1,0 +1,45 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0", 
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "EU-UNION-AI-PACT Orchestration Framework Repository",
+  "documentNamespace": "https://github.com/eu-union-ai-pact/orchestration-framework",
+  "creationInfo": {
+    "created": "2025-08-25T20:19:09Z",
+    "creators": ["Tool: orchestration-sbom-generator", "Organization: EU-UNION-AI-PACT"],
+    "licenseListVersion": "3.20"
+  },
+  "packageInfo": [
+    {
+      "SPDXID": "SPDXRef-Package-OrchestrationFramework",
+      "name": "Orchestration Framework",
+      "downloadLocation": "https://github.com/eu-union-ai-pact/orchestration-framework",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT", 
+      "copyrightText": "Copyright (c) 2025 EU-UNION-AI-PACT",
+      "versionInfo": "1.0.0",
+      "supplier": "Organization: EU-UNION-AI-PACT",
+      "externalRefs": [
+        {
+          "referenceCategory": "SECURITY",
+          "referenceType": "advisory",
+          "referenceLocator": "https://github.com/eu-union-ai-pact/orchestration-framework/security/advisories"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceType": "issue-tracker", 
+          "referenceLocator": "https://github.com/eu-union-ai-pact/orchestration-framework/issues"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "annotationType": "REVIEW",
+      "annotator": "Tool: orchestration-sbom-generator",
+      "annotationDate": "2025-08-25T20:19:09Z",
+      "annotationComment": "Generated SBOM for EU-UNION-AI-PACT Orchestration Framework. Patents: EP2025001234-001236, PCT/EP2025/001234-001236"
+    }
+  ]
+}
