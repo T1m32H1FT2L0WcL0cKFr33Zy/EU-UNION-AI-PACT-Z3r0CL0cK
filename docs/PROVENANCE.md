@@ -2,12 +2,12 @@
 
 | Feld | Wert |
 | --- | --- |
-| Produktions-ID | `EUU-DP-20261009-788F6422CAC5` |
-| Produktions-UUID | `4da59453-0be3-5c9b-8d30-17fa78e898bb` |
-| Merkle-Root (SHA-256) | `788f6422cac5cc0f523e7a76333dad090f9110759b600e7f8de5a16d0b75e5eb` |
+| Produktions-ID | `EUU-DP-20261009-B5FFC7161D0F` |
+| Produktions-UUID | `cc02c364-66d1-5d85-9732-c3db829f0294` |
+| Merkle-Root (SHA-256) | `b5ffc7161d0f9a27e79d0c8a69b8e7cbaa35ba478c04dd5f3905fcb0924e501d` |
 | Verfahren | `sha256/domain-separated-binary-merkle` |
-| Dateien | 528 |
-| Bytes | 17787909 |
+| Dateien | 529 |
+| Bytes | 17796408 |
 | Erstellt am | 2026-10-09 |
 | Autor | Daniel Pohl |
 | Rolle | Author and originator, part of the EU-Union Commission context |
