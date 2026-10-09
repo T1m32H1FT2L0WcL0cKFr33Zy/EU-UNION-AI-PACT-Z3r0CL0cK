@@ -6,6 +6,7 @@ from pathlib import Path
 
 from agentic_grid.registry import Registry
 from agentic_grid.stubs import StubAgent
+from compliance.guard import guarded_write
 
 CORE_STACK = {
     # the recommended self-hosted control plane from the research file
@@ -26,7 +27,7 @@ def write_tool_scripts(registry: Registry, out_dir: Path) -> list[Path]:
     written: list[Path] = []
     for tool in registry.tools:
         path = tools_dir / f"{tool.slug}.sh"
-        path.write_text(StubAgent(tool).deploy_script(), encoding="utf-8")
+        guarded_write(path, StubAgent(tool).deploy_script(), f"deploygen:tool_script:{tool.slug}", "deploygen")
         path.chmod(0o755)
         written.append(path)
     return written
@@ -72,7 +73,7 @@ def write_deploy_all(registry: Registry, out_dir: Path) -> Path:
         "",
     ]
     path = out_dir / "deploy_all.sh"
-    path.write_text("\n".join(lines), encoding="utf-8")
+    guarded_write(path, "\n".join(lines), "deploygen:deploy_all", "deploygen")
     path.chmod(0o755)
     return path
 
@@ -99,7 +100,7 @@ def write_core_compose(registry: Registry, out_dir: Path) -> Path:
         "",
     ]
     path = out_dir / "docker-compose.grid.yml"
-    path.write_text("\n".join(services), encoding="utf-8")
+    guarded_write(path, "\n".join(services), "deploygen:core_compose", "deploygen")
     return path
 
 

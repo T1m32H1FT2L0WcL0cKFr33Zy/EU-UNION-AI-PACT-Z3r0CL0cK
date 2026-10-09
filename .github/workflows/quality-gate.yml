@@ -1,0 +1,98 @@
+# Quality gate for IHoLyCLaC (Realisierungs Plan, Phase 02 / S4).
+#
+# Two gates, matching the two anchor levels in
+# docs/veredelung/REFERENCE_ANCHOR.md:
+#
+#   quality-gate  — runs on every push / pull request. Snapshot-independent:
+#                   it verifies the protected core (anchor_check) and the
+#                   code quality checks. It does NOT verify the full-tree
+#                   provenance snapshot or the generated index, because those
+#                   legitimately change between releases.
+#
+#   release-gate  — runs on demand (workflow_dispatch) or on tag push.
+#                   Regenerates the generated artifacts (index, provenance
+#                   snapshot) and then verifies the whole tree, so a release
+#                   is a reproducible, cryptographically verified state.
+#                   Wired up in Phase 10 (S12).
+
+name: quality-gate
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  quality-gate:
+    name: Quality gate (per PR / push)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      # L0 reference anchor (HCR-FA): the protected core must be intact.
+      # Fails if a protected core path changed without an anchor update in
+      # the same PR (see docs/veredelung/REFERENCE_ANCHOR.md section 3.1).
+      - name: Reference anchor check (L0)
+        run: python tools/anchor_check.py
+
+      - name: EU AI Act sovereignty check
+        run: python src/compliance/eu_act_check.py .
+
+      - name: Ruff lint
+        run: python -m ruff check src tests tools
+
+      - name: Ruff format
+        run: python -m ruff format --check src tests tools
+
+      - name: Mypy
+        run: python -m mypy src
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Decouple check
+        run: python tools/decouple_check.py
+
+  release-gate:
+    name: Release gate (full-tree verification)
+    runs-on: ubuntu-latest
+    # Runs on demand and on version tags. The per-PR quality-gate job above
+    # always runs; this job is the release-time full-tree verification.
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v')
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      # Regenerate the generated artifacts so the tree is at a fixed point.
+      - name: Regenerate index
+        run: python tools/index_builder.py
+
+      - name: Regenerate provenance snapshot
+        run: python tools/provenance.py
+
+      # Full health gate: includes index_builder --check and
+      # provenance --verify (full-tree), plus all code quality checks.
+      - name: Full health gate
+        run: python tools/health_check.py --json
+
+      - name: Reference anchor check (L0)
+        run: python tools/anchor_check.py
