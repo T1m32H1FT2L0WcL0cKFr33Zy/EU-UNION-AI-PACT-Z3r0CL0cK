@@ -175,7 +175,9 @@ def generate_anchor(root: Path, bump_version: bool = False) -> int:
         leaves.append(_leaf(rel, payload))
 
     anchor = {
-        "anchor_version": (existing.get("anchor_version", 0) + 1) if bump_version else existing.get("anchor_version", 1),
+        "anchor_version": (existing.get("anchor_version", 0) + 1)
+        if bump_version
+        else existing.get("anchor_version", 1),
         "created_on": date.today().isoformat(),
         "created_by": "tools/anchor_check.py --generate (approved core change)",
         "algorithm": "sha256/domain-separated-binary-merkle (iholylac:core-leaf:/iholylac:core-node:)",
@@ -186,7 +188,9 @@ def generate_anchor(root: Path, bump_version: bool = False) -> int:
     }
     anchor_file = root / ANCHOR_PATH
     anchor_file.parent.mkdir(parents=True, exist_ok=True)
-    anchor_file.write_text(json.dumps(anchor, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    anchor_file.write_text(
+        json.dumps(anchor, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
     print(f"core anchor regenerated: {anchor_file}")
     print(f"  anchor_version: {anchor['anchor_version']}")
     print(f"  core_merkle_root: {anchor['core_merkle_root']}")
