@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-2239F34AC8CD",
-  "merkle_root": "2239f34ac8cd7594037680a6ffa25679efe3330d8c2a0babf8ebbea4292db5a6",
+  "production_id": "EUU-DP-20261010-94CDC0771484",
+  "merkle_root": "94cdc0771484263cdd52f977d3af60bb35b3d72a72889dfa8b7ca7602dce0857",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -46764,8 +46764,8 @@
     },
     {
       "path": "bin/verify-ip-headers.js",
-      "bytes": 2220,
-      "sha256": "00aca87edc2b49bab9f5541485e475ab55d5d9132de6a8e1ea245a730d397436"
+      "bytes": 2452,
+      "sha256": "0bb64c000fb59a996ef0f59dda204289aceaf4e1025864a37b754eec5ca10575"
     },
     {
       "path": "bin/xray-inspector.js",
@@ -47595,7 +47595,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 1677293,
-      "sha256": "2c9572c2ad02cd5cb1aabaed43d86fc89975fceea5ba0f4728d6ac7634f0e463"
+      "sha256": "b33e9a41104c60aea5dcd86ffdec6ec2a367d30410e6d7b20810b147155ea8f3"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74444100,
-      "sha256": "7b8782d82fb144d9e3b967dce8d0a78ebd36a4c90d0cb4889bdfcac3e4818603"
+      "bytes": 74444106,
+      "sha256": "e6c09b7a36b0bb36f322af158a6e708768ce4b071d6546e7caa7836379c73edb"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48384,8 +48384,8 @@
     },
     {
       "path": "ip-manifest.json",
-      "bytes": 1784,
-      "sha256": "7c9be0e4d122b294dd72129fd5f01a7bcd6191b37dfecc0679641dce880cf0cf"
+      "bytes": 1918,
+      "sha256": "ef2d3be4e3f48f9c3193d6312b29263893ac11dd9ecd7b7ef4e9f364c7abbb56"
     },
     {
       "path": "ip-office-mcp-bridge/src/index.ts",
