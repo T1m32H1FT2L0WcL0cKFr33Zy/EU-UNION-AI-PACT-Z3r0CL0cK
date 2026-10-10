@@ -71,6 +71,29 @@ jobs:
       - name: Decouple check
         run: python tools/decouple_check.py
 
+  # ============================================================================
+  # AGGREGATION JOB — "Quality Gate: All Checks Passed"
+  # ============================================================================
+  # Sammel-Job für Branch Protection Rules (Methode 1, siehe
+  # docs/GITHUB_SETTINGS_PLAYBOOK.md): aggregiert das Ergebnis des
+  # Quality-Gate-Jobs zu EINEM Status Check, der in der Branch Protection
+  # einzutragen ist. Bei Matrix-Builds verhindert das, dass jeder
+  # Parameter-Check einzeln in der Protection Rule gepflegt werden muss.
+  # ============================================================================
+  all-checks-passed:
+    name: "Quality Gate: All Checks Passed"
+    needs: [quality-gate]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify all quality checks passed
+        run: |
+          if [ "${{ needs.quality-gate.result }}" != "success" ]; then
+            echo "::error::Quality Gate failed (result: ${{ needs.quality-gate.result }})"
+            exit 1
+          fi
+          echo "All quality checks passed."
+
   release-gate:
     name: Release gate (full-tree verification)
     runs-on: ubuntu-latest

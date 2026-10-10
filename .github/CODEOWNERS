@@ -1,88 +1,63 @@
 # ==============================================================================
-# CODEOWNERS — EU Union AI Pact
+# CODEOWNERS — EU Union AI Pact (Z3r0CL0cK)
 # ==============================================================================
-# Dokumentiert die Zuständigkeit pro Pfad/Kategorie. Die Durchsetzung erfolgt
-# über Branch Protection Rules (erfordert GitHub Pro oder ein öffentliches
-# Repository). Im Free-Plan dient diese Datei als nachvollziehbare
-# Ownership-Matrix für Auditoren und Entwickler.
-#
-# Syntax: <Pfad-Glob>  <Owner>
+# Themenbasierte Zuständigkeiten (Last Match Wins).
+# Bei Pull Requests werden die zugeordneten Owner automatisch als Reviewer
+# vorgeschlagen. Die Durchsetzung ("Require review from Code Owners") erfolgt
+# über Branch Protection Rules / Rulesets — siehe
+# docs/GITHUB_BRANCH_PROTECTION.md (erfordert GitHub Pro oder öffentliches Repo).
 # ==============================================================================
 
-# ------------------------------------------------------------------------------
-# GLOBAL FALLBACK — alles, was unten nicht explizit geregelt ist
-# ------------------------------------------------------------------------------
-*                                       @EU-UNION-AI-PACT
+# ==============================================================================
+# GLOBAL FALLBACK
+# ==============================================================================
+# Alle Dateien, die unten nicht explizit geregelt sind, gehen an den Core-Owner.
+* @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# INFRASTRUKTUR & CI/CD (kritisch für das gesamte Repo)
-# ------------------------------------------------------------------------------
-/.github/                               @EU-UNION-AI-PACT
-/.github/workflows/                     @EU-UNION-AI-PACT
-/deploy/                                @EU-UNION-AI-PACT
-/deploy_complete/                       @EU-UNION-AI-PACT
-/Dockerfile*                            @EU-UNION-AI-PACT
-/docker-compose*.yml                    @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Infrastruktur & CI/CD
+# ==============================================================================
+/.github/                     @EU-UNION-AI-PACT
+/scripts/                     @EU-UNION-AI-PACT
+/deploy/                      @EU-UNION-AI-PACT
+/deploy_complete/             @EU-UNION-AI-PACT
+Dockerfile                    @EU-UNION-AI-PACT
+*.dockerfile                  @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# SICHERHEIT & COMPLIANCE (höchste Sicherheitsstufe)
-# ------------------------------------------------------------------------------
-/SYSTEM_CONSTITUTION.md                 @EU-UNION-AI-PACT
-/SOP_DEEP_RESEARCH.md                   @EU-UNION-AI-PACT
-/src/compliance/                        @EU-UNION-AI-PACT
-/src/chain_of_custody/                  @EU-UNION-AI-PACT
-/src/audit/                             @EU-UNION-AI-PACT
-/tools/provenance.py                    @EU-UNION-AI-PACT
-/tools/anchor_check.py                  @EU-UNION-AI-PACT
-/tools/decouple_check.py                @EU-UNION-AI-PACT
-/docs/veredelung/                       @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Sicherheit & Compliance (höchste Sicherheitsstufe)
+# ==============================================================================
+/src/compliance/              @EU-UNION-AI-PACT
+/src/mesh/                    @EU-UNION-AI-PACT
+/tools/                       @EU-UNION-AI-PACT
+PRODUCTION_ID.json            @EU-UNION-AI-PACT
+PATENT.md                     @EU-UNION-AI-PACT
+LICENSE                       @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# FINANCE CORE (L3)
-# ------------------------------------------------------------------------------
-/src/finance/                           @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Finance Core & Skill Fabric
+# ==============================================================================
+/src/finance/                 @EU-UNION-AI-PACT
+/src/audit/                   @EU-UNION-AI-PACT
+/mcp/                         @EU-UNION-AI-PACT
+/proof_tool/                  @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# AGENT MESH & ORCHESTRATION (L4)
-# ------------------------------------------------------------------------------
-/src/mesh/                              @EU-UNION-AI-PACT
-/src/agentic_grid/                      @EU-UNION-AI-PACT
-/src/arch_pipeline/                     @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Tests & Qualitätssicherung
+# ==============================================================================
+/tests/                       @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# SKILL FABRIC & TOOLS (L2)
-# ------------------------------------------------------------------------------
-/src/ai_skill_fabric/                   @EU-UNION-AI-PACT
-/src/tinkerbell_proof/                  @EU-UNION-AI-PACT
-/src/tinkerbell_reference/              @EU-UNION-AI-PACT
-/src/syncflow/                          @EU-UNION-AI-PACT
-/tools/                                 @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Dokumentation & Governance
+# ==============================================================================
+/docs/                        @EU-UNION-AI-PACT
+*.md                          @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# RESEARCH & KNOWLEDGE (L5)
-# ------------------------------------------------------------------------------
-/src/research/                          @EU-UNION-AI-PACT
-/research/                               @EU-UNION-AI-PACT
-/mcp/                                   @EU-UNION-AI-PACT
-
-# ------------------------------------------------------------------------------
-# DOKUMENTATION & COMPLIANCE-REPORTS
-# ------------------------------------------------------------------------------
-/docs/                                  @EU-UNION-AI-PACT
-/README.md                              @EU-UNION-AI-PACT
-/logs/                                  @EU-UNION-AI-PACT
-
-# ------------------------------------------------------------------------------
-# WEBSITE & FRONTEND
-# ------------------------------------------------------------------------------
-/website/                               @EU-UNION-AI-PACT
-
-# ------------------------------------------------------------------------------
-# TESTS
-# ------------------------------------------------------------------------------
-/tests/                                 @EU-UNION-AI-PACT
-
-# ------------------------------------------------------------------------------
-# ARCHIVE (read-only, keine Änderungen)
-# ------------------------------------------------------------------------------
-/archives/                              @EU-UNION-AI-PACT
+# ==============================================================================
+# KATEGORIE: Archive & Research (historische Aufzeichnungen)
+# ==============================================================================
+/archives/                    @EU-UNION-AI-PACT
+/research/                    @EU-UNION-AI-PACT
+/catalog/                     @EU-UNION-AI-PACT
+/freezy-cloud/                @EU-UNION-AI-PACT
+/website/                     @EU-UNION-AI-PACT

@@ -10,7 +10,7 @@
 [![EU AI Act](https://img.shields.io/badge/EU_AI_Act-Compliant-green.svg)](https://artificialintelligenceact.eu/)
 [![DSA](https://img.shields.io/badge/DSA-Compliant-green.svg)](https://digital-strategy.ec.europa.eu/policies/digital-services-act-package)
 [![DORA](https://img.shields.io/badge/DORA-Compliant-green.svg)](https://www.eba.europa.eu/)
-[![License](https://img.shields.io/badge/License-Custom-lightgrey.svg)](<LICENSE>)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](LICENSE)
 
 <div align="center">
 
@@ -1938,7 +1938,7 @@ EU-UNION-AI-PACT-Z3r0CL0cK/
 
 ## Lizenz
 
-Siehe `<3LICENSE` für die Lizenzbedingungen.
+Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice.
 
 ## Kontakt
 
