@@ -1,3 +1,11 @@
+/**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ */
 /* HNOSS / MOSTVALUE — site script
  * Core UI (stars, nav, burger, reveal) + local-only analytics + debug panel.
  *

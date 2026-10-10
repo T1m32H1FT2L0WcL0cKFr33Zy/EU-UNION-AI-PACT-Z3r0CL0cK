@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`finance.datapipe.pipe` — Finance Datapipe orchestrator.
 
 Wires the five modules of the *Finance Datapipe / Atomic Code Projector*

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Door state machine driven by virtual time.
 
 The X-Graph hands each frame a virtual instant ``vt`` in [0, 1]; the

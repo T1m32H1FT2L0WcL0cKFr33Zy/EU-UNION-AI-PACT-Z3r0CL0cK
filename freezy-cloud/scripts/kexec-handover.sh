@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # kexec-Handover: load a kernel + initrd straight from the Recovery
 # Registry and jump into it — no full reboot, no bootloader reload.
 # Part of the L2/L3 recovery path (RECOVERY_PLAYBOOK).

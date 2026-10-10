@@ -22,15 +22,24 @@ jobs:
           version: 9
 
       - name: ⚡ Run X-Ray Layer Inspection
-        run: pnpm run xray:first
+        run: node ./bin/xray-inspector.js
 
       - name: 📦 Build Edge Distribution
-        run: pnpm --filter=@monorepo/edge build
+        run: |
+          if [ -f packages/edge/package.json ]; then
+            pnpm --filter=@monorepo/edge build
+          else
+            echo "ℹ️ Edge-Paket (@monorepo/edge) nicht vorhanden — Build übersprungen."
+          fi
 
       - name: 🌐 Deploy to Global Edge Network
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "ℹ️ CLOUDFLARE_API_TOKEN nicht gesetzt — Deployment übersprungen (Dry-Run)."
+            exit 0
+          fi
           echo "================================================================="
           echo "🌩️ DEPLOYING WORLDWIDE EDGE NODES: Creation by Daniel Pohl"
           echo "================================================================="

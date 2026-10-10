@@ -1,5 +1,9 @@
 # EU Union AI Pact — Unified AI Skill Fabric & Finance Systems Compliance
 
+> **Creation by Daniel Pohl.** All rights reserved.
+> Licensed under the European Union Public Licence (EUPL-1.2).
+> PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+
 > **Governance-first, Compliance-orientierter Software-Stack** für Finanz-Anwendungen,
 > ausgerichtet am **EU AI Act**, **Digital Services Act (DSA)**, **DORA** und der
 > **HNOSS-Sicherheitskonstitution**. Partnerneutral, auditierbar, reproduzierbar.

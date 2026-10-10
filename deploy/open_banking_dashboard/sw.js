@@ -1,3 +1,11 @@
+/**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ */
 const CACHE = "eu-open-banking-v2";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 const STATIC_URLS = new Set(ASSETS.map((asset) => new URL(asset, self.registration.scope).href));
