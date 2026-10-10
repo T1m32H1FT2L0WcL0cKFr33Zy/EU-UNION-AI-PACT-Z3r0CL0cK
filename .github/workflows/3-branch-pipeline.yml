@@ -11,10 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Run Test Suite
         run: |
           echo "🧪 Führe automatisierte Test-Suites im Test-Ableger aus..."
-          pnpm run test
+          python -m pip install -e ".[dev]"
+          python -m pytest -q
 
   security-branch-job:
     name: "🛡️ Ableger 2: Security Pipeline"
@@ -26,14 +30,17 @@ jobs:
       attestations: write
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
       - name: Run Security & eIDAS Certification
         run: |
           echo "🛡️ Führe Security-Scans & eIDAS RFC 3161 Timestamping aus..."
-          pnpm run xray:first
+          node ./bin/xray-inspector.js
       - name: Generate Sigstore Build Attestation
         uses: actions/attest-build-provenance@v1
         with:
-          subject-path: '.'
+          subject-path: 'ip-manifest.json'
 
   production-branch-job:
     name: "⚡ Ableger 1: Production (Fertiges)"

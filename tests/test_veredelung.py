@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Tests for the veredelung add-on-only rule (HCR-VE, S8).
 
 Covers:

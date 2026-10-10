@@ -1,4 +1,12 @@
 #!/usr/bin/env node
+/**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ */
 
 const fs = require('fs');
 const path = require('path');
@@ -63,7 +71,21 @@ manifest.rootMerkleHash = hashContent(allHashesCombined);
 
 console.log(`\n\x1b[1;37;44m ⚡ ROOT MERKLE HASH: ${manifest.rootMerkleHash} \x1b[0m\n`);
 
-// Manifest speichern
-fs.writeFileSync(path.join(__dirname, '../ip-manifest.json'), JSON.stringify(manifest, null, 2));
+// Manifest speichern (stabil: generatedAt bleibt unverändert, solange sich der
+// Merkle-Root nicht ändert — so bleibt die Datei byte-stabil und der CI-Drift-Check
+// (git diff --exit-code) schlägt nur bei echten Änderungen an Modulen/Tools an.
+const manifestPath = path.join(__dirname, '../ip-manifest.json');
+let previous = null;
+if (fs.existsSync(manifestPath)) {
+  try {
+    previous = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  } catch {
+    previous = null;
+  }
+}
+if (previous && previous.rootMerkleHash === manifest.rootMerkleHash && previous.generatedAt) {
+  manifest.generatedAt = previous.generatedAt;
+}
+fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
 console.log('✅ Hashing & Attestierung erfolgreich unter ip-manifest.json gespeichert.');
 

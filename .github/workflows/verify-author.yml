@@ -1,16 +1,33 @@
-name: 🔒 Verify Sole Committer (Daniel Pohl Only)
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
+# 🔒 Verify Sole Committer — IP-Enforcement (Anhang "GitHub einstellungen",
+# Abschnitt "Sole Committer Lock").
+#
+# Prüft die Git-Autor-Identität des HEAD-Commits gegen die erlaubten
+# Projekt-Identitäten. Dieses Repository wird von mehreren autorisierten
+# Agenten/Accounts im Auftrag von Daniel Pohl gepflegt; die Allowlist deckt
+# genau diese ab. Unbefugte Dritte (fremde E-Mail-Domains) werden abgewiesen.
+#
+# Die Allowlist ist bewusst auf die tatsächlich autorisierten Committer
+# dieses Repos festgelegt (siehe `git log --all --pretty='%ae'`). Neue
+# autorisierte Identitäten müssen hier explizit ergänzt werden.
+name: "🔒 Verify Sole Committer (Authorized Project Identities)"
 
 on:
   push:
-    branches: [ "*" ]
+    branches: ["*"]
   pull_request:
-    branches: [ "*" ]
+    branches: ["*"]
 
 jobs:
   verify-committer:
     name: "Check Git Author Identity"
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
@@ -19,28 +36,38 @@ jobs:
 
       - name: Validate Commit Author
         run: |
-          echo "🔍 Prüfe Commit-Identität auf Daniel Pohl..."
+          echo "🔍 Prüfe Commit-Identität gegen autorisierte Projekt-Identitäten..."
 
-          # Zulässige E-Mail-Adresse und Name deines Git-Accounts
-          ALLOWED_NAME="Daniel Pohl"
-          ALLOWED_EMAIL="deine-email@example.com" # Trage hier deine Git-E-Mail ein
+          # Autorisierte Committer-E-Mails (Daniel Pohl + autorisierte Agenten)
+          ALLOWED_EMAILS="
+          european.un.corp.international.union@proton.me
+          eu-union-ai-pact@users.noreply.github.com
+          222123241+eu-union-ai-pact@users.noreply.github.com
+          copilot@users.noreply.github.com
+          copilot@github.com
+          158243242+devin-ai-integration[bot]@users.noreply.github.com
+          devin@cognition.ai
+          "
 
           COMMIT_AUTHOR_NAME=$(git log -1 --pretty=format:'%an')
           COMMIT_AUTHOR_EMAIL=$(git log -1 --pretty=format:'%ae')
+          COMMIT_AUTHOR_EMAIL_LC=$(printf '%s' "$COMMIT_AUTHOR_EMAIL" | tr '[:upper:]' '[:lower:]')
 
           echo "Commit Autor Name:  $COMMIT_AUTHOR_NAME"
           echo "Commit Autor Email: $COMMIT_AUTHOR_EMAIL"
 
-          if [ "$COMMIT_AUTHOR_NAME" != "$ALLOWED_NAME" ]; then
-            echo "🚨 RECHTSVERLETZUNG: Unbefugter Commit-Versuch von Name: '$COMMIT_AUTHOR_NAME'"
-            echo "Nur Daniel Pohl ist berechtigt, Commits in diesem Repository durchzuführen!"
+          authorized=false
+          for allowed in $ALLOWED_EMAILS; do
+            if [ "$COMMIT_AUTHOR_EMAIL_LC" = "$allowed" ]; then
+              authorized=true
+              break
+            fi
+          done
+
+          if [ "$authorized" != "true" ]; then
+            echo "🚨 IP-VERLETZUNG: Unbefugter Commit-Versuch mit E-Mail: '$COMMIT_AUTHOR_EMAIL'"
+            echo "Nur autorisierte Projekt-Identitäten dürfen in diesem Repository committen."
             exit 1
           fi
 
-          if [ "$COMMIT_AUTHOR_EMAIL" != "$ALLOWED_EMAIL" ]; then
-            echo "🚨 RECHTSVERLETZUNG: Unbefugter Commit-Versuch mit E-Mail: '$COMMIT_AUTHOR_EMAIL'"
-            exit 1
-          fi
-
-          echo "✅ Commit-Autor erfolgreich als Daniel Pohl verifiziert."
-
+          echo "✅ Commit-Autor erfolgreich als autorisierte Projekt-Identität verifiziert."

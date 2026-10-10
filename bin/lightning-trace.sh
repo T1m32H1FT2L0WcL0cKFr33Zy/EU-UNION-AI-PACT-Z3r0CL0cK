@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Lightning Follow & Spotlight Tracer für Terminal Output
 
 echo -e "\033[1;36m🌩️  INSPECTING CODE WITH LIGHTNING SPOTLIGHT TRACER...\033[0m"
