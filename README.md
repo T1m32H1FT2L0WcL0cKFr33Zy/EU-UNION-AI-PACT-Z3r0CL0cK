@@ -1938,7 +1938,7 @@ EU-UNION-AI-PACT-Z3r0CL0cK/
 
 ## Lizenz
 
-Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice.
+Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice und [`sbom.json`](sbom.json) für die maschinenlesbare CycloneDX Software-Bill-of-Materials (SBOM).
 
 ## Kontakt
 
