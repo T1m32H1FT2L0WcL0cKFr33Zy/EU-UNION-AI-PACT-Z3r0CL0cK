@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-39C23860E9F0",
-  "merkle_root": "39c23860e9f0bcc75cb8f20022e704b7821f8bfd1c7c716496289475a203cec8",
+  "production_id": "EUU-DP-20261010-CDEF86987553",
+  "merkle_root": "cdef86987553899eeba8254d79aa1ad8208fb7e6179f4764c3b345668534d21a",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47389,8 +47389,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1672373,
-      "sha256": "4bd8eed8fe9c65a06394a70e4424021a3bab61aa98106b416ce9d60c8a6d1a6b"
+      "bytes": 1673925,
+      "sha256": "c37de7b68ce910e14a25dbbaf5c76e7d4c7cd76ce479f3d58cbc61e09beade09"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47513,9 +47513,84 @@
       "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac"
     },
     {
+      "path": "docs/github/01-uebersicht-branchen-commits-prs-archives.md",
+      "bytes": 3773,
+      "sha256": "5f68abf31ce74fa4253bd044cde51c570e86007a9b53b0217f9159070d37c803"
+    },
+    {
+      "path": "docs/github/02-branch-protection-rules.md",
+      "bytes": 12700,
+      "sha256": "b429dedcb4a105275ba64cb49ffde17dbe7d278370a0fb0f390524072621d030"
+    },
+    {
+      "path": "docs/github/03-codeowners-monorepo-hooks.md",
+      "bytes": 21870,
+      "sha256": "908eb733f9f74f87bee591f0d769fab306e3b9fd2810411af7e2d9eee0cd47eb"
+    },
+    {
+      "path": "docs/github/04-releases-commitlint-changesets.md",
+      "bytes": 15633,
+      "sha256": "06be88214129bf4571eefae2fed699f629637d4c0989a084d465dbb0edf335ea"
+    },
+    {
+      "path": "docs/github/05-ip-patent-schutz.md",
+      "bytes": 43802,
+      "sha256": "e331dbcf030b9c49ad1009e889421965e472dc951d0f35b3fc370ef84d73b902"
+    },
+    {
+      "path": "docs/github/06-supply-chain-security.md",
+      "bytes": 7220,
+      "sha256": "9f47c1915aae2eb8080c682c1240ae1f070923d2a095b64161784b18d2266fae"
+    },
+    {
+      "path": "docs/github/07-lightning-power-button.md",
+      "bytes": 31837,
+      "sha256": "41fd8928a38cf9293ccb3371a669dc025aab9382dc5695b37eaae9d3f84a1d7e"
+    },
+    {
+      "path": "docs/github/08-readme-design-module.md",
+      "bytes": 22805,
+      "sha256": "1a4e78f1caa95e6b4c025e186b4fb74358cb9f9e7883758ef2dbd86e3b4f23fd"
+    },
+    {
+      "path": "docs/github/09-treemap-visualisierung.md",
+      "bytes": 9458,
+      "sha256": "947be47ac3de6f85a557abe44e041e154b2b4b0b4b660bbb8f17962c931eaa90"
+    },
+    {
+      "path": "docs/github/10-tooling-thunder-spotlight.md",
+      "bytes": 14456,
+      "sha256": "e0b4eb68d4e161e89baf7686b69017f189d23b3b102134ee5cffe0b3d1ac1422"
+    },
+    {
+      "path": "docs/github/11-governance-proprietary-clearance.md",
+      "bytes": 19920,
+      "sha256": "192ef7b5b96572df48bb289e0655e23c377aaccdc9f29fbcde4793aa09a8ea8b"
+    },
+    {
+      "path": "docs/github/12-xray-layer-inspector.md",
+      "bytes": 6859,
+      "sha256": "9f95809f507db00337fb70f65134c3b459c19ee2fb3941a9ce74647eb8099ec3"
+    },
+    {
+      "path": "docs/github/13-infrastructure-edge-layers.md",
+      "bytes": 28434,
+      "sha256": "9247e0fcecb072ce4a6f545d8d0d111712244ab43b0215c399f3245d0066db5f"
+    },
+    {
+      "path": "docs/github/14-archiv-audit-sovereign.md",
+      "bytes": 33870,
+      "sha256": "5ef09fc2c0e58cdc76474e30a449dc1e4ad8357a60392f67ce088531df0736dd"
+    },
+    {
+      "path": "docs/github/README.md",
+      "bytes": 6077,
+      "sha256": "75f45b5401d7a93f1172b5c80c46a35df37b329ea023a7e57a59331c0c72f64c"
+    },
+    {
       "path": "docs/index.json",
-      "bytes": 73375900,
-      "sha256": "eb406e0f7172265e150cad21fa7907f858b38d846dd133b7783580d06264befe"
+      "bytes": 73769059,
+      "sha256": "d43e11ec1f7afe6022abf0b9c1a702f898cd448ca96fde7c76802918979217e2"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
