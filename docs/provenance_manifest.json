@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-B6E665ABB909",
-  "merkle_root": "b6e665abb909941b25c5e80343c126a792d9dfbbb0e2b18c755a74c399d9206e",
+  "production_id": "EUU-DP-20261010-763A7258F479",
+  "merkle_root": "763a7258f47977c28e43258ebbb9e7fe66cfea204307b3c9b82f70b8529f9931",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47594,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677649,
-      "sha256": "c88a13b656762daa7264fa5a6ca76ae1303084453c81b5cfea543d2ea85a71cb"
+      "bytes": 1677913,
+      "sha256": "455010de34c6c7430a7f8bdab721d21d969be0933b0fdf1b1d82230240002d7b"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47656,6 +47656,21 @@
       "path": "docs/agentic_grid/evidence/run.json",
       "bytes": 324523,
       "sha256": "dd405fc58063702c838c5464c99e9518988ba6e6156be314a82869c67a23cebc"
+    },
+    {
+      "path": "docs/analyse/README.md",
+      "bytes": 1472,
+      "sha256": "fb6a72c0c366705c1a405ce48c440fcec2f0d69608dfaa0b86d40638c5726cc9"
+    },
+    {
+      "path": "docs/analyse/dashboard.html",
+      "bytes": 102748,
+      "sha256": "b9150207dfc196e4e414c4c266ecc4ececc79d8f103fd34f8cd062da4d44bdb4"
+    },
+    {
+      "path": "docs/analyse/kategorisierung.md",
+      "bytes": 50433,
+      "sha256": "3c65e244cb677abd6de610c256e80fa492d2185062a0d5abcd7ed9dbb6243ff0"
     },
     {
       "path": "docs/analysis_report.json",
@@ -47794,8 +47809,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74452884,
-      "sha256": "3cb4f977c17c05d72bac10700231fdcf323b36cf96a7a103b6b0f9ccc177fb85"
+      "bytes": 74476091,
+      "sha256": "8ff4f09faf60481438b0aa449a0b0164849b5238ce0b703b7f175bacfd719eb3"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50104,8 +50119,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 4813,
-      "sha256": "9d8d2f439c0618ec17e4be527cf6630e7ac8ca5112ec5d7ad957737474270967"
+      "bytes": 5010,
+      "sha256": "f7429d79fd25ab0e5da828a86ecb2862f2e825b193482adb91099fb40947776c"
     },
     {
       "path": "tools/deploy_agent.py",

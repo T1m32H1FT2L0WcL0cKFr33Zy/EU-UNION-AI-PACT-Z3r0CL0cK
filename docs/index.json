@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10037,
+  "files": 10040,
   "binary_files": 5542,
-  "lines": 1921789,
-  "code_lines": 1581441,
-  "blank_lines": 340348,
-  "blocks": 310582,
-  "words": 19074080,
-  "characters": 261828424,
-  "bytes": 972113959,
+  "lines": 1922670,
+  "code_lines": 1582214,
+  "blank_lines": 340456,
+  "blocks": 310693,
+  "words": 19088341,
+  "characters": 261983045,
+  "bytes": 972268809,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -26,11 +26,11 @@
       "bytes": 8834125
     },
     "documentation": {
-      "files": 85,
-      "lines": 97505,
-      "blocks": 5741,
-      "words": 253457,
-      "bytes": 6768370
+      "files": 88,
+      "lines": 98384,
+      "blocks": 5852,
+      "words": 267698,
+      "bytes": 6923023
     },
     "concept-corpus": {
       "files": 51,
@@ -69,10 +69,10 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2596,
+      "lines": 2598,
       "blocks": 267,
-      "words": 9158,
-      "bytes": 90484
+      "words": 9178,
+      "bytes": 90681
     },
     "compliance": {
       "files": 12,
@@ -140,25 +140,25 @@
       "bytes": 22836470
     },
     ".html": {
-      "files": 324,
-      "lines": 370463,
-      "blocks": 46607,
-      "words": 2114747,
-      "bytes": 29607496
+      "files": 325,
+      "lines": 370697,
+      "blocks": 46623,
+      "words": 2124310,
+      "bytes": 29710244
     },
     ".md": {
-      "files": 911,
-      "lines": 311269,
-      "blocks": 85972,
-      "words": 1652291,
-      "bytes": 15900523
+      "files": 913,
+      "lines": 311914,
+      "blocks": 86067,
+      "words": 1656969,
+      "bytes": 15952428
     },
     ".py": {
       "files": 1218,
-      "lines": 193435,
+      "lines": 193437,
       "blocks": 21209,
-      "words": 838836,
-      "bytes": 8165469
+      "words": 838856,
+      "bytes": 8165666
     },
     "<none>": {
       "files": 598,
@@ -834,7 +834,7 @@
     ],
     [
       "canary",
-      236800
+      236802
     ],
     [
       "next",
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159912
+      159916
     ],
     [
       "null",
@@ -858,7 +858,7 @@
     ],
     [
       "registry",
-      90209
+      90222
     ],
     [
       "npmjs",
@@ -882,11 +882,11 @@
     ],
     [
       "integrity",
-      71108
+      71112
     ],
     [
       "name",
-      67256
+      67416
     ],
     [
       "tgz",
@@ -894,7 +894,7 @@
     ],
     [
       "url",
-      66295
+      66299
     ],
     [
       "dist",
@@ -910,11 +910,11 @@
     ],
     [
       "class",
-      57576
+      57728
     ],
     [
       "eslint",
-      57093
+      57102
     ],
     [
       "optional",
@@ -962,7 +962,7 @@
     ],
     [
       "span",
-      52658
+      52764
     ],
     [
       "opencollective",
@@ -990,7 +990,7 @@
     ],
     [
       "mit",
-      48417
+      48421
     ],
     [
       "für",
@@ -998,7 +998,7 @@
     ],
     [
       "debug",
-      46791
+      46797
     ],
     [
       "jl3bwswu80pjjokcgh0o2w5c2u4lhqae57gj9cz1kza",
@@ -1014,7 +1014,7 @@
     ],
     [
       "code",
-      43850
+      43858
     ],
     [
       "attestations",
@@ -1022,7 +1022,7 @@
     ],
     [
       "provenance",
-      41631
+      41736
     ],
     [
       "ein",
@@ -1030,11 +1030,11 @@
     ],
     [
       "div",
-      37982
+      38167
     ],
     [
       "github",
-      37616
+      37630
     ],
     [
       "ist",
@@ -1046,7 +1046,7 @@
     ],
     [
       "type",
-      36461
+      36466
     ],
     [
       "react",
@@ -1054,7 +1054,7 @@
     ],
     [
       "var",
-      32423
+      32456
     ],
     [
       "peerdependenciesmeta",
@@ -2460267,6 +2460267,945 @@
       ]
     },
     {
+      "path": "docs/analyse/README.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 1472,
+      "lines": 46,
+      "code_lines": 30,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 116,
+      "unique_words": 70,
+      "characters": 1446,
+      "sha256": "fb6a72c0c366705c1a405ce48c440fcec2f0d69608dfaa0b86d40638c5726cc9",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# 📊 Analyse-Dokumentation — Commits, PRs, Branches & Archives"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 8,
+          "heading": "> Ausführliche, **interaktive** Analyse und thematische Kategorisierung (Groups + Funktionsebene)"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 7,
+          "heading": "> aller **269 Commits**, **70 Pull Requests**, **Branches** und **Archives**"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 4,
+          "heading": "> des Repository `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK`."
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "> Teil der Repository-Dokumentation · EU-UNION-AI-PACT"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 7,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 🗺️ Inhaltslandkarte"
+        },
+        {
+          "index": 8,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details open>"
+        },
+        {
+          "index": 9,
+          "start_line": 18,
+          "end_line": 20,
+          "lines": 3,
+          "words": 22,
+          "heading": "| # | Dokument | Inhalt |"
+        },
+        {
+          "index": 10,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 11,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details open>"
+        },
+        {
+          "index": 12,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 23,
+          "heading": "| # | Dokument | Inhalt |"
+        },
+        {
+          "index": 13,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 14,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 15,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 📌 Kernzahlen"
+        },
+        {
+          "index": 16,
+          "start_line": 37,
+          "end_line": 44,
+          "lines": 8,
+          "words": 15,
+          "heading": "| Metrik | Wert |"
+        },
+        {
+          "index": 17,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 12,
+          "heading": "> **Keine Daten gelöscht.** Alle Commits, PRs, Branches und Archives bleiben vollständig erhalten."
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/dashboard.html",
+      "category": "documentation",
+      "suffix": ".html",
+      "bytes": 102748,
+      "lines": 234,
+      "code_lines": 219,
+      "blank_lines": 15,
+      "blocks": 16,
+      "words": 9563,
+      "unique_words": 1546,
+      "characters": 102661,
+      "sha256": "b9150207dfc196e4e414c4c266ecc4ececc79d8f103fd34f8cd062da4d44bdb4",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 54,
+          "lines": 54,
+          "words": 472,
+          "heading": "<!DOCTYPE html>"
+        },
+        {
+          "index": 2,
+          "start_line": 56,
+          "end_line": 62,
+          "lines": 7,
+          "words": 60,
+          "heading": "<div class=\"cards\">"
+        },
+        {
+          "index": 3,
+          "start_line": 64,
+          "end_line": 141,
+          "lines": 78,
+          "words": 533,
+          "heading": "<div class=\"grid2\">"
+        },
+        {
+          "index": 4,
+          "start_line": 143,
+          "end_line": 146,
+          "lines": 4,
+          "words": 124,
+          "heading": "<div class=\"grid2\">"
+        },
+        {
+          "index": 5,
+          "start_line": 148,
+          "end_line": 154,
+          "lines": 7,
+          "words": 36,
+          "heading": "<div class=\"panel\">"
+        },
+        {
+          "index": 6,
+          "start_line": 156,
+          "end_line": 164,
+          "lines": 9,
+          "words": 53,
+          "heading": "<div class=\"controls\">"
+        },
+        {
+          "index": 7,
+          "start_line": 166,
+          "end_line": 167,
+          "lines": 2,
+          "words": 12,
+          "heading": "<p class=\"foot\">Generiert aus dem Repository-Zustand · EUU-DP-20261010-B6E665ABB909 · Keine Daten gelöscht · EU-UNION-AI"
+        },
+        {
+          "index": 8,
+          "start_line": 169,
+          "end_line": 175,
+          "lines": 7,
+          "words": 7848,
+          "heading": "<script>"
+        },
+        {
+          "index": 9,
+          "start_line": 177,
+          "end_line": 178,
+          "lines": 2,
+          "words": 21,
+          "heading": "function tag(g){ return `<span class=\"tag\" style=\"background:${GCOLOR[g]||'#888'}\">${GL[g]||g}</span>`;}"
+        },
+        {
+          "index": 10,
+          "start_line": 180,
+          "end_line": 187,
+          "lines": 8,
+          "words": 60,
+          "heading": "function fillFilters(){"
+        },
+        {
+          "index": 11,
+          "start_line": 189,
+          "end_line": 204,
+          "lines": 16,
+          "words": 156,
+          "heading": "function rows(){"
+        },
+        {
+          "index": 12,
+          "start_line": 206,
+          "end_line": 211,
+          "lines": 6,
+          "words": 83,
+          "heading": "function header(){"
+        },
+        {
+          "index": 13,
+          "start_line": 213,
+          "end_line": 218,
+          "lines": 6,
+          "words": 37,
+          "heading": "function render(){"
+        },
+        {
+          "index": 14,
+          "start_line": 220,
+          "end_line": 224,
+          "lines": 5,
+          "words": 13,
+          "heading": "function sync(){"
+        },
+        {
+          "index": 15,
+          "start_line": 226,
+          "end_line": 229,
+          "lines": 4,
+          "words": 50,
+          "heading": "document.querySelectorAll(\".tab\").forEach(t=>{ t.onclick=()=>{ document.querySelectorAll(\".tab\").forEach(x=>x.classList."
+        },
+        {
+          "index": 16,
+          "start_line": 231,
+          "end_line": 234,
+          "lines": 4,
+          "words": 5,
+          "heading": "fillFilters(); render();"
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/kategorisierung.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 50433,
+      "lines": 599,
+      "code_lines": 522,
+      "blank_lines": 77,
+      "blocks": 78,
+      "words": 4562,
+      "unique_words": 1218,
+      "characters": 50317,
+      "sha256": "3c65e244cb677abd6de610c256e80fa492d2185062a0d5abcd7ed9dbb6243ff0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# 📊 Kategorisierung — Commits, PRs, Branches & Archives"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 9,
+          "heading": "> Thematische Analyse aller **269 Commits**, **70 Pull Requests**, **Branches** und **Archives**"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 5,
+          "heading": "> Repository: `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK` · Provenance `EUU-DP-20261010-B6E665ABB909`"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 13,
+          "heading": "> **Interaktive Fassung:** [dashboard.html](dashboard.html) (Filter, Suche, Tabs) · Teil der Repository-Dokumentation · "
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 🧭 Funktionsebenen (L0–L6)"
+        },
+        {
+          "index": 7,
+          "start_line": 13,
+          "end_line": 21,
+          "lines": 9,
+          "words": 23,
+          "heading": "| Ebene | Bedeutung |"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 🎯 Thematische Gruppen"
+        },
+        {
+          "index": 9,
+          "start_line": 25,
+          "end_line": 37,
+          "lines": 13,
+          "words": 125,
+          "heading": "| Gruppe | Ebene | Beschreibung |"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 📦 Commits nach thematischer Gruppe"
+        },
+        {
+          "index": 11,
+          "start_line": 41,
+          "end_line": 54,
+          "lines": 14,
+          "words": 40,
+          "heading": "| Gruppe | Ebene | Anzahl | Anteil |"
+        },
+        {
+          "index": 12,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 📦 Commits nach Funktionsebene"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 67,
+          "lines": 10,
+          "words": 26,
+          "heading": "| Ebene | Bedeutung | Anzahl | Anteil |"
+        },
+        {
+          "index": 14,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 🔀 Pull Requests nach thematischer Gruppe"
+        },
+        {
+          "index": 15,
+          "start_line": 71,
+          "end_line": 81,
+          "lines": 11,
+          "words": 32,
+          "heading": "| Gruppe | Ebene | Anzahl | Anteil |"
+        },
+        {
+          "index": 16,
+          "start_line": 83,
+          "end_line": 83,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 🔀 Pull Requests nach Funktionsebene"
+        },
+        {
+          "index": 17,
+          "start_line": 85,
+          "end_line": 92,
+          "lines": 8,
+          "words": 21,
+          "heading": "| Ebene | Bedeutung | Anzahl | Anteil |"
+        },
+        {
+          "index": 18,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 2,
+          "heading": "## ✍️ Autoren (Commits)"
+        },
+        {
+          "index": 19,
+          "start_line": 96,
+          "end_line": 104,
+          "lines": 9,
+          "words": 13,
+          "heading": "| Autor | Commits |"
+        },
+        {
+          "index": 20,
+          "start_line": 106,
+          "end_line": 106,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 📋 Alle Commits (nach Gruppe)"
+        },
+        {
+          "index": 21,
+          "start_line": 108,
+          "end_line": 109,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 22,
+          "start_line": 111,
+          "end_line": 183,
+          "lines": 73,
+          "words": 785,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 23,
+          "start_line": 185,
+          "end_line": 185,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 24,
+          "start_line": 187,
+          "end_line": 188,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 25,
+          "start_line": 190,
+          "end_line": 203,
+          "lines": 14,
+          "words": 157,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 26,
+          "start_line": 205,
+          "end_line": 205,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 27,
+          "start_line": 207,
+          "end_line": 208,
+          "lines": 2,
+          "words": 9,
+          "heading": "<details>"
+        },
+        {
+          "index": 28,
+          "start_line": 210,
+          "end_line": 251,
+          "lines": 42,
+          "words": 496,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 29,
+          "start_line": 253,
+          "end_line": 253,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 30,
+          "start_line": 255,
+          "end_line": 256,
+          "lines": 2,
+          "words": 8,
+          "heading": "<details>"
+        },
+        {
+          "index": 31,
+          "start_line": 258,
+          "end_line": 295,
+          "lines": 38,
+          "words": 418,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 32,
+          "start_line": 297,
+          "end_line": 297,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 33,
+          "start_line": 299,
+          "end_line": 300,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 34,
+          "start_line": 302,
+          "end_line": 313,
+          "lines": 12,
+          "words": 158,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 35,
+          "start_line": 315,
+          "end_line": 315,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 36,
+          "start_line": 317,
+          "end_line": 318,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 37,
+          "start_line": 320,
+          "end_line": 330,
+          "lines": 11,
+          "words": 93,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 38,
+          "start_line": 332,
+          "end_line": 332,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 39,
+          "start_line": 334,
+          "end_line": 335,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 40,
+          "start_line": 337,
+          "end_line": 352,
+          "lines": 16,
+          "words": 188,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 41,
+          "start_line": 354,
+          "end_line": 354,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 42,
+          "start_line": 356,
+          "end_line": 357,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 43,
+          "start_line": 359,
+          "end_line": 366,
+          "lines": 8,
+          "words": 83,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 44,
+          "start_line": 368,
+          "end_line": 368,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 45,
+          "start_line": 370,
+          "end_line": 371,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 46,
+          "start_line": 373,
+          "end_line": 381,
+          "lines": 9,
+          "words": 90,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 47,
+          "start_line": 383,
+          "end_line": 383,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 48,
+          "start_line": 385,
+          "end_line": 386,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 49,
+          "start_line": 388,
+          "end_line": 452,
+          "lines": 65,
+          "words": 646,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 50,
+          "start_line": 454,
+          "end_line": 454,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 51,
+          "start_line": 456,
+          "end_line": 457,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details>"
+        },
+        {
+          "index": 52,
+          "start_line": 459,
+          "end_line": 461,
+          "lines": 3,
+          "words": 7,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 53,
+          "start_line": 463,
+          "end_line": 463,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 54,
+          "start_line": 465,
+          "end_line": 465,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 📋 Alle Pull Requests (nach Gruppe)"
+        },
+        {
+          "index": 55,
+          "start_line": 467,
+          "end_line": 468,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 56,
+          "start_line": 470,
+          "end_line": 487,
+          "lines": 18,
+          "words": 267,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 57,
+          "start_line": 489,
+          "end_line": 489,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 58,
+          "start_line": 491,
+          "end_line": 492,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 59,
+          "start_line": 494,
+          "end_line": 499,
+          "lines": 6,
+          "words": 72,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 60,
+          "start_line": 501,
+          "end_line": 501,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 61,
+          "start_line": 503,
+          "end_line": 504,
+          "lines": 2,
+          "words": 9,
+          "heading": "<details>"
+        },
+        {
+          "index": 62,
+          "start_line": 506,
+          "end_line": 513,
+          "lines": 8,
+          "words": 102,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 63,
+          "start_line": 515,
+          "end_line": 515,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 64,
+          "start_line": 517,
+          "end_line": 518,
+          "lines": 2,
+          "words": 8,
+          "heading": "<details>"
+        },
+        {
+          "index": 65,
+          "start_line": 520,
+          "end_line": 537,
+          "lines": 18,
+          "words": 244,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 66,
+          "start_line": 539,
+          "end_line": 539,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 67,
+          "start_line": 541,
+          "end_line": 542,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 68,
+          "start_line": 544,
+          "end_line": 570,
+          "lines": 27,
+          "words": 193,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 69,
+          "start_line": 572,
+          "end_line": 572,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 70,
+          "start_line": 574,
+          "end_line": 575,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 71,
+          "start_line": 577,
+          "end_line": 579,
+          "lines": 3,
+          "words": 21,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 72,
+          "start_line": 581,
+          "end_line": 581,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 73,
+          "start_line": 583,
+          "end_line": 584,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 74,
+          "start_line": 586,
+          "end_line": 588,
+          "lines": 3,
+          "words": 20,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 75,
+          "start_line": 590,
+          "end_line": 590,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 76,
+          "start_line": 592,
+          "end_line": 593,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 77,
+          "start_line": 595,
+          "end_line": 597,
+          "lines": 3,
+          "words": 21,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 78,
+          "start_line": 599,
+          "end_line": 599,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        }
+      ]
+    },
+    {
       "path": "docs/analysis_report.json",
       "category": "documentation",
       "suffix": ".json",
@@ -2646359,15 +2647298,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4813,
-      "lines": 118,
-      "code_lines": 109,
+      "bytes": 5010,
+      "lines": 120,
+      "code_lines": 111,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 473,
-      "unique_words": 230,
-      "characters": 4810,
-      "sha256": "9d8d2f439c0618ec17e4be527cf6630e7ac8ca5112ec5d7ad957737474270967",
+      "words": 493,
+      "unique_words": 235,
+      "characters": 5007,
+      "sha256": "f7429d79fd25ab0e5da828a86ecb2862f2e825b193482adb91099fb40947776c",
       "binary": false,
       "block_index": [
         {
@@ -2646397,31 +2647336,31 @@
         {
           "index": 4,
           "start_line": 17,
-          "end_line": 70,
-          "lines": 54,
-          "words": 253,
+          "end_line": 72,
+          "lines": 56,
+          "words": 273,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 73,
-          "end_line": 97,
+          "start_line": 75,
+          "end_line": 99,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 100,
-          "end_line": 114,
+          "start_line": 102,
+          "end_line": 116,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 117,
-          "end_line": 118,
+          "start_line": 119,
+          "end_line": 120,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

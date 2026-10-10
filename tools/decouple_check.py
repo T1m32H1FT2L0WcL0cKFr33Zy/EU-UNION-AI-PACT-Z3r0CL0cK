@@ -34,6 +34,8 @@ ALLOWLISTED_PATHS = frozenset(
         "README.md",  # Documentation: Institutionen-Mapping / Tech-Stack references.
         "docs/analytics.json",  # Generated analytics echoes archived org names.
         "deploy_complete/analytics.html",  # Generated analytics page (embedded data).
+        "docs/analyse/dashboard.html",  # Generated analysis dashboard (embedded archive data).
+        "docs/analyse/kategorisierung.md",  # Generated categorization (echoes archived repo names).
     }
 )
 # Historical scopes that legitimately contain retired-partner references.
