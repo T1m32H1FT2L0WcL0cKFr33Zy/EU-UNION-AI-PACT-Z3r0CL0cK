@@ -48,6 +48,8 @@ jobs:
 
       - name: Generate Build Attestation (IP Certificate)
         if: github.event_name == 'push' && steps.thunder_settings.outputs.STATUS == 'ENABLED'
+        # Best-effort: attestations require a paid GitHub plan or a public repo.
+        continue-on-error: true
         uses: actions/attest-build-provenance@v1
         with:
           subject-path: 'ip-manifest.json'
