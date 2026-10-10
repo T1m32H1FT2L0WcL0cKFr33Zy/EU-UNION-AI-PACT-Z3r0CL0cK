@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10031,
   "binary_files": 5542,
-  "lines": 1917201,
-  "code_lines": 1576883,
+  "lines": 1917202,
+  "code_lines": 1576884,
   "blank_lines": 340318,
   "blocks": 310544,
-  "words": 19057595,
-  "characters": 261604793,
-  "bytes": 971888449,
+  "words": 19057606,
+  "characters": 261604855,
+  "bytes": 971888513,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 314,
-      "lines": 152698,
+      "lines": 152699,
       "blocks": 11451,
-      "words": 676597,
-      "bytes": 8706653
+      "words": 676608,
+      "bytes": 8706717
     },
     "documentation": {
       "files": 85,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4526,
+      "lines": 4527,
       "blocks": 561,
-      "words": 12474,
-      "bytes": 138140
+      "words": 12485,
+      "bytes": 138204
     },
     ".toml": {
       "files": 85,
@@ -994,7 +994,7 @@
     ],
     [
       "für",
-      47727
+      47728
     ],
     [
       "debug",
@@ -1014,7 +1014,7 @@
     ],
     [
       "code",
-      43838
+      43839
     ],
     [
       "attestations",
@@ -3225,63 +3225,63 @@
       "path": ".github/workflows/verify-patent-header.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 2553,
-      "lines": 73,
-      "code_lines": 68,
+      "bytes": 2617,
+      "lines": 74,
+      "code_lines": 69,
       "blank_lines": 5,
       "blocks": 6,
-      "words": 222,
-      "unique_words": 107,
-      "characters": 2540,
-      "sha256": "01900b9d477de6b17cd6205259ba3d23ddb0993c26be6121ae74d49613a7f8e0",
+      "words": 233,
+      "unique_words": 118,
+      "characters": 2602,
+      "sha256": "9c458264255dccbac0a87a6e9c79a2f1ab75c519fc8c13cb980fdc14afa193e9",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 13,
-          "lines": 13,
-          "words": 52,
+          "end_line": 14,
+          "lines": 14,
+          "words": 60,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 15,
-          "end_line": 19,
+          "start_line": 16,
+          "end_line": 20,
           "lines": 5,
           "words": 5,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 21,
-          "end_line": 23,
+          "start_line": 22,
+          "end_line": 24,
           "lines": 3,
           "words": 5,
           "heading": "permissions:"
         },
         {
           "index": 4,
-          "start_line": 25,
-          "end_line": 33,
+          "start_line": 26,
+          "end_line": 34,
           "lines": 9,
           "words": 20,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 35,
-          "end_line": 45,
+          "start_line": 36,
+          "end_line": 46,
           "lines": 11,
           "words": 48,
-          "heading": "- name: Get changed files"
+          "heading": "- name: Get newly added files"
         },
         {
           "index": 6,
-          "start_line": 47,
-          "end_line": 73,
+          "start_line": 48,
+          "end_line": 74,
           "lines": 27,
-          "words": 92,
+          "words": 95,
           "heading": "- name: Verify header"
         }
       ]

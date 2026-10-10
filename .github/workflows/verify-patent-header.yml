@@ -1,14 +1,15 @@
 # ==============================================================================
 # verify-patent-header — IP / Patent-Header-Prüfung
 # ==============================================================================
-# Stellt sicher, dass geänderte Quelldateien (.py / .ts / .js) den
+# Stellt sicher, dass NEU HINZUGEFÜGTE Quelldateien (.py / .ts / .js) den
 # proprietären Patent-Header enthalten:
 #
 #     PROPRIETARY & PATENTED TECHNOLOGY
 #
-# Der Check läuft auf Pull Requests gegen main / release/* und prüft nur die
-# im PR geänderten Dateien (erste 15 Zeilen). So werden neue und geänderte
-# Dateien erzwungen, ohne die 13 anchor-geschützten Dateien zu berühren.
+# Der Check läuft auf Pull Requests gegen main / release/* und prüft NUR neu
+# hinzugefügte Dateien (diff-filter=A, erste 15 Zeilen). Bestehende Dateien
+# bleiben unberührt — so wird die Konvention für neuen Code erzwungen, ohne
+# den Bestand (oder die 13 anchor-geschützten Dateien) zu brechen.
 # ==============================================================================
 name: verify-patent-header
 
@@ -24,7 +25,7 @@ permissions:
 
 jobs:
   verify-patent-header:
-    name: Check patent header on changed files
+    name: Check patent header on new files
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -32,25 +33,25 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Get changed files
+      - name: Get newly added files
         id: changed
         run: |
           BASE_SHA="${{ github.event.pull_request.base.sha }}"
           HEAD_SHA="${{ github.event.pull_request.head.sha }}"
-          git diff --name-only --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA" \
+          git diff --name-only --diff-filter=A "$BASE_SHA" "$HEAD_SHA" \
             | grep -E '\.(py|ts|js)$' \
             | grep -vE '^(node_modules|\.venv|archives|deploy_complete)/' \
-            > changed_files.txt || true
-          echo "files=$(wc -l < changed_files.txt)" >> "$GITHUB_OUTPUT"
-          cat changed_files.txt
+            > new_files.txt || true
+          echo "files=$(wc -l < new_files.txt)" >> "$GITHUB_OUTPUT"
+          cat new_files.txt
 
       - name: Verify header
         run: |
           set -euo pipefail
           MARKER="PROPRIETARY & PATENTED TECHNOLOGY"
           MISSING=0
-          if [ ! -s changed_files.txt ]; then
-            echo "No changed .py/.ts/.js files — nothing to check."
+          if [ ! -s new_files.txt ]; then
+            echo "No newly added .py/.ts/.js files — nothing to check."
             exit 0
           fi
           while IFS= read -r f; do
@@ -62,12 +63,12 @@ jobs:
               echo "MISSING patent header: $f"
               MISSING=$((MISSING + 1))
             fi
-          done < changed_files.txt
+          done < new_files.txt
           if [ "$MISSING" -gt 0 ]; then
             echo ""
-            echo "ERROR: $MISSING file(s) are missing the required header:"
+            echo "ERROR: $MISSING new file(s) are missing the required header:"
             echo "  $MARKER"
-            echo "Add the header within the first 15 lines of each changed file."
+            echo "Add the header within the first 15 lines of each new file."
             exit 1
           fi
-          echo "All changed files carry the required patent header."
+          echo "All new source files carry the required patent header."
