@@ -26,6 +26,9 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4", "ruff>=0.6.0", "mypy>=1.7", "tomli>=2.0.0"]
+# USPTO Patent-Data MCP Server (stdio). Install: pip install -e ".[mcp]"
+# Connect via claude_desktop_config.json (entry "patent-mcp-server").
+mcp = ["patent-mcp-server>=0.2.3"]
 
 [project.scripts]
 finance-compliance-build = "tools.build_complete:main"

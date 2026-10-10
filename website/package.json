@@ -4,6 +4,7 @@
   "private": true,
   "description": "HNOSS / MOSTVALUE concept-portfolio website (static, no build step)",
   "scripts": {
+    "build": "node -e \"console.log('hnoss-website: static site, no build step')\"",
     "lint": "eslint js/",
     "lint:fix": "eslint js/ --fix"
   },

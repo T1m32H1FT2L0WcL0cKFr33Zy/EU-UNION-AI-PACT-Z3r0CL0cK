@@ -1949,6 +1949,8 @@ EU-UNION-AI-PACT-Z3r0CL0cK/
 
 ## Lizenz
 
+**Creation by Daniel Pohl.** All rights reserved. — Licensed under the European Union Public Licence (EUPL-1.2).
+
 Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice und [`sbom.json`](sbom.json) für die maschinenlesbare CycloneDX Software-Bill-of-Materials (SBOM).
 
 ## Kontakt
