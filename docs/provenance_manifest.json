@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-1E37703A7134",
-  "merkle_root": "1e37703a71345f23e3d822f6772e93643c1373434dc0a458e1751463578f6dd8",
+  "production_id": "EUU-DP-20261010-3245F901BC42",
+  "merkle_root": "3245f901bc42b0156c62e10d52a3f49cb9fa4dd4461ce47faa4b6daeb0da5bd9",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -179,13 +179,13 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 599,
-      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751"
+      "bytes": 13955,
+      "sha256": "ac2c97744d02beda09c5a64c4510eac54f0d0282c5fe34fc45f2bc9c6c035532"
     },
     {
       "path": "LICENSE.md",
-      "bytes": 1246,
-      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b"
+      "bytes": 1024,
+      "sha256": "7448bb34dc99a0ca48c4958282db857ca859aebec6a7cd19f505f2c030df1097"
     },
     {
       "path": "NOTICE",
@@ -47594,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677293,
-      "sha256": "bbfa507ad1166a50bb1facfc6670ae1d4e48a061e71037a8d795cce29b9e97c9"
+      "bytes": 1677375,
+      "sha256": "4f40f0a32c8d4f12a104f30873ed1716086f4eb8321216a1d73bdbed5bdf2580"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74444096,
-      "sha256": "aa0fdb65abb5f3dd80dc091c3f73b83484458777827b849d18bc2128eeb6859c"
+      "bytes": 74449511,
+      "sha256": "34b4f7d55adaa723a09390c17e313fbecdb320e2bdb9b3c3d55869fe8e770601"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50161,6 +50161,11 @@
       "path": "website/js/site.js",
       "bytes": 8095,
       "sha256": "a614cea65f680d574eed6b0e9e0c4ccc8f1f56b131c66dd9565942ffb9e74759"
+    },
+    {
+      "path": "website/package-lock.json",
+      "bytes": 39223,
+      "sha256": "f81b353211da00a4b0fc2701e77e00cfc5513250214a6ecc8561d6c3ea0b5f6c"
     },
     {
       "path": "website/package.json",
