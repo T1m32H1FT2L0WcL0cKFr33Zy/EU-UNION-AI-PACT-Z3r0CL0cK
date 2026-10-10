@@ -34,3 +34,8 @@ logs/write_guard_audit.jsonl
 node_modules/
 # Cross-Pipeline: lokale Rollen-Marker der 3 Clones (Settings/Push/Persistent)
 .cross-role
+# CI-generated release assets (law registry + clearing cases stay committed)
+dist/*.tsr
+dist/*.pdf
+# Auto-Wiring Engine build output (pnpm-lock.yaml stays committed)
+src/autowiring/dist/

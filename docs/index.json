@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10040,
-  "binary_files": 5542,
-  "lines": 1922187,
-  "code_lines": 1581786,
-  "blank_lines": 340401,
-  "blocks": 310638,
-  "words": 19075547,
-  "characters": 261844120,
-  "bytes": 972129818,
+  "files": 10061,
+  "binary_files": 5546,
+  "lines": 1925089,
+  "code_lines": 1584242,
+  "blank_lines": 340847,
+  "blocks": 311072,
+  "words": 19097438,
+  "characters": 262077919,
+  "bytes": 972375582,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,18 +19,18 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 323,
-      "lines": 155875,
-      "blocks": 11545,
-      "words": 687820,
-      "bytes": 8849984
+      "files": 337,
+      "lines": 156579,
+      "blocks": 11658,
+      "words": 690133,
+      "bytes": 8885954
     },
     "documentation": {
-      "files": 85,
-      "lines": 97505,
-      "blocks": 5741,
-      "words": 253457,
-      "bytes": 6768370
+      "files": 89,
+      "lines": 99000,
+      "blocks": 5981,
+      "words": 270278,
+      "bytes": 6952231
     },
     "concept-corpus": {
       "files": 51,
@@ -68,11 +68,11 @@
       "bytes": 752380
     },
     "tooling": {
-      "files": 16,
-      "lines": 2596,
-      "blocks": 267,
-      "words": 9158,
-      "bytes": 90484
+      "files": 19,
+      "lines": 3299,
+      "blocks": 348,
+      "words": 11915,
+      "bytes": 116417
     },
     "compliance": {
       "files": 12,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 540,
-      "lines": 441604,
-      "blocks": 655,
-      "words": 2649607,
-      "bytes": 31593048
+      "files": 543,
+      "lines": 441830,
+      "blocks": 658,
+      "words": 2650201,
+      "bytes": 31601200
     },
     ".txt": {
       "files": 152,
@@ -140,39 +140,39 @@
       "bytes": 22836470
     },
     ".html": {
-      "files": 324,
-      "lines": 370463,
-      "blocks": 46607,
-      "words": 2114747,
-      "bytes": 29607496
+      "files": 325,
+      "lines": 370697,
+      "blocks": 46623,
+      "words": 2124310,
+      "bytes": 29710244
     },
     ".md": {
-      "files": 912,
-      "lines": 311373,
-      "blocks": 85999,
-      "words": 1652755,
-      "bytes": 15905001
+      "files": 918,
+      "lines": 312860,
+      "blocks": 86290,
+      "words": 1660980,
+      "bytes": 15995110
     },
     ".py": {
-      "files": 1218,
-      "lines": 193435,
-      "blocks": 21209,
-      "words": 838836,
-      "bytes": 8165469
+      "files": 1221,
+      "lines": 194138,
+      "blocks": 21290,
+      "words": 841593,
+      "bytes": 8191402
     },
     "<none>": {
       "files": 598,
-      "lines": 94649,
+      "lines": 94654,
       "blocks": 30884,
-      "words": 9048971,
-      "bytes": 211561388
+      "words": 9048995,
+      "bytes": 211561575
     },
     ".yaml": {
-      "files": 52,
-      "lines": 32272,
-      "blocks": 6029,
-      "words": 61388,
-      "bytes": 1148459
+      "files": 53,
+      "lines": 32320,
+      "blocks": 6043,
+      "words": 61445,
+      "bytes": 1149611
     },
     ".js": {
       "files": 203,
@@ -196,11 +196,11 @@
       "bytes": 460144
     },
     ".yml": {
-      "files": 89,
-      "lines": 4925,
-      "blocks": 576,
-      "words": 13974,
-      "bytes": 157798
+      "files": 92,
+      "lines": 5124,
+      "blocks": 605,
+      "words": 14645,
+      "bytes": 164151
     },
     ".toml": {
       "files": 85,
@@ -273,11 +273,11 @@
       "bytes": 12157652
     },
     ".ts": {
-      "files": 940,
+      "files": 944,
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 4543171
+      "bytes": 4554301
     },
     ".lock": {
       "files": 31,
@@ -822,7 +822,7 @@
   "top_words": [
     [
       "types",
-      441205
+      441210
     ],
     [
       "alpha",
@@ -830,11 +830,11 @@
     ],
     [
       "https",
-      280006
+      280007
     ],
     [
       "canary",
-      236800
+      236802
     ],
     [
       "next",
@@ -850,15 +850,15 @@
     ],
     [
       "org",
-      159912
+      159930
     ],
     [
       "null",
-      99014
+      99016
     ],
     [
       "registry",
-      90209
+      90271
     ],
     [
       "npmjs",
@@ -870,23 +870,23 @@
     ],
     [
       "true",
-      73513
+      73535
     ],
     [
       "version",
-      73405
+      73410
     ],
     [
       "com",
-      72868
+      72869
     ],
     [
       "integrity",
-      71109
+      71117
     ],
     [
       "name",
-      67271
+      67455
     ],
     [
       "tgz",
@@ -894,39 +894,39 @@
     ],
     [
       "url",
-      66295
+      66299
     ],
     [
       "dist",
-      65112
+      65167
     ],
     [
       "typescript",
-      60319
+      60329
     ],
     [
       "dependencies",
-      59516
+      59520
     ],
     [
       "class",
-      57576
+      57743
     ],
     [
       "eslint",
-      57093
+      57102
     ],
     [
       "optional",
-      56906
+      56911
     ],
     [
       "node",
-      56630
+      56638
     ],
     [
       "sha256",
-      54540
+      54570
     ],
     [
       "signatures",
@@ -962,7 +962,7 @@
     ],
     [
       "span",
-      52658
+      52764
     ],
     [
       "opencollective",
@@ -970,11 +970,11 @@
     ],
     [
       "engines",
-      51209
+      51210
     ],
     [
       "devdependencies",
-      50937
+      50939
     ],
     [
       "filecount",
@@ -986,19 +986,19 @@
     ],
     [
       "glob",
-      49436
+      49437
     ],
     [
       "mit",
-      48419
+      48445
     ],
     [
       "für",
-      47731
+      47745
     ],
     [
       "debug",
-      46791
+      46797
     ],
     [
       "jl3bwswu80pjjokcgh0o2w5c2u4lhqae57gj9cz1kza",
@@ -1010,11 +1010,11 @@
     ],
     [
       "parser",
-      44091
+      44104
     ],
     [
       "code",
-      43850
+      43872
     ],
     [
       "attestations",
@@ -1022,23 +1022,23 @@
     ],
     [
       "provenance",
-      41639
+      41755
     ],
     [
       "ein",
-      40207
+      40224
     ],
     [
       "div",
-      37982
+      38175
     ],
     [
       "github",
-      37628
+      37692
     ],
     [
       "ist",
-      37373
+      37409
     ],
     [
       "taskr",
@@ -1046,15 +1046,15 @@
     ],
     [
       "type",
-      36461
+      36468
     ],
     [
       "react",
-      34907
+      34908
     ],
     [
       "var",
-      32423
+      32456
     ],
     [
       "peerdependenciesmeta",
@@ -2090,6 +2090,87 @@
       ]
     },
     {
+      "path": ".github/workflows/clearing-gate.yml",
+      "category": "root",
+      "suffix": ".yml",
+      "bytes": 1326,
+      "lines": 47,
+      "code_lines": 40,
+      "blank_lines": 7,
+      "blocks": 8,
+      "words": 145,
+      "unique_words": 76,
+      "characters": 1323,
+      "sha256": "33f7ea9fbd3f26f1a0ae93d11ff2eff805588b2a9bc7d853e2991958be45aaf2",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 6,
+          "lines": 6,
+          "words": 41,
+          "heading": "# IP-Clearing Gate (CODEX_LAW § 6, see legal/CODEX_LAW.md)."
+        },
+        {
+          "index": 2,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 2,
+          "heading": "name: clearing-gate"
+        },
+        {
+          "index": 3,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 6,
+          "heading": "on:"
+        },
+        {
+          "index": 4,
+          "start_line": 16,
+          "end_line": 21,
+          "lines": 6,
+          "words": 12,
+          "heading": "jobs:"
+        },
+        {
+          "index": 5,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 6,
+          "heading": "- uses: actions/setup-python@v5"
+        },
+        {
+          "index": 6,
+          "start_line": 27,
+          "end_line": 28,
+          "lines": 2,
+          "words": 12,
+          "heading": "- name: Verify no open clearing cases"
+        },
+        {
+          "index": 7,
+          "start_line": 30,
+          "end_line": 32,
+          "lines": 3,
+          "words": 13,
+          "heading": "- name: List all cases (informational)"
+        },
+        {
+          "index": 8,
+          "start_line": 34,
+          "end_line": 47,
+          "lines": 14,
+          "words": 53,
+          "heading": "# Aggregation job for branch protection (same pattern as quality-gate.yml)."
+        }
+      ]
+    },
+    {
       "path": ".github/workflows/codeowners-lint.yml",
       "category": "root",
       "suffix": ".yml",
@@ -2393,6 +2474,119 @@
           "lines": 12,
           "words": 40,
           "heading": "- name: 🌐 Deploy to Global Edge Network"
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/generate-dossier.yml",
+      "category": "root",
+      "suffix": ".yml",
+      "bytes": 2210,
+      "lines": 71,
+      "code_lines": 60,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 230,
+      "unique_words": 92,
+      "characters": 2209,
+      "sha256": "b036fabb5ba4664e93efaec04673b5e1fd507d0ba38febd607a3d3019f6592df",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 10,
+          "lines": 10,
+          "words": 72,
+          "heading": "# Legal dossier generation (CODEX_LAW § 7, see legal/CODEX_LAW.md)."
+        },
+        {
+          "index": 2,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 2,
+          "heading": "name: generate-dossier"
+        },
+        {
+          "index": 3,
+          "start_line": 14,
+          "end_line": 17,
+          "lines": 4,
+          "words": 4,
+          "heading": "on:"
+        },
+        {
+          "index": 4,
+          "start_line": 19,
+          "end_line": 24,
+          "lines": 6,
+          "words": 14,
+          "heading": "jobs:"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 6,
+          "heading": "- uses: actions/setup-python@v5"
+        },
+        {
+          "index": 6,
+          "start_line": 30,
+          "end_line": 33,
+          "lines": 4,
+          "words": 14,
+          "heading": "- name: Install PDF/A dependencies"
+        },
+        {
+          "index": 7,
+          "start_line": 35,
+          "end_line": 36,
+          "lines": 2,
+          "words": 9,
+          "heading": "- name: Regenerate LAW registry"
+        },
+        {
+          "index": 8,
+          "start_line": 38,
+          "end_line": 42,
+          "lines": 5,
+          "words": 24,
+          "heading": "- name: RFC 3161 timestamp (freetsa.org)"
+        },
+        {
+          "index": 9,
+          "start_line": 44,
+          "end_line": 49,
+          "lines": 6,
+          "words": 17,
+          "heading": "- name: Verify timestamp token"
+        },
+        {
+          "index": 10,
+          "start_line": 51,
+          "end_line": 52,
+          "lines": 2,
+          "words": 14,
+          "heading": "- name: Generate legal dossier PDF"
+        },
+        {
+          "index": 11,
+          "start_line": 54,
+          "end_line": 62,
+          "lines": 9,
+          "words": 27,
+          "heading": "- name: Upload workflow artifact (manual runs)"
+        },
+        {
+          "index": 12,
+          "start_line": 64,
+          "end_line": 71,
+          "lines": 8,
+          "words": 27,
+          "heading": "- name: Publish release asset (tag runs)"
         }
       ]
     },
@@ -3359,6 +3553,95 @@
       ]
     },
     {
+      "path": ".github/workflows/verify-laws.yml",
+      "category": "root",
+      "suffix": ".yml",
+      "bytes": 2817,
+      "lines": 81,
+      "code_lines": 73,
+      "blank_lines": 8,
+      "blocks": 9,
+      "words": 296,
+      "unique_words": 129,
+      "characters": 2804,
+      "sha256": "22d267a9016ee44ddc06944ad31fdbc91ddca0b255de2182dab69319ddedd700",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": 9,
+          "words": 64,
+          "heading": "# Legal-as-Code gate (CODEX_LAW, see legal/CODEX_LAW.md § 7)."
+        },
+        {
+          "index": 2,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 2,
+          "heading": "name: verify-laws"
+        },
+        {
+          "index": 3,
+          "start_line": 13,
+          "end_line": 17,
+          "lines": 5,
+          "words": 6,
+          "heading": "on:"
+        },
+        {
+          "index": 4,
+          "start_line": 19,
+          "end_line": 24,
+          "lines": 6,
+          "words": 12,
+          "heading": "jobs:"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 6,
+          "heading": "- uses: actions/setup-python@v5"
+        },
+        {
+          "index": 6,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 12,
+          "heading": "- name: LAW-INDEXER check (registry in sync)"
+        },
+        {
+          "index": 7,
+          "start_line": 33,
+          "end_line": 38,
+          "lines": 6,
+          "words": 18,
+          "heading": "- name: Tag hygiene (no malformed @law tags)"
+        },
+        {
+          "index": 8,
+          "start_line": 40,
+          "end_line": 65,
+          "lines": 26,
+          "words": 114,
+          "heading": "statute = Path(\"legal/CODEX_LAW.md\")"
+        },
+        {
+          "index": 9,
+          "start_line": 67,
+          "end_line": 81,
+          "lines": 15,
+          "words": 62,
+          "heading": "# Aggregation job for branch protection (same pattern as quality-gate.yml):"
+        }
+      ]
+    },
+    {
       "path": ".github/workflows/verify-patent-header.yml",
       "category": "root",
       "suffix": ".yml",
@@ -3508,23 +3791,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 509,
-      "lines": 36,
-      "code_lines": 36,
+      "bytes": 696,
+      "lines": 41,
+      "code_lines": 41,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 56,
-      "unique_words": 48,
-      "characters": 509,
-      "sha256": "3e2b00202b814c75b1c267505af1fc039b9351a89885906a58a0e851911b4b64",
+      "words": 80,
+      "unique_words": 68,
+      "characters": 696,
+      "sha256": "ac823f94d6c5c439a87c09b3f0543d86683ca44b98522e710e27ea36b1c761c5",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 36,
-          "lines": 36,
-          "words": 56,
+          "end_line": 41,
+          "lines": 41,
+          "words": 80,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -2437194,6 +2437477,88 @@
       ]
     },
     {
+      "path": "dist/clearing_cases/README.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 504,
+      "lines": 12,
+      "code_lines": 8,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 75,
+      "unique_words": 48,
+      "characters": 504,
+      "sha256": "01aa1ffafe86b211c5b50b772b7e837d559ce7c0ef98c4462e4e40451bcb51a7",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "# Clearing Cases"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 9,
+          "heading": "Quarantine directory for the IP-Clearing Gate (`tools/ip_clearing.py`)."
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 6,
+          "lines": 2,
+          "words": 22,
+          "heading": "Each subdirectory is one case: `<case-id>/case.json`. A case is **OPEN** until"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 9,
+          "lines": 2,
+          "words": 20,
+          "heading": "The CI workflow `clearing-gate.yml` runs `python tools/ip_clearing.py verify`"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 12,
+          "lines": 2,
+          "words": 22,
+          "heading": "This directory is committed (the gate must work in CI); only the generated"
+        }
+      ]
+    },
+    {
+      "path": "dist/law-registry.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 7277,
+      "lines": 187,
+      "code_lines": 187,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 528,
+      "unique_words": 217,
+      "characters": 7231,
+      "sha256": "3d55786de06984d21eadd79fd0ac47473b8e7f2e7c6a01c3a4e4137dc2e3ae2c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 187,
+          "lines": 187,
+          "words": 528,
+          "heading": "{"
+        }
+      ]
+    },
+    {
       "path": "docs/AI_SKILL_FABRIC_MASTERPLAN.md",
       "category": "documentation",
       "suffix": ".md",
@@ -2459482,6 +2459847,1055 @@
       ]
     },
     {
+      "path": "docs/MASTERPLAN_GITHUB_SETUP.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 29208,
+      "lines": 616,
+      "code_lines": 488,
+      "blank_lines": 128,
+      "blocks": 129,
+      "words": 2580,
+      "unique_words": 1171,
+      "characters": 28874,
+      "sha256": "4c9ac67fafdf6ce041aecf0765d476cfbff2e0d4b9a86c00373ed23ed11e4d0d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "# MASTERPLAN — GitHub-Setup, Legal-as-Code & Universal Open Compliance Tech Stack"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 10,
+          "lines": 8,
+          "words": 78,
+          "heading": "> **Projekt:** `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK`"
+        },
+        {
+          "index": 3,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 0. Leitsätze"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 29,
+          "lines": 14,
+          "words": 119,
+          "heading": "1. **Ein Masterplan, vier Quellen.** Dieser Plan konsolidiert alle vier Anhänge zu einem"
+        },
+        {
+          "index": 6,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 7,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 1. Quellen-Übersicht (was jeder Anhang enthält)"
+        },
+        {
+          "index": 8,
+          "start_line": 35,
+          "end_line": 40,
+          "lines": 6,
+          "words": 94,
+          "heading": "| Anhang | Kernthema | Umfang | Status in diesem Repo |"
+        },
+        {
+          "index": 9,
+          "start_line": 42,
+          "end_line": 42,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 10,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 5,
+          "heading": "# TEIL A — Legal-as-Code (Quelle: „GitHub Setup\")"
+        },
+        {
+          "index": 11,
+          "start_line": 46,
+          "end_line": 49,
+          "lines": 4,
+          "words": 32,
+          "heading": "> **Ziel:** Das Gesetz (CODEX) wird *im Code* geführt, zeilenweise kryptografisch"
+        },
+        {
+          "index": 12,
+          "start_line": 51,
+          "end_line": 51,
+          "lines": 1,
+          "words": 5,
+          "heading": "## A.1. Das Gesetz: `legal/CODEX_LAW.md`"
+        },
+        {
+          "index": 13,
+          "start_line": 53,
+          "end_line": 61,
+          "lines": 9,
+          "words": 71,
+          "heading": "- **Format:** Markdown-Gesetz mit **`@law`-Zeilentags**. Jede normative Zeile trägt"
+        },
+        {
+          "index": 14,
+          "start_line": 63,
+          "end_line": 63,
+          "lines": 1,
+          "words": 2,
+          "heading": "### A.1.1. § 6 — IP-Clearing-Verfahren (Kern)"
+        },
+        {
+          "index": 15,
+          "start_line": 65,
+          "end_line": 75,
+          "lines": 11,
+          "words": 91,
+          "heading": "1. **Auslöser:** Ein Verdacht auf IP-Kollision (Marken, Patente, Urheberrecht) wird"
+        },
+        {
+          "index": 16,
+          "start_line": 77,
+          "end_line": 77,
+          "lines": 1,
+          "words": 2,
+          "heading": "### A.1.2. § 6a — Med-Arb-Klausel (Streitbeilegung)"
+        },
+        {
+          "index": 17,
+          "start_line": 79,
+          "end_line": 87,
+          "lines": 9,
+          "words": 58,
+          "heading": "- **Stufe 1 — Mediation:** EUIPO Mediation Centre (oder UPC PMAC), Frist **60 Tage**."
+        },
+        {
+          "index": 18,
+          "start_line": 89,
+          "end_line": 89,
+          "lines": 1,
+          "words": 4,
+          "heading": "## A.2. LAW-INDEXER: `tools/law_tracer.py`"
+        },
+        {
+          "index": 19,
+          "start_line": 91,
+          "end_line": 108,
+          "lines": 18,
+          "words": 100,
+          "heading": "- **Eingabe:** `legal/CODEX_LAW.md` (und optional weitere `@law`-Dateien)."
+        },
+        {
+          "index": 20,
+          "start_line": 110,
+          "end_line": 110,
+          "lines": 1,
+          "words": 5,
+          "heading": "## A.3. PDF/A-3b-Gerichtsdossier: `tools/generate_legal_pdf.py`"
+        },
+        {
+          "index": 21,
+          "start_line": 112,
+          "end_line": 126,
+          "lines": 15,
+          "words": 75,
+          "heading": "- **Zweck:** Erzeugt ein **PDF/A-3b**-konformes Gerichtsdossier, das den CODEX, die"
+        },
+        {
+          "index": 22,
+          "start_line": 128,
+          "end_line": 128,
+          "lines": 1,
+          "words": 4,
+          "heading": "## A.4. ZPO-Beweisvorlagen: `legal/ZPO_Beweisvorlagen.md`"
+        },
+        {
+          "index": 23,
+          "start_line": 130,
+          "end_line": 130,
+          "lines": 1,
+          "words": 7,
+          "heading": "Vorlagen für die gerichtliche Nutzung (deutsches Zivilprozessrecht):"
+        },
+        {
+          "index": 24,
+          "start_line": 132,
+          "end_line": 139,
+          "lines": 8,
+          "words": 55,
+          "heading": "| Vorlage | Norm | Zweck |"
+        },
+        {
+          "index": 25,
+          "start_line": 141,
+          "end_line": 141,
+          "lines": 1,
+          "words": 2,
+          "heading": "## A.5. CI-Gates & Release-Workflow"
+        },
+        {
+          "index": 26,
+          "start_line": 143,
+          "end_line": 143,
+          "lines": 1,
+          "words": 6,
+          "heading": "### A.5.1. `verify-laws.yml` — LAW-Integrität (pro PR/Push)"
+        },
+        {
+          "index": 27,
+          "start_line": 145,
+          "end_line": 151,
+          "lines": 7,
+          "words": 47,
+          "heading": "- **Trigger:** `pull_request`, `push` (main)."
+        },
+        {
+          "index": 28,
+          "start_line": 153,
+          "end_line": 153,
+          "lines": 1,
+          "words": 5,
+          "heading": "### A.5.2. `clearing-gate.yml` — IP-Clearing-Sperre (pro PR)"
+        },
+        {
+          "index": 29,
+          "start_line": 155,
+          "end_line": 160,
+          "lines": 6,
+          "words": 39,
+          "heading": "- **Trigger:** `pull_request`."
+        },
+        {
+          "index": 30,
+          "start_line": 162,
+          "end_line": 162,
+          "lines": 1,
+          "words": 6,
+          "heading": "### A.5.3. `generate-dossier.yml` — Dossier-Release (on tag / dispatch)"
+        },
+        {
+          "index": 31,
+          "start_line": 164,
+          "end_line": 172,
+          "lines": 9,
+          "words": 43,
+          "heading": "- **Trigger:** `push` (tags `v*`), `workflow_dispatch`."
+        },
+        {
+          "index": 32,
+          "start_line": 174,
+          "end_line": 174,
+          "lines": 1,
+          "words": 4,
+          "heading": "## A.6. IP-Clearing: `tools/ip_clearing.py`"
+        },
+        {
+          "index": 33,
+          "start_line": 176,
+          "end_line": 196,
+          "lines": 21,
+          "words": 79,
+          "heading": "- **Speicherort:** `dist/clearing_cases/<case-id>/case.json`."
+        },
+        {
+          "index": 34,
+          "start_line": 198,
+          "end_line": 198,
+          "lines": 1,
+          "words": 4,
+          "heading": "## A.7. Auto-Discovery & Auto-Wiring Engine (TypeScript)"
+        },
+        {
+          "index": 35,
+          "start_line": 200,
+          "end_line": 218,
+          "lines": 19,
+          "words": 83,
+          "heading": "- **Zweck:** Entdeckt zur Laufzeit verfügbare Connectoren (z. B. OBP, EUIPO, DTCC-"
+        },
+        {
+          "index": 36,
+          "start_line": 220,
+          "end_line": 220,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 37,
+          "start_line": 222,
+          "end_line": 222,
+          "lines": 1,
+          "words": 9,
+          "heading": "# TEIL B — Universal Open Compliance Tech Stack (Quelle: „blank.pdf\")"
+        },
+        {
+          "index": 38,
+          "start_line": 224,
+          "end_line": 227,
+          "lines": 4,
+          "words": 26,
+          "heading": "> **Ziel:** Ein offener, institutionenübergreifender Compliance-Stack, der"
+        },
+        {
+          "index": 39,
+          "start_line": 229,
+          "end_line": 229,
+          "lines": 1,
+          "words": 1,
+          "heading": "## B.1. Institutionen-Mapping"
+        },
+        {
+          "index": 40,
+          "start_line": 231,
+          "end_line": 235,
+          "lines": 5,
+          "words": 51,
+          "heading": "| Institution | Bausteine | Rolle |"
+        },
+        {
+          "index": 41,
+          "start_line": 237,
+          "end_line": 237,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.2. Tokenisierung: ERC-3643 RWA"
+        },
+        {
+          "index": 42,
+          "start_line": 239,
+          "end_line": 242,
+          "lines": 4,
+          "words": 17,
+          "heading": "- **Verträge:** `OpenComplianceRWAToken`, `ERC3643CompliantRWA` + `SimpleIdentityRegistry`."
+        },
+        {
+          "index": 43,
+          "start_line": 244,
+          "end_line": 244,
+          "lines": 1,
+          "words": 4,
+          "heading": "## B.3. Blockchain-Dev-Netz: Hyperledger Besu + Blockscout"
+        },
+        {
+          "index": 44,
+          "start_line": 246,
+          "end_line": 248,
+          "lines": 3,
+          "words": 17,
+          "heading": "- **docker-compose:** `deploy/besu-dev-network/docker-compose.yml`."
+        },
+        {
+          "index": 45,
+          "start_line": 250,
+          "end_line": 250,
+          "lines": 1,
+          "words": 6,
+          "heading": "## B.4. ISO 20022 → FINOS CDM → Besu Settlement Bridge"
+        },
+        {
+          "index": 46,
+          "start_line": 252,
+          "end_line": 254,
+          "lines": 3,
+          "words": 18,
+          "heading": "- **Python-Modul:** `src/compliance/open_compliance/iso20022_bridge.py`."
+        },
+        {
+          "index": 47,
+          "start_line": 256,
+          "end_line": 256,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.5. Orchestrierung: Hyperledger Cacti"
+        },
+        {
+          "index": 48,
+          "start_line": 258,
+          "end_line": 259,
+          "lines": 2,
+          "words": 6,
+          "heading": "- **Brücke:** `CactiSupplyChainBridge` — orchestriert Cross-Chain-/Cross-Ledger-"
+        },
+        {
+          "index": 49,
+          "start_line": 261,
+          "end_line": 261,
+          "lines": 1,
+          "words": 1,
+          "heading": "## B.6. 3-Säulen-Compliance-Trust-Engine"
+        },
+        {
+          "index": 50,
+          "start_line": 263,
+          "end_line": 267,
+          "lines": 5,
+          "words": 25,
+          "heading": "| Säule | Technologie | Funktion |"
+        },
+        {
+          "index": 51,
+          "start_line": 269,
+          "end_line": 269,
+          "lines": 1,
+          "words": 1,
+          "heading": "## B.7. UniversalComplianceTrustEngine"
+        },
+        {
+          "index": 52,
+          "start_line": 271,
+          "end_line": 273,
+          "lines": 3,
+          "words": 17,
+          "heading": "- **eIDAS 2.0 ZK-KYC:** Zero-Knowledge-KYC über eIDAS 2.0."
+        },
+        {
+          "index": 53,
+          "start_line": 275,
+          "end_line": 275,
+          "lines": 1,
+          "words": 4,
+          "heading": "## B.8. Open Supply Game Changer"
+        },
+        {
+          "index": 54,
+          "start_line": 277,
+          "end_line": 281,
+          "lines": 5,
+          "words": 18,
+          "heading": "- **4 Säulen** + `OpenSupplyGameChangerEngine`."
+        },
+        {
+          "index": 55,
+          "start_line": 283,
+          "end_line": 283,
+          "lines": 1,
+          "words": 2,
+          "heading": "## B.9. Marketplace & Trademark"
+        },
+        {
+          "index": 56,
+          "start_line": 285,
+          "end_line": 287,
+          "lines": 3,
+          "words": 9,
+          "heading": "- **`IntegratedTradeEngine`:** EUIPO/WIPO-Prüfungen, `pacs.008`-Generierung."
+        },
+        {
+          "index": 57,
+          "start_line": 289,
+          "end_line": 289,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.10. Open Source Jurisdiction"
+        },
+        {
+          "index": 58,
+          "start_line": 291,
+          "end_line": 293,
+          "lines": 3,
+          "words": 19,
+          "heading": "- **`OpenSourceJurisdictionEngine`:** GS1 Digital Link, DCSA eBL v2/v3, W3C-VC-Hash."
+        },
+        {
+          "index": 59,
+          "start_line": 295,
+          "end_line": 295,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.11. Multi-Jurisdiction Engine (200+ Jurisdiktionen)"
+        },
+        {
+          "index": 60,
+          "start_line": 297,
+          "end_line": 302,
+          "lines": 6,
+          "words": 30,
+          "heading": "- **Interface:** `IJurisdictionModule`; **Module:** `EU_DE`, `US_NY`, `SG`."
+        },
+        {
+          "index": 61,
+          "start_line": 304,
+          "end_line": 304,
+          "lines": 1,
+          "words": 5,
+          "heading": "## B.12. OPA Rego Policy: `trade_compliance.rego`"
+        },
+        {
+          "index": 62,
+          "start_line": 306,
+          "end_line": 309,
+          "lines": 4,
+          "words": 18,
+          "heading": "- **Package:** `supplychain.compliance`; **Rego v1** (`import rego.v1`)."
+        },
+        {
+          "index": 63,
+          "start_line": 311,
+          "end_line": 311,
+          "lines": 1,
+          "words": 2,
+          "heading": "## B.13. AnonCreds ZK-Predicate-Verifikation"
+        },
+        {
+          "index": 64,
+          "start_line": 313,
+          "end_line": 314,
+          "lines": 2,
+          "words": 4,
+          "heading": "- **`AnonCredsZkService`:** CL-Signatur-Suite."
+        },
+        {
+          "index": 65,
+          "start_line": 316,
+          "end_line": 316,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.14. RWA-Supply-Chain-Settlement: `RwaSupplyChainSettlement.sol`"
+        },
+        {
+          "index": 66,
+          "start_line": 318,
+          "end_line": 318,
+          "lines": 1,
+          "words": 4,
+          "heading": "- **Escrow** + **ecrecover**-verifizierte Pipeline-Settlement."
+        },
+        {
+          "index": 67,
+          "start_line": 320,
+          "end_line": 320,
+          "lines": 1,
+          "words": 1,
+          "heading": "## B.15. End-to-End-Integrationstest"
+        },
+        {
+          "index": 68,
+          "start_line": 322,
+          "end_line": 322,
+          "lines": 1,
+          "words": 8,
+          "heading": "- Vollständiger Test: `pacs.008` → CDM → Besu → Settlement → Trust Receipt."
+        },
+        {
+          "index": 69,
+          "start_line": 324,
+          "end_line": 324,
+          "lines": 1,
+          "words": 3,
+          "heading": "## B.16. URL-/Repository-Tabelle (Auszug)"
+        },
+        {
+          "index": 70,
+          "start_line": 326,
+          "end_line": 342,
+          "lines": 17,
+          "words": 70,
+          "heading": "| Baustein | Quelle |"
+        },
+        {
+          "index": 71,
+          "start_line": 344,
+          "end_line": 344,
+          "lines": 1,
+          "words": 2,
+          "heading": "## B.17. „Iceberg\"-Architektur-Metapher"
+        },
+        {
+          "index": 72,
+          "start_line": 346,
+          "end_line": 349,
+          "lines": 4,
+          "words": 24,
+          "heading": "- **Über Wasser:** API, UI, Compliance-Gates."
+        },
+        {
+          "index": 73,
+          "start_line": 351,
+          "end_line": 351,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 74,
+          "start_line": 353,
+          "end_line": 353,
+          "lines": 1,
+          "words": 5,
+          "heading": "# TEIL C — README-Design-Module (Quelle: „GitHub - Design\")"
+        },
+        {
+          "index": 75,
+          "start_line": 355,
+          "end_line": 355,
+          "lines": 1,
+          "words": 10,
+          "heading": "> **Ziel:** Das README wird zu einer interaktiven, visuell reichen Zentrale."
+        },
+        {
+          "index": 76,
+          "start_line": 357,
+          "end_line": 357,
+          "lines": 1,
+          "words": 8,
+          "heading": "## C.1. Module (alle im `README.md` / `docs/github/08` umgesetzt)"
+        },
+        {
+          "index": 77,
+          "start_line": 359,
+          "end_line": 371,
+          "lines": 13,
+          "words": 58,
+          "heading": "| Modul | Inhalt |"
+        },
+        {
+          "index": 78,
+          "start_line": 373,
+          "end_line": 373,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 79,
+          "start_line": 375,
+          "end_line": 375,
+          "lines": 1,
+          "words": 5,
+          "heading": "# TEIL D — GitHub-Einstellungen (Quelle: „GitHub einstellungen\")"
+        },
+        {
+          "index": 80,
+          "start_line": 377,
+          "end_line": 379,
+          "lines": 3,
+          "words": 15,
+          "heading": "> **Ziel:** Vollständige GitHub-Governance: Branch Protection, CODEOWNERS,"
+        },
+        {
+          "index": 81,
+          "start_line": 381,
+          "end_line": 381,
+          "lines": 1,
+          "words": 3,
+          "heading": "## D.1. Branch Protection & Rulesets"
+        },
+        {
+          "index": 82,
+          "start_line": 383,
+          "end_line": 386,
+          "lines": 4,
+          "words": 29,
+          "heading": "- **Require review from Code Owners**, **Require signed commits**, **Restrict pushes**."
+        },
+        {
+          "index": 83,
+          "start_line": 388,
+          "end_line": 388,
+          "lines": 1,
+          "words": 2,
+          "heading": "## D.2. CODEOWNERS (Monorepo)"
+        },
+        {
+          "index": 84,
+          "start_line": 390,
+          "end_line": 394,
+          "lines": 5,
+          "words": 26,
+          "heading": "- **Last Match Wins**; Standard-Fallback `* @EU-UNION-AI-PACT`."
+        },
+        {
+          "index": 85,
+          "start_line": 396,
+          "end_line": 396,
+          "lines": 1,
+          "words": 3,
+          "heading": "## D.3. Conventional Commits & Commitlint"
+        },
+        {
+          "index": 86,
+          "start_line": 398,
+          "end_line": 401,
+          "lines": 4,
+          "words": 19,
+          "heading": "- **Commitlint** im Root; `@commitlint/config-conventional`."
+        },
+        {
+          "index": 87,
+          "start_line": 403,
+          "end_line": 403,
+          "lines": 1,
+          "words": 4,
+          "heading": "## D.4. Releases: Changesets & Semantic Release"
+        },
+        {
+          "index": 88,
+          "start_line": 405,
+          "end_line": 409,
+          "lines": 5,
+          "words": 24,
+          "heading": "- **Changesets** (empfohlen): PR-basiert, `.changeset/*.md`, `changesets/action`."
+        },
+        {
+          "index": 89,
+          "start_line": 411,
+          "end_line": 411,
+          "lines": 1,
+          "words": 2,
+          "heading": "## D.5. IP- & Patentschutz"
+        },
+        {
+          "index": 90,
+          "start_line": 413,
+          "end_line": 419,
+          "lines": 7,
+          "words": 45,
+          "heading": "- **Dateien:** `LICENSE`/`LICENSE.md`, `PATENT.md`, `NOTICE.md`."
+        },
+        {
+          "index": 91,
+          "start_line": 421,
+          "end_line": 421,
+          "lines": 1,
+          "words": 2,
+          "heading": "## D.6. Supply-Chain-Security (3 Säulen)"
+        },
+        {
+          "index": 92,
+          "start_line": 423,
+          "end_line": 428,
+          "lines": 6,
+          "words": 37,
+          "heading": "1. **Lokale Validierung:** Header, CODEOWNERS, Conventional Commits, Husky."
+        },
+        {
+          "index": 93,
+          "start_line": 430,
+          "end_line": 430,
+          "lines": 1,
+          "words": 4,
+          "heading": "## D.7. Lightning Power-Button (interaktive Komponente)"
+        },
+        {
+          "index": 94,
+          "start_line": 432,
+          "end_line": 434,
+          "lines": 3,
+          "words": 16,
+          "heading": "- React/Tailwind; Web-Audio-Synthesizer (zap/charge/overcharge); Partikel-Physik;"
+        },
+        {
+          "index": 95,
+          "start_line": 436,
+          "end_line": 436,
+          "lines": 1,
+          "words": 5,
+          "heading": "## D.8. MCP-Patent-Bridge (EPO/EUIPO/USPTO/WIPO)"
+        },
+        {
+          "index": 96,
+          "start_line": 438,
+          "end_line": 441,
+          "lines": 4,
+          "words": 25,
+          "heading": "- **MCP-Server** `ip-office-mcp-bridge` (TypeScript, `@modelcontextprotocol/sdk`)."
+        },
+        {
+          "index": 97,
+          "start_line": 443,
+          "end_line": 443,
+          "lines": 1,
+          "words": 2,
+          "heading": "## D.9. Thunder-Config & Verblitzungs-Engine"
+        },
+        {
+          "index": 98,
+          "start_line": 445,
+          "end_line": 449,
+          "lines": 5,
+          "words": 25,
+          "heading": "- **`thunder.config.json`:** `verblitzt`, `verthundert`, `voltageLevel`, `mode`,"
+        },
+        {
+          "index": 99,
+          "start_line": 451,
+          "end_line": 451,
+          "lines": 1,
+          "words": 6,
+          "heading": "## D.10. X-Ray Layer Inspector (Permanent First Mode)"
+        },
+        {
+          "index": 100,
+          "start_line": 453,
+          "end_line": 457,
+          "lines": 5,
+          "words": 21,
+          "heading": "- **Schichten-Durchleuchtung:** LEVEL_0_OWNERSHIP_CORE → LEVEL_1_LEGAL_PATENTS_EIDAS"
+        },
+        {
+          "index": 101,
+          "start_line": 459,
+          "end_line": 459,
+          "lines": 1,
+          "words": 4,
+          "heading": "## D.11. 3-Branch-Pipeline (Production / Security / Test)"
+        },
+        {
+          "index": 102,
+          "start_line": 461,
+          "end_line": 465,
+          "lines": 5,
+          "words": 22,
+          "heading": "- **Ableger:** `production` (immutable), `security-pipeline` (eIDAS + SLSA L3),"
+        },
+        {
+          "index": 103,
+          "start_line": 467,
+          "end_line": 467,
+          "lines": 1,
+          "words": 2,
+          "heading": "## D.12. Sandbox-Constellation (3 Tiers)"
+        },
+        {
+          "index": 104,
+          "start_line": 469,
+          "end_line": 473,
+          "lines": 5,
+          "words": 27,
+          "heading": "- **Tier 1:** HPC/GPU (Proxmox/Scaleway), Bare-Metal."
+        },
+        {
+          "index": 105,
+          "start_line": 475,
+          "end_line": 475,
+          "lines": 1,
+          "words": 3,
+          "heading": "## D.13. Kryptografisches Hash-Manifest (IP-Integrität)"
+        },
+        {
+          "index": 106,
+          "start_line": 477,
+          "end_line": 481,
+          "lines": 5,
+          "words": 22,
+          "heading": "- **`ip-manifest.json`:** SHA-256-Hashes aller Module, Tools, URLs/Endpoints;"
+        },
+        {
+          "index": 107,
+          "start_line": 483,
+          "end_line": 483,
+          "lines": 1,
+          "words": 4,
+          "heading": "## D.14. Staatliches Audit & Sovereign Government"
+        },
+        {
+          "index": 108,
+          "start_line": 485,
+          "end_line": 490,
+          "lines": 6,
+          "words": 33,
+          "heading": "- **Audit-Paket:** `bin/request-state-audit.js` → `dist/state-audit-request.json`."
+        },
+        {
+          "index": 109,
+          "start_line": 492,
+          "end_line": 492,
+          "lines": 1,
+          "words": 3,
+          "heading": "## D.15. Cyberpunk-SVG-Design-System („Cyber Cyphen\")"
+        },
+        {
+          "index": 110,
+          "start_line": 494,
+          "end_line": 496,
+          "lines": 3,
+          "words": 22,
+          "heading": "- **Native SVGs** (keine Binär-Bilder): Neon-Glow, Grid, Scanlines."
+        },
+        {
+          "index": 111,
+          "start_line": 498,
+          "end_line": 498,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 112,
+          "start_line": 500,
+          "end_line": 500,
+          "lines": 1,
+          "words": 6,
+          "heading": "# TEIL E — Anwendung auf dieses Projekt (Ist-Zustand)"
+        },
+        {
+          "index": 113,
+          "start_line": 502,
+          "end_line": 502,
+          "lines": 1,
+          "words": 2,
+          "heading": "## E.1. Bereits angewendet (✅)"
+        },
+        {
+          "index": 114,
+          "start_line": 504,
+          "end_line": 517,
+          "lines": 14,
+          "words": 86,
+          "heading": "| Baustein | Ort im Repo |"
+        },
+        {
+          "index": 115,
+          "start_line": 519,
+          "end_line": 519,
+          "lines": 1,
+          "words": 5,
+          "heading": "## E.2. Neu hinzugefügt durch diesen Masterplan (🆕)"
+        },
+        {
+          "index": 116,
+          "start_line": 521,
+          "end_line": 531,
+          "lines": 11,
+          "words": 47,
+          "heading": "| Baustein | Ort im Repo |"
+        },
+        {
+          "index": 117,
+          "start_line": 533,
+          "end_line": 533,
+          "lines": 1,
+          "words": 4,
+          "heading": "## E.3. Als Dokumentation/Option verbleibend (📄)"
+        },
+        {
+          "index": 118,
+          "start_line": 535,
+          "end_line": 540,
+          "lines": 6,
+          "words": 38,
+          "heading": "| Baustein | Hinweis |"
+        },
+        {
+          "index": 119,
+          "start_line": 542,
+          "end_line": 542,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 120,
+          "start_line": 544,
+          "end_line": 544,
+          "lines": 1,
+          "words": 4,
+          "heading": "# TEIL F — Roadmap & Nächste Schritte"
+        },
+        {
+          "index": 121,
+          "start_line": 546,
+          "end_line": 546,
+          "lines": 1,
+          "words": 3,
+          "heading": "## F.1. Sofort (dieser Plan)"
+        },
+        {
+          "index": 122,
+          "start_line": 548,
+          "end_line": 557,
+          "lines": 10,
+          "words": 41,
+          "heading": "- [x] Masterplan-Dokument (diese Datei)."
+        },
+        {
+          "index": 123,
+          "start_line": 559,
+          "end_line": 559,
+          "lines": 1,
+          "words": 3,
+          "heading": "## F.2. Als Nächstes empfohlen"
+        },
+        {
+          "index": 124,
+          "start_line": 561,
+          "end_line": 571,
+          "lines": 11,
+          "words": 69,
+          "heading": "1. **LAW-Registry in die Produktions-ID einbinden:** `tools/provenance.py` soll"
+        },
+        {
+          "index": 125,
+          "start_line": 573,
+          "end_line": 573,
+          "lines": 1,
+          "words": 2,
+          "heading": "## F.3. Risiken & Gegenmaßnahmen"
+        },
+        {
+          "index": 126,
+          "start_line": 575,
+          "end_line": 581,
+          "lines": 7,
+          "words": 56,
+          "heading": "| Risiko | Gegenmaßnahme |"
+        },
+        {
+          "index": 127,
+          "start_line": 583,
+          "end_line": 583,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 128,
+          "start_line": 585,
+          "end_line": 585,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Anhang: Datei-Map (Gesamt)"
+        },
+        {
+          "index": 129,
+          "start_line": 587,
+          "end_line": 616,
+          "lines": 30,
+          "words": 92,
+          "heading": "```"
+        }
+      ]
+    },
+    {
       "path": "docs/PARTNER_DECOUPLING.md",
       "category": "documentation",
       "suffix": ".md",
@@ -2460649,6 +2462063,945 @@
           "lines": 11020,
           "words": 19623,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/README.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 1472,
+      "lines": 46,
+      "code_lines": 30,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 116,
+      "unique_words": 70,
+      "characters": 1446,
+      "sha256": "fb6a72c0c366705c1a405ce48c440fcec2f0d69608dfaa0b86d40638c5726cc9",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# 📊 Analyse-Dokumentation — Commits, PRs, Branches & Archives"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 8,
+          "heading": "> Ausführliche, **interaktive** Analyse und thematische Kategorisierung (Groups + Funktionsebene)"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 7,
+          "heading": "> aller **269 Commits**, **70 Pull Requests**, **Branches** und **Archives**"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 4,
+          "heading": "> des Repository `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK`."
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 4,
+          "heading": "> Teil der Repository-Dokumentation · EU-UNION-AI-PACT"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 7,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 🗺️ Inhaltslandkarte"
+        },
+        {
+          "index": 8,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details open>"
+        },
+        {
+          "index": 9,
+          "start_line": 18,
+          "end_line": 20,
+          "lines": 3,
+          "words": 22,
+          "heading": "| # | Dokument | Inhalt |"
+        },
+        {
+          "index": 10,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 11,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details open>"
+        },
+        {
+          "index": 12,
+          "start_line": 27,
+          "end_line": 29,
+          "lines": 3,
+          "words": 23,
+          "heading": "| # | Dokument | Inhalt |"
+        },
+        {
+          "index": 13,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 14,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 15,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 📌 Kernzahlen"
+        },
+        {
+          "index": 16,
+          "start_line": 37,
+          "end_line": 44,
+          "lines": 8,
+          "words": 15,
+          "heading": "| Metrik | Wert |"
+        },
+        {
+          "index": 17,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 12,
+          "heading": "> **Keine Daten gelöscht.** Alle Commits, PRs, Branches und Archives bleiben vollständig erhalten."
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/dashboard.html",
+      "category": "documentation",
+      "suffix": ".html",
+      "bytes": 102748,
+      "lines": 234,
+      "code_lines": 219,
+      "blank_lines": 15,
+      "blocks": 16,
+      "words": 9563,
+      "unique_words": 1546,
+      "characters": 102661,
+      "sha256": "b9150207dfc196e4e414c4c266ecc4ececc79d8f103fd34f8cd062da4d44bdb4",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 54,
+          "lines": 54,
+          "words": 472,
+          "heading": "<!DOCTYPE html>"
+        },
+        {
+          "index": 2,
+          "start_line": 56,
+          "end_line": 62,
+          "lines": 7,
+          "words": 60,
+          "heading": "<div class=\"cards\">"
+        },
+        {
+          "index": 3,
+          "start_line": 64,
+          "end_line": 141,
+          "lines": 78,
+          "words": 533,
+          "heading": "<div class=\"grid2\">"
+        },
+        {
+          "index": 4,
+          "start_line": 143,
+          "end_line": 146,
+          "lines": 4,
+          "words": 124,
+          "heading": "<div class=\"grid2\">"
+        },
+        {
+          "index": 5,
+          "start_line": 148,
+          "end_line": 154,
+          "lines": 7,
+          "words": 36,
+          "heading": "<div class=\"panel\">"
+        },
+        {
+          "index": 6,
+          "start_line": 156,
+          "end_line": 164,
+          "lines": 9,
+          "words": 53,
+          "heading": "<div class=\"controls\">"
+        },
+        {
+          "index": 7,
+          "start_line": 166,
+          "end_line": 167,
+          "lines": 2,
+          "words": 12,
+          "heading": "<p class=\"foot\">Generiert aus dem Repository-Zustand · EUU-DP-20261010-B6E665ABB909 · Keine Daten gelöscht · EU-UNION-AI"
+        },
+        {
+          "index": 8,
+          "start_line": 169,
+          "end_line": 175,
+          "lines": 7,
+          "words": 7848,
+          "heading": "<script>"
+        },
+        {
+          "index": 9,
+          "start_line": 177,
+          "end_line": 178,
+          "lines": 2,
+          "words": 21,
+          "heading": "function tag(g){ return `<span class=\"tag\" style=\"background:${GCOLOR[g]||'#888'}\">${GL[g]||g}</span>`;}"
+        },
+        {
+          "index": 10,
+          "start_line": 180,
+          "end_line": 187,
+          "lines": 8,
+          "words": 60,
+          "heading": "function fillFilters(){"
+        },
+        {
+          "index": 11,
+          "start_line": 189,
+          "end_line": 204,
+          "lines": 16,
+          "words": 156,
+          "heading": "function rows(){"
+        },
+        {
+          "index": 12,
+          "start_line": 206,
+          "end_line": 211,
+          "lines": 6,
+          "words": 83,
+          "heading": "function header(){"
+        },
+        {
+          "index": 13,
+          "start_line": 213,
+          "end_line": 218,
+          "lines": 6,
+          "words": 37,
+          "heading": "function render(){"
+        },
+        {
+          "index": 14,
+          "start_line": 220,
+          "end_line": 224,
+          "lines": 5,
+          "words": 13,
+          "heading": "function sync(){"
+        },
+        {
+          "index": 15,
+          "start_line": 226,
+          "end_line": 229,
+          "lines": 4,
+          "words": 50,
+          "heading": "document.querySelectorAll(\".tab\").forEach(t=>{ t.onclick=()=>{ document.querySelectorAll(\".tab\").forEach(x=>x.classList."
+        },
+        {
+          "index": 16,
+          "start_line": 231,
+          "end_line": 234,
+          "lines": 4,
+          "words": 5,
+          "heading": "fillFilters(); render();"
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/kategorisierung.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 50433,
+      "lines": 599,
+      "code_lines": 522,
+      "blank_lines": 77,
+      "blocks": 78,
+      "words": 4562,
+      "unique_words": 1218,
+      "characters": 50317,
+      "sha256": "3c65e244cb677abd6de610c256e80fa492d2185062a0d5abcd7ed9dbb6243ff0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# 📊 Kategorisierung — Commits, PRs, Branches & Archives"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 9,
+          "heading": "> Thematische Analyse aller **269 Commits**, **70 Pull Requests**, **Branches** und **Archives**"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 5,
+          "lines": 1,
+          "words": 5,
+          "heading": "> Repository: `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK` · Provenance `EUU-DP-20261010-B6E665ABB909`"
+        },
+        {
+          "index": 4,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 13,
+          "heading": "> **Interaktive Fassung:** [dashboard.html](dashboard.html) (Filter, Suche, Tabs) · Teil der Repository-Dokumentation · "
+        },
+        {
+          "index": 5,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 6,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 🧭 Funktionsebenen (L0–L6)"
+        },
+        {
+          "index": 7,
+          "start_line": 13,
+          "end_line": 21,
+          "lines": 9,
+          "words": 23,
+          "heading": "| Ebene | Bedeutung |"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 🎯 Thematische Gruppen"
+        },
+        {
+          "index": 9,
+          "start_line": 25,
+          "end_line": 37,
+          "lines": 13,
+          "words": 125,
+          "heading": "| Gruppe | Ebene | Beschreibung |"
+        },
+        {
+          "index": 10,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 📦 Commits nach thematischer Gruppe"
+        },
+        {
+          "index": 11,
+          "start_line": 41,
+          "end_line": 54,
+          "lines": 14,
+          "words": 40,
+          "heading": "| Gruppe | Ebene | Anzahl | Anteil |"
+        },
+        {
+          "index": 12,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 📦 Commits nach Funktionsebene"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 67,
+          "lines": 10,
+          "words": 26,
+          "heading": "| Ebene | Bedeutung | Anzahl | Anteil |"
+        },
+        {
+          "index": 14,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 🔀 Pull Requests nach thematischer Gruppe"
+        },
+        {
+          "index": 15,
+          "start_line": 71,
+          "end_line": 81,
+          "lines": 11,
+          "words": 32,
+          "heading": "| Gruppe | Ebene | Anzahl | Anteil |"
+        },
+        {
+          "index": 16,
+          "start_line": 83,
+          "end_line": 83,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 🔀 Pull Requests nach Funktionsebene"
+        },
+        {
+          "index": 17,
+          "start_line": 85,
+          "end_line": 92,
+          "lines": 8,
+          "words": 21,
+          "heading": "| Ebene | Bedeutung | Anzahl | Anteil |"
+        },
+        {
+          "index": 18,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 2,
+          "heading": "## ✍️ Autoren (Commits)"
+        },
+        {
+          "index": 19,
+          "start_line": 96,
+          "end_line": 104,
+          "lines": 9,
+          "words": 13,
+          "heading": "| Autor | Commits |"
+        },
+        {
+          "index": 20,
+          "start_line": 106,
+          "end_line": 106,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 📋 Alle Commits (nach Gruppe)"
+        },
+        {
+          "index": 21,
+          "start_line": 108,
+          "end_line": 109,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 22,
+          "start_line": 111,
+          "end_line": 183,
+          "lines": 73,
+          "words": 785,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 23,
+          "start_line": 185,
+          "end_line": 185,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 24,
+          "start_line": 187,
+          "end_line": 188,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 25,
+          "start_line": 190,
+          "end_line": 203,
+          "lines": 14,
+          "words": 157,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 26,
+          "start_line": 205,
+          "end_line": 205,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 27,
+          "start_line": 207,
+          "end_line": 208,
+          "lines": 2,
+          "words": 9,
+          "heading": "<details>"
+        },
+        {
+          "index": 28,
+          "start_line": 210,
+          "end_line": 251,
+          "lines": 42,
+          "words": 496,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 29,
+          "start_line": 253,
+          "end_line": 253,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 30,
+          "start_line": 255,
+          "end_line": 256,
+          "lines": 2,
+          "words": 8,
+          "heading": "<details>"
+        },
+        {
+          "index": 31,
+          "start_line": 258,
+          "end_line": 295,
+          "lines": 38,
+          "words": 418,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 32,
+          "start_line": 297,
+          "end_line": 297,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 33,
+          "start_line": 299,
+          "end_line": 300,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 34,
+          "start_line": 302,
+          "end_line": 313,
+          "lines": 12,
+          "words": 158,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 35,
+          "start_line": 315,
+          "end_line": 315,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 36,
+          "start_line": 317,
+          "end_line": 318,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 37,
+          "start_line": 320,
+          "end_line": 330,
+          "lines": 11,
+          "words": 93,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 38,
+          "start_line": 332,
+          "end_line": 332,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 39,
+          "start_line": 334,
+          "end_line": 335,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 40,
+          "start_line": 337,
+          "end_line": 352,
+          "lines": 16,
+          "words": 188,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 41,
+          "start_line": 354,
+          "end_line": 354,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 42,
+          "start_line": 356,
+          "end_line": 357,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 43,
+          "start_line": 359,
+          "end_line": 366,
+          "lines": 8,
+          "words": 83,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 44,
+          "start_line": 368,
+          "end_line": 368,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 45,
+          "start_line": 370,
+          "end_line": 371,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 46,
+          "start_line": 373,
+          "end_line": 381,
+          "lines": 9,
+          "words": 90,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 47,
+          "start_line": 383,
+          "end_line": 383,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 48,
+          "start_line": 385,
+          "end_line": 386,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 49,
+          "start_line": 388,
+          "end_line": 452,
+          "lines": 65,
+          "words": 646,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 50,
+          "start_line": 454,
+          "end_line": 454,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 51,
+          "start_line": 456,
+          "end_line": 457,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details>"
+        },
+        {
+          "index": 52,
+          "start_line": 459,
+          "end_line": 461,
+          "lines": 3,
+          "words": 7,
+          "heading": "| SHA | Datum | Autor | Subject |"
+        },
+        {
+          "index": 53,
+          "start_line": 463,
+          "end_line": 463,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 54,
+          "start_line": 465,
+          "end_line": 465,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 📋 Alle Pull Requests (nach Gruppe)"
+        },
+        {
+          "index": 55,
+          "start_line": 467,
+          "end_line": 468,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 56,
+          "start_line": 470,
+          "end_line": 487,
+          "lines": 18,
+          "words": 267,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 57,
+          "start_line": 489,
+          "end_line": 489,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 58,
+          "start_line": 491,
+          "end_line": 492,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 59,
+          "start_line": 494,
+          "end_line": 499,
+          "lines": 6,
+          "words": 72,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 60,
+          "start_line": 501,
+          "end_line": 501,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 61,
+          "start_line": 503,
+          "end_line": 504,
+          "lines": 2,
+          "words": 9,
+          "heading": "<details>"
+        },
+        {
+          "index": 62,
+          "start_line": 506,
+          "end_line": 513,
+          "lines": 8,
+          "words": 102,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 63,
+          "start_line": 515,
+          "end_line": 515,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 64,
+          "start_line": 517,
+          "end_line": 518,
+          "lines": 2,
+          "words": 8,
+          "heading": "<details>"
+        },
+        {
+          "index": 65,
+          "start_line": 520,
+          "end_line": 537,
+          "lines": 18,
+          "words": 244,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 66,
+          "start_line": 539,
+          "end_line": 539,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 67,
+          "start_line": 541,
+          "end_line": 542,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 68,
+          "start_line": 544,
+          "end_line": 570,
+          "lines": 27,
+          "words": 193,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 69,
+          "start_line": 572,
+          "end_line": 572,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 70,
+          "start_line": 574,
+          "end_line": 575,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 71,
+          "start_line": 577,
+          "end_line": 579,
+          "lines": 3,
+          "words": 21,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 72,
+          "start_line": 581,
+          "end_line": 581,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 73,
+          "start_line": 583,
+          "end_line": 584,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 74,
+          "start_line": 586,
+          "end_line": 588,
+          "lines": 3,
+          "words": 20,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 75,
+          "start_line": 590,
+          "end_line": 590,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 76,
+          "start_line": 592,
+          "end_line": 593,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 77,
+          "start_line": 595,
+          "end_line": 597,
+          "lines": 3,
+          "words": 21,
+          "heading": "| PR | Status | Titel | Head | Author | Merged |"
+        },
+        {
+          "index": 78,
+          "start_line": 599,
+          "end_line": 599,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
         }
       ]
     },
@@ -2483929,7 +2486282,7 @@
       "words": 172,
       "unique_words": 53,
       "characters": 2947,
-      "sha256": "4d4cf1ce0d75b3125de8e59cecf47c407f56ad3d6afa69cccf03c48d6a8ff6c4",
+      "sha256": "08c74e87507d634ec81a4be4cc2e48512f2278e55ead0a6f5313d849dd4845b6",
       "binary": false,
       "block_index": [
         {
@@ -2490995,6 +2493348,536 @@
           "lines": 56,
           "words": 118,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "legal/CODEX_LAW.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 4354,
+      "lines": 89,
+      "code_lines": 64,
+      "blank_lines": 25,
+      "blocks": 26,
+      "words": 492,
+      "unique_words": 257,
+      "characters": 4275,
+      "sha256": "f9520ec770a621800325ae807ccbbd933621928f3bb75eb79b190f35162a6d8f",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# CODEX_LAW — Gesetz des EU-UNION-AI-PACT (Legal-as-Code)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 14,
+          "lines": 12,
+          "words": 83,
+          "heading": "> **Rechtsnatur:** Dieses Dokument ist das *Gesetz im Code* (Legal-as-Code) des"
+        },
+        {
+          "index": 3,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Präambel"
+        },
+        {
+          "index": 5,
+          "start_line": 20,
+          "end_line": 24,
+          "lines": 5,
+          "words": 41,
+          "heading": "Dieser CODEX regelt die geistigen Eigentumsrechte, das IP-Clearing-Verfahren und die"
+        },
+        {
+          "index": 6,
+          "start_line": 26,
+          "end_line": 26,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 7,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Abschnitt 1 — Allgemeine Bestimmungen"
+        },
+        {
+          "index": 8,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 16,
+          "heading": "**§ 1 Geltungsbereich**"
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 34,
+          "lines": 2,
+          "words": 17,
+          "heading": "**§ 2 Urheberschaft**"
+        },
+        {
+          "index": 10,
+          "start_line": 36,
+          "end_line": 37,
+          "lines": 2,
+          "words": 17,
+          "heading": "**§ 3 Lizenz**"
+        },
+        {
+          "index": 11,
+          "start_line": 39,
+          "end_line": 40,
+          "lines": 2,
+          "words": 19,
+          "heading": "**§ 4 Dateikopf-Header**"
+        },
+        {
+          "index": 12,
+          "start_line": 42,
+          "end_line": 43,
+          "lines": 2,
+          "words": 20,
+          "heading": "**§ 5 Kryptografische Verankerung**"
+        },
+        {
+          "index": 13,
+          "start_line": 45,
+          "end_line": 45,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 14,
+          "start_line": 47,
+          "end_line": 47,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Abschnitt 2 — IP-Clearing-Verfahren"
+        },
+        {
+          "index": 15,
+          "start_line": 49,
+          "end_line": 55,
+          "lines": 7,
+          "words": 86,
+          "heading": "**§ 6 IP-Clearing**"
+        },
+        {
+          "index": 16,
+          "start_line": 57,
+          "end_line": 57,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 17,
+          "start_line": 59,
+          "end_line": 59,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Abschnitt 3 — Streitbeilegung (Med-Arb)"
+        },
+        {
+          "index": 18,
+          "start_line": 61,
+          "end_line": 68,
+          "lines": 8,
+          "words": 95,
+          "heading": "**§ 6a Med-Arb-Klausel**"
+        },
+        {
+          "index": 19,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 20,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Abschnitt 4 — Schlussbestimmungen"
+        },
+        {
+          "index": 21,
+          "start_line": 74,
+          "end_line": 75,
+          "lines": 2,
+          "words": 12,
+          "heading": "**§ 7 Nachweisbarkeit**"
+        },
+        {
+          "index": 22,
+          "start_line": 77,
+          "end_line": 78,
+          "lines": 2,
+          "words": 15,
+          "heading": "**§ 8 Gerichtsdossier**"
+        },
+        {
+          "index": 23,
+          "start_line": 80,
+          "end_line": 81,
+          "lines": 2,
+          "words": 15,
+          "heading": "**§ 9 Trennbarkeit**"
+        },
+        {
+          "index": 24,
+          "start_line": 83,
+          "end_line": 84,
+          "lines": 2,
+          "words": 18,
+          "heading": "**§ 10 Änderungen**"
+        },
+        {
+          "index": 25,
+          "start_line": 86,
+          "end_line": 86,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 26,
+          "start_line": 88,
+          "end_line": 89,
+          "lines": 2,
+          "words": 22,
+          "heading": "*Ende des CODEX. Normative Zeilen sind per `@law`-Tag markiert; der LAW-INDEXER"
+        }
+      ]
+    },
+    {
+      "path": "legal/ZPO_Beweisvorlagen.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 4138,
+      "lines": 125,
+      "code_lines": 90,
+      "blank_lines": 35,
+      "blocks": 36,
+      "words": 400,
+      "unique_words": 167,
+      "characters": 4080,
+      "sha256": "fb750e25be16291a4c0fcf31280f27cba976a15edcd32bdf67af8ae2c83f074c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# ZPO-Beweisvorlagen — Gerichtliche Nutzung des Legal-as-Code-Stands"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 27,
+          "heading": "> **Zweck:** Vorlagen für die gerichtliche Nutzung des kryptografisch verankerten"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 1. Beweisfestigungsverfahren — § 371a ZPO"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 4,
+          "heading": "**Antrag auf vorgerichtliche Beweissicherung**"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 17,
+          "lines": 4,
+          "words": 32,
+          "heading": "Begründung: Der kryptografische Stand des Werks (Merkle-Root"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 20,
+          "heading": "> *Antrag:* Es wird beantragt, den Stand des Werks zum Zeitpunkt"
+        },
+        {
+          "index": 8,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 9,
+          "start_line": 25,
+          "end_line": 25,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Urkundenbeweis — § 371 ZPO"
+        },
+        {
+          "index": 10,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 5,
+          "heading": "**Das PDF/A-3b-Dossier als Urkunde**"
+        },
+        {
+          "index": 11,
+          "start_line": 29,
+          "end_line": 32,
+          "lines": 4,
+          "words": 32,
+          "heading": "Das als `legal_dossier.pdf` überreichte Dossier ist eine Urkunde im Sinne des"
+        },
+        {
+          "index": 12,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 16,
+          "heading": "> *Beweismittel:* `legal_dossier.pdf` (PDF/A-3b) mit Associated Files"
+        },
+        {
+          "index": 13,
+          "start_line": 38,
+          "end_line": 38,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 14,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Vergleich / Beweisantrag — § 402 ZPO"
+        },
+        {
+          "index": 15,
+          "start_line": 42,
+          "end_line": 42,
+          "lines": 1,
+          "words": 4,
+          "heading": "**Beweisantrag auf Urkundenvorlage / Augenschein**"
+        },
+        {
+          "index": 16,
+          "start_line": 44,
+          "end_line": 48,
+          "lines": 5,
+          "words": 37,
+          "heading": "> *Beweisantrag:* Zur Eröffnung des Beweisverfahrens wird beantragt, Beweis"
+        },
+        {
+          "index": 17,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 18,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Urheberrecht — § 10 UrhG"
+        },
+        {
+          "index": 19,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 2,
+          "heading": "**Namensnennungsrecht / Urhebernachweis**"
+        },
+        {
+          "index": 20,
+          "start_line": 56,
+          "end_line": 60,
+          "lines": 5,
+          "words": 29,
+          "heading": "Der Urhebernachweis ergibt sich aus:"
+        },
+        {
+          "index": 21,
+          "start_line": 62,
+          "end_line": 63,
+          "lines": 2,
+          "words": 15,
+          "heading": "> *Nachweis:* Die Urheberschaft steht durch die kryptografische Verankerung"
+        },
+        {
+          "index": 22,
+          "start_line": 65,
+          "end_line": 65,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 23,
+          "start_line": 67,
+          "end_line": 67,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. eIDAS-Zeitstempel — eIDAS Art. 41/42"
+        },
+        {
+          "index": 24,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 3,
+          "heading": "**Qualifizierter elektronischer Zeitstempel**"
+        },
+        {
+          "index": 25,
+          "start_line": 71,
+          "end_line": 74,
+          "lines": 4,
+          "words": 32,
+          "heading": "Der qualifizierte elektronische Zeitstempel gemäß Art. 41/42 eIDAS (RFC 3161)"
+        },
+        {
+          "index": 26,
+          "start_line": 76,
+          "end_line": 78,
+          "lines": 3,
+          "words": 15,
+          "heading": "> *Bewirkung:* Der Zeitstempel belegt, dass der Werkstand (Merkle-Root"
+        },
+        {
+          "index": 27,
+          "start_line": 80,
+          "end_line": 80,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 28,
+          "start_line": 82,
+          "end_line": 82,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Beweisantrag (Muster)"
+        },
+        {
+          "index": 29,
+          "start_line": 84,
+          "end_line": 85,
+          "lines": 2,
+          "words": 1,
+          "heading": "```"
+        },
+        {
+          "index": 30,
+          "start_line": 87,
+          "end_line": 90,
+          "lines": 4,
+          "words": 17,
+          "heading": "Beweisthema:"
+        },
+        {
+          "index": 31,
+          "start_line": 92,
+          "end_line": 96,
+          "lines": 5,
+          "words": 20,
+          "heading": "Beweismittel:"
+        },
+        {
+          "index": 32,
+          "start_line": 98,
+          "end_line": 99,
+          "lines": 2,
+          "words": 5,
+          "heading": "Beweisart:"
+        },
+        {
+          "index": 33,
+          "start_line": 101,
+          "end_line": 105,
+          "lines": 5,
+          "words": 24,
+          "heading": "Begründung:"
+        },
+        {
+          "index": 34,
+          "start_line": 107,
+          "end_line": 107,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 35,
+          "start_line": 109,
+          "end_line": 109,
+          "lines": 1,
+          "words": 5,
+          "heading": "## Anhang: Belegkette (Chain of Evidence)"
+        },
+        {
+          "index": 36,
+          "start_line": 111,
+          "end_line": 125,
+          "lines": 15,
+          "words": 36,
+          "heading": "```"
         }
       ]
     },
@@ -2619118,6 +2622001,249 @@
       ]
     },
     {
+      "path": "src/autowiring/package.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 528,
+      "lines": 23,
+      "code_lines": 23,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 41,
+      "unique_words": 32,
+      "characters": 528,
+      "sha256": "a7236caef3a5a3d52f4f15f4ac5bb46575005e71154591ff8d00d4beade64757",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 23,
+          "lines": 23,
+          "words": 41,
+          "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "src/autowiring/pnpm-lock.yaml",
+      "category": "root",
+      "suffix": ".yaml",
+      "bytes": 1152,
+      "lines": 48,
+      "code_lines": 35,
+      "blank_lines": 13,
+      "blocks": 14,
+      "words": 57,
+      "unique_words": 33,
+      "characters": 1152,
+      "sha256": "bbaa78e75bb85139409a05122a179295d0c0f7d12bfa4c69d66f7a17e5fb4f7f",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 1,
+          "heading": "lockfileVersion: '9.0'"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 5,
+          "heading": "settings:"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 1,
+          "heading": "importers:"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 20,
+          "lines": 12,
+          "words": 12,
+          "heading": ".:"
+        },
+        {
+          "index": 5,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 1,
+          "heading": "packages:"
+        },
+        {
+          "index": 6,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 10,
+          "heading": "'@types/node@22.20.5':"
+        },
+        {
+          "index": 7,
+          "start_line": 27,
+          "end_line": 30,
+          "lines": 4,
+          "words": 9,
+          "heading": "typescript@5.9.3:"
+        },
+        {
+          "index": 8,
+          "start_line": 32,
+          "end_line": 33,
+          "lines": 2,
+          "words": 5,
+          "heading": "undici-types@6.21.0:"
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 36,
+          "lines": 2,
+          "words": 5,
+          "heading": "zod@3.25.76:"
+        },
+        {
+          "index": 10,
+          "start_line": 38,
+          "end_line": 38,
+          "lines": 1,
+          "words": 1,
+          "heading": "snapshots:"
+        },
+        {
+          "index": 11,
+          "start_line": 40,
+          "end_line": 42,
+          "lines": 3,
+          "words": 4,
+          "heading": "'@types/node@22.20.5':"
+        },
+        {
+          "index": 12,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 1,
+          "heading": "typescript@5.9.3: {}"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 1,
+          "heading": "undici-types@6.21.0: {}"
+        },
+        {
+          "index": 14,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 1,
+          "heading": "zod@3.25.76: {}"
+        }
+      ]
+    },
+    {
+      "path": "src/autowiring/src/engine.ts",
+      "category": "root",
+      "suffix": ".ts",
+      "bytes": 5874,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "0e6ef6708ec8c7ac25470b0af06856aae2c2e93ee06882a9edefc9798ee7de03",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "src/autowiring/src/fallbacks.ts",
+      "category": "root",
+      "suffix": ".ts",
+      "bytes": 3034,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "aa3e1fcd02e1bc4d9f8c7033b8228d352aa248f12ee1729f201a13080733eb82",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "src/autowiring/src/index.ts",
+      "category": "root",
+      "suffix": ".ts",
+      "bytes": 610,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "eb9d6d2a6f98491c75ef91f438dc1dd9936dc587e0873b46d2d377b78d8df950",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "src/autowiring/src/types.ts",
+      "category": "root",
+      "suffix": ".ts",
+      "bytes": 1612,
+      "lines": 0,
+      "code_lines": 0,
+      "blank_lines": 0,
+      "blocks": 0,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 0,
+      "sha256": "01484de3d81855eb048e1772955c14fd6811ce015156aed9048985d7c8ec564a",
+      "binary": true,
+      "block_index": []
+    },
+    {
+      "path": "src/autowiring/tsconfig.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 347,
+      "lines": 16,
+      "code_lines": 16,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 25,
+      "unique_words": 18,
+      "characters": 347,
+      "sha256": "b63c2613ceb296c1593e27a80058c4564a5b4b3393493649e6ecf6557abac1cc",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 16,
+          "lines": 16,
+          "words": 25,
+          "heading": "{"
+        }
+      ]
+    },
+    {
       "path": "src/chain_of_custody/__init__.py",
       "category": "root",
       "suffix": ".py",
@@ -2646858,15 +2649984,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4813,
-      "lines": 118,
-      "code_lines": 109,
+      "bytes": 5335,
+      "lines": 124,
+      "code_lines": 115,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 473,
-      "unique_words": 230,
-      "characters": 4810,
-      "sha256": "9d8d2f439c0618ec17e4be527cf6630e7ac8ca5112ec5d7ad957737474270967",
+      "words": 519,
+      "unique_words": 244,
+      "characters": 5332,
+      "sha256": "9a150f1b9d05e8cf1ea1425384cedd787ef98b44e440b6a525d0541256f24fe0",
       "binary": false,
       "block_index": [
         {
@@ -2646896,31 +2650022,31 @@
         {
           "index": 4,
           "start_line": 17,
-          "end_line": 70,
-          "lines": 54,
-          "words": 253,
+          "end_line": 76,
+          "lines": 60,
+          "words": 299,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 73,
-          "end_line": 97,
+          "start_line": 79,
+          "end_line": 103,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 100,
-          "end_line": 114,
+          "start_line": 106,
+          "end_line": 120,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 117,
-          "end_line": 118,
+          "start_line": 123,
+          "end_line": 124,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2647181,6 +2650307,239 @@
           "end_line": 98,
           "lines": 2,
           "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/generate_legal_pdf.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 10032,
+      "lines": 259,
+      "code_lines": 223,
+      "blank_lines": 36,
+      "blocks": 27,
+      "words": 1064,
+      "unique_words": 321,
+      "characters": 9992,
+      "sha256": "7f4b616f8b215e09826a58ede908f17ec76c3da9ddbc4081bba418332b99f29a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": 9,
+          "words": 37,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 11,
+          "heading": "The dossier bundles everything a court or auditor needs in one document:"
+        },
+        {
+          "index": 3,
+          "start_line": 13,
+          "end_line": 18,
+          "lines": 6,
+          "words": 45,
+          "heading": "1. Title page with production identity (``PRODUCTION_ID.json``) and the"
+        },
+        {
+          "index": 4,
+          "start_line": 20,
+          "end_line": 24,
+          "lines": 5,
+          "words": 47,
+          "heading": "With ``weasyprint`` + ``pikepdf`` installed the output is a **PDF/A-3b**"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 9,
+          "heading": "Usage:"
+        },
+        {
+          "index": 6,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 7,
+          "start_line": 32,
+          "end_line": 38,
+          "lines": 7,
+          "words": 21,
+          "heading": "import argparse"
+        },
+        {
+          "index": 8,
+          "start_line": 40,
+          "end_line": 44,
+          "lines": 5,
+          "words": 4,
+          "heading": "__all__ = ["
+        },
+        {
+          "index": 9,
+          "start_line": 46,
+          "end_line": 51,
+          "lines": 6,
+          "words": 23,
+          "heading": "STATUTE = \"legal/CODEX_LAW.md\""
+        },
+        {
+          "index": 10,
+          "start_line": 54,
+          "end_line": 56,
+          "lines": 3,
+          "words": 10,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 11,
+          "start_line": 58,
+          "end_line": 67,
+          "lines": 10,
+          "words": 21,
+          "heading": "production_id: str"
+        },
+        {
+          "index": 12,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 19,
+          "heading": "def _read(root: Path, rel: str) -> str:"
+        },
+        {
+          "index": 13,
+          "start_line": 75,
+          "end_line": 95,
+          "lines": 21,
+          "words": 110,
+          "heading": "def build_dossier(root: Path) -> DossierData:"
+        },
+        {
+          "index": 14,
+          "start_line": 98,
+          "end_line": 105,
+          "lines": 8,
+          "words": 43,
+          "heading": "def _toggle(text: str, marker: str, open_tag: str, close_tag: str) -> str:"
+        },
+        {
+          "index": 15,
+          "start_line": 108,
+          "end_line": 127,
+          "lines": 20,
+          "words": 84,
+          "heading": "def _md_to_html(md: str) -> str:"
+        },
+        {
+          "index": 16,
+          "start_line": 130,
+          "end_line": 178,
+          "lines": 49,
+          "words": 233,
+          "heading": "def _build_html(d: DossierData) -> str:"
+        },
+        {
+          "index": 17,
+          "start_line": 181,
+          "end_line": 183,
+          "lines": 3,
+          "words": 20,
+          "heading": "def _write_pdfa(out: Path, html_str: str, d: DossierData) -> None:"
+        },
+        {
+          "index": 18,
+          "start_line": 185,
+          "end_line": 186,
+          "lines": 2,
+          "words": 11,
+          "heading": "HTML(string=html_str).write_pdf(str(out), pdf_variant=\"pdf/a-3b\")"
+        },
+        {
+          "index": 19,
+          "start_line": 188,
+          "end_line": 191,
+          "lines": 4,
+          "words": 32,
+          "heading": "with pikepdf.open(str(out), allow_overwriting_input=True) as pdf:"
+        },
+        {
+          "index": 20,
+          "start_line": 194,
+          "end_line": 199,
+          "lines": 6,
+          "words": 41,
+          "heading": "def _write_pdf_fallback(out: Path, d: DossierData) -> None:"
+        },
+        {
+          "index": 21,
+          "start_line": 201,
+          "end_line": 222,
+          "lines": 22,
+          "words": 104,
+          "heading": "styles = getSampleStyleSheet()"
+        },
+        {
+          "index": 22,
+          "start_line": 225,
+          "end_line": 229,
+          "lines": 5,
+          "words": 37,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 23,
+          "start_line": 231,
+          "end_line": 236,
+          "lines": 6,
+          "words": 16,
+          "heading": "root = Path(args.root).resolve()"
+        },
+        {
+          "index": 24,
+          "start_line": 238,
+          "end_line": 240,
+          "lines": 3,
+          "words": 14,
+          "heading": "out = root / args.out"
+        },
+        {
+          "index": 25,
+          "start_line": 242,
+          "end_line": 249,
+          "lines": 8,
+          "words": 39,
+          "heading": "try:"
+        },
+        {
+          "index": 26,
+          "start_line": 251,
+          "end_line": 255,
+          "lines": 5,
+          "words": 23,
+          "heading": "size_kb = out.stat().st_size / 1024"
+        },
+        {
+          "index": 27,
+          "start_line": 258,
+          "end_line": 259,
+          "lines": 2,
+          "words": 6,
           "heading": "if __name__ == \"__main__\":"
         }
       ]
@@ -2647829,18 +2651188,484 @@
       ]
     },
     {
+      "path": "tools/ip_clearing.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 7911,
+      "lines": 221,
+      "code_lines": 186,
+      "blank_lines": 35,
+      "blocks": 27,
+      "words": 843,
+      "unique_words": 227,
+      "characters": 7897,
+      "sha256": "6de6d093e18bb7a2e46fd92e8bd127d100e1164120ebc44fe0b0fd42d0fc288a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": 9,
+          "words": 38,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 11,
+          "end_line": 16,
+          "lines": 6,
+          "words": 50,
+          "heading": "Every suspected third-party intellectual-property finding (code, text, model"
+        },
+        {
+          "index": 3,
+          "start_line": 18,
+          "end_line": 19,
+          "lines": 2,
+          "words": 23,
+          "heading": "The CI workflow ``clearing-gate.yml`` runs ``verify`` and blocks the merge"
+        },
+        {
+          "index": 4,
+          "start_line": 21,
+          "end_line": 26,
+          "lines": 6,
+          "words": 32,
+          "heading": "Usage:"
+        },
+        {
+          "index": 5,
+          "start_line": 28,
+          "end_line": 28,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 6,
+          "start_line": 30,
+          "end_line": 36,
+          "lines": 7,
+          "words": 22,
+          "heading": "import argparse"
+        },
+        {
+          "index": 7,
+          "start_line": 38,
+          "end_line": 44,
+          "lines": 7,
+          "words": 6,
+          "heading": "__all__ = ["
+        },
+        {
+          "index": 8,
+          "start_line": 46,
+          "end_line": 49,
+          "lines": 4,
+          "words": 14,
+          "heading": "SCHEMA_VERSION = \"1.0\""
+        },
+        {
+          "index": 9,
+          "start_line": 52,
+          "end_line": 54,
+          "lines": 3,
+          "words": 9,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 10,
+          "start_line": 56,
+          "end_line": 64,
+          "lines": 9,
+          "words": 23,
+          "heading": "case_id: str"
+        },
+        {
+          "index": 11,
+          "start_line": 67,
+          "end_line": 68,
+          "lines": 2,
+          "words": 13,
+          "heading": "def _now() -> str:"
+        },
+        {
+          "index": 12,
+          "start_line": 71,
+          "end_line": 72,
+          "lines": 2,
+          "words": 13,
+          "heading": "def _case_path(root: Path, case_id: str) -> Path:"
+        },
+        {
+          "index": 13,
+          "start_line": 75,
+          "end_line": 101,
+          "lines": 27,
+          "words": 97,
+          "heading": "def build_case("
+        },
+        {
+          "index": 14,
+          "start_line": 104,
+          "end_line": 126,
+          "lines": 23,
+          "words": 84,
+          "heading": "def load_cases(root: Path) -> list[ClearingCase]:"
+        },
+        {
+          "index": 15,
+          "start_line": 129,
+          "end_line": 144,
+          "lines": 16,
+          "words": 86,
+          "heading": "def _close_case(root: Path, case_id: str, resolution: str, note: str) -> ClearingCase:"
+        },
+        {
+          "index": 16,
+          "start_line": 147,
+          "end_line": 155,
+          "lines": 9,
+          "words": 30,
+          "heading": "def _print_table(cases: list[ClearingCase]) -> None:"
+        },
+        {
+          "index": 17,
+          "start_line": 158,
+          "end_line": 161,
+          "lines": 4,
+          "words": 30,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 18,
+          "start_line": 163,
+          "end_line": 167,
+          "lines": 5,
+          "words": 51,
+          "heading": "p_open = sub.add_parser(\"open\", help=\"Open a new clearing case.\")"
+        },
+        {
+          "index": 19,
+          "start_line": 169,
+          "end_line": 170,
+          "lines": 2,
+          "words": 20,
+          "heading": "p_list = sub.add_parser(\"list\", help=\"List all clearing cases.\")"
+        },
+        {
+          "index": 20,
+          "start_line": 172,
+          "end_line": 175,
+          "lines": 4,
+          "words": 31,
+          "heading": "p_close = sub.add_parser(\"close\", help=\"Close a case with a resolution.\")"
+        },
+        {
+          "index": 21,
+          "start_line": 177,
+          "end_line": 177,
+          "lines": 1,
+          "words": 11,
+          "heading": "sub.add_parser(\"verify\", help=\"Exit non-zero if any OPEN case exists.\")"
+        },
+        {
+          "index": 22,
+          "start_line": 179,
+          "end_line": 180,
+          "lines": 2,
+          "words": 9,
+          "heading": "args = parser.parse_args(argv)"
+        },
+        {
+          "index": 23,
+          "start_line": 182,
+          "end_line": 188,
+          "lines": 7,
+          "words": 37,
+          "heading": "if args.command == \"open\":"
+        },
+        {
+          "index": 24,
+          "start_line": 190,
+          "end_line": 196,
+          "lines": 7,
+          "words": 24,
+          "heading": "if args.command == \"list\":"
+        },
+        {
+          "index": 25,
+          "start_line": 198,
+          "end_line": 205,
+          "lines": 8,
+          "words": 30,
+          "heading": "if args.command == \"close\":"
+        },
+        {
+          "index": 26,
+          "start_line": 207,
+          "end_line": 217,
+          "lines": 11,
+          "words": 50,
+          "heading": "# verify"
+        },
+        {
+          "index": 27,
+          "start_line": 220,
+          "end_line": 221,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/law_tracer.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 7375,
+      "lines": 215,
+      "code_lines": 179,
+      "blank_lines": 36,
+      "blocks": 27,
+      "words": 795,
+      "unique_words": 253,
+      "characters": 7357,
+      "sha256": "2c26444c39d0a145d1458c9c999eda3b382c633163fc47be4da9f108484353b3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": 9,
+          "words": 37,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 11,
+          "end_line": 14,
+          "lines": 4,
+          "words": 35,
+          "heading": "The statute lives in ``legal/CODEX_LAW.md``.  Every normative line carries a"
+        },
+        {
+          "index": 3,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 48,
+          "heading": "For each tagged line a SHA-256 hash is computed over the normative text (the"
+        },
+        {
+          "index": 4,
+          "start_line": 21,
+          "end_line": 24,
+          "lines": 4,
+          "words": 29,
+          "heading": "Usage:"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 29,
+          "lines": 4,
+          "words": 32,
+          "heading": "Outputs ``dist/law-registry.json`` with per-line hashes, the Merkle root and a"
+        },
+        {
+          "index": 6,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 7,
+          "start_line": 33,
+          "end_line": 40,
+          "lines": 8,
+          "words": 24,
+          "heading": "import argparse"
+        },
+        {
+          "index": 8,
+          "start_line": 42,
+          "end_line": 48,
+          "lines": 7,
+          "words": 6,
+          "heading": "__all__ = ["
+        },
+        {
+          "index": 9,
+          "start_line": 50,
+          "end_line": 52,
+          "lines": 3,
+          "words": 18,
+          "heading": "# Domain separation so law hashes never collide with provenance hashes."
+        },
+        {
+          "index": 10,
+          "start_line": 54,
+          "end_line": 56,
+          "lines": 3,
+          "words": 9,
+          "heading": "SCHEMA_VERSION = \"1.0\""
+        },
+        {
+          "index": 11,
+          "start_line": 58,
+          "end_line": 60,
+          "lines": 3,
+          "words": 18,
+          "heading": "# Trailing tag: ``@law <article> <status>``.  Article may contain ``§``,"
+        },
+        {
+          "index": 12,
+          "start_line": 63,
+          "end_line": 65,
+          "lines": 3,
+          "words": 11,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 13,
+          "start_line": 67,
+          "end_line": 72,
+          "lines": 6,
+          "words": 12,
+          "heading": "file: str"
+        },
+        {
+          "index": 14,
+          "start_line": 75,
+          "end_line": 77,
+          "lines": 3,
+          "words": 15,
+          "heading": "@dataclass(frozen=True)"
+        },
+        {
+          "index": 15,
+          "start_line": 79,
+          "end_line": 84,
+          "lines": 6,
+          "words": 14,
+          "heading": "schema_version: str"
+        },
+        {
+          "index": 16,
+          "start_line": 87,
+          "end_line": 91,
+          "lines": 5,
+          "words": 19,
+          "heading": "def _line_hash(text: str) -> str:"
+        },
+        {
+          "index": 17,
+          "start_line": 94,
+          "end_line": 110,
+          "lines": 17,
+          "words": 67,
+          "heading": "def merkle_root(leaves: list[bytes]) -> str:"
+        },
+        {
+          "index": 18,
+          "start_line": 113,
+          "end_line": 136,
+          "lines": 24,
+          "words": 74,
+          "heading": "def _parse_statute(path: Path, root: Path) -> list[LawLine]:"
+        },
+        {
+          "index": 19,
+          "start_line": 139,
+          "end_line": 154,
+          "lines": 16,
+          "words": 80,
+          "heading": "def build_registry(root: Path) -> LawRegistry:"
+        },
+        {
+          "index": 20,
+          "start_line": 157,
+          "end_line": 161,
+          "lines": 5,
+          "words": 22,
+          "heading": "def _content(registry: LawRegistry) -> dict:"
+        },
+        {
+          "index": 21,
+          "start_line": 164,
+          "end_line": 169,
+          "lines": 6,
+          "words": 32,
+          "heading": "def _write_registry(root: Path, registry: LawRegistry) -> Path:"
+        },
+        {
+          "index": 22,
+          "start_line": 172,
+          "end_line": 177,
+          "lines": 6,
+          "words": 49,
+          "heading": "def main(argv: list[str] | None = None) -> int:"
+        },
+        {
+          "index": 23,
+          "start_line": 179,
+          "end_line": 180,
+          "lines": 2,
+          "words": 8,
+          "heading": "root = Path(args.root).resolve()"
+        },
+        {
+          "index": 24,
+          "start_line": 182,
+          "end_line": 190,
+          "lines": 9,
+          "words": 32,
+          "heading": "if args.verify is not None:"
+        },
+        {
+          "index": 25,
+          "start_line": 192,
+          "end_line": 205,
+          "lines": 14,
+          "words": 70,
+          "heading": "if args.check:"
+        },
+        {
+          "index": 26,
+          "start_line": 207,
+          "end_line": 211,
+          "lines": 5,
+          "words": 24,
+          "heading": "out = _write_registry(root, registry)"
+        },
+        {
+          "index": 27,
+          "start_line": 214,
+          "end_line": 215,
+          "lines": 2,
+          "words": 6,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
       "path": "tools/provenance.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 12642,
-      "lines": 363,
-      "code_lines": 314,
+      "bytes": 12735,
+      "lines": 365,
+      "code_lines": 316,
       "blank_lines": 49,
       "blocks": 36,
-      "words": 1256,
-      "unique_words": 372,
-      "characters": 12633,
-      "sha256": "2d40a473633617e95aa2958a97ffc07552623c254a4da6622ac97466112222e1",
+      "words": 1265,
+      "unique_words": 377,
+      "characters": 12726,
+      "sha256": "93654cc70d69afff70478396da711e100ff7919242e71c49ecdf44302473c05a",
       "binary": false,
       "block_index": [
         {
@@ -2647918,215 +2651743,215 @@
         {
           "index": 10,
           "start_line": 50,
-          "end_line": 66,
-          "lines": 17,
-          "words": 35,
+          "end_line": 68,
+          "lines": 19,
+          "words": 44,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 11,
-          "start_line": 68,
-          "end_line": 76,
+          "start_line": 70,
+          "end_line": 78,
           "lines": 9,
           "words": 32,
           "heading": "# Generated artefacts that embed the result of this tool are excluded from the"
         },
         {
           "index": 12,
-          "start_line": 78,
-          "end_line": 80,
+          "start_line": 80,
+          "end_line": 82,
           "lines": 3,
           "words": 15,
           "heading": "UUID_NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, \"https://eu-union-ai-pact.eu/provenance\")"
         },
         {
           "index": 13,
-          "start_line": 83,
-          "end_line": 85,
+          "start_line": 85,
+          "end_line": 87,
           "lines": 3,
           "words": 14,
           "heading": "@dataclass(frozen=True)"
         },
         {
           "index": 14,
-          "start_line": 87,
-          "end_line": 106,
+          "start_line": 89,
+          "end_line": 108,
           "lines": 20,
           "words": 90,
           "heading": "author: str = \"Daniel Pohl\""
         },
         {
           "index": 15,
-          "start_line": 109,
-          "end_line": 111,
+          "start_line": 111,
+          "end_line": 113,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 16,
-          "start_line": 113,
-          "end_line": 115,
+          "start_line": 115,
+          "end_line": 117,
           "lines": 3,
           "words": 6,
           "heading": "path: str"
         },
         {
           "index": 17,
-          "start_line": 118,
-          "end_line": 120,
+          "start_line": 120,
+          "end_line": 122,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 18,
-          "start_line": 122,
-          "end_line": 130,
+          "start_line": 124,
+          "end_line": 132,
           "lines": 9,
           "words": 22,
           "heading": "production_id: str"
         },
         {
           "index": 19,
-          "start_line": 133,
-          "end_line": 134,
+          "start_line": 135,
+          "end_line": 136,
           "lines": 2,
           "words": 16,
           "heading": "def _gitignored_files(root: Path) -> frozenset[str]:"
         },
         {
           "index": 20,
-          "start_line": 136,
-          "end_line": 151,
+          "start_line": 138,
+          "end_line": 153,
           "lines": 16,
           "words": 71,
           "heading": "Uses ``git ls-files --ignored --exclude-standard -o`` so that test"
         },
         {
           "index": 21,
-          "start_line": 154,
-          "end_line": 168,
+          "start_line": 156,
+          "end_line": 170,
           "lines": 15,
           "words": 53,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 22,
-          "start_line": 171,
-          "end_line": 177,
+          "start_line": 173,
+          "end_line": 179,
           "lines": 7,
           "words": 27,
           "heading": "def _leaf(path: str, payload: bytes) -> bytes:"
         },
         {
           "index": 23,
-          "start_line": 180,
-          "end_line": 196,
+          "start_line": 182,
+          "end_line": 198,
           "lines": 17,
           "words": 70,
           "heading": "def merkle_root(leaves: list[bytes]) -> str:"
         },
         {
           "index": 24,
-          "start_line": 199,
-          "end_line": 214,
+          "start_line": 201,
+          "end_line": 216,
           "lines": 16,
           "words": 61,
           "heading": "def build_provenance(root: Path, produced_on: date | None = None) -> Provenance:"
         },
         {
           "index": 25,
-          "start_line": 216,
-          "end_line": 228,
+          "start_line": 218,
+          "end_line": 230,
           "lines": 13,
           "words": 43,
           "heading": "root_hash = merkle_root(leaves)"
         },
         {
           "index": 26,
-          "start_line": 231,
-          "end_line": 243,
+          "start_line": 233,
+          "end_line": 245,
           "lines": 13,
           "words": 44,
           "heading": "def _identity_payload(record: Provenance) -> str:"
         },
         {
           "index": 27,
-          "start_line": 246,
-          "end_line": 252,
+          "start_line": 248,
+          "end_line": 254,
           "lines": 7,
           "words": 27,
           "heading": "def _manifest_payload(record: Provenance) -> str:"
         },
         {
           "index": 28,
-          "start_line": 255,
-          "end_line": 295,
+          "start_line": 257,
+          "end_line": 297,
           "lines": 41,
           "words": 166,
           "heading": "def _markdown(record: Provenance) -> str:"
         },
         {
           "index": 29,
-          "start_line": 298,
-          "end_line": 303,
+          "start_line": 300,
+          "end_line": 305,
           "lines": 6,
           "words": 32,
           "heading": "def _verify(root: Path) -> int:"
         },
         {
           "index": 30,
-          "start_line": 305,
-          "end_line": 307,
+          "start_line": 307,
+          "end_line": 309,
           "lines": 3,
           "words": 18,
           "heading": "committed = json.loads(identity_path.read_text(encoding=\"utf-8\"))"
         },
         {
           "index": 31,
-          "start_line": 309,
-          "end_line": 326,
+          "start_line": 311,
+          "end_line": 328,
           "lines": 18,
           "words": 80,
           "heading": "if current.merkle_root != committed[\"merkle_root\"]:"
         },
         {
           "index": 32,
-          "start_line": 328,
-          "end_line": 330,
+          "start_line": 330,
+          "end_line": 332,
           "lines": 3,
           "words": 13,
           "heading": "print(\"provenance verified: {}\".format(current.production_id))"
         },
         {
           "index": 33,
-          "start_line": 333,
-          "end_line": 344,
+          "start_line": 335,
+          "end_line": 346,
           "lines": 12,
           "words": 55,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 34,
-          "start_line": 346,
-          "end_line": 347,
+          "start_line": 348,
+          "end_line": 349,
           "lines": 2,
           "words": 6,
           "heading": "if args.verify:"
         },
         {
           "index": 35,
-          "start_line": 349,
-          "end_line": 359,
+          "start_line": 351,
+          "end_line": 361,
           "lines": 11,
           "words": 67,
           "heading": "produced_on = date.fromisoformat(args.date) if args.date else None"
         },
         {
           "index": 36,
-          "start_line": 362,
-          "end_line": 363,
+          "start_line": 364,
+          "end_line": 365,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

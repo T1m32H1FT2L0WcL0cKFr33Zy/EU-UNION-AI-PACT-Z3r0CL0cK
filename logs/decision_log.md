@@ -133,3 +133,25 @@ Last updated: 2026-10-10T09:53:13+01:00.
      10039 files hashed) for the tree rebased onto the advanced origin/main.
      The HCR-FA core anchor is unchanged (core root 0bdad2e658a84f3c…)
      because no protected core path was touched.
+
+12. **Merge all remaining branches: Legal-as-Code + Zero-Fails quality pass (2026-10-10)**
+   - Merged `eu-union-ai-pact-masterplan-apply` (c4afee1, Legal-as-Code
+     masterplan): `legal/CODEX_LAW.md` + `ZPO_Beweisvorlagen.md`,
+     `tools/law_tracer.py` / `ip_clearing.py` / `generate_legal_pdf.py`,
+     CI workflows `verify-laws.yml` / `clearing-gate.yml` /
+     `generate-dossier.yml`, `src/autowiring` TypeScript engine,
+     `docs/MASTERPLAN_GITHUB_SETUP.md`.
+   - Merged `eu-union-ai-pact-silver-goggles` (6ca3d9c, Zero-Fails quality
+     pass): ruff check/format, mypy union-attr fixes, non-ambiguous
+     variable names, decouple-check allowlist union.
+   - Conflict resolution: kept main's IP headers, decision-log entries
+     8-11, and regenerated files; took the union of decouple-check
+     allowlists (analytics + sibling-repos + archives/website/
+     open_compliance dirs); kept both `logs/` and `dist/` in the
+     provenance `EXCLUDED_DIRS`.
+   - The merge touched the protected core path `tools/provenance.py`
+     (added `dist/` to `EXCLUDED_DIRS`), so the HCR-FA core reference
+     anchor was regenerated (new core merkle root
+     396c288bd706c91281f80b1ce94240024b9d4789e38af773bcb2dd48faef1bab),
+     per REFERENCE_ANCHOR.md section 3.4.
+   - Regenerated docs index + provenance manifest for the merged tree.

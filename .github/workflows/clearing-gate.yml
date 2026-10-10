@@ -1,0 +1,47 @@
+# IP-Clearing Gate (CODEX_LAW § 6, see legal/CODEX_LAW.md).
+#
+# Every suspected third-party IP finding is quarantined as a case under
+# dist/clearing_cases/ (tools/ip_clearing.py). While any case is OPEN, this
+# gate fails and the merge is blocked — no release may ship uncleared
+# material.
+
+name: clearing-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  clearing-gate:
+    name: IP-Clearing gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify no open clearing cases
+        run: python tools/ip_clearing.py verify
+
+      - name: List all cases (informational)
+        if: always()
+        run: python tools/ip_clearing.py list
+
+  # Aggregation job for branch protection (same pattern as quality-gate.yml).
+  all-checks-passed:
+    name: "IP Clearing: All Checks Passed"
+    needs: [clearing-gate]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify clearing gate passed
+        run: |
+          if [ "${{ needs.clearing-gate.result }}" != "success" ]; then
+            echo "::error::IP clearing gate failed (result: ${{ needs.clearing-gate.result }})"
+            exit 1
+          fi
+          echo "IP clearing gate passed."
