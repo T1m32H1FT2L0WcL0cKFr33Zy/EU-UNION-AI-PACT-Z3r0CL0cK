@@ -1,102 +1,63 @@
 # ==============================================================================
-# CODEOWNERS — EU-UNION-AI-PACT / Z3r0CL0cK
-#
-# Path-based ownership for review routing. The global fallback owner is the
-# repository owner; category sections document the intended responsibility
-# split. On a free private plan, ownership is enforced via user handles
-# (team-based ownership requires GitHub Pro).
+# CODEOWNERS — EU Union AI Pact (Z3r0CL0cK)
+# ==============================================================================
+# Themenbasierte Zuständigkeiten (Last Match Wins).
+# Bei Pull Requests werden die zugeordneten Owner automatisch als Reviewer
+# vorgeschlagen. Die Durchsetzung ("Require review from Code Owners") erfolgt
+# über Branch Protection Rules / Rulesets — siehe
+# docs/GITHUB_BRANCH_PROTECTION.md (erfordert GitHub Pro oder öffentliches Repo).
 # ==============================================================================
 
-# ------------------------------------------------------------------------------
-# GLOBAL FALLBACK — everything not matched below
-# ------------------------------------------------------------------------------
-*                                       @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# GLOBAL FALLBACK
+# ==============================================================================
+# Alle Dateien, die unten nicht explizit geregelt sind, gehen an den Core-Owner.
+* @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# INFRASTRUCTURE & CI/CD (highest sensitivity — gates the whole repo)
-# ------------------------------------------------------------------------------
-/.github/                                @T1m32H1FT2L0WcL0cKFr33Zy
-/.github/workflows/                      @T1m32H1FT2L0WcL0cKFr33Zy
-/pyproject.toml                          @T1m32H1FT2L0WcL0cKFr33Zy
-/Makefile                                @T1m32H1FT2L0WcL0cKFr33Zy
-/Dockerfile*                             @T1m32H1FT2L0WcL0cKFr33Zy
-/docker-compose*.yml                     @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Infrastruktur & CI/CD
+# ==============================================================================
+/.github/                     @EU-UNION-AI-PACT
+/scripts/                     @EU-UNION-AI-PACT
+/deploy/                      @EU-UNION-AI-PACT
+/deploy_complete/             @EU-UNION-AI-PACT
+Dockerfile                    @EU-UNION-AI-PACT
+*.dockerfile                  @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# SECURITY & COMPLIANCE (governance core — protected paths)
-# ------------------------------------------------------------------------------
-/SYSTEM_CONSTITUTION.md                  @T1m32H1FT2L0WcL0cKFr33Zy
-/SOP_DEEP_RESEARCH.md                    @T1m32H1FT2L0WcL0cKFr33Zy
-/src/compliance/                         @T1m32H1FT2L0WcL0cKFr33Zy
-/src/audit/                              @T1m32H1FT2L0WcL0cKFr33Zy
-/src/chain_of_custody/                   @T1m32H1FT2L0WcL0cKFr33Zy
-/src/mesh/                               @T1m32H1FT2L0WcL0cKFr33Zy
-/tools/provenance.py                     @T1m32H1FT2L0WcL0cKFr33Zy
-/tools/anchor_check.py                   @T1m32H1FT2L0WcL0cKFr33Zy
-/tools/health_check.py                   @T1m32H1FT2L0WcL0cKFr33Zy
-/tools/decouple_check.py                 @T1m32H1FT2L0WcL0cKFr33Zy
-/PRODUCTION_ID.json                      @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Sicherheit & Compliance (höchste Sicherheitsstufe)
+# ==============================================================================
+/src/compliance/              @EU-UNION-AI-PACT
+/src/mesh/                    @EU-UNION-AI-PACT
+/tools/                       @EU-UNION-AI-PACT
+PRODUCTION_ID.json            @EU-UNION-AI-PACT
+PATENT.md                     @EU-UNION-AI-PACT
+LICENSE                       @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# FINANCE CORE (regulated data pipe)
-# ------------------------------------------------------------------------------
-/src/finance/                            @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Finance Core & Skill Fabric
+# ==============================================================================
+/src/finance/                 @EU-UNION-AI-PACT
+/src/audit/                   @EU-UNION-AI-PACT
+/mcp/                         @EU-UNION-AI-PACT
+/proof_tool/                  @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# AGENTIC GRID & ORCHESTRATION
-# ------------------------------------------------------------------------------
-/src/agentic_grid/                       @T1m32H1FT2L0WcL0cKFr33Zy
-/src/ai_skill_fabric/                    @T1m32H1FT2L0WcL0cKFr33Zy
-/src/intent_to_production/               @T1m32H1FT2L0WcL0cKFr33Zy
-/src/spatial_state_machine/              @T1m32H1FT2L0WcL0cKFr33Zy
-/mcp/                                    @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Tests & Qualitätssicherung
+# ==============================================================================
+/tests/                       @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# DEPLOYMENT & INFRASTRUCTURE
-# ------------------------------------------------------------------------------
-/src/deploy_agent/                       @T1m32H1FT2L0WcL0cKFr33Zy
-/src/datacenter/                         @T1m32H1FT2L0WcL0cKFr33Zy
-/src/exascale/                           @T1m32H1FT2L0WcL0cKFr33Zy
-/src/arch_pipeline/                      @T1m32H1FT2L0WcL0cKFr33Zy
-/deploy/                                 @T1m32H1FT2L0WcL0cKFr33Zy
-/deploy_complete/                        @T1m32H1FT2L0WcL0cKFr33Zy
-/scripts/                                @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Dokumentation & Governance
+# ==============================================================================
+/docs/                        @EU-UNION-AI-PACT
+*.md                          @EU-UNION-AI-PACT
 
-# ------------------------------------------------------------------------------
-# PROOF TOOLS & REFERENCE IMPLEMENTATIONS
-# ------------------------------------------------------------------------------
-/src/syncflow/                           @T1m32H1FT2L0WcL0cKFr33Zy
-/src/tinkerbell_proof/                   @T1m32H1FT2L0WcL0cKFr33Zy
-/src/tinkerbell_reference/               @T1m32H1FT2L0WcL0cKFr33Zy
-/src/xgraph_video/                       @T1m32H1FT2L0WcL0cKFr33Zy
-/src/htktc/                              @T1m32H1FT2L0WcL0cKFr33Zy
-/proof_tool/                             @T1m32H1FT2L0WcL0cKFr33Zy
-/freezy-cloud/                           @T1m32H1FT2L0WcL0cKFr33Zy
-
-# ------------------------------------------------------------------------------
-# VEREDIELUNG (refinement architecture) & RESEARCH
-# ------------------------------------------------------------------------------
-/src/veredelung/                         @T1m32H1FT2L0WcL0cKFr33Zy
-/src/research/                           @T1m32H1FT2L0WcL0cKFr33Zy
-/research/                               @T1m32H1FT2L0WcL0cKFr33Zy
-/catalog/                                @T1m32H1FT2L0WcL0cKFr33Zy
-
-# ------------------------------------------------------------------------------
-# DOCUMENTATION, INDEX & PROVENANCE (generated artefacts)
-# ------------------------------------------------------------------------------
-/docs/                                   @T1m32H1FT2L0WcL0cKFr33Zy
-/README.md                               @T1m32H1FT2L0WcL0cKFr33Zy
-/PATENT.md                               @T1m32H1FT2L0WcL0cKFr33Zy
-/LICENSE                                 @T1m32H1FT2L0WcL0cKFr33Zy
-/sbom.json                               @T1m32H1FT2L0WcL0cKFr33Zy
-
-# ------------------------------------------------------------------------------
-# TESTS & WEBSITE
-# ------------------------------------------------------------------------------
-/tests/                                  @T1m32H1FT2L0WcL0cKFr33Zy
-/website/                                @T1m32H1FT2L0WcL0cKFr33Zy
-
-# ------------------------------------------------------------------------------
-# ARCHIVES (immutable — read-only intent)
-# ------------------------------------------------------------------------------
-/archives/                               @T1m32H1FT2L0WcL0cKFr33Zy
+# ==============================================================================
+# KATEGORIE: Archive & Research (historische Aufzeichnungen)
+# ==============================================================================
+/archives/                    @EU-UNION-AI-PACT
+/research/                    @EU-UNION-AI-PACT
+/catalog/                     @EU-UNION-AI-PACT
+/freezy-cloud/                @EU-UNION-AI-PACT
+/website/                     @EU-UNION-AI-PACT
