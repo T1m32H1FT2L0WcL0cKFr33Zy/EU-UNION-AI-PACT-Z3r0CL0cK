@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-CBD72AF562D2",
-  "merkle_root": "cbd72af562d2eb9eff8ef2521d9b6608006816553970ba551250a056da94b357",
+  "production_id": "EUU-DP-20261010-9AD8E03FDBAD",
+  "merkle_root": "9ad8e03fdbadd7ff214a1973f2e1488f7659dc6df12aad245b27fb116d2134c6",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 1857,
-      "sha256": "1ad605dfaba1cedf09380fd1495f714f035b01c8e5ea8115483eeed3c35b04dc"
+      "bytes": 2432,
+      "sha256": "7bc67801033ac659cd470ca9d4e95944aaf2059d2b4b9e5e608373e6beaf4992"
     },
     {
       "path": ".github/workflows/clearance-check.yml",
@@ -173,11 +173,6 @@
       "sha256": "bbe8894d3c8ca4313624eee6a0d56f7cbbf477538cd913f46d41a5dccf0033bc"
     },
     {
-      "path": "<3LICENSE",
-      "bytes": 20105,
-      "sha256": "155eaa9bae5fa1aead698e2d7404cce57317cd52cf44439eb2eda205939287ac"
-    },
-    {
       "path": "CONSOLIDATION.md",
       "bytes": 5070,
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
@@ -206,6 +201,11 @@
       "path": "PATENTS.md",
       "bytes": 565,
       "sha256": "5e57d5a9f650d66ccce5a129cc9ddb83d3883f874d6cc724714115d4de0c3959"
+    },
+    {
+      "path": "PROTECTION-DECLARATION.md",
+      "bytes": 20105,
+      "sha256": "155eaa9bae5fa1aead698e2d7404cce57317cd52cf44439eb2eda205939287ac"
     },
     {
       "path": "README.md",
@@ -1638,11 +1638,6 @@
       "sha256": "1f57872370aa1cdaa967348287e9476d4b582998779ab22e3386036b3f9b1c20"
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/<3LICENSE",
-      "bytes": 19979,
-      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad"
-    },
-    {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/CONSOLIDATION.md",
       "bytes": 3064,
       "sha256": "579634229a574f948bece475a434426ef7335c27d99190ac3a4f41b03b14cb90"
@@ -1946,6 +1941,11 @@
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/docs/zeptar_semantic_registry.json",
       "bytes": 93314,
       "sha256": "132f9f089dd9e32fdfc967fa031db43de5ebe7a0372fb9a94fc338dee0d79622"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/lt_3LICENSE",
+      "bytes": 19979,
+      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad"
     },
     {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/pyproject.toml",
@@ -6578,11 +6578,6 @@
       "sha256": "fb26b6411d58ea4485f588c2021ad6f555bfd55c6e73c567a0f7599d8ae1beac"
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/<3",
-      "bytes": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
-    },
-    {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/EU-UNION-COMLINCE-main.code-workspace",
       "bytes": 1040,
       "sha256": "cdb1c36e19a9853dd398cebb449fa46e9bc9245b4792a583de199dcafaaff1b8"
@@ -7481,6 +7476,11 @@
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/frontend/yarn.lock",
       "bytes": 617918,
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304"
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/lt_3",
+      "bytes": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
     },
     {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/memory/.gitkeep",
@@ -12173,7 +12173,7 @@
       "sha256": "af8880fc5829699a5f80f3520b960c989a0bfa8041e3aeef9ae9fbf45453b83d"
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/<3",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/lt_3",
       "bytes": 3,
       "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
     },
@@ -16208,12 +16208,12 @@
       "sha256": "02231583bc4e302baf4426b6eb0d010c6e2e1ec88321934ff105699dac502e52"
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-|L|C|L|-.code-workspace",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-_L_C_L_-.code-workspace",
       "bytes": 258,
       "sha256": "d1234bfa9f481b1273392353dbefa42c52c4d0257a2f2df8bf2b728e5c5e68c2"
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-|L|C|L|-.sln",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-_L_C_L_-.sln",
       "bytes": 1626,
       "sha256": "051ea34f21154046b31449c78986b2d3ac101fafcc7abaa4ec2e8a968a213b09"
     },
@@ -25628,11 +25628,6 @@
       "sha256": "cf158285f1d6c08765258d991ab4bc7d554a9f8a46a790332dd00d99cf450640"
     },
     {
-      "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/<3",
-      "bytes": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
-    },
-    {
       "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/EU-UNION-COMLINCE-main.code-workspace",
       "bytes": 1040,
       "sha256": "cdb1c36e19a9853dd398cebb449fa46e9bc9245b4792a583de199dcafaaff1b8"
@@ -26451,6 +26446,11 @@
       "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/frontend/yarn.lock",
       "bytes": 617918,
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304"
+    },
+    {
+      "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/lt_3",
+      "bytes": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
     },
     {
       "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/memory/.gitkeep",
@@ -32993,7 +32993,7 @@
       "sha256": "038e2828fdacae893b9110f71476d6ea036a5b7d4a88f9421f44750b75f6a1d1"
     },
     {
-      "path": "archives/sibling_zips/WeAre-TrusTed-ThrusT-x4T2xRu2s2__HostArmLenZ/Verified via WIPO PROOF. Digital Fingerprint stored on Blockchain (OriginStamp).\"",
+      "path": "archives/sibling_zips/WeAre-TrusTed-ThrusT-x4T2xRu2s2__HostArmLenZ/Verified via WIPO PROOF. Digital Fingerprint stored on Blockchain (OriginStamp).",
       "bytes": 9337,
       "sha256": "d36b16e197e6d2e1ecab1f9a4d7f0b15495efdcbf1a5946ad0cb9fbf7d73b032"
     },
@@ -34688,12 +34688,12 @@
       "sha256": "aa114c532ca6a1166acf66ec0fef0fa133cb0bf2cafb2513e4c35aece87c4d6a"
     },
     {
-      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__BEAMMEUP---SCORRY---BECNHMARK-LEARNING-TECH-INNOVATION/§ WorldWide Since ®|© 2026 🄯 ℠ † We|Trusted. ‡ Since •",
+      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__BEAMMEUP---SCORRY---BECNHMARK-LEARNING-TECH-INNOVATION/§ WorldWide Since ®_© 2026 🄯 ℠ † We_Trusted. ‡ Since •",
       "bytes": 32622,
       "sha256": "687fcf8d075dd271e4900c22f5c9227e5f12d5adc33a5faded1f256cf0ba6130"
     },
     {
-      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/<3",
+      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/lt_3",
       "bytes": 3,
       "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
     },
@@ -38923,11 +38923,6 @@
       "sha256": "fb26b6411d58ea4485f588c2021ad6f555bfd55c6e73c567a0f7599d8ae1beac"
     },
     {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/<3",
-      "bytes": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
-    },
-    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/EU-UNION-COMLINCE-main.code-workspace",
       "bytes": 1040,
       "sha256": "cdb1c36e19a9853dd398cebb449fa46e9bc9245b4792a583de199dcafaaff1b8"
@@ -39828,6 +39823,11 @@
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304"
     },
     {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/lt_3",
+      "bytes": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
+    },
+    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/memory/.gitkeep",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -39936,11 +39936,6 @@
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/.gitignore",
       "bytes": 1399,
       "sha256": "cf158285f1d6c08765258d991ab4bc7d554a9f8a46a790332dd00d99cf450640"
-    },
-    {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/<3",
-      "bytes": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
     },
     {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/EU-UNION-COMLINCE-main.code-workspace",
@@ -40763,6 +40758,11 @@
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304"
     },
     {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/lt_3",
+      "bytes": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488"
+    },
+    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/memory/.gitkeep",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -41433,11 +41433,6 @@
       "sha256": "b283e316a47ad01f026b7cce81331c70559189383aafa5729d6c83d6fe9f7b2a"
     },
     {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/<3LICENSE",
-      "bytes": 19979,
-      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad"
-    },
-    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/CONSOLIDATION.md",
       "bytes": 3064,
       "sha256": "579634229a574f948bece475a434426ef7335c27d99190ac3a4f41b03b14cb90"
@@ -41746,6 +41741,11 @@
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/docs/zeptar_semantic_registry.json",
       "bytes": 93314,
       "sha256": "132f9f089dd9e32fdfc967fa031db43de5ebe7a0372fb9a94fc338dee0d79622"
+    },
+    {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/lt_3LICENSE",
+      "bytes": 19979,
+      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad"
     },
     {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/pyproject.toml",
@@ -47589,8 +47589,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677187,
-      "sha256": "a9f347c3efa8c884f7c7629d0a037fff16602db42ba23bd406215891f6ef77fc"
+      "bytes": 1677217,
+      "sha256": "eb12612fbead0ad9af40e38954f3e7f09b88be491f279150aee7bed6f8bf4158"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47789,8 +47789,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74441330,
-      "sha256": "05094c4060b137310e991729f57027302e99ae300c48449bdb3083c8debd0ef7"
+      "bytes": 74441360,
+      "sha256": "11ef2bb2fadcd365204f5d1b0f2c9270ddb223d715909b935a973f2c2b787540"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",

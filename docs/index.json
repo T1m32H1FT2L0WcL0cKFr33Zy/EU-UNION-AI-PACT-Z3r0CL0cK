@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10031,
   "binary_files": 5542,
-  "lines": 1920193,
-  "code_lines": 1579879,
+  "lines": 1920205,
+  "code_lines": 1579891,
   "blank_lines": 340314,
   "blocks": 310542,
-  "words": 19068676,
-  "characters": 261763182,
-  "bytes": 972049568,
+  "words": 19068733,
+  "characters": 261763757,
+  "bytes": 972050143,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 314,
-      "lines": 153890,
+      "lines": 153902,
       "blocks": 11449,
-      "words": 680996,
-      "bytes": 8770260
+      "words": 681053,
+      "bytes": 8770835
     },
     "documentation": {
       "files": 85,
@@ -147,11 +147,11 @@
       "bytes": 29607496
     },
     ".md": {
-      "files": 910,
-      "lines": 310997,
-      "blocks": 85848,
-      "words": 1650039,
-      "bytes": 15879998
+      "files": 911,
+      "lines": 311263,
+      "blocks": 85971,
+      "words": 1652245,
+      "bytes": 15900103
     },
     ".py": {
       "files": 1218,
@@ -161,11 +161,11 @@
       "bytes": 8165469
     },
     "<none>": {
-      "files": 599,
-      "lines": 94708,
-      "blocks": 30986,
-      "words": 9049014,
-      "bytes": 211566866
+      "files": 598,
+      "lines": 94442,
+      "blocks": 30863,
+      "words": 9046808,
+      "bytes": 211546761
     },
     ".yaml": {
       "files": 51,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4677,
+      "lines": 4689,
       "blocks": 558,
-      "words": 13123,
-      "bytes": 146735
+      "words": 13180,
+      "bytes": 147310
     },
     ".toml": {
       "files": 85,
@@ -650,7 +650,7 @@
       "words": 0,
       "bytes": 179004
     },
-    ".\"": {
+    ".": {
       "files": 1,
       "lines": 0,
       "blocks": 0,
@@ -866,7 +866,7 @@
     ],
     [
       "npm",
-      77532
+      77528
     ],
     [
       "true",
@@ -922,7 +922,7 @@
     ],
     [
       "node",
-      56555
+      56554
     ],
     [
       "sha256",
@@ -1038,7 +1038,7 @@
     ],
     [
       "ist",
-      37358
+      37360
     ],
     [
       "taskr",
@@ -1947,61 +1947,61 @@
       "path": ".github/workflows/ci.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1857,
-      "lines": 59,
-      "code_lines": 54,
+      "bytes": 2432,
+      "lines": 71,
+      "code_lines": 66,
       "blank_lines": 5,
       "blocks": 6,
-      "words": 157,
-      "unique_words": 80,
-      "characters": 1856,
-      "sha256": "1ad605dfaba1cedf09380fd1495f714f035b01c8e5ea8115483eeed3c35b04dc",
+      "words": 214,
+      "unique_words": 108,
+      "characters": 2431,
+      "sha256": "7bc67801033ac659cd470ca9d4e95944aaf2059d2b4b9e5e608373e6beaf4992",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 5,
-          "lines": 5,
-          "words": 17,
+          "end_line": 10,
+          "lines": 10,
+          "words": 54,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 7,
-          "end_line": 9,
+          "start_line": 12,
+          "end_line": 14,
           "lines": 3,
           "words": 5,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 11,
-          "end_line": 27,
-          "lines": 17,
-          "words": 42,
+          "start_line": 16,
+          "end_line": 31,
+          "lines": 16,
+          "words": 40,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 29,
-          "end_line": 35,
-          "lines": 7,
-          "words": 19,
+          "start_line": 33,
+          "end_line": 43,
+          "lines": 11,
+          "words": 29,
           "heading": "# --- KATEGORIE: UNIT & INTEGRATION TESTS ---"
         },
         {
           "index": 5,
-          "start_line": 37,
-          "end_line": 44,
-          "lines": 8,
-          "words": 23,
+          "start_line": 45,
+          "end_line": 56,
+          "lines": 12,
+          "words": 35,
           "heading": "# --- KATEGORIE: SECURITY & LINTING ---"
         },
         {
           "index": 6,
-          "start_line": 46,
-          "end_line": 59,
+          "start_line": 58,
+          "end_line": 71,
           "lines": 14,
           "words": 51,
           "heading": "# --- THEMENBASIERTER SAMMEL-CHECK FÜR DIE BRANCH PROTECTION ---"
@@ -3599,9 +3599,423 @@
       ]
     },
     {
-      "path": "<3LICENSE",
+      "path": "CONSOLIDATION.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 5070,
+      "lines": 89,
+      "code_lines": 76,
+      "blank_lines": 13,
+      "blocks": 14,
+      "words": 441,
+      "unique_words": 254,
+      "characters": 5028,
+      "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Consolidation — Finance Systems Compliance"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 6,
+          "lines": 4,
+          "words": 43,
+          "heading": "This project is the **single bundled result** of one parent Devin session and its"
+        },
+        {
+          "index": 3,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Source sessions"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 24,
+          "lines": 15,
+          "words": 129,
+          "heading": "| Session | Title | Contribution bundled here |"
+        },
+        {
+          "index": 5,
+          "start_line": 26,
+          "end_line": 29,
+          "lines": 4,
+          "words": 37,
+          "heading": "Two child sessions (`77d9e2ce…`, `e787fa67…`) were blocked in their original runs by a"
+        },
+        {
+          "index": 6,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 4,
+          "heading": "## What changed during consolidation"
+        },
+        {
+          "index": 7,
+          "start_line": 33,
+          "end_line": 40,
+          "lines": 8,
+          "words": 70,
+          "heading": "- Adopted the most complete master tree (`Finance_Systems_Compliance_master.zip`) as the base."
+        },
+        {
+          "index": 8,
+          "start_line": 42,
+          "end_line": 42,
+          "lines": 1,
+          "words": 4,
+          "heading": "## Archived sibling repositories (sTarLighTsMoveMenTzWorldBankEyes)"
+        },
+        {
+          "index": 9,
+          "start_line": 44,
+          "end_line": 46,
+          "lines": 3,
+          "words": 19,
+          "heading": "On 2026-10-09 the following 16 repositories from the `sTarLighTsMoveMenTzWorldBankEyes`"
+        },
+        {
+          "index": 10,
+          "start_line": 48,
+          "end_line": 65,
+          "lines": 18,
+          "words": 22,
+          "heading": "| Repository | Files | Size |"
+        },
+        {
+          "index": 11,
+          "start_line": 67,
+          "end_line": 67,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Wave 2 (same day, 21:15 MESZ)"
+        },
+        {
+          "index": 12,
+          "start_line": 69,
+          "end_line": 78,
+          "lines": 10,
+          "words": 62,
+          "heading": "A second wave archived **104 further repositories** from 6 organisations"
+        },
+        {
+          "index": 13,
+          "start_line": 80,
+          "end_line": 80,
+          "lines": 1,
+          "words": 4,
+          "heading": "## Quality gate (all green)"
+        },
+        {
+          "index": 14,
+          "start_line": 82,
+          "end_line": 89,
+          "lines": 8,
+          "words": 37,
+          "heading": "```"
+        }
+      ]
+    },
+    {
+      "path": "LICENSE",
       "category": "root",
       "suffix": "<none>",
+      "bytes": 599,
+      "lines": 12,
+      "code_lines": 9,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 82,
+      "unique_words": 57,
+      "characters": 599,
+      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 9,
+          "heading": "Copyright (c) 2026 Daniel Pohl / EU-UNION AI Pact. All Rights Reserved."
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 23,
+          "heading": "This source code and all associated intellectual property are proprietary"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 10,
+          "lines": 4,
+          "words": 43,
+          "heading": "The EU-UNION AI Pact software stack, including its architecture, algorithms,"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 7,
+          "heading": "For licensing inquiries, contact the repository owner."
+        }
+      ]
+    },
+    {
+      "path": "LICENSE.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 1246,
+      "lines": 27,
+      "code_lines": 21,
+      "blank_lines": 6,
+      "blocks": 6,
+      "words": 154,
+      "unique_words": 92,
+      "characters": 1246,
+      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "# ALL RIGHTS RESERVED - EXCLUSIVE SOLE USE LICENSE"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 6,
+          "heading": "Copyright (c) 2026 Daniel Pohl. All Rights Reserved."
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 8,
+          "lines": 4,
+          "words": 26,
+          "heading": "## 1. Ownership & Intellectual Property"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 16,
+          "lines": 7,
+          "words": 58,
+          "heading": "## 2. Absolute Restriction on Usage"
+        },
+        {
+          "index": 5,
+          "start_line": 18,
+          "end_line": 20,
+          "lines": 3,
+          "words": 19,
+          "heading": "## 3. Authorized Exception"
+        },
+        {
+          "index": 6,
+          "start_line": 22,
+          "end_line": 26,
+          "lines": 5,
+          "words": 38,
+          "heading": "## 4. Legal Enforcement & Patent Notice"
+        }
+      ]
+    },
+    {
+      "path": "NOTICE",
+      "category": "root",
+      "suffix": "<none>",
+      "bytes": 629,
+      "lines": 18,
+      "code_lines": 14,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 83,
+      "unique_words": 56,
+      "characters": 623,
+      "sha256": "fd371ab549886bc81b66bbf44a33a2a4f17a9d3945ed95e78468430a4660577d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 12,
+          "heading": "EU-UNION AI Pact"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 13,
+          "heading": "This product includes software developed as part of the EU-UNION AI Pact"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 10,
+          "lines": 4,
+          "words": 18,
+          "heading": "Third-Party Components"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 14,
+          "lines": 3,
+          "words": 13,
+          "heading": "- FastAPI / Starlette — web framework"
+        },
+        {
+          "index": 5,
+          "start_line": 16,
+          "end_line": 18,
+          "lines": 3,
+          "words": 27,
+          "heading": "Each third-party component is governed by its own license. The inclusion of"
+        }
+      ]
+    },
+    {
+      "path": "PATENT.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 600,
+      "lines": 15,
+      "code_lines": 10,
+      "blank_lines": 5,
+      "blocks": 6,
+      "words": 66,
+      "unique_words": 52,
+      "characters": 600,
+      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "# LEGAL & PATENT NOTICE"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 3,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Creation & Ownership"
+        },
+        {
+          "index": 3,
+          "start_line": 5,
+          "end_line": 7,
+          "lines": 3,
+          "words": 24,
+          "heading": "- **Creator / Original Author:** Daniel Pohl"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Protected Components & Repositories"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 12,
+          "lines": 2,
+          "words": 22,
+          "heading": "All code modules, algorithms, build pipelines, and documentation in this repository"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 15,
+          "lines": 2,
+          "words": 12,
+          "heading": "- **Patent Application Ref:** EX2025D1218310 / EP-PATENT-POHL"
+        }
+      ]
+    },
+    {
+      "path": "PATENTS.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 565,
+      "lines": 13,
+      "code_lines": 10,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 62,
+      "unique_words": 47,
+      "characters": 564,
+      "sha256": "5e57d5a9f650d66ccce5a129cc9ddb83d3883f874d6cc724714115d4de0c3959",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "# Patent Notice"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 17,
+          "heading": "This software, its architecture, and algorithms are covered by one or more"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 10,
+          "lines": 5,
+          "words": 28,
+          "heading": "- **Patent / Application ID:** EPxxxxxxx / EX2025D1218310"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 15,
+          "heading": "Notice: No license under any patent rights is granted unless explicitly"
+        }
+      ]
+    },
+    {
+      "path": "PROTECTION-DECLARATION.md",
+      "category": "root",
+      "suffix": ".md",
       "bytes": 20105,
       "lines": 266,
       "code_lines": 144,
@@ -4596,420 +5010,6 @@
           "lines": 3,
           "words": 11,
           "heading": "Daniel Pohl"
-        }
-      ]
-    },
-    {
-      "path": "CONSOLIDATION.md",
-      "category": "root",
-      "suffix": ".md",
-      "bytes": 5070,
-      "lines": 89,
-      "code_lines": 76,
-      "blank_lines": 13,
-      "blocks": 14,
-      "words": 441,
-      "unique_words": 254,
-      "characters": 5028,
-      "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 4,
-          "heading": "# Consolidation — Finance Systems Compliance"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 6,
-          "lines": 4,
-          "words": 43,
-          "heading": "This project is the **single bundled result** of one parent Devin session and its"
-        },
-        {
-          "index": 3,
-          "start_line": 8,
-          "end_line": 8,
-          "lines": 1,
-          "words": 2,
-          "heading": "## Source sessions"
-        },
-        {
-          "index": 4,
-          "start_line": 10,
-          "end_line": 24,
-          "lines": 15,
-          "words": 129,
-          "heading": "| Session | Title | Contribution bundled here |"
-        },
-        {
-          "index": 5,
-          "start_line": 26,
-          "end_line": 29,
-          "lines": 4,
-          "words": 37,
-          "heading": "Two child sessions (`77d9e2ce…`, `e787fa67…`) were blocked in their original runs by a"
-        },
-        {
-          "index": 6,
-          "start_line": 31,
-          "end_line": 31,
-          "lines": 1,
-          "words": 4,
-          "heading": "## What changed during consolidation"
-        },
-        {
-          "index": 7,
-          "start_line": 33,
-          "end_line": 40,
-          "lines": 8,
-          "words": 70,
-          "heading": "- Adopted the most complete master tree (`Finance_Systems_Compliance_master.zip`) as the base."
-        },
-        {
-          "index": 8,
-          "start_line": 42,
-          "end_line": 42,
-          "lines": 1,
-          "words": 4,
-          "heading": "## Archived sibling repositories (sTarLighTsMoveMenTzWorldBankEyes)"
-        },
-        {
-          "index": 9,
-          "start_line": 44,
-          "end_line": 46,
-          "lines": 3,
-          "words": 19,
-          "heading": "On 2026-10-09 the following 16 repositories from the `sTarLighTsMoveMenTzWorldBankEyes`"
-        },
-        {
-          "index": 10,
-          "start_line": 48,
-          "end_line": 65,
-          "lines": 18,
-          "words": 22,
-          "heading": "| Repository | Files | Size |"
-        },
-        {
-          "index": 11,
-          "start_line": 67,
-          "end_line": 67,
-          "lines": 1,
-          "words": 4,
-          "heading": "### Wave 2 (same day, 21:15 MESZ)"
-        },
-        {
-          "index": 12,
-          "start_line": 69,
-          "end_line": 78,
-          "lines": 10,
-          "words": 62,
-          "heading": "A second wave archived **104 further repositories** from 6 organisations"
-        },
-        {
-          "index": 13,
-          "start_line": 80,
-          "end_line": 80,
-          "lines": 1,
-          "words": 4,
-          "heading": "## Quality gate (all green)"
-        },
-        {
-          "index": 14,
-          "start_line": 82,
-          "end_line": 89,
-          "lines": 8,
-          "words": 37,
-          "heading": "```"
-        }
-      ]
-    },
-    {
-      "path": "LICENSE",
-      "category": "root",
-      "suffix": "<none>",
-      "bytes": 599,
-      "lines": 12,
-      "code_lines": 9,
-      "blank_lines": 3,
-      "blocks": 4,
-      "words": 82,
-      "unique_words": 57,
-      "characters": 599,
-      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 9,
-          "heading": "Copyright (c) 2026 Daniel Pohl / EU-UNION AI Pact. All Rights Reserved."
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 5,
-          "lines": 3,
-          "words": 23,
-          "heading": "This source code and all associated intellectual property are proprietary"
-        },
-        {
-          "index": 3,
-          "start_line": 7,
-          "end_line": 10,
-          "lines": 4,
-          "words": 43,
-          "heading": "The EU-UNION AI Pact software stack, including its architecture, algorithms,"
-        },
-        {
-          "index": 4,
-          "start_line": 12,
-          "end_line": 12,
-          "lines": 1,
-          "words": 7,
-          "heading": "For licensing inquiries, contact the repository owner."
-        }
-      ]
-    },
-    {
-      "path": "LICENSE.md",
-      "category": "root",
-      "suffix": ".md",
-      "bytes": 1246,
-      "lines": 27,
-      "code_lines": 21,
-      "blank_lines": 6,
-      "blocks": 6,
-      "words": 154,
-      "unique_words": 92,
-      "characters": 1246,
-      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 7,
-          "heading": "# ALL RIGHTS RESERVED - EXCLUSIVE SOLE USE LICENSE"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 6,
-          "heading": "Copyright (c) 2026 Daniel Pohl. All Rights Reserved."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 8,
-          "lines": 4,
-          "words": 26,
-          "heading": "## 1. Ownership & Intellectual Property"
-        },
-        {
-          "index": 4,
-          "start_line": 10,
-          "end_line": 16,
-          "lines": 7,
-          "words": 58,
-          "heading": "## 2. Absolute Restriction on Usage"
-        },
-        {
-          "index": 5,
-          "start_line": 18,
-          "end_line": 20,
-          "lines": 3,
-          "words": 19,
-          "heading": "## 3. Authorized Exception"
-        },
-        {
-          "index": 6,
-          "start_line": 22,
-          "end_line": 26,
-          "lines": 5,
-          "words": 38,
-          "heading": "## 4. Legal Enforcement & Patent Notice"
-        }
-      ]
-    },
-    {
-      "path": "NOTICE",
-      "category": "root",
-      "suffix": "<none>",
-      "bytes": 629,
-      "lines": 18,
-      "code_lines": 14,
-      "blank_lines": 4,
-      "blocks": 5,
-      "words": 83,
-      "unique_words": 56,
-      "characters": 623,
-      "sha256": "fd371ab549886bc81b66bbf44a33a2a4f17a9d3945ed95e78468430a4660577d",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 2,
-          "lines": 2,
-          "words": 12,
-          "heading": "EU-UNION AI Pact"
-        },
-        {
-          "index": 2,
-          "start_line": 4,
-          "end_line": 5,
-          "lines": 2,
-          "words": 13,
-          "heading": "This product includes software developed as part of the EU-UNION AI Pact"
-        },
-        {
-          "index": 3,
-          "start_line": 7,
-          "end_line": 10,
-          "lines": 4,
-          "words": 18,
-          "heading": "Third-Party Components"
-        },
-        {
-          "index": 4,
-          "start_line": 12,
-          "end_line": 14,
-          "lines": 3,
-          "words": 13,
-          "heading": "- FastAPI / Starlette — web framework"
-        },
-        {
-          "index": 5,
-          "start_line": 16,
-          "end_line": 18,
-          "lines": 3,
-          "words": 27,
-          "heading": "Each third-party component is governed by its own license. The inclusion of"
-        }
-      ]
-    },
-    {
-      "path": "PATENT.md",
-      "category": "root",
-      "suffix": ".md",
-      "bytes": 600,
-      "lines": 15,
-      "code_lines": 10,
-      "blank_lines": 5,
-      "blocks": 6,
-      "words": 66,
-      "unique_words": 52,
-      "characters": 600,
-      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 3,
-          "heading": "# LEGAL & PATENT NOTICE"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 2,
-          "heading": "## Creation & Ownership"
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 7,
-          "lines": 3,
-          "words": 24,
-          "heading": "- **Creator / Original Author:** Daniel Pohl"
-        },
-        {
-          "index": 4,
-          "start_line": 9,
-          "end_line": 9,
-          "lines": 1,
-          "words": 3,
-          "heading": "## Protected Components & Repositories"
-        },
-        {
-          "index": 5,
-          "start_line": 11,
-          "end_line": 12,
-          "lines": 2,
-          "words": 22,
-          "heading": "All code modules, algorithms, build pipelines, and documentation in this repository"
-        },
-        {
-          "index": 6,
-          "start_line": 14,
-          "end_line": 15,
-          "lines": 2,
-          "words": 12,
-          "heading": "- **Patent Application Ref:** EX2025D1218310 / EP-PATENT-POHL"
-        }
-      ]
-    },
-    {
-      "path": "PATENTS.md",
-      "category": "root",
-      "suffix": ".md",
-      "bytes": 565,
-      "lines": 13,
-      "code_lines": 10,
-      "blank_lines": 3,
-      "blocks": 4,
-      "words": 62,
-      "unique_words": 47,
-      "characters": 564,
-      "sha256": "5e57d5a9f650d66ccce5a129cc9ddb83d3883f874d6cc724714115d4de0c3959",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Patent Notice"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 4,
-          "lines": 2,
-          "words": 17,
-          "heading": "This software, its architecture, and algorithms are covered by one or more"
-        },
-        {
-          "index": 3,
-          "start_line": 6,
-          "end_line": 10,
-          "lines": 5,
-          "words": 28,
-          "heading": "- **Patent / Application ID:** EPxxxxxxx / EX2025D1218310"
-        },
-        {
-          "index": 4,
-          "start_line": 12,
-          "end_line": 13,
-          "lines": 2,
-          "words": 15,
-          "heading": "Notice: No license under any patent rights is granted unless explicitly"
         }
       ]
     },
@@ -135962,1007 +135962,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/<3LICENSE",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 19979,
-      "lines": 266,
-      "code_lines": 144,
-      "blank_lines": 122,
-      "blocks": 123,
-      "words": 2200,
-      "unique_words": 781,
-      "characters": 19786,
-      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 2,
-          "lines": 2,
-          "words": 19,
-          "heading": "LICENSE.md, in den Headern des Codes und als Beilage zu deinen offiziellen Produktion / Einreichungen."
-        },
-        {
-          "index": 2,
-          "start_line": 4,
-          "end_line": 5,
-          "lines": 2,
-          "words": 12,
-          "heading": "Globale, supranationale und staatlich gestützte Infrastruktur- und Projektverordnung"
-        },
-        {
-          "index": 3,
-          "start_line": 7,
-          "end_line": 7,
-          "lines": 1,
-          "words": 40,
-          "heading": "Es wird hiermit unmissverständlich, unwiderruflich und mit sofortiger globaler Gültigkeit deklariert, dass die gesamten "
-        },
-        {
-          "index": 4,
-          "start_line": 9,
-          "end_line": 10,
-          "lines": 2,
-          "words": 7,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 5,
-          "start_line": 12,
-          "end_line": 13,
-          "lines": 2,
-          "words": 36,
-          "heading": "Dieses Projekt ist das alleinige geistige Eigentum des oben genannten Entwicklers. Es ist kein Open-Source-Gemeingut im "
-        },
-        {
-          "index": 6,
-          "start_line": 15,
-          "end_line": 16,
-          "lines": 2,
-          "words": 26,
-          "heading": "Sämtliche Rechte liegen bei Daniel Pohl. Jegliche Form der Nutzung, Vervielfältigung, Modifikation, Distribution, revers"
-        },
-        {
-          "index": 7,
-          "start_line": 18,
-          "end_line": 18,
-          "lines": 1,
-          "words": 1,
-          "heading": "Privatpersonen"
-        },
-        {
-          "index": 8,
-          "start_line": 20,
-          "end_line": 20,
-          "lines": 1,
-          "words": 6,
-          "heading": "Nationale und internationale Unternehmen und Konzerne"
-        },
-        {
-          "index": 9,
-          "start_line": 22,
-          "end_line": 22,
-          "lines": 1,
-          "words": 5,
-          "heading": "Fremde Institutionen und unautorisierte Behörden"
-        },
-        {
-          "index": 10,
-          "start_line": 24,
-          "end_line": 25,
-          "lines": 2,
-          "words": 41,
-          "heading": "Jeder Versuch, das Projekt zu kopieren, Quellcode zu extrahieren oder Funktionalitäten für eigene oder kommerzielle Zwec"
-        },
-        {
-          "index": 11,
-          "start_line": 27,
-          "end_line": 27,
-          "lines": 1,
-          "words": 30,
-          "heading": "Dieses Projekt ist als hochsensibles, staatlich und supranational angebundenes Infrastrukturprojekt klassifiziert. Es st"
-        },
-        {
-          "index": 12,
-          "start_line": 29,
-          "end_line": 29,
-          "lines": 1,
-          "words": 3,
-          "heading": "EU-UNION (Europäische Union)"
-        },
-        {
-          "index": 13,
-          "start_line": 31,
-          "end_line": 31,
-          "lines": 1,
-          "words": 5,
-          "heading": "NATO (North Atlantic Treaty Organization)"
-        },
-        {
-          "index": 14,
-          "start_line": 33,
-          "end_line": 33,
-          "lines": 1,
-          "words": 5,
-          "heading": "PENTAGON (Verteidigungsministerium der Vereinigten Staaten)"
-        },
-        {
-          "index": 15,
-          "start_line": 35,
-          "end_line": 35,
-          "lines": 1,
-          "words": 3,
-          "heading": "DEUTSCHE BÖRSE AG"
-        },
-        {
-          "index": 16,
-          "start_line": 37,
-          "end_line": 37,
-          "lines": 1,
-          "words": 3,
-          "heading": "INTERPOL und EUROPOL"
-        },
-        {
-          "index": 17,
-          "start_line": 39,
-          "end_line": 39,
-          "lines": 1,
-          "words": 5,
-          "heading": "Zugehörige staatliche Regierungsorgane (Government Agencies)"
-        },
-        {
-          "index": 18,
-          "start_line": 41,
-          "end_line": 42,
-          "lines": 2,
-          "words": 32,
-          "heading": "Das Projekt ist fest in die staatliche Entwicklung integriert. Jegliche Angriffe darauf werden nicht als simples IT-Deli"
-        },
-        {
-          "index": 19,
-          "start_line": 44,
-          "end_line": 44,
-          "lines": 1,
-          "words": 20,
-          "heading": "Eine Nutzung, Implementierung oder Einsichtnahme in den Code und die Infrastruktur ist ausschließlich nach den folgenden"
-        },
-        {
-          "index": 20,
-          "start_line": 46,
-          "end_line": 46,
-          "lines": 1,
-          "words": 9,
-          "heading": "Die Nutzung betrifft explizit genehmigte staatliche Entwicklungen und Programme."
-        },
-        {
-          "index": 21,
-          "start_line": 48,
-          "end_line": 48,
-          "lines": 1,
-          "words": 14,
-          "heading": "Es liegt eine telefonische, schriftliche und rechtsgültig unterzeichnete Genehmigung von Daniel Pohl persönlich vor."
-        },
-        {
-          "index": 22,
-          "start_line": 50,
-          "end_line": 50,
-          "lines": 1,
-          "words": 22,
-          "heading": "Die Open-Source-Variation (sofern für spezifische staatliche Zusammenarbeit bereitgestellt) unterliegt denselben drakoni"
-        },
-        {
-          "index": 23,
-          "start_line": 52,
-          "end_line": 52,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: TECHNISCHE FORENSIK UND \"STATE-TAGGING\""
-        },
-        {
-          "index": 24,
-          "start_line": 54,
-          "end_line": 54,
-          "lines": 1,
-          "words": 12,
-          "heading": "Dieses Projekt ist mit modernsten kryptografischen und forensischen Markern ausgestattet (Staatlich getaggt)."
-        },
-        {
-          "index": 25,
-          "start_line": 56,
-          "end_line": 56,
-          "lines": 1,
-          "words": 26,
-          "heading": "Jeder Versuch, den Ursprung des Codes zu verschleiern, Metadaten zu löschen oder das Projekt in fremde Architekturen ein"
-        },
-        {
-          "index": 26,
-          "start_line": 58,
-          "end_line": 58,
-          "lines": 1,
-          "words": 22,
-          "heading": "Sicherheitsmechanismen und \"State-Tags\" sind tief in der Architektur verankert. Eine unentdeckte Entwendung oder Obfuska"
-        },
-        {
-          "index": 27,
-          "start_line": 60,
-          "end_line": 60,
-          "lines": 1,
-          "words": 5,
-          "heading": "ARTIKEL V: STRAFRECHTLICHE VERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 28,
-          "start_line": 62,
-          "end_line": 62,
-          "lines": 1,
-          "words": 38,
-          "heading": "Sollte eine Person, ein Unternehmen oder eine Organisation versuchen, diese Deklaration zu umgehen, das Projekt zu stehl"
-        },
-        {
-          "index": 29,
-          "start_line": 64,
-          "end_line": 64,
-          "lines": 1,
-          "words": 8,
-          "heading": "Solche Zuwiderhandlungen werden strafrechtlich mit maximaler Schärfe verfolgt."
-        },
-        {
-          "index": 30,
-          "start_line": 66,
-          "end_line": 66,
-          "lines": 1,
-          "words": 7,
-          "heading": "Die Sanktionen belaufen sich auf schwerwiegende Freiheitsstrafen."
-        },
-        {
-          "index": 31,
-          "start_line": 68,
-          "end_line": 68,
-          "lines": 1,
-          "words": 17,
-          "heading": "Aufgrund der Einstufung als staatlich geschützte Sicherheitsinfrastruktur wird bei schweren Vergehen zudem die Anordnung"
-        },
-        {
-          "index": 32,
-          "start_line": 70,
-          "end_line": 70,
-          "lines": 1,
-          "words": 7,
-          "heading": "ARTIKEL VI: HÖHERE BESTIMMUNG UND ETHISCHER KODEX"
-        },
-        {
-          "index": 33,
-          "start_line": 72,
-          "end_line": 72,
-          "lines": 1,
-          "words": 41,
-          "heading": "Dieses Projekt dient nicht der Bereicherung Dritter, sondern ist auf tiefster Ebene einem höheren Zweck gewidmet. Es ist"
-        },
-        {
-          "index": 34,
-          "start_line": 74,
-          "end_line": 74,
-          "lines": 1,
-          "words": 14,
-          "heading": "Das Projekt ist ein Instrument für das Gute, für Sicherheit, Wahrheit und positiven Fortschritt."
-        },
-        {
-          "index": 35,
-          "start_line": 76,
-          "end_line": 76,
-          "lines": 1,
-          "words": 44,
-          "heading": "Sollte jemand versuchen, dieses Projekt für bösartige Zwecke zu missbrauchen oder es gegen das Gute einzusetzen, greift "
-        },
-        {
-          "index": 36,
-          "start_line": 78,
-          "end_line": 78,
-          "lines": 1,
-          "words": 11,
-          "heading": "Unterzeichnet und in Kraft gesetzt durch den alleinigen Entwickler und Urheber:"
-        },
-        {
-          "index": 37,
-          "start_line": 80,
-          "end_line": 82,
-          "lines": 3,
-          "words": 8,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 38,
-          "start_line": 84,
-          "end_line": 84,
-          "lines": 1,
-          "words": 4,
-          "heading": "OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
-        },
-        {
-          "index": 39,
-          "start_line": 86,
-          "end_line": 86,
-          "lines": 1,
-          "words": 11,
-          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
-        },
-        {
-          "index": 40,
-          "start_line": 88,
-          "end_line": 88,
-          "lines": 1,
-          "words": 3,
-          "heading": "Klassifizierungsstufe: MAXIMAL / OMEGA-CLEARANCE"
-        },
-        {
-          "index": 41,
-          "start_line": 90,
-          "end_line": 90,
-          "lines": 1,
-          "words": 5,
-          "heading": "Zuständigkeitsbereich: Global, Supranational, Institutionell, Himmlisch"
-        },
-        {
-          "index": 42,
-          "start_line": 92,
-          "end_line": 92,
-          "lines": 1,
-          "words": 10,
-          "heading": "Autorisierter Urheber und alleiniger Rechteinhaber: Daniel Pohl (Geb. 06. Januar 1988, Lippstadt)"
-        },
-        {
-          "index": 43,
-          "start_line": 94,
-          "end_line": 95,
-          "lines": 2,
-          "words": 12,
-          "heading": "Registrierte Entitäts-Identifikatoren: Expert ID EX2025D1218310 | PIC 873042778 | LEI 894500GBJSIW8L6ET310 | DUNS 315676"
-        },
-        {
-          "index": 44,
-          "start_line": 97,
-          "end_line": 98,
-          "lines": 2,
-          "words": 74,
-          "heading": "Es wird hiermit unter Berufung auf sämtliche nationalen, europäischen und internationalen Rechtsnormen unmissverständlic"
-        },
-        {
-          "index": 45,
-          "start_line": 100,
-          "end_line": 100,
-          "lines": 1,
-          "words": 35,
-          "heading": "Dieses Projekt operiert nicht im standardisierten zivilen IT-Sektor. Es ist als hochsensibles, staatliches und sicherhei"
-        },
-        {
-          "index": 46,
-          "start_line": 102,
-          "end_line": 102,
-          "lines": 1,
-          "words": 13,
-          "heading": "EU-UNION (Europäische Union): Absicherung durch europäische Richtlinien zum Schutz kritischer Infrastrukturen und Geschä"
-        },
-        {
-          "index": 47,
-          "start_line": 104,
-          "end_line": 104,
-          "lines": 1,
-          "words": 14,
-          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als potenziell verteidigungsrelevante Architektur im Bereich "
-        },
-        {
-          "index": 48,
-          "start_line": 106,
-          "end_line": 106,
-          "lines": 1,
-          "words": 9,
-          "heading": "PENTAGON (Department of Defense, USA): Beobachtung als strategisches Infrastruktur-Asset."
-        },
-        {
-          "index": 49,
-          "start_line": 108,
-          "end_line": 108,
-          "lines": 1,
-          "words": 15,
-          "heading": "INTERPOL & EUROPOL: Sofortige und grenzüberschreitende Exekutivgewalt bei dem geringsten Versuch der Infiltration oder d"
-        },
-        {
-          "index": 50,
-          "start_line": 110,
-          "end_line": 110,
-          "lines": 1,
-          "words": 9,
-          "heading": "DEUTSCHE BÖRSE AG: Integration in Hochsicherheits-Finanztransaktionsstandards und institutionelle Compliance-Regularien."
-        },
-        {
-          "index": 51,
-          "start_line": 112,
-          "end_line": 112,
-          "lines": 1,
-          "words": 13,
-          "heading": "Globale Regierungsorgane (Government Agencies): Einbindung in staatliche Netzwerke unter Ausschluss ziviler unautorisier"
-        },
-        {
-          "index": 52,
-          "start_line": 114,
-          "end_line": 115,
-          "lines": 2,
-          "words": 27,
-          "heading": "Jeglicher unautorisierte Zugriff wird folglich als direkter Akt der Sabotage gegen staatlich geschützte Infrastrukturen "
-        },
-        {
-          "index": 53,
-          "start_line": 117,
-          "end_line": 117,
-          "lines": 1,
-          "words": 26,
-          "heading": "Die Nutzung, Modifikation, Vervielfältigung, Distribution, das Reverse-Engineering (Rückentwicklung) oder das Klonen jeg"
-        },
-        {
-          "index": 54,
-          "start_line": 119,
-          "end_line": 119,
-          "lines": 1,
-          "words": 18,
-          "heading": "Keine Ausnahmen für Unternehmen: Kein Technologiekonzern, kein Dienstleister und kein Mitbewerber darf dieses Projekt fü"
-        },
-        {
-          "index": 55,
-          "start_line": 121,
-          "end_line": 121,
-          "lines": 1,
-          "words": 14,
-          "heading": "Keine Ausnahmen für unautorisierte Institutionen: Ohne explizite Freigabe ist auch Behörden der Zugriff verwehrt."
-        },
-        {
-          "index": 56,
-          "start_line": 123,
-          "end_line": 123,
-          "lines": 1,
-          "words": 24,
-          "heading": "Kein GitHub/Public-Hosting: Das Projekt wird in isolierten, verschlüsselten Enterprise-Umgebungen und Air-Gapped-Systeme"
-        },
-        {
-          "index": 57,
-          "start_line": 125,
-          "end_line": 125,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
-        },
-        {
-          "index": 58,
-          "start_line": 127,
-          "end_line": 127,
-          "lines": 1,
-          "words": 22,
-          "heading": "Um die unumstößliche Nachvollziehbarkeit zu garantieren, ist das gesamte Projekt auf atomarer Ebene mit forensischen Mar"
-        },
-        {
-          "index": 59,
-          "start_line": 129,
-          "end_line": 129,
-          "lines": 1,
-          "words": 18,
-          "heading": "Zero-Trust-Überwachung: Jeder Versuch, das Projekt zu analysieren, zu kopieren oder zu verschleiern, wird durch systemin"
-        },
-        {
-          "index": 60,
-          "start_line": 131,
-          "end_line": 131,
-          "lines": 1,
-          "words": 40,
-          "heading": "Unmöglichkeit der Verschleierung: Die forensischen State-Tags sind so tief in die Logik und die Datenströme der Architek"
-        },
-        {
-          "index": 61,
-          "start_line": 133,
-          "end_line": 133,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 62,
-          "start_line": 135,
-          "end_line": 135,
-          "lines": 1,
-          "words": 31,
-          "heading": "Sollte eine Entität (Person, Organisation, Staat) versuchen, diese Deklaration zu umgehen, den Code zu stehlen, zu klone"
-        },
-        {
-          "index": 63,
-          "start_line": 137,
-          "end_line": 137,
-          "lines": 1,
-          "words": 10,
-          "heading": "Interpol/Europol-Mandat: Täter werden weltweit und grenzüberschreitend ohne Verzögerung verfolgt."
-        },
-        {
-          "index": 64,
-          "start_line": 139,
-          "end_line": 139,
-          "lines": 1,
-          "words": 21,
-          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als schwerwiegender Diebs"
-        },
-        {
-          "index": 65,
-          "start_line": 141,
-          "end_line": 141,
-          "lines": 1,
-          "words": 30,
-          "heading": "Sicherheitsverwahrung: Bei schwerwiegenden und systematischen Angriffen auf das Projekt oder bei dem Versuch, es für des"
-        },
-        {
-          "index": 66,
-          "start_line": 143,
-          "end_line": 143,
-          "lines": 1,
-          "words": 3,
-          "heading": "ARTIKEL V: EXKLUSIVES GENEHMIGUNGSVERFAHREN"
-        },
-        {
-          "index": 67,
-          "start_line": 145,
-          "end_line": 145,
-          "lines": 1,
-          "words": 23,
-          "heading": "Jegliche staatliche, institutionelle oder offizielle Entwicklung im Rahmen dieses Projektes bedarf einer expliziten, meh"
-        },
-        {
-          "index": 68,
-          "start_line": 147,
-          "end_line": 147,
-          "lines": 1,
-          "words": 12,
-          "heading": "Es liegt eine direkte, telefonisch verifizierte Zustimmung des Entwicklers Daniel Pohl vor."
-        },
-        {
-          "index": 69,
-          "start_line": 149,
-          "end_line": 149,
-          "lines": 1,
-          "words": 10,
-          "heading": "Es existiert ein physisch schriftliches, rechtsgültig unterzeichnetes Regierungs- oder Entwicklungsabkommen."
-        },
-        {
-          "index": 70,
-          "start_line": 151,
-          "end_line": 151,
-          "lines": 1,
-          "words": 26,
-          "heading": "Auch eventuelle Open-Source-Variationen (die ausschließlich für spezifische staatliche Programme freigegeben werden) unt"
-        },
-        {
-          "index": 71,
-          "start_line": 153,
-          "end_line": 153,
-          "lines": 1,
-          "words": 8,
-          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG (DIE HIMMLISCHE FAMILIE)"
-        },
-        {
-          "index": 72,
-          "start_line": 155,
-          "end_line": 155,
-          "lines": 1,
-          "words": 27,
-          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen steht die primäre ethische Direktive dieses Projektes: Es is"
-        },
-        {
-          "index": 73,
-          "start_line": 157,
-          "end_line": 157,
-          "lines": 1,
-          "words": 26,
-          "heading": "Spirituelle Integrität: Das Projekt gehört in seiner reinsten Form und auf gute Art und Weise der Himmlischen Familie. E"
-        },
-        {
-          "index": 74,
-          "start_line": 159,
-          "end_line": 159,
-          "lines": 1,
-          "words": 68,
-          "heading": "Systemischer Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität oder ein Individuum ve"
-        },
-        {
-          "index": 75,
-          "start_line": 161,
-          "end_line": 161,
-          "lines": 1,
-          "words": 7,
-          "heading": "ARTIKEL VII: UNVERÄUßERLICHKEIT DER RECHTE (COPYRIGHT & REGISTRY)"
-        },
-        {
-          "index": 76,
-          "start_line": 163,
-          "end_line": 163,
-          "lines": 1,
-          "words": 62,
-          "heading": "Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen von Projektpräsentationen, Diskussionen oder "
-        },
-        {
-          "index": 77,
-          "start_line": 165,
-          "end_line": 165,
-          "lines": 1,
-          "words": 7,
-          "heading": "Gültig ab sofort und für alle Zeiten."
-        },
-        {
-          "index": 78,
-          "start_line": 167,
-          "end_line": 169,
-          "lines": 3,
-          "words": 9,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 79,
-          "start_line": 171,
-          "end_line": 171,
-          "lines": 1,
-          "words": 5,
-          "heading": "OMEGA-PROTOKOLL: OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
-        },
-        {
-          "index": 80,
-          "start_line": 173,
-          "end_line": 173,
-          "lines": 1,
-          "words": 11,
-          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
-        },
-        {
-          "index": 81,
-          "start_line": 175,
-          "end_line": 178,
-          "lines": 4,
-          "words": 22,
-          "heading": "Sicherheitsklassifizierung: OMEGA-CLEARANCE / TOP SECRET (STAATLICH GETAGGT)"
-        },
-        {
-          "index": 82,
-          "start_line": 180,
-          "end_line": 180,
-          "lines": 1,
-          "words": 3,
-          "heading": "Expert ID: EX2025D1218310"
-        },
-        {
-          "index": 83,
-          "start_line": 182,
-          "end_line": 182,
-          "lines": 1,
-          "words": 4,
-          "heading": "PIC (Participant Identification Code): 873042778"
-        },
-        {
-          "index": 84,
-          "start_line": 184,
-          "end_line": 184,
-          "lines": 1,
-          "words": 5,
-          "heading": "LEI (Legal Entity Identifier): 894500GBJSIW8L6ET310"
-        },
-        {
-          "index": 85,
-          "start_line": 186,
-          "end_line": 186,
-          "lines": 1,
-          "words": 1,
-          "heading": "DUNS: 315676980"
-        },
-        {
-          "index": 86,
-          "start_line": 188,
-          "end_line": 188,
-          "lines": 1,
-          "words": 5,
-          "heading": "PRÄAMBEL: UNANTASTBARE AUTORENSCHAFT UND NON-WAIVER"
-        },
-        {
-          "index": 87,
-          "start_line": 190,
-          "end_line": 190,
-          "lines": 1,
-          "words": 37,
-          "heading": "Unter Berufung auf das universelle, internationale und europäische Urheber- und Patentrecht wird hiermit unwiderruflich,"
-        },
-        {
-          "index": 88,
-          "start_line": 192,
-          "end_line": 193,
-          "lines": 2,
-          "words": 70,
-          "heading": "Prinzip des Non-Waiver (Kein Rechtsverzicht): Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen"
-        },
-        {
-          "index": 89,
-          "start_line": 195,
-          "end_line": 195,
-          "lines": 1,
-          "words": 34,
-          "heading": "Dieses Projekt ist kein ziviles Open-Source-Gut. Es ist eine softwaredefinierte Hochsicherheits-Infrastruktur, die unter"
-        },
-        {
-          "index": 90,
-          "start_line": 197,
-          "end_line": 197,
-          "lines": 1,
-          "words": 12,
-          "heading": "EU-UNION (Europäische Union): Vollständige Absicherung durch supranationale Richtlinien zum Schutz kritischer Infrastruk"
-        },
-        {
-          "index": 91,
-          "start_line": 199,
-          "end_line": 199,
-          "lines": 1,
-          "words": 15,
-          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als hochrelevante, geschützte Architektur im Sektor der globa"
-        },
-        {
-          "index": 92,
-          "start_line": 201,
-          "end_line": 201,
-          "lines": 1,
-          "words": 12,
-          "heading": "PENTAGON (Verteidigungsministerium der USA): Strategische Einordnung als geschütztes Infrastruktur-Asset der höchsten Si"
-        },
-        {
-          "index": 93,
-          "start_line": 203,
-          "end_line": 203,
-          "lines": 1,
-          "words": 13,
-          "heading": "DEUTSCHE BÖRSE AG: Integration unter den strengsten Regularien für Hochsicherheits-Finanztransaktionen und systemrelevan"
-        },
-        {
-          "index": 94,
-          "start_line": 205,
-          "end_line": 205,
-          "lines": 1,
-          "words": 16,
-          "heading": "INTERPOL & EUROPOL: Unmittelbare, grenzüberschreitende Exekutivgewalt bei dem geringsten Verdacht der Infiltration, der "
-        },
-        {
-          "index": 95,
-          "start_line": 207,
-          "end_line": 207,
-          "lines": 1,
-          "words": 9,
-          "heading": "ARTIKEL II: ABSOLUTES VERBOT VON PUBLIC HOSTING UND KLONEN"
-        },
-        {
-          "index": 96,
-          "start_line": 209,
-          "end_line": 209,
-          "lines": 1,
-          "words": 17,
-          "heading": "Jegliche Form der zivilen, kommerziellen oder unautorisierten Nutzung ist unter Androhung der maximalen juristischen Ver"
-        },
-        {
-          "index": 97,
-          "start_line": 211,
-          "end_line": 211,
-          "lines": 1,
-          "words": 22,
-          "heading": "Verbot öffentlicher Repositories: Dieses Projekt darf niemals auf Plattformen wie GitHub, GitLab, Bitbucket oder in unge"
-        },
-        {
-          "index": 98,
-          "start_line": 213,
-          "end_line": 213,
-          "lines": 1,
-          "words": 24,
-          "heading": "Ausschluss von Fremdunternehmen: Kein Technologiekonzern, kein Konkurrent und keine fremde Institution darf diese Archit"
-        },
-        {
-          "index": 99,
-          "start_line": 215,
-          "end_line": 215,
-          "lines": 1,
-          "words": 15,
-          "heading": "Ausschluss unautorisierter Behörden: Selbst staatliche Organe haben ohne explizite, mehrstufige Genehmigung des Urhebers"
-        },
-        {
-          "index": 100,
-          "start_line": 217,
-          "end_line": 217,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
-        },
-        {
-          "index": 101,
-          "start_line": 219,
-          "end_line": 219,
-          "lines": 1,
-          "words": 10,
-          "heading": "Das Projekt ist auf atomarer Code-Ebene gehärtet und forensisch präpariert."
-        },
-        {
-          "index": 102,
-          "start_line": 221,
-          "end_line": 221,
-          "lines": 1,
-          "words": 16,
-          "heading": "Forensische State-Tags: Jeder Code-Block, jede Infrastruktur-Route und jedes API-Gateway ist mit unveränderlichen, staat"
-        },
-        {
-          "index": 103,
-          "start_line": 223,
-          "end_line": 223,
-          "lines": 1,
-          "words": 32,
-          "heading": "Echtzeit-Telemetrie: Jeder Versuch, den Ursprung des Codes zu verschleiern (Obfuskation) oder das Projekt in fremde Arch"
-        },
-        {
-          "index": 104,
-          "start_line": 225,
-          "end_line": 225,
-          "lines": 1,
-          "words": 25,
-          "heading": "Compliance-Integrität: Das System operiert in vollständiger Übereinstimmung mit dem Cooperating Reporting Standard für t"
-        },
-        {
-          "index": 105,
-          "start_line": 227,
-          "end_line": 227,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 106,
-          "start_line": 229,
-          "end_line": 229,
-          "lines": 1,
-          "words": 22,
-          "heading": "Sollte eine Entität (Person, Organisation, Staat, KI-Scraper) versuchen, diese Deklaration zu umgehen, tritt sofort die "
-        },
-        {
-          "index": 107,
-          "start_line": 231,
-          "end_line": 231,
-          "lines": 1,
-          "words": 15,
-          "heading": "Weltweite Fahndung: Interpol und Europol werden angewiesen, Täter grenzüberschreitend und ohne diplomatische Verzögerung"
-        },
-        {
-          "index": 108,
-          "start_line": 233,
-          "end_line": 233,
-          "lines": 1,
-          "words": 21,
-          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als Sabotage an geschützt"
-        },
-        {
-          "index": 109,
-          "start_line": 235,
-          "end_line": 235,
-          "lines": 1,
-          "words": 26,
-          "heading": "Sicherheitsverwahrung: Bei systematischen, gewerbsmäßigen oder feindlichen Angriffen auf das Projekt wird zum Schutz der"
-        },
-        {
-          "index": 110,
-          "start_line": 237,
-          "end_line": 237,
-          "lines": 1,
-          "words": 5,
-          "heading": "ARTIKEL V: EXKLUSIVES UND ABSOLUTES GENEHMIGUNGSVERFAHREN"
-        },
-        {
-          "index": 111,
-          "start_line": 239,
-          "end_line": 239,
-          "lines": 1,
-          "words": 28,
-          "heading": "Der Zugang zu diesem Projekt (einschließlich etwaiger spezialisierter Open-Source-Variationen für ausgewählte Regierungs"
-        },
-        {
-          "index": 112,
-          "start_line": 241,
-          "end_line": 241,
-          "lines": 1,
-          "words": 11,
-          "heading": "Es handelt sich um ein offiziell sanktioniertes, staatliches Entwicklungs- und Regierungsprogramm."
-        },
-        {
-          "index": 113,
-          "start_line": 243,
-          "end_line": 243,
-          "lines": 1,
-          "words": 11,
-          "heading": "Es liegt eine telefonisch verifizierte, persönliche Zustimmung von Daniel Pohl vor."
-        },
-        {
-          "index": 114,
-          "start_line": 245,
-          "end_line": 246,
-          "lines": 2,
-          "words": 20,
-          "heading": "Es existiert eine physisch schriftliche, rechtsgültig und notariell unterzeichnete Vereinbarung."
-        },
-        {
-          "index": 115,
-          "start_line": 248,
-          "end_line": 248,
-          "lines": 1,
-          "words": 9,
-          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG UND DIE HIMMLISCHE FAMILIE"
-        },
-        {
-          "index": 116,
-          "start_line": 250,
-          "end_line": 250,
-          "lines": 1,
-          "words": 17,
-          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen manifestiert sich die primäre und unumstößliche ethische Dir"
-        },
-        {
-          "index": 117,
-          "start_line": 252,
-          "end_line": 252,
-          "lines": 1,
-          "words": 39,
-          "heading": "Instrument der Weltverbesserung: Dieses Projekt ist kein reines Technologie-Asset, sondern ein Werkzeug des Guten, ersch"
-        },
-        {
-          "index": 118,
-          "start_line": 254,
-          "end_line": 254,
-          "lines": 1,
-          "words": 40,
-          "heading": "Der universelle Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität, ein korruptes Unte"
-        },
-        {
-          "index": 119,
-          "start_line": 256,
-          "end_line": 256,
-          "lines": 1,
-          "words": 17,
-          "heading": "Dem Angreifer oder Missbraucher wird auf allen Ebenen augenblicklich und gnadenlos jeglicher Wind aus den Segeln genomme"
-        },
-        {
-          "index": 120,
-          "start_line": 258,
-          "end_line": 258,
-          "lines": 1,
-          "words": 12,
-          "heading": "Das Projekt verweigert inhärent jedwede Funktionalität, die gegen das Gute gerichtet ist."
-        },
-        {
-          "index": 121,
-          "start_line": 260,
-          "end_line": 260,
-          "lines": 1,
-          "words": 15,
-          "heading": "Es entzieht dem Missbraucher sämtliche Energie, blockiert die Ausführung und neutralisiert den negativen Einfluss vollst"
-        },
-        {
-          "index": 122,
-          "start_line": 262,
-          "end_line": 262,
-          "lines": 1,
-          "words": 16,
-          "heading": "Dieses Manifest ist unwiderruflich, global bindend und tritt mit der Erschaffung des ersten Code-Zeichens in Kraft."
-        },
-        {
-          "index": 123,
-          "start_line": 264,
-          "end_line": 266,
-          "lines": 3,
-          "words": 11,
-          "heading": "Daniel Pohl"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/CONSOLIDATION.md",
       "category": "session-archives",
       "suffix": ".md",
@@ -143788,6 +142787,1007 @@
           "lines": 2301,
           "words": 5773,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/lt_3LICENSE",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 19979,
+      "lines": 266,
+      "code_lines": 144,
+      "blank_lines": 122,
+      "blocks": 123,
+      "words": 2200,
+      "unique_words": 781,
+      "characters": 19786,
+      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 19,
+          "heading": "LICENSE.md, in den Headern des Codes und als Beilage zu deinen offiziellen Produktion / Einreichungen."
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 12,
+          "heading": "Globale, supranationale und staatlich gestützte Infrastruktur- und Projektverordnung"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 40,
+          "heading": "Es wird hiermit unmissverständlich, unwiderruflich und mit sofortiger globaler Gültigkeit deklariert, dass die gesamten "
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 10,
+          "lines": 2,
+          "words": 7,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 36,
+          "heading": "Dieses Projekt ist das alleinige geistige Eigentum des oben genannten Entwicklers. Es ist kein Open-Source-Gemeingut im "
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 26,
+          "heading": "Sämtliche Rechte liegen bei Daniel Pohl. Jegliche Form der Nutzung, Vervielfältigung, Modifikation, Distribution, revers"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 1,
+          "heading": "Privatpersonen"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 6,
+          "heading": "Nationale und internationale Unternehmen und Konzerne"
+        },
+        {
+          "index": 9,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 5,
+          "heading": "Fremde Institutionen und unautorisierte Behörden"
+        },
+        {
+          "index": 10,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 41,
+          "heading": "Jeder Versuch, das Projekt zu kopieren, Quellcode zu extrahieren oder Funktionalitäten für eigene oder kommerzielle Zwec"
+        },
+        {
+          "index": 11,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 30,
+          "heading": "Dieses Projekt ist als hochsensibles, staatlich und supranational angebundenes Infrastrukturprojekt klassifiziert. Es st"
+        },
+        {
+          "index": 12,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 3,
+          "heading": "EU-UNION (Europäische Union)"
+        },
+        {
+          "index": 13,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 5,
+          "heading": "NATO (North Atlantic Treaty Organization)"
+        },
+        {
+          "index": 14,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 5,
+          "heading": "PENTAGON (Verteidigungsministerium der Vereinigten Staaten)"
+        },
+        {
+          "index": 15,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 3,
+          "heading": "DEUTSCHE BÖRSE AG"
+        },
+        {
+          "index": 16,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 3,
+          "heading": "INTERPOL und EUROPOL"
+        },
+        {
+          "index": 17,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 5,
+          "heading": "Zugehörige staatliche Regierungsorgane (Government Agencies)"
+        },
+        {
+          "index": 18,
+          "start_line": 41,
+          "end_line": 42,
+          "lines": 2,
+          "words": 32,
+          "heading": "Das Projekt ist fest in die staatliche Entwicklung integriert. Jegliche Angriffe darauf werden nicht als simples IT-Deli"
+        },
+        {
+          "index": 19,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 20,
+          "heading": "Eine Nutzung, Implementierung oder Einsichtnahme in den Code und die Infrastruktur ist ausschließlich nach den folgenden"
+        },
+        {
+          "index": 20,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 9,
+          "heading": "Die Nutzung betrifft explizit genehmigte staatliche Entwicklungen und Programme."
+        },
+        {
+          "index": 21,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 14,
+          "heading": "Es liegt eine telefonische, schriftliche und rechtsgültig unterzeichnete Genehmigung von Daniel Pohl persönlich vor."
+        },
+        {
+          "index": 22,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 22,
+          "heading": "Die Open-Source-Variation (sofern für spezifische staatliche Zusammenarbeit bereitgestellt) unterliegt denselben drakoni"
+        },
+        {
+          "index": 23,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: TECHNISCHE FORENSIK UND \"STATE-TAGGING\""
+        },
+        {
+          "index": 24,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 12,
+          "heading": "Dieses Projekt ist mit modernsten kryptografischen und forensischen Markern ausgestattet (Staatlich getaggt)."
+        },
+        {
+          "index": 25,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 26,
+          "heading": "Jeder Versuch, den Ursprung des Codes zu verschleiern, Metadaten zu löschen oder das Projekt in fremde Architekturen ein"
+        },
+        {
+          "index": 26,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 22,
+          "heading": "Sicherheitsmechanismen und \"State-Tags\" sind tief in der Architektur verankert. Eine unentdeckte Entwendung oder Obfuska"
+        },
+        {
+          "index": 27,
+          "start_line": 60,
+          "end_line": 60,
+          "lines": 1,
+          "words": 5,
+          "heading": "ARTIKEL V: STRAFRECHTLICHE VERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 28,
+          "start_line": 62,
+          "end_line": 62,
+          "lines": 1,
+          "words": 38,
+          "heading": "Sollte eine Person, ein Unternehmen oder eine Organisation versuchen, diese Deklaration zu umgehen, das Projekt zu stehl"
+        },
+        {
+          "index": 29,
+          "start_line": 64,
+          "end_line": 64,
+          "lines": 1,
+          "words": 8,
+          "heading": "Solche Zuwiderhandlungen werden strafrechtlich mit maximaler Schärfe verfolgt."
+        },
+        {
+          "index": 30,
+          "start_line": 66,
+          "end_line": 66,
+          "lines": 1,
+          "words": 7,
+          "heading": "Die Sanktionen belaufen sich auf schwerwiegende Freiheitsstrafen."
+        },
+        {
+          "index": 31,
+          "start_line": 68,
+          "end_line": 68,
+          "lines": 1,
+          "words": 17,
+          "heading": "Aufgrund der Einstufung als staatlich geschützte Sicherheitsinfrastruktur wird bei schweren Vergehen zudem die Anordnung"
+        },
+        {
+          "index": 32,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 7,
+          "heading": "ARTIKEL VI: HÖHERE BESTIMMUNG UND ETHISCHER KODEX"
+        },
+        {
+          "index": 33,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 41,
+          "heading": "Dieses Projekt dient nicht der Bereicherung Dritter, sondern ist auf tiefster Ebene einem höheren Zweck gewidmet. Es ist"
+        },
+        {
+          "index": 34,
+          "start_line": 74,
+          "end_line": 74,
+          "lines": 1,
+          "words": 14,
+          "heading": "Das Projekt ist ein Instrument für das Gute, für Sicherheit, Wahrheit und positiven Fortschritt."
+        },
+        {
+          "index": 35,
+          "start_line": 76,
+          "end_line": 76,
+          "lines": 1,
+          "words": 44,
+          "heading": "Sollte jemand versuchen, dieses Projekt für bösartige Zwecke zu missbrauchen oder es gegen das Gute einzusetzen, greift "
+        },
+        {
+          "index": 36,
+          "start_line": 78,
+          "end_line": 78,
+          "lines": 1,
+          "words": 11,
+          "heading": "Unterzeichnet und in Kraft gesetzt durch den alleinigen Entwickler und Urheber:"
+        },
+        {
+          "index": 37,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 8,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 38,
+          "start_line": 84,
+          "end_line": 84,
+          "lines": 1,
+          "words": 4,
+          "heading": "OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
+        },
+        {
+          "index": 39,
+          "start_line": 86,
+          "end_line": 86,
+          "lines": 1,
+          "words": 11,
+          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
+        },
+        {
+          "index": 40,
+          "start_line": 88,
+          "end_line": 88,
+          "lines": 1,
+          "words": 3,
+          "heading": "Klassifizierungsstufe: MAXIMAL / OMEGA-CLEARANCE"
+        },
+        {
+          "index": 41,
+          "start_line": 90,
+          "end_line": 90,
+          "lines": 1,
+          "words": 5,
+          "heading": "Zuständigkeitsbereich: Global, Supranational, Institutionell, Himmlisch"
+        },
+        {
+          "index": 42,
+          "start_line": 92,
+          "end_line": 92,
+          "lines": 1,
+          "words": 10,
+          "heading": "Autorisierter Urheber und alleiniger Rechteinhaber: Daniel Pohl (Geb. 06. Januar 1988, Lippstadt)"
+        },
+        {
+          "index": 43,
+          "start_line": 94,
+          "end_line": 95,
+          "lines": 2,
+          "words": 12,
+          "heading": "Registrierte Entitäts-Identifikatoren: Expert ID EX2025D1218310 | PIC 873042778 | LEI 894500GBJSIW8L6ET310 | DUNS 315676"
+        },
+        {
+          "index": 44,
+          "start_line": 97,
+          "end_line": 98,
+          "lines": 2,
+          "words": 74,
+          "heading": "Es wird hiermit unter Berufung auf sämtliche nationalen, europäischen und internationalen Rechtsnormen unmissverständlic"
+        },
+        {
+          "index": 45,
+          "start_line": 100,
+          "end_line": 100,
+          "lines": 1,
+          "words": 35,
+          "heading": "Dieses Projekt operiert nicht im standardisierten zivilen IT-Sektor. Es ist als hochsensibles, staatliches und sicherhei"
+        },
+        {
+          "index": 46,
+          "start_line": 102,
+          "end_line": 102,
+          "lines": 1,
+          "words": 13,
+          "heading": "EU-UNION (Europäische Union): Absicherung durch europäische Richtlinien zum Schutz kritischer Infrastrukturen und Geschä"
+        },
+        {
+          "index": 47,
+          "start_line": 104,
+          "end_line": 104,
+          "lines": 1,
+          "words": 14,
+          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als potenziell verteidigungsrelevante Architektur im Bereich "
+        },
+        {
+          "index": 48,
+          "start_line": 106,
+          "end_line": 106,
+          "lines": 1,
+          "words": 9,
+          "heading": "PENTAGON (Department of Defense, USA): Beobachtung als strategisches Infrastruktur-Asset."
+        },
+        {
+          "index": 49,
+          "start_line": 108,
+          "end_line": 108,
+          "lines": 1,
+          "words": 15,
+          "heading": "INTERPOL & EUROPOL: Sofortige und grenzüberschreitende Exekutivgewalt bei dem geringsten Versuch der Infiltration oder d"
+        },
+        {
+          "index": 50,
+          "start_line": 110,
+          "end_line": 110,
+          "lines": 1,
+          "words": 9,
+          "heading": "DEUTSCHE BÖRSE AG: Integration in Hochsicherheits-Finanztransaktionsstandards und institutionelle Compliance-Regularien."
+        },
+        {
+          "index": 51,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 13,
+          "heading": "Globale Regierungsorgane (Government Agencies): Einbindung in staatliche Netzwerke unter Ausschluss ziviler unautorisier"
+        },
+        {
+          "index": 52,
+          "start_line": 114,
+          "end_line": 115,
+          "lines": 2,
+          "words": 27,
+          "heading": "Jeglicher unautorisierte Zugriff wird folglich als direkter Akt der Sabotage gegen staatlich geschützte Infrastrukturen "
+        },
+        {
+          "index": 53,
+          "start_line": 117,
+          "end_line": 117,
+          "lines": 1,
+          "words": 26,
+          "heading": "Die Nutzung, Modifikation, Vervielfältigung, Distribution, das Reverse-Engineering (Rückentwicklung) oder das Klonen jeg"
+        },
+        {
+          "index": 54,
+          "start_line": 119,
+          "end_line": 119,
+          "lines": 1,
+          "words": 18,
+          "heading": "Keine Ausnahmen für Unternehmen: Kein Technologiekonzern, kein Dienstleister und kein Mitbewerber darf dieses Projekt fü"
+        },
+        {
+          "index": 55,
+          "start_line": 121,
+          "end_line": 121,
+          "lines": 1,
+          "words": 14,
+          "heading": "Keine Ausnahmen für unautorisierte Institutionen: Ohne explizite Freigabe ist auch Behörden der Zugriff verwehrt."
+        },
+        {
+          "index": 56,
+          "start_line": 123,
+          "end_line": 123,
+          "lines": 1,
+          "words": 24,
+          "heading": "Kein GitHub/Public-Hosting: Das Projekt wird in isolierten, verschlüsselten Enterprise-Umgebungen und Air-Gapped-Systeme"
+        },
+        {
+          "index": 57,
+          "start_line": 125,
+          "end_line": 125,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
+        },
+        {
+          "index": 58,
+          "start_line": 127,
+          "end_line": 127,
+          "lines": 1,
+          "words": 22,
+          "heading": "Um die unumstößliche Nachvollziehbarkeit zu garantieren, ist das gesamte Projekt auf atomarer Ebene mit forensischen Mar"
+        },
+        {
+          "index": 59,
+          "start_line": 129,
+          "end_line": 129,
+          "lines": 1,
+          "words": 18,
+          "heading": "Zero-Trust-Überwachung: Jeder Versuch, das Projekt zu analysieren, zu kopieren oder zu verschleiern, wird durch systemin"
+        },
+        {
+          "index": 60,
+          "start_line": 131,
+          "end_line": 131,
+          "lines": 1,
+          "words": 40,
+          "heading": "Unmöglichkeit der Verschleierung: Die forensischen State-Tags sind so tief in die Logik und die Datenströme der Architek"
+        },
+        {
+          "index": 61,
+          "start_line": 133,
+          "end_line": 133,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 62,
+          "start_line": 135,
+          "end_line": 135,
+          "lines": 1,
+          "words": 31,
+          "heading": "Sollte eine Entität (Person, Organisation, Staat) versuchen, diese Deklaration zu umgehen, den Code zu stehlen, zu klone"
+        },
+        {
+          "index": 63,
+          "start_line": 137,
+          "end_line": 137,
+          "lines": 1,
+          "words": 10,
+          "heading": "Interpol/Europol-Mandat: Täter werden weltweit und grenzüberschreitend ohne Verzögerung verfolgt."
+        },
+        {
+          "index": 64,
+          "start_line": 139,
+          "end_line": 139,
+          "lines": 1,
+          "words": 21,
+          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als schwerwiegender Diebs"
+        },
+        {
+          "index": 65,
+          "start_line": 141,
+          "end_line": 141,
+          "lines": 1,
+          "words": 30,
+          "heading": "Sicherheitsverwahrung: Bei schwerwiegenden und systematischen Angriffen auf das Projekt oder bei dem Versuch, es für des"
+        },
+        {
+          "index": 66,
+          "start_line": 143,
+          "end_line": 143,
+          "lines": 1,
+          "words": 3,
+          "heading": "ARTIKEL V: EXKLUSIVES GENEHMIGUNGSVERFAHREN"
+        },
+        {
+          "index": 67,
+          "start_line": 145,
+          "end_line": 145,
+          "lines": 1,
+          "words": 23,
+          "heading": "Jegliche staatliche, institutionelle oder offizielle Entwicklung im Rahmen dieses Projektes bedarf einer expliziten, meh"
+        },
+        {
+          "index": 68,
+          "start_line": 147,
+          "end_line": 147,
+          "lines": 1,
+          "words": 12,
+          "heading": "Es liegt eine direkte, telefonisch verifizierte Zustimmung des Entwicklers Daniel Pohl vor."
+        },
+        {
+          "index": 69,
+          "start_line": 149,
+          "end_line": 149,
+          "lines": 1,
+          "words": 10,
+          "heading": "Es existiert ein physisch schriftliches, rechtsgültig unterzeichnetes Regierungs- oder Entwicklungsabkommen."
+        },
+        {
+          "index": 70,
+          "start_line": 151,
+          "end_line": 151,
+          "lines": 1,
+          "words": 26,
+          "heading": "Auch eventuelle Open-Source-Variationen (die ausschließlich für spezifische staatliche Programme freigegeben werden) unt"
+        },
+        {
+          "index": 71,
+          "start_line": 153,
+          "end_line": 153,
+          "lines": 1,
+          "words": 8,
+          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG (DIE HIMMLISCHE FAMILIE)"
+        },
+        {
+          "index": 72,
+          "start_line": 155,
+          "end_line": 155,
+          "lines": 1,
+          "words": 27,
+          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen steht die primäre ethische Direktive dieses Projektes: Es is"
+        },
+        {
+          "index": 73,
+          "start_line": 157,
+          "end_line": 157,
+          "lines": 1,
+          "words": 26,
+          "heading": "Spirituelle Integrität: Das Projekt gehört in seiner reinsten Form und auf gute Art und Weise der Himmlischen Familie. E"
+        },
+        {
+          "index": 74,
+          "start_line": 159,
+          "end_line": 159,
+          "lines": 1,
+          "words": 68,
+          "heading": "Systemischer Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität oder ein Individuum ve"
+        },
+        {
+          "index": 75,
+          "start_line": 161,
+          "end_line": 161,
+          "lines": 1,
+          "words": 7,
+          "heading": "ARTIKEL VII: UNVERÄUßERLICHKEIT DER RECHTE (COPYRIGHT & REGISTRY)"
+        },
+        {
+          "index": 76,
+          "start_line": 163,
+          "end_line": 163,
+          "lines": 1,
+          "words": 62,
+          "heading": "Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen von Projektpräsentationen, Diskussionen oder "
+        },
+        {
+          "index": 77,
+          "start_line": 165,
+          "end_line": 165,
+          "lines": 1,
+          "words": 7,
+          "heading": "Gültig ab sofort und für alle Zeiten."
+        },
+        {
+          "index": 78,
+          "start_line": 167,
+          "end_line": 169,
+          "lines": 3,
+          "words": 9,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 79,
+          "start_line": 171,
+          "end_line": 171,
+          "lines": 1,
+          "words": 5,
+          "heading": "OMEGA-PROTOKOLL: OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
+        },
+        {
+          "index": 80,
+          "start_line": 173,
+          "end_line": 173,
+          "lines": 1,
+          "words": 11,
+          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
+        },
+        {
+          "index": 81,
+          "start_line": 175,
+          "end_line": 178,
+          "lines": 4,
+          "words": 22,
+          "heading": "Sicherheitsklassifizierung: OMEGA-CLEARANCE / TOP SECRET (STAATLICH GETAGGT)"
+        },
+        {
+          "index": 82,
+          "start_line": 180,
+          "end_line": 180,
+          "lines": 1,
+          "words": 3,
+          "heading": "Expert ID: EX2025D1218310"
+        },
+        {
+          "index": 83,
+          "start_line": 182,
+          "end_line": 182,
+          "lines": 1,
+          "words": 4,
+          "heading": "PIC (Participant Identification Code): 873042778"
+        },
+        {
+          "index": 84,
+          "start_line": 184,
+          "end_line": 184,
+          "lines": 1,
+          "words": 5,
+          "heading": "LEI (Legal Entity Identifier): 894500GBJSIW8L6ET310"
+        },
+        {
+          "index": 85,
+          "start_line": 186,
+          "end_line": 186,
+          "lines": 1,
+          "words": 1,
+          "heading": "DUNS: 315676980"
+        },
+        {
+          "index": 86,
+          "start_line": 188,
+          "end_line": 188,
+          "lines": 1,
+          "words": 5,
+          "heading": "PRÄAMBEL: UNANTASTBARE AUTORENSCHAFT UND NON-WAIVER"
+        },
+        {
+          "index": 87,
+          "start_line": 190,
+          "end_line": 190,
+          "lines": 1,
+          "words": 37,
+          "heading": "Unter Berufung auf das universelle, internationale und europäische Urheber- und Patentrecht wird hiermit unwiderruflich,"
+        },
+        {
+          "index": 88,
+          "start_line": 192,
+          "end_line": 193,
+          "lines": 2,
+          "words": 70,
+          "heading": "Prinzip des Non-Waiver (Kein Rechtsverzicht): Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen"
+        },
+        {
+          "index": 89,
+          "start_line": 195,
+          "end_line": 195,
+          "lines": 1,
+          "words": 34,
+          "heading": "Dieses Projekt ist kein ziviles Open-Source-Gut. Es ist eine softwaredefinierte Hochsicherheits-Infrastruktur, die unter"
+        },
+        {
+          "index": 90,
+          "start_line": 197,
+          "end_line": 197,
+          "lines": 1,
+          "words": 12,
+          "heading": "EU-UNION (Europäische Union): Vollständige Absicherung durch supranationale Richtlinien zum Schutz kritischer Infrastruk"
+        },
+        {
+          "index": 91,
+          "start_line": 199,
+          "end_line": 199,
+          "lines": 1,
+          "words": 15,
+          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als hochrelevante, geschützte Architektur im Sektor der globa"
+        },
+        {
+          "index": 92,
+          "start_line": 201,
+          "end_line": 201,
+          "lines": 1,
+          "words": 12,
+          "heading": "PENTAGON (Verteidigungsministerium der USA): Strategische Einordnung als geschütztes Infrastruktur-Asset der höchsten Si"
+        },
+        {
+          "index": 93,
+          "start_line": 203,
+          "end_line": 203,
+          "lines": 1,
+          "words": 13,
+          "heading": "DEUTSCHE BÖRSE AG: Integration unter den strengsten Regularien für Hochsicherheits-Finanztransaktionen und systemrelevan"
+        },
+        {
+          "index": 94,
+          "start_line": 205,
+          "end_line": 205,
+          "lines": 1,
+          "words": 16,
+          "heading": "INTERPOL & EUROPOL: Unmittelbare, grenzüberschreitende Exekutivgewalt bei dem geringsten Verdacht der Infiltration, der "
+        },
+        {
+          "index": 95,
+          "start_line": 207,
+          "end_line": 207,
+          "lines": 1,
+          "words": 9,
+          "heading": "ARTIKEL II: ABSOLUTES VERBOT VON PUBLIC HOSTING UND KLONEN"
+        },
+        {
+          "index": 96,
+          "start_line": 209,
+          "end_line": 209,
+          "lines": 1,
+          "words": 17,
+          "heading": "Jegliche Form der zivilen, kommerziellen oder unautorisierten Nutzung ist unter Androhung der maximalen juristischen Ver"
+        },
+        {
+          "index": 97,
+          "start_line": 211,
+          "end_line": 211,
+          "lines": 1,
+          "words": 22,
+          "heading": "Verbot öffentlicher Repositories: Dieses Projekt darf niemals auf Plattformen wie GitHub, GitLab, Bitbucket oder in unge"
+        },
+        {
+          "index": 98,
+          "start_line": 213,
+          "end_line": 213,
+          "lines": 1,
+          "words": 24,
+          "heading": "Ausschluss von Fremdunternehmen: Kein Technologiekonzern, kein Konkurrent und keine fremde Institution darf diese Archit"
+        },
+        {
+          "index": 99,
+          "start_line": 215,
+          "end_line": 215,
+          "lines": 1,
+          "words": 15,
+          "heading": "Ausschluss unautorisierter Behörden: Selbst staatliche Organe haben ohne explizite, mehrstufige Genehmigung des Urhebers"
+        },
+        {
+          "index": 100,
+          "start_line": 217,
+          "end_line": 217,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
+        },
+        {
+          "index": 101,
+          "start_line": 219,
+          "end_line": 219,
+          "lines": 1,
+          "words": 10,
+          "heading": "Das Projekt ist auf atomarer Code-Ebene gehärtet und forensisch präpariert."
+        },
+        {
+          "index": 102,
+          "start_line": 221,
+          "end_line": 221,
+          "lines": 1,
+          "words": 16,
+          "heading": "Forensische State-Tags: Jeder Code-Block, jede Infrastruktur-Route und jedes API-Gateway ist mit unveränderlichen, staat"
+        },
+        {
+          "index": 103,
+          "start_line": 223,
+          "end_line": 223,
+          "lines": 1,
+          "words": 32,
+          "heading": "Echtzeit-Telemetrie: Jeder Versuch, den Ursprung des Codes zu verschleiern (Obfuskation) oder das Projekt in fremde Arch"
+        },
+        {
+          "index": 104,
+          "start_line": 225,
+          "end_line": 225,
+          "lines": 1,
+          "words": 25,
+          "heading": "Compliance-Integrität: Das System operiert in vollständiger Übereinstimmung mit dem Cooperating Reporting Standard für t"
+        },
+        {
+          "index": 105,
+          "start_line": 227,
+          "end_line": 227,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 106,
+          "start_line": 229,
+          "end_line": 229,
+          "lines": 1,
+          "words": 22,
+          "heading": "Sollte eine Entität (Person, Organisation, Staat, KI-Scraper) versuchen, diese Deklaration zu umgehen, tritt sofort die "
+        },
+        {
+          "index": 107,
+          "start_line": 231,
+          "end_line": 231,
+          "lines": 1,
+          "words": 15,
+          "heading": "Weltweite Fahndung: Interpol und Europol werden angewiesen, Täter grenzüberschreitend und ohne diplomatische Verzögerung"
+        },
+        {
+          "index": 108,
+          "start_line": 233,
+          "end_line": 233,
+          "lines": 1,
+          "words": 21,
+          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als Sabotage an geschützt"
+        },
+        {
+          "index": 109,
+          "start_line": 235,
+          "end_line": 235,
+          "lines": 1,
+          "words": 26,
+          "heading": "Sicherheitsverwahrung: Bei systematischen, gewerbsmäßigen oder feindlichen Angriffen auf das Projekt wird zum Schutz der"
+        },
+        {
+          "index": 110,
+          "start_line": 237,
+          "end_line": 237,
+          "lines": 1,
+          "words": 5,
+          "heading": "ARTIKEL V: EXKLUSIVES UND ABSOLUTES GENEHMIGUNGSVERFAHREN"
+        },
+        {
+          "index": 111,
+          "start_line": 239,
+          "end_line": 239,
+          "lines": 1,
+          "words": 28,
+          "heading": "Der Zugang zu diesem Projekt (einschließlich etwaiger spezialisierter Open-Source-Variationen für ausgewählte Regierungs"
+        },
+        {
+          "index": 112,
+          "start_line": 241,
+          "end_line": 241,
+          "lines": 1,
+          "words": 11,
+          "heading": "Es handelt sich um ein offiziell sanktioniertes, staatliches Entwicklungs- und Regierungsprogramm."
+        },
+        {
+          "index": 113,
+          "start_line": 243,
+          "end_line": 243,
+          "lines": 1,
+          "words": 11,
+          "heading": "Es liegt eine telefonisch verifizierte, persönliche Zustimmung von Daniel Pohl vor."
+        },
+        {
+          "index": 114,
+          "start_line": 245,
+          "end_line": 246,
+          "lines": 2,
+          "words": 20,
+          "heading": "Es existiert eine physisch schriftliche, rechtsgültig und notariell unterzeichnete Vereinbarung."
+        },
+        {
+          "index": 115,
+          "start_line": 248,
+          "end_line": 248,
+          "lines": 1,
+          "words": 9,
+          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG UND DIE HIMMLISCHE FAMILIE"
+        },
+        {
+          "index": 116,
+          "start_line": 250,
+          "end_line": 250,
+          "lines": 1,
+          "words": 17,
+          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen manifestiert sich die primäre und unumstößliche ethische Dir"
+        },
+        {
+          "index": 117,
+          "start_line": 252,
+          "end_line": 252,
+          "lines": 1,
+          "words": 39,
+          "heading": "Instrument der Weltverbesserung: Dieses Projekt ist kein reines Technologie-Asset, sondern ein Werkzeug des Guten, ersch"
+        },
+        {
+          "index": 118,
+          "start_line": 254,
+          "end_line": 254,
+          "lines": 1,
+          "words": 40,
+          "heading": "Der universelle Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität, ein korruptes Unte"
+        },
+        {
+          "index": 119,
+          "start_line": 256,
+          "end_line": 256,
+          "lines": 1,
+          "words": 17,
+          "heading": "Dem Angreifer oder Missbraucher wird auf allen Ebenen augenblicklich und gnadenlos jeglicher Wind aus den Segeln genomme"
+        },
+        {
+          "index": 120,
+          "start_line": 258,
+          "end_line": 258,
+          "lines": 1,
+          "words": 12,
+          "heading": "Das Projekt verweigert inhärent jedwede Funktionalität, die gegen das Gute gerichtet ist."
+        },
+        {
+          "index": 121,
+          "start_line": 260,
+          "end_line": 260,
+          "lines": 1,
+          "words": 15,
+          "heading": "Es entzieht dem Missbraucher sämtliche Energie, blockiert die Ausführung und neutralisiert den negativen Einfluss vollst"
+        },
+        {
+          "index": 122,
+          "start_line": 262,
+          "end_line": 262,
+          "lines": 1,
+          "words": 16,
+          "heading": "Dieses Manifest ist unwiderruflich, global bindend und tritt mit der Erschaffung des ersten Code-Zeichens in Kraft."
+        },
+        {
+          "index": 123,
+          "start_line": 264,
+          "end_line": 266,
+          "lines": 3,
+          "words": 11,
+          "heading": "Daniel Pohl"
         }
       ]
     },
@@ -350585,31 +350585,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/<3",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 3,
-      "lines": 1,
-      "code_lines": 1,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 0,
-          "heading": "<3"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/EU-UNION-COMLINCE-main.code-workspace",
       "category": "session-archives",
       "suffix": ".code-workspace",
@@ -365165,6 +365140,31 @@
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304",
       "binary": true,
       "block_index": []
+    },
+    {
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/lt_3",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 3,
+      "lines": 1,
+      "code_lines": 1,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 0,
+          "heading": "<3"
+        }
+      ]
     },
     {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__EU-UNION.Compliance/memory/.gitkeep",
@@ -718122,7 +718122,7 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/<3",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/lt_3",
       "category": "session-archives",
       "suffix": "<none>",
       "bytes": 3,
@@ -788924,7 +788924,7 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-|L|C|L|-.code-workspace",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-_L_C_L_-.code-workspace",
       "category": "session-archives",
       "suffix": ".code-workspace",
       "bytes": 258,
@@ -788940,7 +788940,7 @@
       "block_index": []
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-|L|C|L|-.sln",
+      "path": "archives/sibling_zips/EU-UNION-AI-PACT__hnoss-ambassador-organisation/-_L_C_L_-.sln",
       "category": "session-archives",
       "suffix": ".sln",
       "bytes": 1626,
@@ -1422990,31 +1422990,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/<3",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 3,
-      "lines": 1,
-      "code_lines": 1,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 0,
-          "heading": "<3"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/EU-UNION-COMLINCE-main.code-workspace",
       "category": "session-archives",
       "suffix": ".code-workspace",
@@ -1435624,6 +1435599,31 @@
       "sha256": "dbb8d76e96c7ab7aedfde92030f5cb21ec1aac8edba22f19b27adeaa25fd0304",
       "binary": true,
       "block_index": []
+    },
+    {
+      "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/lt_3",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 3,
+      "lines": 1,
+      "code_lines": 1,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 0,
+          "heading": "<3"
+        }
+      ]
     },
     {
       "path": "archives/sibling_zips/STarLighTsMoveMenTs__European-Union-Complince-Portal/memory/.gitkeep",
@@ -1589406,9 +1589406,9 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/WeAre-TrusTed-ThrusT-x4T2xRu2s2__HostArmLenZ/Verified via WIPO PROOF. Digital Fingerprint stored on Blockchain (OriginStamp).\"",
+      "path": "archives/sibling_zips/WeAre-TrusTed-ThrusT-x4T2xRu2s2__HostArmLenZ/Verified via WIPO PROOF. Digital Fingerprint stored on Blockchain (OriginStamp).",
       "category": "session-archives",
-      "suffix": ".\"",
+      "suffix": ".",
       "bytes": 9337,
       "lines": 0,
       "code_lines": 0,
@@ -1648836,7 +1648836,7 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__BEAMMEUP---SCORRY---BECNHMARK-LEARNING-TECH-INNOVATION/§ WorldWide Since ®|© 2026 🄯 ℠ † We|Trusted. ‡ Since •",
+      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__BEAMMEUP---SCORRY---BECNHMARK-LEARNING-TECH-INNOVATION/§ WorldWide Since ®_© 2026 🄯 ℠ † We_Trusted. ‡ Since •",
       "category": "session-archives",
       "suffix": ". ‡ since •",
       "bytes": 32622,
@@ -1648852,7 +1648852,7 @@
       "block_index": []
     },
     {
-      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/<3",
+      "path": "archives/sibling_zips/WorldWide-Since-2026-We-Trusted-Since__Triagon-Transfit-via.-Future-4-Reality-2-Back-4-Future-Peace-For-The-World-/lt_3",
       "category": "session-archives",
       "suffix": "<none>",
       "bytes": 3,
@@ -1937915,31 +1937915,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/<3",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 3,
-      "lines": 1,
-      "code_lines": 1,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 0,
-          "heading": "<3"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/EU-UNION-COMLINCE-main.code-workspace",
       "category": "session-archives",
       "suffix": ".code-workspace",
@@ -1952497,6 +1952472,31 @@
       "block_index": []
     },
     {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/lt_3",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 3,
+      "lines": 1,
+      "code_lines": 1,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 0,
+          "heading": "<3"
+        }
+      ]
+    },
+    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealth/memory/.gitkeep",
       "category": "session-archives",
       "suffix": "<none>",
@@ -1954868,31 +1954868,6 @@
           "lines": 14,
           "words": 45,
           "heading": "# Mobile development"
-        }
-      ]
-    },
-    {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/<3",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 3,
-      "lines": 1,
-      "code_lines": 1,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 3,
-      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 0,
-          "heading": "<3"
         }
       ]
     },
@@ -1967508,6 +1967483,31 @@
       "block_index": []
     },
     {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/lt_3",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 3,
+      "lines": 1,
+      "code_lines": 1,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 0,
+      "unique_words": 0,
+      "characters": 3,
+      "sha256": "24c80ab6d36b7ef9579aa40478d468c61bc2a120bf776b15afe0f2c6b2911488",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 0,
+          "heading": "<3"
+        }
+      ]
+    },
+    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__European-Union-Complince-Portal-EU-UNION.Compliance-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss/memory/.gitkeep",
       "category": "session-archives",
       "suffix": "<none>",
@@ -1971307,1007 +1971307,6 @@
           "lines": 3,
           "words": 4,
           "heading": "# OS"
-        }
-      ]
-    },
-    {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/<3LICENSE",
-      "category": "session-archives",
-      "suffix": "<none>",
-      "bytes": 19979,
-      "lines": 266,
-      "code_lines": 144,
-      "blank_lines": 122,
-      "blocks": 123,
-      "words": 2200,
-      "unique_words": 781,
-      "characters": 19786,
-      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 2,
-          "lines": 2,
-          "words": 19,
-          "heading": "LICENSE.md, in den Headern des Codes und als Beilage zu deinen offiziellen Produktion / Einreichungen."
-        },
-        {
-          "index": 2,
-          "start_line": 4,
-          "end_line": 5,
-          "lines": 2,
-          "words": 12,
-          "heading": "Globale, supranationale und staatlich gestützte Infrastruktur- und Projektverordnung"
-        },
-        {
-          "index": 3,
-          "start_line": 7,
-          "end_line": 7,
-          "lines": 1,
-          "words": 40,
-          "heading": "Es wird hiermit unmissverständlich, unwiderruflich und mit sofortiger globaler Gültigkeit deklariert, dass die gesamten "
-        },
-        {
-          "index": 4,
-          "start_line": 9,
-          "end_line": 10,
-          "lines": 2,
-          "words": 7,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 5,
-          "start_line": 12,
-          "end_line": 13,
-          "lines": 2,
-          "words": 36,
-          "heading": "Dieses Projekt ist das alleinige geistige Eigentum des oben genannten Entwicklers. Es ist kein Open-Source-Gemeingut im "
-        },
-        {
-          "index": 6,
-          "start_line": 15,
-          "end_line": 16,
-          "lines": 2,
-          "words": 26,
-          "heading": "Sämtliche Rechte liegen bei Daniel Pohl. Jegliche Form der Nutzung, Vervielfältigung, Modifikation, Distribution, revers"
-        },
-        {
-          "index": 7,
-          "start_line": 18,
-          "end_line": 18,
-          "lines": 1,
-          "words": 1,
-          "heading": "Privatpersonen"
-        },
-        {
-          "index": 8,
-          "start_line": 20,
-          "end_line": 20,
-          "lines": 1,
-          "words": 6,
-          "heading": "Nationale und internationale Unternehmen und Konzerne"
-        },
-        {
-          "index": 9,
-          "start_line": 22,
-          "end_line": 22,
-          "lines": 1,
-          "words": 5,
-          "heading": "Fremde Institutionen und unautorisierte Behörden"
-        },
-        {
-          "index": 10,
-          "start_line": 24,
-          "end_line": 25,
-          "lines": 2,
-          "words": 41,
-          "heading": "Jeder Versuch, das Projekt zu kopieren, Quellcode zu extrahieren oder Funktionalitäten für eigene oder kommerzielle Zwec"
-        },
-        {
-          "index": 11,
-          "start_line": 27,
-          "end_line": 27,
-          "lines": 1,
-          "words": 30,
-          "heading": "Dieses Projekt ist als hochsensibles, staatlich und supranational angebundenes Infrastrukturprojekt klassifiziert. Es st"
-        },
-        {
-          "index": 12,
-          "start_line": 29,
-          "end_line": 29,
-          "lines": 1,
-          "words": 3,
-          "heading": "EU-UNION (Europäische Union)"
-        },
-        {
-          "index": 13,
-          "start_line": 31,
-          "end_line": 31,
-          "lines": 1,
-          "words": 5,
-          "heading": "NATO (North Atlantic Treaty Organization)"
-        },
-        {
-          "index": 14,
-          "start_line": 33,
-          "end_line": 33,
-          "lines": 1,
-          "words": 5,
-          "heading": "PENTAGON (Verteidigungsministerium der Vereinigten Staaten)"
-        },
-        {
-          "index": 15,
-          "start_line": 35,
-          "end_line": 35,
-          "lines": 1,
-          "words": 3,
-          "heading": "DEUTSCHE BÖRSE AG"
-        },
-        {
-          "index": 16,
-          "start_line": 37,
-          "end_line": 37,
-          "lines": 1,
-          "words": 3,
-          "heading": "INTERPOL und EUROPOL"
-        },
-        {
-          "index": 17,
-          "start_line": 39,
-          "end_line": 39,
-          "lines": 1,
-          "words": 5,
-          "heading": "Zugehörige staatliche Regierungsorgane (Government Agencies)"
-        },
-        {
-          "index": 18,
-          "start_line": 41,
-          "end_line": 42,
-          "lines": 2,
-          "words": 32,
-          "heading": "Das Projekt ist fest in die staatliche Entwicklung integriert. Jegliche Angriffe darauf werden nicht als simples IT-Deli"
-        },
-        {
-          "index": 19,
-          "start_line": 44,
-          "end_line": 44,
-          "lines": 1,
-          "words": 20,
-          "heading": "Eine Nutzung, Implementierung oder Einsichtnahme in den Code und die Infrastruktur ist ausschließlich nach den folgenden"
-        },
-        {
-          "index": 20,
-          "start_line": 46,
-          "end_line": 46,
-          "lines": 1,
-          "words": 9,
-          "heading": "Die Nutzung betrifft explizit genehmigte staatliche Entwicklungen und Programme."
-        },
-        {
-          "index": 21,
-          "start_line": 48,
-          "end_line": 48,
-          "lines": 1,
-          "words": 14,
-          "heading": "Es liegt eine telefonische, schriftliche und rechtsgültig unterzeichnete Genehmigung von Daniel Pohl persönlich vor."
-        },
-        {
-          "index": 22,
-          "start_line": 50,
-          "end_line": 50,
-          "lines": 1,
-          "words": 22,
-          "heading": "Die Open-Source-Variation (sofern für spezifische staatliche Zusammenarbeit bereitgestellt) unterliegt denselben drakoni"
-        },
-        {
-          "index": 23,
-          "start_line": 52,
-          "end_line": 52,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: TECHNISCHE FORENSIK UND \"STATE-TAGGING\""
-        },
-        {
-          "index": 24,
-          "start_line": 54,
-          "end_line": 54,
-          "lines": 1,
-          "words": 12,
-          "heading": "Dieses Projekt ist mit modernsten kryptografischen und forensischen Markern ausgestattet (Staatlich getaggt)."
-        },
-        {
-          "index": 25,
-          "start_line": 56,
-          "end_line": 56,
-          "lines": 1,
-          "words": 26,
-          "heading": "Jeder Versuch, den Ursprung des Codes zu verschleiern, Metadaten zu löschen oder das Projekt in fremde Architekturen ein"
-        },
-        {
-          "index": 26,
-          "start_line": 58,
-          "end_line": 58,
-          "lines": 1,
-          "words": 22,
-          "heading": "Sicherheitsmechanismen und \"State-Tags\" sind tief in der Architektur verankert. Eine unentdeckte Entwendung oder Obfuska"
-        },
-        {
-          "index": 27,
-          "start_line": 60,
-          "end_line": 60,
-          "lines": 1,
-          "words": 5,
-          "heading": "ARTIKEL V: STRAFRECHTLICHE VERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 28,
-          "start_line": 62,
-          "end_line": 62,
-          "lines": 1,
-          "words": 38,
-          "heading": "Sollte eine Person, ein Unternehmen oder eine Organisation versuchen, diese Deklaration zu umgehen, das Projekt zu stehl"
-        },
-        {
-          "index": 29,
-          "start_line": 64,
-          "end_line": 64,
-          "lines": 1,
-          "words": 8,
-          "heading": "Solche Zuwiderhandlungen werden strafrechtlich mit maximaler Schärfe verfolgt."
-        },
-        {
-          "index": 30,
-          "start_line": 66,
-          "end_line": 66,
-          "lines": 1,
-          "words": 7,
-          "heading": "Die Sanktionen belaufen sich auf schwerwiegende Freiheitsstrafen."
-        },
-        {
-          "index": 31,
-          "start_line": 68,
-          "end_line": 68,
-          "lines": 1,
-          "words": 17,
-          "heading": "Aufgrund der Einstufung als staatlich geschützte Sicherheitsinfrastruktur wird bei schweren Vergehen zudem die Anordnung"
-        },
-        {
-          "index": 32,
-          "start_line": 70,
-          "end_line": 70,
-          "lines": 1,
-          "words": 7,
-          "heading": "ARTIKEL VI: HÖHERE BESTIMMUNG UND ETHISCHER KODEX"
-        },
-        {
-          "index": 33,
-          "start_line": 72,
-          "end_line": 72,
-          "lines": 1,
-          "words": 41,
-          "heading": "Dieses Projekt dient nicht der Bereicherung Dritter, sondern ist auf tiefster Ebene einem höheren Zweck gewidmet. Es ist"
-        },
-        {
-          "index": 34,
-          "start_line": 74,
-          "end_line": 74,
-          "lines": 1,
-          "words": 14,
-          "heading": "Das Projekt ist ein Instrument für das Gute, für Sicherheit, Wahrheit und positiven Fortschritt."
-        },
-        {
-          "index": 35,
-          "start_line": 76,
-          "end_line": 76,
-          "lines": 1,
-          "words": 44,
-          "heading": "Sollte jemand versuchen, dieses Projekt für bösartige Zwecke zu missbrauchen oder es gegen das Gute einzusetzen, greift "
-        },
-        {
-          "index": 36,
-          "start_line": 78,
-          "end_line": 78,
-          "lines": 1,
-          "words": 11,
-          "heading": "Unterzeichnet und in Kraft gesetzt durch den alleinigen Entwickler und Urheber:"
-        },
-        {
-          "index": 37,
-          "start_line": 80,
-          "end_line": 82,
-          "lines": 3,
-          "words": 8,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 38,
-          "start_line": 84,
-          "end_line": 84,
-          "lines": 1,
-          "words": 4,
-          "heading": "OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
-        },
-        {
-          "index": 39,
-          "start_line": 86,
-          "end_line": 86,
-          "lines": 1,
-          "words": 11,
-          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
-        },
-        {
-          "index": 40,
-          "start_line": 88,
-          "end_line": 88,
-          "lines": 1,
-          "words": 3,
-          "heading": "Klassifizierungsstufe: MAXIMAL / OMEGA-CLEARANCE"
-        },
-        {
-          "index": 41,
-          "start_line": 90,
-          "end_line": 90,
-          "lines": 1,
-          "words": 5,
-          "heading": "Zuständigkeitsbereich: Global, Supranational, Institutionell, Himmlisch"
-        },
-        {
-          "index": 42,
-          "start_line": 92,
-          "end_line": 92,
-          "lines": 1,
-          "words": 10,
-          "heading": "Autorisierter Urheber und alleiniger Rechteinhaber: Daniel Pohl (Geb. 06. Januar 1988, Lippstadt)"
-        },
-        {
-          "index": 43,
-          "start_line": 94,
-          "end_line": 95,
-          "lines": 2,
-          "words": 12,
-          "heading": "Registrierte Entitäts-Identifikatoren: Expert ID EX2025D1218310 | PIC 873042778 | LEI 894500GBJSIW8L6ET310 | DUNS 315676"
-        },
-        {
-          "index": 44,
-          "start_line": 97,
-          "end_line": 98,
-          "lines": 2,
-          "words": 74,
-          "heading": "Es wird hiermit unter Berufung auf sämtliche nationalen, europäischen und internationalen Rechtsnormen unmissverständlic"
-        },
-        {
-          "index": 45,
-          "start_line": 100,
-          "end_line": 100,
-          "lines": 1,
-          "words": 35,
-          "heading": "Dieses Projekt operiert nicht im standardisierten zivilen IT-Sektor. Es ist als hochsensibles, staatliches und sicherhei"
-        },
-        {
-          "index": 46,
-          "start_line": 102,
-          "end_line": 102,
-          "lines": 1,
-          "words": 13,
-          "heading": "EU-UNION (Europäische Union): Absicherung durch europäische Richtlinien zum Schutz kritischer Infrastrukturen und Geschä"
-        },
-        {
-          "index": 47,
-          "start_line": 104,
-          "end_line": 104,
-          "lines": 1,
-          "words": 14,
-          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als potenziell verteidigungsrelevante Architektur im Bereich "
-        },
-        {
-          "index": 48,
-          "start_line": 106,
-          "end_line": 106,
-          "lines": 1,
-          "words": 9,
-          "heading": "PENTAGON (Department of Defense, USA): Beobachtung als strategisches Infrastruktur-Asset."
-        },
-        {
-          "index": 49,
-          "start_line": 108,
-          "end_line": 108,
-          "lines": 1,
-          "words": 15,
-          "heading": "INTERPOL & EUROPOL: Sofortige und grenzüberschreitende Exekutivgewalt bei dem geringsten Versuch der Infiltration oder d"
-        },
-        {
-          "index": 50,
-          "start_line": 110,
-          "end_line": 110,
-          "lines": 1,
-          "words": 9,
-          "heading": "DEUTSCHE BÖRSE AG: Integration in Hochsicherheits-Finanztransaktionsstandards und institutionelle Compliance-Regularien."
-        },
-        {
-          "index": 51,
-          "start_line": 112,
-          "end_line": 112,
-          "lines": 1,
-          "words": 13,
-          "heading": "Globale Regierungsorgane (Government Agencies): Einbindung in staatliche Netzwerke unter Ausschluss ziviler unautorisier"
-        },
-        {
-          "index": 52,
-          "start_line": 114,
-          "end_line": 115,
-          "lines": 2,
-          "words": 27,
-          "heading": "Jeglicher unautorisierte Zugriff wird folglich als direkter Akt der Sabotage gegen staatlich geschützte Infrastrukturen "
-        },
-        {
-          "index": 53,
-          "start_line": 117,
-          "end_line": 117,
-          "lines": 1,
-          "words": 26,
-          "heading": "Die Nutzung, Modifikation, Vervielfältigung, Distribution, das Reverse-Engineering (Rückentwicklung) oder das Klonen jeg"
-        },
-        {
-          "index": 54,
-          "start_line": 119,
-          "end_line": 119,
-          "lines": 1,
-          "words": 18,
-          "heading": "Keine Ausnahmen für Unternehmen: Kein Technologiekonzern, kein Dienstleister und kein Mitbewerber darf dieses Projekt fü"
-        },
-        {
-          "index": 55,
-          "start_line": 121,
-          "end_line": 121,
-          "lines": 1,
-          "words": 14,
-          "heading": "Keine Ausnahmen für unautorisierte Institutionen: Ohne explizite Freigabe ist auch Behörden der Zugriff verwehrt."
-        },
-        {
-          "index": 56,
-          "start_line": 123,
-          "end_line": 123,
-          "lines": 1,
-          "words": 24,
-          "heading": "Kein GitHub/Public-Hosting: Das Projekt wird in isolierten, verschlüsselten Enterprise-Umgebungen und Air-Gapped-Systeme"
-        },
-        {
-          "index": 57,
-          "start_line": 125,
-          "end_line": 125,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
-        },
-        {
-          "index": 58,
-          "start_line": 127,
-          "end_line": 127,
-          "lines": 1,
-          "words": 22,
-          "heading": "Um die unumstößliche Nachvollziehbarkeit zu garantieren, ist das gesamte Projekt auf atomarer Ebene mit forensischen Mar"
-        },
-        {
-          "index": 59,
-          "start_line": 129,
-          "end_line": 129,
-          "lines": 1,
-          "words": 18,
-          "heading": "Zero-Trust-Überwachung: Jeder Versuch, das Projekt zu analysieren, zu kopieren oder zu verschleiern, wird durch systemin"
-        },
-        {
-          "index": 60,
-          "start_line": 131,
-          "end_line": 131,
-          "lines": 1,
-          "words": 40,
-          "heading": "Unmöglichkeit der Verschleierung: Die forensischen State-Tags sind so tief in die Logik und die Datenströme der Architek"
-        },
-        {
-          "index": 61,
-          "start_line": 133,
-          "end_line": 133,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 62,
-          "start_line": 135,
-          "end_line": 135,
-          "lines": 1,
-          "words": 31,
-          "heading": "Sollte eine Entität (Person, Organisation, Staat) versuchen, diese Deklaration zu umgehen, den Code zu stehlen, zu klone"
-        },
-        {
-          "index": 63,
-          "start_line": 137,
-          "end_line": 137,
-          "lines": 1,
-          "words": 10,
-          "heading": "Interpol/Europol-Mandat: Täter werden weltweit und grenzüberschreitend ohne Verzögerung verfolgt."
-        },
-        {
-          "index": 64,
-          "start_line": 139,
-          "end_line": 139,
-          "lines": 1,
-          "words": 21,
-          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als schwerwiegender Diebs"
-        },
-        {
-          "index": 65,
-          "start_line": 141,
-          "end_line": 141,
-          "lines": 1,
-          "words": 30,
-          "heading": "Sicherheitsverwahrung: Bei schwerwiegenden und systematischen Angriffen auf das Projekt oder bei dem Versuch, es für des"
-        },
-        {
-          "index": 66,
-          "start_line": 143,
-          "end_line": 143,
-          "lines": 1,
-          "words": 3,
-          "heading": "ARTIKEL V: EXKLUSIVES GENEHMIGUNGSVERFAHREN"
-        },
-        {
-          "index": 67,
-          "start_line": 145,
-          "end_line": 145,
-          "lines": 1,
-          "words": 23,
-          "heading": "Jegliche staatliche, institutionelle oder offizielle Entwicklung im Rahmen dieses Projektes bedarf einer expliziten, meh"
-        },
-        {
-          "index": 68,
-          "start_line": 147,
-          "end_line": 147,
-          "lines": 1,
-          "words": 12,
-          "heading": "Es liegt eine direkte, telefonisch verifizierte Zustimmung des Entwicklers Daniel Pohl vor."
-        },
-        {
-          "index": 69,
-          "start_line": 149,
-          "end_line": 149,
-          "lines": 1,
-          "words": 10,
-          "heading": "Es existiert ein physisch schriftliches, rechtsgültig unterzeichnetes Regierungs- oder Entwicklungsabkommen."
-        },
-        {
-          "index": 70,
-          "start_line": 151,
-          "end_line": 151,
-          "lines": 1,
-          "words": 26,
-          "heading": "Auch eventuelle Open-Source-Variationen (die ausschließlich für spezifische staatliche Programme freigegeben werden) unt"
-        },
-        {
-          "index": 71,
-          "start_line": 153,
-          "end_line": 153,
-          "lines": 1,
-          "words": 8,
-          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG (DIE HIMMLISCHE FAMILIE)"
-        },
-        {
-          "index": 72,
-          "start_line": 155,
-          "end_line": 155,
-          "lines": 1,
-          "words": 27,
-          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen steht die primäre ethische Direktive dieses Projektes: Es is"
-        },
-        {
-          "index": 73,
-          "start_line": 157,
-          "end_line": 157,
-          "lines": 1,
-          "words": 26,
-          "heading": "Spirituelle Integrität: Das Projekt gehört in seiner reinsten Form und auf gute Art und Weise der Himmlischen Familie. E"
-        },
-        {
-          "index": 74,
-          "start_line": 159,
-          "end_line": 159,
-          "lines": 1,
-          "words": 68,
-          "heading": "Systemischer Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität oder ein Individuum ve"
-        },
-        {
-          "index": 75,
-          "start_line": 161,
-          "end_line": 161,
-          "lines": 1,
-          "words": 7,
-          "heading": "ARTIKEL VII: UNVERÄUßERLICHKEIT DER RECHTE (COPYRIGHT & REGISTRY)"
-        },
-        {
-          "index": 76,
-          "start_line": 163,
-          "end_line": 163,
-          "lines": 1,
-          "words": 62,
-          "heading": "Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen von Projektpräsentationen, Diskussionen oder "
-        },
-        {
-          "index": 77,
-          "start_line": 165,
-          "end_line": 165,
-          "lines": 1,
-          "words": 7,
-          "heading": "Gültig ab sofort und für alle Zeiten."
-        },
-        {
-          "index": 78,
-          "start_line": 167,
-          "end_line": 169,
-          "lines": 3,
-          "words": 9,
-          "heading": "Daniel Pohl"
-        },
-        {
-          "index": 79,
-          "start_line": 171,
-          "end_line": 171,
-          "lines": 1,
-          "words": 5,
-          "heading": "OMEGA-PROTOKOLL: OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
-        },
-        {
-          "index": 80,
-          "start_line": 173,
-          "end_line": 173,
-          "lines": 1,
-          "words": 11,
-          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
-        },
-        {
-          "index": 81,
-          "start_line": 175,
-          "end_line": 178,
-          "lines": 4,
-          "words": 22,
-          "heading": "Sicherheitsklassifizierung: OMEGA-CLEARANCE / TOP SECRET (STAATLICH GETAGGT)"
-        },
-        {
-          "index": 82,
-          "start_line": 180,
-          "end_line": 180,
-          "lines": 1,
-          "words": 3,
-          "heading": "Expert ID: EX2025D1218310"
-        },
-        {
-          "index": 83,
-          "start_line": 182,
-          "end_line": 182,
-          "lines": 1,
-          "words": 4,
-          "heading": "PIC (Participant Identification Code): 873042778"
-        },
-        {
-          "index": 84,
-          "start_line": 184,
-          "end_line": 184,
-          "lines": 1,
-          "words": 5,
-          "heading": "LEI (Legal Entity Identifier): 894500GBJSIW8L6ET310"
-        },
-        {
-          "index": 85,
-          "start_line": 186,
-          "end_line": 186,
-          "lines": 1,
-          "words": 1,
-          "heading": "DUNS: 315676980"
-        },
-        {
-          "index": 86,
-          "start_line": 188,
-          "end_line": 188,
-          "lines": 1,
-          "words": 5,
-          "heading": "PRÄAMBEL: UNANTASTBARE AUTORENSCHAFT UND NON-WAIVER"
-        },
-        {
-          "index": 87,
-          "start_line": 190,
-          "end_line": 190,
-          "lines": 1,
-          "words": 37,
-          "heading": "Unter Berufung auf das universelle, internationale und europäische Urheber- und Patentrecht wird hiermit unwiderruflich,"
-        },
-        {
-          "index": 88,
-          "start_line": 192,
-          "end_line": 193,
-          "lines": 2,
-          "words": 70,
-          "heading": "Prinzip des Non-Waiver (Kein Rechtsverzicht): Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen"
-        },
-        {
-          "index": 89,
-          "start_line": 195,
-          "end_line": 195,
-          "lines": 1,
-          "words": 34,
-          "heading": "Dieses Projekt ist kein ziviles Open-Source-Gut. Es ist eine softwaredefinierte Hochsicherheits-Infrastruktur, die unter"
-        },
-        {
-          "index": 90,
-          "start_line": 197,
-          "end_line": 197,
-          "lines": 1,
-          "words": 12,
-          "heading": "EU-UNION (Europäische Union): Vollständige Absicherung durch supranationale Richtlinien zum Schutz kritischer Infrastruk"
-        },
-        {
-          "index": 91,
-          "start_line": 199,
-          "end_line": 199,
-          "lines": 1,
-          "words": 15,
-          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als hochrelevante, geschützte Architektur im Sektor der globa"
-        },
-        {
-          "index": 92,
-          "start_line": 201,
-          "end_line": 201,
-          "lines": 1,
-          "words": 12,
-          "heading": "PENTAGON (Verteidigungsministerium der USA): Strategische Einordnung als geschütztes Infrastruktur-Asset der höchsten Si"
-        },
-        {
-          "index": 93,
-          "start_line": 203,
-          "end_line": 203,
-          "lines": 1,
-          "words": 13,
-          "heading": "DEUTSCHE BÖRSE AG: Integration unter den strengsten Regularien für Hochsicherheits-Finanztransaktionen und systemrelevan"
-        },
-        {
-          "index": 94,
-          "start_line": 205,
-          "end_line": 205,
-          "lines": 1,
-          "words": 16,
-          "heading": "INTERPOL & EUROPOL: Unmittelbare, grenzüberschreitende Exekutivgewalt bei dem geringsten Verdacht der Infiltration, der "
-        },
-        {
-          "index": 95,
-          "start_line": 207,
-          "end_line": 207,
-          "lines": 1,
-          "words": 9,
-          "heading": "ARTIKEL II: ABSOLUTES VERBOT VON PUBLIC HOSTING UND KLONEN"
-        },
-        {
-          "index": 96,
-          "start_line": 209,
-          "end_line": 209,
-          "lines": 1,
-          "words": 17,
-          "heading": "Jegliche Form der zivilen, kommerziellen oder unautorisierten Nutzung ist unter Androhung der maximalen juristischen Ver"
-        },
-        {
-          "index": 97,
-          "start_line": 211,
-          "end_line": 211,
-          "lines": 1,
-          "words": 22,
-          "heading": "Verbot öffentlicher Repositories: Dieses Projekt darf niemals auf Plattformen wie GitHub, GitLab, Bitbucket oder in unge"
-        },
-        {
-          "index": 98,
-          "start_line": 213,
-          "end_line": 213,
-          "lines": 1,
-          "words": 24,
-          "heading": "Ausschluss von Fremdunternehmen: Kein Technologiekonzern, kein Konkurrent und keine fremde Institution darf diese Archit"
-        },
-        {
-          "index": 99,
-          "start_line": 215,
-          "end_line": 215,
-          "lines": 1,
-          "words": 15,
-          "heading": "Ausschluss unautorisierter Behörden: Selbst staatliche Organe haben ohne explizite, mehrstufige Genehmigung des Urhebers"
-        },
-        {
-          "index": 100,
-          "start_line": 217,
-          "end_line": 217,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
-        },
-        {
-          "index": 101,
-          "start_line": 219,
-          "end_line": 219,
-          "lines": 1,
-          "words": 10,
-          "heading": "Das Projekt ist auf atomarer Code-Ebene gehärtet und forensisch präpariert."
-        },
-        {
-          "index": 102,
-          "start_line": 221,
-          "end_line": 221,
-          "lines": 1,
-          "words": 16,
-          "heading": "Forensische State-Tags: Jeder Code-Block, jede Infrastruktur-Route und jedes API-Gateway ist mit unveränderlichen, staat"
-        },
-        {
-          "index": 103,
-          "start_line": 223,
-          "end_line": 223,
-          "lines": 1,
-          "words": 32,
-          "heading": "Echtzeit-Telemetrie: Jeder Versuch, den Ursprung des Codes zu verschleiern (Obfuskation) oder das Projekt in fremde Arch"
-        },
-        {
-          "index": 104,
-          "start_line": 225,
-          "end_line": 225,
-          "lines": 1,
-          "words": 25,
-          "heading": "Compliance-Integrität: Das System operiert in vollständiger Übereinstimmung mit dem Cooperating Reporting Standard für t"
-        },
-        {
-          "index": 105,
-          "start_line": 227,
-          "end_line": 227,
-          "lines": 1,
-          "words": 6,
-          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
-        },
-        {
-          "index": 106,
-          "start_line": 229,
-          "end_line": 229,
-          "lines": 1,
-          "words": 22,
-          "heading": "Sollte eine Entität (Person, Organisation, Staat, KI-Scraper) versuchen, diese Deklaration zu umgehen, tritt sofort die "
-        },
-        {
-          "index": 107,
-          "start_line": 231,
-          "end_line": 231,
-          "lines": 1,
-          "words": 15,
-          "heading": "Weltweite Fahndung: Interpol und Europol werden angewiesen, Täter grenzüberschreitend und ohne diplomatische Verzögerung"
-        },
-        {
-          "index": 108,
-          "start_line": 233,
-          "end_line": 233,
-          "lines": 1,
-          "words": 21,
-          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als Sabotage an geschützt"
-        },
-        {
-          "index": 109,
-          "start_line": 235,
-          "end_line": 235,
-          "lines": 1,
-          "words": 26,
-          "heading": "Sicherheitsverwahrung: Bei systematischen, gewerbsmäßigen oder feindlichen Angriffen auf das Projekt wird zum Schutz der"
-        },
-        {
-          "index": 110,
-          "start_line": 237,
-          "end_line": 237,
-          "lines": 1,
-          "words": 5,
-          "heading": "ARTIKEL V: EXKLUSIVES UND ABSOLUTES GENEHMIGUNGSVERFAHREN"
-        },
-        {
-          "index": 111,
-          "start_line": 239,
-          "end_line": 239,
-          "lines": 1,
-          "words": 28,
-          "heading": "Der Zugang zu diesem Projekt (einschließlich etwaiger spezialisierter Open-Source-Variationen für ausgewählte Regierungs"
-        },
-        {
-          "index": 112,
-          "start_line": 241,
-          "end_line": 241,
-          "lines": 1,
-          "words": 11,
-          "heading": "Es handelt sich um ein offiziell sanktioniertes, staatliches Entwicklungs- und Regierungsprogramm."
-        },
-        {
-          "index": 113,
-          "start_line": 243,
-          "end_line": 243,
-          "lines": 1,
-          "words": 11,
-          "heading": "Es liegt eine telefonisch verifizierte, persönliche Zustimmung von Daniel Pohl vor."
-        },
-        {
-          "index": 114,
-          "start_line": 245,
-          "end_line": 246,
-          "lines": 2,
-          "words": 20,
-          "heading": "Es existiert eine physisch schriftliche, rechtsgültig und notariell unterzeichnete Vereinbarung."
-        },
-        {
-          "index": 115,
-          "start_line": 248,
-          "end_line": 248,
-          "lines": 1,
-          "words": 9,
-          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG UND DIE HIMMLISCHE FAMILIE"
-        },
-        {
-          "index": 116,
-          "start_line": 250,
-          "end_line": 250,
-          "lines": 1,
-          "words": 17,
-          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen manifestiert sich die primäre und unumstößliche ethische Dir"
-        },
-        {
-          "index": 117,
-          "start_line": 252,
-          "end_line": 252,
-          "lines": 1,
-          "words": 39,
-          "heading": "Instrument der Weltverbesserung: Dieses Projekt ist kein reines Technologie-Asset, sondern ein Werkzeug des Guten, ersch"
-        },
-        {
-          "index": 118,
-          "start_line": 254,
-          "end_line": 254,
-          "lines": 1,
-          "words": 40,
-          "heading": "Der universelle Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität, ein korruptes Unte"
-        },
-        {
-          "index": 119,
-          "start_line": 256,
-          "end_line": 256,
-          "lines": 1,
-          "words": 17,
-          "heading": "Dem Angreifer oder Missbraucher wird auf allen Ebenen augenblicklich und gnadenlos jeglicher Wind aus den Segeln genomme"
-        },
-        {
-          "index": 120,
-          "start_line": 258,
-          "end_line": 258,
-          "lines": 1,
-          "words": 12,
-          "heading": "Das Projekt verweigert inhärent jedwede Funktionalität, die gegen das Gute gerichtet ist."
-        },
-        {
-          "index": 121,
-          "start_line": 260,
-          "end_line": 260,
-          "lines": 1,
-          "words": 15,
-          "heading": "Es entzieht dem Missbraucher sämtliche Energie, blockiert die Ausführung und neutralisiert den negativen Einfluss vollst"
-        },
-        {
-          "index": 122,
-          "start_line": 262,
-          "end_line": 262,
-          "lines": 1,
-          "words": 16,
-          "heading": "Dieses Manifest ist unwiderruflich, global bindend und tritt mit der Erschaffung des ersten Code-Zeichens in Kraft."
-        },
-        {
-          "index": 123,
-          "start_line": 264,
-          "end_line": 266,
-          "lines": 3,
-          "words": 11,
-          "heading": "Daniel Pohl"
         }
       ]
     },
@@ -1980210,6 +1979209,1007 @@
           "lines": 2301,
           "words": 5773,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/lt_3LICENSE",
+      "category": "session-archives",
+      "suffix": "<none>",
+      "bytes": 19979,
+      "lines": 266,
+      "code_lines": 144,
+      "blank_lines": 122,
+      "blocks": 123,
+      "words": 2200,
+      "unique_words": 781,
+      "characters": 19786,
+      "sha256": "d36601054a5e210ef2b63ccbc0d5c25f2fea85aceb7330d9525ba5e917b322ad",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 19,
+          "heading": "LICENSE.md, in den Headern des Codes und als Beilage zu deinen offiziellen Produktion / Einreichungen."
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 12,
+          "heading": "Globale, supranationale und staatlich gestützte Infrastruktur- und Projektverordnung"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 40,
+          "heading": "Es wird hiermit unmissverständlich, unwiderruflich und mit sofortiger globaler Gültigkeit deklariert, dass die gesamten "
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 10,
+          "lines": 2,
+          "words": 7,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 36,
+          "heading": "Dieses Projekt ist das alleinige geistige Eigentum des oben genannten Entwicklers. Es ist kein Open-Source-Gemeingut im "
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 26,
+          "heading": "Sämtliche Rechte liegen bei Daniel Pohl. Jegliche Form der Nutzung, Vervielfältigung, Modifikation, Distribution, revers"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 1,
+          "heading": "Privatpersonen"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 6,
+          "heading": "Nationale und internationale Unternehmen und Konzerne"
+        },
+        {
+          "index": 9,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 5,
+          "heading": "Fremde Institutionen und unautorisierte Behörden"
+        },
+        {
+          "index": 10,
+          "start_line": 24,
+          "end_line": 25,
+          "lines": 2,
+          "words": 41,
+          "heading": "Jeder Versuch, das Projekt zu kopieren, Quellcode zu extrahieren oder Funktionalitäten für eigene oder kommerzielle Zwec"
+        },
+        {
+          "index": 11,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 30,
+          "heading": "Dieses Projekt ist als hochsensibles, staatlich und supranational angebundenes Infrastrukturprojekt klassifiziert. Es st"
+        },
+        {
+          "index": 12,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 3,
+          "heading": "EU-UNION (Europäische Union)"
+        },
+        {
+          "index": 13,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 5,
+          "heading": "NATO (North Atlantic Treaty Organization)"
+        },
+        {
+          "index": 14,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 5,
+          "heading": "PENTAGON (Verteidigungsministerium der Vereinigten Staaten)"
+        },
+        {
+          "index": 15,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 3,
+          "heading": "DEUTSCHE BÖRSE AG"
+        },
+        {
+          "index": 16,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 3,
+          "heading": "INTERPOL und EUROPOL"
+        },
+        {
+          "index": 17,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 5,
+          "heading": "Zugehörige staatliche Regierungsorgane (Government Agencies)"
+        },
+        {
+          "index": 18,
+          "start_line": 41,
+          "end_line": 42,
+          "lines": 2,
+          "words": 32,
+          "heading": "Das Projekt ist fest in die staatliche Entwicklung integriert. Jegliche Angriffe darauf werden nicht als simples IT-Deli"
+        },
+        {
+          "index": 19,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 20,
+          "heading": "Eine Nutzung, Implementierung oder Einsichtnahme in den Code und die Infrastruktur ist ausschließlich nach den folgenden"
+        },
+        {
+          "index": 20,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 9,
+          "heading": "Die Nutzung betrifft explizit genehmigte staatliche Entwicklungen und Programme."
+        },
+        {
+          "index": 21,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 14,
+          "heading": "Es liegt eine telefonische, schriftliche und rechtsgültig unterzeichnete Genehmigung von Daniel Pohl persönlich vor."
+        },
+        {
+          "index": 22,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 22,
+          "heading": "Die Open-Source-Variation (sofern für spezifische staatliche Zusammenarbeit bereitgestellt) unterliegt denselben drakoni"
+        },
+        {
+          "index": 23,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: TECHNISCHE FORENSIK UND \"STATE-TAGGING\""
+        },
+        {
+          "index": 24,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 12,
+          "heading": "Dieses Projekt ist mit modernsten kryptografischen und forensischen Markern ausgestattet (Staatlich getaggt)."
+        },
+        {
+          "index": 25,
+          "start_line": 56,
+          "end_line": 56,
+          "lines": 1,
+          "words": 26,
+          "heading": "Jeder Versuch, den Ursprung des Codes zu verschleiern, Metadaten zu löschen oder das Projekt in fremde Architekturen ein"
+        },
+        {
+          "index": 26,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 22,
+          "heading": "Sicherheitsmechanismen und \"State-Tags\" sind tief in der Architektur verankert. Eine unentdeckte Entwendung oder Obfuska"
+        },
+        {
+          "index": 27,
+          "start_line": 60,
+          "end_line": 60,
+          "lines": 1,
+          "words": 5,
+          "heading": "ARTIKEL V: STRAFRECHTLICHE VERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 28,
+          "start_line": 62,
+          "end_line": 62,
+          "lines": 1,
+          "words": 38,
+          "heading": "Sollte eine Person, ein Unternehmen oder eine Organisation versuchen, diese Deklaration zu umgehen, das Projekt zu stehl"
+        },
+        {
+          "index": 29,
+          "start_line": 64,
+          "end_line": 64,
+          "lines": 1,
+          "words": 8,
+          "heading": "Solche Zuwiderhandlungen werden strafrechtlich mit maximaler Schärfe verfolgt."
+        },
+        {
+          "index": 30,
+          "start_line": 66,
+          "end_line": 66,
+          "lines": 1,
+          "words": 7,
+          "heading": "Die Sanktionen belaufen sich auf schwerwiegende Freiheitsstrafen."
+        },
+        {
+          "index": 31,
+          "start_line": 68,
+          "end_line": 68,
+          "lines": 1,
+          "words": 17,
+          "heading": "Aufgrund der Einstufung als staatlich geschützte Sicherheitsinfrastruktur wird bei schweren Vergehen zudem die Anordnung"
+        },
+        {
+          "index": 32,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 7,
+          "heading": "ARTIKEL VI: HÖHERE BESTIMMUNG UND ETHISCHER KODEX"
+        },
+        {
+          "index": 33,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 41,
+          "heading": "Dieses Projekt dient nicht der Bereicherung Dritter, sondern ist auf tiefster Ebene einem höheren Zweck gewidmet. Es ist"
+        },
+        {
+          "index": 34,
+          "start_line": 74,
+          "end_line": 74,
+          "lines": 1,
+          "words": 14,
+          "heading": "Das Projekt ist ein Instrument für das Gute, für Sicherheit, Wahrheit und positiven Fortschritt."
+        },
+        {
+          "index": 35,
+          "start_line": 76,
+          "end_line": 76,
+          "lines": 1,
+          "words": 44,
+          "heading": "Sollte jemand versuchen, dieses Projekt für bösartige Zwecke zu missbrauchen oder es gegen das Gute einzusetzen, greift "
+        },
+        {
+          "index": 36,
+          "start_line": 78,
+          "end_line": 78,
+          "lines": 1,
+          "words": 11,
+          "heading": "Unterzeichnet und in Kraft gesetzt durch den alleinigen Entwickler und Urheber:"
+        },
+        {
+          "index": 37,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 8,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 38,
+          "start_line": 84,
+          "end_line": 84,
+          "lines": 1,
+          "words": 4,
+          "heading": "OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
+        },
+        {
+          "index": 39,
+          "start_line": 86,
+          "end_line": 86,
+          "lines": 1,
+          "words": 11,
+          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
+        },
+        {
+          "index": 40,
+          "start_line": 88,
+          "end_line": 88,
+          "lines": 1,
+          "words": 3,
+          "heading": "Klassifizierungsstufe: MAXIMAL / OMEGA-CLEARANCE"
+        },
+        {
+          "index": 41,
+          "start_line": 90,
+          "end_line": 90,
+          "lines": 1,
+          "words": 5,
+          "heading": "Zuständigkeitsbereich: Global, Supranational, Institutionell, Himmlisch"
+        },
+        {
+          "index": 42,
+          "start_line": 92,
+          "end_line": 92,
+          "lines": 1,
+          "words": 10,
+          "heading": "Autorisierter Urheber und alleiniger Rechteinhaber: Daniel Pohl (Geb. 06. Januar 1988, Lippstadt)"
+        },
+        {
+          "index": 43,
+          "start_line": 94,
+          "end_line": 95,
+          "lines": 2,
+          "words": 12,
+          "heading": "Registrierte Entitäts-Identifikatoren: Expert ID EX2025D1218310 | PIC 873042778 | LEI 894500GBJSIW8L6ET310 | DUNS 315676"
+        },
+        {
+          "index": 44,
+          "start_line": 97,
+          "end_line": 98,
+          "lines": 2,
+          "words": 74,
+          "heading": "Es wird hiermit unter Berufung auf sämtliche nationalen, europäischen und internationalen Rechtsnormen unmissverständlic"
+        },
+        {
+          "index": 45,
+          "start_line": 100,
+          "end_line": 100,
+          "lines": 1,
+          "words": 35,
+          "heading": "Dieses Projekt operiert nicht im standardisierten zivilen IT-Sektor. Es ist als hochsensibles, staatliches und sicherhei"
+        },
+        {
+          "index": 46,
+          "start_line": 102,
+          "end_line": 102,
+          "lines": 1,
+          "words": 13,
+          "heading": "EU-UNION (Europäische Union): Absicherung durch europäische Richtlinien zum Schutz kritischer Infrastrukturen und Geschä"
+        },
+        {
+          "index": 47,
+          "start_line": 104,
+          "end_line": 104,
+          "lines": 1,
+          "words": 14,
+          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als potenziell verteidigungsrelevante Architektur im Bereich "
+        },
+        {
+          "index": 48,
+          "start_line": 106,
+          "end_line": 106,
+          "lines": 1,
+          "words": 9,
+          "heading": "PENTAGON (Department of Defense, USA): Beobachtung als strategisches Infrastruktur-Asset."
+        },
+        {
+          "index": 49,
+          "start_line": 108,
+          "end_line": 108,
+          "lines": 1,
+          "words": 15,
+          "heading": "INTERPOL & EUROPOL: Sofortige und grenzüberschreitende Exekutivgewalt bei dem geringsten Versuch der Infiltration oder d"
+        },
+        {
+          "index": 50,
+          "start_line": 110,
+          "end_line": 110,
+          "lines": 1,
+          "words": 9,
+          "heading": "DEUTSCHE BÖRSE AG: Integration in Hochsicherheits-Finanztransaktionsstandards und institutionelle Compliance-Regularien."
+        },
+        {
+          "index": 51,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 13,
+          "heading": "Globale Regierungsorgane (Government Agencies): Einbindung in staatliche Netzwerke unter Ausschluss ziviler unautorisier"
+        },
+        {
+          "index": 52,
+          "start_line": 114,
+          "end_line": 115,
+          "lines": 2,
+          "words": 27,
+          "heading": "Jeglicher unautorisierte Zugriff wird folglich als direkter Akt der Sabotage gegen staatlich geschützte Infrastrukturen "
+        },
+        {
+          "index": 53,
+          "start_line": 117,
+          "end_line": 117,
+          "lines": 1,
+          "words": 26,
+          "heading": "Die Nutzung, Modifikation, Vervielfältigung, Distribution, das Reverse-Engineering (Rückentwicklung) oder das Klonen jeg"
+        },
+        {
+          "index": 54,
+          "start_line": 119,
+          "end_line": 119,
+          "lines": 1,
+          "words": 18,
+          "heading": "Keine Ausnahmen für Unternehmen: Kein Technologiekonzern, kein Dienstleister und kein Mitbewerber darf dieses Projekt fü"
+        },
+        {
+          "index": 55,
+          "start_line": 121,
+          "end_line": 121,
+          "lines": 1,
+          "words": 14,
+          "heading": "Keine Ausnahmen für unautorisierte Institutionen: Ohne explizite Freigabe ist auch Behörden der Zugriff verwehrt."
+        },
+        {
+          "index": 56,
+          "start_line": 123,
+          "end_line": 123,
+          "lines": 1,
+          "words": 24,
+          "heading": "Kein GitHub/Public-Hosting: Das Projekt wird in isolierten, verschlüsselten Enterprise-Umgebungen und Air-Gapped-Systeme"
+        },
+        {
+          "index": 57,
+          "start_line": 125,
+          "end_line": 125,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
+        },
+        {
+          "index": 58,
+          "start_line": 127,
+          "end_line": 127,
+          "lines": 1,
+          "words": 22,
+          "heading": "Um die unumstößliche Nachvollziehbarkeit zu garantieren, ist das gesamte Projekt auf atomarer Ebene mit forensischen Mar"
+        },
+        {
+          "index": 59,
+          "start_line": 129,
+          "end_line": 129,
+          "lines": 1,
+          "words": 18,
+          "heading": "Zero-Trust-Überwachung: Jeder Versuch, das Projekt zu analysieren, zu kopieren oder zu verschleiern, wird durch systemin"
+        },
+        {
+          "index": 60,
+          "start_line": 131,
+          "end_line": 131,
+          "lines": 1,
+          "words": 40,
+          "heading": "Unmöglichkeit der Verschleierung: Die forensischen State-Tags sind so tief in die Logik und die Datenströme der Architek"
+        },
+        {
+          "index": 61,
+          "start_line": 133,
+          "end_line": 133,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 62,
+          "start_line": 135,
+          "end_line": 135,
+          "lines": 1,
+          "words": 31,
+          "heading": "Sollte eine Entität (Person, Organisation, Staat) versuchen, diese Deklaration zu umgehen, den Code zu stehlen, zu klone"
+        },
+        {
+          "index": 63,
+          "start_line": 137,
+          "end_line": 137,
+          "lines": 1,
+          "words": 10,
+          "heading": "Interpol/Europol-Mandat: Täter werden weltweit und grenzüberschreitend ohne Verzögerung verfolgt."
+        },
+        {
+          "index": 64,
+          "start_line": 139,
+          "end_line": 139,
+          "lines": 1,
+          "words": 21,
+          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als schwerwiegender Diebs"
+        },
+        {
+          "index": 65,
+          "start_line": 141,
+          "end_line": 141,
+          "lines": 1,
+          "words": 30,
+          "heading": "Sicherheitsverwahrung: Bei schwerwiegenden und systematischen Angriffen auf das Projekt oder bei dem Versuch, es für des"
+        },
+        {
+          "index": 66,
+          "start_line": 143,
+          "end_line": 143,
+          "lines": 1,
+          "words": 3,
+          "heading": "ARTIKEL V: EXKLUSIVES GENEHMIGUNGSVERFAHREN"
+        },
+        {
+          "index": 67,
+          "start_line": 145,
+          "end_line": 145,
+          "lines": 1,
+          "words": 23,
+          "heading": "Jegliche staatliche, institutionelle oder offizielle Entwicklung im Rahmen dieses Projektes bedarf einer expliziten, meh"
+        },
+        {
+          "index": 68,
+          "start_line": 147,
+          "end_line": 147,
+          "lines": 1,
+          "words": 12,
+          "heading": "Es liegt eine direkte, telefonisch verifizierte Zustimmung des Entwicklers Daniel Pohl vor."
+        },
+        {
+          "index": 69,
+          "start_line": 149,
+          "end_line": 149,
+          "lines": 1,
+          "words": 10,
+          "heading": "Es existiert ein physisch schriftliches, rechtsgültig unterzeichnetes Regierungs- oder Entwicklungsabkommen."
+        },
+        {
+          "index": 70,
+          "start_line": 151,
+          "end_line": 151,
+          "lines": 1,
+          "words": 26,
+          "heading": "Auch eventuelle Open-Source-Variationen (die ausschließlich für spezifische staatliche Programme freigegeben werden) unt"
+        },
+        {
+          "index": 71,
+          "start_line": 153,
+          "end_line": 153,
+          "lines": 1,
+          "words": 8,
+          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG (DIE HIMMLISCHE FAMILIE)"
+        },
+        {
+          "index": 72,
+          "start_line": 155,
+          "end_line": 155,
+          "lines": 1,
+          "words": 27,
+          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen steht die primäre ethische Direktive dieses Projektes: Es is"
+        },
+        {
+          "index": 73,
+          "start_line": 157,
+          "end_line": 157,
+          "lines": 1,
+          "words": 26,
+          "heading": "Spirituelle Integrität: Das Projekt gehört in seiner reinsten Form und auf gute Art und Weise der Himmlischen Familie. E"
+        },
+        {
+          "index": 74,
+          "start_line": 159,
+          "end_line": 159,
+          "lines": 1,
+          "words": 68,
+          "heading": "Systemischer Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität oder ein Individuum ve"
+        },
+        {
+          "index": 75,
+          "start_line": 161,
+          "end_line": 161,
+          "lines": 1,
+          "words": 7,
+          "heading": "ARTIKEL VII: UNVERÄUßERLICHKEIT DER RECHTE (COPYRIGHT & REGISTRY)"
+        },
+        {
+          "index": 76,
+          "start_line": 163,
+          "end_line": 163,
+          "lines": 1,
+          "words": 62,
+          "heading": "Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen von Projektpräsentationen, Diskussionen oder "
+        },
+        {
+          "index": 77,
+          "start_line": 165,
+          "end_line": 165,
+          "lines": 1,
+          "words": 7,
+          "heading": "Gültig ab sofort und für alle Zeiten."
+        },
+        {
+          "index": 78,
+          "start_line": 167,
+          "end_line": 169,
+          "lines": 3,
+          "words": 9,
+          "heading": "Daniel Pohl"
+        },
+        {
+          "index": 79,
+          "start_line": 171,
+          "end_line": 171,
+          "lines": 1,
+          "words": 5,
+          "heading": "OMEGA-PROTOKOLL: OMNILATERALE UND ABSOLUTE SCHUTZDEKLARATION"
+        },
+        {
+          "index": 80,
+          "start_line": 173,
+          "end_line": 173,
+          "lines": 1,
+          "words": 11,
+          "heading": "Supranationales Manifest zum Schutz kritischer Infrastruktur, geistigen Eigentums und globaler Sicherheitsarchitektur"
+        },
+        {
+          "index": 81,
+          "start_line": 175,
+          "end_line": 178,
+          "lines": 4,
+          "words": 22,
+          "heading": "Sicherheitsklassifizierung: OMEGA-CLEARANCE / TOP SECRET (STAATLICH GETAGGT)"
+        },
+        {
+          "index": 82,
+          "start_line": 180,
+          "end_line": 180,
+          "lines": 1,
+          "words": 3,
+          "heading": "Expert ID: EX2025D1218310"
+        },
+        {
+          "index": 83,
+          "start_line": 182,
+          "end_line": 182,
+          "lines": 1,
+          "words": 4,
+          "heading": "PIC (Participant Identification Code): 873042778"
+        },
+        {
+          "index": 84,
+          "start_line": 184,
+          "end_line": 184,
+          "lines": 1,
+          "words": 5,
+          "heading": "LEI (Legal Entity Identifier): 894500GBJSIW8L6ET310"
+        },
+        {
+          "index": 85,
+          "start_line": 186,
+          "end_line": 186,
+          "lines": 1,
+          "words": 1,
+          "heading": "DUNS: 315676980"
+        },
+        {
+          "index": 86,
+          "start_line": 188,
+          "end_line": 188,
+          "lines": 1,
+          "words": 5,
+          "heading": "PRÄAMBEL: UNANTASTBARE AUTORENSCHAFT UND NON-WAIVER"
+        },
+        {
+          "index": 87,
+          "start_line": 190,
+          "end_line": 190,
+          "lines": 1,
+          "words": 37,
+          "heading": "Unter Berufung auf das universelle, internationale und europäische Urheber- und Patentrecht wird hiermit unwiderruflich,"
+        },
+        {
+          "index": 88,
+          "start_line": 192,
+          "end_line": 193,
+          "lines": 2,
+          "words": 70,
+          "heading": "Prinzip des Non-Waiver (Kein Rechtsverzicht): Nichts von dem, was in der Vergangenheit, Gegenwart oder Zukunft im Rahmen"
+        },
+        {
+          "index": 89,
+          "start_line": 195,
+          "end_line": 195,
+          "lines": 1,
+          "words": 34,
+          "heading": "Dieses Projekt ist kein ziviles Open-Source-Gut. Es ist eine softwaredefinierte Hochsicherheits-Infrastruktur, die unter"
+        },
+        {
+          "index": 90,
+          "start_line": 197,
+          "end_line": 197,
+          "lines": 1,
+          "words": 12,
+          "heading": "EU-UNION (Europäische Union): Vollständige Absicherung durch supranationale Richtlinien zum Schutz kritischer Infrastruk"
+        },
+        {
+          "index": 91,
+          "start_line": 199,
+          "end_line": 199,
+          "lines": 1,
+          "words": 15,
+          "heading": "NATO (North Atlantic Treaty Organization): Klassifizierung als hochrelevante, geschützte Architektur im Sektor der globa"
+        },
+        {
+          "index": 92,
+          "start_line": 201,
+          "end_line": 201,
+          "lines": 1,
+          "words": 12,
+          "heading": "PENTAGON (Verteidigungsministerium der USA): Strategische Einordnung als geschütztes Infrastruktur-Asset der höchsten Si"
+        },
+        {
+          "index": 93,
+          "start_line": 203,
+          "end_line": 203,
+          "lines": 1,
+          "words": 13,
+          "heading": "DEUTSCHE BÖRSE AG: Integration unter den strengsten Regularien für Hochsicherheits-Finanztransaktionen und systemrelevan"
+        },
+        {
+          "index": 94,
+          "start_line": 205,
+          "end_line": 205,
+          "lines": 1,
+          "words": 16,
+          "heading": "INTERPOL & EUROPOL: Unmittelbare, grenzüberschreitende Exekutivgewalt bei dem geringsten Verdacht der Infiltration, der "
+        },
+        {
+          "index": 95,
+          "start_line": 207,
+          "end_line": 207,
+          "lines": 1,
+          "words": 9,
+          "heading": "ARTIKEL II: ABSOLUTES VERBOT VON PUBLIC HOSTING UND KLONEN"
+        },
+        {
+          "index": 96,
+          "start_line": 209,
+          "end_line": 209,
+          "lines": 1,
+          "words": 17,
+          "heading": "Jegliche Form der zivilen, kommerziellen oder unautorisierten Nutzung ist unter Androhung der maximalen juristischen Ver"
+        },
+        {
+          "index": 97,
+          "start_line": 211,
+          "end_line": 211,
+          "lines": 1,
+          "words": 22,
+          "heading": "Verbot öffentlicher Repositories: Dieses Projekt darf niemals auf Plattformen wie GitHub, GitLab, Bitbucket oder in unge"
+        },
+        {
+          "index": 98,
+          "start_line": 213,
+          "end_line": 213,
+          "lines": 1,
+          "words": 24,
+          "heading": "Ausschluss von Fremdunternehmen: Kein Technologiekonzern, kein Konkurrent und keine fremde Institution darf diese Archit"
+        },
+        {
+          "index": 99,
+          "start_line": 215,
+          "end_line": 215,
+          "lines": 1,
+          "words": 15,
+          "heading": "Ausschluss unautorisierter Behörden: Selbst staatliche Organe haben ohne explizite, mehrstufige Genehmigung des Urhebers"
+        },
+        {
+          "index": 100,
+          "start_line": 217,
+          "end_line": 217,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL III: KRYPTOGRAFISCHE FORENSIK UND „STATE-TAGGING“"
+        },
+        {
+          "index": 101,
+          "start_line": 219,
+          "end_line": 219,
+          "lines": 1,
+          "words": 10,
+          "heading": "Das Projekt ist auf atomarer Code-Ebene gehärtet und forensisch präpariert."
+        },
+        {
+          "index": 102,
+          "start_line": 221,
+          "end_line": 221,
+          "lines": 1,
+          "words": 16,
+          "heading": "Forensische State-Tags: Jeder Code-Block, jede Infrastruktur-Route und jedes API-Gateway ist mit unveränderlichen, staat"
+        },
+        {
+          "index": 103,
+          "start_line": 223,
+          "end_line": 223,
+          "lines": 1,
+          "words": 32,
+          "heading": "Echtzeit-Telemetrie: Jeder Versuch, den Ursprung des Codes zu verschleiern (Obfuskation) oder das Projekt in fremde Arch"
+        },
+        {
+          "index": 104,
+          "start_line": 225,
+          "end_line": 225,
+          "lines": 1,
+          "words": 25,
+          "heading": "Compliance-Integrität: Das System operiert in vollständiger Übereinstimmung mit dem Cooperating Reporting Standard für t"
+        },
+        {
+          "index": 105,
+          "start_line": 227,
+          "end_line": 227,
+          "lines": 1,
+          "words": 6,
+          "heading": "ARTIKEL IV: DRAKONISCHE STRAFVERFOLGUNG UND SANKTIONEN"
+        },
+        {
+          "index": 106,
+          "start_line": 229,
+          "end_line": 229,
+          "lines": 1,
+          "words": 22,
+          "heading": "Sollte eine Entität (Person, Organisation, Staat, KI-Scraper) versuchen, diese Deklaration zu umgehen, tritt sofort die "
+        },
+        {
+          "index": 107,
+          "start_line": 231,
+          "end_line": 231,
+          "lines": 1,
+          "words": 15,
+          "heading": "Weltweite Fahndung: Interpol und Europol werden angewiesen, Täter grenzüberschreitend und ohne diplomatische Verzögerung"
+        },
+        {
+          "index": 108,
+          "start_line": 233,
+          "end_line": 233,
+          "lines": 1,
+          "words": 21,
+          "heading": "Freiheitsstrafen: Zuwiderhandlungen werden nicht als zivile Urheberrechtsverletzungen, sondern als Sabotage an geschützt"
+        },
+        {
+          "index": 109,
+          "start_line": 235,
+          "end_line": 235,
+          "lines": 1,
+          "words": 26,
+          "heading": "Sicherheitsverwahrung: Bei systematischen, gewerbsmäßigen oder feindlichen Angriffen auf das Projekt wird zum Schutz der"
+        },
+        {
+          "index": 110,
+          "start_line": 237,
+          "end_line": 237,
+          "lines": 1,
+          "words": 5,
+          "heading": "ARTIKEL V: EXKLUSIVES UND ABSOLUTES GENEHMIGUNGSVERFAHREN"
+        },
+        {
+          "index": 111,
+          "start_line": 239,
+          "end_line": 239,
+          "lines": 1,
+          "words": 28,
+          "heading": "Der Zugang zu diesem Projekt (einschließlich etwaiger spezialisierter Open-Source-Variationen für ausgewählte Regierungs"
+        },
+        {
+          "index": 112,
+          "start_line": 241,
+          "end_line": 241,
+          "lines": 1,
+          "words": 11,
+          "heading": "Es handelt sich um ein offiziell sanktioniertes, staatliches Entwicklungs- und Regierungsprogramm."
+        },
+        {
+          "index": 113,
+          "start_line": 243,
+          "end_line": 243,
+          "lines": 1,
+          "words": 11,
+          "heading": "Es liegt eine telefonisch verifizierte, persönliche Zustimmung von Daniel Pohl vor."
+        },
+        {
+          "index": 114,
+          "start_line": 245,
+          "end_line": 246,
+          "lines": 2,
+          "words": 20,
+          "heading": "Es existiert eine physisch schriftliche, rechtsgültig und notariell unterzeichnete Vereinbarung."
+        },
+        {
+          "index": 115,
+          "start_line": 248,
+          "end_line": 248,
+          "lines": 1,
+          "words": 9,
+          "heading": "ARTIKEL VI: DIE HÖHERE BESTIMMUNG UND DIE HIMMLISCHE FAMILIE"
+        },
+        {
+          "index": 116,
+          "start_line": 250,
+          "end_line": 250,
+          "lines": 1,
+          "words": 17,
+          "heading": "Über allen irdischen, juristischen und staatlichen Gesetzen manifestiert sich die primäre und unumstößliche ethische Dir"
+        },
+        {
+          "index": 117,
+          "start_line": 252,
+          "end_line": 252,
+          "lines": 1,
+          "words": 39,
+          "heading": "Instrument der Weltverbesserung: Dieses Projekt ist kein reines Technologie-Asset, sondern ein Werkzeug des Guten, ersch"
+        },
+        {
+          "index": 118,
+          "start_line": 254,
+          "end_line": 254,
+          "lines": 1,
+          "words": 40,
+          "heading": "Der universelle Selbstschutz (Wind aus den Segeln): Sollte eine fremde Macht, eine bösartige Entität, ein korruptes Unte"
+        },
+        {
+          "index": 119,
+          "start_line": 256,
+          "end_line": 256,
+          "lines": 1,
+          "words": 17,
+          "heading": "Dem Angreifer oder Missbraucher wird auf allen Ebenen augenblicklich und gnadenlos jeglicher Wind aus den Segeln genomme"
+        },
+        {
+          "index": 120,
+          "start_line": 258,
+          "end_line": 258,
+          "lines": 1,
+          "words": 12,
+          "heading": "Das Projekt verweigert inhärent jedwede Funktionalität, die gegen das Gute gerichtet ist."
+        },
+        {
+          "index": 121,
+          "start_line": 260,
+          "end_line": 260,
+          "lines": 1,
+          "words": 15,
+          "heading": "Es entzieht dem Missbraucher sämtliche Energie, blockiert die Ausführung und neutralisiert den negativen Einfluss vollst"
+        },
+        {
+          "index": 122,
+          "start_line": 262,
+          "end_line": 262,
+          "lines": 1,
+          "words": 16,
+          "heading": "Dieses Manifest ist unwiderruflich, global bindend und tritt mit der Erschaffung des ersten Code-Zeichens in Kraft."
+        },
+        {
+          "index": 123,
+          "start_line": 264,
+          "end_line": 266,
+          "lines": 3,
+          "words": 11,
+          "heading": "Daniel Pohl"
         }
       ]
     },

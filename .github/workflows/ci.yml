@@ -1,6 +1,11 @@
 # ==============================================================================
 # CONSOLIDATED VERSION: vereint beide CI-Varianten aus dem Dokument
 # "GitHub einstellungen" (Matrix-Pipeline + themenbasierte CI Suite).
+#
+# Hinweis: Das Repository ist Python-basiert (kein package.json in der
+# Wurzel). Die Matrix testet daher die Python-Versionen 3.10/3.11/3.12.
+# windows-latest ist aus der Matrix herausgenommen, weil die Archive sehr
+# lange Pfade enthalten, die auf Windows an MAX_PATH scheitern koennen.
 # ==============================================================================
 name: CI Suite
 
@@ -10,21 +15,20 @@ on:
 
 jobs:
   # --- MATRIX (aus der "CI Pipeline"-Variante) ---
-  # 1. Die eigentliche Matrix
+  # 1. Die eigentliche Matrix: Python-Versionen
   matrix-test:
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     strategy:
       matrix:
-        os: [ubuntu-latest, windows-latest]
-        node-version: [18.x, 20.x, 22.x]
+        python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          node-version: ${{ matrix.node-version }}
-      - run: npm ci
-      - run: npm test
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest -q
 
   # --- KATEGORIE: UNIT & INTEGRATION TESTS ---
   unit-tests:
@@ -32,7 +36,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: npm test
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest -q
 
   # --- KATEGORIE: SECURITY & LINTING ---
   security-scan:
@@ -40,8 +48,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
       - name: Run Linter
-        run: npm run lint
+        run: ruff check src tests tools
 
   # --- THEMENBASIERTER SAMMEL-CHECK FÜR DIE BRANCH PROTECTION ---
   all-checks-passed:
