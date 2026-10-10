@@ -51,6 +51,10 @@ EXCLUDED_DIRS = frozenset(
         "node_modules",
         ".venv",
         "work",
+        # Append-only runtime/audit logs (write_guard_audit.jsonl,
+        # decision_log.md, ...) are not content; hashing them would make the
+        # tree identifier unstable on every guard trigger.
+        "logs",
     }
 )
 
