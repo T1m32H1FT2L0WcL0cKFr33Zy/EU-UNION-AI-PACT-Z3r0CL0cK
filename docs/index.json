@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10037,
   "binary_files": 5542,
-  "lines": 1921790,
-  "code_lines": 1581442,
+  "lines": 1921789,
+  "code_lines": 1581441,
   "blank_lines": 340348,
   "blocks": 310582,
-  "words": 19074082,
-  "characters": 261828445,
-  "bytes": 972113980,
+  "words": 19074080,
+  "characters": 261828424,
+  "bytes": 972113959,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 320,
-      "lines": 155478,
+      "lines": 155477,
       "blocks": 11489,
-      "words": 686355,
-      "bytes": 8834146
+      "words": 686353,
+      "bytes": 8834125
     },
     "documentation": {
       "files": 85,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4800,
+      "lines": 4799,
       "blocks": 559,
-      "words": 13595,
-      "bytes": 153132
+      "words": 13593,
+      "bytes": 153111
     },
     ".toml": {
       "files": 85,
@@ -2093,15 +2093,15 @@
       "path": ".github/workflows/codeowners-lint.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1503,
-      "lines": 46,
-      "code_lines": 39,
+      "bytes": 1482,
+      "lines": 45,
+      "code_lines": 38,
       "blank_lines": 7,
       "blocks": 7,
-      "words": 124,
-      "unique_words": 88,
-      "characters": 1494,
-      "sha256": "833cdbaeb6946bb889cddd90c1318d717a58c1d4c94cac00755a3dc9a12657f6",
+      "words": 122,
+      "unique_words": 87,
+      "characters": 1473,
+      "sha256": "edf00180fbba7c864ea6930c59f33619ed1a0d20dbe3a13667a5d2e4c22ca7ee",
       "binary": false,
       "block_index": [
         {
@@ -2123,39 +2123,39 @@
         {
           "index": 3,
           "start_line": 18,
-          "end_line": 21,
-          "lines": 4,
-          "words": 7,
+          "end_line": 20,
+          "lines": 3,
+          "words": 5,
           "heading": "permissions:"
         },
         {
           "index": 4,
-          "start_line": 23,
-          "end_line": 29,
+          "start_line": 22,
+          "end_line": 28,
           "lines": 7,
           "words": 15,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 31,
-          "end_line": 35,
+          "start_line": 30,
+          "end_line": 34,
           "lines": 5,
           "words": 20,
           "heading": "- name: Validate CODEOWNERS File"
         },
         {
           "index": 6,
-          "start_line": 37,
-          "end_line": 42,
+          "start_line": 36,
+          "end_line": 41,
           "lines": 6,
           "words": 35,
           "heading": "# Auszuführende Prüfungen:"
         },
         {
           "index": 7,
-          "start_line": 44,
-          "end_line": 45,
+          "start_line": 43,
+          "end_line": 44,
           "lines": 2,
           "words": 6,
           "heading": "# Verhindert Fehlalarme bei Wildcards wie '*'"

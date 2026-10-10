@@ -18,7 +18,6 @@ on:
 permissions:
   contents: read
   metadata: read
-  organization: read
 
 jobs:
   validate-codeowners:
