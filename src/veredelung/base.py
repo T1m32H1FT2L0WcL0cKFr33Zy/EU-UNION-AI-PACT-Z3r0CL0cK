@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Explicit interface for veredelung (refinement) modules — HCR-VE (S8).
 
 Add-on-only rule (see ``docs/veredelung/06_VEREDELUNGSREGEL.md``):

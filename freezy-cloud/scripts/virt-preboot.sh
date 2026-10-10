@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Virtual Pre-Boot test: QEMU + OVMF/UEFI HTTP-Boot smoke test.
 # Same contract as real hardware — validates the netboot chain before
 # any BIOS is touched. Requires: qemu-system-x86_64, OVMF firmware,

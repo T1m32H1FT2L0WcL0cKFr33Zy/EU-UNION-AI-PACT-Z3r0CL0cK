@@ -1,5 +1,12 @@
 #!/usr/bin/env bash
 # ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
+# ==============================================================================
 # EU-UNION AI Pact — One-Liner Bootstrap
 # ==============================================================================
 # Sets up a local development environment and runs the verification pipeline.
