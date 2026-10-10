@@ -19,7 +19,7 @@ jobs:
           echo "PR Initiator: $PR_AUTHOR"
           
           # 1. Auswertung: Ist es Daniel Pohl?
-          if [ "$PR_AUTHOR" = "dein-github-username" ]; then
+          if [ "$PR_AUTHOR" = "T1m32H1FT2L0WcL0cKFr33Zy" ]; then
             echo "✅ Direct Owner Access: Daniel Pohl. Volle Autorisierung gewährt."
             exit 0
           fi

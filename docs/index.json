@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10031,
+  "files": 10032,
   "binary_files": 5542,
-  "lines": 1920205,
-  "code_lines": 1579891,
-  "blank_lines": 340314,
-  "blocks": 310542,
-  "words": 19068733,
-  "characters": 261763757,
-  "bytes": 972050143,
+  "lines": 1920302,
+  "code_lines": 1579978,
+  "blank_lines": 340324,
+  "blocks": 310553,
+  "words": 19069070,
+  "characters": 261767116,
+  "bytes": 972052460,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,11 +19,11 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 314,
-      "lines": 153902,
-      "blocks": 11449,
-      "words": 681053,
-      "bytes": 8770835
+      "files": 315,
+      "lines": 153999,
+      "blocks": 11460,
+      "words": 681390,
+      "bytes": 8773152
     },
     "documentation": {
       "files": 85,
@@ -162,10 +162,10 @@
     },
     "<none>": {
       "files": 598,
-      "lines": 94442,
-      "blocks": 30863,
-      "words": 9046808,
-      "bytes": 211546761
+      "lines": 94464,
+      "blocks": 30862,
+      "words": 9046898,
+      "bytes": 211547941
     },
     ".yaml": {
       "files": 51,
@@ -175,11 +175,11 @@
       "bytes": 1147658
     },
     ".js": {
-      "files": 202,
-      "lines": 21518,
-      "blocks": 2281,
-      "words": 59137,
-      "bytes": 708146
+      "files": 203,
+      "lines": 21593,
+      "blocks": 2293,
+      "words": 59384,
+      "bytes": 710366
     },
     ".css": {
       "files": 101,
@@ -200,7 +200,7 @@
       "lines": 4689,
       "blocks": 558,
       "words": 13180,
-      "bytes": 147310
+      "bytes": 147314
     },
     ".toml": {
       "files": 85,
@@ -270,7 +270,7 @@
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 12159136
+      "bytes": 12157652
     },
     ".ts": {
       "files": 940,
@@ -816,7 +816,7 @@
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 989
+      "bytes": 1386
     }
   },
   "top_words": [
@@ -854,7 +854,7 @@
     ],
     [
       "null",
-      99006
+      99009
     ],
     [
       "registry",
@@ -866,7 +866,7 @@
     ],
     [
       "npm",
-      77528
+      77526
     ],
     [
       "true",
@@ -918,11 +918,11 @@
     ],
     [
       "optional",
-      56903
+      56904
     ],
     [
       "node",
-      56554
+      56561
     ],
     [
       "sha256",
@@ -1038,7 +1038,7 @@
     ],
     [
       "ist",
-      37360
+      37366
     ],
     [
       "taskr",
@@ -2012,15 +2012,15 @@
       "path": ".github/workflows/clearance-check.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1092,
+      "bytes": 1096,
       "lines": 32,
       "code_lines": 24,
       "blank_lines": 8,
       "blocks": 8,
       "words": 98,
       "unique_words": 68,
-      "characters": 1070,
-      "sha256": "db9ddb03a95625b76162cac3e6577cc42d0fedfc1fd082004ad8bf7e0cfaafb3",
+      "characters": 1074,
+      "sha256": "ebbbe0cf59f35c7fab70eca174576225edb512207a603b60dc22e0088303b365",
       "binary": false,
       "block_index": [
         {
@@ -3454,15 +3454,15 @@
       "path": ".husky/pre-commit",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 773,
-      "lines": 23,
-      "code_lines": 18,
-      "blank_lines": 5,
-      "blocks": 6,
-      "words": 61,
-      "unique_words": 48,
-      "characters": 763,
-      "sha256": "2b9ad97d25f3d08ebab4908ab61d089f12bcadd42e7bd3cc7b1ba94e6035572d",
+      "bytes": 1953,
+      "lines": 45,
+      "code_lines": 41,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 151,
+      "unique_words": 76,
+      "characters": 1919,
+      "sha256": "bccb9bec8387dc4cbc175515b8ab160c7e52110c61a57acad274903a16bede64",
       "binary": false,
       "block_index": [
         {
@@ -3476,42 +3476,34 @@
         {
           "index": 2,
           "start_line": 4,
-          "end_line": 8,
-          "lines": 5,
-          "words": 18,
+          "end_line": 12,
+          "lines": 9,
+          "words": 43,
           "heading": "# =============================================================================="
         },
         {
           "index": 3,
-          "start_line": 10,
-          "end_line": 12,
-          "lines": 3,
-          "words": 16,
-          "heading": "# CODEOWNERS-Validierung (prüft Syntax und Existenz der Pfade)"
+          "start_line": 14,
+          "end_line": 27,
+          "lines": 14,
+          "words": 48,
+          "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 4,
-          "start_line": 14,
-          "end_line": 17,
-          "lines": 4,
-          "words": 11,
-          "heading": "if [ $? -ne 0 ]; then"
+          "start_line": 29,
+          "end_line": 36,
+          "lines": 8,
+          "words": 28,
+          "heading": "# ------------------------------------------------------------------"
         },
         {
           "index": 5,
-          "start_line": 19,
-          "end_line": 20,
-          "lines": 2,
-          "words": 6,
-          "heading": "# Verblitzungs- & Verdonnerungs-Skript ausführen"
-        },
-        {
-          "index": 6,
-          "start_line": 22,
-          "end_line": 23,
-          "lines": 2,
-          "words": 5,
-          "heading": "# IP- & Header-Validation"
+          "start_line": 38,
+          "end_line": 45,
+          "lines": 8,
+          "words": 27,
+          "heading": "# ------------------------------------------------------------------"
         }
       ]
     },
@@ -2427544,6 +2427536,119 @@
       ]
     },
     {
+      "path": "bin/verify-ip-headers.js",
+      "category": "root",
+      "suffix": ".js",
+      "bytes": 2220,
+      "lines": 75,
+      "code_lines": 64,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 247,
+      "unique_words": 89,
+      "characters": 2199,
+      "sha256": "00aca87edc2b49bab9f5541485e475ab55d5d9132de6a8e1ea245a730d397436",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "#!/usr/bin/env node"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 20,
+          "heading": "// IP- & Header-Validation"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 8,
+          "lines": 2,
+          "words": 8,
+          "heading": "const fs = require('fs');"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 20,
+          "heading": "const root = path.join(__dirname, '..');"
+        },
+        {
+          "index": 5,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 2,
+          "heading": "let failures = 0;"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 7,
+          "heading": "function fail(msg) {"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 6,
+          "heading": "function ok(msg) {"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 39,
+          "lines": 15,
+          "words": 54,
+          "heading": "// 1) IP-Manifest muss existieren und gültiges JSON sein"
+        },
+        {
+          "index": 9,
+          "start_line": 41,
+          "end_line": 51,
+          "lines": 11,
+          "words": 45,
+          "heading": "// 2) thunder.config.json muss existieren und gültiges JSON sein"
+        },
+        {
+          "index": 10,
+          "start_line": 53,
+          "end_line": 67,
+          "lines": 15,
+          "words": 63,
+          "heading": "// 3) Header-Notiz in zentralen Dateien prüfen (nicht fatal, nur Hinweis)"
+        },
+        {
+          "index": 11,
+          "start_line": 69,
+          "end_line": 72,
+          "lines": 4,
+          "words": 11,
+          "heading": "if (failures > 0) {"
+        },
+        {
+          "index": 12,
+          "start_line": 74,
+          "end_line": 75,
+          "lines": 2,
+          "words": 7,
+          "heading": "console.log('\\n✅ IP- & Header-Validation erfolgreich.');"
+        }
+      ]
+    },
+    {
       "path": "bin/xray-inspector.js",
       "category": "root",
       "suffix": ".js",
@@ -2490187,7 +2490292,7 @@
       "path": "infrastructure/global-edge.tf",
       "category": "root",
       "suffix": ".tf",
-      "bytes": 989,
+      "bytes": 1386,
       "lines": 0,
       "code_lines": 0,
       "blank_lines": 0,
@@ -2490195,7 +2490300,7 @@
       "words": 0,
       "unique_words": 0,
       "characters": 0,
-      "sha256": "6dc35db1ce93de314e7ab8352922903ba55630b5ff1f623abdfc64e395b10aaf",
+      "sha256": "e4536b357344c83070d5ff1f5bf23ce650fcb5cd53b9c94a1f6c0000aa50df08",
       "binary": true,
       "block_index": []
     },
@@ -2621039,7 +2621144,7 @@
       "path": "src/components/LightningButton.tsx",
       "category": "root",
       "suffix": ".tsx",
-      "bytes": 31204,
+      "bytes": 29720,
       "lines": 0,
       "code_lines": 0,
       "blank_lines": 0,
@@ -2621047,7 +2621152,7 @@
       "words": 0,
       "unique_words": 0,
       "characters": 0,
-      "sha256": "6d572a42b51c262e93795d8d1dbd2087a681f513d7be09a153792ab6b6c874b5",
+      "sha256": "ee6d8f2f2f18b42ae55ffa13f2fbf4f92baaab3f10e659f7916a3bd82459dc9e",
       "binary": true,
       "block_index": []
     },
