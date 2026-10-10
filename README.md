@@ -94,6 +94,19 @@ Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
 `EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
 Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
 
+### 🌐 Agentic Execution Grid (6×111 Mesh) — Topology & Status-Heatmap
+
+Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111
+Agenten-Orchestrators. Workloads werden über die MCP-Integrationsschicht
+verteilt; die Capacity-Spalte zeigt die nominale Auslastung pro Layer.
+
+| Layer | Agent Role | MCP Integration | Capacity Status |
+| :---: | :--- | :--- | :--- |
+| 🟡 **L1** | Ingestion & Parsing | `stdio` | `[████████░░] 80%` |
+| 🔵 **L2** | PII Redaction & GDPR | `PostgreSQL Hub` | `[████░░░░░░] 40%` |
+| 🟣 **L3** | DORA Validation | `ClickHouse API` | `[██████░░░░] 60%` |
+| 🟢 **L4** | KDB+ Resonance Ledger | `pykx / q` | `[██░░░░░░░░] 20%` |
+
 ## 📑 Inhaltsverzeichnis
 
 - [Architektur-Überblick](#architektur-überblick)
@@ -1578,6 +1591,18 @@ python server.py
 # /datapipe      → datapipe.html
 # /xgraph        → xgraph_door_preview.html
 ```
+
+### 🧪 Deployment-Environments (Local vs. Enterprise)
+
+Nebeneinander-Vergleich der beiden Deployment-Ziele — von der lokalen
+Single-Node-Entwicklung bis zum Enterprise-Bare-Metal-Grid.
+
+| 🧪 **Local Dev / Single-Node** | 🏢 **Enterprise / Bare-Metal** |
+| --- | --- |
+| **Command:** `python server.py` | **Command:** `bash deploy/install.sh` |
+| **Storage:** Embedded DuckDB / Redis | **Storage:** Distributed KDB+ / ClickHouse |
+| **Auth:** Local Mock TOTP | **Auth:** Keycloak mTLS / Hardware TPM |
+| **Scope:** Quick Testing & Debugging | **Scope:** Production EU-AI-Pact Grid |
 
 ### Mermaid-Diagramme (dieses Dokument)
 
