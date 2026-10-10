@@ -1,6 +1,6 @@
 # Decision Log
 
-Last updated: 2026-10-10T06:55:00+01:00.
+Last updated: 2026-10-10T09:53:13+01:00.
 
 1. **Consolidate child deliverables**
    - Merged `premium_glob_concept`, `eu_trading_dashboard` and `ma_tis_zeptar`
@@ -78,3 +78,22 @@ Last updated: 2026-10-10T06:55:00+01:00.
      HCR-FA core reference anchor was regenerated (new core merkle root
      ae19e644533d2ada0e603b88bf8a03536ece2708c136dfe56812d4ff84ae6fb7),
      per REFERENCE_ANCHOR.md section 3.4.
+
+10. **Align IP headers with patent-header CI + repair git object store (2026-10-10)**
+   - Aligned the legal header line in all 403 files (402 source +
+     `verify-author.yml`) to the exact marker `PROPRIETARY & PATENTED
+     TECHNOLOGY` required by the `verify-patent-header.yml` check (first 15
+     lines of changed `.py`/`.ts`/`.js`), so the header PR passes that gate.
+   - Rebased onto the advanced `origin/main` (new GitHub-settings blueprint
+     files); kept the functional Sole-Committer Lock (7-identity allowlist)
+     over the placeholder template, and regenerated the HCR-FA core anchor
+     (final core merkle root
+     0bdad2e658a84f3c5bfdda06006610b2e02ffb1bcdf046ab26b58491ce649120),
+     docs index and provenance manifest for the merged tree.
+   - Repaired a pre-existing corrupt loose git object
+     (`fc56c348…`, a truncated historical `docs/index.json` blob written
+     incompletely by a concurrent operation) that broke `git bundle`/restore.
+     The object was reachable only from the stale local branch
+     `github-settings-v2` (whose work is fully present in `main`) and a
+     Copilot workspace-diff ref; both refs were removed and the corrupt
+     object pruned. `git fsck --full` is clean.
