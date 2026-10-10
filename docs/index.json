@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 9983,
+  "files": 9984,
   "binary_files": 5535,
-  "lines": 1908843,
-  "code_lines": 1570034,
+  "lines": 1912496,
+  "code_lines": 1573687,
   "blank_lines": 338809,
-  "blocks": 309241,
-  "words": 19031930,
-  "characters": 261318454,
-  "bytes": 971549935,
+  "blocks": 309242,
+  "words": 19039197,
+  "characters": 261425369,
+  "bytes": 971656851,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,11 +19,11 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 267,
-      "lines": 147474,
-      "blocks": 11218,
-      "words": 664921,
-      "bytes": 8503526
+      "files": 268,
+      "lines": 151124,
+      "blocks": 11219,
+      "words": 672165,
+      "bytes": 8610188
     },
     "documentation": {
       "files": 84,
@@ -69,10 +69,10 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2481,
+      "lines": 2484,
       "blocks": 267,
-      "words": 8719,
-      "bytes": 84150
+      "words": 8742,
+      "bytes": 84404
     },
     "compliance": {
       "files": 12,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 526,
-      "lines": 436351,
-      "blocks": 641,
-      "words": 2639213,
-      "bytes": 31433267
+      "files": 527,
+      "lines": 440001,
+      "blocks": 642,
+      "words": 2646447,
+      "bytes": 31539833
     },
     ".txt": {
       "files": 152,
@@ -150,15 +150,15 @@
       "files": 908,
       "lines": 307828,
       "blocks": 84769,
-      "words": 1635818,
-      "bytes": 15742589
+      "words": 1635828,
+      "bytes": 15742685
     },
     ".py": {
       "files": 1218,
-      "lines": 191626,
+      "lines": 191629,
       "blocks": 21209,
-      "words": 832105,
-      "bytes": 8067175
+      "words": 832128,
+      "bytes": 8067429
     },
     "<none>": {
       "files": 596,
@@ -815,7 +815,7 @@
   "top_words": [
     [
       "types",
-      441193
+      441195
     ],
     [
       "alpha",
@@ -823,7 +823,7 @@
     ],
     [
       "https",
-      279575
+      279882
     ],
     [
       "canary",
@@ -831,7 +831,7 @@
     ],
     [
       "next",
-      225694
+      225695
     ],
     [
       "typescript-eslint",
@@ -843,7 +843,7 @@
     ],
     [
       "org",
-      159785
+      159815
     ],
     [
       "null",
@@ -851,7 +851,7 @@
     ],
     [
       "registry",
-      90121
+      90122
     ],
     [
       "npmjs",
@@ -867,11 +867,11 @@
     ],
     [
       "version",
-      73200
+      73287
     ],
     [
       "com",
-      72614
+      72833
     ],
     [
       "integrity",
@@ -883,11 +883,11 @@
     ],
     [
       "name",
-      66992
+      67098
     ],
     [
       "url",
-      65952
+      66262
     ],
     [
       "dist",
@@ -899,11 +899,11 @@
     ],
     [
       "dependencies",
-      59473
+      59474
     ],
     [
       "class",
-      57575
+      57576
     ],
     [
       "eslint",
@@ -911,7 +911,7 @@
     ],
     [
       "optional",
-      56896
+      56897
     ],
     [
       "node",
@@ -927,7 +927,7 @@
     ],
     [
       "www",
-      53644
+      53651
     ],
     [
       "sig",
@@ -939,7 +939,7 @@
     ],
     [
       "tarball",
-      53305
+      53306
     ],
     [
       "keyid",
@@ -983,11 +983,11 @@
     ],
     [
       "mit",
-      48209
+      48249
     ],
     [
       "für",
-      47598
+      47599
     ],
     [
       "debug",
@@ -1003,11 +1003,11 @@
     ],
     [
       "parser",
-      44086
+      44091
     ],
     [
       "code",
-      43752
+      43764
     ],
     [
       "attestations",
@@ -1026,12 +1026,12 @@
       37982
     ],
     [
-      "ist",
-      37298
+      "github",
+      37411
     ],
     [
-      "github",
-      37218
+      "ist",
+      37298
     ],
     [
       "taskr",
@@ -1039,7 +1039,7 @@
     ],
     [
       "type",
-      36050
+      36449
     ],
     [
       "react",
@@ -3508,15 +3508,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 89453,
+      "bytes": 89549,
       "lines": 1951,
       "code_lines": 1584,
       "blank_lines": 367,
       "blocks": 368,
-      "words": 7458,
-      "unique_words": 2412,
-      "characters": 83071,
-      "sha256": "45b5db0f2d26710a21d9a7f8fa5a771010196542198ab21df1610c2bc5b0bdbe",
+      "words": 7468,
+      "unique_words": 2416,
+      "characters": 83166,
+      "sha256": "6c68cdabe98acdd5144b3b4d7c294b6033a5b4b7de13b1e8f992258a6c748942",
       "binary": false,
       "block_index": [
         {
@@ -6428,8 +6428,8 @@
           "start_line": 1941,
           "end_line": 1941,
           "lines": 1,
-          "words": 16,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice"
+          "words": 26,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
         },
         {
           "index": 365,
@@ -2601448,6 +2601448,31 @@
       ]
     },
     {
+      "path": "sbom.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 106566,
+      "lines": 3650,
+      "code_lines": 3650,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 7234,
+      "unique_words": 621,
+      "characters": 106566,
+      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3650,
+          "lines": 3650,
+          "words": 7234,
+          "heading": "{"
+        }
+      ]
+    },
+    {
       "path": "scripts/install.sh",
       "category": "root",
       "suffix": ".sh",
@@ -2634738,15 +2634763,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4179,
-      "lines": 108,
-      "code_lines": 99,
+      "bytes": 4433,
+      "lines": 111,
+      "code_lines": 102,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 424,
-      "unique_words": 201,
-      "characters": 4178,
-      "sha256": "ad47ff3d873c700d69b990f850302cb5a45436fabecbb786cc5c3613de03a087",
+      "words": 447,
+      "unique_words": 210,
+      "characters": 4432,
+      "sha256": "66631fa7c0c237a7da0c8bb632c1c1d76724da4ab0f9fa5c7127399325eeb49a",
       "binary": false,
       "block_index": [
         {
@@ -2634776,31 +2634801,31 @@
         {
           "index": 4,
           "start_line": 10,
-          "end_line": 60,
-          "lines": 51,
-          "words": 230,
+          "end_line": 63,
+          "lines": 54,
+          "words": 253,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 63,
-          "end_line": 87,
+          "start_line": 66,
+          "end_line": 90,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 90,
-          "end_line": 104,
+          "start_line": 93,
+          "end_line": 107,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 107,
-          "end_line": 108,
+          "start_line": 110,
+          "end_line": 111,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

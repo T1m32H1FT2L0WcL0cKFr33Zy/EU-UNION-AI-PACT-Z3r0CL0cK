@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-5EAC337927B1",
-  "merkle_root": "5eac337927b1ccf2b79afde4eb376a5ffae071803e6785c155417615dde64a9a",
+  "production_id": "EUU-DP-20261010-1F1D432A4DE8",
+  "merkle_root": "1f1d432a4de85111592493af0a85e17a43dce58b1bbfbfb86f4bac04e7d9af50",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 89453,
-      "sha256": "45b5db0f2d26710a21d9a7f8fa5a771010196542198ab21df1610c2bc5b0bdbe"
+      "bytes": 89549,
+      "sha256": "6c68cdabe98acdd5144b3b4d7c294b6033a5b4b7de13b1e8f992258a6c748942"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47409,8 +47409,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1673425,
-      "sha256": "c6d6cc6545aa4096be993107b38b932677da14040672ab0ab09c99002775d2a4"
+      "bytes": 1673487,
+      "sha256": "aa9c49561abb799d0fe848bd65511741c318fbe75f216b63ada6b89bcccbaa5c"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47609,8 +47609,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74120703,
-      "sha256": "ec5f94203d8adffc24e24457d2a1001dee3a9707e5bbe1d9f4810c6bc8853f39"
+      "bytes": 74121294,
+      "sha256": "29d1e801328408157342ee7fdc53c526600fadc45a21d9bca0cabf0ad3e87da0"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48721,6 +48721,11 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
+    },
+    {
+      "path": "sbom.json",
+      "bytes": 106566,
+      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
     },
     {
       "path": "scripts/install.sh",
@@ -49839,8 +49844,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 4179,
-      "sha256": "ad47ff3d873c700d69b990f850302cb5a45436fabecbb786cc5c3613de03a087"
+      "bytes": 4433,
+      "sha256": "66631fa7c0c237a7da0c8bb632c1c1d76724da4ab0f9fa5c7127399325eeb49a"
     },
     {
       "path": "tools/deploy_agent.py",
