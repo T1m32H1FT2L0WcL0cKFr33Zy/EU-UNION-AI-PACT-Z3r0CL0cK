@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-31026C089F58",
-  "merkle_root": "31026c089f5896ce9944320467f23d56aea2601ad12643f1a5b09fea601a0b57",
+  "production_id": "EUU-DP-20261010-F371CFB738F4",
+  "merkle_root": "f371cfb738f42d049e2034f9537e00384edcf6447daf2f6e0b36fa581caaebda",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -76,6 +76,11 @@
       "path": ".github/workflows/codeowners-lint.yml",
       "bytes": 1434,
       "sha256": "6453bb3ade82703511fbdefd6872e18e3d48755b681ac6bba32b92675afb32cb"
+    },
+    {
+      "path": ".github/workflows/cross-pipeline.yml",
+      "bytes": 2817,
+      "sha256": "55814b30a6dfa9ceb9e7a7cd04041129696429744e4fb120a4f5579a962eae87"
     },
     {
       "path": ".github/workflows/deploy-global.yml",
@@ -47583,6 +47588,11 @@
       "sha256": "151008601a642e7ea8bb5c5fffb564e57206646fc648747f00af9f6aa9425447"
     },
     {
+      "path": "docs/CROSS_PIPELINE.md",
+      "bytes": 8307,
+      "sha256": "905dd3dab9de4e65040e84968373af7cba92728f5b652d5cfdb5d30208690161"
+    },
+    {
       "path": "docs/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html",
       "bytes": 76296,
       "sha256": "6ad6e5d6078f90bc63f384af13c25660346006751db1b3ebee706d86a2daa2b2"
@@ -47609,8 +47619,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1679329,
-      "sha256": "5823b2bebcf7832d4bd2c0315a8b858cdc27f970bb79aae61f60266d25aa5966"
+      "bytes": 1679578,
+      "sha256": "fe4e94ac148e1d340534cb230719a58f7abd9c0a5b35e798afa3c2f2bcbdad46"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47829,8 +47839,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74550924,
-      "sha256": "e85dc76d5f6309418021f9d9af3a81eb710ded288089440604cbf469add84c6f"
+      "bytes": 74568684,
+      "sha256": "8898be3036aefc96ba03eca7fea8f12c4d1fa2930a1654d1fa0728d6ee3e0e87"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50176,6 +50186,11 @@
       "path": "tools/complete_html_report.py",
       "bytes": 2538,
       "sha256": "f862a800c7517c0f35ef0f6cb52ddc7fa7364467565f550e4986b215fe93e10f"
+    },
+    {
+      "path": "tools/cross_pipeline.py",
+      "bytes": 11452,
+      "sha256": "d42e4e167d6814cac4b21e2c83ecb77a996a7d2783e46edd159e00862d4a5115"
     },
     {
       "path": "tools/decode_snapshot_scripts.py",

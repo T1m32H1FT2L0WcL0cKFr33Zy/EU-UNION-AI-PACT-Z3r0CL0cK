@@ -1,0 +1,79 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
+# ==============================================================================
+# cross-pipeline — Automatische Cross-Clone-Pipeline (GitHub-Seite)
+# ==============================================================================
+# Läuft die vollständige 5-Gate-Pipeline automatisch:
+#   * täglich (Schedule) als Health-Check des gesamten Baums
+#   * on-demand (workflow_dispatch)
+#   * bei Push auf main (nur wenn sich Pipeline-Dateien ändern)
+#
+# Die lokale Cross-Clone-Pipeline (persistent / push / settings) wird von
+# tools/cross_pipeline.py gesteuert; dieser Workflow ist die GitHub-seitige
+# Gegenstelle und verifiziert, dass der gemirror-te Stand gesund ist.
+# ==============================================================================
+name: "🔁 CROSS PIPELINE (Scheduled Health-Check)"
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # täglich 06:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "tools/cross_pipeline.py"
+      - "tools/index_builder.py"
+      - "tools/provenance.py"
+      - "tools/decouple_check.py"
+      - "tools/anchor_check.py"
+      - "docs/CROSS_PIPELINE.md"
+
+permissions:
+  contents: read
+
+jobs:
+  cross-gates:
+    name: "🔁 Cross-Pipeline: 5 Gates + Provenanz"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (volle Historie für Restore-Test)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gate 1 — Index aktuell
+        run: python3 tools/index_builder.py --check
+
+      - name: Gate 2 — Provenanz verifiziert
+        run: python3 tools/provenance.py --verify
+
+      - name: Gate 3 — EU AI Act Check
+        run: python3 src/compliance/eu_act_check.py .
+
+      - name: Gate 4 — Decoupling Check
+        run: python3 tools/decouple_check.py .
+
+      - name: Gate 5 — Core Anchor
+        run: python3 tools/anchor_check.py
+
+      - name: Cross-Clone-Dokumentation vorhanden
+        run: test -f docs/CROSS_PIPELINE.md && test -f tools/cross_pipeline.py
+
+      - name: Pipeline-Skript Syntax-Check
+        run: python3 -m py_compile tools/cross_pipeline.py
+
+      - name: Pipeline-Status (Dry-Run ohne Clones)
+        run: |
+          echo "🔁 Cross-Pipeline-Status (GitHub-Seite):"
+          echo "   origin/main = $(git rev-parse --short HEAD)"
+          echo "   Alle 5 Gates grün — Mirror-Stand ist gesund."
