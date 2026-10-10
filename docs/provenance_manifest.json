@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261009-2701222B7CA0",
-  "merkle_root": "2701222b7ca00a173f0ba66802a00102680fa1bead3b07e2f5684b162d903c69",
+  "production_id": "EUU-DP-20261010-71B818FA5BD6",
+  "merkle_root": "71b818fa5bd68aed3c81758d368ffc31c50445766d43906b825a4c5d70719f1b",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -38,14 +38,29 @@
       "sha256": "1a35d2d3a6044650e85242f5e1dd5958a7030628abc518651d329dc65d27ef13"
     },
     {
+      "path": ".github/CODEOWNERS",
+      "bytes": 3689,
+      "sha256": "0689e7fb3dd59a2573d2f4a59e0753cbb630292a665748fbf59c4b4a5055e8c9"
+    },
+    {
       "path": ".github/workflows/quality-gate.yml",
       "bytes": 3172,
       "sha256": "8b59145a286db212823f9b57c884e6e00728c3f514f2cfe1794df06e8af3a058"
     },
     {
+      "path": ".github/workflows/verify-patent-header.yml",
+      "bytes": 2553,
+      "sha256": "01900b9d477de6b17cd6205259ba3d23ddb0993c26be6121ae74d49613a7f8e0"
+    },
+    {
       "path": ".gitignore",
       "bytes": 375,
       "sha256": "5f95d5f9758d105b99d2ad4529e649829179a070d7aaeac21059bba34200b4e4"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "bytes": 1008,
+      "sha256": "6f9aaae3c3f5bbcf2f3740f113e6f244eb01d2707a275afac76c1a18ccce55b7"
     },
     {
       "path": "<3LICENSE",
@@ -56,6 +71,21 @@
       "path": "CONSOLIDATION.md",
       "bytes": 5070,
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 599,
+      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 629,
+      "sha256": "fd371ab549886bc81b66bbf44a33a2a4f17a9d3945ed95e78468430a4660577d"
+    },
+    {
+      "path": "PATENTS.md",
+      "bytes": 565,
+      "sha256": "5e57d5a9f650d66ccce5a129cc9ddb83d3883f874d6cc724714115d4de0c3959"
     },
     {
       "path": "README.md",
@@ -47104,8 +47134,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1662723,
-      "sha256": "fe4ef3e1bbdc72c5cdfbc5c8cc085fe084950abddf74984adf9a98c285b24df6"
+      "bytes": 1663194,
+      "sha256": "82da2d1ef1a452dcc5922dfa8e4409a057222dcb96bf7f35aead2ed8cff1f99f"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47224,8 +47254,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73254634,
-      "sha256": "e068460221bba0445801242ed08fe8b38add4ace7630ef02024b833fa79964d7"
+      "bytes": 73266003,
+      "sha256": "a147c8469aaad4ecf79b0aea9aeb6366d5d02c351596657674db60e61778fa36"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48336,6 +48366,11 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
+    },
+    {
+      "path": "scripts/install.sh",
+      "bytes": 1775,
+      "sha256": "b35f3573306597470d65e6cc5398b4938103e3144ac64b373f56631eed57cb4d"
     },
     {
       "path": "scripts/render_xgraph_video.py",
