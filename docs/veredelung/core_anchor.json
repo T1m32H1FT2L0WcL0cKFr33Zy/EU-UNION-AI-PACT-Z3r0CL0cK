@@ -19,7 +19,7 @@
     "src/mesh/tool_registry.py",
     "tools/provenance.py"
   ],
-  "core_merkle_root": "ae19e644533d2ada0e603b88bf8a03536ece2708c136dfe56812d4ff84ae6fb7",
+  "core_merkle_root": "0bdad2e658a84f3c5bfdda06006610b2e02ffb1bcdf046ab26b58491ce649120",
   "files": [
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -33,58 +33,58 @@
     },
     {
       "path": "src/compliance/__init__.py",
-      "bytes": 506,
-      "sha256": "7afb2499182f3530a984ebb88cf8504f25ab8cb31d8cf553576794119437bff8"
+      "bytes": 533,
+      "sha256": "a46fa302f4488e7b8ea08b9ae0eb68e88ad992a379b9be287046e7b16f5f24f8"
     },
     {
       "path": "src/compliance/compliance_alert.py",
-      "bytes": 1960,
-      "sha256": "cfa5cf958d2d6321a58482ba627d0409d89492d4b4f44c41c39c37b128297f13"
+      "bytes": 1987,
+      "sha256": "f0c0fe5d04be385ebab85ad647c0797f9754be1e7a3f02fac001b97bf16e66dc"
     },
     {
       "path": "src/compliance/compliance_engine.py",
-      "bytes": 4439,
-      "sha256": "68f3370b359a0243acd5d0ee64414d5012359cf80cba555797d635621a8822f0"
+      "bytes": 4466,
+      "sha256": "a2e195297b7d302458905c9bba7569a0945136d7bf48bb0b42d08458c4a920d0"
     },
     {
       "path": "src/compliance/eu_act_check.py",
-      "bytes": 4861,
-      "sha256": "6916741914a8d67032cd1fb4a0d6ece1f8c2efff23c9ba39d7ca9f5670972f12"
+      "bytes": 4902,
+      "sha256": "8aceca4be35b86d2e833763004507879413c0f10be5bbadce1c6aefdd399491f"
     },
     {
       "path": "src/mesh/__init__.py",
-      "bytes": 556,
-      "sha256": "4b9f2699acebdfed3b85b1eb4b8d1064c974cdcc83d776f8f579fb0a1bd2303a"
+      "bytes": 583,
+      "sha256": "df2e21dfc2dc691fffd9b30fa76b0960695be330aec3d2f063b3c66a3b0d871a"
     },
     {
       "path": "src/mesh/control_plane.py",
-      "bytes": 3725,
-      "sha256": "65f8202eb75a88ea42873a8b1acd8d1e9c2802aac92cc091b2ba2fee4329f658"
+      "bytes": 3752,
+      "sha256": "1c02af018d9a1bc7949477404989b4d12fadbda55c77664a64ebaa34c2d3d926"
     },
     {
       "path": "src/mesh/explainability_ledger.py",
-      "bytes": 2337,
-      "sha256": "c674601533b868803f484d656a4be516df0b8e24ffe5434d14d7083a51a47ef1"
+      "bytes": 2364,
+      "sha256": "d5c6be3079ea534ca4f6eb053ce6f0047b7fb98ed5b241c4767dcbd77adadd14"
     },
     {
       "path": "src/mesh/identity.py",
-      "bytes": 1764,
-      "sha256": "802e642886bd94888ac58e2eb5f5cc9ed5f6d9f16dcecc423b5a1f51d5bb0817"
+      "bytes": 1791,
+      "sha256": "c3e9ee3e265a252ad010ce4a672914cdaaaeadfffa7e9f5121c2e0e74198bd1c"
     },
     {
       "path": "src/mesh/policy_engine.py",
-      "bytes": 2565,
-      "sha256": "7cedc5a35d7597cfd24e0aaa0975df251551f56152c22f563789781e47e85a62"
+      "bytes": 2592,
+      "sha256": "878c94e1598981443d2ec3d544a1ec62b7a490235e390f28461e16995f6b5fbc"
     },
     {
       "path": "src/mesh/tool_registry.py",
-      "bytes": 1580,
-      "sha256": "e5bdfebf48e5361b2f66851716e568913dfc7913b876913a5863a0bd64ab3314"
+      "bytes": 1607,
+      "sha256": "3ea2e4a58b6b0a04e5f019a7100bc404c0ee57a12de4c8e2ea7542b84d28eef9"
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 12396,
-      "sha256": "bc8ef93b01d4d2dca1ee79a88bf7bb9dc44115913b37ed2db2604c8941b8175f"
+      "bytes": 12642,
+      "sha256": "2d40a473633617e95aa2958a97ffc07552623c254a4da6622ac97466112222e1"
     }
   ]
 }
