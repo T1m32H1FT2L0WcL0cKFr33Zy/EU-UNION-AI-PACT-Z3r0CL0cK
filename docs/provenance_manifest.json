@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-3245F901BC42",
-  "merkle_root": "3245f901bc42b0156c62e10d52a3f49cb9fa4dd4461ce47faa4b6daeb0da5bd9",
+  "production_id": "EUU-DP-20261010-DBE80BC156EE",
+  "merkle_root": "dbe80bc156eebfb3e4fcf62b93e98ce94da0a88d8d11051f28286946425e95b0",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -179,13 +179,13 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 13955,
-      "sha256": "ac2c97744d02beda09c5a64c4510eac54f0d0282c5fe34fc45f2bc9c6c035532"
+      "bytes": 599,
+      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751"
     },
     {
       "path": "LICENSE.md",
-      "bytes": 1024,
-      "sha256": "7448bb34dc99a0ca48c4958282db857ca859aebec6a7cd19f505f2c030df1097"
+      "bytes": 1246,
+      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b"
     },
     {
       "path": "NOTICE",
@@ -46764,8 +46764,8 @@
     },
     {
       "path": "bin/verify-ip-headers.js",
-      "bytes": 2220,
-      "sha256": "00aca87edc2b49bab9f5541485e475ab55d5d9132de6a8e1ea245a730d397436"
+      "bytes": 2452,
+      "sha256": "0bb64c000fb59a996ef0f59dda204289aceaf4e1025864a37b754eec5ca10575"
     },
     {
       "path": "bin/xray-inspector.js",
@@ -47594,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677375,
-      "sha256": "4f40f0a32c8d4f12a104f30873ed1716086f4eb8321216a1d73bdbed5bdf2580"
+      "bytes": 1677293,
+      "sha256": "a1e3e8eb72a5753900b310adb20947294f1e6b166446c66805e46800309dc4ca"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74449511,
-      "sha256": "34b4f7d55adaa723a09390c17e313fbecdb320e2bdb9b3c3d55869fe8e770601"
+      "bytes": 74444102,
+      "sha256": "8ed02b6c6b6eeec32c59a8d26c24fa9d235e725a21d20993d59d13084ef69eba"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48384,8 +48384,8 @@
     },
     {
       "path": "ip-manifest.json",
-      "bytes": 1784,
-      "sha256": "7c9be0e4d122b294dd72129fd5f01a7bcd6191b37dfecc0679641dce880cf0cf"
+      "bytes": 1918,
+      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f"
     },
     {
       "path": "ip-office-mcp-bridge/src/index.ts",
@@ -50161,11 +50161,6 @@
       "path": "website/js/site.js",
       "bytes": 8095,
       "sha256": "a614cea65f680d574eed6b0e9e0c4ccc8f1f56b131c66dd9565942ffb9e74759"
-    },
-    {
-      "path": "website/package-lock.json",
-      "bytes": 39223,
-      "sha256": "f81b353211da00a4b0fc2701e77e00cfc5513250214a6ecc8561d6c3ea0b5f6c"
     },
     {
       "path": "website/package.json",
