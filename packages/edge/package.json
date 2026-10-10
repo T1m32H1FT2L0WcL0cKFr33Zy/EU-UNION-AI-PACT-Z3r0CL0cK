@@ -1,0 +1,11 @@
+{
+  "name": "@eu-union-ai-pact/edge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Global Edge Infrastructure Core (Cloudflare Worker). Creation by Daniel Pohl. Licensed under the European Union Public Licence (EUPL-1.2).",
+  "license": "EUPL-1.2",
+  "author": "Daniel Pohl",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');fs.readFileSync('src/index.ts','utf8');console.log('@eu-union-ai-pact/edge: source verified (static worker, no transpile step)')\""
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-76A9ACB77743",
-  "merkle_root": "76a9acb777438d0c31abb8ccfa0a22a464b821b3452eaaf9c9ddb403aecb3d82",
+  "production_id": "EUU-DP-20261010-885B81156CFF",
+  "merkle_root": "885b81156cffbb28ab4e83392e8321ff6e788cfdd781cb7fd2987ff242524837",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -54,38 +54,38 @@
     },
     {
       "path": ".github/workflows/3-branch-pipeline.yml",
-      "bytes": 1671,
-      "sha256": "ca29b48a776759d9e2a581ca23df734ab8a73d4956f151e539ebdbb348f7b866"
+      "bytes": 2051,
+      "sha256": "54670c982167bf6cc12c26f30f2649b97b8a9e60d11cd0f4a49b15569d4772ab"
     },
     {
       "path": ".github/workflows/ci.yml",
-      "bytes": 2432,
-      "sha256": "7bc67801033ac659cd470ca9d4e95944aaf2059d2b4b9e5e608373e6beaf4992"
+      "bytes": 2812,
+      "sha256": "ff8d3e4d110eea5168bc130ec2b9986dd43db58826b8a6cbb2c425ef1862893e"
     },
     {
       "path": ".github/workflows/clearance-check.yml",
-      "bytes": 1096,
-      "sha256": "ebbbe0cf59f35c7fab70eca174576225edb512207a603b60dc22e0088303b365"
+      "bytes": 1476,
+      "sha256": "c15d1d2c07c90888fe49fc062effc7ae32521ab640719d6263b71e4a3f060842"
     },
     {
       "path": ".github/workflows/codeowners-lint.yml",
-      "bytes": 975,
-      "sha256": "470cf95dcba53634b67009f294f6fd20ef71d42d9cdea867ea35df0cbe8639e3"
+      "bytes": 1355,
+      "sha256": "669963456c8aedf32f2223d0bd30a0320a02c92d2c20ef9373f13398d6a115e8"
     },
     {
       "path": ".github/workflows/deploy-global.yml",
-      "bytes": 1440,
-      "sha256": "7d1e0fa27f53b7e6fd02d76f0e4b8fcd671819d4044aa5171ea0cc86655d4677"
+      "bytes": 1820,
+      "sha256": "93316a46b4663ad261fc853ccc47848af4cb6b563c55ade54a51da357a2ac6bd"
     },
     {
       "path": ".github/workflows/government-secure.yml",
-      "bytes": 1631,
-      "sha256": "992bad9437c3cffe3d859155dc19ad07a6f2dd985326853aa4c71e39f762563c"
+      "bytes": 2011,
+      "sha256": "57e513bb2057904f7554d0c5a3a85ebd7a011a32ca13c46ecc958bd1a4a713a4"
     },
     {
       "path": ".github/workflows/ip-certification.yml",
-      "bytes": 2784,
-      "sha256": "6f33da2e472e3fddd7ccd09bd0617c4b0ea8b22aa4a0f014f22240dc90d6594f"
+      "bytes": 3164,
+      "sha256": "77c721e75730904f30c3f4e36aa4a8786d935e7492e67543ccfd1a2f8c18ae1e"
     },
     {
       "path": ".github/workflows/quality-gate.yml",
@@ -94,23 +94,23 @@
     },
     {
       "path": ".github/workflows/release-semantic.yml",
-      "bytes": 1085,
-      "sha256": "0a90a9859cba35b19d107a8a193d94ca196a18e08a8bc5bc403637daa6c920bb"
+      "bytes": 1465,
+      "sha256": "0385cb5cf1ed2c97cfc476e87aaa62c6f7f37fd5b8b8ae36af950edc3eeb099b"
     },
     {
       "path": ".github/workflows/release.yml",
-      "bytes": 929,
-      "sha256": "02e6f5ab2cc221af15c73b6059e794e8c70db1d9ee873ead59fb553834961b1e"
+      "bytes": 1309,
+      "sha256": "716ebd78fb05dc2326ceb639eb8dc94fda4945a24bf7c69986f96b71d631d68e"
     },
     {
       "path": ".github/workflows/thunder-build.yml",
-      "bytes": 723,
-      "sha256": "78f5b98a0c8e9f726bfb76714aac6eb09c6b8ae608518a5b5346b8a64ba00d9d"
+      "bytes": 1103,
+      "sha256": "8a7d9ad820127cf827405452554b25113e209ca2762212c1404c9dba9f84a6ff"
     },
     {
       "path": ".github/workflows/thunder.yml",
-      "bytes": 1868,
-      "sha256": "5f99451856e416cbea84f8c2d30b65b7596c3301a867ca6eb4247a064354fc29"
+      "bytes": 2248,
+      "sha256": "30203e7272e1d61bedc02c16b82a34268514d057aa35f6e51e5964b24abe6f6b"
     },
     {
       "path": ".github/workflows/verify-author.yml",
@@ -119,8 +119,8 @@
     },
     {
       "path": ".github/workflows/verify-hashes.yml",
-      "bytes": 1076,
-      "sha256": "6461ba979a4fd0c338883bf5c0c9c23c2f0c0097d4ff2bf6f06413ed3ae8e8c6"
+      "bytes": 1456,
+      "sha256": "05eaf21d00d11ce0727088ac9f56facfbcffd1af4b433e3e0be4bb904f390033"
     },
     {
       "path": ".github/workflows/verify-ip.yml",
@@ -129,13 +129,13 @@
     },
     {
       "path": ".github/workflows/verify-patent-header.yml",
-      "bytes": 2617,
-      "sha256": "9c458264255dccbac0a87a6e9c79a2f1ab75c519fc8c13cb980fdc14afa193e9"
+      "bytes": 2997,
+      "sha256": "1d120a422bada67155192eb43edd3018645137d5005b2569b75fb9d9e57d18b7"
     },
     {
       "path": ".github/workflows/xray-first-mode.yml",
-      "bytes": 1202,
-      "sha256": "0e61feb0cb64772746f44324aa4e3c0a40fd1020334e95f5f938ff66dffbddf3"
+      "bytes": 1582,
+      "sha256": "463cbad2eb41346ac22a9764cc504692100e461821b1f9f1382768bdfc1f78e4"
     },
     {
       "path": ".gitignore",
@@ -164,8 +164,8 @@
     },
     {
       "path": ".pre-commit-config.yaml",
-      "bytes": 1008,
-      "sha256": "6f9aaae3c3f5bbcf2f3740f113e6f244eb01d2707a275afac76c1a18ccce55b7"
+      "bytes": 1388,
+      "sha256": "5a31722f143d00641b0b2c1eafb623311900e3594420befebcf5ac9f3b4a9ad4"
     },
     {
       "path": ".releaserc.json",
@@ -209,8 +209,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 90483,
-      "sha256": "7c740b1cf78a4ee7f592c2c64a2dd2cb69d18db0c16fae04ae7e1e32c96ed25a"
+      "bytes": 90599,
+      "sha256": "81bc1bfd7c863479bfc33db576ca0c64e5e2d1cf17fd85aaad5fc76356093043"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -46724,8 +46724,8 @@
     },
     {
       "path": "bin/generate-ip-hashes.js",
-      "bytes": 3475,
-      "sha256": "fad1cf9fa53ed19b4a3b2cb0fa4711073fed9df1016e6a31f0fdbd86da40ae59"
+      "bytes": 3434,
+      "sha256": "941ace9319ed1bfc3eb1d16861ecd9da172c76bfe8f6fdff560a121d1cb43347"
     },
     {
       "path": "bin/layer-treemap.js",
@@ -46839,8 +46839,8 @@
     },
     {
       "path": "claude_desktop_config.json",
-      "bytes": 361,
-      "sha256": "a3eaec4e6e91c77af35bb6682b4fc1de4a647bf30675180119d2ee06b2fc24e3"
+      "bytes": 516,
+      "sha256": "f00538c249d3767411d0f0125173d11953d8e685e306aef44114d9c82ab9461e"
     },
     {
       "path": "commitlint.config.js",
@@ -47594,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677375,
-      "sha256": "fe7f461eed8532e7754c1500a5dcca1ef38a1768c85e27f1a2ff796902d15744"
+      "bytes": 1677649,
+      "sha256": "a82cb545114d9348fb1c374fee48c7559a7d1abf36295ae2a0cf2e92849285dc"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74449521,
-      "sha256": "6b281b045b3f0e19c8a1549ccaae5d60d254c810bac50487a47c9d320487f228"
+      "bytes": 74452707,
+      "sha256": "d570889a4fe7803355101763c5e0a9578e3fd76eff723e5de76d746c8774c694"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48384,8 +48384,8 @@
     },
     {
       "path": "ip-manifest.json",
-      "bytes": 1918,
-      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f"
+      "bytes": 1873,
+      "sha256": "84aa4bb6e620f554d4b73fbaa472c7211faf6f811eb665633ad82e6e0edef583"
     },
     {
       "path": "ip-office-mcp-bridge/src/index.ts",
@@ -48428,9 +48428,29 @@
       "sha256": "81186d4830cc757194b716f63910078c57e70b43789136468399f1fb834802ec"
     },
     {
+      "path": "package-lock.json",
+      "bytes": 224,
+      "sha256": "4e3361d8a8110ea7d0b836819f14172d0c178be5756bb7fd72f1978bd7969bd8"
+    },
+    {
+      "path": "package.json",
+      "bytes": 491,
+      "sha256": "88c46c680575cfda6c579eea57273bc13ed53201537eaed5f05a626c6bb6a157"
+    },
+    {
+      "path": "packages/edge/package.json",
+      "bytes": 490,
+      "sha256": "9060ce83d9ac2c52597d7bbbcf3efbffc89f884f8546b2cbdd9ce9b2fcc6c5ef"
+    },
+    {
       "path": "packages/edge/src/index.ts",
-      "bytes": 1566,
-      "sha256": "b4f679e5ad49abe833755f15cf3dd67835ef924b34c6acff515398882cec0d98"
+      "bytes": 1565,
+      "sha256": "3eecd07065f6c7ad799b8e89d15d8d78d212275b35f157ae3a5d414d1b8f80e9"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "bytes": 421,
+      "sha256": "7d133e5df742d7c96fca0bcac5ed7db5e6c7ba6377f0570a1e0990b5babcbd16"
     },
     {
       "path": "proof_tool/README.md",
@@ -48504,8 +48524,8 @@
     },
     {
       "path": "pyproject.toml",
-      "bytes": 1673,
-      "sha256": "407b22036926cfcc436b4c787bdbb9967bbfe5baae567fbc0afbd1119e3764e7"
+      "bytes": 1851,
+      "sha256": "0fb667c8bd61e921fecfddbf45dd41d03a3c20652e1924f54536a1b082c270af"
     },
     {
       "path": "research/Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt",
@@ -50169,8 +50189,8 @@
     },
     {
       "path": "website/package.json",
-      "bytes": 347,
-      "sha256": "89b0229ea489e8824c892a109c7de79d58bdf10935d4d867bf71f9d622c11ef3"
+      "bytes": 432,
+      "sha256": "54e1457878543612dcdbfa115fe5a2485be0154d64ba4459bc88a7cf1a5dc18c"
     },
     {
       "path": "website/pnpm-lock.yaml",

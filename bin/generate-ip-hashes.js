@@ -27,7 +27,6 @@ const manifest = {
   license: "Exclusive Sole Use",
   expertID: "EX2025D1218310",
   executionPriority: "PERMANENT_FIRST_MODE",
-  generatedAt: new Date().toISOString(),
   hashedModules: [],
   hashedTools: [],
   hashedEndpoints: []

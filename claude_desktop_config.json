@@ -9,6 +9,13 @@
         "EUIPO_API_TOKEN": "DEIN_EUIPO_TOKEN",
         "USPTO_API_KEY": "DEIN_USPTO_KEY"
       }
+    },
+    "patent-mcp-server": {
+      "command": "patent-mcp-server",
+      "args": [],
+      "env": {
+        "USPTO_API_KEY": "DEIN_USPTO_KEY"
+      }
     }
   }
 }
