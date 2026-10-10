@@ -32,8 +32,9 @@ jobs:
           # Auszuführende Prüfungen:
           # - syntax: Prüft korrekte Formatierung
           # - files: Prüft, ob referenzierte Pfade im Repo existieren
-          # - owners: Prüft, ob angegebene Users/Teams auf GitHub existieren
-          checks: "syntax,files,owners"
+          # Hinweis: Der "owners"-Check wird bewusst ausgelassen, da er den
+          # "read:org"-Scope benötigt, den der Standard-GITHUB_TOKEN nicht hat.
+          checks: "syntax,files"
           
           # Verhindert Fehlalarme bei Wildcards wie '*'
           experimental_checks: ""
