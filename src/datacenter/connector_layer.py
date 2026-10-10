@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`datacenter.connector_layer` — Connector-Layer der realen Internet-Infrastruktur.
 
 Schicht 1 des Schichtenmodells: Logische Abbildung der realen Welt als

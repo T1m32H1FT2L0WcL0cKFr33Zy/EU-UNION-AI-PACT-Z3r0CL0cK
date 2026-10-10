@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """X-Graph Video Engine: orchestrates timeline -> frames -> video.
 
 Real Time -> Video Timeline -> X-Graph (time remap) -> Virtual Time

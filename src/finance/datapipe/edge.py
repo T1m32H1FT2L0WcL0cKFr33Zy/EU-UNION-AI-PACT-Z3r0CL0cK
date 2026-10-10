@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`finance.datapipe.edge` — Dynamic edge routing & provisioning.
 
 Implements module 5 of the *Finance Datapipe / Atomic Code Projector*

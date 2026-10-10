@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Environment Provisioning Pipeline — resource contracts + error pipeline.
 
 Extends preflight from "can I boot?" to "can I provision a valid

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Schicht 6: MCP-Exposition — Agenten-Zugriff unter Audit-Traceability.
 
 Fuer jeden freigegebenen Datenstrom wird ein gepruefter MCP-Tool-Vertrag

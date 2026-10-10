@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Register all install-alias commands in /usr/local/bin (one line):
 #   sudo bash scripts/register-aliases.sh
 set -euo pipefail

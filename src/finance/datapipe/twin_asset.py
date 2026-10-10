@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`finance.datapipe.twin_asset` — Twin-Asset & Financial Matrix.
 
 Implements module 4 of the *Finance Datapipe / Atomic Code Projector*

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Masterplan orchestrator: 6 x 111 agents, phased, evidence-first.
 
 Phase 1  stub agents      build one adapter per tool, emit deploy scripts + bundle

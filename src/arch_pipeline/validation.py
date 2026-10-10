@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Schicht 3: Validation — Schema- und Policy-Pruefung.
 
 Eingehende Payloads werden am Eingangspunkt gegen das im Katalog definierte

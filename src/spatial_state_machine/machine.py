@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`spatial_state_machine.machine` — Spatial State Machine für physisch-digitale Assets.
 
 Das Maybe-Prinzip: Jedes physische Asset (z. B. ein Block-Insel-Container mit

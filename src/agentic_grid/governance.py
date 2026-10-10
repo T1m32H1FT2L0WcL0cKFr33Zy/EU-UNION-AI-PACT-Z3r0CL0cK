@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Governance bridge: routes agentic_grid actions through the mesh ControlPlane.
 
 S6 / HCR-NIP: the grid orchestration is governed by the Enterprise Agent Mesh

@@ -1,3 +1,11 @@
+/**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * Patent & IP Protected Technology.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ */
 'use strict';
 
 const js = require('@eslint/js');

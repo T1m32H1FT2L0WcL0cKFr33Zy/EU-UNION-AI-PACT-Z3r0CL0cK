@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`chain_of_custody.custody` — Six-Layer Chain of Custody.
 
 Sechs (plus Governance) Schichten der Integritätskette, von Bare-Metal bis

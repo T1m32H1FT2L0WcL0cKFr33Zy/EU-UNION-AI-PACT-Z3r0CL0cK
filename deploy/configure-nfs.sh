@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 set -Eeuo pipefail
 SERVER="${1:?Usage: $0 SERVER EXPORT [MOUNTPOINT]}"
 EXPORT="${2:?Usage: $0 SERVER EXPORT [MOUNTPOINT]}"
