@@ -7,9 +7,9 @@
   "code_lines": 1581438,
   "blank_lines": 340347,
   "blocks": 310581,
-  "words": 19074076,
-  "characters": 261828370,
-  "bytes": 972113904,
+  "words": 19074075,
+  "characters": 261828376,
+  "bytes": 972113911,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -22,8 +22,8 @@
       "files": 320,
       "lines": 155473,
       "blocks": 11488,
-      "words": 686349,
-      "bytes": 8834070
+      "words": 686348,
+      "bytes": 8834077
     },
     "documentation": {
       "files": 85,
@@ -199,8 +199,8 @@
       "files": 88,
       "lines": 4795,
       "blocks": 558,
-      "words": 13589,
-      "bytes": 153056
+      "words": 13588,
+      "bytes": 153063
     },
     ".toml": {
       "files": 85,
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159913
+      159912
     ],
     [
       "null",
@@ -1034,7 +1034,7 @@
     ],
     [
       "github",
-      37615
+      37616
     ],
     [
       "ist",
@@ -2093,15 +2093,15 @@
       "path": ".github/workflows/codeowners-lint.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1427,
+      "bytes": 1434,
       "lines": 41,
       "code_lines": 35,
       "blank_lines": 6,
       "blocks": 6,
-      "words": 118,
-      "unique_words": 88,
-      "characters": 1419,
-      "sha256": "47e10a0c37d79174b40a553a03507493db6f2de74515c98bd3cd71e1b5cf65b2",
+      "words": 117,
+      "unique_words": 84,
+      "characters": 1425,
+      "sha256": "6453bb3ade82703511fbdefd6872e18e3d48755b681ac6bba32b92675afb32cb",
       "binary": false,
       "block_index": [
         {
@@ -2141,7 +2141,7 @@
           "start_line": 32,
           "end_line": 37,
           "lines": 6,
-          "words": 36,
+          "words": 35,
           "heading": "# Auszuführende Prüfungen:"
         },
         {
