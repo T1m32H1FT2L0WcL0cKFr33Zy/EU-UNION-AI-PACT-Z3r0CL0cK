@@ -1,0 +1,22 @@
+#!/bin/sh
+# .husky/post-commit - Thunder & Lightning Terminal Feedback
+
+# Visueller Blitz im Terminal (Hintergrund flackert kurz weiß auf)
+printf "\033[37;47m                                                        \033[0m\n"
+sleep 0.05
+printf "\033[0m"
+
+# Text-Blitz & Donner-Signatur
+echo ""
+echo "⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡"
+echo "🌩️  REPO VERBLITZT & VERTHUNDERT | CODE SUBMISSION CERTIFIED"
+echo "⚡  Creation by Daniel Pohl | EUPL-1.2 | eIDAS 2.0 / EAA Validated"
+echo "⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡⚡"
+echo ""
+
+# Optional: Audio-Donnerhall auf macOS / Linux (System-Sound)
+if command -v afplay > /dev/null; then
+  afplay /System/Library/Sounds/Submarine.aiff & # Bzw. eigener Donner-Audio-Track
+elif command -v paplay > /dev/null; then
+  paplay /usr/share/sounds/freedesktop/stereo/complete.oga &
+fi

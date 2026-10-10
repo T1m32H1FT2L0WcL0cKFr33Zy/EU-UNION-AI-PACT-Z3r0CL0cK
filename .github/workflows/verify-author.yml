@@ -1,0 +1,46 @@
+name: 🔒 Verify Sole Committer (Daniel Pohl Only)
+
+on:
+  push:
+    branches: [ "*" ]
+  pull_request:
+    branches: [ "*" ]
+
+jobs:
+  verify-committer:
+    name: "Check Git Author Identity"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate Commit Author
+        run: |
+          echo "🔍 Prüfe Commit-Identität auf Daniel Pohl..."
+
+          # Zulässige E-Mail-Adresse und Name deines Git-Accounts
+          ALLOWED_NAME="Daniel Pohl"
+          ALLOWED_EMAIL="deine-email@example.com" # Trage hier deine Git-E-Mail ein
+
+          COMMIT_AUTHOR_NAME=$(git log -1 --pretty=format:'%an')
+          COMMIT_AUTHOR_EMAIL=$(git log -1 --pretty=format:'%ae')
+
+          echo "Commit Autor Name:  $COMMIT_AUTHOR_NAME"
+          echo "Commit Autor Email: $COMMIT_AUTHOR_EMAIL"
+
+          if [ "$COMMIT_AUTHOR_NAME" != "$ALLOWED_NAME" ]; then
+            echo "🚨 RECHTSVERLETZUNG: Unbefugter Commit-Versuch von Name: '$COMMIT_AUTHOR_NAME'"
+            echo "Nur Daniel Pohl ist berechtigt, Commits in diesem Repository durchzuführen!"
+            exit 1
+          fi
+
+          if [ "$COMMIT_AUTHOR_EMAIL" != "$ALLOWED_EMAIL" ]; then
+            echo "🚨 RECHTSVERLETZUNG: Unbefugter Commit-Versuch mit E-Mail: '$COMMIT_AUTHOR_EMAIL'"
+            exit 1
+          fi
+
+          echo "✅ Commit-Autor erfolgreich als Daniel Pohl verifiziert."
+

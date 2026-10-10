@@ -1,0 +1,33 @@
+name: CODEOWNERS Linter
+
+on:
+  pull_request:
+    paths:
+      - '.github/CODEOWNERS'
+      - 'CODEOWNERS'
+      - 'docs/CODEOWNERS'
+      - '.github/workflows/codeowners-lint.yml'
+
+jobs:
+  validate-codeowners:
+    name: "Validate CODEOWNERS"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Validate CODEOWNERS File
+        uses: mszostok/codeowners-validator@v0.7.4
+        with:
+          # Benötigt ein Token mit Leserechten auf Organisation/Teams
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+          
+          # Auszuführende Prüfungen:
+          # - syntax: Prüft korrekte Formatierung
+          # - files: Prüft, ob referenzierte Pfade im Repo existieren
+          # - owners: Prüft, ob angegebene Users/Teams auf GitHub existieren
+          checks: "syntax,files,owners"
+          
+          # Verhindert Fehlalarme bei Wildcards wie '*'
+          experimental_checks: ""
+

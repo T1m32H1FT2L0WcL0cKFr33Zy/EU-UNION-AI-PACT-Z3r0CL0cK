@@ -1,0 +1,54 @@
+name: ⚡🌩️ REPO THUNDER & LIGHTNING ENGINE
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  thunder-check:
+    name: "⚡ Verify Lightning & Thunder Configuration"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Read Thunder Settings
+        id: thunder_settings
+        run: |
+          VERBLITZT=$(jq -r '.settings.verblitzt' thunder.config.json)
+          VERTHUNDERT=$(jq -r '.settings.verthundert' thunder.config.json)
+          
+          if [ "$VERBLITZT" = "true" ] && [ "$VERTHUNDERT" = "true" ]; then
+            echo "⚡ REPO IS VERBLITZT & VERTHUNDERT!"
+            echo "STATUS=ENABLED" >> $GITHUB_OUTPUT
+          else
+            echo "STATUS=DISABLED" >> $GITHUB_OUTPUT
+          fi
+
+      - name: ⚡ Execute High-Voltage Build & Attestation
+        if: steps.thunder_settings.outputs.STATUS == 'ENABLED'
+        run: |
+          echo "================================================================="
+          echo "🌩️  EXECUTING THUNDER RUN FOR: Creation by Daniel Pohl"
+          echo "⚡  EUPL-1.2 Certified | eIDAS 2.0 / EAA Validated"
+          echo "================================================================="
+          node ./bin/thunder.js
+
+      - name: Generate Build Attestation (IP Certificate)
+        if: github.event_name == 'push' && steps.thunder_settings.outputs.STATUS == 'ENABLED'
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: '.'
+

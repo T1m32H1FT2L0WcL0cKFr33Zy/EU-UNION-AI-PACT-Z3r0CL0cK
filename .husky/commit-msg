@@ -1,0 +1,6 @@
+#!/bin/sh
+# .husky/commit-msg
+
+# pnpm / npm / yarn
+npx --no -- commitlint --edit "$1"
+

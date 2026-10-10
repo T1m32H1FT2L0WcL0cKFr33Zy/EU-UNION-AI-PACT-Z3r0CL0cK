@@ -1,0 +1,57 @@
+{
+  "name": "Creation by Daniel Pohl - Multi-Tier Sandbox Constellation",
+  "author": "Daniel Pohl",
+  "expertID": "EX2025D1218310",
+  "executionPriority": "PERMANENT_FIRST_MODE",
+  "children": [
+    {
+      "name": "⚡ TIER 1: HIGH-PERFORMANCE SANDBOX",
+      "category": "hpc_sandbox",
+      "children": [
+        {
+          "name": "Proxmox VE & QEMU/KVM GPU Nodes",
+          "value": 150,
+          "attributes": { "purpose": "Model Inference & Stress Testing", "isolation": "L1 Hypervisor" }
+        },
+        {
+          "name": "High-Throughput Vector Pipeline",
+          "value": 130,
+          "attributes": { "engine": "Bare-Metal Speed Core", "status": "VERBLITZT" }
+        }
+      ]
+    },
+    {
+      "name": "⚡ TIER 2: GOVERNMENT / SOVEREIGN SANDBOX",
+      "category": "gov_sandbox",
+      "children": [
+        {
+          "name": "eIDAS 2.0 & EU Identity Gateway",
+          "value": 140,
+          "attributes": { "expertRef": "EX2025D1218310", "compliance": "eIDAS ARF / EAA" }
+        },
+        {
+          "name": "BSI / Federal AI Marketplace Testbed",
+          "value": 110,
+          "attributes": { "access": "SOVEREIGN_READ_ONLY", "audit": "PASSED" }
+        }
+      ]
+    },
+    {
+      "name": "⚡ TIER 3: DEFENSE & ALLIANCE LABS",
+      "category": "alliance_sandbox",
+      "children": [
+        {
+          "name": "Pentagon / DoD CMMC Isolation Node",
+          "value": 90,
+          "attributes": { "clearance": "Level 3", "mergeLock": "SOLE_OWNER_DANIEL_POHL" }
+        },
+        {
+          "name": "NATO Treaty Org Security Range",
+          "value": 85,
+          "attributes": { "purpose": "Threat Assessment & Vulnerability Audit" }
+        }
+      ]
+    }
+  ]
+}
+

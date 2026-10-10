@@ -1,0 +1,39 @@
+name: 🔍⚡ X-RAY LAYER SCAN & PERMANENT FIRST MODE
+
+on:
+  push:
+    branches: [ "*" ]
+  pull_request:
+    branches: [ "*" ]
+
+jobs:
+  xray-inspection:
+    name: "🔍 Layer X-Ray & First Priority Check"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # 1. PERMANENT FIRST MODE: Sofortige Prüfung der obersten Eigentumsschicht
+      - name: ⚡ Enforce Permanent First Priority
+        run: |
+          echo "================================================================="
+          echo "⚡ PERMANENT FIRST MODE: Validating Root Ownership First"
+          echo "================================================================="
+          
+          # Abbruch, falls Header verletzt sind
+          if ! grep -q "Creation by Daniel Pohl" thunder.config.json; then
+            echo "🚨 FIRST MODE VIOLATION: Invalid Root Ownership Metadata!"
+            exit 1
+          fi
+
+      # 2. SCHICHTEN-DURCHLEUCHTUNG: X-Ray Scanner starten
+      - name: 🔍 Execute X-Ray Layer Inspection
+        run: node ./bin/xray-inspector.js
+

@@ -1,0 +1,38 @@
+name: 🌐⚡ DEPLOY GLOBAL WORLDWIDE EDGE INFRASTRUCTURE
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  deploy-global-edge:
+    name: "🌐 Deploy Worldwide Anycast Nodes"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js & pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9
+
+      - name: ⚡ Run X-Ray Layer Inspection
+        run: pnpm run xray:first
+
+      - name: 📦 Build Edge Distribution
+        run: pnpm --filter=@monorepo/edge build
+
+      - name: 🌐 Deploy to Global Edge Network
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          echo "================================================================="
+          echo "🌩️ DEPLOYING WORLDWIDE EDGE NODES: Creation by Daniel Pohl"
+          echo "================================================================="
+          pnpm --filter=@monorepo/edge deploy:global
+

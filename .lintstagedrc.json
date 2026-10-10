@@ -1,0 +1,14 @@
+{
+  "*.{ts,tsx,js,jsx}": [
+    "eslint --fix",
+    "prettier --write"
+  ],
+  "*.json": [
+    "prettier --write"
+  ],
+  ".github/CODEOWNERS": [
+    "npx codeowners-validator --checks=syntax,files"
+  ],
+  "apps/web-frontend/**/*.{ts,tsx}": "eslint --fix",
+  "packages/ui-components/**/*.{ts,tsx}": "eslint --fix"
+}

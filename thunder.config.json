@@ -1,0 +1,90 @@
+{
+  "$schema": "./schemas/thunder-config.schema.json",
+  "repository": {
+    "name": "monorepo-core",
+    "owner": "Daniel Pohl",
+    "license": "Exclusive Sole Use",
+    "expertID": "EX2025D1218310"
+  },
+  "settings": {
+    "verblitzt": true,
+    "verthundert": true,
+    "voltageLevel": "MAXIMUM_HIGH_VOLTAGE",
+    "mode": "ENFORCED",
+    "executionPriority": "PERMANENT_FIRST_MODE"
+  },
+  "visualEffects": {
+    "spotlightCone": {
+      "enabled": true,
+      "mode": "LIGHTNING_FOLLOW",
+      "coneRadiusPx": 250,
+      "glowColor": "#00f0ff",
+      "coreColor": "#ffffff",
+      "trailIntensity": 0.95,
+      "xrayOpacity": 0.85
+    },
+    "terminalDiffHighlight": "SPOTLIGHT_BEAM"
+  },
+  "automation": {
+    "terminalFlash": true,
+    "thunderSoundOnCommit": true,
+    "eIDASRFC3161Timestamp": true,
+    "sigstoreProvenance": true,
+    "mcpPatentBridgeSync": true
+  },
+  "headerNotice": "Creation by Daniel Pohl. All rights reserved. EUPL-1.2 Licensed. Patent Protected.",
+  "clearanceLevels": {
+    "EU_UNION": {
+      "level": "AUDIT_ONLY",
+      "allowedPaths": ["/legal/", "PATENT.md", "/compliance/"],
+      "eIDASRequired": true,
+      "canMerge": false
+    },
+    "NATO": {
+      "level": "SECURITY_REVIEW",
+      "allowedPaths": ["/security/", "/crypto/", "/eudi-nexus/"],
+      "eIDASRequired": true,
+      "canMerge": false
+    },
+    "PENTAGON_US_DOD": {
+      "level": "TRUSTED_CONTRIBUTOR",
+      "allowedPaths": ["/packages/core/"],
+      "requireSignedCommits": true,
+      "codeOwnerApprovalRequired": true,
+      "canMerge": false
+    }
+  },
+  "xrayScanner": {
+    "enabled": true,
+    "mode": "CONTINUOUS_LAYER_INSPECTION",
+    "scanDepthLevels": [
+      "LEVEL_0_OWNERSHIP_CORE",
+      "LEVEL_1_LEGAL_PATENTS_EIDAS",
+      "LEVEL_2_MONOREPO_PACKAGES",
+      "LEVEL_3_PARTNER_CLEARANCES"
+    ],
+    "autoRemediate": true
+  },
+  "sandboxes": {
+    "tier1_high_performance": {
+      "name": "HPC_GPU_CLUSTER_SANDBOX",
+      "provider": "Proxmox_BareMetal_Scaleway",
+      "isolation": "HARDWARE_VIRTUALIZATION",
+      "headerCheck": "STRICT",
+      "autoClean": true
+    },
+    "tier2_government": {
+      "name": "SOVEREIGN_EU_GOV_SANDBOX",
+      "compliance": ["eIDAS_2.0", "EU_AI_ACT", "BSI_C5"],
+      "expertRef": "EX2025D1218310",
+      "readOnlyAudit": true,
+      "canMerge": false
+    },
+    "tier3_defense_treaty": {
+      "name": "DEFENSE_TREATY_LAB",
+      "target": "US_DOD_NATO_SANDBOX",
+      "clearanceRequired": "LEVEL_3_TRUSTED_CONTRIBUTOR",
+      "signedCommitsOnly": true
+    }
+  }
+}
