@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10032,
+  "files": 10033,
   "binary_files": 5542,
-  "lines": 1920330,
-  "code_lines": 1580006,
-  "blank_lines": 340324,
-  "blocks": 310553,
-  "words": 19069184,
-  "characters": 261768347,
-  "bytes": 972053702,
+  "lines": 1921606,
+  "code_lines": 1581260,
+  "blank_lines": 340346,
+  "blocks": 310576,
+  "words": 19073402,
+  "characters": 261819693,
+  "bytes": 972105183,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,18 +19,18 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 315,
-      "lines": 154018,
-      "blocks": 11460,
-      "words": 681457,
-      "bytes": 8773868
+      "files": 316,
+      "lines": 155303,
+      "blocks": 11483,
+      "words": 685722,
+      "bytes": 8825875
     },
     "documentation": {
       "files": 85,
-      "lines": 97505,
+      "lines": 97496,
       "blocks": 5741,
-      "words": 253457,
-      "bytes": 6768370
+      "words": 253410,
+      "bytes": 6767844
     },
     "concept-corpus": {
       "files": 51,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 536,
-      "lines": 440447,
-      "blocks": 651,
-      "words": 2647219,
-      "bytes": 31552425
+      "files": 537,
+      "lines": 441561,
+      "blocks": 652,
+      "words": 2649472,
+      "bytes": 31591648
     },
     ".txt": {
       "files": 152,
@@ -148,10 +148,10 @@
     },
     ".md": {
       "files": 911,
-      "lines": 311272,
+      "lines": 311258,
       "blocks": 85971,
-      "words": 1652292,
-      "bytes": 15900629
+      "words": 1652229,
+      "bytes": 15899881
     },
     ".py": {
       "files": 1218,
@@ -162,10 +162,10 @@
     },
     "<none>": {
       "files": 598,
-      "lines": 94464,
-      "blocks": 30862,
-      "words": 9046898,
-      "bytes": 211547941
+      "lines": 94647,
+      "blocks": 30884,
+      "words": 9048962,
+      "bytes": 211561297
     },
     ".yaml": {
       "files": 51,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4696,
+      "lines": 4689,
       "blocks": 558,
-      "words": 13216,
-      "bytes": 147664
+      "words": 13180,
+      "bytes": 147314
     },
     ".toml": {
       "files": 85,
@@ -822,7 +822,7 @@
   "top_words": [
     [
       "types",
-      441195
+      441205
     ],
     [
       "alpha",
@@ -830,7 +830,7 @@
     ],
     [
       "https",
-      279889
+      280003
     ],
     [
       "canary",
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159821
+      159912
     ],
     [
       "null",
@@ -858,11 +858,11 @@
     ],
     [
       "registry",
-      90122
+      90209
     ],
     [
       "npmjs",
-      87592
+      87679
     ],
     [
       "npm",
@@ -870,31 +870,31 @@
     ],
     [
       "true",
-      73420
+      73510
     ],
     [
       "version",
-      73305
+      73399
     ],
     [
       "com",
-      72841
+      72864
     ],
     [
       "integrity",
-      71021
+      71108
     ],
     [
       "name",
-      67250
+      67252
     ],
     [
       "tgz",
-      67154
+      67241
     ],
     [
       "url",
-      66270
+      66295
     ],
     [
       "dist",
@@ -906,7 +906,7 @@
     ],
     [
       "dependencies",
-      59476
+      59516
     ],
     [
       "class",
@@ -914,15 +914,15 @@
     ],
     [
       "eslint",
-      57053
+      57093
     ],
     [
       "optional",
-      56904
+      56906
     ],
     [
       "node",
-      56561
+      56627
     ],
     [
       "sha256",
@@ -966,15 +966,15 @@
     ],
     [
       "opencollective",
-      52599
+      52605
     ],
     [
       "engines",
-      51147
+      51209
     ],
     [
       "devdependencies",
-      50936
+      50937
     ],
     [
       "filecount",
@@ -990,7 +990,7 @@
     ],
     [
       "mit",
-      48355
+      48417
     ],
     [
       "für",
@@ -998,7 +998,7 @@
     ],
     [
       "debug",
-      46786
+      46791
     ],
     [
       "jl3bwswu80pjjokcgh0o2w5c2u4lhqae57gj9cz1kza",
@@ -1006,7 +1006,7 @@
     ],
     [
       "peerdependencies",
-      44466
+      44469
     ],
     [
       "parser",
@@ -1014,7 +1014,7 @@
     ],
     [
       "code",
-      43839
+      43850
     ],
     [
       "attestations",
@@ -1026,7 +1026,7 @@
     ],
     [
       "ein",
-      40199
+      40198
     ],
     [
       "div",
@@ -1034,7 +1034,7 @@
     ],
     [
       "github",
-      37594
+      37616
     ],
     [
       "ist",
@@ -1046,7 +1046,7 @@
     ],
     [
       "type",
-      36455
+      36461
     ],
     [
       "react",
@@ -1058,7 +1058,7 @@
     ],
     [
       "peerdependenciesmeta",
-      32335
+      32337
     ]
   ],
   "file_index": [
@@ -2465,15 +2465,15 @@
       "path": ".github/workflows/quality-gate.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 6103,
-      "lines": 157,
-      "code_lines": 136,
+      "bytes": 5753,
+      "lines": 150,
+      "code_lines": 129,
       "blank_lines": 21,
       "blocks": 22,
-      "words": 634,
-      "unique_words": 259,
-      "characters": 6086,
-      "sha256": "b68bcc98d0506d7ed322cd64c844167da93a9469c1e9bdc4448387734ef3b57e",
+      "words": 598,
+      "unique_words": 242,
+      "characters": 5738,
+      "sha256": "d21f4231c3440c0756c789924d360df05f43041ef971faf4dff836177916b4f4",
       "binary": false,
       "block_index": [
         {
@@ -2503,151 +2503,151 @@
         {
           "index": 4,
           "start_line": 34,
-          "end_line": 53,
-          "lines": 20,
-          "words": 92,
+          "end_line": 46,
+          "lines": 13,
+          "words": 58,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 55,
-          "end_line": 57,
+          "start_line": 48,
+          "end_line": 50,
           "lines": 3,
-          "words": 8,
+          "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 6,
-          "start_line": 59,
-          "end_line": 62,
+          "start_line": 52,
+          "end_line": 55,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 7,
-          "start_line": 64,
-          "end_line": 68,
+          "start_line": 57,
+          "end_line": 61,
           "lines": 5,
           "words": 40,
           "heading": "# L0 reference anchor (HCR-FA): the protected core must be intact."
         },
         {
           "index": 8,
-          "start_line": 70,
-          "end_line": 71,
+          "start_line": 63,
+          "end_line": 64,
           "lines": 2,
           "words": 12,
           "heading": "- name: EU AI Act sovereignty check"
         },
         {
           "index": 9,
-          "start_line": 73,
-          "end_line": 74,
+          "start_line": 66,
+          "end_line": 67,
           "lines": 2,
           "words": 10,
           "heading": "- name: Ruff lint"
         },
         {
           "index": 10,
-          "start_line": 76,
-          "end_line": 77,
+          "start_line": 69,
+          "end_line": 70,
           "lines": 2,
           "words": 11,
           "heading": "- name: Ruff format"
         },
         {
           "index": 11,
-          "start_line": 79,
-          "end_line": 80,
+          "start_line": 72,
+          "end_line": 73,
           "lines": 2,
           "words": 6,
           "heading": "- name: Mypy"
         },
         {
           "index": 12,
-          "start_line": 82,
-          "end_line": 83,
+          "start_line": 75,
+          "end_line": 76,
           "lines": 2,
           "words": 5,
           "heading": "- name: Tests"
         },
         {
           "index": 13,
-          "start_line": 85,
-          "end_line": 86,
+          "start_line": 78,
+          "end_line": 79,
           "lines": 2,
           "words": 8,
           "heading": "- name: Decouple check"
         },
         {
           "index": 14,
-          "start_line": 88,
-          "end_line": 109,
+          "start_line": 81,
+          "end_line": 102,
           "lines": 22,
           "words": 91,
           "heading": "# ============================================================================"
         },
         {
           "index": 15,
-          "start_line": 111,
-          "end_line": 122,
+          "start_line": 104,
+          "end_line": 115,
           "lines": 12,
           "words": 58,
           "heading": "release-gate:"
         },
         {
           "index": 16,
-          "start_line": 124,
-          "end_line": 126,
+          "start_line": 117,
+          "end_line": 119,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 17,
-          "start_line": 128,
-          "end_line": 131,
+          "start_line": 121,
+          "end_line": 124,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 18,
-          "start_line": 133,
-          "end_line": 142,
+          "start_line": 126,
+          "end_line": 135,
           "lines": 10,
           "words": 76,
           "heading": "# Remove build artifacts and runtime logs so the regenerated"
         },
         {
           "index": 19,
-          "start_line": 144,
-          "end_line": 146,
+          "start_line": 137,
+          "end_line": 139,
           "lines": 3,
           "words": 19,
           "heading": "# Regenerate the generated artifacts so the tree is at a fixed point."
         },
         {
           "index": 20,
-          "start_line": 148,
-          "end_line": 149,
+          "start_line": 141,
+          "end_line": 142,
           "lines": 2,
           "words": 9,
           "heading": "- name: Regenerate provenance snapshot"
         },
         {
           "index": 21,
-          "start_line": 151,
-          "end_line": 154,
+          "start_line": 144,
+          "end_line": 147,
           "lines": 4,
           "words": 25,
           "heading": "# Full health gate: includes index_builder --check and"
         },
         {
           "index": 22,
-          "start_line": 156,
-          "end_line": 157,
+          "start_line": 149,
+          "end_line": 150,
           "lines": 2,
           "words": 10,
           "heading": "- name: Reference anchor check (L0)"
@@ -3723,15 +3723,15 @@
       "path": "LICENSE",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 599,
-      "lines": 12,
-      "code_lines": 9,
-      "blank_lines": 3,
-      "blocks": 4,
-      "words": 82,
-      "unique_words": 57,
-      "characters": 599,
-      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751",
+      "bytes": 13955,
+      "lines": 195,
+      "code_lines": 169,
+      "blank_lines": 26,
+      "blocks": 26,
+      "words": 2146,
+      "unique_words": 523,
+      "characters": 13811,
+      "sha256": "ac2c97744d02beda09c5a64c4510eac54f0d0282c5fe34fc45f2bc9c6c035532",
       "binary": false,
       "block_index": [
         {
@@ -3739,32 +3739,208 @@
           "start_line": 1,
           "end_line": 1,
           "lines": 1,
-          "words": 9,
-          "heading": "Copyright (c) 2026 Daniel Pohl / EU-UNION AI Pact. All Rights Reserved."
+          "words": 6,
+          "heading": "Copyright (c) 2026 Daniel Pohl / EU-UNION AI Pact."
         },
         {
           "index": 2,
           "start_line": 3,
-          "end_line": 5,
-          "lines": 3,
-          "words": 23,
-          "heading": "This source code and all associated intellectual property are proprietary"
+          "end_line": 4,
+          "lines": 2,
+          "words": 17,
+          "heading": "This Work is licensed under the European Union Public Licence (EUPL v. 1.2)."
         },
         {
           "index": 3,
-          "start_line": 7,
-          "end_line": 10,
-          "lines": 4,
-          "words": 43,
-          "heading": "The EU-UNION AI Pact software stack, including its architecture, algorithms,"
+          "start_line": 6,
+          "end_line": 7,
+          "lines": 2,
+          "words": 8,
+          "heading": "EUROPEAN UNION PUBLIC LICENCE v. 1.2"
         },
         {
           "index": 4,
-          "start_line": 12,
-          "end_line": 12,
+          "start_line": 9,
+          "end_line": 15,
+          "lines": 7,
+          "words": 100,
+          "heading": "This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined below) which is provided under the"
+        },
+        {
+          "index": 5,
+          "start_line": 17,
+          "end_line": 38,
+          "lines": 22,
+          "words": 255,
+          "heading": "1.Definitions"
+        },
+        {
+          "index": 6,
+          "start_line": 40,
+          "end_line": 56,
+          "lines": 17,
+          "words": 204,
+          "heading": "2.Scope of the rights granted by the Licence"
+        },
+        {
+          "index": 7,
+          "start_line": 58,
+          "end_line": 63,
+          "lines": 6,
+          "words": 89,
+          "heading": "3.Communication of the Source Code"
+        },
+        {
+          "index": 8,
+          "start_line": 65,
+          "end_line": 68,
+          "lines": 4,
+          "words": 44,
+          "heading": "4.Limitations on copyright"
+        },
+        {
+          "index": 9,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 27,
+          "heading": "5.Obligations of the Licensee"
+        },
+        {
+          "index": 10,
+          "start_line": 74,
+          "end_line": 77,
+          "lines": 4,
+          "words": 74,
+          "heading": "Attribution right: The Licensee shall keep intact all copyright, patent or trademarks notices and all notices that refer"
+        },
+        {
+          "index": 11,
+          "start_line": 79,
+          "end_line": 83,
+          "lines": 5,
+          "words": 84,
+          "heading": "Copyleft clause: If the Licensee distributes or communicates copies of the Original Works or Derivative Works, this"
+        },
+        {
+          "index": 12,
+          "start_line": 85,
+          "end_line": 89,
+          "lines": 5,
+          "words": 83,
+          "heading": "Compatibility clause: If the Licensee Distributes or Communicates Derivative Works or copies thereof based upon both"
+        },
+        {
+          "index": 13,
+          "start_line": 91,
+          "end_line": 96,
+          "lines": 6,
+          "words": 91,
+          "heading": "Provision of Source Code: When distributing or communicating copies of the Work, the Licensee will provide"
+        },
+        {
+          "index": 14,
+          "start_line": 98,
+          "end_line": 104,
+          "lines": 7,
+          "words": 104,
+          "heading": "6.Chain of Authorship"
+        },
+        {
+          "index": 15,
+          "start_line": 106,
+          "end_line": 113,
+          "lines": 8,
+          "words": 110,
+          "heading": "7.Disclaimer of Warranty"
+        },
+        {
+          "index": 16,
+          "start_line": 115,
+          "end_line": 120,
+          "lines": 6,
+          "words": 102,
+          "heading": "8.Disclaimer of Liability"
+        },
+        {
+          "index": 17,
+          "start_line": 122,
+          "end_line": 127,
+          "lines": 6,
+          "words": 85,
+          "heading": "9.Additional agreements"
+        },
+        {
+          "index": 18,
+          "start_line": 129,
+          "end_line": 136,
+          "lines": 8,
+          "words": 119,
+          "heading": "10.Acceptance of the Licence"
+        },
+        {
+          "index": 19,
+          "start_line": 138,
+          "end_line": 142,
+          "lines": 5,
+          "words": 73,
+          "heading": "11.Information to the public"
+        },
+        {
+          "index": 20,
+          "start_line": 144,
+          "end_line": 148,
+          "lines": 5,
+          "words": 57,
+          "heading": "12.Termination of the Licence"
+        },
+        {
+          "index": 21,
+          "start_line": 150,
+          "end_line": 160,
+          "lines": 11,
+          "words": 136,
+          "heading": "13.Miscellaneous"
+        },
+        {
+          "index": 22,
+          "start_line": 162,
+          "end_line": 168,
+          "lines": 7,
+          "words": 96,
+          "heading": "14.Jurisdiction"
+        },
+        {
+          "index": 23,
+          "start_line": 170,
+          "end_line": 175,
+          "lines": 6,
+          "words": 58,
+          "heading": "15.Applicable Law"
+        },
+        {
+          "index": 24,
+          "start_line": 178,
+          "end_line": 178,
           "lines": 1,
-          "words": 7,
-          "heading": "For licensing inquiries, contact the repository owner."
+          "words": 1,
+          "heading": "Appendix"
+        },
+        {
+          "index": 25,
+          "start_line": 180,
+          "end_line": 190,
+          "lines": 11,
+          "words": 65,
+          "heading": "‘Compatible Licences’ according to Article 5 EUPL are:"
+        },
+        {
+          "index": 26,
+          "start_line": 192,
+          "end_line": 195,
+          "lines": 4,
+          "words": 58,
+          "heading": "The European Commission may update this Appendix to later versions of the above licences without producing"
         }
       ]
     },
@@ -3772,15 +3948,15 @@
       "path": "LICENSE.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 1246,
-      "lines": 27,
-      "code_lines": 21,
-      "blank_lines": 6,
+      "bytes": 1024,
+      "lines": 22,
+      "code_lines": 17,
+      "blank_lines": 5,
       "blocks": 6,
-      "words": 154,
-      "unique_words": 92,
-      "characters": 1246,
-      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b",
+      "words": 138,
+      "unique_words": 77,
+      "characters": 1024,
+      "sha256": "7448bb34dc99a0ca48c4958282db857ca859aebec6a7cd19f505f2c030df1097",
       "binary": false,
       "block_index": [
         {
@@ -3788,48 +3964,48 @@
           "start_line": 1,
           "end_line": 1,
           "lines": 1,
-          "words": 7,
-          "heading": "# ALL RIGHTS RESERVED - EXCLUSIVE SOLE USE LICENSE"
+          "words": 5,
+          "heading": "# EUROPEAN UNION PUBLIC LICENCE v. 1.2 (EUPL-1.2)"
         },
         {
           "index": 2,
           "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 6,
-          "heading": "Copyright (c) 2026 Daniel Pohl. All Rights Reserved."
+          "end_line": 4,
+          "lines": 2,
+          "words": 10,
+          "heading": "Work Creation & Intellectual Property Copyright (c) 2026 Daniel Pohl."
         },
         {
           "index": 3,
-          "start_line": 5,
-          "end_line": 8,
-          "lines": 4,
-          "words": 26,
-          "heading": "## 1. Ownership & Intellectual Property"
+          "start_line": 6,
+          "end_line": 7,
+          "lines": 2,
+          "words": 20,
+          "heading": "This software, source code, and associated legal documentation are licensed under the"
         },
         {
           "index": 4,
-          "start_line": 10,
-          "end_line": 16,
-          "lines": 7,
-          "words": 58,
-          "heading": "## 2. Absolute Restriction on Usage"
+          "start_line": 9,
+          "end_line": 13,
+          "lines": 5,
+          "words": 34,
+          "heading": "- **Author & Creator:** Daniel Pohl"
         },
         {
           "index": 5,
-          "start_line": 18,
-          "end_line": 20,
-          "lines": 3,
-          "words": 19,
-          "heading": "## 3. Authorized Exception"
+          "start_line": 15,
+          "end_line": 19,
+          "lines": 5,
+          "words": 48,
+          "heading": "## Patent & IP Rights Notice"
         },
         {
           "index": 6,
-          "start_line": 22,
-          "end_line": 26,
-          "lines": 5,
-          "words": 38,
-          "heading": "## 4. Legal Enforcement & Patent Notice"
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 21,
+          "heading": "See [`PATENT.md`](PATENT.md) for the full patent & IP notice and"
         }
       ]
     },
@@ -2437311,15 +2437487,15 @@
       "path": "docs/GITHUB_BRANCH_PROTECTION.md",
       "category": "documentation",
       "suffix": ".md",
-      "bytes": 5278,
-      "lines": 127,
-      "code_lines": 98,
+      "bytes": 4752,
+      "lines": 118,
+      "code_lines": 89,
       "blank_lines": 29,
       "blocks": 30,
-      "words": 587,
-      "unique_words": 278,
-      "characters": 5192,
-      "sha256": "c2955ea5e13b9032968213b723e8353114bd4a89bbe180df251ae2884f2457ac",
+      "words": 540,
+      "unique_words": 263,
+      "characters": 4673,
+      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e",
       "binary": false,
       "block_index": [
         {
@@ -2437381,183 +2437557,183 @@
         {
           "index": 8,
           "start_line": 36,
-          "end_line": 48,
-          "lines": 13,
-          "words": 93,
+          "end_line": 40,
+          "lines": 5,
+          "words": 48,
           "heading": "> **Voraussetzung für Status Checks:** Der Workflow"
         },
         {
           "index": 9,
-          "start_line": 50,
-          "end_line": 50,
+          "start_line": 42,
+          "end_line": 42,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 10,
-          "start_line": 52,
-          "end_line": 52,
+          "start_line": 44,
+          "end_line": 44,
           "lines": 1,
           "words": 4,
           "heading": "## 2. Themenbasierte Rulesets (Target Matching)"
         },
         {
           "index": 11,
-          "start_line": 54,
-          "end_line": 54,
+          "start_line": 46,
+          "end_line": 46,
           "lines": 1,
           "words": 9,
           "heading": "Anstatt jeden Branch einzeln zu schützen, Regeln nach Namensmustern:"
         },
         {
           "index": 12,
-          "start_line": 56,
-          "end_line": 60,
+          "start_line": 48,
+          "end_line": 52,
           "lines": 5,
           "words": 34,
           "heading": "| Ruleset | Target branches (Include by pattern) | Status Checks | Bypass list |"
         },
         {
           "index": 13,
-          "start_line": 62,
-          "end_line": 62,
+          "start_line": 54,
+          "end_line": 54,
           "lines": 1,
           "words": 2,
           "heading": "**Beispiel `release/*`:**"
         },
         {
           "index": 14,
-          "start_line": 64,
-          "end_line": 67,
+          "start_line": 56,
+          "end_line": 59,
           "lines": 4,
           "words": 25,
           "heading": "1. Settings → Rulesets → **Create ruleset**"
         },
         {
           "index": 15,
-          "start_line": 69,
-          "end_line": 69,
+          "start_line": 61,
+          "end_line": 61,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 16,
-          "start_line": 71,
-          "end_line": 71,
+          "start_line": 63,
+          "end_line": 63,
           "lines": 1,
           "words": 2,
           "heading": "## 3. CI-Status-Checks (Job-Gruppierung)"
         },
         {
           "index": 17,
-          "start_line": 73,
-          "end_line": 73,
+          "start_line": 65,
+          "end_line": 65,
           "lines": 1,
           "words": 7,
           "heading": "Der Workflow `.github/workflows/quality-gate.yml` enthält:"
         },
         {
           "index": 18,
-          "start_line": 75,
-          "end_line": 82,
-          "lines": 8,
-          "words": 65,
-          "heading": "- `Quality gate (per PR / push)` — läuft bei jedem Push/PR als **Python-Matrix**"
+          "start_line": 67,
+          "end_line": 73,
+          "lines": 7,
+          "words": 63,
+          "heading": "- `Quality gate (per PR / push)` — läuft bei jedem Push/PR (Snapshot-unabhängig:"
         },
         {
           "index": 19,
-          "start_line": 84,
-          "end_line": 87,
+          "start_line": 75,
+          "end_line": 78,
           "lines": 4,
           "words": 28,
           "heading": "**Matrix-Builds:** Erzeugt GitHub für jede Parameter-Kombination einen eigenen"
         },
         {
           "index": 20,
-          "start_line": 89,
-          "end_line": 89,
+          "start_line": 80,
+          "end_line": 80,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 21,
-          "start_line": 91,
-          "end_line": 91,
+          "start_line": 82,
+          "end_line": 82,
           "lines": 1,
           "words": 2,
           "heading": "## 4. CODEOWNERS-Reviews erzwingen"
         },
         {
           "index": 22,
-          "start_line": 93,
-          "end_line": 96,
+          "start_line": 84,
+          "end_line": 87,
           "lines": 4,
           "words": 22,
           "heading": "1. Settings → Branches (oder Rulesets) → Regel für `main` → **Edit**"
         },
         {
           "index": 23,
-          "start_line": 98,
-          "end_line": 99,
+          "start_line": 89,
+          "end_line": 90,
           "lines": 2,
           "words": 18,
           "heading": "**Verifizierung:** Ein Test-PR mit Änderungen in `/src/compliance/` zeigt den"
         },
         {
           "index": 24,
-          "start_line": 101,
-          "end_line": 101,
+          "start_line": 92,
+          "end_line": 92,
           "lines": 1,
           "words": 4,
           "heading": "**Lokale Validierung der CODEOWNERS-Datei:**"
         },
         {
           "index": 25,
-          "start_line": 103,
-          "end_line": 107,
+          "start_line": 94,
+          "end_line": 98,
           "lines": 5,
           "words": 24,
           "heading": "```bash"
         },
         {
           "index": 26,
-          "start_line": 109,
-          "end_line": 111,
+          "start_line": 100,
+          "end_line": 102,
           "lines": 3,
           "words": 9,
           "heading": "# Oder lokal per Validator"
         },
         {
           "index": 27,
-          "start_line": 113,
-          "end_line": 113,
+          "start_line": 104,
+          "end_line": 104,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 28,
-          "start_line": 115,
-          "end_line": 115,
+          "start_line": 106,
+          "end_line": 106,
           "lines": 1,
           "words": 7,
           "heading": "## 5. Signed Commits (Voraussetzung für \"Require signed commits\")"
         },
         {
           "index": 29,
-          "start_line": 117,
-          "end_line": 122,
+          "start_line": 108,
+          "end_line": 113,
           "lines": 6,
           "words": 25,
           "heading": "```bash"
         },
         {
           "index": 30,
-          "start_line": 124,
-          "end_line": 127,
+          "start_line": 115,
+          "end_line": 118,
           "lines": 4,
           "words": 26,
           "heading": "Danach den öffentlichen SSH-Schlüssel unter"
@@ -2490316,7 +2490492,7 @@
       "words": 77,
       "unique_words": 45,
       "characters": 1918,
-      "sha256": "ef2d3be4e3f48f9c3193d6312b29263893ac11dd9ecd7b7ef4e9f364c7abbb56",
+      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f",
       "binary": false,
       "block_index": [
         {
@@ -2648947,6 +2649123,31 @@
           "lines": 2,
           "words": 8,
           "heading": "return { enabled: true, logs: function () { return logs.slice(); } };"
+        }
+      ]
+    },
+    {
+      "path": "website/package-lock.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 39223,
+      "lines": 1114,
+      "code_lines": 1114,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 2253,
+      "unique_words": 505,
+      "characters": 39223,
+      "sha256": "f81b353211da00a4b0fc2701e77e00cfc5513250214a6ecc8561d6c3ea0b5f6c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1114,
+          "lines": 1114,
+          "words": 2253,
+          "heading": "{"
         }
       ]
     },
