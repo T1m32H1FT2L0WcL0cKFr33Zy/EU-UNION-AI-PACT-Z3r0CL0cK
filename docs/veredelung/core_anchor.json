@@ -19,7 +19,7 @@
     "src/mesh/tool_registry.py",
     "tools/provenance.py"
   ],
-  "core_merkle_root": "0bdad2e658a84f3c5bfdda06006610b2e02ffb1bcdf046ab26b58491ce649120",
+  "core_merkle_root": "396c288bd706c91281f80b1ce94240024b9d4789e38af773bcb2dd48faef1bab",
   "files": [
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -83,8 +83,8 @@
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 12642,
-      "sha256": "2d40a473633617e95aa2958a97ffc07552623c254a4da6622ac97466112222e1"
+      "bytes": 12735,
+      "sha256": "93654cc70d69afff70478396da711e100ff7919242e71c49ecdf44302473c05a"
     }
   ]
 }

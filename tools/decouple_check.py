@@ -32,6 +32,7 @@ ALLOWLISTED_PATHS = frozenset(
         "src/finance/partners.py",  # Partner registry of record.
         "src/finance/api_credentials.py",  # Decoupling filter term list.
         "README.md",  # Documentation: Institutionen-Mapping / Tech-Stack references.
+        "docs/MASTERPLAN_GITHUB_SETUP.md",  # Documentation: Institutionen-Mapping (ECB T2S etc.).
         "docs/analytics.json",  # Generated analytics echoes archived org names.
         "deploy_complete/analytics.html",  # Generated analytics page (embedded data).
         "docs/analyse/dashboard.html",  # Generated analysis dashboard (embedded archive data).
@@ -46,6 +47,9 @@ ALLOWLISTED_DIRS = frozenset(
     {
         "proof_tool/input",  # Original source documents (proof tool input).
         "proof_tool/output",  # Generated proof tool reports.
+        "archives",  # Archived sibling-repo snapshots (historical records).
+        "website",  # Concept-portfolio website (historical record).
+        "src/compliance/open_compliance",  # ISO 20022 / T2S bridge references.
     }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
