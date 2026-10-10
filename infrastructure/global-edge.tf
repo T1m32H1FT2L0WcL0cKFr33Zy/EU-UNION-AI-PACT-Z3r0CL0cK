@@ -11,6 +11,22 @@ terraform {
   }
 }
 
+variable "cloudflare_account_id" {
+  description = "Cloudflare account ID for the edge worker deployment"
+  type        = string
+}
+
+variable "cloudflare_zone_id" {
+  description = "Cloudflare zone ID for the anycast route"
+  type        = string
+}
+
+variable "edge_domain" {
+  description = "Base domain for the global edge anycast route"
+  type        = string
+  default     = "global.example.com"
+}
+
 # Global Edge Worker Deployment (Flächendeckende Verteilung)
 resource "cloudflare_worker_script" "global_edge_node" {
   account_id = var.cloudflare_account_id
@@ -32,7 +48,7 @@ resource "cloudflare_worker_script" "global_edge_node" {
 # Anycast Routing für weltweite Abdeckung mit minimaler Latenz
 resource "cloudflare_worker_route" "global_route" {
   zone_id     = var.cloudflare_zone_id
-  pattern     = "global.your-domain.com/*"
+  pattern     = "${var.edge_domain}/*"
   script_name = cloudflare_worker_script.global_edge_node.name
 }
 
