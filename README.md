@@ -4,6 +4,12 @@
 > ausgerichtet am **EU AI Act**, **Digital Services Act (DSA)**, **DORA** und der
 > **HNOSS-Sicherheitskonstitution**. Partnerneutral, auditierbar, reproduzierbar.
 
+> ⚠️ **Hinweis — Konzept-Portfolio:** Dieses Repository ist ein **Konzept-Portfolio**
+> (strukturierte Projektdokumentation und Architektur-Design), keine deployed
+> kommerziellen Produkte. Alle Compliance-Angaben, Badges und „Readiness"-Werte sind
+> **Design-Ziele / Architektur-Intentionen** — keine offiziellen Zertifizierungen,
+> Audits oder verifizierten Nachweise.
+
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688.svg)](https://fastapi.tiangolo.com/)
 [![Pydantic](https://img.shields.io/badge/Pydantic-2.0%2B-009688.svg)](https://docs.pydantic.dev/)
@@ -14,31 +20,31 @@
 
 <div align="center">
 
-  <!-- Zertifizierungs-Siegel -->
+  <!-- Konformitäts-Ziele (Design) -->
   <a href="#compliance--regulatory-attestation">
-    <img src="https://img.shields.io/badge/CERTIFIED-EU_AI_ACT_READY-003399?style=for-the-badge&logo=europeanunion&logoColor=white" alt="EU AI Act Certified" />
+    <img src="https://img.shields.io/badge/DESIGN%20ZIEL-EU_AI_ACT-003399?style=for-the-badge&logo=europeanunion&logoColor=white" alt="EU AI Act (Design-Ziel)" />
   </a>
   <a href="#compliance--regulatory-attestation">
-    <img src="https://img.shields.io/badge/CERTIFIED-DORA_ENFORCED-008080?style=for-the-badge&logo=shield&logoColor=white" alt="DORA Enforced" />
+    <img src="https://img.shields.io/badge/DESIGN%20ZIEL-DORA-008080?style=for-the-badge&logo=shield&logoColor=white" alt="DORA (Design-Ziel)" />
   </a>
   <a href="#compliance--regulatory-attestation">
-    <img src="https://img.shields.io/badge/CERTIFIED-eIDAS_2.0_WALLETS-4B0082?style=for-the-badge&logo=keybase&logoColor=white" alt="eIDAS Ready" />
+    <img src="https://img.shields.io/badge/DESIGN%20ZIEL-eIDAS_2.0-4B0082?style=for-the-badge&logo=keybase&logoColor=white" alt="eIDAS 2.0 (Design-Ziel)" />
   </a>
 
   <br />
 
-  <!-- Live Health & Pipeline Status -->
+  <!-- CI-Status (faktisch) & Design-Ziele -->
   <a href="#quality-gate">
-    <img src="https://img.shields.io/badge/AUDIT%20SUITE-PASSED-brightgreen?style=flat-square&logo=github" alt="Audit Suite" />
+    <img src="https://img.shields.io/badge/CI-7%20Gates%20gr%C3%BCn-brightgreen?style=flat-square&logo=github" alt="CI: 7 Gates grün" />
   </a>
   <a href="#quality-gate">
-    <img src="https://img.shields.io/badge/TEST%20COVERAGE-96%25-brightgreen?style=flat-square&logo=pytest" alt="Test Coverage" />
+    <img src="https://img.shields.io/badge/Tests-308%20passed-brightgreen?style=flat-square&logo=pytest" alt="Tests: 308 passed" />
   </a>
   <a href="#six-layer-chain-of-custody-matrix">
-    <img src="https://img.shields.io/badge/CHAIN%20OF%20CUSTODY-L0--L8%20VERIFIED-blue?style=flat-square&logo=git" alt="Chain of Custody" />
+    <img src="https://img.shields.io/badge/Chain%20of%20Custody-Design%20L0--L8-blue?style=flat-square&logo=git" alt="Chain of Custody (Design L0-L8)" />
   </a>
   <a href="#compliance--regulatory-attestation">
-    <img src="https://img.shields.io/badge/GDPR%20PRIVACY-PASSED-green?style=flat-square&logo=lock" alt="GDPR Passed" />
+    <img src="https://img.shields.io/badge/GDPR-Design%20Ziel-green?style=flat-square&logo=lock" alt="GDPR (Design-Ziel)" />
   </a>
 
   <br />
@@ -94,18 +100,19 @@ Docs: `docs/agentic_grid/MASTERPLAN.md`, `ARCHITECTURE.md`, generated
 `EVIDENCE.md` / `TOOLS.md` / `DISCOVERY.md` / `CODE_INDEX.md` / `AGENTS.md`.
 Skills: `.agents/skills/agentic-grid-orchestration`, `.agents/skills/agentic-grid-deploy`.
 
-### 🌐 Agentic Execution Grid (6×111 Mesh) — Topology & Status-Heatmap
+### 🌐 Agentic Execution Grid (6×111 Mesh) — Topology (Design)
 
 Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111
-Agenten-Orchestrators. Workloads werden über die MCP-Integrationsschicht
-verteilt; die Capacity-Spalte zeigt die nominale Auslastung pro Layer.
+Agenten-Orchestrators (Design-Layout, Beispieldaten). Workloads werden über
+die MCP-Integrationsschicht verteilt; die Lastprofil-Spalte zeigt die
+nominale Auslastung pro Layer (Konzept).
 
-| Layer | Agent Role | MCP Integration | Capacity Status |
+| Layer | Agent Role | MCP Integration | Design-Lastprofil |
 | :---: | :--- | :--- | :--- |
-| 🟡 **L1** | Ingestion & Parsing | `stdio` | `[████████░░] 80%` |
-| 🔵 **L2** | PII Redaction & GDPR | `PostgreSQL Hub` | `[████░░░░░░] 40%` |
-| 🟣 **L3** | DORA Validation | `ClickHouse API` | `[██████░░░░] 60%` |
-| 🟢 **L4** | KDB+ Resonance Ledger | `pykx / q` | `[██░░░░░░░░] 20%` |
+| 🟡 **L1** | Ingestion & Parsing | `stdio` | `[████████░░] hoch` |
+| 🔵 **L2** | PII Redaction & GDPR | `PostgreSQL Hub` | `[████░░░░░░] mittel` |
+| 🟣 **L3** | DORA Validation | `ClickHouse API` | `[██████░░░░] mittel` |
+| 🟢 **L4** | KDB+ Resonance Ledger | `pykx / q` | `[██░░░░░░░░] niedrig` |
 
 ## 📑 Inhaltsverzeichnis
 
@@ -491,16 +498,16 @@ mindmap
 | **Agentic Grid** | `src/agentic_grid/` | 6×111 Agents (stub, test, fix, flow, discovery, index), Deploy-Scripts, Assistant Chat |
 | **Arch Pipeline** | `src/arch_pipeline/` | 6-Schicht-Chain: Connection → Zero-Trust → Validation → Production ID → WORM → MCP |
 
-#### 🌐 Agentic Execution Grid (6×111 Mesh)
+#### 🌐 Agentic Execution Grid (6×111 Mesh) — Design
 
-Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111 Agenten-Orchestrators:
+Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111 Agenten-Orchestrators (Design-Layout, Beispieldaten):
 
-| Layer | Agent Role | MCP Integration | Capacity Status |
+| Layer | Agent Role | MCP Integration | Design-Lastprofil |
 | :---: | :--- | :--- | :--- |
-| 🟡 **L1** | Ingestion & Parsing | `stdio` | `[████████░░] 80%` |
-| 🔵 **L2** | PII Redaction & GDPR | `PostgreSQL Hub` | `[████░░░░░░] 40%` |
-| 🟣 **L3** | DORA Validation | `ClickHouse API` | `[██████░░░░] 60%` |
-| 🟢 **L4** | KDB+ Resonance Ledger | `pykx / q` | `[██░░░░░░░░] 20%` |
+| 🟡 **L1** | Ingestion & Parsing | `stdio` | `[████████░░] hoch` |
+| 🔵 **L2** | PII Redaction & GDPR | `PostgreSQL Hub` | `[████░░░░░░] mittel` |
+| 🟣 **L3** | DORA Validation | `ClickHouse API` | `[██████░░░░] mittel` |
+| 🟢 **L4** | KDB+ Resonance Ledger | `pykx / q` | `[██░░░░░░░░] niedrig` |
 
 ### L3: Finance Core
 
@@ -1352,10 +1359,12 @@ zum Application/Policy Audit.
 > ausführbares Modul mit `CustodyChain` (Hash-Kette über alle Schichten),
 > `verify_layer()` / `fail_layer()` und `report()`.
 
-### Compliance & Regulatory Attestation
+### Compliance & Regulatory Attestation (Design-Ziele)
 
-Dieses Repository konformiert sich nativ an die folgenden europäischen und
-internationalen Regulierungsrahmen:
+Dieses Repository ist als **Konzept** auf die folgenden europäischen und
+internationalen Regulierungsrahmen ausgerichtet. Die Angaben sind **Design-Ziele**
+und Architektur-Intentionen — keine offiziellen Zertifizierungen oder
+verifizierten Compliance-Nachweise.
 
 - **EU AI Act (2024/1689):** Automatisierte Transparenz, Risikoklassifizierung und Audit-Logging.
 - **DORA (Digital Operational Resilience Act):** High Availability, Monitoring und Failover-Validierung.
@@ -1363,28 +1372,24 @@ internationalen Regulierungsrahmen:
 - **GDPR / DSGVO:** Entkoppelte Identifikatoren, automatische PII-Redaktion und Datenminimierung.
 - **MiCA & PSD2/3:** Regulatorische Ledger-Readiness für Finanz-Datapipe.
 
-### 🎖️ Offizielle Konformitäts-Zertifikate
+### 🎯 Konformitäts-Ziele (Design)
 
-> 🛡️ **EU AI Act (2024/1689) Attestation**
-> ![EU AI Act](https://img.shields.io/badge/Status-COMPLIANT-brightgreen?style=flat-square)
-> **Prüf-ID:** `EU-PACT-2026-AI-8812` | **Audit-Engine:** `src/audit/engine` | **Chain-Hash:** `0x8f3c...9a2e`
->
-> *Automatisierte Risikoklassifizierung, Transparenz-Protokollierung und Governance-Prüfung bei allen Modellausführungen aktiv.*
+> 🛡️ **EU AI Act (2024/1689) — Design-Ziel**
+> ![EU AI Act](https://img.shields.io/badge/Status-DESIGN%20ZIEL-blue?style=flat-square)
+> *Geplante Automatisierung: Risikoklassifizierung, Transparenz-Protokollierung und Governance-Prüfung bei Modellausführungen.*
 
-> 🔒 **DORA Resilience & Chain of Custody**
-> ![DORA](https://img.shields.io/badge/Status-ENFORCED-blue?style=flat-square)
-> **Prüf-ID:** `DORA-RESILIENCE-L0-L8` | **Bare-Metal-Proof:** `bootctl / Redfish`
->
-> *Lückenlose Absicherung von der Hardware-Ebene (L0) bis zum Application Audit (L8).*
+> 🔒 **DORA Resilience & Chain of Custody — Design-Ziel**
+> ![DORA](https://img.shields.io/badge/Status-DESIGN%20ZIEL-blue?style=flat-square)
+> *Geplante Absicherung von der Hardware-Ebene (L0) bis zum Application Audit (L8).*
 
-### 📊 Integration Readiness Level
+### 📊 Integration Readiness (Design-Status)
 
-| Framework | Implementation Status | Visual Progress |
+| Framework | Design-Status | Visual |
 | :--- | :--- | :--- |
-| **EU AI Act Gate** | 100% Verified | <progress value="100" max="100"></progress> `100%` |
-| **DORA Resilience** | 85% Verified | <progress value="85" max="100"></progress> `85%` |
-| **eIDAS 2.0 Auth** | 60% In Progress | <progress value="60" max="100"></progress> `60%` |
-| **GDPR Ethics** | 100% Passed | <progress value="100" max="100"></progress> `100%` |
+| **EU AI Act Gate** | Konzept definiert | <progress value="100" max="100"></progress> `Konzept` |
+| **DORA Resilience** | Konzept skizziert | <progress value="85" max="100"></progress> `Konzept` |
+| **eIDAS 2.0 Auth** | In Planung | <progress value="60" max="100"></progress> `Planung` |
+| **GDPR Ethics** | Konzept definiert | <progress value="100" max="100"></progress> `Konzept` |
 
 ### 🔄 Data Transformation Lifecycle
 
@@ -1404,16 +1409,16 @@ Nebeneinander: wie Daten eingegeben und wie sie nach der Governance-Filterung au
 | :--- | :--- |
 | `json<br>{"partner_id": "PARTNER_9921",<br> "user": "John Doe"}` | `json<br>{"partner_hash": "e3b0c442...",<br> "user": "[REDACTED_PII]"}` |
 
-### 🛡️ Security Posture & Vulnerability Scans
+### 🛡️ Security Posture & Vulnerability Scans (Design-Ziel)
 
-Tabellarische, farblich codierte Übersicht der Security-Scans:
+Geplante Security-Scan-Pipeline (Design-Ziel — noch nicht in CI aktiv):
 
-| Scan Target | Tool | Status | Letzter Lauf |
+| Scan Target | Tool | Geplanter Status | Auslösung |
 | :--- | :--- | :---: | :--- |
-| **Container Images (Docker/Podman)** | Trivy | 🟢 `0 Critical / 0 High` | *Automated (CI)* |
-| **Python Dependencies (`pyproject.toml`)** | Snyk / Dependabot | 🟢 `Up to date` | *Automated (CI)* |
-| **Infrastructure as Code (IaC)** | Checkov | 🟢 `Passed` | *Manual Trigger* |
-| **Secret Detection (.env leaks)** | Gitleaks | 🟢 `Clean` | *Pre-commit hook* |
+| **Container Images (Docker/Podman)** | Trivy | 🟡 `Geplant` | *CI (geplant)* |
+| **Python Dependencies (`pyproject.toml`)** | Snyk / Dependabot | 🟡 `Geplant` | *CI (geplant)* |
+| **Infrastructure as Code (IaC)** | Checkov | 🟡 `Geplant` | *Manuell (geplant)* |
+| **Secret Detection (.env leaks)** | Gitleaks | 🟡 `Geplant` | *Pre-commit (geplant)* |
 
 ### 🧮 Kryptografischer Compliance-Proof (Zero-Knowledge)
 
@@ -1430,13 +1435,15 @@ $$\text{Verify}(pk, m, \sigma) = \begin{cases} 1 & \text{wenn gültig} \\ 0 & \t
 ### 🔍 Live-System-Log & Evidence Trail
 
 <details>
-<summary>🔍 <b>Klicken für Live-System-Log & Evidence Trail</b></summary>
+<summary>🔍 <b>Klicken für Beispiel-System-Log & Evidence Trail (Format)</b></summary>
+
+*Beispiel-Format (Platzhalter-Werte), wie ein Compliance-Log-Eintrag aussehen würde:*
 
 ```json
 {
   "compliance_check": "EU-AI-ACT-ARTICLE-14",
-  "status": "PASSED",
-  "chain_of_custody_hash": "0x8f3c...9a2e",
+  "status": "BEISPIEL",
+  "chain_of_custody_hash": "0x<sha256-platzhalter>",
   "timestamp": "2026-10-09T04:35:00Z"
 }
 ```
@@ -1538,24 +1545,24 @@ d7757e2  Regenerate docs and provenance for X-Graph video engine
 
 ---
 
-## Compliance & Release Roadmap
+## Compliance & Release Roadmap (Design)
 
-Interaktive Task-Checklisten — GitHub rendert die Checkboxen, so sieht jeder
-Besucher sofort den Veröffentlichungs- und Audit-Status der einzelnen Phasen.
+Interaktive Task-Checklisten — GitHub rendert die Checkboxen. Status reflects
+den **Konzept-Stand** (Design-Roadmap, keine abgeschlossenen Implementierungen):
 
-### 🗺️ Compliance & Release Roadmap 2026/2027
+### 🗺️ Compliance & Release Roadmap 2026/2027 (Design)
 
-- [x] **Phase 1: Ingestion & Privacy Redaction Engine**
-  - [x] Partner-ID Decoupling (`src/finance/partners.py`)
-  - [x] Atomic Code Inspector & Ethics Gates
-- [x] **Phase 2: Universal Compliance Orchestration**
-  - [x] Integration des 6x111 Agentic Execution Grids
-  - [x] Multi-DB MCP Hub Support (PostgreSQL, ClickHouse)
-- [ ] **Phase 3: Hardware Attestation & eIDAS 2.0 Integration**
-  - [x] Redfish Pre-Boot Validation (`bootctl`)
+- [ ] **Phase 1: Ingestion & Privacy Redaction Engine** — *Konzept definiert*
+  - [ ] Partner-ID Decoupling (`src/finance/partners.py`)
+  - [ ] Atomic Code Inspector & Ethics Gates
+- [ ] **Phase 2: Universal Compliance Orchestration** — *Konzept skizziert*
+  - [ ] Integration des 6x111 Agentic Execution Grids
+  - [ ] Multi-DB MCP Hub Support (PostgreSQL, ClickHouse)
+- [ ] **Phase 3: Hardware Attestation & eIDAS 2.0 Integration** — *In Planung*
+  - [ ] Redfish Pre-Boot Validation (`bootctl`)
   - [ ] eIDAS 2.0 EUDI Wallet Binding
 - [ ] **Phase 4: Production Hardening & External Audit**
-  - [x] Quality-Gate Pipeline (12 Schritte)
+  - [x] Quality-Gate Pipeline (7 Gates, CI-grün)
   - [ ] Externer Prüfer-Zugang & Evidence-Export
 
 ---
