@@ -22,16 +22,10 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install Dependencies
-        run: pnpm install --frozen-lockfile # Passe an dein npm/yarn an
-
-      - name: Create Release PR or Publish
-        id: changesets
-        uses: changesets/action@v1
-        with:
-          publish: pnpm run release # Deaktivieren, falls keine npm-Publishing gewünscht ist
-          version: pnpm run version-packages
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Validate Release Metadata
+        run: |
+          echo "📦 Prüfe Release-Metadaten (PRODUCTION_ID.json)..."
+          test -f PRODUCTION_ID.json
+          node -e "const m=require('./PRODUCTION_ID.json'); if(!m.production_id || !m.merkle_root){console.error('❌ PRODUCTION_ID.json unvollständig');process.exit(1)}; console.log('✅ Release-Metadaten gültig:', m.production_id)"
+          echo "ℹ️ Kein npm-Publishing konfiguriert — Versionierung läuft über PRODUCTION_ID.json + Git-Tags."
 

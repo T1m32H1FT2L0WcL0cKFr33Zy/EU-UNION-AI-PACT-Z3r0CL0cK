@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Production identity and provenance hashing for the unified repository.
 
 Every file of the working tree is hashed with SHA-256.  The leaf hashes are
