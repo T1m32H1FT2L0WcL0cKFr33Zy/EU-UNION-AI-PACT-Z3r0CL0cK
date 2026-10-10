@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-F927725C2A99",
-  "merkle_root": "f927725c2a99942fb27416ef876fc01e47e17ba418a83ed0b48a5c0e43506901",
+  "production_id": "EUU-DP-20261010-A7E0AC799DC9",
+  "merkle_root": "a7e0ac799dc90f9ac8c533e197e1c7e8268843963d18043159890fef63f03112",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -54,8 +54,8 @@
     },
     {
       "path": ".pre-commit-config.yaml",
-      "bytes": 1483,
-      "sha256": "5b4434533c4efb218f0a9755d1eaa0279e756637ecb1ee7fb9ea1329256cb555"
+      "bytes": 1199,
+      "sha256": "dd85f9ed4809d9aa2e31e10b2af85df6afced9842d1859cd2394ba16f034b9e6"
     },
     {
       "path": "<3LICENSE",
@@ -79,8 +79,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 88110,
-      "sha256": "4558ac2a9b450ff299999bc09eb756b0f9dccd2ac0e04276565e5d9e168ce6be"
+      "bytes": 89363,
+      "sha256": "e3d30db78731c378a42f52340e6047108ea5e7e165b0914a27fb1d64d1e3a9ca"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47419,8 +47419,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1674437,
-      "sha256": "55e8beebf9a25aead3e49c503b2c7862ac3384b9f08a8a7f1b814b9588ef3836"
+      "bytes": 1674374,
+      "sha256": "898dc6756c83a0aa88f85b6adcf52755c78ef7bb9287375be8e9003d50dac16d"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47619,8 +47619,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74131662,
-      "sha256": "f6a6c3ec0de5456e839306bc0112b144d111ee2db8973861b05b9dbd6aeb2872"
+      "bytes": 74132016,
+      "sha256": "d930d9f8ad1b8908668339072316ef24d6e9082bbda2a0a07517287eab62a46d"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48741,11 +48741,6 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
-    },
-    {
-      "path": "sbom.json",
-      "bytes": 106566,
-      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
     },
     {
       "path": "scripts/render_xgraph_video.py",

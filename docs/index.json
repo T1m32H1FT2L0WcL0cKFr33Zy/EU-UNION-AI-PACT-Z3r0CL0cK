@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 9987,
+  "files": 9986,
   "binary_files": 5536,
-  "lines": 1912676,
-  "code_lines": 1573827,
-  "blank_lines": 338849,
-  "blocks": 309283,
-  "words": 19041804,
-  "characters": 261441858,
-  "bytes": 971674323,
+  "lines": 1909039,
+  "code_lines": 1570186,
+  "blank_lines": 338853,
+  "blocks": 309286,
+  "words": 19034632,
+  "characters": 261336148,
+  "bytes": 971568726,
   "by_category": {
     "session-archives": {
       "files": 9303,
@@ -19,11 +19,11 @@
       "bytes": 949548086
     },
     "root": {
-      "files": 264,
-      "lines": 151121,
-      "blocks": 11221,
-      "words": 673766,
-      "bytes": 8617537
+      "files": 263,
+      "lines": 147484,
+      "blocks": 11224,
+      "words": 666594,
+      "bytes": 8511940
     },
     "documentation": {
       "files": 84,
@@ -133,11 +133,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 527,
-      "lines": 440001,
-      "blocks": 642,
-      "words": 2646447,
-      "bytes": 31539833
+      "files": 526,
+      "lines": 436351,
+      "blocks": 641,
+      "words": 2639213,
+      "bytes": 31433267
     },
     ".txt": {
       "files": 152,
@@ -155,10 +155,10 @@
     },
     ".md": {
       "files": 913,
-      "lines": 307982,
-      "blocks": 84798,
-      "words": 1636716,
-      "bytes": 15750349
+      "lines": 308007,
+      "blocks": 84804,
+      "words": 1636814,
+      "bytes": 15751602
     },
     ".py": {
       "files": 1218,
@@ -176,10 +176,10 @@
     },
     ".yaml": {
       "files": 51,
-      "lines": 32152,
-      "blocks": 6031,
-      "words": 60953,
-      "bytes": 1141673
+      "lines": 32140,
+      "blocks": 6029,
+      "words": 60917,
+      "bytes": 1141389
     },
     ".js": {
       "files": 192,
@@ -822,7 +822,7 @@
   "top_words": [
     [
       "types",
-      441195
+      441193
     ],
     [
       "alpha",
@@ -830,7 +830,7 @@
     ],
     [
       "https",
-      279884
+      279575
     ],
     [
       "canary",
@@ -838,7 +838,7 @@
     ],
     [
       "next",
-      225695
+      225694
     ],
     [
       "typescript-eslint",
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159816
+      159787
     ],
     [
       "null",
@@ -858,7 +858,7 @@
     ],
     [
       "registry",
-      90122
+      90121
     ],
     [
       "npmjs",
@@ -874,11 +874,11 @@
     ],
     [
       "version",
-      73292
+      73205
     ],
     [
       "com",
-      72834
+      72613
     ],
     [
       "integrity",
@@ -890,11 +890,11 @@
     ],
     [
       "name",
-      67093
+      66987
     ],
     [
       "url",
-      66262
+      65952
     ],
     [
       "dist",
@@ -906,11 +906,11 @@
     ],
     [
       "dependencies",
-      59474
+      59473
     ],
     [
       "class",
-      57576
+      57575
     ],
     [
       "eslint",
@@ -918,7 +918,7 @@
     ],
     [
       "optional",
-      56897
+      56896
     ],
     [
       "node",
@@ -934,7 +934,7 @@
     ],
     [
       "www",
-      53651
+      53644
     ],
     [
       "sig",
@@ -946,7 +946,7 @@
     ],
     [
       "tarball",
-      53306
+      53305
     ],
     [
       "keyid",
@@ -990,11 +990,11 @@
     ],
     [
       "mit",
-      48249
+      48209
     ],
     [
       "für",
-      47596
+      47595
     ],
     [
       "debug",
@@ -1010,11 +1010,11 @@
     ],
     [
       "parser",
-      44091
+      44086
     ],
     [
       "code",
-      43780
+      43768
     ],
     [
       "attestations",
@@ -1033,12 +1033,12 @@
       37980
     ],
     [
-      "github",
-      37412
-    ],
-    [
       "ist",
       37295
+    ],
+    [
+      "github",
+      37217
     ],
     [
       "taskr",
@@ -1046,7 +1046,7 @@
     ],
     [
       "type",
-      36451
+      36051
     ],
     [
       "react",
@@ -2051,56 +2051,40 @@
       "path": ".pre-commit-config.yaml",
       "category": "root",
       "suffix": ".yaml",
-      "bytes": 1483,
-      "lines": 46,
-      "code_lines": 42,
-      "blank_lines": 4,
-      "blocks": 5,
-      "words": 126,
-      "unique_words": 60,
-      "characters": 1481,
-      "sha256": "5b4434533c4efb218f0a9755d1eaa0279e756637ecb1ee7fb9ea1329256cb555",
+      "bytes": 1199,
+      "lines": 34,
+      "code_lines": 32,
+      "blank_lines": 2,
+      "blocks": 3,
+      "words": 90,
+      "unique_words": 57,
+      "characters": 1196,
+      "sha256": "dd85f9ed4809d9aa2e31e10b2af85df6afced9842d1859cd2394ba16f034b9e6",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 13,
-          "lines": 13,
-          "words": 35,
+          "end_line": 14,
+          "lines": 14,
+          "words": 44,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 15,
-          "end_line": 21,
-          "lines": 7,
-          "words": 22,
+          "start_line": 16,
+          "end_line": 23,
+          "lines": 8,
+          "words": 24,
           "heading": "repos:"
         },
         {
           "index": 3,
-          "start_line": 23,
-          "end_line": 27,
-          "lines": 5,
-          "words": 20,
-          "heading": "# --- Ruff: format (mirrors `ruff format --check src tests tools`) ---------"
-        },
-        {
-          "index": 4,
-          "start_line": 29,
-          "end_line": 35,
-          "lines": 7,
-          "words": 21,
-          "heading": "# --- Mypy: type check (mirrors `mypy src`) --------------------------------"
-        },
-        {
-          "index": 5,
-          "start_line": 37,
-          "end_line": 46,
+          "start_line": 25,
+          "end_line": 34,
           "lines": 10,
-          "words": 28,
-          "heading": "# --- Hygiene: trailing whitespace, final newline, big files ---------------"
+          "words": 22,
+          "heading": "# --- Basis-Hygiene ----------------------------------------------------------"
         }
       ]
     },
@@ -3576,15 +3560,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 88110,
-      "lines": 1926,
-      "code_lines": 1565,
-      "blank_lines": 361,
-      "blocks": 362,
-      "words": 7360,
-      "unique_words": 2406,
-      "characters": 81840,
-      "sha256": "4558ac2a9b450ff299999bc09eb756b0f9dccd2ac0e04276565e5d9e168ce6be",
+      "bytes": 89363,
+      "lines": 1951,
+      "code_lines": 1584,
+      "blank_lines": 367,
+      "blocks": 368,
+      "words": 7458,
+      "unique_words": 2418,
+      "characters": 82981,
+      "sha256": "e3d30db78731c378a42f52340e6047108ea5e7e165b0914a27fb1d64d1e3a9ca",
       "binary": false,
       "block_index": [
         {
@@ -3744,1240 +3728,1240 @@
           "start_line": 97,
           "end_line": 97,
           "lines": 1,
-          "words": 1,
-          "heading": "## 📑 Inhaltsverzeichnis"
+          "words": 6,
+          "heading": "### 🌐 Agentic Execution Grid (6×111 Mesh) — Topology & Status-Heatmap"
         },
         {
           "index": 21,
           "start_line": 99,
-          "end_line": 118,
+          "end_line": 101,
+          "lines": 3,
+          "words": 21,
+          "heading": "Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111"
+        },
+        {
+          "index": 22,
+          "start_line": 103,
+          "end_line": 108,
+          "lines": 6,
+          "words": 27,
+          "heading": "| Layer | Agent Role | MCP Integration | Capacity Status |"
+        },
+        {
+          "index": 23,
+          "start_line": 110,
+          "end_line": 110,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 📑 Inhaltsverzeichnis"
+        },
+        {
+          "index": 24,
+          "start_line": 112,
+          "end_line": 131,
           "lines": 20,
           "words": 59,
           "heading": "- [Architektur-Überblick](#architektur-überblick)"
         },
         {
-          "index": 22,
-          "start_line": 120,
-          "end_line": 120,
+          "index": 25,
+          "start_line": 133,
+          "end_line": 133,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 23,
-          "start_line": 122,
-          "end_line": 122,
+          "index": 26,
+          "start_line": 135,
+          "end_line": 135,
           "lines": 1,
           "words": 1,
           "heading": "## Architektur-Überblick"
         },
         {
-          "index": 24,
-          "start_line": 124,
-          "end_line": 126,
+          "index": 27,
+          "start_line": 137,
+          "end_line": 139,
           "lines": 3,
           "words": 26,
           "heading": "Das System ist in **sieben Schichten** organisiert, die von der Governance-Ebene"
         },
         {
-          "index": 25,
-          "start_line": 128,
-          "end_line": 135,
+          "index": 28,
+          "start_line": 141,
+          "end_line": 148,
           "lines": 8,
           "words": 22,
           "heading": "```mermaid"
         },
         {
-          "index": 26,
-          "start_line": 137,
-          "end_line": 142,
+          "index": 29,
+          "start_line": 150,
+          "end_line": 155,
           "lines": 6,
           "words": 21,
           "heading": "subgraph \"L6 — Audit & Provenance\""
         },
         {
-          "index": 27,
-          "start_line": 144,
-          "end_line": 148,
+          "index": 30,
+          "start_line": 157,
+          "end_line": 161,
           "lines": 5,
           "words": 15,
           "heading": "subgraph \"L5 — Research & Knowledge\""
         },
         {
-          "index": 28,
-          "start_line": 150,
-          "end_line": 154,
+          "index": 31,
+          "start_line": 163,
+          "end_line": 167,
           "lines": 5,
           "words": 19,
           "heading": "subgraph \"L4 — Agent Mesh & Orchestration\""
         },
         {
-          "index": 29,
-          "start_line": 156,
-          "end_line": 160,
+          "index": 32,
+          "start_line": 169,
+          "end_line": 173,
           "lines": 5,
           "words": 16,
           "heading": "subgraph \"L3 — Finance Core\""
         },
         {
-          "index": 30,
-          "start_line": 162,
-          "end_line": 167,
+          "index": 33,
+          "start_line": 175,
+          "end_line": 180,
           "lines": 6,
           "words": 20,
           "heading": "subgraph \"L2 — Skill Fabric & Tools\""
         },
         {
-          "index": 31,
-          "start_line": 169,
-          "end_line": 174,
+          "index": 34,
+          "start_line": 182,
+          "end_line": 187,
           "lines": 6,
           "words": 17,
           "heading": "subgraph \"L1 — Deployment & Infrastructure\""
         },
         {
-          "index": 32,
-          "start_line": 176,
-          "end_line": 193,
+          "index": 35,
+          "start_line": 189,
+          "end_line": 206,
           "lines": 18,
           "words": 34,
           "heading": "GC --> AUDIT"
         },
         {
-          "index": 33,
-          "start_line": 195,
-          "end_line": 195,
+          "index": 36,
+          "start_line": 208,
+          "end_line": 208,
           "lines": 1,
           "words": 2,
           "heading": "### Datenfluss (End-to-End)"
         },
         {
-          "index": 34,
-          "start_line": 197,
-          "end_line": 204,
+          "index": 37,
+          "start_line": 210,
+          "end_line": 217,
           "lines": 8,
           "words": 28,
           "heading": "```mermaid"
         },
         {
-          "index": 35,
-          "start_line": 206,
-          "end_line": 212,
+          "index": 38,
+          "start_line": 219,
+          "end_line": 225,
           "lines": 7,
           "words": 28,
           "heading": "Source->>Research: Transkript / PDF / HTML"
         },
         {
-          "index": 36,
-          "start_line": 214,
-          "end_line": 214,
+          "index": 39,
+          "start_line": 227,
+          "end_line": 227,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 37,
-          "start_line": 216,
-          "end_line": 216,
+          "index": 40,
+          "start_line": 229,
+          "end_line": 229,
           "lines": 1,
           "words": 1,
           "heading": "## Layer-Klassifizierung"
         },
         {
-          "index": 38,
-          "start_line": 218,
-          "end_line": 226,
+          "index": 41,
+          "start_line": 231,
+          "end_line": 239,
           "lines": 9,
           "words": 98,
           "heading": "| Schicht | Name | Inhalt | Ort |"
         },
         {
-          "index": 39,
-          "start_line": 228,
-          "end_line": 228,
+          "index": 42,
+          "start_line": 241,
+          "end_line": 241,
           "lines": 1,
           "words": 1,
           "heading": "### Layer-Abhängigkeiten"
         },
         {
-          "index": 40,
-          "start_line": 230,
-          "end_line": 238,
+          "index": 43,
+          "start_line": 243,
+          "end_line": 251,
           "lines": 9,
           "words": 32,
           "heading": "```mermaid"
         },
         {
-          "index": 41,
-          "start_line": 240,
-          "end_line": 240,
-          "lines": 1,
-          "words": 0,
-          "heading": "---"
-        },
-        {
-          "index": 42,
-          "start_line": 242,
-          "end_line": 242,
-          "lines": 1,
-          "words": 1,
-          "heading": "## ASCII-Systemkarte"
-        },
-        {
-          "index": 43,
-          "start_line": 244,
-          "end_line": 318,
-          "lines": 75,
-          "words": 114,
-          "heading": "```"
-        },
-        {
           "index": 44,
-          "start_line": 320,
-          "end_line": 320,
+          "start_line": 253,
+          "end_line": 253,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 45,
-          "start_line": 322,
-          "end_line": 323,
+          "start_line": 255,
+          "end_line": 255,
+          "lines": 1,
+          "words": 1,
+          "heading": "## ASCII-Systemkarte"
+        },
+        {
+          "index": 46,
+          "start_line": 257,
+          "end_line": 331,
+          "lines": 75,
+          "words": 114,
+          "heading": "```"
+        },
+        {
+          "index": 47,
+          "start_line": 333,
+          "end_line": 333,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 48,
+          "start_line": 335,
+          "end_line": 336,
           "lines": 2,
           "words": 17,
           "heading": "Docs: `docs/arch_pipeline/ARCHITECTURE.md`. Seed data: `catalog/sample_data/`"
         },
         {
-          "index": 46,
-          "start_line": 325,
-          "end_line": 325,
+          "index": 49,
+          "start_line": 338,
+          "end_line": 338,
           "lines": 1,
           "words": 5,
           "heading": "## Tinkerbell Provisioning Proof (Reference Implementation)"
         },
         {
-          "index": 47,
-          "start_line": 327,
-          "end_line": 327,
+          "index": 50,
+          "start_line": 340,
+          "end_line": 340,
           "lines": 1,
           "words": 7,
           "heading": "Run the offline end-to-end proof tool with:"
         },
         {
-          "index": 48,
-          "start_line": 329,
-          "end_line": 329,
+          "index": 51,
+          "start_line": 342,
+          "end_line": 342,
           "lines": 1,
           "words": 3,
           "heading": "## SyncFlow Proof-of-Function Tool"
         },
         {
-          "index": 49,
-          "start_line": 331,
-          "end_line": 336,
+          "index": 52,
+          "start_line": 344,
+          "end_line": 349,
           "lines": 6,
           "words": 56,
           "heading": "Run the seeded SyncFlow API with `PYTHONPATH=src python -m syncflow serve --port 8080`."
         },
         {
-          "index": 50,
-          "start_line": 338,
-          "end_line": 340,
+          "index": 53,
+          "start_line": 351,
+          "end_line": 353,
           "lines": 3,
           "words": 6,
           "heading": "```bash"
         },
         {
-          "index": 51,
-          "start_line": 342,
-          "end_line": 343,
+          "index": 54,
+          "start_line": 355,
+          "end_line": 356,
           "lines": 2,
           "words": 18,
           "heading": "The reference implementation is in `deploy/tinkerbell/`; the generated proof"
         },
         {
-          "index": 52,
-          "start_line": 345,
-          "end_line": 345,
+          "index": 55,
+          "start_line": 358,
+          "end_line": 358,
           "lines": 1,
           "words": 3,
           "heading": "## Tinkerbell Function-Proof Tool"
         },
         {
-          "index": 53,
-          "start_line": 347,
-          "end_line": 351,
+          "index": 56,
+          "start_line": 360,
+          "end_line": 364,
           "lines": 5,
           "words": 47,
           "heading": "`src/tinkerbell_proof` turns the Gemini Tinkerbell chat log into tested"
         },
         {
-          "index": 54,
-          "start_line": 353,
-          "end_line": 357,
+          "index": 57,
+          "start_line": 366,
+          "end_line": 370,
           "lines": 5,
           "words": 21,
           "heading": "```bash"
         },
         {
-          "index": 55,
-          "start_line": 359,
-          "end_line": 360,
+          "index": 58,
+          "start_line": 372,
+          "end_line": 373,
           "lines": 2,
           "words": 9,
           "heading": "Docs: `docs/tinkerbell/README.md`. Notification sinks:"
         },
         {
-          "index": 56,
-          "start_line": 362,
-          "end_line": 362,
+          "index": 59,
+          "start_line": 375,
+          "end_line": 375,
           "lines": 1,
           "words": 5,
           "heading": "## Finance Datapipe (Atomic Code Projector)"
         },
         {
-          "index": 57,
-          "start_line": 364,
-          "end_line": 365,
+          "index": 60,
+          "start_line": 377,
+          "end_line": 378,
           "lines": 2,
           "words": 20,
           "heading": "`src/finance/datapipe` implements the five modules of the Finance Datapipe"
         },
         {
-          "index": 58,
-          "start_line": 367,
-          "end_line": 377,
+          "index": 61,
+          "start_line": 380,
+          "end_line": 390,
           "lines": 11,
           "words": 88,
           "heading": "* `registry` — ingestion of repositories from a Markdown registry file"
         },
         {
-          "index": 59,
-          "start_line": 379,
-          "end_line": 380,
+          "index": 62,
+          "start_line": 392,
+          "end_line": 393,
           "lines": 2,
           "words": 6,
           "heading": "```python"
         },
         {
-          "index": 60,
-          "start_line": 382,
-          "end_line": 383,
+          "index": 63,
+          "start_line": 395,
+          "end_line": 396,
           "lines": 2,
           "words": 3,
           "heading": "report = run_demo().to_dict()"
         },
         {
-          "index": 61,
-          "start_line": 385,
-          "end_line": 385,
+          "index": 64,
+          "start_line": 398,
+          "end_line": 398,
           "lines": 1,
           "words": 3,
           "heading": "## SyncFlow Proof-of-Function Tool"
         },
         {
-          "index": 62,
-          "start_line": 387,
-          "end_line": 392,
+          "index": 65,
+          "start_line": 400,
+          "end_line": 405,
           "lines": 6,
           "words": 56,
           "heading": "Run the seeded SyncFlow API with `PYTHONPATH=src python -m syncflow serve --port 8080`."
         },
         {
-          "index": 63,
-          "start_line": 394,
-          "end_line": 394,
+          "index": 66,
+          "start_line": 407,
+          "end_line": 407,
           "lines": 1,
           "words": 1,
           "heading": "## System-Mindmap"
         },
         {
-          "index": 64,
-          "start_line": 396,
-          "end_line": 397,
+          "index": 67,
+          "start_line": 409,
+          "end_line": 410,
           "lines": 2,
           "words": 12,
           "heading": "Interaktive System-Landkarte auf einen Blick — Knotenpunkte lassen sich direkt im"
         },
         {
-          "index": 65,
-          "start_line": 399,
-          "end_line": 419,
+          "index": 68,
+          "start_line": 412,
+          "end_line": 432,
           "lines": 21,
           "words": 50,
           "heading": "```mermaid"
         },
         {
-          "index": 66,
-          "start_line": 421,
-          "end_line": 421,
+          "index": 69,
+          "start_line": 434,
+          "end_line": 434,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 67,
-          "start_line": 423,
-          "end_line": 423,
+          "index": 70,
+          "start_line": 436,
+          "end_line": 436,
           "lines": 1,
           "words": 1,
           "heading": "## Modul-Informationen"
         },
         {
-          "index": 68,
-          "start_line": 425,
-          "end_line": 425,
+          "index": 71,
+          "start_line": 438,
+          "end_line": 438,
           "lines": 1,
           "words": 5,
           "heading": "### L8: Infrastructure & Reference Mappings (neu)"
         },
         {
-          "index": 69,
-          "start_line": 427,
-          "end_line": 436,
+          "index": 72,
+          "start_line": 440,
+          "end_line": 449,
           "lines": 10,
           "words": 136,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 70,
-          "start_line": 438,
-          "end_line": 438,
+          "index": 73,
+          "start_line": 451,
+          "end_line": 451,
           "lines": 1,
           "words": 3,
           "heading": "### L7: Governance & Compliance"
         },
         {
-          "index": 71,
-          "start_line": 440,
-          "end_line": 446,
+          "index": 74,
+          "start_line": 453,
+          "end_line": 459,
           "lines": 7,
           "words": 66,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 72,
-          "start_line": 448,
-          "end_line": 448,
+          "index": 75,
+          "start_line": 461,
+          "end_line": 461,
           "lines": 1,
           "words": 3,
           "heading": "### L6: Audit & Provenance"
         },
         {
-          "index": 73,
-          "start_line": 450,
-          "end_line": 456,
+          "index": 76,
+          "start_line": 463,
+          "end_line": 469,
           "lines": 7,
           "words": 55,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 74,
-          "start_line": 458,
-          "end_line": 458,
+          "index": 77,
+          "start_line": 471,
+          "end_line": 471,
           "lines": 1,
           "words": 3,
           "heading": "### L5: Research & Knowledge"
         },
         {
-          "index": 75,
-          "start_line": 460,
-          "end_line": 466,
+          "index": 78,
+          "start_line": 473,
+          "end_line": 479,
           "lines": 7,
           "words": 58,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 76,
-          "start_line": 468,
-          "end_line": 468,
+          "index": 79,
+          "start_line": 481,
+          "end_line": 481,
           "lines": 1,
           "words": 4,
           "heading": "### L4: Agent Mesh & Orchestration"
         },
         {
-          "index": 77,
-          "start_line": 470,
-          "end_line": 479,
+          "index": 80,
+          "start_line": 483,
+          "end_line": 492,
           "lines": 10,
           "words": 101,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 78,
-          "start_line": 481,
-          "end_line": 481,
+          "index": 81,
+          "start_line": 494,
+          "end_line": 494,
           "lines": 1,
           "words": 4,
           "heading": "#### 🌐 Agentic Execution Grid (6×111 Mesh)"
         },
         {
-          "index": 79,
-          "start_line": 483,
-          "end_line": 483,
+          "index": 82,
+          "start_line": 496,
+          "end_line": 496,
           "lines": 1,
           "words": 7,
           "heading": "Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111 Agenten-Orchestrators:"
         },
         {
-          "index": 80,
-          "start_line": 485,
-          "end_line": 490,
+          "index": 83,
+          "start_line": 498,
+          "end_line": 503,
           "lines": 6,
           "words": 27,
           "heading": "| Layer | Agent Role | MCP Integration | Capacity Status |"
         },
         {
-          "index": 81,
-          "start_line": 492,
-          "end_line": 492,
+          "index": 84,
+          "start_line": 505,
+          "end_line": 505,
           "lines": 1,
           "words": 3,
           "heading": "### L3: Finance Core"
         },
         {
-          "index": 82,
-          "start_line": 494,
-          "end_line": 533,
+          "index": 85,
+          "start_line": 507,
+          "end_line": 546,
           "lines": 40,
           "words": 386,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 83,
-          "start_line": 535,
-          "end_line": 535,
+          "index": 86,
+          "start_line": 548,
+          "end_line": 548,
           "lines": 1,
           "words": 4,
           "heading": "### L2: Skill Fabric & Tools"
         },
         {
-          "index": 84,
-          "start_line": 537,
-          "end_line": 545,
+          "index": 87,
+          "start_line": 550,
+          "end_line": 558,
           "lines": 9,
           "words": 79,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 85,
-          "start_line": 547,
-          "end_line": 547,
+          "index": 88,
+          "start_line": 560,
+          "end_line": 560,
           "lines": 1,
           "words": 3,
           "heading": "### L1: Deployment & Infrastructure"
         },
         {
-          "index": 86,
-          "start_line": 549,
-          "end_line": 558,
+          "index": 89,
+          "start_line": 562,
+          "end_line": 571,
           "lines": 10,
           "words": 81,
           "heading": "| Modul | Datei | Beschreibung |"
         },
         {
-          "index": 87,
-          "start_line": 560,
-          "end_line": 560,
+          "index": 90,
+          "start_line": 573,
+          "end_line": 573,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 88,
-          "start_line": 562,
-          "end_line": 562,
+          "index": 91,
+          "start_line": 575,
+          "end_line": 575,
           "lines": 1,
           "words": 1,
           "heading": "## Tech-Stack"
         },
         {
-          "index": 89,
-          "start_line": 564,
-          "end_line": 564,
+          "index": 92,
+          "start_line": 577,
+          "end_line": 577,
           "lines": 1,
           "words": 1,
           "heading": "### Kern-Technologien"
         },
         {
-          "index": 90,
-          "start_line": 566,
-          "end_line": 570,
+          "index": 93,
+          "start_line": 579,
+          "end_line": 583,
           "lines": 5,
           "words": 9,
           "heading": "```mermaid"
         },
         {
-          "index": 91,
-          "start_line": 572,
-          "end_line": 576,
+          "index": 94,
+          "start_line": 585,
+          "end_line": 589,
           "lines": 5,
           "words": 11,
           "heading": "subgraph \"Web-Frameworks\""
         },
         {
-          "index": 92,
-          "start_line": 578,
-          "end_line": 583,
+          "index": 95,
+          "start_line": 591,
+          "end_line": 596,
           "lines": 6,
           "words": 12,
           "heading": "subgraph \"Daten & Validierung\""
         },
         {
-          "index": 93,
-          "start_line": 585,
-          "end_line": 588,
+          "index": 96,
+          "start_line": 598,
+          "end_line": 601,
           "lines": 4,
           "words": 7,
           "heading": "subgraph \"Kommunikation\""
         },
         {
-          "index": 94,
-          "start_line": 590,
-          "end_line": 593,
+          "index": 97,
+          "start_line": 603,
+          "end_line": 606,
           "lines": 4,
           "words": 7,
           "heading": "subgraph \"Sicherheit\""
         },
         {
-          "index": 95,
-          "start_line": 595,
-          "end_line": 597,
+          "index": 98,
+          "start_line": 608,
+          "end_line": 610,
           "lines": 3,
           "words": 5,
           "heading": "subgraph \"Konfiguration\""
         },
         {
-          "index": 96,
-          "start_line": 599,
-          "end_line": 601,
+          "index": 99,
+          "start_line": 612,
+          "end_line": 614,
           "lines": 3,
           "words": 5,
           "heading": "subgraph \"Bildverarbeitung\""
         },
         {
-          "index": 97,
-          "start_line": 603,
-          "end_line": 605,
+          "index": 100,
+          "start_line": 616,
+          "end_line": 618,
           "lines": 3,
           "words": 5,
           "heading": "subgraph \"Encoding\""
         },
         {
-          "index": 98,
-          "start_line": 607,
-          "end_line": 621,
+          "index": 101,
+          "start_line": 620,
+          "end_line": 634,
           "lines": 15,
           "words": 28,
           "heading": "PY --> FASTAPI"
         },
         {
-          "index": 99,
-          "start_line": 623,
-          "end_line": 623,
+          "index": 102,
+          "start_line": 636,
+          "end_line": 636,
           "lines": 1,
           "words": 2,
           "heading": "### Tech-Stack Übersicht"
         },
         {
-          "index": 100,
-          "start_line": 625,
-          "end_line": 647,
+          "index": 103,
+          "start_line": 638,
+          "end_line": 660,
           "lines": 23,
           "words": 100,
           "heading": "| Kategorie | Technologie | Version | Zweck |"
         },
         {
-          "index": 101,
-          "start_line": 649,
-          "end_line": 649,
+          "index": 104,
+          "start_line": 662,
+          "end_line": 662,
           "lines": 1,
           "words": 2,
           "heading": "### Tech-Stack Performance"
         },
         {
-          "index": 102,
-          "start_line": 651,
-          "end_line": 659,
+          "index": 105,
+          "start_line": 664,
+          "end_line": 672,
           "lines": 9,
           "words": 19,
           "heading": "```mermaid"
         },
         {
-          "index": 103,
-          "start_line": 661,
-          "end_line": 666,
+          "index": 106,
+          "start_line": 674,
+          "end_line": 679,
           "lines": 6,
           "words": 13,
           "heading": "subgraph \"Compliance\""
         },
         {
-          "index": 104,
-          "start_line": 668,
-          "end_line": 673,
+          "index": 107,
+          "start_line": 681,
+          "end_line": 686,
           "lines": 6,
           "words": 0,
           "heading": "A --> F"
         },
         {
-          "index": 105,
-          "start_line": 675,
-          "end_line": 675,
+          "index": 108,
+          "start_line": 688,
+          "end_line": 688,
           "lines": 1,
           "words": 4,
           "heading": "### Version Matrix & Deprecation Policy"
         },
         {
-          "index": 106,
-          "start_line": 677,
-          "end_line": 678,
+          "index": 109,
+          "start_line": 690,
+          "end_line": 691,
           "lines": 2,
           "words": 12,
           "heading": "Übersicht der unterstützten Python-/Rust-/Docker-Versionen sowie der"
         },
         {
-          "index": 107,
-          "start_line": 680,
-          "end_line": 688,
+          "index": 110,
+          "start_line": 693,
+          "end_line": 701,
           "lines": 9,
           "words": 18,
           "heading": "| Komponente | Unterstützt | Empfohlen | Deprecation |"
         },
         {
-          "index": 108,
-          "start_line": 690,
-          "end_line": 690,
+          "index": 111,
+          "start_line": 703,
+          "end_line": 703,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 109,
-          "start_line": 692,
-          "end_line": 692,
+          "index": 112,
+          "start_line": 705,
+          "end_line": 705,
           "lines": 1,
           "words": 1,
           "heading": "## Integrations-Mapping"
         },
         {
-          "index": 110,
-          "start_line": 694,
-          "end_line": 694,
+          "index": 113,
+          "start_line": 707,
+          "end_line": 707,
           "lines": 1,
           "words": 2,
           "heading": "### Externe Integrations"
         },
         {
-          "index": 111,
-          "start_line": 696,
-          "end_line": 703,
+          "index": 114,
+          "start_line": 709,
+          "end_line": 716,
           "lines": 8,
           "words": 19,
           "heading": "```mermaid"
         },
         {
-          "index": 112,
-          "start_line": 705,
-          "end_line": 713,
+          "index": 115,
+          "start_line": 718,
+          "end_line": 726,
           "lines": 9,
           "words": 26,
           "heading": "subgraph \"Externe Dienste\""
         },
         {
-          "index": 113,
-          "start_line": 715,
-          "end_line": 723,
+          "index": 116,
+          "start_line": 728,
+          "end_line": 736,
           "lines": 9,
           "words": 16,
           "heading": "CORE --> OPENBANKING"
         },
         {
-          "index": 114,
-          "start_line": 725,
-          "end_line": 725,
+          "index": 117,
+          "start_line": 738,
+          "end_line": 738,
           "lines": 1,
           "words": 1,
           "heading": "### Integrations-Details"
         },
         {
-          "index": 115,
-          "start_line": 727,
-          "end_line": 737,
+          "index": 118,
+          "start_line": 740,
+          "end_line": 750,
           "lines": 11,
           "words": 85,
           "heading": "| Integration | Typ | Modul | Zweck |"
         },
         {
-          "index": 116,
-          "start_line": 739,
-          "end_line": 739,
+          "index": 119,
+          "start_line": 752,
+          "end_line": 752,
           "lines": 1,
           "words": 4,
           "heading": "### Network Topology & Port Registry"
         },
         {
-          "index": 117,
-          "start_line": 741,
-          "end_line": 742,
+          "index": 120,
+          "start_line": 754,
+          "end_line": 755,
           "lines": 2,
           "words": 11,
           "heading": "Übersicht aller genutzten Kommunikationskanäle, REST-Endpunkte, MCP-Transportwege"
         },
         {
-          "index": 118,
-          "start_line": 744,
-          "end_line": 753,
+          "index": 121,
+          "start_line": 757,
+          "end_line": 766,
           "lines": 10,
           "words": 62,
           "heading": "| Kanal | Protokoll | Port | Transport | Zweck |"
         },
         {
-          "index": 119,
-          "start_line": 755,
-          "end_line": 755,
+          "index": 122,
+          "start_line": 768,
+          "end_line": 768,
           "lines": 1,
           "words": 3,
           "heading": "### Storage & Persistence Architecture"
         },
         {
-          "index": 120,
-          "start_line": 757,
-          "end_line": 757,
+          "index": 123,
+          "start_line": 770,
+          "end_line": 770,
           "lines": 1,
           "words": 11,
           "heading": "Detaillierte Matrix, wie Daten zwischen den Stores geroutet und aufbewahrt werden."
         },
         {
-          "index": 121,
-          "start_line": 759,
-          "end_line": 768,
+          "index": 124,
+          "start_line": 772,
+          "end_line": 781,
           "lines": 10,
           "words": 61,
           "heading": "| Store | Typ | Zweck | Persistenz |"
         },
         {
-          "index": 122,
-          "start_line": 770,
-          "end_line": 770,
+          "index": 125,
+          "start_line": 783,
+          "end_line": 783,
           "lines": 1,
           "words": 2,
           "heading": "### Partner-Registry (Partnerneutral)"
         },
         {
-          "index": 123,
-          "start_line": 772,
-          "end_line": 779,
+          "index": 126,
+          "start_line": 785,
+          "end_line": 792,
           "lines": 8,
           "words": 18,
           "heading": "```mermaid"
         },
         {
-          "index": 124,
-          "start_line": 781,
-          "end_line": 784,
+          "index": 127,
+          "start_line": 794,
+          "end_line": 797,
           "lines": 4,
           "words": 9,
           "heading": "subgraph \"System\""
         },
         {
-          "index": 125,
-          "start_line": 786,
-          "end_line": 791,
+          "index": 128,
+          "start_line": 799,
+          "end_line": 804,
           "lines": 6,
           "words": 12,
           "heading": "P1 --> FIN"
         },
         {
-          "index": 126,
-          "start_line": 793,
-          "end_line": 795,
+          "index": 129,
+          "start_line": 806,
+          "end_line": 808,
           "lines": 3,
           "words": 22,
           "heading": "> **Partnerneutralität:** Kein Vendor wird strukturell erzwungen. Ein Partner fällt weg →"
         },
         {
-          "index": 127,
-          "start_line": 797,
-          "end_line": 797,
+          "index": 130,
+          "start_line": 810,
+          "end_line": 810,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 128,
-          "start_line": 799,
-          "end_line": 799,
+          "index": 131,
+          "start_line": 812,
+          "end_line": 812,
           "lines": 1,
           "words": 5,
           "heading": "## Universal Open Compliance Tech Stack"
         },
         {
-          "index": 129,
-          "start_line": 801,
-          "end_line": 804,
+          "index": 132,
+          "start_line": 814,
+          "end_line": 817,
           "lines": 4,
           "words": 33,
           "heading": "Der **Universal Open Compliance Tech Stack** ist ein modulares 5-Schichten-Modell für"
         },
         {
-          "index": 130,
-          "start_line": 806,
-          "end_line": 808,
+          "index": 133,
+          "start_line": 819,
+          "end_line": 821,
           "lines": 3,
           "words": 22,
           "heading": "> **Kernprinzip:** Compliance-by-Design. Regulatorische Regeln (KYC/AML, MiCA, DORA,"
         },
         {
-          "index": 131,
-          "start_line": 810,
-          "end_line": 810,
+          "index": 134,
+          "start_line": 823,
+          "end_line": 823,
           "lines": 1,
           "words": 1,
           "heading": "### 5-Schichten-Architektur"
         },
         {
-          "index": 132,
-          "start_line": 812,
-          "end_line": 844,
+          "index": 135,
+          "start_line": 825,
+          "end_line": 857,
           "lines": 33,
           "words": 109,
           "heading": "```mermaid"
         },
         {
-          "index": 133,
-          "start_line": 846,
-          "end_line": 846,
+          "index": 136,
+          "start_line": 859,
+          "end_line": 859,
           "lines": 1,
           "words": 1,
           "heading": "### Institutionen-Mapping"
         },
         {
-          "index": 134,
-          "start_line": 848,
-          "end_line": 854,
+          "index": 137,
+          "start_line": 861,
+          "end_line": 867,
           "lines": 7,
           "words": 70,
           "heading": "| Institution | Rolle | Kern-Systeme | Schnittstellen |"
         },
         {
-          "index": 135,
-          "start_line": 856,
-          "end_line": 856,
+          "index": 138,
+          "start_line": 869,
+          "end_line": 869,
           "lines": 1,
           "words": 3,
           "heading": "### Production ID Stack"
         },
         {
-          "index": 136,
-          "start_line": 858,
-          "end_line": 858,
+          "index": 139,
+          "start_line": 871,
+          "end_line": 871,
           "lines": 1,
           "words": 7,
           "heading": "Lückenlose, regulatorisch anerkannte Kennzeichnungskette für digitale Vermögenswerte:"
         },
         {
-          "index": 137,
-          "start_line": 860,
-          "end_line": 863,
+          "index": 140,
+          "start_line": 873,
+          "end_line": 876,
           "lines": 4,
           "words": 12,
           "heading": "```"
         },
         {
-          "index": 138,
-          "start_line": 865,
-          "end_line": 873,
+          "index": 141,
+          "start_line": 878,
+          "end_line": 886,
           "lines": 9,
           "words": 49,
           "heading": "| ID-Standard | Norm | Zweck |"
         },
         {
-          "index": 139,
-          "start_line": 875,
-          "end_line": 875,
+          "index": 142,
+          "start_line": 888,
+          "end_line": 888,
           "lines": 1,
           "words": 3,
           "heading": "### Tokenization & Compliance Gate"
         },
         {
-          "index": 140,
-          "start_line": 877,
-          "end_line": 882,
+          "index": 143,
+          "start_line": 890,
+          "end_line": 895,
           "lines": 6,
           "words": 52,
           "heading": "- **ERC-3643 (T-REX):** Industriestandard für Permissioned Tokens. Erzwingt"
-        },
-        {
-          "index": 141,
-          "start_line": 884,
-          "end_line": 884,
-          "lines": 1,
-          "words": 10,
-          "heading": "Ist eine Prüfung nicht erfolgreich, wird das Settlement **atomar abgebrochen**."
-        },
-        {
-          "index": 142,
-          "start_line": 886,
-          "end_line": 886,
-          "lines": 1,
-          "words": 1,
-          "heading": "### Python-Module"
-        },
-        {
-          "index": 143,
-          "start_line": 888,
-          "end_line": 895,
-          "lines": 8,
-          "words": 70,
-          "heading": "| Modul | Zweck |"
         },
         {
           "index": 144,
           "start_line": 897,
           "end_line": 897,
           "lines": 1,
-          "words": 3,
-          "heading": "### Besu Dev Network"
+          "words": 10,
+          "heading": "Ist eine Prüfung nicht erfolgreich, wird das Settlement **atomar abgebrochen**."
         },
         {
           "index": 145,
           "start_line": 899,
           "end_line": 899,
           "lines": 1,
-          "words": 6,
-          "heading": "Lokales Hyperledger Besu Dev-Netzwerk für Tokenisierungstests:"
+          "words": 1,
+          "heading": "### Python-Module"
         },
         {
           "index": 146,
           "start_line": 901,
-          "end_line": 906,
+          "end_line": 908,
+          "lines": 8,
+          "words": 70,
+          "heading": "| Modul | Zweck |"
+        },
+        {
+          "index": 147,
+          "start_line": 910,
+          "end_line": 910,
+          "lines": 1,
+          "words": 3,
+          "heading": "### Besu Dev Network"
+        },
+        {
+          "index": 148,
+          "start_line": 912,
+          "end_line": 912,
+          "lines": 1,
+          "words": 6,
+          "heading": "Lokales Hyperledger Besu Dev-Netzwerk für Tokenisierungstests:"
+        },
+        {
+          "index": 149,
+          "start_line": 914,
+          "end_line": 919,
           "lines": 6,
           "words": 15,
           "heading": "```bash"
         },
         {
-          "index": 147,
-          "start_line": 908,
-          "end_line": 909,
+          "index": 150,
+          "start_line": 921,
+          "end_line": 922,
           "lines": 2,
           "words": 14,
           "heading": "Der ERC-3643-konforme Smart Contract (`contracts/RegulatedRWAToken.sol`) erzwingt"
         },
         {
-          "index": 148,
-          "start_line": 911,
-          "end_line": 911,
+          "index": 151,
+          "start_line": 924,
+          "end_line": 924,
           "lines": 1,
           "words": 1,
           "heading": "### E2E-Lebenszyklus"
         },
         {
-          "index": 149,
-          "start_line": 913,
-          "end_line": 920,
+          "index": 152,
+          "start_line": 926,
+          "end_line": 933,
           "lines": 8,
           "words": 23,
           "heading": "```mermaid"
         },
         {
-          "index": 150,
-          "start_line": 922,
-          "end_line": 934,
+          "index": 153,
+          "start_line": 935,
+          "end_line": 947,
           "lines": 13,
           "words": 38,
           "heading": "P->>I: ISIN/LEI/DTI-Kette"
         },
         {
-          "index": 151,
-          "start_line": 936,
-          "end_line": 936,
+          "index": 154,
+          "start_line": 949,
+          "end_line": 949,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 152,
-          "start_line": 938,
-          "end_line": 938,
+          "index": 155,
+          "start_line": 951,
+          "end_line": 951,
           "lines": 1,
           "words": 3,
           "heading": "## Technology Audit System"
         },
         {
-          "index": 153,
-          "start_line": 940,
-          "end_line": 940,
+          "index": 156,
+          "start_line": 953,
+          "end_line": 953,
           "lines": 1,
           "words": 1,
           "heading": "### Audit-Architektur"
         },
         {
-          "index": 154,
-          "start_line": 942,
-          "end_line": 949,
+          "index": 157,
+          "start_line": 955,
+          "end_line": 962,
           "lines": 8,
           "words": 14,
           "heading": "```mermaid"
         },
         {
-          "index": 155,
-          "start_line": 951,
-          "end_line": 956,
+          "index": 158,
+          "start_line": 964,
+          "end_line": 969,
           "lines": 6,
           "words": 12,
           "heading": "subgraph \"Audit-Engine\""
         },
         {
-          "index": 156,
-          "start_line": 958,
-          "end_line": 965,
+          "index": 159,
+          "start_line": 971,
+          "end_line": 978,
           "lines": 8,
           "words": 21,
           "heading": "subgraph \"Audit-Artefakte\""
         },
         {
-          "index": 157,
-          "start_line": 967,
-          "end_line": 979,
+          "index": 160,
+          "start_line": 980,
+          "end_line": 992,
           "lines": 13,
           "words": 24,
           "heading": "CODE --> HASH"
         },
         {
-          "index": 158,
-          "start_line": 981,
-          "end_line": 981,
+          "index": 161,
+          "start_line": 994,
+          "end_line": 994,
           "lines": 1,
           "words": 1,
           "heading": "### Audit-Prozess"
         },
         {
-          "index": 159,
-          "start_line": 983,
-          "end_line": 991,
+          "index": 162,
+          "start_line": 996,
+          "end_line": 1004,
           "lines": 9,
           "words": 58,
           "heading": "| Schritt | Werkzeug | Ausgabe |"
         },
         {
-          "index": 160,
-          "start_line": 993,
-          "end_line": 993,
+          "index": 163,
+          "start_line": 1006,
+          "end_line": 1006,
           "lines": 1,
           "words": 1,
           "heading": "### Provenance-Verifikation"
         },
         {
-          "index": 161,
-          "start_line": 995,
-          "end_line": 997,
+          "index": 164,
+          "start_line": 1008,
+          "end_line": 1010,
           "lines": 3,
           "words": 7,
           "heading": "```bash"
         },
         {
-          "index": 162,
-          "start_line": 999,
-          "end_line": 1000,
+          "index": 165,
+          "start_line": 1012,
+          "end_line": 1013,
           "lines": 2,
           "words": 13,
           "heading": "# Verifikation (nennt bei Abweichung genau die geänderten Dateien)"
         },
         {
-          "index": 163,
-          "start_line": 1002,
-          "end_line": 1004,
+          "index": 166,
+          "start_line": 1015,
+          "end_line": 1017,
           "lines": 3,
           "words": 9,
           "heading": "# Index-Check (erkennt veralteten Index)"
         },
         {
-          "index": 164,
-          "start_line": 1006,
-          "end_line": 1006,
+          "index": 167,
+          "start_line": 1019,
+          "end_line": 1019,
           "lines": 1,
           "words": 4,
           "heading": "### Evidence Collection & Reproducibility Guide"
         },
         {
-          "index": 165,
-          "start_line": 1008,
-          "end_line": 1009,
+          "index": 168,
+          "start_line": 1021,
+          "end_line": 1022,
           "lines": 2,
           "words": 13,
           "heading": "Anleitung für externe Prüfer, wie Compliance-Nachweise fälschungssicher generiert,"
         },
         {
-          "index": 166,
-          "start_line": 1011,
-          "end_line": 1013,
+          "index": 169,
+          "start_line": 1024,
+          "end_line": 1026,
           "lines": 3,
           "words": 10,
           "heading": "```bash"
         },
         {
-          "index": 167,
-          "start_line": 1015,
-          "end_line": 1016,
+          "index": 170,
+          "start_line": 1028,
+          "end_line": 1029,
           "lines": 2,
           "words": 13,
           "heading": "# 2. Provenance-Manifest exportieren (Merkle-Root + Produktions-ID)"
         },
         {
-          "index": 168,
-          "start_line": 1018,
-          "end_line": 1019,
+          "index": 171,
+          "start_line": 1031,
+          "end_line": 1032,
           "lines": 2,
           "words": 13,
           "heading": "# 3. Index-Snapshot für Reproduktion sichern"
         },
         {
-          "index": 169,
-          "start_line": 1021,
-          "end_line": 1023,
+          "index": 172,
+          "start_line": 1034,
+          "end_line": 1036,
           "lines": 3,
           "words": 17,
           "heading": "# 4. Evidence-Bundle für externe Prüfer packen"
         },
         {
-          "index": 170,
-          "start_line": 1025,
-          "end_line": 1027,
+          "index": 173,
+          "start_line": 1038,
+          "end_line": 1040,
           "lines": 3,
           "words": 9,
           "heading": "# 5. Bundle-Integrität verifizieren (SHA-256)"
         },
         {
-          "index": 171,
-          "start_line": 1029,
-          "end_line": 1034,
+          "index": 174,
+          "start_line": 1042,
+          "end_line": 1047,
           "lines": 6,
           "words": 28,
           "heading": "| Artefakt | Zweck | Verifikation |"
-        },
-        {
-          "index": 172,
-          "start_line": 1036,
-          "end_line": 1036,
-          "lines": 1,
-          "words": 1,
-          "heading": "### Audit-Regeln"
-        },
-        {
-          "index": 173,
-          "start_line": 1038,
-          "end_line": 1045,
-          "lines": 8,
-          "words": 44,
-          "heading": "| Regel | Beschreibung | Schwere |"
-        },
-        {
-          "index": 174,
-          "start_line": 1047,
-          "end_line": 1047,
-          "lines": 1,
-          "words": 0,
-          "heading": "---"
         },
         {
           "index": 175,
@@ -4985,1500 +4969,1548 @@
           "end_line": 1049,
           "lines": 1,
           "words": 1,
-          "heading": "## DataCenter-IBXs-Engines-und-Daten-Mappings"
+          "heading": "### Audit-Regeln"
         },
         {
           "index": 176,
           "start_line": 1051,
-          "end_line": 1054,
+          "end_line": 1058,
+          "lines": 8,
+          "words": 44,
+          "heading": "| Regel | Beschreibung | Schwere |"
+        },
+        {
+          "index": 177,
+          "start_line": 1060,
+          "end_line": 1060,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 178,
+          "start_line": 1062,
+          "end_line": 1062,
+          "lines": 1,
+          "words": 1,
+          "heading": "## DataCenter-IBXs-Engines-und-Daten-Mappings"
+        },
+        {
+          "index": 179,
+          "start_line": 1064,
+          "end_line": 1067,
           "lines": 4,
           "words": 29,
           "heading": "Analytisches Bare-Metal Data Center, das die reale Internet-Infrastruktur"
         },
         {
-          "index": 177,
-          "start_line": 1056,
-          "end_line": 1056,
+          "index": 180,
+          "start_line": 1069,
+          "end_line": 1069,
           "lines": 1,
           "words": 1,
           "heading": "### Schichten-Architektur"
         },
         {
-          "index": 178,
-          "start_line": 1058,
-          "end_line": 1064,
+          "index": 181,
+          "start_line": 1071,
+          "end_line": 1077,
           "lines": 7,
           "words": 20,
           "heading": "```mermaid"
         },
         {
-          "index": 179,
-          "start_line": 1066,
-          "end_line": 1078,
+          "index": 182,
+          "start_line": 1079,
+          "end_line": 1091,
           "lines": 13,
           "words": 39,
           "heading": "subgraph \"Schicht 1 — Connector-Layer\""
         },
         {
-          "index": 180,
-          "start_line": 1080,
-          "end_line": 1088,
+          "index": 183,
+          "start_line": 1093,
+          "end_line": 1101,
           "lines": 9,
           "words": 29,
           "heading": "subgraph \"Schicht 2 — Evidence-Lanes & Orchestrierung\""
         },
         {
-          "index": 181,
-          "start_line": 1090,
-          "end_line": 1095,
+          "index": 184,
+          "start_line": 1103,
+          "end_line": 1108,
           "lines": 6,
           "words": 10,
           "heading": "HW --> DC"
         },
         {
-          "index": 182,
-          "start_line": 1097,
-          "end_line": 1097,
+          "index": 185,
+          "start_line": 1110,
+          "end_line": 1110,
           "lines": 1,
           "words": 4,
           "heading": "### Die drei parallelen Daten-Lanes"
         },
         {
-          "index": 183,
-          "start_line": 1099,
-          "end_line": 1103,
+          "index": 186,
+          "start_line": 1112,
+          "end_line": 1116,
           "lines": 5,
           "words": 26,
           "heading": "| Lane | Inhalt | Eigenschaft |"
         },
         {
-          "index": 184,
-          "start_line": 1105,
-          "end_line": 1105,
+          "index": 187,
+          "start_line": 1118,
+          "end_line": 1118,
           "lines": 1,
           "words": 2,
           "heading": "### Die 6 Mapping-Pipelines"
         },
         {
-          "index": 185,
-          "start_line": 1107,
-          "end_line": 1114,
+          "index": 188,
+          "start_line": 1120,
+          "end_line": 1127,
           "lines": 8,
           "words": 45,
           "heading": "| # | Pipeline | Quellen | Ausgabe |"
         },
         {
-          "index": 186,
-          "start_line": 1116,
-          "end_line": 1116,
+          "index": 189,
+          "start_line": 1129,
+          "end_line": 1129,
           "lines": 1,
           "words": 1,
           "heading": "### Datenquellen-Katalog"
         },
         {
-          "index": 187,
-          "start_line": 1118,
-          "end_line": 1119,
+          "index": 190,
+          "start_line": 1131,
+          "end_line": 1132,
           "lines": 2,
           "words": 15,
           "heading": "**831 kuratierte Quellen in 84 Kategorien** — vollständig in"
         },
         {
-          "index": 188,
-          "start_line": 1121,
-          "end_line": 1128,
+          "index": 191,
+          "start_line": 1134,
+          "end_line": 1141,
           "lines": 8,
           "words": 26,
           "heading": "| Kategorie (Auszug) | Quellen |"
         },
         {
-          "index": 189,
-          "start_line": 1130,
-          "end_line": 1130,
+          "index": 192,
+          "start_line": 1143,
+          "end_line": 1143,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 190,
-          "start_line": 1132,
-          "end_line": 1132,
+          "index": 193,
+          "start_line": 1145,
+          "end_line": 1145,
           "lines": 1,
           "words": 2,
           "heading": "## 10²⁴ Exascale Namespace"
         },
         {
-          "index": 191,
-          "start_line": 1134,
-          "end_line": 1136,
+          "index": 194,
+          "start_line": 1147,
+          "end_line": 1149,
           "lines": 3,
           "words": 18,
           "heading": "79 Storage-Systeme in 15 Tiers, klassifiziert nach Namespace-Skalierbarkeit"
         },
         {
-          "index": 192,
-          "start_line": 1138,
-          "end_line": 1138,
+          "index": 195,
+          "start_line": 1151,
+          "end_line": 1151,
           "lines": 1,
           "words": 1,
           "heading": "### Klassifikation"
         },
         {
-          "index": 193,
-          "start_line": 1140,
-          "end_line": 1147,
+          "index": 196,
+          "start_line": 1153,
+          "end_line": 1160,
           "lines": 8,
           "words": 5,
           "heading": "| Skalierbarkeit | Systeme |"
         },
         {
-          "index": 194,
-          "start_line": 1149,
-          "end_line": 1149,
+          "index": 197,
+          "start_line": 1162,
+          "end_line": 1162,
           "lines": 1,
           "words": 2,
           "heading": "### Die 15 Tiers"
         },
         {
-          "index": 195,
-          "start_line": 1151,
-          "end_line": 1167,
+          "index": 198,
+          "start_line": 1164,
+          "end_line": 1180,
           "lines": 17,
           "words": 125,
           "heading": "| Tier | Titel | Beispiele |"
         },
         {
-          "index": 196,
-          "start_line": 1169,
-          "end_line": 1169,
+          "index": 199,
+          "start_line": 1182,
+          "end_line": 1182,
           "lines": 1,
           "words": 4,
           "heading": "### 8-Layer Quick-Reference-Stack (true Exascale)"
         },
         {
-          "index": 197,
-          "start_line": 1171,
-          "end_line": 1180,
+          "index": 200,
+          "start_line": 1184,
+          "end_line": 1193,
           "lines": 10,
           "words": 71,
           "heading": "```mermaid"
         },
         {
-          "index": 198,
-          "start_line": 1182,
-          "end_line": 1182,
+          "index": 201,
+          "start_line": 1195,
+          "end_line": 1195,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 199,
-          "start_line": 1184,
-          "end_line": 1184,
+          "index": 202,
+          "start_line": 1197,
+          "end_line": 1197,
           "lines": 1,
           "words": 4,
           "heading": "## Spatial State Machine & Intent-to-Production"
         },
         {
-          "index": 200,
-          "start_line": 1186,
-          "end_line": 1186,
+          "index": 203,
+          "start_line": 1199,
+          "end_line": 1199,
           "lines": 1,
           "words": 4,
           "heading": "### Spatial State Machine (Maybe-Prinzip)"
         },
         {
-          "index": 201,
-          "start_line": 1188,
-          "end_line": 1191,
+          "index": 204,
+          "start_line": 1201,
+          "end_line": 1204,
           "lines": 4,
           "words": 27,
           "heading": "Jedes physisch-digitale Asset (z. B. Block-Container mit Pflasterstein-"
         },
         {
-          "index": 202,
-          "start_line": 1193,
-          "end_line": 1201,
+          "index": 205,
+          "start_line": 1206,
+          "end_line": 1214,
           "lines": 9,
           "words": 30,
           "heading": "```mermaid"
         },
         {
-          "index": 203,
-          "start_line": 1203,
-          "end_line": 1207,
+          "index": 206,
+          "start_line": 1216,
+          "end_line": 1220,
           "lines": 5,
           "words": 27,
           "heading": "| Zustand | Bedeutung | Bedingung |"
         },
         {
-          "index": 204,
-          "start_line": 1209,
-          "end_line": 1210,
+          "index": 207,
+          "start_line": 1222,
+          "end_line": 1223,
           "lines": 2,
           "words": 10,
           "heading": "Beispiel: Berkemann Baustoffe Detmold, EU-REF `EX2025D1218310`,"
         },
         {
-          "index": 205,
-          "start_line": 1212,
-          "end_line": 1212,
+          "index": 208,
+          "start_line": 1225,
+          "end_line": 1225,
           "lines": 1,
           "words": 6,
           "heading": "### Intent-to-Production („Idee → KI schreibt Code → fertig.“)"
         },
         {
-          "index": 206,
-          "start_line": 1214,
-          "end_line": 1216,
+          "index": 209,
+          "start_line": 1227,
+          "end_line": 1229,
           "lines": 3,
           "words": 17,
           "heading": "Versionierter semantischer Graph über 8 Schichten mit Traceability,"
         },
         {
-          "index": 207,
-          "start_line": 1218,
-          "end_line": 1231,
+          "index": 210,
+          "start_line": 1231,
+          "end_line": 1244,
           "lines": 14,
           "words": 100,
           "heading": "```mermaid"
         },
         {
-          "index": 208,
-          "start_line": 1233,
-          "end_line": 1242,
+          "index": 211,
+          "start_line": 1246,
+          "end_line": 1255,
           "lines": 10,
           "words": 60,
           "heading": "| Schicht | Inhalt |"
         },
         {
-          "index": 209,
-          "start_line": 1244,
-          "end_line": 1246,
+          "index": 212,
+          "start_line": 1257,
+          "end_line": 1259,
           "lines": 3,
           "words": 18,
           "heading": "Kernprinzipien: **Traceability** (Idee → Artefakt), **Impact Analysis**"
         },
         {
-          "index": 210,
-          "start_line": 1248,
-          "end_line": 1248,
+          "index": 213,
+          "start_line": 1261,
+          "end_line": 1261,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 211,
-          "start_line": 1250,
-          "end_line": 1250,
+          "index": 214,
+          "start_line": 1263,
+          "end_line": 1263,
           "lines": 1,
           "words": 2,
           "heading": "## Referenzquellen & Konzept-Dokumente"
         },
         {
-          "index": 212,
-          "start_line": 1252,
-          "end_line": 1253,
+          "index": 215,
+          "start_line": 1265,
+          "end_line": 1266,
           "lines": 2,
           "words": 18,
           "heading": "Analyse von ~27 Referenzdateien (PDFs, HTML, ZIP, Markdown, PNGs) —"
         },
         {
-          "index": 213,
-          "start_line": 1255,
-          "end_line": 1255,
+          "index": 216,
+          "start_line": 1268,
+          "end_line": 1268,
           "lines": 1,
           "words": 1,
           "heading": "### Konzept-Dokumente"
         },
         {
-          "index": 214,
-          "start_line": 1257,
-          "end_line": 1266,
+          "index": 217,
+          "start_line": 1270,
+          "end_line": 1279,
           "lines": 10,
           "words": 102,
           "heading": "| Dokument | Ort | Kern |"
         },
         {
-          "index": 215,
-          "start_line": 1268,
-          "end_line": 1268,
+          "index": 218,
+          "start_line": 1281,
+          "end_line": 1281,
           "lines": 1,
           "words": 1,
           "heading": "### Visualisierungen"
         },
         {
-          "index": 216,
-          "start_line": 1270,
-          "end_line": 1273,
+          "index": 219,
+          "start_line": 1283,
+          "end_line": 1286,
           "lines": 4,
           "words": 14,
           "heading": "| Bild | Ort |"
         },
         {
-          "index": 217,
-          "start_line": 1275,
-          "end_line": 1275,
+          "index": 220,
+          "start_line": 1288,
+          "end_line": 1288,
           "lines": 1,
           "words": 5,
           "heading": "### Top-Quellen (Auszug aus dem 831-Quellen-Katalog)"
         },
         {
-          "index": 218,
-          "start_line": 1277,
-          "end_line": 1290,
+          "index": 221,
+          "start_line": 1290,
+          "end_line": 1303,
           "lines": 14,
           "words": 104,
           "heading": "| Quelle | URL | Zweck |"
         },
         {
-          "index": 219,
-          "start_line": 1292,
-          "end_line": 1292,
+          "index": 222,
+          "start_line": 1305,
+          "end_line": 1305,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 220,
-          "start_line": 1294,
-          "end_line": 1294,
+          "index": 223,
+          "start_line": 1307,
+          "end_line": 1307,
           "lines": 1,
           "words": 2,
           "heading": "## Security & Governance"
         },
         {
-          "index": 221,
-          "start_line": 1296,
-          "end_line": 1296,
+          "index": 224,
+          "start_line": 1309,
+          "end_line": 1309,
           "lines": 1,
           "words": 4,
           "heading": "### Security Boundaries & Threat Model"
         },
         {
-          "index": 222,
-          "start_line": 1298,
-          "end_line": 1299,
+          "index": 225,
+          "start_line": 1311,
+          "end_line": 1312,
           "lines": 2,
           "words": 17,
           "heading": "Vertrauensgrenzen (Trust Boundaries), Sanitization-Gates und Redaktionsebenen für"
         },
         {
-          "index": 223,
-          "start_line": 1301,
-          "end_line": 1305,
+          "index": 226,
+          "start_line": 1314,
+          "end_line": 1318,
           "lines": 5,
           "words": 18,
           "heading": "```mermaid"
         },
         {
-          "index": 224,
-          "start_line": 1307,
-          "end_line": 1310,
+          "index": 227,
+          "start_line": 1320,
+          "end_line": 1323,
           "lines": 4,
           "words": 20,
           "heading": "subgraph \"Trust Boundary 1 (Data Pipe & Ethics)\""
         },
         {
-          "index": 225,
-          "start_line": 1312,
-          "end_line": 1316,
+          "index": 228,
+          "start_line": 1325,
+          "end_line": 1329,
           "lines": 5,
           "words": 26,
           "heading": "subgraph \"Trust Boundary 2 (Core Engine & Storage)\""
         },
         {
-          "index": 226,
-          "start_line": 1318,
-          "end_line": 1321,
+          "index": 229,
+          "start_line": 1331,
+          "end_line": 1334,
           "lines": 4,
           "words": 12,
           "heading": "subgraph \"Egress & Attestation\""
         },
         {
-          "index": 227,
-          "start_line": 1323,
-          "end_line": 1323,
+          "index": 230,
+          "start_line": 1336,
+          "end_line": 1336,
           "lines": 1,
           "words": 5,
           "heading": "### Six-Layer Chain of Custody Matrix"
         },
         {
-          "index": 228,
-          "start_line": 1325,
-          "end_line": 1326,
+          "index": 231,
+          "start_line": 1338,
+          "end_line": 1339,
           "lines": 2,
           "words": 14,
           "heading": "Tabellarische Matrix zur Erklärung der Audit-Layer — von der Hardware-Ebene bis"
         },
         {
-          "index": 229,
-          "start_line": 1328,
-          "end_line": 1336,
+          "index": 232,
+          "start_line": 1341,
+          "end_line": 1349,
           "lines": 9,
           "words": 98,
           "heading": "| Layer | Domain | Description | Verification Protocol |"
         },
         {
-          "index": 230,
-          "start_line": 1338,
-          "end_line": 1340,
+          "index": 233,
+          "start_line": 1351,
+          "end_line": 1353,
           "lines": 3,
           "words": 20,
           "heading": "> **Code-Implementierung:** `src/chain_of_custody/custody.py` — die Matrix als"
         },
         {
-          "index": 231,
-          "start_line": 1342,
-          "end_line": 1342,
+          "index": 234,
+          "start_line": 1355,
+          "end_line": 1355,
           "lines": 1,
           "words": 3,
           "heading": "### Compliance & Regulatory Attestation"
         },
         {
-          "index": 232,
-          "start_line": 1344,
-          "end_line": 1345,
+          "index": 235,
+          "start_line": 1357,
+          "end_line": 1358,
           "lines": 2,
           "words": 12,
           "heading": "Dieses Repository konformiert sich nativ an die folgenden europäischen und"
         },
         {
-          "index": 233,
-          "start_line": 1347,
-          "end_line": 1351,
+          "index": 236,
+          "start_line": 1360,
+          "end_line": 1364,
           "lines": 5,
           "words": 38,
           "heading": "- **EU AI Act (2024/1689):** Automatisierte Transparenz, Risikoklassifizierung und Audit-Logging."
         },
         {
-          "index": 234,
-          "start_line": 1353,
-          "end_line": 1353,
+          "index": 237,
+          "start_line": 1366,
+          "end_line": 1366,
           "lines": 1,
           "words": 2,
           "heading": "### 🎖️ Offizielle Konformitäts-Zertifikate"
         },
         {
-          "index": 235,
-          "start_line": 1355,
-          "end_line": 1359,
+          "index": 238,
+          "start_line": 1368,
+          "end_line": 1372,
           "lines": 5,
           "words": 33,
           "heading": "> 🛡️ **EU AI Act (2024/1689) Attestation**"
         },
         {
-          "index": 236,
-          "start_line": 1361,
-          "end_line": 1365,
+          "index": 239,
+          "start_line": 1374,
+          "end_line": 1378,
           "lines": 5,
           "words": 30,
           "heading": "> 🔒 **DORA Resilience & Chain of Custody**"
         },
         {
-          "index": 237,
-          "start_line": 1367,
-          "end_line": 1367,
+          "index": 240,
+          "start_line": 1380,
+          "end_line": 1380,
           "lines": 1,
           "words": 3,
           "heading": "### 📊 Integration Readiness Level"
         },
         {
-          "index": 238,
-          "start_line": 1369,
-          "end_line": 1374,
+          "index": 241,
+          "start_line": 1382,
+          "end_line": 1387,
           "lines": 6,
           "words": 36,
           "heading": "| Framework | Implementation Status | Visual Progress |"
         },
         {
-          "index": 239,
-          "start_line": 1376,
-          "end_line": 1376,
+          "index": 242,
+          "start_line": 1389,
+          "end_line": 1389,
           "lines": 1,
           "words": 3,
           "heading": "### 🔄 Data Transformation Lifecycle"
         },
         {
-          "index": 240,
-          "start_line": 1378,
-          "end_line": 1378,
+          "index": 243,
+          "start_line": 1391,
+          "end_line": 1391,
           "lines": 1,
           "words": 12,
           "heading": "Visueller Vergleich, wie Daten vor und nach dem Durchlauf der Audit-Pipeline aussehen:"
         },
         {
-          "index": 241,
-          "start_line": 1380,
-          "end_line": 1382,
+          "index": 244,
+          "start_line": 1393,
+          "end_line": 1395,
           "lines": 3,
           "words": 9,
           "heading": "```diff"
         },
         {
-          "index": 242,
-          "start_line": 1384,
-          "end_line": 1386,
+          "index": 245,
+          "start_line": 1397,
+          "end_line": 1399,
           "lines": 3,
           "words": 11,
           "heading": "Enforced EU-Data-Pipe Output:"
         },
         {
-          "index": 243,
-          "start_line": 1388,
-          "end_line": 1388,
+          "index": 246,
+          "start_line": 1401,
+          "end_line": 1401,
           "lines": 1,
           "words": 11,
           "heading": "Nebeneinander: wie Daten eingegeben und wie sie nach der Governance-Filterung aussehen:"
         },
         {
-          "index": 244,
-          "start_line": 1390,
-          "end_line": 1392,
+          "index": 247,
+          "start_line": 1403,
+          "end_line": 1405,
           "lines": 3,
           "words": 22,
           "heading": "| 📥 Ingress (Unfiltered Raw Data) | 🛡️ Egress (Decoupled & Anonymized) |"
         },
         {
-          "index": 245,
-          "start_line": 1394,
-          "end_line": 1394,
+          "index": 248,
+          "start_line": 1407,
+          "end_line": 1407,
           "lines": 1,
           "words": 4,
           "heading": "### 🛡️ Security Posture & Vulnerability Scans"
         },
         {
-          "index": 246,
-          "start_line": 1396,
-          "end_line": 1396,
+          "index": 249,
+          "start_line": 1409,
+          "end_line": 1409,
           "lines": 1,
           "words": 6,
           "heading": "Tabellarische, farblich codierte Übersicht der Security-Scans:"
         },
         {
-          "index": 247,
-          "start_line": 1398,
-          "end_line": 1403,
+          "index": 250,
+          "start_line": 1411,
+          "end_line": 1416,
           "lines": 6,
           "words": 42,
           "heading": "| Scan Target | Tool | Status | Letzter Lauf |"
         },
         {
-          "index": 248,
-          "start_line": 1405,
-          "end_line": 1405,
+          "index": 251,
+          "start_line": 1418,
+          "end_line": 1418,
           "lines": 1,
           "words": 3,
           "heading": "### 🧮 Kryptografischer Compliance-Proof (Zero-Knowledge)"
         },
         {
-          "index": 249,
-          "start_line": 1407,
-          "end_line": 1408,
+          "index": 252,
+          "start_line": 1420,
+          "end_line": 1421,
           "lines": 2,
           "words": 19,
           "heading": "Die Integrität der EU-Datapipe wird durch kryptografische Hashes gesichert. Der"
         },
         {
-          "index": 250,
-          "start_line": 1410,
-          "end_line": 1410,
+          "index": 253,
+          "start_line": 1423,
+          "end_line": 1423,
           "lines": 1,
           "words": 11,
           "heading": "$$H_n = \\text{SHA-256}(H_{n-1} \\parallel T_n \\parallel \\text{Salt}_{DORA})$$"
         },
         {
-          "index": 251,
-          "start_line": 1412,
-          "end_line": 1413,
+          "index": 254,
+          "start_line": 1425,
+          "end_line": 1426,
           "lines": 2,
           "words": 19,
           "heading": "Wobei $T_n$ die Transaktionsmenge nach dem Durchlauf des GDPR-Redaction-Gates ist."
         },
         {
-          "index": 252,
-          "start_line": 1415,
-          "end_line": 1415,
+          "index": 255,
+          "start_line": 1428,
+          "end_line": 1428,
           "lines": 1,
           "words": 14,
           "heading": "$$\\text{Verify}(pk, m, \\sigma) = \\begin{cases} 1 & \\text{wenn gültig} \\\\ 0 & \\text{bei Policy-Verletzung} \\end{cases}$$"
         },
         {
-          "index": 253,
-          "start_line": 1417,
-          "end_line": 1417,
+          "index": 256,
+          "start_line": 1430,
+          "end_line": 1430,
           "lines": 1,
           "words": 3,
           "heading": "### 🔍 Live-System-Log & Evidence Trail"
         },
         {
-          "index": 254,
-          "start_line": 1419,
-          "end_line": 1420,
+          "index": 257,
+          "start_line": 1432,
+          "end_line": 1433,
           "lines": 2,
           "words": 8,
           "heading": "<details>"
         },
         {
-          "index": 255,
-          "start_line": 1422,
-          "end_line": 1429,
+          "index": 258,
+          "start_line": 1435,
+          "end_line": 1442,
           "lines": 8,
           "words": 10,
           "heading": "```json"
         },
         {
-          "index": 256,
-          "start_line": 1431,
-          "end_line": 1431,
+          "index": 259,
+          "start_line": 1444,
+          "end_line": 1444,
           "lines": 1,
           "words": 1,
           "heading": "</details>"
         },
         {
-          "index": 257,
-          "start_line": 1433,
-          "end_line": 1433,
+          "index": 260,
+          "start_line": 1446,
+          "end_line": 1446,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 258,
-          "start_line": 1435,
-          "end_line": 1435,
+          "index": 261,
+          "start_line": 1448,
+          "end_line": 1448,
           "lines": 1,
           "words": 1,
           "heading": "## Prozess-Timeline"
         },
         {
-          "index": 259,
-          "start_line": 1437,
-          "end_line": 1437,
+          "index": 262,
+          "start_line": 1450,
+          "end_line": 1450,
           "lines": 1,
           "words": 1,
           "heading": "### Entwicklungs-Timeline"
         },
         {
-          "index": 260,
-          "start_line": 1439,
-          "end_line": 1443,
+          "index": 263,
+          "start_line": 1452,
+          "end_line": 1456,
           "lines": 5,
           "words": 12,
           "heading": "```mermaid"
         },
         {
-          "index": 261,
-          "start_line": 1445,
-          "end_line": 1449,
+          "index": 264,
+          "start_line": 1458,
+          "end_line": 1462,
           "lines": 5,
           "words": 27,
           "heading": "section Phase 1: Foundation"
         },
         {
-          "index": 262,
-          "start_line": 1451,
-          "end_line": 1455,
+          "index": 265,
+          "start_line": 1464,
+          "end_line": 1468,
           "lines": 5,
           "words": 28,
           "heading": "section Phase 2: Finance Core"
         },
         {
-          "index": 263,
-          "start_line": 1457,
-          "end_line": 1460,
+          "index": 266,
+          "start_line": 1470,
+          "end_line": 1473,
           "lines": 4,
           "words": 23,
           "heading": "section Phase 3: Source Integration"
         },
         {
-          "index": 264,
-          "start_line": 1462,
-          "end_line": 1465,
+          "index": 267,
+          "start_line": 1475,
+          "end_line": 1478,
           "lines": 4,
           "words": 24,
           "heading": "section Phase 4: Agent Mesh"
         },
         {
-          "index": 265,
-          "start_line": 1467,
-          "end_line": 1470,
+          "index": 268,
+          "start_line": 1480,
+          "end_line": 1483,
           "lines": 4,
           "words": 20,
           "heading": "section Phase 5: Consolidation"
         },
         {
-          "index": 266,
-          "start_line": 1472,
-          "end_line": 1476,
+          "index": 269,
+          "start_line": 1485,
+          "end_line": 1489,
           "lines": 5,
           "words": 27,
           "heading": "section Phase 6: Extensions"
         },
         {
-          "index": 267,
-          "start_line": 1478,
-          "end_line": 1482,
+          "index": 270,
+          "start_line": 1491,
+          "end_line": 1495,
           "lines": 5,
           "words": 22,
           "heading": "section Phase 7: NEIMO & EU Datapipe"
         },
         {
-          "index": 268,
-          "start_line": 1484,
-          "end_line": 1484,
+          "index": 271,
+          "start_line": 1497,
+          "end_line": 1497,
           "lines": 1,
           "words": 1,
           "heading": "### Quality-Gate-Prozess"
         },
         {
-          "index": 269,
-          "start_line": 1486,
-          "end_line": 1504,
+          "index": 272,
+          "start_line": 1499,
+          "end_line": 1517,
           "lines": 19,
           "words": 68,
           "heading": "```mermaid"
         },
         {
-          "index": 270,
-          "start_line": 1506,
-          "end_line": 1506,
+          "index": 273,
+          "start_line": 1519,
+          "end_line": 1519,
           "lines": 1,
           "words": 3,
           "heading": "### Commit-Timeline (Letzte 15 Commits)"
         },
         {
-          "index": 271,
-          "start_line": 1508,
-          "end_line": 1524,
+          "index": 274,
+          "start_line": 1521,
+          "end_line": 1537,
           "lines": 17,
           "words": 126,
           "heading": "```"
         },
         {
-          "index": 272,
-          "start_line": 1526,
-          "end_line": 1526,
+          "index": 275,
+          "start_line": 1539,
+          "end_line": 1539,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 273,
-          "start_line": 1528,
-          "end_line": 1528,
+          "index": 276,
+          "start_line": 1541,
+          "end_line": 1541,
           "lines": 1,
           "words": 3,
           "heading": "## Compliance & Release Roadmap"
         },
         {
-          "index": 274,
-          "start_line": 1530,
-          "end_line": 1531,
+          "index": 277,
+          "start_line": 1543,
+          "end_line": 1544,
           "lines": 2,
           "words": 18,
           "heading": "Interaktive Task-Checklisten — GitHub rendert die Checkboxen, so sieht jeder"
         },
         {
-          "index": 275,
-          "start_line": 1533,
-          "end_line": 1533,
+          "index": 278,
+          "start_line": 1546,
+          "end_line": 1546,
           "lines": 1,
           "words": 3,
           "heading": "### 🗺️ Compliance & Release Roadmap 2026/2027"
         },
         {
-          "index": 276,
-          "start_line": 1535,
-          "end_line": 1546,
+          "index": 279,
+          "start_line": 1548,
+          "end_line": 1559,
           "lines": 12,
           "words": 56,
           "heading": "- [x] **Phase 1: Ingestion & Privacy Redaction Engine**"
         },
         {
-          "index": 277,
-          "start_line": 1548,
-          "end_line": 1548,
+          "index": 280,
+          "start_line": 1561,
+          "end_line": 1561,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 278,
-          "start_line": 1550,
-          "end_line": 1550,
+          "index": 281,
+          "start_line": 1563,
+          "end_line": 1563,
           "lines": 1,
           "words": 2,
           "heading": "## Interaktive Visualisierungen"
         },
         {
-          "index": 279,
-          "start_line": 1552,
-          "end_line": 1552,
+          "index": 282,
+          "start_line": 1565,
+          "end_line": 1565,
           "lines": 1,
           "words": 1,
           "heading": "### HTML-Dashboards"
         },
         {
-          "index": 280,
-          "start_line": 1554,
-          "end_line": 1566,
+          "index": 283,
+          "start_line": 1567,
+          "end_line": 1579,
           "lines": 13,
           "words": 91,
           "heading": "| Dashboard | Pfad | Beschreibung |"
         },
         {
-          "index": 281,
-          "start_line": 1568,
-          "end_line": 1568,
+          "index": 284,
+          "start_line": 1581,
+          "end_line": 1581,
           "lines": 1,
           "words": 3,
           "heading": "### Lokale Visualisierung starten"
         },
         {
-          "index": 282,
-          "start_line": 1570,
-          "end_line": 1572,
+          "index": 285,
+          "start_line": 1583,
+          "end_line": 1585,
           "lines": 3,
           "words": 7,
           "heading": "```bash"
         },
         {
-          "index": 283,
-          "start_line": 1574,
-          "end_line": 1580,
+          "index": 286,
+          "start_line": 1587,
+          "end_line": 1593,
           "lines": 7,
           "words": 15,
           "heading": "# Dashboards:"
         },
         {
-          "index": 284,
-          "start_line": 1582,
-          "end_line": 1582,
+          "index": 287,
+          "start_line": 1595,
+          "end_line": 1595,
+          "lines": 1,
+          "words": 4,
+          "heading": "### 🧪 Deployment-Environments (Local vs. Enterprise)"
+        },
+        {
+          "index": 288,
+          "start_line": 1597,
+          "end_line": 1598,
+          "lines": 2,
+          "words": 11,
+          "heading": "Nebeneinander-Vergleich der beiden Deployment-Ziele — von der lokalen"
+        },
+        {
+          "index": 289,
+          "start_line": 1600,
+          "end_line": 1605,
+          "lines": 6,
+          "words": 39,
+          "heading": "| 🧪 **Local Dev / Single-Node** | 🏢 **Enterprise / Bare-Metal** |"
+        },
+        {
+          "index": 290,
+          "start_line": 1607,
+          "end_line": 1607,
           "lines": 1,
           "words": 3,
           "heading": "### Mermaid-Diagramme (dieses Dokument)"
         },
         {
-          "index": 285,
-          "start_line": 1584,
-          "end_line": 1585,
+          "index": 291,
+          "start_line": 1609,
+          "end_line": 1610,
           "lines": 2,
           "words": 13,
           "heading": "Alle Mermaid-Diagramme in diesem README werden von GitHub nativ gerendert."
         },
         {
-          "index": 286,
-          "start_line": 1587,
-          "end_line": 1590,
+          "index": 292,
+          "start_line": 1612,
+          "end_line": 1615,
           "lines": 4,
           "words": 11,
           "heading": "```bash"
         },
         {
-          "index": 287,
-          "start_line": 1592,
-          "end_line": 1592,
+          "index": 293,
+          "start_line": 1617,
+          "end_line": 1617,
           "lines": 1,
           "words": 5,
           "heading": "### Interaktives Sequenz-Diagramm (Compliance Verification Flow)"
         },
         {
-          "index": 288,
-          "start_line": 1594,
-          "end_line": 1595,
+          "index": 294,
+          "start_line": 1619,
+          "end_line": 1620,
           "lines": 2,
           "words": 12,
           "heading": "GitHub rendert `mermaid`-Codeblöcke direkt als interaktive Vektorgrafiken"
         },
         {
-          "index": 289,
-          "start_line": 1597,
-          "end_line": 1603,
+          "index": 295,
+          "start_line": 1622,
+          "end_line": 1628,
           "lines": 7,
           "words": 26,
           "heading": "```mermaid"
         },
         {
-          "index": 290,
-          "start_line": 1605,
-          "end_line": 1615,
+          "index": 296,
+          "start_line": 1630,
+          "end_line": 1640,
           "lines": 11,
           "words": 39,
           "heading": "Dev->>Gate: Submit Transaction Data"
         },
         {
-          "index": 291,
-          "start_line": 1617,
-          "end_line": 1617,
+          "index": 297,
+          "start_line": 1642,
+          "end_line": 1642,
           "lines": 1,
           "words": 5,
           "heading": "### Interaktiver Zustands-Graph (Agentic Execution Grid)"
         },
         {
-          "index": 292,
-          "start_line": 1619,
-          "end_line": 1632,
+          "index": 298,
+          "start_line": 1644,
+          "end_line": 1657,
           "lines": 14,
           "words": 31,
           "heading": "```mermaid"
         },
         {
-          "index": 293,
-          "start_line": 1634,
-          "end_line": 1634,
+          "index": 299,
+          "start_line": 1659,
+          "end_line": 1659,
           "lines": 1,
           "words": 4,
           "heading": "### 📈 System Metrics & Language Distribution"
         },
         {
-          "index": 294,
-          "start_line": 1636,
-          "end_line": 1637,
+          "index": 300,
+          "start_line": 1661,
+          "end_line": 1662,
           "lines": 2,
           "words": 14,
           "heading": "Dynamische, automatisch generierte SVG-Karten, die die Aktivität und die genutzten"
         },
         {
-          "index": 295,
-          "start_line": 1639,
-          "end_line": 1641,
+          "index": 301,
+          "start_line": 1664,
+          "end_line": 1666,
           "lines": 3,
           "words": 26,
           "heading": "<div align=\"center\">"
         },
         {
-          "index": 296,
-          "start_line": 1643,
-          "end_line": 1643,
+          "index": 302,
+          "start_line": 1668,
+          "end_line": 1668,
           "lines": 1,
           "words": 4,
           "heading": "### 🎬 Video-/Screencast-Embeds & Canvas Previews"
         },
         {
-          "index": 297,
-          "start_line": 1645,
-          "end_line": 1646,
+          "index": 303,
+          "start_line": 1670,
+          "end_line": 1671,
           "lines": 2,
           "words": 17,
           "heading": "Über klickbare Bild-Links lassen sich Demos oder Video-Abläufe (z. B. der X-Graph"
         },
         {
-          "index": 298,
-          "start_line": 1648,
-          "end_line": 1649,
+          "index": 304,
+          "start_line": 1673,
+          "end_line": 1674,
           "lines": 2,
           "words": 29,
           "heading": "[![Watch Audit Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_V"
         },
         {
-          "index": 299,
-          "start_line": 1651,
-          "end_line": 1651,
+          "index": 305,
+          "start_line": 1676,
+          "end_line": 1676,
           "lines": 1,
           "words": 5,
           "heading": "### 🖥️ Live Audit Execution (Kopierbarer Output)"
         },
         {
-          "index": 300,
-          "start_line": 1653,
-          "end_line": 1655,
+          "index": 306,
+          "start_line": 1678,
+          "end_line": 1680,
           "lines": 3,
           "words": 23,
           "heading": "Anstelle von verschwommenen GIFs können Terminal-Sitzungen als skalierbare,"
         },
         {
-          "index": 301,
-          "start_line": 1657,
-          "end_line": 1659,
+          "index": 307,
+          "start_line": 1682,
+          "end_line": 1684,
           "lines": 3,
           "words": 21,
           "heading": "<a href=\"https://asciinema.org/a/14\">"
         },
         {
-          "index": 302,
-          "start_line": 1661,
-          "end_line": 1661,
+          "index": 308,
+          "start_line": 1686,
+          "end_line": 1686,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 303,
-          "start_line": 1663,
-          "end_line": 1663,
+          "index": 309,
+          "start_line": 1688,
+          "end_line": 1688,
           "lines": 1,
           "words": 3,
           "heading": "## URLs & Externe Ressourcen"
         },
         {
-          "index": 304,
-          "start_line": 1665,
-          "end_line": 1665,
+          "index": 310,
+          "start_line": 1690,
+          "end_line": 1690,
           "lines": 1,
           "words": 1,
           "heading": "### Projekt-URLs"
         },
         {
-          "index": 305,
-          "start_line": 1667,
-          "end_line": 1672,
+          "index": 311,
+          "start_line": 1692,
+          "end_line": 1697,
           "lines": 6,
           "words": 31,
           "heading": "| Ressource | URL |"
         },
         {
-          "index": 306,
-          "start_line": 1674,
-          "end_line": 1674,
+          "index": 312,
+          "start_line": 1699,
+          "end_line": 1699,
           "lines": 1,
           "words": 2,
           "heading": "### Externe Referenzen"
         },
         {
-          "index": 307,
-          "start_line": 1676,
-          "end_line": 1687,
+          "index": 313,
+          "start_line": 1701,
+          "end_line": 1712,
           "lines": 12,
           "words": 88,
           "heading": "| Ressource | URL | Zweck |"
         },
         {
-          "index": 308,
-          "start_line": 1689,
-          "end_line": 1689,
+          "index": 314,
+          "start_line": 1714,
+          "end_line": 1714,
           "lines": 1,
           "words": 1,
           "heading": "### API-Endpunkte"
         },
         {
-          "index": 309,
-          "start_line": 1691,
-          "end_line": 1698,
+          "index": 315,
+          "start_line": 1716,
+          "end_line": 1723,
           "lines": 8,
           "words": 38,
           "heading": "| Endpunkt | Methode | Zweck |"
         },
         {
-          "index": 310,
-          "start_line": 1700,
-          "end_line": 1700,
+          "index": 316,
+          "start_line": 1725,
+          "end_line": 1725,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 311,
-          "start_line": 1702,
-          "end_line": 1702,
+          "index": 317,
+          "start_line": 1727,
+          "end_line": 1727,
           "lines": 1,
           "words": 2,
           "heading": "## Quality Gate"
         },
         {
-          "index": 312,
-          "start_line": 1704,
-          "end_line": 1704,
+          "index": 318,
+          "start_line": 1729,
+          "end_line": 1729,
           "lines": 1,
           "words": 6,
           "heading": "### Vollständiges Quality-Gate (verbindlich, in dieser Reihenfolge)"
         },
         {
-          "index": 313,
-          "start_line": 1706,
-          "end_line": 1708,
+          "index": 319,
+          "start_line": 1731,
+          "end_line": 1733,
           "lines": 3,
           "words": 6,
           "heading": "```bash"
         },
         {
-          "index": 314,
-          "start_line": 1710,
-          "end_line": 1711,
+          "index": 320,
+          "start_line": 1735,
+          "end_line": 1736,
           "lines": 2,
           "words": 6,
           "heading": "# 2. Build Complete"
         },
         {
-          "index": 315,
-          "start_line": 1713,
-          "end_line": 1715,
+          "index": 321,
+          "start_line": 1738,
+          "end_line": 1740,
           "lines": 3,
           "words": 13,
           "heading": "# 3. Index Generation + Fixed-Point Check"
         },
         {
-          "index": 316,
-          "start_line": 1717,
-          "end_line": 1719,
+          "index": 322,
+          "start_line": 1742,
+          "end_line": 1744,
           "lines": 3,
           "words": 12,
           "heading": "# 4. Provenance Generation + Verification"
         },
         {
-          "index": 317,
-          "start_line": 1721,
-          "end_line": 1722,
+          "index": 323,
+          "start_line": 1746,
+          "end_line": 1747,
           "lines": 2,
           "words": 3,
           "heading": "# 5. Tests"
         },
         {
-          "index": 318,
-          "start_line": 1724,
-          "end_line": 1727,
+          "index": 324,
+          "start_line": 1749,
+          "end_line": 1752,
           "lines": 4,
           "words": 18,
           "heading": "# 6. Static Checks"
         },
         {
-          "index": 319,
-          "start_line": 1729,
-          "end_line": 1730,
+          "index": 325,
+          "start_line": 1754,
+          "end_line": 1755,
           "lines": 2,
           "words": 8,
           "heading": "# 7. EU Act Check"
         },
         {
-          "index": 320,
-          "start_line": 1732,
-          "end_line": 1733,
+          "index": 326,
+          "start_line": 1757,
+          "end_line": 1758,
           "lines": 2,
           "words": 6,
           "heading": "# 8. Decoupling Scan"
         },
         {
-          "index": 321,
-          "start_line": 1735,
-          "end_line": 1737,
+          "index": 327,
+          "start_line": 1760,
+          "end_line": 1762,
           "lines": 3,
           "words": 7,
           "heading": "# 9. Health Check"
         },
         {
-          "index": 322,
-          "start_line": 1739,
-          "end_line": 1739,
+          "index": 328,
+          "start_line": 1764,
+          "end_line": 1764,
           "lines": 1,
           "words": 2,
           "heading": "### Quality-Gate Status"
         },
         {
-          "index": 323,
-          "start_line": 1741,
-          "end_line": 1751,
+          "index": 329,
+          "start_line": 1766,
+          "end_line": 1776,
           "lines": 11,
           "words": 39,
           "heading": "| Check | Status | Beschreibung |"
         },
         {
-          "index": 324,
-          "start_line": 1753,
-          "end_line": 1753,
+          "index": 330,
+          "start_line": 1778,
+          "end_line": 1778,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 325,
-          "start_line": 1755,
-          "end_line": 1755,
+          "index": 331,
+          "start_line": 1780,
+          "end_line": 1780,
           "lines": 1,
           "words": 2,
           "heading": "## Getting Started"
         },
         {
-          "index": 326,
-          "start_line": 1757,
-          "end_line": 1757,
+          "index": 332,
+          "start_line": 1782,
+          "end_line": 1782,
           "lines": 1,
           "words": 1,
           "heading": "### Voraussetzungen"
         },
         {
-          "index": 327,
-          "start_line": 1759,
-          "end_line": 1761,
+          "index": 333,
+          "start_line": 1784,
+          "end_line": 1786,
           "lines": 3,
           "words": 7,
           "heading": "- Python 3.10+"
-        },
-        {
-          "index": 328,
-          "start_line": 1763,
-          "end_line": 1763,
-          "lines": 1,
-          "words": 1,
-          "heading": "### Installation"
-        },
-        {
-          "index": 329,
-          "start_line": 1765,
-          "end_line": 1768,
-          "lines": 4,
-          "words": 13,
-          "heading": "```bash"
-        },
-        {
-          "index": 330,
-          "start_line": 1770,
-          "end_line": 1772,
-          "lines": 3,
-          "words": 9,
-          "heading": "# 2. Virtual Environment"
-        },
-        {
-          "index": 331,
-          "start_line": 1774,
-          "end_line": 1775,
-          "lines": 2,
-          "words": 5,
-          "heading": "# 3. Dependencies installieren"
-        },
-        {
-          "index": 332,
-          "start_line": 1777,
-          "end_line": 1779,
-          "lines": 3,
-          "words": 13,
-          "heading": "# 4. Environment Variables"
-        },
-        {
-          "index": 333,
-          "start_line": 1781,
-          "end_line": 1786,
-          "lines": 6,
-          "words": 18,
-          "heading": "# 5. Quality Gate"
         },
         {
           "index": 334,
           "start_line": 1788,
           "end_line": 1788,
           "lines": 1,
-          "words": 3,
-          "heading": "### ⚙️ Environment Variables Dictionary"
+          "words": 1,
+          "heading": "### Installation"
         },
         {
           "index": 335,
           "start_line": 1790,
-          "end_line": 1791,
+          "end_line": 1793,
+          "lines": 4,
+          "words": 13,
+          "heading": "```bash"
+        },
+        {
+          "index": 336,
+          "start_line": 1795,
+          "end_line": 1797,
+          "lines": 3,
+          "words": 9,
+          "heading": "# 2. Virtual Environment"
+        },
+        {
+          "index": 337,
+          "start_line": 1799,
+          "end_line": 1800,
+          "lines": 2,
+          "words": 5,
+          "heading": "# 3. Dependencies installieren"
+        },
+        {
+          "index": 338,
+          "start_line": 1802,
+          "end_line": 1804,
+          "lines": 3,
+          "words": 13,
+          "heading": "# 4. Environment Variables"
+        },
+        {
+          "index": 339,
+          "start_line": 1806,
+          "end_line": 1811,
+          "lines": 6,
+          "words": 18,
+          "heading": "# 5. Quality Gate"
+        },
+        {
+          "index": 340,
+          "start_line": 1813,
+          "end_line": 1813,
+          "lines": 1,
+          "words": 3,
+          "heading": "### ⚙️ Environment Variables Dictionary"
+        },
+        {
+          "index": 341,
+          "start_line": 1815,
+          "end_line": 1816,
           "lines": 2,
           "words": 17,
           "heading": "Tabellarische Aufschlüsselung aller Umgebungsvariablen (`.env.example`) inkl."
         },
         {
-          "index": 336,
-          "start_line": 1793,
-          "end_line": 1800,
+          "index": 342,
+          "start_line": 1818,
+          "end_line": 1825,
           "lines": 8,
           "words": 77,
           "heading": "| Variable | Description | Required | Default / Example | Security Scope |"
         },
         {
-          "index": 337,
-          "start_line": 1802,
-          "end_line": 1802,
+          "index": 343,
+          "start_line": 1827,
+          "end_line": 1827,
           "lines": 1,
           "words": 3,
           "heading": "### 🚀 Quick-Start & Local Verification"
         },
         {
-          "index": 338,
-          "start_line": 1804,
-          "end_line": 1804,
+          "index": 344,
+          "start_line": 1829,
+          "end_line": 1829,
           "lines": 1,
           "words": 2,
           "heading": "#### 1. One-Liner Bootstrap"
         },
         {
-          "index": 339,
-          "start_line": 1806,
-          "end_line": 1809,
+          "index": 345,
+          "start_line": 1831,
+          "end_line": 1834,
           "lines": 4,
           "words": 20,
           "heading": "```bash"
         },
         {
-          "index": 340,
-          "start_line": 1811,
-          "end_line": 1811,
+          "index": 346,
+          "start_line": 1836,
+          "end_line": 1836,
           "lines": 1,
           "words": 5,
           "heading": "#### 2. Run Local Compliance & Audit Suite"
         },
         {
-          "index": 341,
-          "start_line": 1813,
-          "end_line": 1816,
+          "index": 347,
+          "start_line": 1838,
+          "end_line": 1841,
           "lines": 4,
           "words": 14,
           "heading": "```bash"
         },
         {
-          "index": 342,
-          "start_line": 1818,
-          "end_line": 1818,
+          "index": 348,
+          "start_line": 1843,
+          "end_line": 1843,
           "lines": 1,
           "words": 4,
           "heading": "#### 3. Local Integration Test Playbook"
         },
         {
-          "index": 343,
-          "start_line": 1820,
-          "end_line": 1821,
+          "index": 349,
+          "start_line": 1845,
+          "end_line": 1846,
           "lines": 2,
           "words": 10,
           "heading": "Schritt-für-Schritt-Anleitung zur Ausführung ganzer Testreihen inkl. KVM-Fallback,"
         },
         {
-          "index": 344,
-          "start_line": 1823,
-          "end_line": 1830,
+          "index": 350,
+          "start_line": 1848,
+          "end_line": 1855,
           "lines": 8,
           "words": 49,
           "heading": "| Schritt | Befehl | Zweck | Fallback |"
         },
         {
-          "index": 345,
-          "start_line": 1832,
-          "end_line": 1832,
+          "index": 351,
+          "start_line": 1857,
+          "end_line": 1857,
           "lines": 1,
           "words": 1,
           "heading": "### Schnellstart"
         },
         {
-          "index": 346,
-          "start_line": 1834,
-          "end_line": 1836,
+          "index": 352,
+          "start_line": 1859,
+          "end_line": 1861,
           "lines": 3,
           "words": 12,
           "heading": "```bash"
         },
         {
-          "index": 347,
-          "start_line": 1838,
-          "end_line": 1839,
+          "index": 353,
+          "start_line": 1863,
+          "end_line": 1864,
           "lines": 2,
           "words": 7,
           "heading": "# Agentic Grid"
         },
         {
-          "index": 348,
-          "start_line": 1841,
-          "end_line": 1842,
+          "index": 354,
+          "start_line": 1866,
+          "end_line": 1867,
           "lines": 2,
           "words": 7,
           "heading": "# Tinkerbell Proof"
         },
         {
-          "index": 349,
-          "start_line": 1844,
-          "end_line": 1845,
+          "index": 355,
+          "start_line": 1869,
+          "end_line": 1870,
           "lines": 2,
           "words": 7,
           "heading": "# SyncFlow"
         },
         {
-          "index": 350,
-          "start_line": 1847,
-          "end_line": 1848,
+          "index": 356,
+          "start_line": 1872,
+          "end_line": 1873,
           "lines": 2,
           "words": 7,
           "heading": "# Arch Pipeline"
         },
         {
-          "index": 351,
-          "start_line": 1850,
-          "end_line": 1852,
+          "index": 357,
+          "start_line": 1875,
+          "end_line": 1877,
           "lines": 3,
           "words": 8,
           "heading": "# neimo. Regulatory Binding"
         },
         {
-          "index": 352,
-          "start_line": 1854,
-          "end_line": 1854,
+          "index": 358,
+          "start_line": 1879,
+          "end_line": 1879,
           "lines": 1,
           "words": 3,
           "heading": "### 🖥️ Deployment-Umgebungen im Vergleich"
         },
         {
-          "index": 353,
-          "start_line": 1856,
-          "end_line": 1861,
+          "index": 359,
+          "start_line": 1881,
+          "end_line": 1886,
           "lines": 6,
           "words": 36,
           "heading": "| 🧪 **Local Dev / Single-Node** | 🏢 **Enterprise / Bare-Metal** |"
         },
         {
-          "index": 354,
-          "start_line": 1863,
-          "end_line": 1863,
+          "index": 360,
+          "start_line": 1888,
+          "end_line": 1888,
           "lines": 1,
           "words": 1,
           "heading": "### Projektstruktur"
         },
         {
-          "index": 355,
-          "start_line": 1865,
-          "end_line": 1910,
+          "index": 361,
+          "start_line": 1890,
+          "end_line": 1935,
           "lines": 46,
           "words": 164,
           "heading": "```"
         },
         {
-          "index": 356,
-          "start_line": 1912,
-          "end_line": 1912,
+          "index": 362,
+          "start_line": 1937,
+          "end_line": 1937,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 357,
-          "start_line": 1914,
-          "end_line": 1914,
+          "index": 363,
+          "start_line": 1939,
+          "end_line": 1939,
           "lines": 1,
           "words": 1,
           "heading": "## Lizenz"
         },
         {
-          "index": 358,
-          "start_line": 1916,
-          "end_line": 1916,
+          "index": 364,
+          "start_line": 1941,
+          "end_line": 1941,
           "lines": 1,
-          "words": 26,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
+          "words": 16,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice"
         },
         {
-          "index": 359,
-          "start_line": 1918,
-          "end_line": 1918,
+          "index": 365,
+          "start_line": 1943,
+          "end_line": 1943,
           "lines": 1,
           "words": 1,
           "heading": "## Kontakt"
         },
         {
-          "index": 360,
-          "start_line": 1920,
-          "end_line": 1922,
+          "index": 366,
+          "start_line": 1945,
+          "end_line": 1947,
           "lines": 3,
           "words": 17,
           "heading": "- **Repository:** T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK"
         },
         {
-          "index": 361,
-          "start_line": 1924,
-          "end_line": 1924,
+          "index": 367,
+          "start_line": 1949,
+          "end_line": 1949,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 362,
-          "start_line": 1926,
-          "end_line": 1926,
+          "index": 368,
+          "start_line": 1951,
+          "end_line": 1951,
           "lines": 1,
           "words": 6,
           "heading": "*Letzte Aktualisierung: 2026-10-09 · Produktions-ID: siehe `PRODUCTION_ID.json`*"
@@ -2601894,31 +2601926,6 @@
           "lines": 792,
           "words": 3934,
           "heading": "["
-        }
-      ]
-    },
-    {
-      "path": "sbom.json",
-      "category": "root",
-      "suffix": ".json",
-      "bytes": 106566,
-      "lines": 3650,
-      "code_lines": 3650,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 7234,
-      "unique_words": 621,
-      "characters": 106566,
-      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 3650,
-          "lines": 3650,
-          "words": 7234,
-          "heading": "{"
         }
       ]
     },
