@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 9983,
   "binary_files": 5535,
-  "lines": 1908843,
-  "code_lines": 1570034,
+  "lines": 1908846,
+  "code_lines": 1570037,
   "blank_lines": 338809,
   "blocks": 309241,
-  "words": 19031930,
-  "characters": 261318454,
-  "bytes": 971549935,
+  "words": 19031953,
+  "characters": 261318708,
+  "bytes": 971550189,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -69,10 +69,10 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2481,
+      "lines": 2484,
       "blocks": 267,
-      "words": 8719,
-      "bytes": 84150
+      "words": 8742,
+      "bytes": 84404
     },
     "compliance": {
       "files": 12,
@@ -155,10 +155,10 @@
     },
     ".py": {
       "files": 1218,
-      "lines": 191626,
+      "lines": 191629,
       "blocks": 21209,
-      "words": 832105,
-      "bytes": 8067175
+      "words": 832128,
+      "bytes": 8067429
     },
     "<none>": {
       "files": 596,
@@ -843,7 +843,7 @@
     ],
     [
       "org",
-      159785
+      159786
     ],
     [
       "null",
@@ -2634738,15 +2634738,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4179,
-      "lines": 108,
-      "code_lines": 99,
+      "bytes": 4433,
+      "lines": 111,
+      "code_lines": 102,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 424,
-      "unique_words": 201,
-      "characters": 4178,
-      "sha256": "ad47ff3d873c700d69b990f850302cb5a45436fabecbb786cc5c3613de03a087",
+      "words": 447,
+      "unique_words": 210,
+      "characters": 4432,
+      "sha256": "66631fa7c0c237a7da0c8bb632c1c1d76724da4ab0f9fa5c7127399325eeb49a",
       "binary": false,
       "block_index": [
         {
@@ -2634776,31 +2634776,31 @@
         {
           "index": 4,
           "start_line": 10,
-          "end_line": 60,
-          "lines": 51,
-          "words": 230,
+          "end_line": 63,
+          "lines": 54,
+          "words": 253,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 63,
-          "end_line": 87,
+          "start_line": 66,
+          "end_line": 90,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 90,
-          "end_line": 104,
+          "start_line": 93,
+          "end_line": 107,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 107,
-          "end_line": 108,
+          "start_line": 110,
+          "end_line": 111,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
