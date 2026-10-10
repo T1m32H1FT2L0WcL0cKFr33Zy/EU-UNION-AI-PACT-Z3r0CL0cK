@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-39C23860E9F0",
-  "merkle_root": "39c23860e9f0bcc75cb8f20022e704b7821f8bfd1c7c716496289475a203cec8",
+  "production_id": "EUU-DP-20261010-4EA93DC54232",
+  "merkle_root": "4ea93dc54232c065f605ef32136bf977be887aafd4659c27906972b60737430d",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -38,6 +38,11 @@
       "sha256": "1a35d2d3a6044650e85242f5e1dd5958a7030628abc518651d329dc65d27ef13"
     },
     {
+      "path": ".github/CODEOWNERS",
+      "bytes": 4744,
+      "sha256": "be0f9cbdeb9a19435e63857d34989a94d94c82f5f9935fb4a2b24b777564bd7e"
+    },
+    {
       "path": ".github/workflows/quality-gate.yml",
       "bytes": 4283,
       "sha256": "ec3c7920274c2015754d61fad5308f9bde7a47916349f641c5061d9042129766"
@@ -46,6 +51,11 @@
       "path": ".gitignore",
       "bytes": 418,
       "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "bytes": 1199,
+      "sha256": "dd85f9ed4809d9aa2e31e10b2af85df6afced9842d1859cd2394ba16f034b9e6"
     },
     {
       "path": "<3LICENSE",
@@ -59,8 +69,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 87940,
-      "sha256": "ed3ce540ff8567c9aa80f7fd736626ed9fcf7d8f5eb56267e9e4a88574b392b3"
+      "bytes": 89289,
+      "sha256": "1371b29c9da24882209d169b5cf5181104fa5a540da5f3c27eb518de5e5b6044"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47389,8 +47399,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1672373,
-      "sha256": "4bd8eed8fe9c65a06394a70e4424021a3bab61aa98106b416ce9d60c8a6d1a6b"
+      "bytes": 1672514,
+      "sha256": "eb6b3aa56b97f753a4df6757357e3d3c2098b168b1a71e34dd2577ebdf0799e3"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47514,8 +47524,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73375900,
-      "sha256": "eb406e0f7172265e150cad21fa7907f858b38d846dd133b7783580d06264befe"
+      "bytes": 73381780,
+      "sha256": "45e25bf88755a6bf2c46381b7a9ed10b27b187921d9eeadef2fc8562d0e64714"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
