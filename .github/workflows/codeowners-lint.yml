@@ -15,11 +15,6 @@ on:
       - 'docs/CODEOWNERS'
       - '.github/workflows/codeowners-lint.yml'
 
-permissions:
-  contents: read
-  metadata: read
-  organization: read
-
 jobs:
   validate-codeowners:
     name: "Validate CODEOWNERS"
