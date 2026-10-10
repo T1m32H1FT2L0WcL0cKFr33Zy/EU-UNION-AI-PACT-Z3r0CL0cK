@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-AAC9808AC90D",
-  "merkle_root": "aac9808ac90d50ff279a5e292cc8350e2adea40e23c9294f90f3e266267332a7",
+  "production_id": "EUU-DP-20261010-76A9ACB77743",
+  "merkle_root": "76a9acb777438d0c31abb8ccfa0a22a464b821b3452eaaf9c9ddb403aecb3d82",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": ".github/workflows/quality-gate.yml",
-      "bytes": 5753,
-      "sha256": "d21f4231c3440c0756c789924d360df05f43041ef971faf4dff836177916b4f4"
+      "bytes": 6103,
+      "sha256": "b68bcc98d0506d7ed322cd64c844167da93a9469c1e9bdc4448387734ef3b57e"
     },
     {
       "path": ".github/workflows/release-semantic.yml",
@@ -47579,8 +47579,8 @@
     },
     {
       "path": "docs/GITHUB_BRANCH_PROTECTION.md",
-      "bytes": 4752,
-      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e"
+      "bytes": 5278,
+      "sha256": "c2955ea5e13b9032968213b723e8353114bd4a89bbe180df251ae2884f2457ac"
     },
     {
       "path": "docs/GITHUB_SETTINGS_PLAYBOOK.md",
@@ -47595,7 +47595,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 1677375,
-      "sha256": "129a7a4e537391211b7f8f48c64c625b202e2023f5997ad813103ac654059b25"
+      "sha256": "fe7f461eed8532e7754c1500a5dcca1ef38a1768c85e27f1a2ff796902d15744"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74449517,
-      "sha256": "0001ac5e67027924d9f0f15d20a742dc1e5ca390ef84cfca37dfbff348116410"
+      "bytes": 74449521,
+      "sha256": "6b281b045b3f0e19c8a1549ccaae5d60d254c810bac50487a47c9d320487f228"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
