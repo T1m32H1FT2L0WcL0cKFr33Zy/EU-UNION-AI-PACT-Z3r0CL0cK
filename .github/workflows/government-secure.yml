@@ -47,5 +47,5 @@ jobs:
         if: github.event_name == 'push'
         uses: actions/attest-build-provenance@v1
         with:
-          subject-path: '.'
+          subject-path: 'ip-manifest.json'
 

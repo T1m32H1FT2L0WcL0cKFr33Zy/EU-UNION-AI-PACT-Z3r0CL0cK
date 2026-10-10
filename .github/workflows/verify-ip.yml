@@ -29,7 +29,7 @@ jobs:
           REQUIRED_LICENSE="EUPL-1.2"
           FAILED=0
 
-          for FILE in $(git ls-files | grep -E '\.(ts|tsx|js|py|sh|go|rs|cpp|sql)$'); do
+          for FILE in $(git ls-files | grep -E '\.(ts|tsx|js|py|sh|go|rs|cpp|sql)$' | grep -vE '^(archives|node_modules|\.venv)/'); do
             if ! head -n 15 "$FILE" | grep -q "$REQUIRED_AUTHOR"; then
               echo "❌ FEHLER: Urheber-Hinweis fehlt in: $FILE"
               FAILED=1
@@ -51,5 +51,5 @@ jobs:
         if: github.event_name == 'push'
         uses: actions/attest-build-provenance@v1
         with:
-          subject-path: '.'
+          subject-path: 'ip-manifest.json'
 
