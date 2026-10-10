@@ -1,0 +1,81 @@
+# Legal-as-Code gate (CODEX_LAW, see legal/CODEX_LAW.md § 7).
+#
+# Runs on every push / pull request:
+#   1. LAW-INDEXER check — dist/law-registry.json must be in sync with
+#      legal/CODEX_LAW.md (any change to an @law line requires a registry
+#      regeneration in the same PR).
+#   2. Tag hygiene — every `@law` occurrence in the statute must be a
+#      well-formed trailing tag `@law <article> <status>`; the statute must
+#      contain at least one anchored line.
+
+name: verify-laws
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-laws:
+    name: Legal-as-Code gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: LAW-INDEXER check (registry in sync)
+        run: python tools/law_tracer.py --check
+
+      - name: Tag hygiene (no malformed @law tags)
+        run: |
+          python - <<'EOF'
+          import re
+          import sys
+          from pathlib import Path
+
+          statute = Path("legal/CODEX_LAW.md")
+          if not statute.is_file():
+              print("❌ Statute missing: legal/CODEX_LAW.md")
+              sys.exit(1)
+          tag_re = re.compile(r"@law\s+(\S+)\s+(active|amended|repealed)\s*$")
+          code_re = re.compile(r"`[^`]*`")
+          bad, anchored = [], 0
+          for idx, line in enumerate(statute.read_text(encoding="utf-8").splitlines(), 1):
+              # Documentation may mention the tag syntax inside inline code
+              # spans (e.g. the preamble); only bare `@law` occurrences count.
+              if "@law" not in code_re.sub("", line):
+                  continue
+              if tag_re.search(line):
+                  anchored += 1
+              else:
+                  bad.append((idx, line.strip()))
+          if bad:
+              print("❌ Malformed @law tags:")
+              for idx, line in bad:
+                  print(f"   line {idx}: {line}")
+              sys.exit(1)
+          if anchored == 0:
+              print("❌ Statute contains no anchored (@law) lines.")
+              sys.exit(1)
+          print(f"✅ Tag hygiene OK: {anchored} anchored lines, no malformed tags.")
+          EOF
+
+  # Aggregation job for branch protection (same pattern as quality-gate.yml):
+  # one status check to register instead of per-step checks.
+  all-checks-passed:
+    name: "Legal Gate: All Checks Passed"
+    needs: [verify-laws]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify all legal checks passed
+        run: |
+          if [ "${{ needs.verify-laws.result }}" != "success" ]; then
+            echo "::error::Legal gate failed (result: ${{ needs.verify-laws.result }})"
+            exit 1
+          fi
+          echo "All legal checks passed."

@@ -62,6 +62,8 @@ EXCLUDED_DIRS = frozenset(
         # decision_log.md, ...) are not content; hashing them would make the
         # tree identifier unstable on every guard trigger.
         "logs",
+        # Generated PDF/A dossier + clearing artefacts (not source content).
+        "dist",
     }
 )
 
