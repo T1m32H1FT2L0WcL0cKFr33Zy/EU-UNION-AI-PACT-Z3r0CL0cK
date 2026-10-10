@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-506EC0A36D1C",
-  "merkle_root": "506ec0a36d1cce40f9fa203fbd13c9a3c13a0059eb98f1fae5acd1c42b6a3590",
+  "production_id": "EUU-DP-20261010-F927725C2A99",
+  "merkle_root": "f927725c2a99942fb27416ef876fc01e47e17ba418a83ed0b48a5c0e43506901",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -53,6 +53,11 @@
       "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c"
     },
     {
+      "path": ".pre-commit-config.yaml",
+      "bytes": 1483,
+      "sha256": "5b4434533c4efb218f0a9755d1eaa0279e756637ecb1ee7fb9ea1329256cb555"
+    },
+    {
       "path": "<3LICENSE",
       "bytes": 20105,
       "sha256": "155eaa9bae5fa1aead698e2d7404cce57317cd52cf44439eb2eda205939287ac"
@@ -74,8 +79,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 88014,
-      "sha256": "1b8e3b143160c7bc5f17d91d253704ea9c6dcb4c79e0b74aa8f089839d173868"
+      "bytes": 88110,
+      "sha256": "4558ac2a9b450ff299999bc09eb756b0f9dccd2ac0e04276565e5d9e168ce6be"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47414,8 +47419,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1674302,
-      "sha256": "d9fbcf2e30108bd9fadaa7bce20785ba27acca669dd862ea89ca775d5ef875b5"
+      "bytes": 1674437,
+      "sha256": "55e8beebf9a25aead3e49c503b2c7862ac3384b9f08a8a7f1b814b9588ef3836"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47614,8 +47619,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74129506,
-      "sha256": "7c18236312edaca3087bdca85718db65d34b727bbfdd35801fd5fa8a0d16aebb"
+      "bytes": 74131662,
+      "sha256": "f6a6c3ec0de5456e839306bc0112b144d111ee2db8973861b05b9dbd6aeb2872"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48736,6 +48741,11 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
+    },
+    {
+      "path": "sbom.json",
+      "bytes": 106566,
+      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
     },
     {
       "path": "scripts/render_xgraph_video.py",

@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 9985,
+  "files": 9987,
   "binary_files": 5536,
-  "lines": 1908980,
-  "code_lines": 1570135,
-  "blank_lines": 338845,
-  "blocks": 309277,
-  "words": 19034434,
-  "characters": 261333716,
-  "bytes": 971566178,
+  "lines": 1912676,
+  "code_lines": 1573827,
+  "blank_lines": 338849,
+  "blocks": 309283,
+  "words": 19041804,
+  "characters": 261441858,
+  "bytes": 971674323,
   "by_category": {
     "session-archives": {
       "files": 9303,
@@ -19,11 +19,11 @@
       "bytes": 949548086
     },
     "root": {
-      "files": 262,
-      "lines": 147425,
-      "blocks": 11215,
-      "words": 666396,
-      "bytes": 8509392
+      "files": 264,
+      "lines": 151121,
+      "blocks": 11221,
+      "words": 673766,
+      "bytes": 8617537
     },
     "documentation": {
       "files": 84,
@@ -133,11 +133,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 526,
-      "lines": 436351,
-      "blocks": 641,
-      "words": 2639213,
-      "bytes": 31433267
+      "files": 527,
+      "lines": 440001,
+      "blocks": 642,
+      "words": 2646447,
+      "bytes": 31539833
     },
     ".txt": {
       "files": 152,
@@ -157,8 +157,8 @@
       "files": 913,
       "lines": 307982,
       "blocks": 84798,
-      "words": 1636706,
-      "bytes": 15750253
+      "words": 1636716,
+      "bytes": 15750349
     },
     ".py": {
       "files": 1218,
@@ -175,11 +175,11 @@
       "bytes": 211577217
     },
     ".yaml": {
-      "files": 50,
-      "lines": 32106,
-      "blocks": 6026,
-      "words": 60827,
-      "bytes": 1140190
+      "files": 51,
+      "lines": 32152,
+      "blocks": 6031,
+      "words": 60953,
+      "bytes": 1141673
     },
     ".js": {
       "files": 192,
@@ -822,7 +822,7 @@
   "top_words": [
     [
       "types",
-      441193
+      441195
     ],
     [
       "alpha",
@@ -830,7 +830,7 @@
     ],
     [
       "https",
-      279573
+      279884
     ],
     [
       "canary",
@@ -838,7 +838,7 @@
     ],
     [
       "next",
-      225694
+      225695
     ],
     [
       "typescript-eslint",
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159787
+      159816
     ],
     [
       "null",
@@ -858,7 +858,7 @@
     ],
     [
       "registry",
-      90121
+      90122
     ],
     [
       "npmjs",
@@ -874,11 +874,11 @@
     ],
     [
       "version",
-      73205
+      73292
     ],
     [
       "com",
-      72611
+      72834
     ],
     [
       "integrity",
@@ -890,11 +890,11 @@
     ],
     [
       "name",
-      66987
+      67093
     ],
     [
       "url",
-      65952
+      66262
     ],
     [
       "dist",
@@ -906,11 +906,11 @@
     ],
     [
       "dependencies",
-      59473
+      59474
     ],
     [
       "class",
-      57575
+      57576
     ],
     [
       "eslint",
@@ -918,7 +918,7 @@
     ],
     [
       "optional",
-      56896
+      56897
     ],
     [
       "node",
@@ -934,7 +934,7 @@
     ],
     [
       "www",
-      53644
+      53651
     ],
     [
       "sig",
@@ -946,7 +946,7 @@
     ],
     [
       "tarball",
-      53305
+      53306
     ],
     [
       "keyid",
@@ -990,11 +990,11 @@
     ],
     [
       "mit",
-      48209
+      48249
     ],
     [
       "für",
-      47595
+      47596
     ],
     [
       "debug",
@@ -1010,11 +1010,11 @@
     ],
     [
       "parser",
-      44086
+      44091
     ],
     [
       "code",
-      43768
+      43780
     ],
     [
       "attestations",
@@ -1033,12 +1033,12 @@
       37980
     ],
     [
-      "ist",
-      37295
+      "github",
+      37412
     ],
     [
-      "github",
-      37214
+      "ist",
+      37295
     ],
     [
       "taskr",
@@ -1046,7 +1046,7 @@
     ],
     [
       "type",
-      36051
+      36451
     ],
     [
       "react",
@@ -2044,6 +2044,63 @@
           "lines": 34,
           "words": 47,
           "heading": "# Generic secret and credential protection"
+        }
+      ]
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "category": "root",
+      "suffix": ".yaml",
+      "bytes": 1483,
+      "lines": 46,
+      "code_lines": 42,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 126,
+      "unique_words": 60,
+      "characters": 1481,
+      "sha256": "5b4434533c4efb218f0a9755d1eaa0279e756637ecb1ee7fb9ea1329256cb555",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 13,
+          "lines": 13,
+          "words": 35,
+          "heading": "# =============================================================================="
+        },
+        {
+          "index": 2,
+          "start_line": 15,
+          "end_line": 21,
+          "lines": 7,
+          "words": 22,
+          "heading": "repos:"
+        },
+        {
+          "index": 3,
+          "start_line": 23,
+          "end_line": 27,
+          "lines": 5,
+          "words": 20,
+          "heading": "# --- Ruff: format (mirrors `ruff format --check src tests tools`) ---------"
+        },
+        {
+          "index": 4,
+          "start_line": 29,
+          "end_line": 35,
+          "lines": 7,
+          "words": 21,
+          "heading": "# --- Mypy: type check (mirrors `mypy src`) --------------------------------"
+        },
+        {
+          "index": 5,
+          "start_line": 37,
+          "end_line": 46,
+          "lines": 10,
+          "words": 28,
+          "heading": "# --- Hygiene: trailing whitespace, final newline, big files ---------------"
         }
       ]
     },
@@ -3519,15 +3576,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 88014,
+      "bytes": 88110,
       "lines": 1926,
       "code_lines": 1565,
       "blank_lines": 361,
       "blocks": 362,
-      "words": 7350,
-      "unique_words": 2402,
-      "characters": 81745,
-      "sha256": "1b8e3b143160c7bc5f17d91d253704ea9c6dcb4c79e0b74aa8f089839d173868",
+      "words": 7360,
+      "unique_words": 2406,
+      "characters": 81840,
+      "sha256": "4558ac2a9b450ff299999bc09eb756b0f9dccd2ac0e04276565e5d9e168ce6be",
       "binary": false,
       "block_index": [
         {
@@ -6391,8 +6448,8 @@
           "start_line": 1916,
           "end_line": 1916,
           "lines": 1,
-          "words": 16,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice"
+          "words": 26,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
         },
         {
           "index": 359,
@@ -2601837,6 +2601894,31 @@
           "lines": 792,
           "words": 3934,
           "heading": "["
+        }
+      ]
+    },
+    {
+      "path": "sbom.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 106566,
+      "lines": 3650,
+      "code_lines": 3650,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 7234,
+      "unique_words": 621,
+      "characters": 106566,
+      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 3650,
+          "lines": 3650,
+          "words": 7234,
+          "heading": "{"
         }
       ]
     },
