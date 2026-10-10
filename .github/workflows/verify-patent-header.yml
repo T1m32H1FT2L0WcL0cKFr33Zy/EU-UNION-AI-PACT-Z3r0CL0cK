@@ -1,0 +1,73 @@
+# ==============================================================================
+# verify-patent-header — IP / Patent-Header-Prüfung
+# ==============================================================================
+# Stellt sicher, dass geänderte Quelldateien (.py / .ts / .js) den
+# proprietären Patent-Header enthalten:
+#
+#     PROPRIETARY & PATENTED TECHNOLOGY
+#
+# Der Check läuft auf Pull Requests gegen main / release/* und prüft nur die
+# im PR geänderten Dateien (erste 15 Zeilen). So werden neue und geänderte
+# Dateien erzwungen, ohne die 13 anchor-geschützten Dateien zu berühren.
+# ==============================================================================
+name: verify-patent-header
+
+on:
+  pull_request:
+    branches:
+      - main
+      - "release/*"
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  verify-patent-header:
+    name: Check patent header on changed files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Get changed files
+        id: changed
+        run: |
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          git diff --name-only --diff-filter=ACMR "$BASE_SHA" "$HEAD_SHA" \
+            | grep -E '\.(py|ts|js)$' \
+            | grep -vE '^(node_modules|\.venv|archives|deploy_complete)/' \
+            > changed_files.txt || true
+          echo "files=$(wc -l < changed_files.txt)" >> "$GITHUB_OUTPUT"
+          cat changed_files.txt
+
+      - name: Verify header
+        run: |
+          set -euo pipefail
+          MARKER="PROPRIETARY & PATENTED TECHNOLOGY"
+          MISSING=0
+          if [ ! -s changed_files.txt ]; then
+            echo "No changed .py/.ts/.js files — nothing to check."
+            exit 0
+          fi
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            if [ ! -f "$f" ]; then
+              continue
+            fi
+            if ! head -n 15 "$f" | grep -qF "$MARKER"; then
+              echo "MISSING patent header: $f"
+              MISSING=$((MISSING + 1))
+            fi
+          done < changed_files.txt
+          if [ "$MISSING" -gt 0 ]; then
+            echo ""
+            echo "ERROR: $MISSING file(s) are missing the required header:"
+            echo "  $MARKER"
+            echo "Add the header within the first 15 lines of each changed file."
+            exit 1
+          fi
+          echo "All changed files carry the required patent header."
