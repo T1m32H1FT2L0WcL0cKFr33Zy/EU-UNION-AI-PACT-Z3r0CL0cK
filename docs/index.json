@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10033,
   "binary_files": 5542,
-  "lines": 1921606,
-  "code_lines": 1581260,
+  "lines": 1921622,
+  "code_lines": 1581276,
   "blank_lines": 340346,
   "blocks": 310576,
-  "words": 19073402,
-  "characters": 261819693,
-  "bytes": 972105183,
+  "words": 19073485,
+  "characters": 261820560,
+  "bytes": 972106059,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,17 +20,17 @@
     },
     "root": {
       "files": 316,
-      "lines": 155303,
+      "lines": 155310,
       "blocks": 11483,
-      "words": 685722,
-      "bytes": 8825875
+      "words": 685758,
+      "bytes": 8826225
     },
     "documentation": {
       "files": 85,
-      "lines": 97496,
+      "lines": 97505,
       "blocks": 5741,
-      "words": 253410,
-      "bytes": 6767844
+      "words": 253457,
+      "bytes": 6768370
     },
     "concept-corpus": {
       "files": 51,
@@ -148,10 +148,10 @@
     },
     ".md": {
       "files": 911,
-      "lines": 311258,
+      "lines": 311267,
       "blocks": 85971,
-      "words": 1652229,
-      "bytes": 15899881
+      "words": 1652276,
+      "bytes": 15900407
     },
     ".py": {
       "files": 1218,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4689,
+      "lines": 4696,
       "blocks": 558,
-      "words": 13180,
-      "bytes": 147314
+      "words": 13216,
+      "bytes": 147664
     },
     ".toml": {
       "files": 85,
@@ -874,7 +874,7 @@
     ],
     [
       "version",
-      73399
+      73401
     ],
     [
       "com",
@@ -1026,7 +1026,7 @@
     ],
     [
       "ein",
-      40198
+      40199
     ],
     [
       "div",
@@ -2465,15 +2465,15 @@
       "path": ".github/workflows/quality-gate.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 5753,
-      "lines": 150,
-      "code_lines": 129,
+      "bytes": 6103,
+      "lines": 157,
+      "code_lines": 136,
       "blank_lines": 21,
       "blocks": 22,
-      "words": 598,
-      "unique_words": 242,
-      "characters": 5738,
-      "sha256": "d21f4231c3440c0756c789924d360df05f43041ef971faf4dff836177916b4f4",
+      "words": 634,
+      "unique_words": 259,
+      "characters": 6086,
+      "sha256": "b68bcc98d0506d7ed322cd64c844167da93a9469c1e9bdc4448387734ef3b57e",
       "binary": false,
       "block_index": [
         {
@@ -2503,151 +2503,151 @@
         {
           "index": 4,
           "start_line": 34,
-          "end_line": 46,
-          "lines": 13,
-          "words": 58,
+          "end_line": 53,
+          "lines": 20,
+          "words": 92,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 48,
-          "end_line": 50,
+          "start_line": 55,
+          "end_line": 57,
           "lines": 3,
-          "words": 6,
+          "words": 8,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 6,
-          "start_line": 52,
-          "end_line": 55,
+          "start_line": 59,
+          "end_line": 62,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 7,
-          "start_line": 57,
-          "end_line": 61,
+          "start_line": 64,
+          "end_line": 68,
           "lines": 5,
           "words": 40,
           "heading": "# L0 reference anchor (HCR-FA): the protected core must be intact."
         },
         {
           "index": 8,
-          "start_line": 63,
-          "end_line": 64,
+          "start_line": 70,
+          "end_line": 71,
           "lines": 2,
           "words": 12,
           "heading": "- name: EU AI Act sovereignty check"
         },
         {
           "index": 9,
-          "start_line": 66,
-          "end_line": 67,
+          "start_line": 73,
+          "end_line": 74,
           "lines": 2,
           "words": 10,
           "heading": "- name: Ruff lint"
         },
         {
           "index": 10,
-          "start_line": 69,
-          "end_line": 70,
+          "start_line": 76,
+          "end_line": 77,
           "lines": 2,
           "words": 11,
           "heading": "- name: Ruff format"
         },
         {
           "index": 11,
-          "start_line": 72,
-          "end_line": 73,
+          "start_line": 79,
+          "end_line": 80,
           "lines": 2,
           "words": 6,
           "heading": "- name: Mypy"
         },
         {
           "index": 12,
-          "start_line": 75,
-          "end_line": 76,
+          "start_line": 82,
+          "end_line": 83,
           "lines": 2,
           "words": 5,
           "heading": "- name: Tests"
         },
         {
           "index": 13,
-          "start_line": 78,
-          "end_line": 79,
+          "start_line": 85,
+          "end_line": 86,
           "lines": 2,
           "words": 8,
           "heading": "- name: Decouple check"
         },
         {
           "index": 14,
-          "start_line": 81,
-          "end_line": 102,
+          "start_line": 88,
+          "end_line": 109,
           "lines": 22,
           "words": 91,
           "heading": "# ============================================================================"
         },
         {
           "index": 15,
-          "start_line": 104,
-          "end_line": 115,
+          "start_line": 111,
+          "end_line": 122,
           "lines": 12,
           "words": 58,
           "heading": "release-gate:"
         },
         {
           "index": 16,
-          "start_line": 117,
-          "end_line": 119,
+          "start_line": 124,
+          "end_line": 126,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 17,
-          "start_line": 121,
-          "end_line": 124,
+          "start_line": 128,
+          "end_line": 131,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 18,
-          "start_line": 126,
-          "end_line": 135,
+          "start_line": 133,
+          "end_line": 142,
           "lines": 10,
           "words": 76,
           "heading": "# Remove build artifacts and runtime logs so the regenerated"
         },
         {
           "index": 19,
-          "start_line": 137,
-          "end_line": 139,
+          "start_line": 144,
+          "end_line": 146,
           "lines": 3,
           "words": 19,
           "heading": "# Regenerate the generated artifacts so the tree is at a fixed point."
         },
         {
           "index": 20,
-          "start_line": 141,
-          "end_line": 142,
+          "start_line": 148,
+          "end_line": 149,
           "lines": 2,
           "words": 9,
           "heading": "- name: Regenerate provenance snapshot"
         },
         {
           "index": 21,
-          "start_line": 144,
-          "end_line": 147,
+          "start_line": 151,
+          "end_line": 154,
           "lines": 4,
           "words": 25,
           "heading": "# Full health gate: includes index_builder --check and"
         },
         {
           "index": 22,
-          "start_line": 149,
-          "end_line": 150,
+          "start_line": 156,
+          "end_line": 157,
           "lines": 2,
           "words": 10,
           "heading": "- name: Reference anchor check (L0)"
@@ -2437487,15 +2437487,15 @@
       "path": "docs/GITHUB_BRANCH_PROTECTION.md",
       "category": "documentation",
       "suffix": ".md",
-      "bytes": 4752,
-      "lines": 118,
-      "code_lines": 89,
+      "bytes": 5278,
+      "lines": 127,
+      "code_lines": 98,
       "blank_lines": 29,
       "blocks": 30,
-      "words": 540,
-      "unique_words": 263,
-      "characters": 4673,
-      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e",
+      "words": 587,
+      "unique_words": 278,
+      "characters": 5192,
+      "sha256": "c2955ea5e13b9032968213b723e8353114bd4a89bbe180df251ae2884f2457ac",
       "binary": false,
       "block_index": [
         {
@@ -2437557,183 +2437557,183 @@
         {
           "index": 8,
           "start_line": 36,
-          "end_line": 40,
-          "lines": 5,
-          "words": 48,
+          "end_line": 48,
+          "lines": 13,
+          "words": 93,
           "heading": "> **Voraussetzung für Status Checks:** Der Workflow"
         },
         {
           "index": 9,
-          "start_line": 42,
-          "end_line": 42,
+          "start_line": 50,
+          "end_line": 50,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 10,
-          "start_line": 44,
-          "end_line": 44,
+          "start_line": 52,
+          "end_line": 52,
           "lines": 1,
           "words": 4,
           "heading": "## 2. Themenbasierte Rulesets (Target Matching)"
         },
         {
           "index": 11,
-          "start_line": 46,
-          "end_line": 46,
+          "start_line": 54,
+          "end_line": 54,
           "lines": 1,
           "words": 9,
           "heading": "Anstatt jeden Branch einzeln zu schützen, Regeln nach Namensmustern:"
         },
         {
           "index": 12,
-          "start_line": 48,
-          "end_line": 52,
+          "start_line": 56,
+          "end_line": 60,
           "lines": 5,
           "words": 34,
           "heading": "| Ruleset | Target branches (Include by pattern) | Status Checks | Bypass list |"
         },
         {
           "index": 13,
-          "start_line": 54,
-          "end_line": 54,
+          "start_line": 62,
+          "end_line": 62,
           "lines": 1,
           "words": 2,
           "heading": "**Beispiel `release/*`:**"
         },
         {
           "index": 14,
-          "start_line": 56,
-          "end_line": 59,
+          "start_line": 64,
+          "end_line": 67,
           "lines": 4,
           "words": 25,
           "heading": "1. Settings → Rulesets → **Create ruleset**"
         },
         {
           "index": 15,
-          "start_line": 61,
-          "end_line": 61,
+          "start_line": 69,
+          "end_line": 69,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 16,
-          "start_line": 63,
-          "end_line": 63,
+          "start_line": 71,
+          "end_line": 71,
           "lines": 1,
           "words": 2,
           "heading": "## 3. CI-Status-Checks (Job-Gruppierung)"
         },
         {
           "index": 17,
-          "start_line": 65,
-          "end_line": 65,
+          "start_line": 73,
+          "end_line": 73,
           "lines": 1,
           "words": 7,
           "heading": "Der Workflow `.github/workflows/quality-gate.yml` enthält:"
         },
         {
           "index": 18,
-          "start_line": 67,
-          "end_line": 73,
-          "lines": 7,
-          "words": 63,
-          "heading": "- `Quality gate (per PR / push)` — läuft bei jedem Push/PR (Snapshot-unabhängig:"
+          "start_line": 75,
+          "end_line": 82,
+          "lines": 8,
+          "words": 65,
+          "heading": "- `Quality gate (per PR / push)` — läuft bei jedem Push/PR als **Python-Matrix**"
         },
         {
           "index": 19,
-          "start_line": 75,
-          "end_line": 78,
+          "start_line": 84,
+          "end_line": 87,
           "lines": 4,
           "words": 28,
           "heading": "**Matrix-Builds:** Erzeugt GitHub für jede Parameter-Kombination einen eigenen"
         },
         {
           "index": 20,
-          "start_line": 80,
-          "end_line": 80,
+          "start_line": 89,
+          "end_line": 89,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 21,
-          "start_line": 82,
-          "end_line": 82,
+          "start_line": 91,
+          "end_line": 91,
           "lines": 1,
           "words": 2,
           "heading": "## 4. CODEOWNERS-Reviews erzwingen"
         },
         {
           "index": 22,
-          "start_line": 84,
-          "end_line": 87,
+          "start_line": 93,
+          "end_line": 96,
           "lines": 4,
           "words": 22,
           "heading": "1. Settings → Branches (oder Rulesets) → Regel für `main` → **Edit**"
         },
         {
           "index": 23,
-          "start_line": 89,
-          "end_line": 90,
+          "start_line": 98,
+          "end_line": 99,
           "lines": 2,
           "words": 18,
           "heading": "**Verifizierung:** Ein Test-PR mit Änderungen in `/src/compliance/` zeigt den"
         },
         {
           "index": 24,
-          "start_line": 92,
-          "end_line": 92,
+          "start_line": 101,
+          "end_line": 101,
           "lines": 1,
           "words": 4,
           "heading": "**Lokale Validierung der CODEOWNERS-Datei:**"
         },
         {
           "index": 25,
-          "start_line": 94,
-          "end_line": 98,
+          "start_line": 103,
+          "end_line": 107,
           "lines": 5,
           "words": 24,
           "heading": "```bash"
         },
         {
           "index": 26,
-          "start_line": 100,
-          "end_line": 102,
+          "start_line": 109,
+          "end_line": 111,
           "lines": 3,
           "words": 9,
           "heading": "# Oder lokal per Validator"
         },
         {
           "index": 27,
-          "start_line": 104,
-          "end_line": 104,
+          "start_line": 113,
+          "end_line": 113,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
           "index": 28,
-          "start_line": 106,
-          "end_line": 106,
+          "start_line": 115,
+          "end_line": 115,
           "lines": 1,
           "words": 7,
           "heading": "## 5. Signed Commits (Voraussetzung für \"Require signed commits\")"
         },
         {
           "index": 29,
-          "start_line": 108,
-          "end_line": 113,
+          "start_line": 117,
+          "end_line": 122,
           "lines": 6,
           "words": 25,
           "heading": "```bash"
         },
         {
           "index": 30,
-          "start_line": 115,
-          "end_line": 118,
+          "start_line": 124,
+          "end_line": 127,
           "lines": 4,
           "words": 26,
           "heading": "Danach den öffentlichen SSH-Schlüssel unter"
