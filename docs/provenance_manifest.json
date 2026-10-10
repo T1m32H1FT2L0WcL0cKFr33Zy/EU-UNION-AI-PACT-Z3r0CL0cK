@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-CDC3D2EDFB29",
-  "merkle_root": "cdc3d2edfb294bfa4ba2131d9abd3cc5046bfcaa9166cfd0a65a6a41f54e82bf",
+  "production_id": "EUU-DP-20261010-506EC0A36D1C",
+  "merkle_root": "506ec0a36d1cce40f9fa203fbd13c9a3c13a0059eb98f1fae5acd1c42b6a3590",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -39,23 +39,18 @@
     },
     {
       "path": ".github/CODEOWNERS",
-      "bytes": 6117,
-      "sha256": "f4d518d97678f7f7e9074761ff18980365b9baebeccaa39dab0a730a89bca219"
+      "bytes": 3326,
+      "sha256": "946b3c6e7303695c1adc84ea74605062a40f3868aa7ef3a4c716f019af942554"
     },
     {
       "path": ".github/workflows/quality-gate.yml",
-      "bytes": 4283,
-      "sha256": "ec3c7920274c2015754d61fad5308f9bde7a47916349f641c5061d9042129766"
+      "bytes": 5373,
+      "sha256": "65543b29fd2074a1e9da19ef5f1a2d1a388063decf3c80c313e220d8831a5994"
     },
     {
       "path": ".gitignore",
       "bytes": 418,
       "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c"
-    },
-    {
-      "path": ".pre-commit-config.yaml",
-      "bytes": 1483,
-      "sha256": "5b4434533c4efb218f0a9755d1eaa0279e756637ecb1ee7fb9ea1329256cb555"
     },
     {
       "path": "<3LICENSE",
@@ -69,18 +64,18 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 13920,
-      "sha256": "03310dd0f78ee03a097bfc5f2e044116792449738883637750c7c433a99fb44e"
+      "bytes": 14624,
+      "sha256": "3df27ef46e1bd13ba94999039f4e7acfe042dc5f94ed82e40cee4ca740f19f2d"
     },
     {
       "path": "PATENT.md",
-      "bytes": 3212,
-      "sha256": "b6730aba68f1e00515d16d5c04ea78aa6c8b51b1783ac0e3a519cdc593e7d5c5"
+      "bytes": 600,
+      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6"
     },
     {
       "path": "README.md",
-      "bytes": 88198,
-      "sha256": "0f86c02ddd856b535317fd549d1b593cd59f7aaa41d1491071b1e0badf4de991"
+      "bytes": 88014,
+      "sha256": "1b8e3b143160c7bc5f17d91d253704ea9c6dcb4c79e0b74aa8f089839d173868"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47408,9 +47403,19 @@
       "sha256": "51b3fd8a19f3f26c3d6bb1117bf8ca060cf2e7d03ba0d4457b22154f200755fa"
     },
     {
+      "path": "docs/GITHUB_BRANCH_PROTECTION.md",
+      "bytes": 4752,
+      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e"
+    },
+    {
+      "path": "docs/GITHUB_SETTINGS_PLAYBOOK.md",
+      "bytes": 247959,
+      "sha256": "ac9648b24c39e768edda0b577ce26d2e4fe46ca87bdabe6df09ccab332fcbc27"
+    },
+    {
       "path": "docs/INDEX.md",
-      "bytes": 1672698,
-      "sha256": "51781a26d9a34f87e22dd4f6dd035d3644157eb7c14760ad2e58f8ec069723e8"
+      "bytes": 1674302,
+      "sha256": "d9fbcf2e30108bd9fadaa7bce20785ba27acca669dd862ea89ca775d5ef875b5"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47533,9 +47538,84 @@
       "sha256": "78e5c1dc9ce8179760380bb0d5a9c0404702d15327e27da7ad8d51a46650b5ac"
     },
     {
+      "path": "docs/github/01-uebersicht-branchen-commits-prs-archives.md",
+      "bytes": 3773,
+      "sha256": "5f68abf31ce74fa4253bd044cde51c570e86007a9b53b0217f9159070d37c803"
+    },
+    {
+      "path": "docs/github/02-branch-protection-rules.md",
+      "bytes": 12700,
+      "sha256": "b429dedcb4a105275ba64cb49ffde17dbe7d278370a0fb0f390524072621d030"
+    },
+    {
+      "path": "docs/github/03-codeowners-monorepo-hooks.md",
+      "bytes": 21870,
+      "sha256": "908eb733f9f74f87bee591f0d769fab306e3b9fd2810411af7e2d9eee0cd47eb"
+    },
+    {
+      "path": "docs/github/04-releases-commitlint-changesets.md",
+      "bytes": 15633,
+      "sha256": "06be88214129bf4571eefae2fed699f629637d4c0989a084d465dbb0edf335ea"
+    },
+    {
+      "path": "docs/github/05-ip-patent-schutz.md",
+      "bytes": 43802,
+      "sha256": "e331dbcf030b9c49ad1009e889421965e472dc951d0f35b3fc370ef84d73b902"
+    },
+    {
+      "path": "docs/github/06-supply-chain-security.md",
+      "bytes": 7220,
+      "sha256": "9f47c1915aae2eb8080c682c1240ae1f070923d2a095b64161784b18d2266fae"
+    },
+    {
+      "path": "docs/github/07-lightning-power-button.md",
+      "bytes": 31837,
+      "sha256": "41fd8928a38cf9293ccb3371a669dc025aab9382dc5695b37eaae9d3f84a1d7e"
+    },
+    {
+      "path": "docs/github/08-readme-design-module.md",
+      "bytes": 22805,
+      "sha256": "1a4e78f1caa95e6b4c025e186b4fb74358cb9f9e7883758ef2dbd86e3b4f23fd"
+    },
+    {
+      "path": "docs/github/09-treemap-visualisierung.md",
+      "bytes": 9458,
+      "sha256": "947be47ac3de6f85a557abe44e041e154b2b4b0b4b660bbb8f17962c931eaa90"
+    },
+    {
+      "path": "docs/github/10-tooling-thunder-spotlight.md",
+      "bytes": 14456,
+      "sha256": "e0b4eb68d4e161e89baf7686b69017f189d23b3b102134ee5cffe0b3d1ac1422"
+    },
+    {
+      "path": "docs/github/11-governance-proprietary-clearance.md",
+      "bytes": 19920,
+      "sha256": "192ef7b5b96572df48bb289e0655e23c377aaccdc9f29fbcde4793aa09a8ea8b"
+    },
+    {
+      "path": "docs/github/12-xray-layer-inspector.md",
+      "bytes": 6859,
+      "sha256": "9f95809f507db00337fb70f65134c3b459c19ee2fb3941a9ce74647eb8099ec3"
+    },
+    {
+      "path": "docs/github/13-infrastructure-edge-layers.md",
+      "bytes": 28434,
+      "sha256": "9247e0fcecb072ce4a6f545d8d0d111712244ab43b0215c399f3245d0066db5f"
+    },
+    {
+      "path": "docs/github/14-archiv-audit-sovereign.md",
+      "bytes": 33870,
+      "sha256": "5ef09fc2c0e58cdc76474e30a449dc1e4ad8357a60392f67ce088531df0736dd"
+    },
+    {
+      "path": "docs/github/README.md",
+      "bytes": 6077,
+      "sha256": "75f45b5401d7a93f1172b5c80c46a35df37b329ea023a7e57a59331c0c72f64c"
+    },
+    {
       "path": "docs/index.json",
-      "bytes": 73403305,
-      "sha256": "afd6d0d1d706492f9b13a0d6b8b81bbb0ebd10d6e1c9f29d20b1462f1578e2fa"
+      "bytes": 74129506,
+      "sha256": "7c18236312edaca3087bdca85718db65d34b727bbfdd35801fd5fa8a0d16aebb"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48656,11 +48736,6 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
-    },
-    {
-      "path": "sbom.json",
-      "bytes": 106566,
-      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
     },
     {
       "path": "scripts/render_xgraph_video.py",

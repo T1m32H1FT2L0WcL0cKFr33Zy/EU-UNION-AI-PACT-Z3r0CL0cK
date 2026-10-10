@@ -10,7 +10,7 @@
 [![EU AI Act](https://img.shields.io/badge/EU_AI_Act-Compliant-green.svg)](https://artificialintelligenceact.eu/)
 [![DSA](https://img.shields.io/badge/DSA-Compliant-green.svg)](https://digital-strategy.ec.europa.eu/policies/digital-services-act-package)
 [![DORA](https://img.shields.io/badge/DORA-Compliant-green.svg)](https://www.eba.europa.eu/)
-[![License](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](./LICENSE)
+[![License](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](LICENSE)
 
 <div align="center">
 
@@ -1913,10 +1913,7 @@ EU-UNION-AI-PACT-Z3r0CL0cK/
 
 ## Lizenz
 
-Dieses Projekt ist unter der **European Union Public Licence v. 1.2 (EUPL-1.2)**
-lizenziert. Siehe [`LICENSE`](./LICENSE) für den vollständigen Lizenztext und
-[`PATENT.md`](./PATENT.md) für den IP-/Patent-Hinweis. Die Abhängigkeiten sind
-in der maschinenlesbaren [CycloneDX SBOM](./sbom.json) erfasst.
+Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice und [`sbom.json`](sbom.json) für die maschinenlesbare CycloneDX Software-Bill-of-Materials (SBOM).
 
 ## Kontakt
 
