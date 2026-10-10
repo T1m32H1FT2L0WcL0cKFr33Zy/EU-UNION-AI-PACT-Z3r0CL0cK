@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 9984,
+  "files": 9983,
   "binary_files": 5535,
-  "lines": 1912496,
-  "code_lines": 1573687,
+  "lines": 1908846,
+  "code_lines": 1570037,
   "blank_lines": 338809,
-  "blocks": 309242,
-  "words": 19039197,
-  "characters": 261425369,
-  "bytes": 971656851,
+  "blocks": 309241,
+  "words": 19031953,
+  "characters": 261318708,
+  "bytes": 971550189,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,11 +19,11 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 268,
-      "lines": 151124,
-      "blocks": 11219,
-      "words": 672165,
-      "bytes": 8610188
+      "files": 267,
+      "lines": 147474,
+      "blocks": 11218,
+      "words": 664921,
+      "bytes": 8503526
     },
     "documentation": {
       "files": 84,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 527,
-      "lines": 440001,
-      "blocks": 642,
-      "words": 2646447,
-      "bytes": 31539833
+      "files": 526,
+      "lines": 436351,
+      "blocks": 641,
+      "words": 2639213,
+      "bytes": 31433267
     },
     ".txt": {
       "files": 152,
@@ -150,8 +150,8 @@
       "files": 908,
       "lines": 307828,
       "blocks": 84769,
-      "words": 1635828,
-      "bytes": 15742685
+      "words": 1635818,
+      "bytes": 15742589
     },
     ".py": {
       "files": 1218,
@@ -815,7 +815,7 @@
   "top_words": [
     [
       "types",
-      441195
+      441193
     ],
     [
       "alpha",
@@ -823,7 +823,7 @@
     ],
     [
       "https",
-      279882
+      279575
     ],
     [
       "canary",
@@ -831,7 +831,7 @@
     ],
     [
       "next",
-      225695
+      225694
     ],
     [
       "typescript-eslint",
@@ -843,7 +843,7 @@
     ],
     [
       "org",
-      159815
+      159786
     ],
     [
       "null",
@@ -851,7 +851,7 @@
     ],
     [
       "registry",
-      90122
+      90121
     ],
     [
       "npmjs",
@@ -867,11 +867,11 @@
     ],
     [
       "version",
-      73287
+      73200
     ],
     [
       "com",
-      72833
+      72614
     ],
     [
       "integrity",
@@ -883,11 +883,11 @@
     ],
     [
       "name",
-      67098
+      66992
     ],
     [
       "url",
-      66262
+      65952
     ],
     [
       "dist",
@@ -899,11 +899,11 @@
     ],
     [
       "dependencies",
-      59474
+      59473
     ],
     [
       "class",
-      57576
+      57575
     ],
     [
       "eslint",
@@ -911,7 +911,7 @@
     ],
     [
       "optional",
-      56897
+      56896
     ],
     [
       "node",
@@ -927,7 +927,7 @@
     ],
     [
       "www",
-      53651
+      53644
     ],
     [
       "sig",
@@ -939,7 +939,7 @@
     ],
     [
       "tarball",
-      53306
+      53305
     ],
     [
       "keyid",
@@ -983,11 +983,11 @@
     ],
     [
       "mit",
-      48249
+      48209
     ],
     [
       "für",
-      47599
+      47598
     ],
     [
       "debug",
@@ -1003,11 +1003,11 @@
     ],
     [
       "parser",
-      44091
+      44086
     ],
     [
       "code",
-      43764
+      43752
     ],
     [
       "attestations",
@@ -1026,12 +1026,12 @@
       37982
     ],
     [
-      "github",
-      37411
-    ],
-    [
       "ist",
       37298
+    ],
+    [
+      "github",
+      37218
     ],
     [
       "taskr",
@@ -1039,7 +1039,7 @@
     ],
     [
       "type",
-      36449
+      36050
     ],
     [
       "react",
@@ -3508,15 +3508,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 89549,
+      "bytes": 89453,
       "lines": 1951,
       "code_lines": 1584,
       "blank_lines": 367,
       "blocks": 368,
-      "words": 7468,
-      "unique_words": 2416,
-      "characters": 83166,
-      "sha256": "6c68cdabe98acdd5144b3b4d7c294b6033a5b4b7de13b1e8f992258a6c748942",
+      "words": 7458,
+      "unique_words": 2412,
+      "characters": 83071,
+      "sha256": "45b5db0f2d26710a21d9a7f8fa5a771010196542198ab21df1610c2bc5b0bdbe",
       "binary": false,
       "block_index": [
         {
@@ -6428,8 +6428,8 @@
           "start_line": 1941,
           "end_line": 1941,
           "lines": 1,
-          "words": 26,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
+          "words": 16,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice"
         },
         {
           "index": 365,
@@ -2601444,31 +2601444,6 @@
           "lines": 792,
           "words": 3934,
           "heading": "["
-        }
-      ]
-    },
-    {
-      "path": "sbom.json",
-      "category": "root",
-      "suffix": ".json",
-      "bytes": 106566,
-      "lines": 3650,
-      "code_lines": 3650,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 7234,
-      "unique_words": 621,
-      "characters": 106566,
-      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 3650,
-          "lines": 3650,
-          "words": 7234,
-          "heading": "{"
         }
       ]
     },
