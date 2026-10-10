@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Extract text from user attachments into research/external/.
 
 This tool unpacks the provided HTML/PDF/TXT sources so they can be analyzed

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Default audit rules mirroring the document framework's criteria (A1–A10).
 
 Structural rules run in-process and need no subprocesses; ``slow_rules``

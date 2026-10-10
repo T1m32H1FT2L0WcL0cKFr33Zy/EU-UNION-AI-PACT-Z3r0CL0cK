@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Pre-Boot Validation Pipeline — "No-Boot-Until-Validated".
 
 Implements the Dock Validation Matrix from the concept: a BOOT CONTRACT

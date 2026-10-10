@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Security close layer: identity (OIDC) + edge TLS + policy anchor.
 # Included from ../docker-compose.yml. Best-practice defaults:
 # - everything localhost-only (widen deliberately behind TLS)

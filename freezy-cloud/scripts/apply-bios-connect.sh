@@ -1,4 +1,11 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Apply the FreeZy BIOS/UEFI connect layer remotely via Redfish.
 # Requires: REDFISH_HOST, REDFISH_USER, REDFISH_PASS in env (.env)
 #   ./apply-bios-connect.sh check   # read current BIOS connect values

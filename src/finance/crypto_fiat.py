@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """:mod:`finance.crypto_fiat` — Crypto-Fiat Transformation.
 
 Implements the 9-step Asset-Driven Liquidity Network flow from the

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 # Traefik dynamic config — security close layer front door.
 # Fill in certs/ (tls.crt/tls.key) before enabling websecure routes.
 tls:

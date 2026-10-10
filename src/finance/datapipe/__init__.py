@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Finance Datapipe — the *Atomic Code Projector* pipeline.
 
 Registry-driven ingestion, atomic code inspection, ping-resonance ledger,

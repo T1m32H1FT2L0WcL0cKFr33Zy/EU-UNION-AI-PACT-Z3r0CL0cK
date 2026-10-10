@@ -1,6 +1,6 @@
 {
   "anchor_version": 1,
-  "created_on": "2026-10-09",
+  "created_on": "2026-10-10",
   "created_by": "tools/anchor_check.py --generate (approved core change)",
   "algorithm": "sha256/domain-separated-binary-merkle (iholylac:core-leaf:/iholylac:core-node:)",
   "specification": "docs/veredelung/REFERENCE_ANCHOR.md",
@@ -19,7 +19,7 @@
     "src/mesh/tool_registry.py",
     "tools/provenance.py"
   ],
-  "core_merkle_root": "a6fc112638f0577030023db8dd0f63b8816e58b3ee62b1992e94b8bb468f5d8b",
+  "core_merkle_root": "ae19e644533d2ada0e603b88bf8a03536ece2708c136dfe56812d4ff84ae6fb7",
   "files": [
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -33,58 +33,58 @@
     },
     {
       "path": "src/compliance/__init__.py",
-      "bytes": 153,
-      "sha256": "42590e5e0b2bc2f6a75e82005ee5da380752bdac71c9b608ff95cbc5b2399aab"
+      "bytes": 506,
+      "sha256": "7afb2499182f3530a984ebb88cf8504f25ab8cb31d8cf553576794119437bff8"
     },
     {
       "path": "src/compliance/compliance_alert.py",
-      "bytes": 1607,
-      "sha256": "a46f42b879e1eb63a18e1c76b1f6a3cce5d3ce6b4ab877337e24f229bf190b29"
+      "bytes": 1960,
+      "sha256": "cfa5cf958d2d6321a58482ba627d0409d89492d4b4f44c41c39c37b128297f13"
     },
     {
       "path": "src/compliance/compliance_engine.py",
-      "bytes": 4086,
-      "sha256": "e3414269c30c30517027e832c46eb465e71a34cd392ae65a7d2877d7de6d8da5"
+      "bytes": 4439,
+      "sha256": "68f3370b359a0243acd5d0ee64414d5012359cf80cba555797d635621a8822f0"
     },
     {
       "path": "src/compliance/eu_act_check.py",
-      "bytes": 4522,
-      "sha256": "205e08d14d7b36d287ec86803db0a013f8bfc85593cb5513439a4c0a8f1bd331"
+      "bytes": 4861,
+      "sha256": "6916741914a8d67032cd1fb4a0d6ece1f8c2efff23c9ba39d7ca9f5670972f12"
     },
     {
       "path": "src/mesh/__init__.py",
-      "bytes": 203,
-      "sha256": "63c7eebf624d719dea9ddf9e9dd93d362d22413e04b007462b7628fd6c123b02"
+      "bytes": 556,
+      "sha256": "4b9f2699acebdfed3b85b1eb4b8d1064c974cdcc83d776f8f579fb0a1bd2303a"
     },
     {
       "path": "src/mesh/control_plane.py",
-      "bytes": 3372,
-      "sha256": "71050b604709bb67482adf1ef1ad3709957a935cdbab81bd815527f205bf170e"
+      "bytes": 3725,
+      "sha256": "65f8202eb75a88ea42873a8b1acd8d1e9c2802aac92cc091b2ba2fee4329f658"
     },
     {
       "path": "src/mesh/explainability_ledger.py",
-      "bytes": 1984,
-      "sha256": "c2023e123e0a266f49d618e900d79dc45154e772e0f015241265bbf779f2c9aa"
+      "bytes": 2337,
+      "sha256": "c674601533b868803f484d656a4be516df0b8e24ffe5434d14d7083a51a47ef1"
     },
     {
       "path": "src/mesh/identity.py",
-      "bytes": 1411,
-      "sha256": "99878ca3ecc3d773ac03784da8931a7d63fbfa5e5958afce218d036624d91de9"
+      "bytes": 1764,
+      "sha256": "802e642886bd94888ac58e2eb5f5cc9ed5f6d9f16dcecc423b5a1f51d5bb0817"
     },
     {
       "path": "src/mesh/policy_engine.py",
-      "bytes": 2212,
-      "sha256": "fcf33aafa1d8be5d0c715011073832fc9f57e82a6424cdd3b3e69886145052b3"
+      "bytes": 2565,
+      "sha256": "7cedc5a35d7597cfd24e0aaa0975df251551f56152c22f563789781e47e85a62"
     },
     {
       "path": "src/mesh/tool_registry.py",
-      "bytes": 1227,
-      "sha256": "b91d5b8d9b8def52301e620dbce0d2496063f0a78077c302ee89e60383e6ee92"
+      "bytes": 1580,
+      "sha256": "e5bdfebf48e5361b2f66851716e568913dfc7913b876913a5863a0bd64ab3314"
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 12262,
-      "sha256": "81853b538c76826e5368510145a43947a3758ce7e4ac9eea57bf233df252281c"
+      "bytes": 12396,
+      "sha256": "bc8ef93b01d4d2dca1ee79a88bf7bb9dc44115913b37ed2db2604c8941b8175f"
     }
   ]
 }

@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """End-to-end function-proof: generate, write, re-parse and validate all
 Tinkerbell artifacts, dry-run the tink CLI, probe local tool availability,
 notify, and emit PROOF.md + proof.json evidence."""

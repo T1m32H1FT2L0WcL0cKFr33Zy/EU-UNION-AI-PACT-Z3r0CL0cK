@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Six-Layer Chain of Custody (L0 Bare-Metal → L6 Governance & Policy).
 
 Integritätskette mit Hash-Kette über alle Schichten, Verifikationsprotokollen

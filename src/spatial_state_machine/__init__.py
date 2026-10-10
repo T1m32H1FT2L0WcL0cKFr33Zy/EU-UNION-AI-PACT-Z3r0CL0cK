@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Spatial State Machine für physisch-digitale Assets.
 
 Maybe-Prinzip: MAYBE (Pending/Unverified) → APPROVED (Released/Cleared,

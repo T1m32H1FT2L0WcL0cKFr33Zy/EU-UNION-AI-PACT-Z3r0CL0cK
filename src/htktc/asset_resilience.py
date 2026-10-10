@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """RWA asset resilience: tokenised compute, coverage ratios, kill-switch.
 
 Hardware capacities (GPU/CPU/RAM) are represented as ERC-1155-style token

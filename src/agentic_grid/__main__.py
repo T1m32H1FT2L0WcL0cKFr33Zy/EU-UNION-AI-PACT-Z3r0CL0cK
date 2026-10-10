@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """CLI: ``python -m agentic_grid <command>``.
 
 run        full masterplan (stubs -> tests -> fix -> flow -> discovery -> index), writes evidence

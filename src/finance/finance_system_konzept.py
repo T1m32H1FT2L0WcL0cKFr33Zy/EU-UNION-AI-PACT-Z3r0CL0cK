@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# Patent & IP Protected Technology.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 """Finance System Konzept — structured model of the 26.06.2026 concept.
 
 Mirrors the ``Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html``
