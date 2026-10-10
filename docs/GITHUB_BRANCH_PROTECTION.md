@@ -23,7 +23,7 @@
 | Require a pull request before merging | ✅ aktiv |
 | Require approvals | `1` (mindestens) |
 | Dismiss stale pull request approvals when new commits are pushed | ✅ aktiv |
-| Require status checks to pass before merging | ✅ aktiv → `Quality gate (per PR / push)` |
+| Require status checks to pass before merging | ✅ aktiv → `Quality Gate: All Checks Passed` |
 | Require branches to be up to date before merging | ✅ aktiv (optional) |
 | Block force pushes | ✅ aktiv |
 | Require signed commits | ✅ aktiv (optional, empfohlen) |
@@ -31,13 +31,21 @@
 
 **Verifizierung:** Ein direkter Push auf `main` schlägt mit
 `protected branch hook declined` fehl. Ein PR wird erst freigegeben, wenn der
-Status Check `Quality gate (per PR / push)` erfolgreich durchgelaufen ist.
+Status Check `Quality Gate: All Checks Passed` erfolgreich durchgelaufen ist.
 
 > **Voraussetzung für Status Checks:** Der Workflow
 > `.github/workflows/quality-gate.yml` muss mindestens einmal erfolgreich
 > ausgeführt worden sein, damit der Job-Name in den Einstellungen wählbar ist.
-> Der Job `Quality gate (per PR / push)` ist der zu erzwingende Check; der
-> Sammel-Job `Quality Gate: All Checks Passed` bündelt alle Checks zusätzlich.
+>
+> **Wichtiger Hinweis (Matrix):** Der Job `Quality gate (per PR / push)` läuft
+> als **Python-Matrix** (3.10 / 3.11 / 3.12) und erzeugt damit **drei**
+> separate Check-Runs (`… (3.10)`, `… (3.11)`, `… (3.12)`). In der Branch
+> Protection ist daher **nicht** der Matrix-Job einzutragen, sondern der
+> **Sammel-Job `Quality Gate: All Checks Passed`**. Er aggregiert das Ergebnis
+> aller Matrix-Beine zu **einem** Check und schlägt fehl, sobald **ein**
+> Python-Version-Bein fehlschlägt. So muss die Protection Rule nicht pro
+> Matrix-Parameter gepflegt werden (Methode 1, siehe
+> `docs/GITHUB_SETTINGS_PLAYBOOK.md`).
 
 ---
 
@@ -47,9 +55,9 @@ Anstatt jeden Branch einzeln zu schützen, Regeln nach Namensmustern:
 
 | Ruleset | Target branches (Include by pattern) | Status Checks | Bypass list |
 | --- | --- | --- | --- |
-| `Feature Branches` | `feature/*`, `feat/*` | `Quality gate (per PR / push)` | — |
+| `Feature Branches` | `feature/*`, `feat/*` | `Quality Gate: All Checks Passed` | — |
 | `Release Branches` | `release/v*` | `Release gate (full-tree verification)` | `@EU-UNION-AI-PACT` |
-| `Hotfixes` | `hotfix/*` | `Quality gate (per PR / push)` | — |
+| `Hotfixes` | `hotfix/*` | `Quality Gate: All Checks Passed` | — |
 
 **Beispiel `release/*`:**
 
@@ -64,8 +72,9 @@ Anstatt jeden Branch einzeln zu schützen, Regeln nach Namensmustern:
 
 Der Workflow `.github/workflows/quality-gate.yml` enthält:
 
-- `Quality gate (per PR / push)` — läuft bei jedem Push/PR (Snapshot-unabhängig:
-  Anchor, EU AI Act, Ruff, Mypy, Tests, Decouple Check)
+- `Quality gate (per PR / push)` — läuft bei jedem Push/PR als **Python-Matrix**
+  (3.10 / 3.11 / 3.12, Snapshot-unabhängig: Anchor, EU AI Act, Ruff, Mypy,
+  Tests, Decouple Check)
 - `Release gate (full-tree verification)` — läuft bei `workflow_dispatch` oder
   Tag-Push (`v*`); regeneriert Index + Provenance und verifiziert den ganzen Baum
 - `Quality Gate: All Checks Passed` — **Sammel-Job** für die Branch Protection
