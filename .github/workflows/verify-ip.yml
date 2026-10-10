@@ -49,6 +49,9 @@ jobs:
 
       - name: Generate Sigstore Build Attestation (IP Proof)
         if: github.event_name == 'push'
+        # Best-effort: attestations require a paid GitHub plan or a public repo.
+        # Non-blocking so the IP header checks remain the gate.
+        continue-on-error: true
         uses: actions/attest-build-provenance@v1
         with:
           subject-path: 'ip-manifest.json'

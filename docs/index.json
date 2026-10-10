@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10031,
   "binary_files": 5542,
-  "lines": 1920184,
-  "code_lines": 1579870,
+  "lines": 1920193,
+  "code_lines": 1579879,
   "blank_lines": 340314,
   "blocks": 310542,
-  "words": 19068623,
-  "characters": 261762666,
-  "bytes": 972049052,
+  "words": 19068676,
+  "characters": 261763182,
+  "bytes": 972049568,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 314,
-      "lines": 153881,
+      "lines": 153890,
       "blocks": 11449,
-      "words": 680943,
-      "bytes": 8769744
+      "words": 680996,
+      "bytes": 8770260
     },
     "documentation": {
       "files": 85,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4668,
+      "lines": 4677,
       "blocks": 558,
-      "words": 13070,
-      "bytes": 146219
+      "words": 13123,
+      "bytes": 146735
     },
     ".toml": {
       "files": 85,
@@ -870,7 +870,7 @@
     ],
     [
       "true",
-      73416
+      73420
     ],
     [
       "version",
@@ -1018,7 +1018,7 @@
     ],
     [
       "attestations",
-      41794
+      41798
     ],
     [
       "provenance",
@@ -1034,7 +1034,7 @@
     ],
     [
       "github",
-      37590
+      37594
     ],
     [
       "ist",
@@ -2239,15 +2239,15 @@
       "path": ".github/workflows/government-secure.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1518,
-      "lines": 51,
-      "code_lines": 41,
+      "bytes": 1631,
+      "lines": 53,
+      "code_lines": 43,
       "blank_lines": 10,
       "blocks": 10,
-      "words": 120,
-      "unique_words": 76,
-      "characters": 1491,
-      "sha256": "097edc3f927eb7f799f402e8f65a80871ada13f806b67a029523f55503206e87",
+      "words": 131,
+      "unique_words": 84,
+      "characters": 1604,
+      "sha256": "992bad9437c3cffe3d859155dc19ad07a6f2dd985326853aa4c71e39f762563c",
       "binary": false,
       "block_index": [
         {
@@ -2325,9 +2325,9 @@
         {
           "index": 10,
           "start_line": 46,
-          "end_line": 50,
-          "lines": 5,
-          "words": 19,
+          "end_line": 52,
+          "lines": 7,
+          "words": 30,
           "heading": "- name: 🏛️ Generate eIDAS Sovereign Timestamp & Build Attestation"
         }
       ]
@@ -2336,15 +2336,15 @@
       "path": ".github/workflows/ip-certification.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 2671,
-      "lines": 72,
-      "code_lines": 58,
+      "bytes": 2784,
+      "lines": 74,
+      "code_lines": 60,
       "blank_lines": 14,
       "blocks": 14,
-      "words": 251,
-      "unique_words": 128,
-      "characters": 2641,
-      "sha256": "4e930422e4bcb0d06d719686d9b5c50f2afe923a0c5a47ba438d84125b99172c",
+      "words": 262,
+      "unique_words": 136,
+      "characters": 2754,
+      "sha256": "6f33da2e472e3fddd7ccd09bd0617c4b0ea8b22aa4a0f014f22240dc90d6594f",
       "binary": false,
       "block_index": [
         {
@@ -2422,39 +2422,39 @@
         {
           "index": 10,
           "start_line": 51,
-          "end_line": 56,
-          "lines": 6,
-          "words": 24,
+          "end_line": 58,
+          "lines": 8,
+          "words": 35,
           "heading": "# 2. PROVENANCE: Sigstore Build Attestation erzeugen"
         },
         {
           "index": 11,
-          "start_line": 58,
-          "end_line": 62,
+          "start_line": 60,
+          "end_line": 64,
           "lines": 5,
           "words": 27,
           "heading": "# 3. eIDAS RFC 3161 TIMESTAMPING: Erzeugt unveränderlichen Prior Art Zeitstempel"
         },
         {
           "index": 12,
-          "start_line": 64,
-          "end_line": 65,
+          "start_line": 66,
+          "end_line": 67,
           "lines": 2,
           "words": 8,
           "heading": "COMMIT_HASH=$(git rev-parse HEAD)"
         },
         {
           "index": 13,
-          "start_line": 67,
-          "end_line": 68,
+          "start_line": 69,
+          "end_line": 70,
           "lines": 2,
           "words": 24,
           "heading": "# Hash des Commits vorbereiten für RFC 3161 Time-Stamp Authority (TSA) Query"
         },
         {
           "index": 14,
-          "start_line": 70,
-          "end_line": 71,
+          "start_line": 72,
+          "end_line": 73,
           "lines": 2,
           "words": 17,
           "heading": "echo \"✅ eIDAS Timestamp Request (TSQ) für Geistiges Eigentum erstellt.\""
@@ -2845,15 +2845,15 @@
       "path": ".github/workflows/thunder.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1755,
-      "lines": 54,
-      "code_lines": 45,
+      "bytes": 1868,
+      "lines": 56,
+      "code_lines": 47,
       "blank_lines": 9,
       "blocks": 9,
-      "words": 144,
-      "unique_words": 69,
-      "characters": 1735,
-      "sha256": "67945567dbbfe97d27e3c93061abf6b87a1b7e6ea9cf6a1a44ed34cd9fc9c509",
+      "words": 155,
+      "unique_words": 75,
+      "characters": 1848,
+      "sha256": "5f99451856e416cbea84f8c2d30b65b7596c3301a867ca6eb4247a064354fc29",
       "binary": false,
       "block_index": [
         {
@@ -2923,9 +2923,9 @@
         {
           "index": 9,
           "start_line": 49,
-          "end_line": 53,
-          "lines": 5,
-          "words": 23,
+          "end_line": 55,
+          "lines": 7,
+          "words": 34,
           "heading": "- name: Generate Build Attestation (IP Certificate)"
         }
       ]
@@ -3104,15 +3104,15 @@
       "path": ".github/workflows/verify-ip.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1662,
-      "lines": 55,
-      "code_lines": 45,
+      "bytes": 1839,
+      "lines": 58,
+      "code_lines": 48,
       "blank_lines": 10,
       "blocks": 10,
-      "words": 158,
-      "unique_words": 80,
-      "characters": 1648,
-      "sha256": "b6b6bc5914fe00b655cda3252a4ff6fcd871e2270ec2d2987b6e7e3a1312a770",
+      "words": 178,
+      "unique_words": 94,
+      "characters": 1825,
+      "sha256": "22dd0526b86716665837e9f0cb022a71be27ea965545b2596bac959d463adca1",
       "binary": false,
       "block_index": [
         {
@@ -3190,9 +3190,9 @@
         {
           "index": 10,
           "start_line": 50,
-          "end_line": 54,
-          "lines": 5,
-          "words": 19,
+          "end_line": 57,
+          "lines": 8,
+          "words": 39,
           "heading": "- name: Generate Sigstore Build Attestation (IP Proof)"
         }
       ]
