@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-94CDC0771484",
-  "merkle_root": "94cdc0771484263cdd52f977d3af60bb35b3d72a72889dfa8b7ca7602dce0857",
+  "production_id": "EUU-DP-20261010-AAC9808AC90D",
+  "merkle_root": "aac9808ac90d50ff279a5e292cc8350e2adea40e23c9294f90f3e266267332a7",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -89,8 +89,8 @@
     },
     {
       "path": ".github/workflows/quality-gate.yml",
-      "bytes": 6103,
-      "sha256": "b68bcc98d0506d7ed322cd64c844167da93a9469c1e9bdc4448387734ef3b57e"
+      "bytes": 5753,
+      "sha256": "d21f4231c3440c0756c789924d360df05f43041ef971faf4dff836177916b4f4"
     },
     {
       "path": ".github/workflows/release-semantic.yml",
@@ -179,13 +179,13 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 599,
-      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751"
+      "bytes": 13955,
+      "sha256": "ac2c97744d02beda09c5a64c4510eac54f0d0282c5fe34fc45f2bc9c6c035532"
     },
     {
       "path": "LICENSE.md",
-      "bytes": 1246,
-      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b"
+      "bytes": 1024,
+      "sha256": "7448bb34dc99a0ca48c4958282db857ca859aebec6a7cd19f505f2c030df1097"
     },
     {
       "path": "NOTICE",
@@ -47579,8 +47579,8 @@
     },
     {
       "path": "docs/GITHUB_BRANCH_PROTECTION.md",
-      "bytes": 5278,
-      "sha256": "c2955ea5e13b9032968213b723e8353114bd4a89bbe180df251ae2884f2457ac"
+      "bytes": 4752,
+      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e"
     },
     {
       "path": "docs/GITHUB_SETTINGS_PLAYBOOK.md",
@@ -47594,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677293,
-      "sha256": "b33e9a41104c60aea5dcd86ffdec6ec2a367d30410e6d7b20810b147155ea8f3"
+      "bytes": 1677375,
+      "sha256": "129a7a4e537391211b7f8f48c64c625b202e2023f5997ad813103ac654059b25"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47794,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74444106,
-      "sha256": "e6c09b7a36b0bb36f322af158a6e708768ce4b071d6546e7caa7836379c73edb"
+      "bytes": 74449517,
+      "sha256": "0001ac5e67027924d9f0f15d20a742dc1e5ca390ef84cfca37dfbff348116410"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48385,7 +48385,7 @@
     {
       "path": "ip-manifest.json",
       "bytes": 1918,
-      "sha256": "ef2d3be4e3f48f9c3193d6312b29263893ac11dd9ecd7b7ef4e9f364c7abbb56"
+      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f"
     },
     {
       "path": "ip-office-mcp-bridge/src/index.ts",
@@ -50161,6 +50161,11 @@
       "path": "website/js/site.js",
       "bytes": 8095,
       "sha256": "a614cea65f680d574eed6b0e9e0c4ccc8f1f56b131c66dd9565942ffb9e74759"
+    },
+    {
+      "path": "website/package-lock.json",
+      "bytes": 39223,
+      "sha256": "f81b353211da00a4b0fc2701e77e00cfc5513250214a6ecc8561d6c3ea0b5f6c"
     },
     {
       "path": "website/package.json",
