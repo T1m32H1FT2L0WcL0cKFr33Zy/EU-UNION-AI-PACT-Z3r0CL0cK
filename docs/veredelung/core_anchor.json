@@ -19,7 +19,7 @@
     "src/mesh/tool_registry.py",
     "tools/provenance.py"
   ],
-  "core_merkle_root": "bbe189b2bcb3ee56fb3cca38453a5d9aaf59dee25e7ae9326d755dfef4274882",
+  "core_merkle_root": "a6fc112638f0577030023db8dd0f63b8816e58b3ee62b1992e94b8bb468f5d8b",
   "files": [
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -48,8 +48,8 @@
     },
     {
       "path": "src/compliance/eu_act_check.py",
-      "bytes": 4508,
-      "sha256": "5c848dac6dcee8c89582c9a5919f12a5bdc4fc032b3bc14369839c2c9b7ac6c8"
+      "bytes": 4522,
+      "sha256": "205e08d14d7b36d287ec86803db0a013f8bfc85593cb5513439a4c0a8f1bd331"
     },
     {
       "path": "src/mesh/__init__.py",
@@ -83,8 +83,8 @@
     },
     {
       "path": "tools/provenance.py",
-      "bytes": 12043,
-      "sha256": "c00da19f3660248f333498ef0ea4c83c2a3673ce46102ef8ae0631919f8ab6bd"
+      "bytes": 12262,
+      "sha256": "81853b538c76826e5368510145a43947a3758ce7e4ac9eea57bf233df252281c"
     }
   ]
 }
