@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10037,
+  "files": 10040,
   "binary_files": 5542,
-  "lines": 1921785,
-  "code_lines": 1581438,
-  "blank_lines": 340347,
-  "blocks": 310581,
-  "words": 19074075,
-  "characters": 261828376,
-  "bytes": 972113911,
+  "lines": 1922187,
+  "code_lines": 1581786,
+  "blank_lines": 340401,
+  "blocks": 310638,
+  "words": 19075547,
+  "characters": 261844120,
+  "bytes": 972129818,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,11 +19,11 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 320,
-      "lines": 155473,
-      "blocks": 11488,
-      "words": 686348,
-      "bytes": 8834077
+      "files": 323,
+      "lines": 155875,
+      "blocks": 11545,
+      "words": 687820,
+      "bytes": 8849984
     },
     "documentation": {
       "files": 85,
@@ -147,11 +147,11 @@
       "bytes": 29607496
     },
     ".md": {
-      "files": 911,
-      "lines": 311269,
-      "blocks": 85972,
-      "words": 1652291,
-      "bytes": 15900523
+      "files": 912,
+      "lines": 311373,
+      "blocks": 85999,
+      "words": 1652755,
+      "bytes": 15905001
     },
     ".py": {
       "files": 1218,
@@ -162,10 +162,10 @@
     },
     "<none>": {
       "files": 598,
-      "lines": 94647,
+      "lines": 94649,
       "blocks": 30884,
-      "words": 9048962,
-      "bytes": 211561297
+      "words": 9048971,
+      "bytes": 211561388
     },
     ".yaml": {
       "files": 52,
@@ -189,18 +189,18 @@
       "bytes": 573507
     },
     ".sh": {
-      "files": 207,
-      "lines": 13924,
-      "blocks": 2215,
-      "words": 45569,
-      "bytes": 453541
+      "files": 208,
+      "lines": 14090,
+      "blocks": 2227,
+      "words": 46182,
+      "bytes": 460144
     },
     ".yml": {
-      "files": 88,
-      "lines": 4795,
-      "blocks": 558,
-      "words": 13588,
-      "bytes": 153063
+      "files": 89,
+      "lines": 4925,
+      "blocks": 576,
+      "words": 13974,
+      "bytes": 157798
     },
     ".toml": {
       "files": 85,
@@ -830,7 +830,7 @@
     ],
     [
       "https",
-      280003
+      280006
     ],
     [
       "canary",
@@ -854,7 +854,7 @@
     ],
     [
       "null",
-      99009
+      99014
     ],
     [
       "registry",
@@ -878,15 +878,15 @@
     ],
     [
       "com",
-      72864
+      72868
     ],
     [
       "integrity",
-      71108
+      71109
     ],
     [
       "name",
-      67256
+      67271
     ],
     [
       "tgz",
@@ -922,7 +922,7 @@
     ],
     [
       "node",
-      56629
+      56630
     ],
     [
       "sha256",
@@ -990,11 +990,11 @@
     ],
     [
       "mit",
-      48417
+      48419
     ],
     [
       "für",
-      47728
+      47731
     ],
     [
       "debug",
@@ -1022,11 +1022,11 @@
     ],
     [
       "provenance",
-      41631
+      41639
     ],
     [
       "ein",
-      40199
+      40207
     ],
     [
       "div",
@@ -1034,11 +1034,11 @@
     ],
     [
       "github",
-      37616
+      37628
     ],
     [
       "ist",
-      37366
+      37373
     ],
     [
       "taskr",
@@ -2151,6 +2151,167 @@
           "lines": 2,
           "words": 6,
           "heading": "# Verhindert Fehlalarme bei Wildcards wie '*'"
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/cross-pipeline.yml",
+      "category": "root",
+      "suffix": ".yml",
+      "bytes": 4735,
+      "lines": 130,
+      "code_lines": 113,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 386,
+      "unique_words": 172,
+      "characters": 4693,
+      "sha256": "9c5ca2c8cd3327a9bbdb9bf6d560c341a469459cb088bae8efcc443a7c0c71ab",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 22,
+          "lines": 22,
+          "words": 112,
+          "heading": "# =============================================================================="
+        },
+        {
+          "index": 2,
+          "start_line": 24,
+          "end_line": 24,
+          "lines": 1,
+          "words": 6,
+          "heading": "name: \"🔗 Cross Pipeline (Settings / Push / Persistent)\""
+        },
+        {
+          "index": 3,
+          "start_line": 26,
+          "end_line": 29,
+          "lines": 4,
+          "words": 5,
+          "heading": "on:"
+        },
+        {
+          "index": 4,
+          "start_line": 31,
+          "end_line": 32,
+          "lines": 2,
+          "words": 3,
+          "heading": "permissions:"
+        },
+        {
+          "index": 5,
+          "start_line": 34,
+          "end_line": 42,
+          "lines": 9,
+          "words": 14,
+          "heading": "jobs:"
+        },
+        {
+          "index": 6,
+          "start_line": 44,
+          "end_line": 47,
+          "lines": 4,
+          "words": 13,
+          "heading": "- name: Validate CODEOWNERS (syntax + files)"
+        },
+        {
+          "index": 7,
+          "start_line": 49,
+          "end_line": 52,
+          "lines": 4,
+          "words": 18,
+          "heading": "- name: Validate LICENSE (EUPL-1.2)"
+        },
+        {
+          "index": 8,
+          "start_line": 54,
+          "end_line": 60,
+          "lines": 7,
+          "words": 32,
+          "heading": "- name: Validate required governance files"
+        },
+        {
+          "index": 9,
+          "start_line": 62,
+          "end_line": 63,
+          "lines": 2,
+          "words": 15,
+          "heading": "- name: Validate commitlint config (syntax)"
+        },
+        {
+          "index": 10,
+          "start_line": 65,
+          "end_line": 76,
+          "lines": 12,
+          "words": 35,
+          "heading": "# ---------------------------------------------------------------------------"
+        },
+        {
+          "index": 11,
+          "start_line": 78,
+          "end_line": 80,
+          "lines": 3,
+          "words": 6,
+          "heading": "- uses: actions/setup-python@v5"
+        },
+        {
+          "index": 12,
+          "start_line": 82,
+          "end_line": 85,
+          "lines": 4,
+          "words": 11,
+          "heading": "- name: Install"
+        },
+        {
+          "index": 13,
+          "start_line": 87,
+          "end_line": 95,
+          "lines": 9,
+          "words": 35,
+          "heading": "- name: 7 Quality Gates"
+        },
+        {
+          "index": 14,
+          "start_line": 97,
+          "end_line": 108,
+          "lines": 12,
+          "words": 31,
+          "heading": "# ---------------------------------------------------------------------------"
+        },
+        {
+          "index": 15,
+          "start_line": 110,
+          "end_line": 112,
+          "lines": 3,
+          "words": 6,
+          "heading": "- uses: actions/setup-python@v5"
+        },
+        {
+          "index": 16,
+          "start_line": 114,
+          "end_line": 117,
+          "lines": 4,
+          "words": 11,
+          "heading": "- name: Install"
+        },
+        {
+          "index": 17,
+          "start_line": 119,
+          "end_line": 120,
+          "lines": 2,
+          "words": 11,
+          "heading": "- name: Verify provenance integrity"
+        },
+        {
+          "index": 18,
+          "start_line": 122,
+          "end_line": 130,
+          "lines": 9,
+          "words": 22,
+          "heading": "- name: Upload persistent backup"
         }
       ]
     },
@@ -3347,23 +3508,23 @@
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 418,
-      "lines": 34,
-      "code_lines": 34,
+      "bytes": 509,
+      "lines": 36,
+      "code_lines": 36,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 47,
-      "unique_words": 39,
-      "characters": 418,
-      "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c",
+      "words": 56,
+      "unique_words": 48,
+      "characters": 509,
+      "sha256": "3e2b00202b814c75b1c267505af1fc039b9351a89885906a58a0e851911b4b64",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 34,
-          "lines": 34,
-          "words": 47,
+          "end_line": 36,
+          "lines": 36,
+          "words": 56,
           "heading": "# Generic secret and credential protection"
         }
       ]
@@ -3716,6 +3877,239 @@
           "lines": 8,
           "words": 37,
           "heading": "```"
+        }
+      ]
+    },
+    {
+      "path": "CROSS_PIPELINE.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 4478,
+      "lines": 104,
+      "code_lines": 78,
+      "blank_lines": 26,
+      "blocks": 27,
+      "words": 464,
+      "unique_words": 231,
+      "characters": 4421,
+      "sha256": "d2d9d51e37e8e56e4bd315780e93191d4de6ae4a2e15fe9559a8156dbf906a62",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# 🔗 Cross Pipeline — 3-Clone-Verbindung (Settings / Push / Persistent)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 19,
+          "heading": "Dieses Repo wird **dreifach geklont**; jeder Clone hat eine eigene Rolle."
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 9,
+          "lines": 4,
+          "words": 8,
+          "heading": "```"
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 2,
+          "heading": "## Die 3 Clones"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 17,
+          "lines": 5,
+          "words": 60,
+          "heading": "| Rolle | Pfad (Default) | Zweck |"
+        },
+        {
+          "index": 6,
+          "start_line": 19,
+          "end_line": 20,
+          "lines": 2,
+          "words": 13,
+          "heading": "> Alle drei Clones zeigen mit `origin` auf"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 22,
+          "lines": 1,
+          "words": 3,
+          "heading": "## Lokale automatische Pipeline"
+        },
+        {
+          "index": 8,
+          "start_line": 24,
+          "end_line": 24,
+          "lines": 1,
+          "words": 4,
+          "heading": "**Skript:** `scripts/cross_pipeline.sh`"
+        },
+        {
+          "index": 9,
+          "start_line": 26,
+          "end_line": 28,
+          "lines": 3,
+          "words": 8,
+          "heading": "```bash"
+        },
+        {
+          "index": 10,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 10,
+          "heading": "# Dry-Run (nichts schreiben/pushen, nur anzeigen):"
+        },
+        {
+          "index": 11,
+          "start_line": 33,
+          "end_line": 38,
+          "lines": 6,
+          "words": 17,
+          "heading": "# Pfade/Branch überschreiben:"
+        },
+        {
+          "index": 12,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 1,
+          "heading": "### Stages"
+        },
+        {
+          "index": 13,
+          "start_line": 42,
+          "end_line": 49,
+          "lines": 8,
+          "words": 70,
+          "heading": "| # | Stage | Aktion |"
+        },
+        {
+          "index": 14,
+          "start_line": 51,
+          "end_line": 52,
+          "lines": 2,
+          "words": 13,
+          "heading": "**Eigenschaften:** idempotent (mehrfaches Ausführen sicher), fail-fast (ein"
+        },
+        {
+          "index": 15,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 3,
+          "heading": "### Die 7 Quality Gates"
+        },
+        {
+          "index": 16,
+          "start_line": 56,
+          "end_line": 62,
+          "lines": 7,
+          "words": 31,
+          "heading": "1. `python tools/anchor_check.py`"
+        },
+        {
+          "index": 17,
+          "start_line": 64,
+          "end_line": 64,
+          "lines": 1,
+          "words": 3,
+          "heading": "## CI-Pipeline (GitHub Actions)"
+        },
+        {
+          "index": 18,
+          "start_line": 66,
+          "end_line": 67,
+          "lines": 2,
+          "words": 11,
+          "heading": "**Workflow:** `.github/workflows/cross-pipeline.yml`"
+        },
+        {
+          "index": 19,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 13,
+          "heading": "Läuft bei jedem **Push nach `main`** und jedem **Pull Request** — mit drei Lanes:"
+        },
+        {
+          "index": 20,
+          "start_line": 71,
+          "end_line": 75,
+          "lines": 5,
+          "words": 46,
+          "heading": "| Lane | Job | Wann | Aktion |"
+        },
+        {
+          "index": 21,
+          "start_line": 77,
+          "end_line": 81,
+          "lines": 5,
+          "words": 37,
+          "heading": "**Die Cross-Verbindung in CI:** `persistent-backup` hängt an"
+        },
+        {
+          "index": 22,
+          "start_line": 83,
+          "end_line": 84,
+          "lines": 2,
+          "words": 18,
+          "heading": "> Die CI-Pipeline **ergänzt** das bestehende `quality-gate.yml` (dort läuft das"
+        },
+        {
+          "index": 23,
+          "start_line": 86,
+          "end_line": 86,
+          "lines": 1,
+          "words": 4,
+          "heading": "## Neue Clones anlegen (einmalig)"
+        },
+        {
+          "index": 24,
+          "start_line": 88,
+          "end_line": 92,
+          "lines": 5,
+          "words": 20,
+          "heading": "```bash"
+        },
+        {
+          "index": 25,
+          "start_line": 94,
+          "end_line": 98,
+          "lines": 5,
+          "words": 19,
+          "heading": "# Persistent-Clone"
+        },
+        {
+          "index": 26,
+          "start_line": 100,
+          "end_line": 100,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Daten-Schutz"
+        },
+        {
+          "index": 27,
+          "start_line": 102,
+          "end_line": 104,
+          "lines": 3,
+          "words": 24,
+          "heading": "Die Pipeline **löscht keine Daten**: der Settings-Sync verwendet kein"
         }
       ]
     },
@@ -2612984,6 +2613378,119 @@
           "lines": 3650,
           "words": 7234,
           "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "scripts/cross_pipeline.sh",
+      "category": "root",
+      "suffix": ".sh",
+      "bytes": 6603,
+      "lines": 166,
+      "code_lines": 155,
+      "blank_lines": 11,
+      "blocks": 12,
+      "words": 613,
+      "unique_words": 246,
+      "characters": 6539,
+      "sha256": "de94579d0b37da4e5ed3bdc7b732af1af207298ec21cbb160fccacdda8880d03",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 36,
+          "lines": 36,
+          "words": 147,
+          "heading": "#!/usr/bin/env bash"
+        },
+        {
+          "index": 2,
+          "start_line": 38,
+          "end_line": 43,
+          "lines": 6,
+          "words": 18,
+          "heading": "# --- Konfiguration -----------------------------------------------------------"
+        },
+        {
+          "index": 3,
+          "start_line": 45,
+          "end_line": 60,
+          "lines": 16,
+          "words": 46,
+          "heading": "# Settings-Layer: Pfade, für die der Settings-Clone die Quelle der Wahrheit ist."
+        },
+        {
+          "index": 4,
+          "start_line": 62,
+          "end_line": 68,
+          "lines": 7,
+          "words": 32,
+          "heading": "# --- Helfer -------------------------------------------------------------------"
+        },
+        {
+          "index": 5,
+          "start_line": 70,
+          "end_line": 77,
+          "lines": 8,
+          "words": 39,
+          "heading": "# --- Stage 0: Preflight -------------------------------------------------------"
+        },
+        {
+          "index": 6,
+          "start_line": 79,
+          "end_line": 107,
+          "lines": 29,
+          "words": 116,
+          "heading": "# --- Stage 1: Settings -> Push ------------------------------------------------"
+        },
+        {
+          "index": 7,
+          "start_line": 109,
+          "end_line": 135,
+          "lines": 27,
+          "words": 92,
+          "heading": "# --- Stage 2: 7 Quality Gates (Push-Clone) -----------------------------------"
+        },
+        {
+          "index": 8,
+          "start_line": 137,
+          "end_line": 144,
+          "lines": 8,
+          "words": 38,
+          "heading": "# --- Stage 3: Regenerate index + provenance ----------------------------------"
+        },
+        {
+          "index": 9,
+          "start_line": 146,
+          "end_line": 153,
+          "lines": 8,
+          "words": 34,
+          "heading": "# --- Stage 4: Push -> origin --------------------------------------------------"
+        },
+        {
+          "index": 10,
+          "start_line": 155,
+          "end_line": 157,
+          "lines": 3,
+          "words": 14,
+          "heading": "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>\""
+        },
+        {
+          "index": 11,
+          "start_line": 159,
+          "end_line": 164,
+          "lines": 6,
+          "words": 31,
+          "heading": "# --- Stage 5: origin -> Persistent (Mirror/Backup) ---------------------------"
+        },
+        {
+          "index": 12,
+          "start_line": 166,
+          "end_line": 166,
+          "lines": 1,
+          "words": 6,
+          "heading": "log \"${C_GREEN}✅ Cross Pipeline abgeschlossen${C_RESET}\""
         }
       ]
     },

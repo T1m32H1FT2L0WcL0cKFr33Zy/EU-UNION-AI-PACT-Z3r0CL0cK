@@ -1,0 +1,130 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
+# Cross Pipeline — drei Lanes: Settings / Push / Persistent.
+#
+#   Lane 1  settings-validate  — validiert den Settings-/Governance-Layer
+#                                (CODEOWNERS, LICENSE, Governance-Dateien).
+#   Lane 2  push-gate          — läuft die 7 Quality Gates (Gatekeeper).
+#   Lane 3  persistent-backup  — nur auf Push nach main, wenn Lane 1+2 grün:
+#                                verifiziert die Provenienz und legt ein
+#                                persistentes Backup-Artefakt an.
+#
+# Die Cross-Verbindung: persistent-backup hängt an settings-validate UND
+# push-gate (needs:). Ein persistentes Snapshot entsteht also nur, wenn der
+# Settings-Layer validiert ist UND alle 7 Gates grün sind.
+#
+# Ergänzt (ersetzt nicht) das bestehende quality-gate.yml — hier zählt die
+# Orchestrierung der drei Lanes zu einem persistenten, verifizierten Stand.
+
+name: "🔗 Cross Pipeline (Settings / Push / Persistent)"
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # Lane 1: Settings-Validierung
+  # ---------------------------------------------------------------------------
+  settings-validate:
+    name: "🔧 Lane 1 · Settings-Validierung"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate CODEOWNERS (syntax + files)
+        uses: mszostok/codeowners-validator@v0.7.4
+        with:
+          checks: "syntax,files"
+
+      - name: Validate LICENSE (EUPL-1.2)
+        run: |
+          test -f LICENSE || { echo "::error::LICENSE fehlt"; exit 1; }
+          grep -q "EUPL-1.2" LICENSE && echo "✓ LICENSE: EUPL-1.2"
+
+      - name: Validate required governance files
+        run: |
+          missing=0
+          for f in NOTICE PATENT.md PROTECTION-DECLARATION.md SYSTEM_CONSTITUTION.md commitlint.config.js; do
+            if [[ -f "$f" ]]; then echo "✓ $f"; else echo "::error::fehlt: $f"; missing=1; fi
+          done
+          exit $missing
+
+      - name: Validate commitlint config (syntax)
+        run: node --check commitlint.config.js && echo "✓ commitlint.config.js"
+
+  # ---------------------------------------------------------------------------
+  # Lane 2: Push-Gate (7 Quality Gates)
+  # ---------------------------------------------------------------------------
+  push-gate:
+    name: "🚀 Lane 2 · Push-Gate (7 Gates)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # fetch-depth: 0 — der S10 Restore-Test (tests/test_restore.py) baut
+          # ein `git bundle --all` und braucht die vollständige Historie.
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: 7 Quality Gates
+        run: |
+          python tools/anchor_check.py
+          python src/compliance/eu_act_check.py .
+          python -m ruff check src tests tools
+          python -m ruff format --check src tests tools
+          python -m mypy src
+          python -m pytest -q
+          python tools/decouple_check.py
+
+  # ---------------------------------------------------------------------------
+  # Lane 3: Persistent-Backup (nur main, nach Lane 1+2)
+  # ---------------------------------------------------------------------------
+  persistent-backup:
+    name: "💾 Lane 3 · Persistent-Backup"
+    runs-on: ubuntu-latest
+    needs: [settings-validate, push-gate]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Verify provenance integrity
+        run: python tools/provenance.py --root . --verify
+
+      - name: Upload persistent backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: "persistent-backup-${{ github.sha }}"
+          path: |
+            docs/provenance_manifest.json
+            PRODUCTION_ID.json
+            ip-manifest.json
+          retention-days: 90

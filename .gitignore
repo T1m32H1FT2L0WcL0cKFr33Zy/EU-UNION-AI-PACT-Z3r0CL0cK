@@ -32,3 +32,5 @@ logs/test_ledger*.jsonl
 logs/write_guard_audit.jsonl
 .impeccable/
 node_modules/
+# Cross-Pipeline: lokale Rollen-Marker der 3 Clones (Settings/Push/Persistent)
+.cross-role
