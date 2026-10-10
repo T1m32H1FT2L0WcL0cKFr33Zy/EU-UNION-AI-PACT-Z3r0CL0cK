@@ -1,0 +1,63 @@
+# ==============================================================================
+# CODEOWNERS — EU Union AI Pact (Z3r0CL0cK)
+# ==============================================================================
+# Themenbasierte Zuständigkeiten (Last Match Wins).
+# Bei Pull Requests werden die zugeordneten Owner automatisch als Reviewer
+# vorgeschlagen. Die Durchsetzung ("Require review from Code Owners") erfolgt
+# über Branch Protection Rules / Rulesets — siehe
+# docs/GITHUB_BRANCH_PROTECTION.md (erfordert GitHub Pro oder öffentliches Repo).
+# ==============================================================================
+
+# ==============================================================================
+# GLOBAL FALLBACK
+# ==============================================================================
+# Alle Dateien, die unten nicht explizit geregelt sind, gehen an den Core-Owner.
+* @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Infrastruktur & CI/CD
+# ==============================================================================
+/.github/                     @EU-UNION-AI-PACT
+/scripts/                     @EU-UNION-AI-PACT
+/deploy/                      @EU-UNION-AI-PACT
+/deploy_complete/             @EU-UNION-AI-PACT
+Dockerfile                    @EU-UNION-AI-PACT
+*.dockerfile                  @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Sicherheit & Compliance (höchste Sicherheitsstufe)
+# ==============================================================================
+/src/compliance/              @EU-UNION-AI-PACT
+/src/mesh/                    @EU-UNION-AI-PACT
+/tools/                       @EU-UNION-AI-PACT
+PRODUCTION_ID.json            @EU-UNION-AI-PACT
+PATENT.md                     @EU-UNION-AI-PACT
+LICENSE                       @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Finance Core & Skill Fabric
+# ==============================================================================
+/src/finance/                 @EU-UNION-AI-PACT
+/src/audit/                   @EU-UNION-AI-PACT
+/mcp/                         @EU-UNION-AI-PACT
+/proof_tool/                  @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Tests & Qualitätssicherung
+# ==============================================================================
+/tests/                       @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Dokumentation & Governance
+# ==============================================================================
+/docs/                        @EU-UNION-AI-PACT
+*.md                          @EU-UNION-AI-PACT
+
+# ==============================================================================
+# KATEGORIE: Archive & Research (historische Aufzeichnungen)
+# ==============================================================================
+/archives/                    @EU-UNION-AI-PACT
+/research/                    @EU-UNION-AI-PACT
+/catalog/                     @EU-UNION-AI-PACT
+/freezy-cloud/                @EU-UNION-AI-PACT
+/website/                     @EU-UNION-AI-PACT
