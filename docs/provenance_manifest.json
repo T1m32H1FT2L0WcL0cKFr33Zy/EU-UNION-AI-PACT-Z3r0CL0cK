@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-CDEF86987553",
-  "merkle_root": "cdef86987553899eeba8254d79aa1ad8208fb7e6179f4764c3b345668534d21a",
+  "production_id": "EUU-DP-20261010-506EC0A36D1C",
+  "merkle_root": "506ec0a36d1cce40f9fa203fbd13c9a3c13a0059eb98f1fae5acd1c42b6a3590",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -38,9 +38,14 @@
       "sha256": "1a35d2d3a6044650e85242f5e1dd5958a7030628abc518651d329dc65d27ef13"
     },
     {
+      "path": ".github/CODEOWNERS",
+      "bytes": 3326,
+      "sha256": "946b3c6e7303695c1adc84ea74605062a40f3868aa7ef3a4c716f019af942554"
+    },
+    {
       "path": ".github/workflows/quality-gate.yml",
-      "bytes": 4283,
-      "sha256": "ec3c7920274c2015754d61fad5308f9bde7a47916349f641c5061d9042129766"
+      "bytes": 5373,
+      "sha256": "65543b29fd2074a1e9da19ef5f1a2d1a388063decf3c80c313e220d8831a5994"
     },
     {
       "path": ".gitignore",
@@ -58,9 +63,19 @@
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
     },
     {
+      "path": "LICENSE",
+      "bytes": 14624,
+      "sha256": "3df27ef46e1bd13ba94999039f4e7acfe042dc5f94ed82e40cee4ca740f19f2d"
+    },
+    {
+      "path": "PATENT.md",
+      "bytes": 600,
+      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6"
+    },
+    {
       "path": "README.md",
-      "bytes": 87940,
-      "sha256": "ed3ce540ff8567c9aa80f7fd736626ed9fcf7d8f5eb56267e9e4a88574b392b3"
+      "bytes": 88014,
+      "sha256": "1b8e3b143160c7bc5f17d91d253704ea9c6dcb4c79e0b74aa8f089839d173868"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47388,9 +47403,19 @@
       "sha256": "51b3fd8a19f3f26c3d6bb1117bf8ca060cf2e7d03ba0d4457b22154f200755fa"
     },
     {
+      "path": "docs/GITHUB_BRANCH_PROTECTION.md",
+      "bytes": 4752,
+      "sha256": "4bcbac03d6024d765eff6da9b22cd995a6884a72037f29273697445273e1887e"
+    },
+    {
+      "path": "docs/GITHUB_SETTINGS_PLAYBOOK.md",
+      "bytes": 247959,
+      "sha256": "ac9648b24c39e768edda0b577ce26d2e4fe46ca87bdabe6df09ccab332fcbc27"
+    },
+    {
       "path": "docs/INDEX.md",
-      "bytes": 1673925,
-      "sha256": "c37de7b68ce910e14a25dbbaf5c76e7d4c7cd76ce479f3d58cbc61e09beade09"
+      "bytes": 1674302,
+      "sha256": "d9fbcf2e30108bd9fadaa7bce20785ba27acca669dd862ea89ca775d5ef875b5"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47589,8 +47614,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 73769059,
-      "sha256": "d43e11ec1f7afe6022abf0b9c1a702f898cd448ca96fde7c76802918979217e2"
+      "bytes": 74129506,
+      "sha256": "7c18236312edaca3087bdca85718db65d34b727bbfdd35801fd5fa8a0d16aebb"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
