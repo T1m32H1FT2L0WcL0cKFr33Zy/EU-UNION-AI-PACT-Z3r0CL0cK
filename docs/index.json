@@ -8,8 +8,8 @@
   "blank_lines": 340943,
   "blocks": 311155,
   "words": 19099686,
-  "characters": 262100420,
-  "bytes": 972399200,
+  "characters": 262100428,
+  "bytes": 972399208,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -65,7 +65,7 @@
       "lines": 3589,
       "blocks": 381,
       "words": 13186,
-      "bytes": 127869
+      "bytes": 127877
     },
     "deploy-pages": {
       "files": 10,
@@ -158,7 +158,7 @@
       "lines": 194428,
       "blocks": 21323,
       "words": 842864,
-      "bytes": 8202854
+      "bytes": 8202862
     },
     "<none>": {
       "files": 598,
@@ -2650345,15 +2650345,15 @@
       "path": "tools/cross_pipeline.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 11452,
+      "bytes": 11460,
       "lines": 290,
       "code_lines": 242,
       "blank_lines": 48,
       "blocks": 33,
       "words": 1271,
       "unique_words": 287,
-      "characters": 11450,
-      "sha256": "d42e4e167d6814cac4b21e2c83ecb77a996a7d2783e46edd159e00862d4a5115",
+      "characters": 11458,
+      "sha256": "1c5e3130ca319c8013855c86bc09d45a095861c5f8f658efc6119fb02e6ca528",
       "binary": false,
       "block_index": [
         {
@@ -2650551,64 +2650551,64 @@
         {
           "index": 25,
           "start_line": 170,
-          "end_line": 193,
-          "lines": 24,
+          "end_line": 197,
+          "lines": 28,
           "words": 121,
           "heading": "def phase_sync(clones: list[Clone]) -> None:"
         },
         {
           "index": 26,
-          "start_line": 196,
-          "end_line": 209,
+          "start_line": 200,
+          "end_line": 213,
           "lines": 14,
           "words": 73,
           "heading": "def phase_gates(clones: list[Clone]) -> None:"
         },
         {
           "index": 27,
-          "start_line": 212,
-          "end_line": 225,
+          "start_line": 216,
+          "end_line": 229,
           "lines": 14,
           "words": 83,
           "heading": "def phase_push(clones: list[Clone]) -> None:"
         },
         {
           "index": 28,
-          "start_line": 228,
-          "end_line": 244,
+          "start_line": 232,
+          "end_line": 248,
           "lines": 17,
           "words": 73,
           "heading": "def cmd_status(base: Path) -> int:"
         },
         {
           "index": 29,
-          "start_line": 247,
-          "end_line": 258,
+          "start_line": 251,
+          "end_line": 262,
           "lines": 12,
           "words": 69,
           "heading": "def main() -> int:"
         },
         {
           "index": 30,
-          "start_line": 260,
-          "end_line": 261,
+          "start_line": 264,
+          "end_line": 265,
           "lines": 2,
           "words": 13,
           "heading": "base = args.base or Path(os.environ.get(\"CROSS_HOME\", DEFAULT_BASE))"
         },
         {
           "index": 31,
-          "start_line": 263,
-          "end_line": 264,
+          "start_line": 267,
+          "end_line": 268,
           "lines": 2,
           "words": 6,
           "heading": "if args.status:"
         },
         {
           "index": 32,
-          "start_line": 266,
+          "start_line": 270,
           "end_line": 286,
-          "lines": 21,
+          "lines": 17,
           "words": 61,
           "heading": "if args.skip_gates:"
         },

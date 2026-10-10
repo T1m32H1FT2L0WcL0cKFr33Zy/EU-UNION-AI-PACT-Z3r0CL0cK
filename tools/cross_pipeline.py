@@ -181,9 +181,13 @@ def phase_sync(clones: list[Clone]) -> None:
         if local == remote:
             print(f"[sync] {clone.name}: up to date ({remote[:7]})")
             continue
-        if local and git(
-            clone, "merge-base", "--is-ancestor", "main", "origin/main", check=False
-        ).returncode == 0:
+        if (
+            local
+            and git(
+                clone, "merge-base", "--is-ancestor", "main", "origin/main", check=False
+            ).returncode
+            == 0
+        ):
             git(clone, "merge", "--ff-only", "origin/main")
             print(f"[sync] {clone.name}: fast-forwarded to {remote[:7]}")
         else:
@@ -264,11 +268,7 @@ def main() -> int:
         return cmd_status(base)
 
     if args.skip_gates:
-        phases = (
-            [args.phase]
-            if args.phase
-            else ["fetch", "mirror", "sync", "push"]
-        )
+        phases = [args.phase] if args.phase else ["fetch", "mirror", "sync", "push"]
     else:
         phases = [args.phase] if args.phase else ["fetch", "mirror", "sync", "gates", "push"]
     for phase in phases:
