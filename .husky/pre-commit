@@ -5,19 +5,41 @@
 # CONSOLIDATED VERSION: vereint die CODEOWNERS-Validierung (frühe Variante)
 # mit dem Thunder- & IP-Header-Check (finale Variante) aus dem Dokument
 # "GitHub einstellungen".
+#
+# Defensive Ausführung: Jeder Check wird nur ausgeführt, wenn die benötigten
+# Werkzeuge verfügbar sind. Fehlende Werkzeuge führen zu einem Hinweis,
+# aber nicht zu einem abgebrochenen Commit.
 # ==============================================================================
 
-# CODEOWNERS-Validierung (prüft Syntax und Existenz der Pfade)
-echo "🔍 Überprüfe CODEOWNERS-Datei..."
-npx --yes codeowners-validator --checks=syntax,files
-
-if [ $? -ne 0 ]; then
-  echo "❌ CODEOWNERS-Validierung fehlgeschlagen! Commit wird abgebrochen."
-  exit 1
+# ------------------------------------------------------------------
+# 1) CODEOWNERS-Validierung (prüft Syntax und Existenz der Pfade)
+# ------------------------------------------------------------------
+if [ -f CODEOWNERS ] && command -v npx &> /dev/null; then
+  echo "🔍 Überprüfe CODEOWNERS-Datei..."
+  if npx --yes codeowners-validator --checks=syntax,files; then
+    echo "✅ CODEOWNERS ist valide."
+  else
+    echo "❌ CODEOWNERS-Validierung fehlgeschlagen! Commit wird abgebrochen."
+    exit 1
+  fi
+else
+  echo "ℹ️  CODEOWNERS-Validierung übersprungen (Datei oder npx nicht verfügbar)."
 fi
 
-# Verblitzungs- & Verdonnerungs-Skript ausführen
-npm run thunder
+# ------------------------------------------------------------------
+# 2) Verblitzungs- & Verdonnerungs-Skript (thunder)
+# ------------------------------------------------------------------
+if [ -f bin/thunder.js ] && command -v node &> /dev/null; then
+  node bin/thunder.js
+else
+  echo "ℹ️  Thunder-Skript übersprungen (bin/thunder.js oder node nicht verfügbar)."
+fi
 
-# IP- & Header-Validation
-npm run verify-ip-headers
+# ------------------------------------------------------------------
+# 3) IP- & Header-Validation
+# ------------------------------------------------------------------
+if [ -f bin/verify-ip-headers.js ] && command -v node &> /dev/null; then
+  node bin/verify-ip-headers.js
+else
+  echo "ℹ️  IP-Header-Validation übersprungen (bin/verify-ip-headers.js oder node nicht verfügbar)."
+fi
