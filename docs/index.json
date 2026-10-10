@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10032,
   "binary_files": 5542,
-  "lines": 1920302,
-  "code_lines": 1579978,
+  "lines": 1920314,
+  "code_lines": 1579990,
   "blank_lines": 340324,
   "blocks": 310553,
-  "words": 19069070,
-  "characters": 261767116,
-  "bytes": 972052460,
+  "words": 19069101,
+  "characters": 261767480,
+  "bytes": 972052826,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 315,
-      "lines": 153999,
+      "lines": 154011,
       "blocks": 11460,
-      "words": 681390,
-      "bytes": 8773152
+      "words": 681421,
+      "bytes": 8773518
     },
     "documentation": {
       "files": 85,
@@ -127,10 +127,10 @@
   "by_suffix": {
     ".json": {
       "files": 536,
-      "lines": 440443,
+      "lines": 440447,
       "blocks": 651,
-      "words": 2647214,
-      "bytes": 31552291
+      "words": 2647219,
+      "bytes": 31552425
     },
     ".txt": {
       "files": 152,
@@ -176,10 +176,10 @@
     },
     ".js": {
       "files": 203,
-      "lines": 21593,
+      "lines": 21601,
       "blocks": 2293,
-      "words": 59384,
-      "bytes": 710366
+      "words": 59410,
+      "bytes": 710598
     },
     ".css": {
       "files": 101,
@@ -926,7 +926,7 @@
     ],
     [
       "sha256",
-      54539
+      54540
     ],
     [
       "signatures",
@@ -2427539,109 +2427539,109 @@
       "path": "bin/verify-ip-headers.js",
       "category": "root",
       "suffix": ".js",
-      "bytes": 2220,
-      "lines": 75,
-      "code_lines": 64,
+      "bytes": 2452,
+      "lines": 83,
+      "code_lines": 72,
       "blank_lines": 11,
       "blocks": 12,
-      "words": 247,
-      "unique_words": 89,
-      "characters": 2199,
-      "sha256": "00aca87edc2b49bab9f5541485e475ab55d5d9132de6a8e1ea245a730d397436",
+      "words": 273,
+      "unique_words": 105,
+      "characters": 2429,
+      "sha256": "0bb64c000fb59a996ef0f59dda204289aceaf4e1025864a37b754eec5ca10575",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 4,
+          "end_line": 9,
+          "lines": 9,
+          "words": 30,
           "heading": "#!/usr/bin/env node"
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 5,
+          "start_line": 11,
+          "end_line": 13,
           "lines": 3,
           "words": 20,
           "heading": "// IP- & Header-Validation"
         },
         {
           "index": 3,
-          "start_line": 7,
-          "end_line": 8,
+          "start_line": 15,
+          "end_line": 16,
           "lines": 2,
           "words": 8,
           "heading": "const fs = require('fs');"
         },
         {
           "index": 4,
-          "start_line": 10,
-          "end_line": 12,
+          "start_line": 18,
+          "end_line": 20,
           "lines": 3,
           "words": 20,
           "heading": "const root = path.join(__dirname, '..');"
         },
         {
           "index": 5,
-          "start_line": 14,
-          "end_line": 14,
+          "start_line": 22,
+          "end_line": 22,
           "lines": 1,
           "words": 2,
           "heading": "let failures = 0;"
         },
         {
           "index": 6,
-          "start_line": 16,
-          "end_line": 19,
+          "start_line": 24,
+          "end_line": 27,
           "lines": 4,
           "words": 7,
           "heading": "function fail(msg) {"
         },
         {
           "index": 7,
-          "start_line": 21,
-          "end_line": 23,
+          "start_line": 29,
+          "end_line": 31,
           "lines": 3,
           "words": 6,
           "heading": "function ok(msg) {"
         },
         {
           "index": 8,
-          "start_line": 25,
-          "end_line": 39,
+          "start_line": 33,
+          "end_line": 47,
           "lines": 15,
           "words": 54,
           "heading": "// 1) IP-Manifest muss existieren und gültiges JSON sein"
         },
         {
           "index": 9,
-          "start_line": 41,
-          "end_line": 51,
+          "start_line": 49,
+          "end_line": 59,
           "lines": 11,
           "words": 45,
           "heading": "// 2) thunder.config.json muss existieren und gültiges JSON sein"
         },
         {
           "index": 10,
-          "start_line": 53,
-          "end_line": 67,
+          "start_line": 61,
+          "end_line": 75,
           "lines": 15,
           "words": 63,
           "heading": "// 3) Header-Notiz in zentralen Dateien prüfen (nicht fatal, nur Hinweis)"
         },
         {
           "index": 11,
-          "start_line": 69,
-          "end_line": 72,
+          "start_line": 77,
+          "end_line": 80,
           "lines": 4,
           "words": 11,
           "heading": "if (failures > 0) {"
         },
         {
           "index": 12,
-          "start_line": 74,
-          "end_line": 75,
+          "start_line": 82,
+          "end_line": 83,
           "lines": 2,
           "words": 7,
           "heading": "console.log('\\n✅ IP- & Header-Validation erfolgreich.');"
@@ -2490308,23 +2490308,23 @@
       "path": "ip-manifest.json",
       "category": "root",
       "suffix": ".json",
-      "bytes": 1784,
-      "lines": 57,
-      "code_lines": 57,
+      "bytes": 1918,
+      "lines": 61,
+      "code_lines": 61,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 72,
-      "unique_words": 43,
-      "characters": 1784,
-      "sha256": "7c9be0e4d122b294dd72129fd5f01a7bcd6191b37dfecc0679641dce880cf0cf",
+      "words": 77,
+      "unique_words": 45,
+      "characters": 1918,
+      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 57,
-          "lines": 57,
-          "words": 72,
+          "end_line": 61,
+          "lines": 61,
+          "words": 77,
           "heading": "{"
         }
       ]
