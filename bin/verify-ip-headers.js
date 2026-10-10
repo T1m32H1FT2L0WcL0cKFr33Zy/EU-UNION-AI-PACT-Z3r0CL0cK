@@ -1,4 +1,12 @@
 #!/usr/bin/env node
+/**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ */
 
 // IP- & Header-Validation
 // Prüft die Integrität des IP-Manifests und das Vorhandensein der
