@@ -1,0 +1,36 @@
+name: 🔐 Verify Functional & Tool Hashes
+
+on:
+  push:
+    branches: [ "main", "production", "security-pipeline" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify-module-integrity:
+    name: "Check Cryptographic Hash Integrity"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Re-calculate Module & Tool Hashes
+        run: |
+          node ./bin/generate-ip-hashes.js
+
+      - name: Check Hash Drift / Tamper Detection
+        run: |
+          echo "🔍 Prüfe auf nicht autorisierte Modul- oder Tool-Änderungen..."
+          if ! git diff --exit-code ip-manifest.json; then
+            echo "🚨 HASHERROR: Es wurden Änderungen an Modulen, Tools oder URLs erkannt!"
+            echo "Nur Daniel Pohl darf Manifest-Hashes neu generieren und signieren."
+            exit 1
+          fi
+          echo "✅ Alle Modul-Hashes, URLs und Tools sind zu 100 % unverfälscht und verifiziert."
+

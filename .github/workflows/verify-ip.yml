@@ -1,0 +1,55 @@
+name: Verify IP & Attest Provenance
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify-ownership:
+    name: "Verify Creation by Daniel Pohl"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check Headers & Ownership
+        run: |
+          echo "🔍 Prüfe Repository-Dateien auf Urheberschaft 'Daniel Pohl'..."
+
+          REQUIRED_AUTHOR="Creation by Daniel Pohl"
+          REQUIRED_LICENSE="EUPL-1.2"
+          FAILED=0
+
+          for FILE in $(git ls-files | grep -E '\.(ts|tsx|js|py|sh|go|rs|cpp|sql)$'); do
+            if ! head -n 15 "$FILE" | grep -q "$REQUIRED_AUTHOR"; then
+              echo "❌ FEHLER: Urheber-Hinweis fehlt in: $FILE"
+              FAILED=1
+            fi
+            if ! head -n 15 "$FILE" | grep -q "$REQUIRED_LICENSE"; then
+              echo "❌ FEHLER: EUPL-1.2 Hinweis fehlt in: $FILE"
+              FAILED=1
+            fi
+          done
+
+          if [ $FAILED -eq 1 ]; then
+            echo "🚨 Build Abgebrochen: Alle Quellcode-Dateien müssen auf 'Creation by Daniel Pohl' gesetzt sein."
+            exit 1
+          fi
+
+          echo "✅ Urheberschaft 'Creation by Daniel Pohl' und EUPL-1.2 erfolgreich validiert."
+
+      - name: Generate Sigstore Build Attestation (IP Proof)
+        if: github.event_name == 'push'
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: '.'
+

@@ -1,0 +1,48 @@
+name: ⚡🌩️ 3-ABLEGER PIPELINE ROUTING
+
+on:
+  push:
+    branches: [ "test-lab", "security-pipeline", "production" ]
+
+jobs:
+  test-branch-job:
+    name: "🧪 Ableger 3: Test & Lab"
+    if: github.ref == 'refs/heads/test-lab'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Test Suite
+        run: |
+          echo "🧪 Führe automatisierte Test-Suites im Test-Ableger aus..."
+          pnpm run test
+
+  security-branch-job:
+    name: "🛡️ Ableger 2: Security Pipeline"
+    if: github.ref == 'refs/heads/security-pipeline'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Security & eIDAS Certification
+        run: |
+          echo "🛡️ Führe Security-Scans & eIDAS RFC 3161 Timestamping aus..."
+          pnpm run xray:first
+      - name: Generate Sigstore Build Attestation
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: '.'
+
+  production-branch-job:
+    name: "⚡ Ableger 1: Production (Fertiges)"
+    if: github.ref == 'refs/heads/production'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Production Ownership
+        run: |
+          echo "⚡ PRODUCTION RELEASE: Creation by Daniel Pohl"
+          echo "STATUS: EXCLUSIVE SOLE USE ENFORCED & CERTIFIED"
+

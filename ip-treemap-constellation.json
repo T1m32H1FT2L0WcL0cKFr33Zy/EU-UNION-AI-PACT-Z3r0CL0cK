@@ -1,0 +1,75 @@
+{
+  "name": "Creation by Daniel Pohl - Intellectual Property Constellation",
+  "author": "Daniel Pohl",
+  "license": "EUPL-1.2",
+  "expertID": "EX2025D1218310",
+  "children": [
+    {
+      "name": "Legal & IP Compliance",
+      "category": "legal",
+      "children": [
+        {
+          "name": "EUPL-1.2 Licensing",
+          "value": 100,
+          "attributes": {
+            "status": "Enforced",
+            "file": "LICENSE.md"
+          }
+        },
+        {
+          "name": "Patent Registrations (EPO / EUIPO / WIPO)",
+          "value": 150,
+          "attributes": {
+            "patentRef": "EX2025D1218310 / EP-PATENT-POHL",
+            "file": "PATENT.md"
+          }
+        },
+        {
+          "name": "eIDAS 2.0 / EAA Attestation",
+          "value": 120,
+          "attributes": {
+            "expertRegistration": "EX2025D1218310",
+            "compliance": "eIDAS Trust Services"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Repositories & Code Modules",
+      "category": "codebase",
+      "children": [
+        {
+          "name": "EUDI-Nexus Infrastructure",
+          "children": [
+            { "name": "Issuer & Verifier Layer", "value": 80, "header": "Creation by Daniel Pohl | EUPL-1.2" },
+            { "name": "Compliance Core", "value": 60, "header": "Creation by Daniel Pohl | EUPL-1.2" }
+          ]
+        },
+        {
+          "name": "Core Software Orchestration",
+          "children": [
+            { "name": "Monorepo Workspaces (pnpm/Turbo)", "value": 90, "header": "Creation by Daniel Pohl | EUPL-1.2" },
+            { "name": "MCP Patent Bridge Server", "value": 70, "header": "Creation by Daniel Pohl | EUPL-1.2" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Supply Chain Certification",
+      "category": "security",
+      "children": [
+        {
+          "name": "Sigstore / Cosign Provenance",
+          "value": 85,
+          "attributes": { "level": "SLSA Level 3" }
+        },
+        {
+          "name": "eIDAS RFC 3161 Timestamping",
+          "value": 95,
+          "attributes": { "purpose": "Prior Art Proof" }
+        }
+      ]
+    }
+  ]
+}
+

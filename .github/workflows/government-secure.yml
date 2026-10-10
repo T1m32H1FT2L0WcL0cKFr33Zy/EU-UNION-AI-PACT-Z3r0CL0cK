@@ -1,0 +1,51 @@
+name: 🏛️⚡ SOVEREIGN GOVERNMENT & PATENT ENFORCEMENT
+
+on:
+  push:
+    branches: [ "main", "production" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  government-validation:
+    name: "Verify Sovereign & Patent Integrity"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: ⚡ Enforce Permanent First Mode & Ownership
+        run: |
+          echo "================================================================="
+          echo "🏛️ GOV NODE: Verifiziere Eigentum von Daniel Pohl (EX2025D1218310)"
+          echo "================================================================="
+          
+          if ! grep -q "Creation by Daniel Pohl" README.md; then
+            echo "🚨 FEHLER: Urheber-Nachweis fehlt im Regierungs-Repository!"
+            exit 1
+          fi
+          
+          echo "✅ Root Ownership und Government-Status erfolgreich verifiziert."
+
+      - name: 🔐 Generate Functional & Patent Hashes
+        run: |
+          node ./bin/generate-ip-hashes.js
+
+      - name: 🏛️ Generate eIDAS Sovereign Timestamp & Build Attestation
+        if: github.event_name == 'push'
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: '.'
+

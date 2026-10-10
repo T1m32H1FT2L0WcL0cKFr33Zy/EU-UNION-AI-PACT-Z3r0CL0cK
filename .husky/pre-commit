@@ -1,0 +1,23 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+# ==============================================================================
+# CONSOLIDATED VERSION: vereint die CODEOWNERS-Validierung (frühe Variante)
+# mit dem Thunder- & IP-Header-Check (finale Variante) aus dem Dokument
+# "GitHub einstellungen".
+# ==============================================================================
+
+# CODEOWNERS-Validierung (prüft Syntax und Existenz der Pfade)
+echo "🔍 Überprüfe CODEOWNERS-Datei..."
+npx --yes codeowners-validator --checks=syntax,files
+
+if [ $? -ne 0 ]; then
+  echo "❌ CODEOWNERS-Validierung fehlgeschlagen! Commit wird abgebrochen."
+  exit 1
+fi
+
+# Verblitzungs- & Verdonnerungs-Skript ausführen
+npm run thunder
+
+# IP- & Header-Validation
+npm run verify-ip-headers

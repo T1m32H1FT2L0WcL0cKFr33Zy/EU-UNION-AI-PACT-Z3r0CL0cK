@@ -1,0 +1,72 @@
+name: 🛡️ Geistiges Eigentum & eIDAS Zertifizierung
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  verify-and-certify-ip:
+    name: "Validate Ownership & Attest Provenance"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 1. PRÜFUNG: Alle Dateien auf Urheberschaft "Daniel Pohl" und EUPL-1.2 abgleichen
+      - name: Verify Ownership Header
+        run: |
+          echo "🔍 Prüfe Quellcode auf Urheberschaft 'Daniel Pohl'..."
+          
+          REQUIRED_AUTHOR="Creation by Daniel Pohl"
+          REQUIRED_LICENSE="EUPL-1.2"
+          FAILED=0
+          
+          for FILE in $(git ls-files | grep -E '\.(ts|tsx|js|py|sh|go|rs|cpp|sql)$'); do
+            if ! head -n 15 "$FILE" | grep -q "$REQUIRED_AUTHOR"; then
+              echo "❌ FEHLER: Urheber-Hinweis fehlt in: $FILE"
+              FAILED=1
+            fi
+            if ! head -n 15 "$FILE" | grep -q "$REQUIRED_LICENSE"; then
+              echo "❌ FEHLER: EUPL-1.2 Lizenz-Hinweis fehlt in: $FILE"
+              FAILED=1
+            fi
+          done
+          
+          if [ $FAILED -eq 1 ]; then
+            echo "🚨 CI/CD Abgebrochen: Alle Quellcode-Dateien müssen auf 'Creation by Daniel Pohl' und 'EUPL-1.2' gesetzt sein."
+            exit 1
+          fi
+          
+          echo "✅ Urheberschaft 'Creation by Daniel Pohl' und EUPL-1.2 erfolgreich validiert."
+
+      # 2. PROVENANCE: Sigstore Build Attestation erzeugen
+      - name: Generate Sigstore Build Attestation (IP Proof)
+        if: github.event_name == 'push'
+        uses: actions/attest-build-provenance@v1
+        with:
+          subject-path: '.'
+
+      # 3. eIDAS RFC 3161 TIMESTAMPING: Erzeugt unveränderlichen Prior Art Zeitstempel
+      - name: Generate eIDAS RFC 3161 Timestamp Token
+        if: github.event_name == 'push'
+        run: |
+          echo "🔒 Generiere eIDAS-qualifizierten Zeitstempel für Git Commit HEAD..."
+          
+          COMMIT_HASH=$(git rev-parse HEAD)
+          echo "Commit Hash: $COMMIT_HASH"
+          
+          # Hash des Commits vorbereiten für RFC 3161 Time-Stamp Authority (TSA) Query
+          openssl ts -query -digest $(echo -n $COMMIT_HASH | sha256sum | awk '{print $1}') -sha256 -cert -out commit_timestamp.tsq
+          
+          echo "✅ eIDAS Timestamp Request (TSQ) für Geistiges Eigentum erstellt."
+          echo "Referenz-ID für WIPO/EUIPO API Gateway: $COMMIT_HASH"
+

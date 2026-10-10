@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-3AF5DEEED42E",
-  "merkle_root": "3af5deeed42ed02ded83348a5f8daecd3d35f47cfc26ae5af96c3f35c1f1c6fd",
+  "production_id": "EUU-DP-20261010-ED87E0A4FC96",
+  "merkle_root": "ed87e0a4fc96197f21f05b2d773cc9463d1640eaed1c66b480ed9a21b67a8534",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -23,6 +23,11 @@
       "sha256": "83bad208208e37827c8991877d3bcbbad9772ce1a9a5b50022e17e715b2af357"
     },
     {
+      "path": ".changeset/config.json",
+      "bytes": 270,
+      "sha256": "703f978c79c189c8fd14cf28bf56f99159f0b0b6b505add3a2c2fc50f222b2d3"
+    },
+    {
       "path": ".devin/blueprint.yaml",
       "bytes": 445,
       "sha256": "6554501a1536b535f24ba0c7de8bd15f5fb59abf685edb32ff45d9206552652b"
@@ -43,9 +48,84 @@
       "sha256": "0689e7fb3dd59a2573d2f4a59e0753cbb630292a665748fbf59c4b4a5055e8c9"
     },
     {
+      "path": ".github/assets/cyberpunk-banner.svg",
+      "bytes": 2215,
+      "sha256": "2e45cebe7a59065f87028dbbe7464bbbe30f5ac746b8585095efa17db6157512"
+    },
+    {
+      "path": ".github/workflows/3-branch-pipeline.yml",
+      "bytes": 1433,
+      "sha256": "2efc9359a23a2cd5e335fe4cafe39bd912531db6bbfb30da33ab0244c99f0492"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 1857,
+      "sha256": "1ad605dfaba1cedf09380fd1495f714f035b01c8e5ea8115483eeed3c35b04dc"
+    },
+    {
+      "path": ".github/workflows/clearance-check.yml",
+      "bytes": 1092,
+      "sha256": "db9ddb03a95625b76162cac3e6577cc42d0fedfc1fd082004ad8bf7e0cfaafb3"
+    },
+    {
+      "path": ".github/workflows/codeowners-lint.yml",
+      "bytes": 975,
+      "sha256": "470cf95dcba53634b67009f294f6fd20ef71d42d9cdea867ea35df0cbe8639e3"
+    },
+    {
+      "path": ".github/workflows/deploy-global.yml",
+      "bytes": 1058,
+      "sha256": "9e8ad2b85ce6b2989821ad9daaabe44713c526ada1447afac98964bcfdc471d0"
+    },
+    {
+      "path": ".github/workflows/government-secure.yml",
+      "bytes": 1503,
+      "sha256": "edce2630a4a16463527971aa6fa1892b5dbf451227036a979bc37faaea48c03e"
+    },
+    {
+      "path": ".github/workflows/ip-certification.yml",
+      "bytes": 2610,
+      "sha256": "04aff67e4f48a4f8d090600043d6ffe8349da42c20b97431044460776eb5bafe"
+    },
+    {
       "path": ".github/workflows/quality-gate.yml",
       "bytes": 5373,
       "sha256": "65543b29fd2074a1e9da19ef5f1a2d1a388063decf3c80c313e220d8831a5994"
+    },
+    {
+      "path": ".github/workflows/release-semantic.yml",
+      "bytes": 628,
+      "sha256": "6f8f1f6ef0a6bcf83e84789ca28a463340ad0ac7b614f90c068655741285537e"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "bytes": 884,
+      "sha256": "c958b290c5b191694f487ee968428169a94b6cca333da44534182f2b70f546f1"
+    },
+    {
+      "path": ".github/workflows/thunder-build.yml",
+      "bytes": 738,
+      "sha256": "d33c715c8e8949cd980b207c65034bcdb39f7198875a6be2649aad9203c5bc2f"
+    },
+    {
+      "path": ".github/workflows/thunder.yml",
+      "bytes": 1740,
+      "sha256": "df8365159e55f56843b9f9017a0e4b6ae37e64945be47c5cdfb09ae2968169ab"
+    },
+    {
+      "path": ".github/workflows/verify-author.yml",
+      "bytes": 1458,
+      "sha256": "d884e7b204997a4ff76d94d51bbdbc4c6a83c51da227633aa52567f42d5f2e51"
+    },
+    {
+      "path": ".github/workflows/verify-hashes.yml",
+      "bytes": 1076,
+      "sha256": "6461ba979a4fd0c338883bf5c0c9c23c2f0c0097d4ff2bf6f06413ed3ae8e8c6"
+    },
+    {
+      "path": ".github/workflows/verify-ip.yml",
+      "bytes": 1601,
+      "sha256": "fa785e941bcf9382a0e7cb6afaff09b701f9c9a2274363dc616ffbc56d30db43"
     },
     {
       "path": ".github/workflows/verify-patent-header.yml",
@@ -53,14 +133,44 @@
       "sha256": "01900b9d477de6b17cd6205259ba3d23ddb0993c26be6121ae74d49613a7f8e0"
     },
     {
+      "path": ".github/workflows/xray-first-mode.yml",
+      "bytes": 1202,
+      "sha256": "0e61feb0cb64772746f44324aa4e3c0a40fd1020334e95f5f938ff66dffbddf3"
+    },
+    {
       "path": ".gitignore",
       "bytes": 418,
       "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c"
     },
     {
+      "path": ".husky/commit-msg",
+      "bytes": 87,
+      "sha256": "34c791ad882691581bf1ad8ba36d84e534fa4ed48a7574d43c56e112b48c69fe"
+    },
+    {
+      "path": ".husky/post-commit",
+      "bytes": 1062,
+      "sha256": "68530e51ffd6846551269867ef3f6e62800857ccb807628a5f6fdfb881623d32"
+    },
+    {
+      "path": ".husky/pre-commit",
+      "bytes": 773,
+      "sha256": "2b9ad97d25f3d08ebab4908ab61d089f12bcadd42e7bd3cc7b1ba94e6035572d"
+    },
+    {
+      "path": ".lintstagedrc.json",
+      "bytes": 313,
+      "sha256": "377d74839961dc301763d83ad1d5aba0946c895e3d0126ee5e1cde8e596ec0b4"
+    },
+    {
       "path": ".pre-commit-config.yaml",
       "bytes": 1008,
       "sha256": "6f9aaae3c3f5bbcf2f3740f113e6f244eb01d2707a275afac76c1a18ccce55b7"
+    },
+    {
+      "path": ".releaserc.json",
+      "bytes": 435,
+      "sha256": "bbe8894d3c8ca4313624eee6a0d56f7cbbf477538cd913f46d41a5dccf0033bc"
     },
     {
       "path": "<3LICENSE",
@@ -76,6 +186,11 @@
       "path": "LICENSE",
       "bytes": 599,
       "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 1246,
+      "sha256": "88d5f028c26703dc29794cbfe33e0f1dc40ebc4800b331628f34b3e3b4ea986b"
     },
     {
       "path": "NOTICE",
@@ -46603,6 +46718,56 @@
       "sha256": "44a244a3817413d9641b9d4fde8bfdd7d3293e26db5a39b5cee7aa946e51a163"
     },
     {
+      "path": "bin/archive-persistent.js",
+      "bytes": 1550,
+      "sha256": "9b303270ea7acf1f3e3ea82d5dbe41b0bcc10c63b73b93cdd3ede51a6de8314c"
+    },
+    {
+      "path": "bin/generate-ip-hashes.js",
+      "bytes": 2665,
+      "sha256": "55d87784fe8aff6fc0d8e4d2e999f544b28a1b29ab50cdd3e9f2cc92f0d9218c"
+    },
+    {
+      "path": "bin/layer-treemap.js",
+      "bytes": 1117,
+      "sha256": "9807369c33ed05b731e6f6c70f479c0365aa7accd7660ee6d78d81123c226a55"
+    },
+    {
+      "path": "bin/lightning-trace.sh",
+      "bytes": 629,
+      "sha256": "6aa450af790d01af66ec8097416039327a0259d1a0e163ef47a835bca9327e4d"
+    },
+    {
+      "path": "bin/request-state-audit.js",
+      "bytes": 1843,
+      "sha256": "3e23cce8afbfb164a386e12c888a352a79c5e7744c2ee53fedc52321864eb344"
+    },
+    {
+      "path": "bin/sandbox-router.js",
+      "bytes": 1229,
+      "sha256": "a60fe2b4e452c5c9ef83ed6976458b0d1ae7cc9fe423bf15777aff75fc97e5ba"
+    },
+    {
+      "path": "bin/spotlight-diff.js",
+      "bytes": 1340,
+      "sha256": "a33e0da01c9ac6d9fb3d43db5ad3037a2f928bb2327c45552cae84c7d0ab889e"
+    },
+    {
+      "path": "bin/sync-branches.js",
+      "bytes": 1240,
+      "sha256": "91ac23e713d8b674cfb6c9299e96eb30147a30f810e1a22804803d5cf2b5421d"
+    },
+    {
+      "path": "bin/thunder.js",
+      "bytes": 1181,
+      "sha256": "0a54dff9700ed164ca22e19637153bd8b99d8940838e63ef7c3b912fdcc60a61"
+    },
+    {
+      "path": "bin/xray-inspector.js",
+      "bytes": 1897,
+      "sha256": "7a2e32846652c9d258488562eb56d8679a5a7b68c29395e3a1af93a1c4c468ba"
+    },
+    {
       "path": "catalog/architecture_catalog.yaml",
       "bytes": 18252,
       "sha256": "521119e80d850af5bd584773d1db6d98a62a0ac445214adcbaa3383eebb04d71"
@@ -46666,6 +46831,16 @@
       "path": "catalog/sample_data/watch_feed.jsonl",
       "bytes": 6669,
       "sha256": "1620b081731b7b0a769ded38791165cea24bf981b5d8ea9e9d4ca5e0099e9c1b"
+    },
+    {
+      "path": "claude_desktop_config.json",
+      "bytes": 361,
+      "sha256": "a3eaec4e6e91c77af35bb6682b4fc1de4a647bf30675180119d2ee06b2fc24e3"
+    },
+    {
+      "path": "commitlint.config.js",
+      "bytes": 579,
+      "sha256": "2a25e8af7e8a92c4c8fb43f46618203d298086cd030c04fe728a7d09de4a4983"
     },
     {
       "path": "deploy/agentic_grid/deploy_all.sh",
@@ -47408,9 +47583,14 @@
       "sha256": "ac9648b24c39e768edda0b577ce26d2e4fe46ca87bdabe6df09ccab332fcbc27"
     },
     {
+      "path": "docs/GITHUB_SETUP.md",
+      "bytes": 135133,
+      "sha256": "0977cfd6bc868a046f131e398760bfbf602f55131711167fcc1e9be793e2d76c"
+    },
+    {
       "path": "docs/INDEX.md",
-      "bytes": 1673487,
-      "sha256": "aa9c49561abb799d0fe848bd65511741c318fbe75f216b63ada6b89bcccbaa5c"
+      "bytes": 1677112,
+      "sha256": "144c75dad51e12e3e7775478b9a1d2dde1cc1b0ebb81cff709e007284da767ad"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47609,8 +47789,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74121294,
-      "sha256": "29d1e801328408157342ee7fdc53c526600fadc45a21d9bca0cabf0ad3e87da0"
+      "bytes": 74433604,
+      "sha256": "f521be885c6a3ad28c6e58e8991ca58fa406ae9c24db67a32ff076648142617d"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48193,6 +48373,36 @@
       "sha256": "6713f5700db77f018b3df0fe09b71dd5320b49ea34649ef746fb0fb523be5d5e"
     },
     {
+      "path": "infrastructure/global-edge.tf",
+      "bytes": 989,
+      "sha256": "6dc35db1ce93de314e7ab8352922903ba55630b5ff1f623abdfc64e395b10aaf"
+    },
+    {
+      "path": "ip-manifest.json",
+      "bytes": 1166,
+      "sha256": "930cb96063460e9bac76d3af2dfdc3c470ff489fc9a48caa6cf1d342f6cfad98"
+    },
+    {
+      "path": "ip-office-mcp-bridge/src/index.ts",
+      "bytes": 3624,
+      "sha256": "06124159150ef7570ad8a269d100bf26e8523097ff29e8932a19517cc67e7792"
+    },
+    {
+      "path": "ip-treemap-constellation.json",
+      "bytes": 2133,
+      "sha256": "13ad04feda7bb45b4de6aceed76439b2313bac8abc8efd2fad0590e69bde4f24"
+    },
+    {
+      "path": "ip-treemap-layers.json",
+      "bytes": 2920,
+      "sha256": "03215ba65a3b698543e262a08e4b782d6ad194302d4d31f15426cc1e1652e3a1"
+    },
+    {
+      "path": "ip-treemap-sandboxes.json",
+      "bytes": 1716,
+      "sha256": "232faa3d45b0fcd826543d647b745a2a7f7e477a3b8aab08f5c41020b54d1287"
+    },
+    {
       "path": "mcp/build_neimo_index.py",
       "bytes": 9950,
       "sha256": "c2ebf379201d856eaa0070076742ac8e25044f364f66227983b857f70a329310"
@@ -48211,6 +48421,11 @@
       "path": "mcp/neimo_client.py",
       "bytes": 6338,
       "sha256": "4437de89a7427752bf0c09da9a0dad77201d761ee5a94ecb8e1bef3b8a6417df"
+    },
+    {
+      "path": "packages/edge/src/index.ts",
+      "bytes": 1417,
+      "sha256": "754f69718ed57f40f5b0a9f6ca404e5847640c0b3f1c724d3a26ac5615c0d97b"
     },
     {
       "path": "proof_tool/README.md",
@@ -48991,6 +49206,21 @@
       "path": "src/compliance/open_compliance/tech_stack.py",
       "bytes": 10347,
       "sha256": "2ca0d49b5b7343e9833866b392f69dd3d1eda06d091d74faff4eb1df9d680867"
+    },
+    {
+      "path": "src/components/CodeSpotlightFollow.tsx",
+      "bytes": 2366,
+      "sha256": "ade3dd63c317da2a679ef4e82fadf0aa8e8e0aea57446f3beec14ff82675363b"
+    },
+    {
+      "path": "src/components/IPTreemapConstellation.tsx",
+      "bytes": 3991,
+      "sha256": "6179a0d21e8ae27ec84aa1ca99eb6a2a6dba0e37951e4fee2a34372c5fbfbcc0"
+    },
+    {
+      "path": "src/components/LightningButton.tsx",
+      "bytes": 30975,
+      "sha256": "8c271ddc7cf4cc7c32c28d2f5587260b06406076a71b70f12fe1a06356354e40"
     },
     {
       "path": "src/datacenter/__init__.py",
@@ -49811,6 +50041,11 @@
       "path": "tests/test_zeptar.py",
       "bytes": 2217,
       "sha256": "add4cc8b7d999ff6cefe60c047a95e71cf7c1c4c5e749da2d84fe6962eeb28d8"
+    },
+    {
+      "path": "thunder.config.json",
+      "bytes": 2526,
+      "sha256": "b9d0d5cfbf17751e6aaa7a7e4e946faae137644d5323a91fac0d6aaa0e706998"
     },
     {
       "path": "tools/anchor_check.py",

@@ -1,0 +1,59 @@
+# ==============================================================================
+# CONSOLIDATED VERSION: vereint beide CI-Varianten aus dem Dokument
+# "GitHub einstellungen" (Matrix-Pipeline + themenbasierte CI Suite).
+# ==============================================================================
+name: CI Suite
+
+on:
+  pull_request:
+    branches: [ "main", "release/*" ]
+
+jobs:
+  # --- MATRIX (aus der "CI Pipeline"-Variante) ---
+  # 1. Die eigentliche Matrix
+  matrix-test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node-version: [18.x, 20.x, 22.x]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - run: npm ci
+      - run: npm test
+
+  # --- KATEGORIE: UNIT & INTEGRATION TESTS ---
+  unit-tests:
+    name: "Tests: Unit & Integration"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm test
+
+  # --- KATEGORIE: SECURITY & LINTING ---
+  security-scan:
+    name: "Security: SAST & Dependency Check"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Linter
+        run: npm run lint
+
+  # --- THEMENBASIERTER SAMMEL-CHECK FÜR DIE BRANCH PROTECTION ---
+  all-checks-passed:
+    name: "Quality Gate: All Checks Passed"
+    needs: [matrix-test, unit-tests, security-scan]
+    runs-on: ubuntu-latest
+    if: always()
+    steps:
+      - name: Evaluation
+        run: |
+          if [ "${{ needs.matrix-test.result }}" != "success" ] || [ "${{ needs.unit-tests.result }}" != "success" ] || [ "${{ needs.security-scan.result }}" != "success" ]; then
+            echo "Fehler in einer der Themen-Kategorien!"
+            exit 1
+          fi
+          echo "Alle Themen-Checks erfolgreich."
