@@ -18,8 +18,8 @@ jobs:
           echo "🌩️ THUNDERBOLT INITIATED: Scanning all packages for IP & Header compliance..."
           echo "⚡ Creation by Daniel Pohl | EUPL-1.2 Certified | Patent Protected"
 
-      - name: "⚡ High-Speed Turborepo / pnpm Execution"
-        run: pnpm run build --filter=...
+      - name: "⚡ High-Speed Thunder Execution"
+        run: node ./bin/thunder.js
 
       - name: "🌩️ Lightning Success Banner"
         run: echo "🎉 REPO ERFOLGREICH VERBLITZT UND VERTHUNDERT!"

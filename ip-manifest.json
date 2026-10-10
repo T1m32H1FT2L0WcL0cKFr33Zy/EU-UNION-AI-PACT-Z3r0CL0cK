@@ -1,33 +1,57 @@
 {
-  "$schema": "./schemas/ip-manifest.schema.json",
-  "manifestVersion": "1.0.0",
   "author": "Daniel Pohl",
   "license": "Exclusive Sole Use",
   "expertID": "EX2025D1218310",
   "executionPriority": "PERMANENT_FIRST_MODE",
-  "timestamp": "2026-10-10T06:30:00Z",
-  "functionalLayers": {
-    "layer0_core": {
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "modules": [
-        { "name": "EUDI-Nexus Engine", "sha256": "8a3f89a...1b" },
-        { "name": "Wave-Grid Mosaic Core", "sha256": "4c9d12e...8f" }
-      ]
-    },
-    "layer1_tools": {
-      "hash": "7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284ddd200126d9069e",
-      "tools": [
-        { "name": "mcp-patent-bridge", "version": "2.4.0", "specSha256": "12ab89c...99" },
-        { "name": "xray-layer-inspector", "version": "1.1.0", "specSha256": "55ef12a...77" }
-      ]
-    },
-    "layer2_urls_endpoints": {
-      "hash": "1d2b86c...33a",
-      "endpoints": [
-        { "url": "https://global.your-domain.com/xray/status", "schemaHash": "33b12ef...00" },
-        { "url": "https://api.eudi-nexus.eu/v1/attest", "schemaHash": "99ee412...ab" }
-      ]
+  "generatedAt": "2026-10-10T11:08:59.783Z",
+  "hashedModules": [
+    {
+      "module": "edge",
+      "sha256": "b4f679e5ad49abe833755f15cf3dd67835ef924b34c6acff515398882cec0d98"
     }
-  }
+  ],
+  "hashedTools": [
+    {
+      "tool": "archive-persistent.js",
+      "sha256": "f783342abbcd2fd1d87223c40c622c4c76b3cde1042b96b7429e046243aa0253"
+    },
+    {
+      "tool": "generate-ip-hashes.js",
+      "sha256": "fad1cf9fa53ed19b4a3b2cb0fa4711073fed9df1016e6a31f0fdbd86da40ae59"
+    },
+    {
+      "tool": "layer-treemap.js",
+      "sha256": "69fc665ca44727e37dd239710047b27dfa7972f3501f371a9e8248a97204c764"
+    },
+    {
+      "tool": "lightning-trace.sh",
+      "sha256": "76e549048652cf8deaf6400c627676903d887d023dbc7468f244968732d45b7a"
+    },
+    {
+      "tool": "request-state-audit.js",
+      "sha256": "3c76e0d84dd238f73166c8f1be090d9391d554a99619419aa4d180676d17b5c5"
+    },
+    {
+      "tool": "sandbox-router.js",
+      "sha256": "75fe47d7ee6dd1cde15b4ed269270a0649adbaf9bb77d70ee6d7b964e25001ef"
+    },
+    {
+      "tool": "spotlight-diff.js",
+      "sha256": "5c20fa34ffeeeeea503c8ea9a3b5a5babc159d56b499b1d88fb0f964ec6a3c68"
+    },
+    {
+      "tool": "sync-branches.js",
+      "sha256": "d233e04b1a8bd459010f779de274e6a0cb31162c73431d25ea41285cdb6302e5"
+    },
+    {
+      "tool": "thunder.js",
+      "sha256": "27b4115122628971beac1a9b232ff012b853d648d1ff5b6a7dffd679198aa682"
+    },
+    {
+      "tool": "xray-inspector.js",
+      "sha256": "f9cef184fcada11b451002c37f4b858d6b0e82f13c202f1daad3ae0070a5f3a3"
+    }
+  ],
+  "hashedEndpoints": [],
+  "rootMerkleHash": "49a919a46a1cbf2ba7f1a59f62b8b5fdb25dacf87386d6eb5e437a6f159a9bbf"
 }
-

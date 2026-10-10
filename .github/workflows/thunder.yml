@@ -50,5 +50,5 @@ jobs:
         if: github.event_name == 'push' && steps.thunder_settings.outputs.STATUS == 'ENABLED'
         uses: actions/attest-build-provenance@v1
         with:
-          subject-path: '.'
+          subject-path: 'ip-manifest.json'
 
