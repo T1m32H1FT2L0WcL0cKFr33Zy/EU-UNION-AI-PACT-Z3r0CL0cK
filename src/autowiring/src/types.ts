@@ -1,4 +1,11 @@
 /**
+ * Creation by Daniel Pohl. All rights reserved.
+ * Licensed under the European Union Public Licence (EUPL-1.2).
+ * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+ *
+ * @author Daniel Pohl
+ * @license EUPL-1.2
+ *
  * Core types of the Auto-Discovery & Auto-Wiring Engine (Masterplan A.7).
  *
  * A connector is anything that can be discovered at runtime, validates its

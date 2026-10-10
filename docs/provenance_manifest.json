@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-0D63489C23CD",
-  "merkle_root": "0d63489c23cd40fd39a0c91725091875ba7ab3937280cba40c1a9f3901273cc7",
+  "production_id": "EUU-DP-20261010-31026C089F58",
+  "merkle_root": "31026c089f5896ce9944320467f23d56aea2601ad12643f1a5b09fea601a0b57",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47610,7 +47610,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 1679329,
-      "sha256": "820b5bccfb51effd55c86511f562892cb40ce8b2d6f0e5e0d5f612bf1b90858d"
+      "sha256": "5823b2bebcf7832d4bd2c0315a8b858cdc27f970bb79aae61f60266d25aa5966"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47829,8 +47829,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74550912,
-      "sha256": "1f06a26070f01337d954afa77ac86f8c8caacd0e03dc19f6d7344e9e9288e727"
+      "bytes": 74550924,
+      "sha256": "e85dc76d5f6309418021f9d9af3a81eb710ded288089440604cbf469add84c6f"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -49219,23 +49219,23 @@
     },
     {
       "path": "src/autowiring/src/engine.ts",
-      "bytes": 5647,
-      "sha256": "629474bc02f20c0585df57fb458aef951764dc19cb7531af3b0f717a0387ca57"
+      "bytes": 5874,
+      "sha256": "0e6ef6708ec8c7ac25470b0af06856aae2c2e93ee06882a9edefc9798ee7de03"
     },
     {
       "path": "src/autowiring/src/fallbacks.ts",
-      "bytes": 2807,
-      "sha256": "3fd0f4beea02086ca51129298fe766ca5d7a2600cc9ecaaee7c41e6244f35e61"
+      "bytes": 3034,
+      "sha256": "aa3e1fcd02e1bc4d9f8c7033b8228d352aa248f12ee1729f201a13080733eb82"
     },
     {
       "path": "src/autowiring/src/index.ts",
-      "bytes": 383,
-      "sha256": "a775e5368834b4a30c87ca7d35dc0a7632a36dbad207d07559af0ca59ef3660d"
+      "bytes": 610,
+      "sha256": "eb9d6d2a6f98491c75ef91f438dc1dd9936dc587e0873b46d2d377b78d8df950"
     },
     {
       "path": "src/autowiring/src/types.ts",
-      "bytes": 1385,
-      "sha256": "a0dac2c1aeeae01a0ab62f0ed7acebb33ebff094a49f359148abf1b3d43aaea7"
+      "bytes": 1612,
+      "sha256": "01484de3d81855eb048e1772955c14fd6811ce015156aed9048985d7c8ec564a"
     },
     {
       "path": "src/autowiring/tsconfig.json",
@@ -50199,8 +50199,8 @@
     },
     {
       "path": "tools/generate_legal_pdf.py",
-      "bytes": 9652,
-      "sha256": "07e4013630210286bc6bde5ba8345c6fc65f5210976047a19f0c7cad979cc1a8"
+      "bytes": 10032,
+      "sha256": "7f4b616f8b215e09826a58ede908f17ec76c3da9ddbc4081bba418332b99f29a"
     },
     {
       "path": "tools/health_check.py",
@@ -50219,13 +50219,13 @@
     },
     {
       "path": "tools/ip_clearing.py",
-      "bytes": 7531,
-      "sha256": "3dd6226b745411cfcf4437946708ea13c22dad3addc0b06044fb410b67fd59e1"
+      "bytes": 7911,
+      "sha256": "6de6d093e18bb7a2e46fd92e8bd127d100e1164120ebc44fe0b0fd42d0fc288a"
     },
     {
       "path": "tools/law_tracer.py",
-      "bytes": 6995,
-      "sha256": "d7568b6e0186550f9fc4da5fd979b33f6ea20d687a98d307e70f915ef4dcc94d"
+      "bytes": 7375,
+      "sha256": "2c26444c39d0a145d1458c9c999eda3b382c633163fc47be4da9f108484353b3"
     },
     {
       "path": "tools/provenance.py",
