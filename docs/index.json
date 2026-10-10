@@ -1,29 +1,29 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 9987,
-  "binary_files": 5536,
-  "lines": 1912689,
-  "code_lines": 1573836,
-  "blank_lines": 338853,
-  "blocks": 309287,
-  "words": 19041876,
-  "characters": 261442809,
-  "bytes": 971675388,
+  "files": 9983,
+  "binary_files": 5535,
+  "lines": 1908843,
+  "code_lines": 1570034,
+  "blank_lines": 338809,
+  "blocks": 309241,
+  "words": 19031930,
+  "characters": 261318454,
+  "bytes": 971549935,
   "by_category": {
     "session-archives": {
-      "files": 9303,
-      "lines": 1603329,
-      "blocks": 283234,
-      "words": 17697307,
-      "bytes": 949548086
+      "files": 9298,
+      "lines": 1603199,
+      "blocks": 283205,
+      "words": 17696609,
+      "bytes": 949541760
     },
     "root": {
-      "files": 264,
-      "lines": 151134,
-      "blocks": 11225,
-      "words": 673838,
-      "bytes": 8618602
+      "files": 267,
+      "lines": 147474,
+      "blocks": 11218,
+      "words": 664921,
+      "bytes": 8503526
     },
     "documentation": {
       "files": 84,
@@ -48,10 +48,10 @@
     },
     "tests": {
       "files": 29,
-      "lines": 4516,
+      "lines": 4515,
       "blocks": 629,
-      "words": 13217,
-      "bytes": 155356
+      "words": 13213,
+      "bytes": 155331
     },
     "deployment": {
       "files": 131,
@@ -69,17 +69,17 @@
     },
     "tooling": {
       "files": 16,
-      "lines": 2477,
+      "lines": 2481,
       "blocks": 267,
-      "words": 8683,
-      "bytes": 83950
+      "words": 8719,
+      "bytes": 84150
     },
     "compliance": {
       "files": 12,
-      "lines": 2145,
+      "lines": 2148,
       "blocks": 286,
-      "words": 6277,
-      "bytes": 71821
+      "words": 6274,
+      "bytes": 71908
     },
     "ai-skill-fabric": {
       "files": 7,
@@ -122,22 +122,15 @@
       "blocks": 15,
       "words": 202,
       "bytes": 2365
-    },
-    "audit-logs": {
-      "files": 2,
-      "lines": 62,
-      "blocks": 10,
-      "words": 360,
-      "bytes": 4313
     }
   },
   "by_suffix": {
     ".json": {
-      "files": 527,
-      "lines": 440001,
-      "blocks": 642,
-      "words": 2646447,
-      "bytes": 31539833
+      "files": 526,
+      "lines": 436351,
+      "blocks": 641,
+      "words": 2639213,
+      "bytes": 31433267
     },
     ".txt": {
       "files": 152,
@@ -148,38 +141,38 @@
     },
     ".html": {
       "files": 324,
-      "lines": 370437,
-      "blocks": 46609,
-      "words": 2114823,
-      "bytes": 29607676
+      "lines": 370463,
+      "blocks": 46607,
+      "words": 2114747,
+      "bytes": 29607496
     },
     ".md": {
-      "files": 913,
-      "lines": 308007,
-      "blocks": 84804,
-      "words": 1636824,
-      "bytes": 15751698
+      "files": 908,
+      "lines": 307828,
+      "blocks": 84769,
+      "words": 1635818,
+      "bytes": 15742589
     },
     ".py": {
       "files": 1218,
-      "lines": 191620,
+      "lines": 191626,
       "blocks": 21209,
-      "words": 832075,
-      "bytes": 8066906
+      "words": 832105,
+      "bytes": 8067175
     },
     "<none>": {
-      "files": 595,
-      "lines": 94812,
-      "blocks": 30995,
-      "words": 9050851,
-      "bytes": 211577217
+      "files": 596,
+      "lines": 94643,
+      "blocks": 30974,
+      "words": 9048812,
+      "bytes": 211564184
     },
     ".yaml": {
       "files": 51,
-      "lines": 32140,
-      "blocks": 6029,
-      "words": 60917,
-      "bytes": 1141389
+      "lines": 32136,
+      "blocks": 6028,
+      "words": 60891,
+      "bytes": 1141198
     },
     ".js": {
       "files": 192,
@@ -196,18 +189,18 @@
       "bytes": 573507
     },
     ".sh": {
-      "files": 205,
-      "lines": 13095,
-      "blocks": 2204,
-      "words": 42525,
-      "bytes": 410097
+      "files": 206,
+      "lines": 13146,
+      "blocks": 2212,
+      "words": 42708,
+      "bytes": 411872
     },
     ".yml": {
-      "files": 72,
-      "lines": 3797,
-      "blocks": 434,
-      "words": 10488,
-      "bytes": 115732
+      "files": 73,
+      "lines": 3870,
+      "blocks": 440,
+      "words": 10710,
+      "bytes": 118285
     },
     ".toml": {
       "files": 85,
@@ -385,11 +378,11 @@
       "bytes": 4418
     },
     ".log": {
-      "files": 5,
+      "files": 4,
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 328499
+      "bytes": 327528
     },
     ".service": {
       "files": 4,
@@ -822,7 +815,7 @@
   "top_words": [
     [
       "types",
-      441195
+      441193
     ],
     [
       "alpha",
@@ -830,7 +823,7 @@
     ],
     [
       "https",
-      279882
+      279575
     ],
     [
       "canary",
@@ -838,7 +831,7 @@
     ],
     [
       "next",
-      225695
+      225694
     ],
     [
       "typescript-eslint",
@@ -850,15 +843,15 @@
     ],
     [
       "org",
-      159816
+      159785
     ],
     [
       "null",
-      98997
+      98998
     ],
     [
       "registry",
-      90122
+      90121
     ],
     [
       "npmjs",
@@ -870,15 +863,15 @@
     ],
     [
       "true",
-      73383
+      73384
     ],
     [
       "version",
-      73292
+      73200
     ],
     [
       "com",
-      72832
+      72614
     ],
     [
       "integrity",
@@ -890,11 +883,11 @@
     ],
     [
       "name",
-      67093
+      66992
     ],
     [
       "url",
-      66262
+      65952
     ],
     [
       "dist",
@@ -906,11 +899,11 @@
     ],
     [
       "dependencies",
-      59474
+      59473
     ],
     [
       "class",
-      57576
+      57575
     ],
     [
       "eslint",
@@ -918,7 +911,7 @@
     ],
     [
       "optional",
-      56897
+      56896
     ],
     [
       "node",
@@ -934,7 +927,7 @@
     ],
     [
       "www",
-      53651
+      53644
     ],
     [
       "sig",
@@ -946,7 +939,7 @@
     ],
     [
       "tarball",
-      53306
+      53305
     ],
     [
       "keyid",
@@ -970,7 +963,7 @@
     ],
     [
       "engines",
-      51144
+      51145
     ],
     [
       "devdependencies",
@@ -986,19 +979,19 @@
     ],
     [
       "glob",
-      49439
+      49436
     ],
     [
       "mit",
-      48249
+      48209
     ],
     [
       "für",
-      47596
+      47598
     ],
     [
       "debug",
-      46788
+      46786
     ],
     [
       "jl3bwswu80pjjokcgh0o2w5c2u4lhqae57gj9cz1kza",
@@ -1010,11 +1003,11 @@
     ],
     [
       "parser",
-      44091
+      44086
     ],
     [
       "code",
-      43780
+      43752
     ],
     [
       "attestations",
@@ -1030,15 +1023,15 @@
     ],
     [
       "div",
-      37980
-    ],
-    [
-      "github",
-      37410
+      37982
     ],
     [
       "ist",
-      37295
+      37298
+    ],
+    [
+      "github",
+      37218
     ],
     [
       "taskr",
@@ -1046,7 +1039,7 @@
     ],
     [
       "type",
-      36450
+      36050
     ],
     [
       "react",
@@ -1054,7 +1047,7 @@
     ],
     [
       "var",
-      32453
+      32423
     ],
     [
       "peerdependenciesmeta",
@@ -1752,80 +1745,96 @@
       "path": ".github/CODEOWNERS",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 3326,
-      "lines": 63,
-      "code_lines": 56,
-      "blank_lines": 7,
-      "blocks": 8,
-      "words": 139,
-      "unique_words": 90,
-      "characters": 3317,
-      "sha256": "946b3c6e7303695c1adc84ea74605062a40f3868aa7ef3a4c716f019af942554",
+      "bytes": 3689,
+      "lines": 77,
+      "code_lines": 68,
+      "blank_lines": 9,
+      "blocks": 10,
+      "words": 170,
+      "unique_words": 103,
+      "characters": 3679,
+      "sha256": "0689e7fb3dd59a2573d2f4a59e0753cbb630292a665748fbf59c4b4a5055e8c9",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 9,
-          "lines": 9,
-          "words": 45,
+          "end_line": 12,
+          "lines": 12,
+          "words": 60,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 11,
-          "end_line": 15,
+          "start_line": 14,
+          "end_line": 18,
           "lines": 5,
           "words": 15,
           "heading": "# =============================================================================="
         },
         {
           "index": 3,
-          "start_line": 17,
-          "end_line": 25,
-          "lines": 9,
-          "words": 16,
+          "start_line": 20,
+          "end_line": 30,
+          "lines": 11,
+          "words": 23,
           "heading": "# =============================================================================="
         },
         {
           "index": 4,
-          "start_line": 27,
-          "end_line": 35,
-          "lines": 9,
-          "words": 21,
+          "start_line": 32,
+          "end_line": 38,
+          "lines": 7,
+          "words": 13,
           "heading": "# =============================================================================="
         },
         {
           "index": 5,
-          "start_line": 37,
-          "end_line": 43,
-          "lines": 7,
-          "words": 15,
+          "start_line": 40,
+          "end_line": 44,
+          "lines": 5,
+          "words": 6,
           "heading": "# =============================================================================="
         },
         {
           "index": 6,
-          "start_line": 45,
-          "end_line": 48,
+          "start_line": 46,
+          "end_line": 49,
           "lines": 4,
-          "words": 5,
+          "words": 4,
           "heading": "# =============================================================================="
         },
         {
           "index": 7,
-          "start_line": 50,
-          "end_line": 54,
-          "lines": 5,
-          "words": 7,
+          "start_line": 51,
+          "end_line": 57,
+          "lines": 7,
+          "words": 13,
           "heading": "# =============================================================================="
         },
         {
           "index": 8,
-          "start_line": 56,
+          "start_line": 59,
           "end_line": 63,
-          "lines": 8,
-          "words": 15,
+          "lines": 5,
+          "words": 6,
           "heading": "# =============================================================================="
+        },
+        {
+          "index": 9,
+          "start_line": 65,
+          "end_line": 69,
+          "lines": 5,
+          "words": 9,
+          "heading": "# =============================================================================="
+        },
+        {
+          "index": 10,
+          "start_line": 71,
+          "end_line": 77,
+          "lines": 7,
+          "words": 21,
+          "heading": "# Patent- und Lizenzdateien im Root"
         }
       ]
     },
@@ -2023,6 +2032,71 @@
       ]
     },
     {
+      "path": ".github/workflows/verify-patent-header.yml",
+      "category": "root",
+      "suffix": ".yml",
+      "bytes": 2553,
+      "lines": 73,
+      "code_lines": 68,
+      "blank_lines": 5,
+      "blocks": 6,
+      "words": 222,
+      "unique_words": 107,
+      "characters": 2540,
+      "sha256": "01900b9d477de6b17cd6205259ba3d23ddb0993c26be6121ae74d49613a7f8e0",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 13,
+          "lines": 13,
+          "words": 52,
+          "heading": "# =============================================================================="
+        },
+        {
+          "index": 2,
+          "start_line": 15,
+          "end_line": 19,
+          "lines": 5,
+          "words": 5,
+          "heading": "on:"
+        },
+        {
+          "index": 3,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 5,
+          "heading": "permissions:"
+        },
+        {
+          "index": 4,
+          "start_line": 25,
+          "end_line": 33,
+          "lines": 9,
+          "words": 20,
+          "heading": "jobs:"
+        },
+        {
+          "index": 5,
+          "start_line": 35,
+          "end_line": 45,
+          "lines": 11,
+          "words": 48,
+          "heading": "- name: Get changed files"
+        },
+        {
+          "index": 6,
+          "start_line": 47,
+          "end_line": 73,
+          "lines": 27,
+          "words": 92,
+          "heading": "- name: Verify header"
+        }
+      ]
+    },
+    {
       "path": ".gitignore",
       "category": "root",
       "suffix": "<none>",
@@ -2051,40 +2125,32 @@
       "path": ".pre-commit-config.yaml",
       "category": "root",
       "suffix": ".yaml",
-      "bytes": 1199,
-      "lines": 34,
-      "code_lines": 32,
-      "blank_lines": 2,
-      "blocks": 3,
-      "words": 90,
-      "unique_words": 57,
-      "characters": 1196,
-      "sha256": "dd85f9ed4809d9aa2e31e10b2af85df6afced9842d1859cd2394ba16f034b9e6",
+      "bytes": 1008,
+      "lines": 30,
+      "code_lines": 29,
+      "blank_lines": 1,
+      "blocks": 2,
+      "words": 64,
+      "unique_words": 42,
+      "characters": 1004,
+      "sha256": "6f9aaae3c3f5bbcf2f3740f113e6f244eb01d2707a275afac76c1a18ccce55b7",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 14,
-          "lines": 14,
-          "words": 44,
+          "end_line": 20,
+          "lines": 20,
+          "words": 43,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 16,
-          "end_line": 23,
-          "lines": 8,
-          "words": 24,
-          "heading": "repos:"
-        },
-        {
-          "index": 3,
-          "start_line": 25,
-          "end_line": 34,
-          "lines": 10,
-          "words": 22,
-          "heading": "# --- Basis-Hygiene ----------------------------------------------------------"
+          "start_line": 22,
+          "end_line": 30,
+          "lines": 9,
+          "words": 21,
+          "heading": "# --- Allgemeine Hygiene-Hooks ---------------------------------------------"
         }
       ]
     },
@@ -3222,15 +3288,15 @@
       "path": "LICENSE",
       "category": "root",
       "suffix": "<none>",
-      "bytes": 14624,
-      "lines": 213,
-      "code_lines": 181,
-      "blank_lines": 32,
-      "blocks": 32,
-      "words": 2235,
-      "unique_words": 537,
-      "characters": 14480,
-      "sha256": "3df27ef46e1bd13ba94999039f4e7acfe042dc5f94ed82e40cee4ca740f19f2d",
+      "bytes": 599,
+      "lines": 12,
+      "code_lines": 9,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 82,
+      "unique_words": 57,
+      "characters": 599,
+      "sha256": "657fa526cd65d8241bf31df7222635ee8c12de5f680d2bd0f87897fe199a5751",
       "binary": false,
       "block_index": [
         {
@@ -3238,256 +3304,89 @@
           "start_line": 1,
           "end_line": 1,
           "lines": 1,
-          "words": 5,
-          "heading": "# EUROPEAN UNION PUBLIC LICENCE v. 1.2 (EUPL-1.2)"
+          "words": 9,
+          "heading": "Copyright (c) 2026 Daniel Pohl / EU-UNION AI Pact. All Rights Reserved."
         },
         {
           "index": 2,
           "start_line": 3,
-          "end_line": 4,
-          "lines": 2,
-          "words": 10,
-          "heading": "Work Creation & Intellectual Property Copyright (c) 2026 Daniel Pohl."
+          "end_line": 5,
+          "lines": 3,
+          "words": 23,
+          "heading": "This source code and all associated intellectual property are proprietary"
         },
         {
           "index": 3,
-          "start_line": 6,
-          "end_line": 7,
-          "lines": 2,
-          "words": 20,
-          "heading": "This software, source code, and associated legal documentation are licensed under the"
+          "start_line": 7,
+          "end_line": 10,
+          "lines": 4,
+          "words": 43,
+          "heading": "The EU-UNION AI Pact software stack, including its architecture, algorithms,"
         },
         {
           "index": 4,
-          "start_line": 9,
+          "start_line": 12,
           "end_line": 12,
+          "lines": 1,
+          "words": 7,
+          "heading": "For licensing inquiries, contact the repository owner."
+        }
+      ]
+    },
+    {
+      "path": "NOTICE",
+      "category": "root",
+      "suffix": "<none>",
+      "bytes": 629,
+      "lines": 18,
+      "code_lines": 14,
+      "blank_lines": 4,
+      "blocks": 5,
+      "words": 83,
+      "unique_words": 56,
+      "characters": 623,
+      "sha256": "fd371ab549886bc81b66bbf44a33a2a4f17a9d3945ed95e78468430a4660577d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 2,
+          "lines": 2,
+          "words": 12,
+          "heading": "EU-UNION AI Pact"
+        },
+        {
+          "index": 2,
+          "start_line": 4,
+          "end_line": 5,
+          "lines": 2,
+          "words": 13,
+          "heading": "This product includes software developed as part of the EU-UNION AI Pact"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 10,
           "lines": 4,
-          "words": 29,
-          "heading": "- **Author & Creator:** Daniel Pohl"
+          "words": 18,
+          "heading": "Third-Party Components"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 14,
+          "lines": 3,
+          "words": 13,
+          "heading": "- FastAPI / Starlette — web framework"
         },
         {
           "index": 5,
-          "start_line": 14,
-          "end_line": 14,
-          "lines": 1,
-          "words": 4,
-          "heading": "## Patent & IP Rights Notice"
-        },
-        {
-          "index": 6,
           "start_line": 16,
-          "end_line": 16,
-          "lines": 1,
-          "words": 6,
-          "heading": "Pursuant to Article 2 of the EUPL-1.2:"
-        },
-        {
-          "index": 7,
-          "start_line": 18,
-          "end_line": 20,
-          "lines": 3,
-          "words": 38,
-          "heading": "- Daniel Pohl grants non-exclusive, royalty-free usage rights to any patents held,"
-        },
-        {
-          "index": 8,
-          "start_line": 22,
-          "end_line": 22,
-          "lines": 1,
-          "words": 0,
-          "heading": "---"
-        },
-        {
-          "index": 9,
-          "start_line": 24,
-          "end_line": 25,
-          "lines": 2,
-          "words": 8,
-          "heading": "EUROPEAN UNION PUBLIC LICENCE v. 1.2"
-        },
-        {
-          "index": 10,
-          "start_line": 27,
-          "end_line": 33,
-          "lines": 7,
-          "words": 100,
-          "heading": "This European Union Public Licence (the ‘EUPL’) applies to the Work (as defined below) which is provided under the"
-        },
-        {
-          "index": 11,
-          "start_line": 35,
-          "end_line": 56,
-          "lines": 22,
-          "words": 255,
-          "heading": "1.Definitions"
-        },
-        {
-          "index": 12,
-          "start_line": 58,
-          "end_line": 74,
-          "lines": 17,
-          "words": 204,
-          "heading": "2.Scope of the rights granted by the Licence"
-        },
-        {
-          "index": 13,
-          "start_line": 76,
-          "end_line": 81,
-          "lines": 6,
-          "words": 89,
-          "heading": "3.Communication of the Source Code"
-        },
-        {
-          "index": 14,
-          "start_line": 83,
-          "end_line": 86,
-          "lines": 4,
-          "words": 44,
-          "heading": "4.Limitations on copyright"
-        },
-        {
-          "index": 15,
-          "start_line": 88,
-          "end_line": 90,
+          "end_line": 18,
           "lines": 3,
           "words": 27,
-          "heading": "5.Obligations of the Licensee"
-        },
-        {
-          "index": 16,
-          "start_line": 92,
-          "end_line": 95,
-          "lines": 4,
-          "words": 74,
-          "heading": "Attribution right: The Licensee shall keep intact all copyright, patent or trademarks notices and all notices that refer"
-        },
-        {
-          "index": 17,
-          "start_line": 97,
-          "end_line": 101,
-          "lines": 5,
-          "words": 84,
-          "heading": "Copyleft clause: If the Licensee distributes or communicates copies of the Original Works or Derivative Works, this"
-        },
-        {
-          "index": 18,
-          "start_line": 103,
-          "end_line": 107,
-          "lines": 5,
-          "words": 83,
-          "heading": "Compatibility clause: If the Licensee Distributes or Communicates Derivative Works or copies thereof based upon both"
-        },
-        {
-          "index": 19,
-          "start_line": 109,
-          "end_line": 114,
-          "lines": 6,
-          "words": 91,
-          "heading": "Provision of Source Code: When distributing or communicating copies of the Work, the Licensee will provide"
-        },
-        {
-          "index": 20,
-          "start_line": 116,
-          "end_line": 122,
-          "lines": 7,
-          "words": 104,
-          "heading": "6.Chain of Authorship"
-        },
-        {
-          "index": 21,
-          "start_line": 124,
-          "end_line": 131,
-          "lines": 8,
-          "words": 110,
-          "heading": "7.Disclaimer of Warranty"
-        },
-        {
-          "index": 22,
-          "start_line": 133,
-          "end_line": 138,
-          "lines": 6,
-          "words": 102,
-          "heading": "8.Disclaimer of Liability"
-        },
-        {
-          "index": 23,
-          "start_line": 140,
-          "end_line": 145,
-          "lines": 6,
-          "words": 85,
-          "heading": "9.Additional agreements"
-        },
-        {
-          "index": 24,
-          "start_line": 147,
-          "end_line": 154,
-          "lines": 8,
-          "words": 119,
-          "heading": "10.Acceptance of the Licence"
-        },
-        {
-          "index": 25,
-          "start_line": 156,
-          "end_line": 160,
-          "lines": 5,
-          "words": 73,
-          "heading": "11.Information to the public"
-        },
-        {
-          "index": 26,
-          "start_line": 162,
-          "end_line": 166,
-          "lines": 5,
-          "words": 57,
-          "heading": "12.Termination of the Licence"
-        },
-        {
-          "index": 27,
-          "start_line": 168,
-          "end_line": 178,
-          "lines": 11,
-          "words": 136,
-          "heading": "13.Miscellaneous"
-        },
-        {
-          "index": 28,
-          "start_line": 180,
-          "end_line": 186,
-          "lines": 7,
-          "words": 96,
-          "heading": "14.Jurisdiction"
-        },
-        {
-          "index": 29,
-          "start_line": 188,
-          "end_line": 193,
-          "lines": 6,
-          "words": 58,
-          "heading": "15.Applicable Law"
-        },
-        {
-          "index": 30,
-          "start_line": 196,
-          "end_line": 196,
-          "lines": 1,
-          "words": 1,
-          "heading": "Appendix"
-        },
-        {
-          "index": 31,
-          "start_line": 198,
-          "end_line": 208,
-          "lines": 11,
-          "words": 65,
-          "heading": "‘Compatible Licences’ according to Article 5 EUPL are:"
-        },
-        {
-          "index": 32,
-          "start_line": 210,
-          "end_line": 213,
-          "lines": 4,
-          "words": 58,
-          "heading": "The European Commission may update this Appendix to later versions of the above licences without producing"
+          "heading": "Each third-party component is governed by its own license. The inclusion of"
         }
       ]
     },
@@ -3557,18 +3456,67 @@
       ]
     },
     {
+      "path": "PATENTS.md",
+      "category": "root",
+      "suffix": ".md",
+      "bytes": 565,
+      "lines": 13,
+      "code_lines": 10,
+      "blank_lines": 3,
+      "blocks": 4,
+      "words": 62,
+      "unique_words": 47,
+      "characters": 564,
+      "sha256": "5e57d5a9f650d66ccce5a129cc9ddb83d3883f874d6cc724714115d4de0c3959",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "# Patent Notice"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 17,
+          "heading": "This software, its architecture, and algorithms are covered by one or more"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 10,
+          "lines": 5,
+          "words": 28,
+          "heading": "- **Patent / Application ID:** EPxxxxxxx / EX2025D1218310"
+        },
+        {
+          "index": 4,
+          "start_line": 12,
+          "end_line": 13,
+          "lines": 2,
+          "words": 15,
+          "heading": "Notice: No license under any patent rights is granted unless explicitly"
+        }
+      ]
+    },
+    {
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 89459,
+      "bytes": 89453,
       "lines": 1951,
       "code_lines": 1584,
       "blank_lines": 367,
       "blocks": 368,
-      "words": 7468,
-      "unique_words": 2422,
-      "characters": 83076,
-      "sha256": "990be7496db14bd62dcd3c283778fbc4a8e465821d4223521e125c2439ad2efe",
+      "words": 7458,
+      "unique_words": 2412,
+      "characters": 83071,
+      "sha256": "45b5db0f2d26710a21d9a7f8fa5a771010196542198ab21df1610c2bc5b0bdbe",
       "binary": false,
       "block_index": [
         {
@@ -6480,8 +6428,8 @@
           "start_line": 1941,
           "end_line": 1941,
           "lines": 1,
-          "words": 26,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
+          "words": 16,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2) und [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice"
         },
         {
           "index": 365,
@@ -135906,63 +135854,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/logs/decision_log.md",
-      "category": "session-archives",
-      "suffix": ".md",
-      "bytes": 1078,
-      "lines": 22,
-      "code_lines": 18,
-      "blank_lines": 4,
-      "blocks": 5,
-      "words": 116,
-      "unique_words": 79,
-      "characters": 1078,
-      "sha256": "98d0e084cf16aa29edb785c3b074d24ce06b2b83521268a441302fabca1e179b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-07-24T07:05:36.419981+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 13,
-          "lines": 9,
-          "words": 67,
-          "heading": "1. **Add AI Fraternity Network module**"
-        },
-        {
-          "index": 4,
-          "start_line": 15,
-          "end_line": 18,
-          "lines": 4,
-          "words": 29,
-          "heading": "2. **Regenerate build artefacts**"
-        },
-        {
-          "index": 5,
-          "start_line": 20,
-          "end_line": 22,
-          "lines": 3,
-          "words": 15,
-          "heading": "3. **Validation**"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/pyproject.toml",
       "category": "session-archives",
       "suffix": ".toml",
@@ -142364,79 +142255,6 @@
           "lines": 2301,
           "words": 5773,
           "heading": "{"
-        }
-      ]
-    },
-    {
-      "path": "archives/sibling_zips/EU-UNION-AI-PACT__-3-Z3r0CL0cK.R0cK2/logs/decision_log.md",
-      "category": "session-archives",
-      "suffix": ".md",
-      "bytes": 1546,
-      "lines": 32,
-      "code_lines": 26,
-      "blank_lines": 6,
-      "blocks": 7,
-      "words": 175,
-      "unique_words": 105,
-      "characters": 1545,
-      "sha256": "911d3a67d0ff4cd87c4da4ab4219887b7cf6887170a2e44c54d42e56f9276c16",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-07-31T11:57:00.925097+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 9,
-          "lines": 5,
-          "words": 32,
-          "heading": "1. **Consolidate child deliverables**"
-        },
-        {
-          "index": 4,
-          "start_line": 11,
-          "end_line": 18,
-          "lines": 8,
-          "words": 66,
-          "heading": "2. **Integrate API credentials and connectors**"
-        },
-        {
-          "index": 5,
-          "start_line": 20,
-          "end_line": 23,
-          "lines": 4,
-          "words": 28,
-          "heading": "3. **Wire new modules into CompleteBuild**"
-        },
-        {
-          "index": 6,
-          "start_line": 25,
-          "end_line": 28,
-          "lines": 4,
-          "words": 29,
-          "heading": "4. **Regenerate build artefacts**"
-        },
-        {
-          "index": 7,
-          "start_line": 30,
-          "end_line": 32,
-          "lines": 3,
-          "words": 15,
-          "heading": "5. **Validation**"
         }
       ]
     },
@@ -1297821,63 +1297639,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/logs/decision_log.md",
-      "category": "session-archives",
-      "suffix": ".md",
-      "bytes": 1078,
-      "lines": 22,
-      "code_lines": 18,
-      "blank_lines": 4,
-      "blocks": 5,
-      "words": 116,
-      "unique_words": 79,
-      "characters": 1078,
-      "sha256": "98d0e084cf16aa29edb785c3b074d24ce06b2b83521268a441302fabca1e179b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-07-24T07:05:36.419981+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 13,
-          "lines": 9,
-          "words": 67,
-          "heading": "1. **Add AI Fraternity Network module**"
-        },
-        {
-          "index": 4,
-          "start_line": 15,
-          "end_line": 18,
-          "lines": 4,
-          "words": 29,
-          "heading": "2. **Regenerate build artefacts**"
-        },
-        {
-          "index": 5,
-          "start_line": 20,
-          "end_line": 22,
-          "lines": 3,
-          "words": 15,
-          "heading": "3. **Validation**"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/pyproject.toml",
       "category": "session-archives",
       "suffix": ".toml",
@@ -1972426,63 +1972187,6 @@
       ]
     },
     {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/logs/decision_log.md",
-      "category": "session-archives",
-      "suffix": ".md",
-      "bytes": 1078,
-      "lines": 22,
-      "code_lines": 18,
-      "blank_lines": 4,
-      "blocks": 5,
-      "words": 116,
-      "unique_words": 79,
-      "characters": 1078,
-      "sha256": "98d0e084cf16aa29edb785c3b074d24ce06b2b83521268a441302fabca1e179b",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-07-24T07:05:36.419981+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 13,
-          "lines": 9,
-          "words": 67,
-          "heading": "1. **Add AI Fraternity Network module**"
-        },
-        {
-          "index": 4,
-          "start_line": 15,
-          "end_line": 18,
-          "lines": 4,
-          "words": 29,
-          "heading": "2. **Regenerate build artefacts**"
-        },
-        {
-          "index": 5,
-          "start_line": 20,
-          "end_line": 22,
-          "lines": 3,
-          "words": 15,
-          "heading": "3. **Validation**"
-        }
-      ]
-    },
-    {
       "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/archives/sibling_zips/Finance_Systems_Compliance/Finance_Systems_Compliance/pyproject.toml",
       "category": "session-archives",
       "suffix": ".toml",
@@ -1978973,79 +1978677,6 @@
           "lines": 2301,
           "words": 5773,
           "heading": "{"
-        }
-      ]
-    },
-    {
-      "path": "archives/sibling_zips/Z3r0CL0cK-R0cK2__Z3r0CL0cK.R0cK2-Transformers---World-Bank-Eyes-AeTHer-by.-Hnoss.PrisMaTHarIOn-from-ShineHealthCare/logs/decision_log.md",
-      "category": "session-archives",
-      "suffix": ".md",
-      "bytes": 1546,
-      "lines": 32,
-      "code_lines": 26,
-      "blank_lines": 6,
-      "blocks": 7,
-      "words": 175,
-      "unique_words": 105,
-      "characters": 1545,
-      "sha256": "911d3a67d0ff4cd87c4da4ab4219887b7cf6887170a2e44c54d42e56f9276c16",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-07-31T11:57:00.925097+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 9,
-          "lines": 5,
-          "words": 32,
-          "heading": "1. **Consolidate child deliverables**"
-        },
-        {
-          "index": 4,
-          "start_line": 11,
-          "end_line": 18,
-          "lines": 8,
-          "words": 66,
-          "heading": "2. **Integrate API credentials and connectors**"
-        },
-        {
-          "index": 5,
-          "start_line": 20,
-          "end_line": 23,
-          "lines": 4,
-          "words": 28,
-          "heading": "3. **Wire new modules into CompleteBuild**"
-        },
-        {
-          "index": 6,
-          "start_line": 25,
-          "end_line": 28,
-          "lines": 4,
-          "words": 29,
-          "heading": "4. **Regenerate build artefacts**"
-        },
-        {
-          "index": 7,
-          "start_line": 30,
-          "end_line": 32,
-          "lines": 3,
-          "words": 15,
-          "heading": "5. **Validation**"
         }
       ]
     },
@@ -2433804,7 +2433435,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "f5fc57384446078e8c4271fd4db8a447aa28a93e57aa0f2949c5a183a9ddd684",
+      "sha256": "b036ed94ee749733c7d21ab3c07961e0fcdd13dffcddd0ec998eff93f203ba3d",
       "binary": false,
       "block_index": [
         {
@@ -2449711,7 +2449342,7 @@
       "words": 556,
       "unique_words": 186,
       "characters": 4176,
-      "sha256": "a58828cc3ca58b2bc6dbd5ea4062a4077c5619b4452172afa2b3d5ba1c665a6b",
+      "sha256": "eeb0873475344c2411f5dc90ac282a818ad6419721984ef7976fd415c6190700",
       "binary": false,
       "block_index": [
         {
@@ -2449995,7 +2449626,7 @@
       "words": 383,
       "unique_words": 174,
       "characters": 3899,
-      "sha256": "f5fc57384446078e8c4271fd4db8a447aa28a93e57aa0f2949c5a183a9ddd684",
+      "sha256": "b036ed94ee749733c7d21ab3c07961e0fcdd13dffcddd0ec998eff93f203ba3d",
       "binary": false,
       "block_index": [
         {
@@ -2468613,7 +2468244,7 @@
       "words": 276,
       "unique_words": 132,
       "characters": 2351,
-      "sha256": "c40caaae13a97228499d80ee0739c623b979d7bea4c77e49106d9bdf4950a1be",
+      "sha256": "f16b6b0213a983a8363292376712ebb44cb9d0efcabb51b9978acec10c552f01",
       "binary": false,
       "block_index": [
         {
@@ -2468630,7 +2468261,7 @@
           "end_line": 3,
           "lines": 1,
           "words": 3,
-          "heading": "Generated at 2026-10-09T21:14:52.007166+00:00."
+          "heading": "Generated at 2026-10-09T21:14:08.674608+00:00."
         },
         {
           "index": 3,
@@ -2472637,7 +2472268,7 @@
       "words": 172,
       "unique_words": 53,
       "characters": 2947,
-      "sha256": "9c83c003b1734daa23019cbf52b5d268e91dc50ec23df9ec093b2a4ac0e648d1",
+      "sha256": "77f67334341a4e4cfb7997d638615cf58e5aa6ea20ea7d4d7fb48f2a1e3cdd9c",
       "binary": false,
       "block_index": [
         {
@@ -2479573,119 +2479204,6 @@
           "heading": "def test_dockstation_cycle(tmp_path):"
         }
       ]
-    },
-    {
-      "path": "logs/decision_log.md",
-      "category": "audit-logs",
-      "suffix": ".md",
-      "bytes": 3342,
-      "lines": 62,
-      "code_lines": 53,
-      "blank_lines": 9,
-      "blocks": 10,
-      "words": 360,
-      "unique_words": 220,
-      "characters": 3340,
-      "sha256": "a5fb2685a076ceddf9b9fdbbdf286b26b8890ce056b3b8eae66d689fece8793f",
-      "binary": false,
-      "block_index": [
-        {
-          "index": 1,
-          "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "# Decision Log"
-        },
-        {
-          "index": 2,
-          "start_line": 3,
-          "end_line": 3,
-          "lines": 1,
-          "words": 3,
-          "heading": "Last updated: 2026-10-09T21:51:18+00:00."
-        },
-        {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 9,
-          "lines": 5,
-          "words": 32,
-          "heading": "1. **Consolidate child deliverables**"
-        },
-        {
-          "index": 4,
-          "start_line": 11,
-          "end_line": 14,
-          "lines": 4,
-          "words": 44,
-          "heading": "2. **Integrate API credentials and connectors**"
-        },
-        {
-          "index": 5,
-          "start_line": 16,
-          "end_line": 19,
-          "lines": 4,
-          "words": 28,
-          "heading": "3. **Wire new modules into CompleteBuild**"
-        },
-        {
-          "index": 6,
-          "start_line": 21,
-          "end_line": 30,
-          "lines": 10,
-          "words": 68,
-          "heading": "4. **Add the Finance Datapipe (Atomic Code Projector)**"
-        },
-        {
-          "index": 7,
-          "start_line": 32,
-          "end_line": 35,
-          "lines": 4,
-          "words": 29,
-          "heading": "5. **Regenerate build artefacts**"
-        },
-        {
-          "index": 8,
-          "start_line": 37,
-          "end_line": 39,
-          "lines": 3,
-          "words": 15,
-          "heading": "6. **Validation**"
-        },
-        {
-          "index": 9,
-          "start_line": 41,
-          "end_line": 48,
-          "lines": 8,
-          "words": 50,
-          "heading": "7. **Regenerate HCR-FA core reference anchor (2026-10-09)**"
-        },
-        {
-          "index": 10,
-          "start_line": 50,
-          "end_line": 62,
-          "lines": 13,
-          "words": 89,
-          "heading": "8. **Quality-gate remediation: zero fails (2026-10-09)**"
-        }
-      ]
-    },
-    {
-      "path": "logs/grid_run_final.log",
-      "category": "audit-logs",
-      "suffix": ".log",
-      "bytes": 971,
-      "lines": 0,
-      "code_lines": 0,
-      "blank_lines": 0,
-      "blocks": 0,
-      "words": 0,
-      "unique_words": 0,
-      "characters": 0,
-      "sha256": "4f613319f866d78b6ccfd515d5f3aca275de7a2259aab37ad437c28027d115f3",
-      "binary": true,
-      "block_index": []
     },
     {
       "path": "mcp/build_neimo_index.py",
@@ -2601930,27 +2601448,83 @@
       ]
     },
     {
-      "path": "sbom.json",
+      "path": "scripts/install.sh",
       "category": "root",
-      "suffix": ".json",
-      "bytes": 106566,
-      "lines": 3650,
-      "code_lines": 3650,
-      "blank_lines": 0,
-      "blocks": 1,
-      "words": 7234,
-      "unique_words": 621,
-      "characters": 106566,
-      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e",
+      "suffix": ".sh",
+      "bytes": 1775,
+      "lines": 51,
+      "code_lines": 44,
+      "blank_lines": 7,
+      "blocks": 8,
+      "words": 183,
+      "unique_words": 89,
+      "characters": 1773,
+      "sha256": "b35f3573306597470d65e6cc5398b4938103e3144ac64b373f56631eed57cb4d",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 3650,
-          "lines": 3650,
-          "words": 7234,
-          "heading": "{"
+          "end_line": 16,
+          "lines": 16,
+          "words": 63,
+          "heading": "#!/usr/bin/env bash"
+        },
+        {
+          "index": 2,
+          "start_line": 18,
+          "end_line": 19,
+          "lines": 2,
+          "words": 7,
+          "heading": "REPO_ROOT=\"$(cd \"$(dirname \"${BASH_SOURCE[0]}\")/..\" && pwd)\""
+        },
+        {
+          "index": 3,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 9,
+          "heading": "echo \"==> EU-UNION AI Pact bootstrap\""
+        },
+        {
+          "index": 4,
+          "start_line": 24,
+          "end_line": 30,
+          "lines": 7,
+          "words": 33,
+          "heading": "# 1. Python version check"
+        },
+        {
+          "index": 5,
+          "start_line": 32,
+          "end_line": 38,
+          "lines": 7,
+          "words": 21,
+          "heading": "# 2. Virtual environment"
+        },
+        {
+          "index": 6,
+          "start_line": 40,
+          "end_line": 43,
+          "lines": 4,
+          "words": 18,
+          "heading": "# 3. Install project + dev extras"
+        },
+        {
+          "index": 7,
+          "start_line": 45,
+          "end_line": 47,
+          "lines": 3,
+          "words": 17,
+          "heading": "# 4. Run the full quality gate"
+        },
+        {
+          "index": 8,
+          "start_line": 49,
+          "end_line": 51,
+          "lines": 3,
+          "words": 15,
+          "heading": "echo \"\""
         }
       ]
     },
@@ -2607549,15 +2607123,15 @@
       "path": "src/chain_of_custody/custody.py",
       "category": "root",
       "suffix": ".py",
-      "bytes": 8267,
+      "bytes": 8274,
       "lines": 218,
       "code_lines": 183,
       "blank_lines": 35,
       "blocks": 28,
-      "words": 706,
-      "unique_words": 247,
-      "characters": 8234,
-      "sha256": "eb3699217545547f8b49bad9c1d3678932ffa3d9218758315c2595a8595be251",
+      "words": 707,
+      "unique_words": 248,
+      "characters": 8241,
+      "sha256": "c1316ff08ed818bc0ee67d7569215f02ef0da9754047bedd7bcfe3f5ffdd7175",
       "binary": false,
       "block_index": [
         {
@@ -2607693,7 +2607267,7 @@
           "start_line": 139,
           "end_line": 142,
           "lines": 4,
-          "words": 24,
+          "words": 25,
           "heading": "Jede Schicht wird sequenziell verifiziert; die Fingerprints bilden eine"
         },
         {
@@ -2608105,15 +2607679,15 @@
       "path": "src/compliance/eu_act_check.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 4508,
-      "lines": 138,
-      "code_lines": 111,
+      "bytes": 4522,
+      "lines": 139,
+      "code_lines": 112,
       "blank_lines": 27,
       "blocks": 23,
-      "words": 388,
+      "words": 390,
       "unique_words": 179,
-      "characters": 4492,
-      "sha256": "5c848dac6dcee8c89582c9a5919f12a5bdc4fc032b3bc14369839c2c9b7ac6c8",
+      "characters": 4506,
+      "sha256": "205e08d14d7b36d287ec86803db0a013f8bfc85593cb5513439a4c0a8f1bd331",
       "binary": false,
       "block_index": [
         {
@@ -2608239,63 +2607813,63 @@
         {
           "index": 16,
           "start_line": 85,
-          "end_line": 104,
-          "lines": 20,
-          "words": 67,
+          "end_line": 105,
+          "lines": 21,
+          "words": 69,
           "heading": "# Prüfe alle Python-Dateien im Projekt auf verbotene Muster."
         },
         {
           "index": 17,
-          "start_line": 106,
-          "end_line": 110,
+          "start_line": 107,
+          "end_line": 111,
           "lines": 5,
           "words": 17,
           "heading": "if not violations:"
         },
         {
           "index": 18,
-          "start_line": 112,
-          "end_line": 112,
+          "start_line": 113,
+          "end_line": 113,
           "lines": 1,
           "words": 8,
           "heading": "return SovereigntyResult(status=status, checks=checks, violations=violations)"
         },
         {
           "index": 19,
-          "start_line": 115,
-          "end_line": 116,
+          "start_line": 116,
+          "end_line": 117,
           "lines": 2,
           "words": 14,
           "heading": "def main() -> None:"
         },
         {
           "index": 20,
-          "start_line": 118,
-          "end_line": 119,
+          "start_line": 119,
+          "end_line": 120,
           "lines": 2,
           "words": 6,
           "heading": "checker = EUActSovereigntyCheck(project_root)"
         },
         {
           "index": 21,
-          "start_line": 121,
-          "end_line": 131,
+          "start_line": 122,
+          "end_line": 132,
           "lines": 11,
           "words": 15,
           "heading": "print("
         },
         {
           "index": 22,
-          "start_line": 133,
-          "end_line": 134,
+          "start_line": 134,
+          "end_line": 135,
           "lines": 2,
           "words": 7,
           "heading": "if result.status == SovereigntyStatus.RED:"
         },
         {
           "index": 23,
-          "start_line": 137,
-          "end_line": 138,
+          "start_line": 138,
+          "end_line": 139,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2609142,15 +2608716,15 @@
       "path": "src/compliance/open_compliance/iso20022_bridge.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 10396,
-      "lines": 288,
-      "code_lines": 239,
+      "bytes": 10421,
+      "lines": 290,
+      "code_lines": 241,
       "blank_lines": 49,
       "blocks": 37,
-      "words": 947,
+      "words": 941,
       "unique_words": 255,
-      "characters": 10375,
-      "sha256": "fe4103646282bfc999b2968f7eb50f447b91b77d60b28be089426e6edfa78dca",
+      "characters": 10400,
+      "sha256": "10a2a5bf79cf2a086d1a6dfd9667989d7b266b91074ddac07d25a2cbd9cba5cb",
       "binary": false,
       "block_index": [
         {
@@ -2609372,79 +2608946,79 @@
         {
           "index": 28,
           "start_line": 195,
-          "end_line": 198,
-          "lines": 4,
-          "words": 24,
-          "heading": "if not amount_node.text or not amount_node.text.strip():"
+          "end_line": 199,
+          "lines": 5,
+          "words": 21,
+          "heading": "amount_text = (amount_node.text or \"\").strip()"
         },
         {
           "index": 29,
-          "start_line": 200,
-          "end_line": 214,
+          "start_line": 201,
+          "end_line": 215,
           "lines": 15,
           "words": 69,
           "heading": "return PaymentInstruction("
         },
         {
           "index": 30,
-          "start_line": 216,
-          "end_line": 222,
+          "start_line": 217,
+          "end_line": 223,
           "lines": 7,
           "words": 39,
           "heading": "@classmethod"
         },
         {
           "index": 31,
-          "start_line": 224,
-          "end_line": 226,
+          "start_line": 225,
+          "end_line": 227,
           "lines": 3,
           "words": 23,
           "heading": "amt_node = next((el for el in lqd.iter() if _localname(el.tag) == \"Amt\"), None)"
         },
         {
           "index": 32,
-          "start_line": 228,
-          "end_line": 231,
-          "lines": 4,
-          "words": 24,
-          "heading": "if not amt_node.text or not amt_node.text.strip():"
+          "start_line": 229,
+          "end_line": 233,
+          "lines": 5,
+          "words": 21,
+          "heading": "amount_text = (amt_node.text or \"\").strip()"
         },
         {
           "index": 33,
-          "start_line": 233,
-          "end_line": 241,
+          "start_line": 235,
+          "end_line": 243,
           "lines": 9,
           "words": 38,
           "heading": "return LiquidityTransfer("
         },
         {
           "index": 34,
-          "start_line": 243,
-          "end_line": 256,
+          "start_line": 245,
+          "end_line": 258,
           "lines": 14,
           "words": 65,
           "heading": "@classmethod"
         },
         {
           "index": 35,
-          "start_line": 259,
-          "end_line": 260,
+          "start_line": 261,
+          "end_line": 262,
           "lines": 2,
           "words": 5,
           "heading": "def main() -> None:"
         },
         {
           "index": 36,
-          "start_line": 262,
-          "end_line": 284,
+          "start_line": 264,
+          "end_line": 286,
           "lines": 23,
           "words": 79,
           "heading": "sample_pacs008 = \"\"\"<?xml version=\"1.0\" encoding=\"UTF-8\"?>"
         },
         {
           "index": 37,
-          "start_line": 287,
-          "end_line": 288,
+          "start_line": 289,
+          "end_line": 290,
           "lines": 2,
           "words": 4,
           "heading": "if __name__ == \"__main__\":"
@@ -2610025,15 +2609599,15 @@
       "path": "src/compliance/open_compliance/tech_stack.py",
       "category": "compliance",
       "suffix": ".py",
-      "bytes": 10299,
+      "bytes": 10347,
       "lines": 304,
       "code_lines": 268,
       "blank_lines": 36,
       "blocks": 30,
-      "words": 857,
+      "words": 858,
       "unique_words": 358,
-      "characters": 10262,
-      "sha256": "67e6a731f1e821bc466c6ef7ecb300fe206ba34a49f1360abbe594b0f17890e7",
+      "characters": 10310,
+      "sha256": "2ca0d49b5b7343e9833866b392f69dd3d1eda06d091d74faff4eb1df9d680867",
       "binary": false,
       "block_index": [
         {
@@ -2610137,7 +2609711,7 @@
           "start_line": 60,
           "end_line": 100,
           "lines": 41,
-          "words": 127,
+          "words": 128,
           "heading": "_CORE_LEDGER = StackLayerSpec("
         },
         {
@@ -2629429,15 +2629003,15 @@
       "path": "tests/test_audit.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 3848,
-      "lines": 105,
-      "code_lines": 79,
+      "bytes": 3823,
+      "lines": 104,
+      "code_lines": 78,
       "blank_lines": 26,
       "blocks": 17,
-      "words": 405,
-      "unique_words": 136,
-      "characters": 3848,
-      "sha256": "f7be172eb8dd7bee0f7f148a33c5cf679ec608892b134cc9fffccaea5f793118",
+      "words": 401,
+      "unique_words": 134,
+      "characters": 3823,
+      "sha256": "106ec476862cf41446b1e1ad365144e44cc1626f413e24fb2fe4bdebc0d730cb",
       "binary": false,
       "block_index": [
         {
@@ -2629523,55 +2629097,55 @@
         {
           "index": 11,
           "start_line": 59,
-          "end_line": 72,
-          "lines": 14,
-          "words": 96,
+          "end_line": 71,
+          "lines": 13,
+          "words": 92,
           "heading": "def test_default_audit_on_repo() -> None:"
         },
         {
           "index": 12,
-          "start_line": 75,
-          "end_line": 79,
+          "start_line": 74,
+          "end_line": 78,
           "lines": 5,
           "words": 25,
           "heading": "def test_traceability_catches_missing_path(tmp_path: Path) -> None:"
         },
         {
           "index": 13,
-          "start_line": 81,
-          "end_line": 83,
+          "start_line": 80,
+          "end_line": 82,
           "lines": 3,
           "words": 12,
           "heading": "findings = _check_traceability(ctx)"
         },
         {
           "index": 14,
-          "start_line": 86,
-          "end_line": 88,
+          "start_line": 85,
+          "end_line": 87,
           "lines": 3,
           "words": 21,
           "heading": "def test_registry_catches_missing_module(tmp_path: Path, monkeypatch) -> None:"
         },
         {
           "index": 15,
-          "start_line": 90,
-          "end_line": 93,
+          "start_line": 89,
+          "end_line": 92,
           "lines": 4,
           "words": 28,
           "heading": "monkeypatch.setattr(rules, \"_build_report\", lambda ctx: {\"modules\": []})"
         },
         {
           "index": 16,
-          "start_line": 96,
-          "end_line": 99,
+          "start_line": 95,
+          "end_line": 98,
           "lines": 4,
           "words": 17,
           "heading": "def test_summary_string() -> None:"
         },
         {
           "index": 17,
-          "start_line": 102,
-          "end_line": 105,
+          "start_line": 101,
+          "end_line": 104,
           "lines": 4,
           "words": 19,
           "heading": "def test_report_data_is_json_safe() -> None:"
@@ -2635164,15 +2634738,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 4432,
-      "lines": 112,
-      "code_lines": 103,
+      "bytes": 4179,
+      "lines": 108,
+      "code_lines": 99,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 437,
-      "unique_words": 209,
-      "characters": 4431,
-      "sha256": "3b7628c4cf770474eb86c11355096dc9ca7698ffc18ed68ef9291d1f89b3fcc3",
+      "words": 424,
+      "unique_words": 201,
+      "characters": 4178,
+      "sha256": "ad47ff3d873c700d69b990f850302cb5a45436fabecbb786cc5c3613de03a087",
       "binary": false,
       "block_index": [
         {
@@ -2635202,31 +2634776,31 @@
         {
           "index": 4,
           "start_line": 10,
-          "end_line": 64,
-          "lines": 55,
-          "words": 243,
+          "end_line": 60,
+          "lines": 51,
+          "words": 230,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 67,
-          "end_line": 91,
+          "start_line": 63,
+          "end_line": 87,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 94,
-          "end_line": 108,
+          "start_line": 90,
+          "end_line": 104,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 111,
-          "end_line": 112,
+          "start_line": 107,
+          "end_line": 108,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2635801,15 +2635375,15 @@
       "path": "tools/index_builder.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 15265,
-      "lines": 510,
-      "code_lines": 456,
+      "bytes": 15499,
+      "lines": 514,
+      "code_lines": 460,
       "blank_lines": 54,
       "blocks": 40,
-      "words": 1526,
-      "unique_words": 403,
-      "characters": 15237,
-      "sha256": "7c5535d43a4ec7db71b149903dea6c472b872d97d602c9792475126c310745a2",
+      "words": 1551,
+      "unique_words": 415,
+      "characters": 15471,
+      "sha256": "2bce812b7d88fd2094e541bdda0e3af3ddb65cd714d6c7394f9864154253c247",
       "binary": false,
       "block_index": [
         {
@@ -2635879,255 +2635453,255 @@
         {
           "index": 9,
           "start_line": 39,
-          "end_line": 51,
-          "lines": 13,
-          "words": 11,
+          "end_line": 55,
+          "lines": 17,
+          "words": 36,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 10,
-          "start_line": 53,
-          "end_line": 64,
+          "start_line": 57,
+          "end_line": 68,
           "lines": 12,
           "words": 47,
           "heading": "# Artefacts derived from this index are excluded, otherwise indexing its own"
         },
         {
           "index": 11,
-          "start_line": 66,
-          "end_line": 85,
+          "start_line": 70,
+          "end_line": 89,
           "lines": 20,
           "words": 17,
           "heading": "TEXT_SUFFIXES = frozenset("
         },
         {
           "index": 12,
-          "start_line": 87,
-          "end_line": 104,
+          "start_line": 91,
+          "end_line": 108,
           "lines": 18,
           "words": 43,
           "heading": "CATEGORIES: tuple[tuple[str, str], ...] = ("
         },
         {
           "index": 13,
-          "start_line": 106,
-          "end_line": 126,
+          "start_line": 110,
+          "end_line": 130,
           "lines": 21,
           "words": 23,
           "heading": "WORD_RE = re.compile(r\"[A-Za-zÄÖÜäöüß_][A-Za-zÄÖÜäöüß0-9_\\-]+\")"
         },
         {
           "index": 14,
-          "start_line": 129,
-          "end_line": 131,
+          "start_line": 133,
+          "end_line": 135,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 15,
-          "start_line": 133,
-          "end_line": 138,
+          "start_line": 137,
+          "end_line": 142,
           "lines": 6,
           "words": 12,
           "heading": "index: int"
         },
         {
           "index": 16,
-          "start_line": 141,
-          "end_line": 143,
+          "start_line": 145,
+          "end_line": 147,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 17,
-          "start_line": 145,
-          "end_line": 158,
+          "start_line": 149,
+          "end_line": 162,
           "lines": 14,
           "words": 32,
           "heading": "path: str"
         },
         {
           "index": 18,
-          "start_line": 161,
-          "end_line": 163,
+          "start_line": 165,
+          "end_line": 167,
           "lines": 3,
           "words": 6,
           "heading": "@dataclass"
         },
         {
           "index": 19,
-          "start_line": 165,
-          "end_line": 179,
+          "start_line": 169,
+          "end_line": 183,
           "lines": 15,
           "words": 41,
           "heading": "root: str"
         },
         {
           "index": 20,
-          "start_line": 182,
-          "end_line": 186,
+          "start_line": 186,
+          "end_line": 190,
           "lines": 5,
           "words": 27,
           "heading": "def _category(relative: str) -> str:"
         },
         {
           "index": 21,
-          "start_line": 189,
-          "end_line": 190,
+          "start_line": 193,
+          "end_line": 194,
           "lines": 2,
           "words": 16,
           "heading": "def _gitignored_files(root: Path) -> frozenset[str]:"
         },
         {
           "index": 22,
-          "start_line": 192,
-          "end_line": 207,
+          "start_line": 196,
+          "end_line": 211,
           "lines": 16,
           "words": 70,
           "heading": "Uses ``git ls-files --ignored --exclude-standard`` so that test"
         },
         {
           "index": 23,
-          "start_line": 210,
-          "end_line": 224,
+          "start_line": 214,
+          "end_line": 228,
           "lines": 15,
           "words": 53,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 24,
-          "start_line": 227,
-          "end_line": 230,
+          "start_line": 231,
+          "end_line": 234,
           "lines": 4,
           "words": 17,
           "heading": "def _blocks(lines: list[str]) -> list[BlockEntry]:"
         },
         {
           "index": 25,
-          "start_line": 232,
-          "end_line": 246,
+          "start_line": 236,
+          "end_line": 250,
           "lines": 15,
           "words": 39,
           "heading": "def flush(end_line: int) -> None:"
         },
         {
           "index": 26,
-          "start_line": 248,
-          "end_line": 260,
+          "start_line": 252,
+          "end_line": 264,
           "lines": 13,
           "words": 40,
           "heading": "for number, line in enumerate(lines, start=1):"
         },
         {
           "index": 27,
-          "start_line": 263,
-          "end_line": 276,
+          "start_line": 267,
+          "end_line": 280,
           "lines": 14,
           "words": 45,
           "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
         },
         {
           "index": 28,
-          "start_line": 278,
-          "end_line": 293,
+          "start_line": 282,
+          "end_line": 297,
           "lines": 16,
           "words": 28,
           "heading": "if not is_text:"
         },
         {
           "index": 29,
-          "start_line": 295,
-          "end_line": 316,
+          "start_line": 299,
+          "end_line": 320,
           "lines": 22,
           "words": 84,
           "heading": "lines = text.splitlines()"
         },
         {
           "index": 30,
-          "start_line": 319,
-          "end_line": 331,
+          "start_line": 323,
+          "end_line": 335,
           "lines": 13,
           "words": 62,
           "heading": "def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:"
         },
         {
           "index": 31,
-          "start_line": 334,
-          "end_line": 336,
+          "start_line": 338,
+          "end_line": 340,
           "lines": 3,
           "words": 20,
           "heading": "# Stable repository identifier for the index ``root`` field, used as a"
         },
         {
           "index": 32,
-          "start_line": 339,
-          "end_line": 340,
+          "start_line": 343,
+          "end_line": 344,
           "lines": 2,
           "words": 14,
           "heading": "def _stable_root_name(root: Path) -> str:"
         },
         {
           "index": 33,
-          "start_line": 342,
-          "end_line": 362,
+          "start_line": 346,
+          "end_line": 366,
           "lines": 21,
           "words": 104,
           "heading": "The directory name (``root.name``) is not stable across worktrees and"
         },
         {
           "index": 34,
-          "start_line": 365,
-          "end_line": 385,
+          "start_line": 369,
+          "end_line": 389,
           "lines": 21,
           "words": 128,
           "heading": "def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:"
         },
         {
           "index": 35,
-          "start_line": 388,
-          "end_line": 464,
+          "start_line": 392,
+          "end_line": 468,
           "lines": 77,
           "words": 239,
           "heading": "def _markdown(index: RepositoryIndex) -> str:"
         },
         {
           "index": 36,
-          "start_line": 467,
-          "end_line": 477,
+          "start_line": 471,
+          "end_line": 481,
           "lines": 11,
           "words": 52,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 37,
-          "start_line": 479,
-          "end_line": 482,
+          "start_line": 483,
+          "end_line": 486,
           "lines": 4,
           "words": 22,
           "heading": "root = Path(args.root).resolve()"
         },
         {
           "index": 38,
-          "start_line": 484,
-          "end_line": 496,
+          "start_line": 488,
+          "end_line": 500,
           "lines": 13,
           "words": 51,
           "heading": "json_path = root / \"docs\" / \"index.json\""
         },
         {
           "index": 39,
-          "start_line": 498,
-          "end_line": 506,
+          "start_line": 502,
+          "end_line": 510,
           "lines": 9,
           "words": 33,
           "heading": "json_path.parent.mkdir(parents=True, exist_ok=True)"
         },
         {
           "index": 40,
-          "start_line": 509,
-          "end_line": 510,
+          "start_line": 513,
+          "end_line": 514,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2636138,15 +2635712,15 @@
       "path": "tools/provenance.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 12043,
-      "lines": 352,
-      "code_lines": 303,
+      "bytes": 12262,
+      "lines": 356,
+      "code_lines": 307,
       "blank_lines": 49,
       "blocks": 36,
-      "words": 1206,
-      "unique_words": 342,
-      "characters": 12036,
-      "sha256": "c00da19f3660248f333498ef0ea4c83c2a3673ce46102ef8ae0631919f8ab6bd",
+      "words": 1230,
+      "unique_words": 355,
+      "characters": 12255,
+      "sha256": "81853b538c76826e5368510145a43947a3758ce7e4ac9eea57bf233df252281c",
       "binary": false,
       "block_index": [
         {
@@ -2636224,215 +2635798,215 @@
         {
           "index": 10,
           "start_line": 43,
-          "end_line": 55,
-          "lines": 13,
-          "words": 11,
+          "end_line": 59,
+          "lines": 17,
+          "words": 35,
           "heading": "EXCLUDED_DIRS = frozenset("
         },
         {
           "index": 11,
-          "start_line": 57,
-          "end_line": 65,
+          "start_line": 61,
+          "end_line": 69,
           "lines": 9,
           "words": 32,
           "heading": "# Generated artefacts that embed the result of this tool are excluded from the"
         },
         {
           "index": 12,
-          "start_line": 67,
-          "end_line": 69,
+          "start_line": 71,
+          "end_line": 73,
           "lines": 3,
           "words": 15,
           "heading": "UUID_NAMESPACE = uuid.uuid5(uuid.NAMESPACE_URL, \"https://eu-union-ai-pact.eu/provenance\")"
         },
         {
           "index": 13,
-          "start_line": 72,
-          "end_line": 74,
+          "start_line": 76,
+          "end_line": 78,
           "lines": 3,
           "words": 14,
           "heading": "@dataclass(frozen=True)"
         },
         {
           "index": 14,
-          "start_line": 76,
-          "end_line": 95,
+          "start_line": 80,
+          "end_line": 99,
           "lines": 20,
           "words": 90,
           "heading": "author: str = \"Daniel Pohl\""
         },
         {
           "index": 15,
-          "start_line": 98,
-          "end_line": 100,
+          "start_line": 102,
+          "end_line": 104,
           "lines": 3,
           "words": 8,
           "heading": "@dataclass"
         },
         {
           "index": 16,
-          "start_line": 102,
-          "end_line": 104,
+          "start_line": 106,
+          "end_line": 108,
           "lines": 3,
           "words": 6,
           "heading": "path: str"
         },
         {
           "index": 17,
-          "start_line": 107,
-          "end_line": 109,
+          "start_line": 111,
+          "end_line": 113,
           "lines": 3,
           "words": 9,
           "heading": "@dataclass"
         },
         {
           "index": 18,
-          "start_line": 111,
-          "end_line": 119,
+          "start_line": 115,
+          "end_line": 123,
           "lines": 9,
           "words": 22,
           "heading": "production_id: str"
         },
         {
           "index": 19,
-          "start_line": 122,
-          "end_line": 123,
+          "start_line": 126,
+          "end_line": 127,
           "lines": 2,
           "words": 16,
           "heading": "def _gitignored_files(root: Path) -> frozenset[str]:"
         },
         {
           "index": 20,
-          "start_line": 125,
-          "end_line": 140,
+          "start_line": 129,
+          "end_line": 144,
           "lines": 16,
           "words": 71,
           "heading": "Uses ``git ls-files --ignored --exclude-standard -o`` so that test"
         },
         {
           "index": 21,
-          "start_line": 143,
-          "end_line": 157,
+          "start_line": 147,
+          "end_line": 161,
           "lines": 15,
           "words": 53,
           "heading": "def _iter_files(root: Path) -> list[Path]:"
         },
         {
           "index": 22,
-          "start_line": 160,
-          "end_line": 166,
+          "start_line": 164,
+          "end_line": 170,
           "lines": 7,
           "words": 27,
           "heading": "def _leaf(path: str, payload: bytes) -> bytes:"
         },
         {
           "index": 23,
-          "start_line": 169,
-          "end_line": 185,
+          "start_line": 173,
+          "end_line": 189,
           "lines": 17,
           "words": 70,
           "heading": "def merkle_root(leaves: list[bytes]) -> str:"
         },
         {
           "index": 24,
-          "start_line": 188,
-          "end_line": 203,
+          "start_line": 192,
+          "end_line": 207,
           "lines": 16,
           "words": 61,
           "heading": "def build_provenance(root: Path, produced_on: date | None = None) -> Provenance:"
         },
         {
           "index": 25,
-          "start_line": 205,
-          "end_line": 217,
+          "start_line": 209,
+          "end_line": 221,
           "lines": 13,
           "words": 43,
           "heading": "root_hash = merkle_root(leaves)"
         },
         {
           "index": 26,
-          "start_line": 220,
-          "end_line": 232,
+          "start_line": 224,
+          "end_line": 236,
           "lines": 13,
           "words": 44,
           "heading": "def _identity_payload(record: Provenance) -> str:"
         },
         {
           "index": 27,
-          "start_line": 235,
-          "end_line": 241,
+          "start_line": 239,
+          "end_line": 245,
           "lines": 7,
           "words": 27,
           "heading": "def _manifest_payload(record: Provenance) -> str:"
         },
         {
           "index": 28,
-          "start_line": 244,
-          "end_line": 284,
+          "start_line": 248,
+          "end_line": 288,
           "lines": 41,
           "words": 166,
           "heading": "def _markdown(record: Provenance) -> str:"
         },
         {
           "index": 29,
-          "start_line": 287,
-          "end_line": 292,
+          "start_line": 291,
+          "end_line": 296,
           "lines": 6,
           "words": 32,
           "heading": "def _verify(root: Path) -> int:"
         },
         {
           "index": 30,
-          "start_line": 294,
-          "end_line": 296,
+          "start_line": 298,
+          "end_line": 300,
           "lines": 3,
           "words": 18,
           "heading": "committed = json.loads(identity_path.read_text(encoding=\"utf-8\"))"
         },
         {
           "index": 31,
-          "start_line": 298,
-          "end_line": 315,
+          "start_line": 302,
+          "end_line": 319,
           "lines": 18,
           "words": 80,
           "heading": "if current.merkle_root != committed[\"merkle_root\"]:"
         },
         {
           "index": 32,
-          "start_line": 317,
-          "end_line": 319,
+          "start_line": 321,
+          "end_line": 323,
           "lines": 3,
           "words": 13,
           "heading": "print(\"provenance verified: {}\".format(current.production_id))"
         },
         {
           "index": 33,
-          "start_line": 322,
-          "end_line": 333,
+          "start_line": 326,
+          "end_line": 337,
           "lines": 12,
           "words": 55,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
           "index": 34,
-          "start_line": 335,
-          "end_line": 336,
+          "start_line": 339,
+          "end_line": 340,
           "lines": 2,
           "words": 6,
           "heading": "if args.verify:"
         },
         {
           "index": 35,
-          "start_line": 338,
-          "end_line": 348,
+          "start_line": 342,
+          "end_line": 352,
           "lines": 11,
           "words": 67,
           "heading": "produced_on = date.fromisoformat(args.date) if args.date else None"
         },
         {
           "index": 36,
-          "start_line": 351,
-          "end_line": 352,
+          "start_line": 355,
+          "end_line": 356,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"
@@ -2636984,15 +2636558,15 @@
       "path": "website/index.html",
       "category": "root",
       "suffix": ".html",
-      "bytes": 83058,
-      "lines": 1275,
-      "code_lines": 1225,
-      "blank_lines": 50,
-      "blocks": 51,
-      "words": 9189,
-      "unique_words": 1726,
-      "characters": 82423,
-      "sha256": "defb506d311725a12e9bfbed7e853140f0dc0ed35dc3ab33b2492a4144a77986",
+      "bytes": 82968,
+      "lines": 1288,
+      "code_lines": 1239,
+      "blank_lines": 49,
+      "blocks": 50,
+      "words": 9151,
+      "unique_words": 1740,
+      "characters": 82334,
+      "sha256": "d7e566d1da2a3117fcf882a7602053bbcae2fffe1c200dcbf5335a291b83dbe6",
       "binary": false,
       "block_index": [
         {
@@ -2637166,242 +2636740,234 @@
         {
           "index": 22,
           "start_line": 362,
-          "end_line": 400,
-          "lines": 39,
-          "words": 234,
+          "end_line": 388,
+          "lines": 27,
+          "words": 101,
           "heading": "/* ---------- responsive ---------- */"
         },
         {
           "index": 23,
-          "start_line": 402,
-          "end_line": 407,
-          "lines": 6,
-          "words": 17,
-          "heading": "</style>"
-        },
-        {
-          "index": 24,
-          "start_line": 409,
-          "end_line": 430,
+          "start_line": 390,
+          "end_line": 411,
           "lines": 22,
           "words": 93,
           "heading": "<!-- ================= NAV ================= -->"
         },
         {
-          "index": 25,
-          "start_line": 432,
-          "end_line": 466,
+          "index": 24,
+          "start_line": 413,
+          "end_line": 447,
           "lines": 35,
           "words": 200,
           "heading": "<!-- ================= HERO ================= -->"
         },
         {
-          "index": 26,
-          "start_line": 468,
-          "end_line": 478,
+          "index": 25,
+          "start_line": 449,
+          "end_line": 459,
           "lines": 11,
           "words": 79,
           "heading": "<!-- ================= STATS ================= -->"
         },
         {
-          "index": 27,
-          "start_line": 480,
-          "end_line": 536,
+          "index": 26,
+          "start_line": 461,
+          "end_line": 517,
           "lines": 57,
           "words": 390,
           "heading": "<!-- ================= IDENTITY ================= -->"
         },
         {
-          "index": 28,
-          "start_line": 538,
-          "end_line": 548,
+          "index": 27,
+          "start_line": 519,
+          "end_line": 529,
           "lines": 11,
           "words": 52,
           "heading": "<!-- ================= PROJECTS ================= -->"
         },
         {
-          "index": 29,
-          "start_line": 550,
-          "end_line": 573,
+          "index": 28,
+          "start_line": 531,
+          "end_line": 554,
           "lines": 24,
           "words": 246,
           "heading": "<article class=\"card proj flagship reveal\">"
         },
         {
-          "index": 30,
-          "start_line": 575,
-          "end_line": 594,
+          "index": 29,
+          "start_line": 556,
+          "end_line": 575,
           "lines": 20,
           "words": 211,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 31,
-          "start_line": 596,
-          "end_line": 616,
+          "index": 30,
+          "start_line": 577,
+          "end_line": 597,
           "lines": 21,
           "words": 198,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 32,
-          "start_line": 618,
-          "end_line": 636,
+          "index": 31,
+          "start_line": 599,
+          "end_line": 617,
           "lines": 19,
           "words": 181,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 33,
-          "start_line": 638,
-          "end_line": 657,
+          "index": 32,
+          "start_line": 619,
+          "end_line": 638,
           "lines": 20,
-          "words": 193,
+          "words": 191,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 34,
-          "start_line": 659,
-          "end_line": 679,
+          "index": 33,
+          "start_line": 640,
+          "end_line": 660,
           "lines": 21,
           "words": 199,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 35,
-          "start_line": 681,
-          "end_line": 699,
+          "index": 34,
+          "start_line": 662,
+          "end_line": 680,
           "lines": 19,
           "words": 187,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 36,
-          "start_line": 701,
-          "end_line": 721,
+          "index": 35,
+          "start_line": 682,
+          "end_line": 702,
           "lines": 21,
           "words": 201,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 37,
-          "start_line": 723,
-          "end_line": 742,
+          "index": 36,
+          "start_line": 704,
+          "end_line": 723,
           "lines": 20,
           "words": 194,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 38,
-          "start_line": 744,
-          "end_line": 761,
+          "index": 37,
+          "start_line": 725,
+          "end_line": 742,
           "lines": 18,
           "words": 187,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 39,
-          "start_line": 763,
-          "end_line": 778,
+          "index": 38,
+          "start_line": 744,
+          "end_line": 759,
           "lines": 16,
           "words": 149,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 40,
-          "start_line": 780,
-          "end_line": 799,
+          "index": 39,
+          "start_line": 761,
+          "end_line": 780,
           "lines": 20,
           "words": 214,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 41,
-          "start_line": 801,
-          "end_line": 803,
+          "index": 40,
+          "start_line": 782,
+          "end_line": 784,
           "lines": 3,
           "words": 3,
           "heading": "</div>"
         },
         {
-          "index": 42,
-          "start_line": 805,
-          "end_line": 845,
+          "index": 41,
+          "start_line": 786,
+          "end_line": 826,
           "lines": 41,
           "words": 257,
           "heading": "<!-- ================= DOMAINS ================= -->"
         },
         {
-          "index": 43,
-          "start_line": 847,
-          "end_line": 925,
+          "index": 42,
+          "start_line": 828,
+          "end_line": 906,
           "lines": 79,
           "words": 684,
           "heading": "<!-- ================= TECH ================= -->"
         },
         {
-          "index": 44,
-          "start_line": 927,
-          "end_line": 970,
+          "index": 43,
+          "start_line": 908,
+          "end_line": 951,
           "lines": 44,
           "words": 304,
           "heading": "<!-- ================= RESEARCH ================= -->"
         },
         {
-          "index": 45,
-          "start_line": 972,
-          "end_line": 1024,
+          "index": 44,
+          "start_line": 953,
+          "end_line": 1005,
           "lines": 53,
           "words": 281,
           "heading": "<!-- ================= TIMELINE ================= -->"
         },
         {
-          "index": 46,
-          "start_line": 1026,
-          "end_line": 1077,
+          "index": 45,
+          "start_line": 1007,
+          "end_line": 1058,
           "lines": 52,
           "words": 338,
           "heading": "<!-- ================= TEAM ================= -->"
         },
         {
-          "index": 47,
-          "start_line": 1079,
-          "end_line": 1109,
+          "index": 46,
+          "start_line": 1060,
+          "end_line": 1090,
           "lines": 31,
           "words": 133,
           "heading": "<!-- ================= CONTACT ================= -->"
         },
         {
-          "index": 48,
-          "start_line": 1111,
-          "end_line": 1151,
+          "index": 47,
+          "start_line": 1092,
+          "end_line": 1132,
           "lines": 41,
           "words": 546,
           "heading": "<!-- ================= DOCS ================= -->"
         },
         {
-          "index": 49,
-          "start_line": 1153,
-          "end_line": 1242,
+          "index": 48,
+          "start_line": 1134,
+          "end_line": 1223,
           "lines": 90,
           "words": 736,
           "heading": "<!-- ================= DEEP DIVES ================= -->"
         },
         {
-          "index": 50,
-          "start_line": 1244,
-          "end_line": 1271,
+          "index": 49,
+          "start_line": 1225,
+          "end_line": 1252,
           "lines": 28,
           "words": 126,
           "heading": "<!-- ================= FOOTER ================= -->"
         },
         {
-          "index": 51,
-          "start_line": 1273,
-          "end_line": 1275,
-          "lines": 3,
-          "words": 8,
-          "heading": "<script src=\"js/site.js\"></script>"
+          "index": 50,
+          "start_line": 1254,
+          "end_line": 1288,
+          "lines": 35,
+          "words": 122,
+          "heading": "<script>"
         }
       ]
     },
@@ -2637409,15 +2636975,15 @@
       "path": "website/index_de.html",
       "category": "root",
       "suffix": ".html",
-      "bytes": 84805,
-      "lines": 1275,
-      "code_lines": 1225,
-      "blank_lines": 50,
-      "blocks": 51,
-      "words": 8692,
-      "unique_words": 1984,
-      "characters": 83845,
-      "sha256": "03e6d29a61ce85d362ebbed7d97f631178c9428d95afdb791c963fc92c8ed8ee",
+      "bytes": 84715,
+      "lines": 1288,
+      "code_lines": 1239,
+      "blank_lines": 49,
+      "blocks": 50,
+      "words": 8654,
+      "unique_words": 1998,
+      "characters": 83756,
+      "sha256": "9d345709cefe0b38c0a3dbf6c5d863d87c168dcdd919824f37cf4687a9b2fc97",
       "binary": false,
       "block_index": [
         {
@@ -2637591,242 +2637157,234 @@
         {
           "index": 22,
           "start_line": 362,
-          "end_line": 400,
-          "lines": 39,
-          "words": 234,
+          "end_line": 388,
+          "lines": 27,
+          "words": 101,
           "heading": "/* ---------- responsive ---------- */"
         },
         {
           "index": 23,
-          "start_line": 402,
-          "end_line": 407,
-          "lines": 6,
-          "words": 17,
-          "heading": "</style>"
-        },
-        {
-          "index": 24,
-          "start_line": 409,
-          "end_line": 430,
+          "start_line": 390,
+          "end_line": 411,
           "lines": 22,
           "words": 91,
           "heading": "<!-- ================= NAV ================= -->"
         },
         {
-          "index": 25,
-          "start_line": 432,
-          "end_line": 466,
+          "index": 24,
+          "start_line": 413,
+          "end_line": 447,
           "lines": 35,
           "words": 192,
           "heading": "<!-- ================= HERO ================= -->"
         },
         {
-          "index": 26,
-          "start_line": 468,
-          "end_line": 478,
+          "index": 25,
+          "start_line": 449,
+          "end_line": 459,
           "lines": 11,
           "words": 76,
           "heading": "<!-- ================= STATS ================= -->"
         },
         {
-          "index": 27,
-          "start_line": 480,
-          "end_line": 536,
+          "index": 26,
+          "start_line": 461,
+          "end_line": 517,
           "lines": 57,
           "words": 369,
           "heading": "<!-- ================= IDENTITY ================= -->"
         },
         {
-          "index": 28,
-          "start_line": 538,
-          "end_line": 548,
+          "index": 27,
+          "start_line": 519,
+          "end_line": 529,
           "lines": 11,
           "words": 46,
           "heading": "<!-- ================= PROJECTS ================= -->"
         },
         {
-          "index": 29,
-          "start_line": 550,
-          "end_line": 573,
+          "index": 28,
+          "start_line": 531,
+          "end_line": 554,
           "lines": 24,
           "words": 229,
           "heading": "<article class=\"card proj flagship reveal\">"
         },
         {
-          "index": 30,
-          "start_line": 575,
-          "end_line": 594,
+          "index": 29,
+          "start_line": 556,
+          "end_line": 575,
           "lines": 20,
           "words": 194,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 31,
-          "start_line": 596,
-          "end_line": 616,
+          "index": 30,
+          "start_line": 577,
+          "end_line": 597,
           "lines": 21,
           "words": 190,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 32,
-          "start_line": 618,
-          "end_line": 636,
+          "index": 31,
+          "start_line": 599,
+          "end_line": 617,
           "lines": 19,
           "words": 167,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 33,
-          "start_line": 638,
-          "end_line": 657,
+          "index": 32,
+          "start_line": 619,
+          "end_line": 638,
           "lines": 20,
-          "words": 178,
+          "words": 176,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 34,
-          "start_line": 659,
-          "end_line": 679,
+          "index": 33,
+          "start_line": 640,
+          "end_line": 660,
           "lines": 21,
           "words": 186,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 35,
-          "start_line": 681,
-          "end_line": 699,
+          "index": 34,
+          "start_line": 662,
+          "end_line": 680,
           "lines": 19,
           "words": 170,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 36,
-          "start_line": 701,
-          "end_line": 721,
+          "index": 35,
+          "start_line": 682,
+          "end_line": 702,
           "lines": 21,
           "words": 191,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 37,
-          "start_line": 723,
-          "end_line": 742,
+          "index": 36,
+          "start_line": 704,
+          "end_line": 723,
           "lines": 20,
           "words": 173,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 38,
-          "start_line": 744,
-          "end_line": 761,
+          "index": 37,
+          "start_line": 725,
+          "end_line": 742,
           "lines": 18,
           "words": 175,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 39,
-          "start_line": 763,
-          "end_line": 778,
+          "index": 38,
+          "start_line": 744,
+          "end_line": 759,
           "lines": 16,
           "words": 140,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 40,
-          "start_line": 780,
-          "end_line": 799,
+          "index": 39,
+          "start_line": 761,
+          "end_line": 780,
           "lines": 20,
           "words": 200,
           "heading": "<article class=\"card proj reveal\">"
         },
         {
-          "index": 41,
-          "start_line": 801,
-          "end_line": 803,
+          "index": 40,
+          "start_line": 782,
+          "end_line": 784,
           "lines": 3,
           "words": 3,
           "heading": "</div>"
         },
         {
-          "index": 42,
-          "start_line": 805,
-          "end_line": 845,
+          "index": 41,
+          "start_line": 786,
+          "end_line": 826,
           "lines": 41,
           "words": 238,
           "heading": "<!-- ================= DOMAINS ================= -->"
         },
         {
-          "index": 43,
-          "start_line": 847,
-          "end_line": 925,
+          "index": 42,
+          "start_line": 828,
+          "end_line": 906,
           "lines": 79,
           "words": 617,
           "heading": "<!-- ================= TECH ================= -->"
         },
         {
-          "index": 44,
-          "start_line": 927,
-          "end_line": 970,
+          "index": 43,
+          "start_line": 908,
+          "end_line": 951,
           "lines": 44,
           "words": 274,
           "heading": "<!-- ================= RESEARCH ================= -->"
         },
         {
-          "index": 45,
-          "start_line": 972,
-          "end_line": 1024,
+          "index": 44,
+          "start_line": 953,
+          "end_line": 1005,
           "lines": 53,
           "words": 243,
           "heading": "<!-- ================= TIMELINE ================= -->"
         },
         {
-          "index": 46,
-          "start_line": 1026,
-          "end_line": 1077,
+          "index": 45,
+          "start_line": 1007,
+          "end_line": 1058,
           "lines": 52,
           "words": 314,
           "heading": "<!-- ================= TEAM ================= -->"
         },
         {
-          "index": 47,
-          "start_line": 1079,
-          "end_line": 1109,
+          "index": 46,
+          "start_line": 1060,
+          "end_line": 1090,
           "lines": 31,
           "words": 130,
           "heading": "<!-- ================= CONTACT ================= -->"
         },
         {
-          "index": 48,
-          "start_line": 1111,
-          "end_line": 1151,
+          "index": 47,
+          "start_line": 1092,
+          "end_line": 1132,
           "lines": 41,
           "words": 535,
           "heading": "<!-- ================= DOCS ================= -->"
         },
         {
-          "index": 49,
-          "start_line": 1153,
-          "end_line": 1242,
+          "index": 48,
+          "start_line": 1134,
+          "end_line": 1223,
           "lines": 90,
           "words": 648,
           "heading": "<!-- ================= TIEFGÄNGE ================= -->"
         },
         {
-          "index": 50,
-          "start_line": 1244,
-          "end_line": 1271,
+          "index": 49,
+          "start_line": 1225,
+          "end_line": 1252,
           "lines": 28,
           "words": 120,
           "heading": "<!-- ================= FOOTER ================= -->"
         },
         {
-          "index": 51,
-          "start_line": 1273,
-          "end_line": 1275,
-          "lines": 3,
-          "words": 8,
-          "heading": "<script src=\"js/site.js\"></script>"
+          "index": 50,
+          "start_line": 1254,
+          "end_line": 1288,
+          "lines": 35,
+          "words": 122,
+          "heading": "<script>"
         }
       ]
     },

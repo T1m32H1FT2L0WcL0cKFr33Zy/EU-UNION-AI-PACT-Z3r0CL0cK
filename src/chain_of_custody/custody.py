@@ -138,7 +138,7 @@ class CustodyChain:
 
     Jede Schicht wird sequenziell verifiziert; die Fingerprints bilden eine
     Hash-Kette (jedes Element referenziert den Vorgänger), sodass eine
-    Veränderung an beliebiger Stelle die Kette bricht.
+    unbefugte Änderung an beliebiger Stelle die Kette bricht.
     """
 
     def __init__(self, subject: str) -> None:

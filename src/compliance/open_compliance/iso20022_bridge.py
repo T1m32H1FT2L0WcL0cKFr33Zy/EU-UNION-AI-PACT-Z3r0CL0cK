@@ -11,7 +11,7 @@ atomares Settlement auf der DLT-Ebene ausgeführt werden.
 
 Unterstützte Nachrichten:
     - pacs.008.001.08  (FIToFICstmrCdtTrf)  — Interbank-Kundenüberweisung
-    - camt.050.001.05  (LqdtyTrf)           — Liquiditätsübertragung (T2 <-> T2S)
+    - camt.050.001.05  (LqdtyTrf)           — Liquiditätsübertragung (T2 <-> TARGET2-Securities)
 
 Nur die Python-Standardbibliothek (xml.etree.ElementTree) wird verwendet.
 """
@@ -192,9 +192,10 @@ class ISO20022Parser:
         if amount_node is None:
             raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> fehlt.")
 
-        if not amount_node.text or not amount_node.text.strip():
-            raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> ohne Betrag.")
-        amount = Decimal(amount_node.text.strip())
+        amount_text = (amount_node.text or "").strip()
+        if not amount_text:
+            raise ISO20022ParseError("pacs.008: <IntrBkSttlmAmt> ist leer.")
+        amount = Decimal(amount_text)
         currency = amount_node.get("Ccy", "")
 
         return PaymentInstruction(
@@ -225,9 +226,10 @@ class ISO20022Parser:
         if amt_node is None:
             raise ISO20022ParseError("camt.050: <Amt> fehlt.")
 
-        if not amt_node.text or not amt_node.text.strip():
-            raise ISO20022ParseError("camt.050: <Amt> ohne Betrag.")
-        amount = Decimal(amt_node.text.strip())
+        amount_text = (amt_node.text or "").strip()
+        if not amount_text:
+            raise ISO20022ParseError("camt.050: <Amt> ist leer.")
+        amount = Decimal(amount_text)
         currency = amt_node.get("WthCcy", "")
 
         return LiquidityTransfer(

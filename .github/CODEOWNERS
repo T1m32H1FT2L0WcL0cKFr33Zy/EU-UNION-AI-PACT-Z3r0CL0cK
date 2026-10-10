@@ -1,21 +1,24 @@
 # ==============================================================================
-# CODEOWNERS — EU Union AI Pact (Z3r0CL0cK)
+# CODEOWNERS — EU-UNION AI Pact
 # ==============================================================================
-# Themenbasierte Zuständigkeiten (Last Match Wins).
-# Bei Pull Requests werden die zugeordneten Owner automatisch als Reviewer
-# vorgeschlagen. Die Durchsetzung ("Require review from Code Owners") erfolgt
-# über Branch Protection Rules / Rulesets — siehe
-# docs/GITHUB_BRANCH_PROTECTION.md (erfordert GitHub Pro oder öffentliches Repo).
-# ==============================================================================
+# Weist Pfade und Module den zuständigen Reviewern zu. Bei Pull Requests
+# werden die hier genannten Owner automatisch als Reviewer hinzugefügt.
+#
+# Syntax: [Pfad/Muster] [Owner]
+# "Last Match Wins": Weiter unten stehende Regeln überschreiben obere.
+#
+# Hinweis: Teams (z. B. @EU-UNION-AI-PACT/legal-team) können ergänzt werden,
+# sobald sie auf GitHub angelegt sind. Bis dahin ist EU-UNION-AI-PACT der
+# zuständige Owner für alle Pfade.
 
 # ==============================================================================
 # GLOBAL FALLBACK
 # ==============================================================================
-# Alle Dateien, die unten nicht explizit geregelt sind, gehen an den Core-Owner.
+# Alle Dateien, die unten nicht explizit geregelt sind, gehen an den Owner.
 * @EU-UNION-AI-PACT
 
 # ==============================================================================
-# KATEGORIE: Infrastruktur & CI/CD
+# INFRASTRUKTUR & DEVOPS (Wichtig für das gesamte Repo)
 # ==============================================================================
 /.github/                     @EU-UNION-AI-PACT
 /scripts/                     @EU-UNION-AI-PACT
@@ -23,41 +26,52 @@
 /deploy_complete/             @EU-UNION-AI-PACT
 Dockerfile                    @EU-UNION-AI-PACT
 *.dockerfile                  @EU-UNION-AI-PACT
+*.yml                         @EU-UNION-AI-PACT
+*.yaml                        @EU-UNION-AI-PACT
 
 # ==============================================================================
-# KATEGORIE: Sicherheit & Compliance (höchste Sicherheitsstufe)
+# KERN-QUELLCODE (src/)
 # ==============================================================================
+/src/                         @EU-UNION-AI-PACT
 /src/compliance/              @EU-UNION-AI-PACT
 /src/mesh/                    @EU-UNION-AI-PACT
-/tools/                       @EU-UNION-AI-PACT
-PRODUCTION_ID.json            @EU-UNION-AI-PACT
-PATENT.md                     @EU-UNION-AI-PACT
-LICENSE                       @EU-UNION-AI-PACT
-
-# ==============================================================================
-# KATEGORIE: Finance Core & Skill Fabric
-# ==============================================================================
 /src/finance/                 @EU-UNION-AI-PACT
-/src/audit/                   @EU-UNION-AI-PACT
-/mcp/                         @EU-UNION-AI-PACT
-/proof_tool/                  @EU-UNION-AI-PACT
 
 # ==============================================================================
-# KATEGORIE: Tests & Qualitätssicherung
+# TESTS & TOOLS
 # ==============================================================================
 /tests/                       @EU-UNION-AI-PACT
+/tools/                       @EU-UNION-AI-PACT
 
 # ==============================================================================
-# KATEGORIE: Dokumentation & Governance
+# FRONTEND & WEBSITE
+# ==============================================================================
+/website/                     @EU-UNION-AI-PACT
+
+# ==============================================================================
+# MCP / AGENTIC GRID / PROOF TOOLS
+# ==============================================================================
+/mcp/                         @EU-UNION-AI-PACT
+/proof_tool/                  @EU-UNION-AI-PACT
+/freezy-cloud/                @EU-UNION-AI-PACT
+/catalog/                     @EU-UNION-AI-PACT
+
+# ==============================================================================
+# DOKUMENTATION & COMPLIANCE
 # ==============================================================================
 /docs/                        @EU-UNION-AI-PACT
 *.md                          @EU-UNION-AI-PACT
 
 # ==============================================================================
-# KATEGORIE: Archive & Research (historische Aufzeichnungen)
+# LEGAL & INTELLECTUAL PROPERTY (IP)
 # ==============================================================================
-/archives/                    @EU-UNION-AI-PACT
-/research/                    @EU-UNION-AI-PACT
-/catalog/                     @EU-UNION-AI-PACT
-/freezy-cloud/                @EU-UNION-AI-PACT
-/website/                     @EU-UNION-AI-PACT
+# Gesamter rechtlicher Ordner
+/legal/                       @EU-UNION-AI-PACT
+
+# Patent- und Lizenzdateien im Root
+/PATENTS.md                   @EU-UNION-AI-PACT
+/PATENT.md                    @EU-UNION-AI-PACT
+/LICENSE                      @EU-UNION-AI-PACT
+/LICENSE.md                   @EU-UNION-AI-PACT
+/NOTICE                       @EU-UNION-AI-PACT
+/NOTICE.md                    @EU-UNION-AI-PACT
