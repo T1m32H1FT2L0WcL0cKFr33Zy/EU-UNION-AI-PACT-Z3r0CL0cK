@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-A7E0AC799DC9",
-  "merkle_root": "a7e0ac799dc90f9ac8c533e197e1c7e8268843963d18043159890fef63f03112",
+  "production_id": "EUU-DP-20261010-0427E40FFC8B",
+  "merkle_root": "0427e40ffc8b0e7c211561d05f5d22cb6ba70ff49052d91da78a94f05b0385be",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -79,8 +79,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 89363,
-      "sha256": "e3d30db78731c378a42f52340e6047108ea5e7e165b0914a27fb1d64d1e3a9ca"
+      "bytes": 89459,
+      "sha256": "990be7496db14bd62dcd3c283778fbc4a8e465821d4223521e125c2439ad2efe"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -47419,8 +47419,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1674374,
-      "sha256": "898dc6756c83a0aa88f85b6adcf52755c78ef7bb9287375be8e9003d50dac16d"
+      "bytes": 1674436,
+      "sha256": "adced315d1862c0eb509060a07a9824a46e68282fa112e5c423ed0ef7b8c24b9"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47619,8 +47619,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74132016,
-      "sha256": "d930d9f8ad1b8908668339072316ef24d6e9082bbda2a0a07517287eab62a46d"
+      "bytes": 74132606,
+      "sha256": "76159ac58bfbd1d88fc1c9ffd568b4ba69ac993272412986c44a6494adec0a12"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48741,6 +48741,11 @@
       "path": "research/neimo/tools.json",
       "bytes": 38847,
       "sha256": "1e325b8950f104cd68161f4eaa0e353bf431015dd90196c47ba029961014b243"
+    },
+    {
+      "path": "sbom.json",
+      "bytes": 106566,
+      "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
     },
     {
       "path": "scripts/render_xgraph_video.py",
