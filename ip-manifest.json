@@ -3,7 +3,7 @@
   "license": "Exclusive Sole Use",
   "expertID": "EX2025D1218310",
   "executionPriority": "PERMANENT_FIRST_MODE",
-  "generatedAt": "2026-10-10T11:08:59.783Z",
+  "generatedAt": "2026-10-10T11:53:07.858Z",
   "hashedModules": [
     {
       "module": "edge",
@@ -48,10 +48,14 @@
       "sha256": "27b4115122628971beac1a9b232ff012b853d648d1ff5b6a7dffd679198aa682"
     },
     {
+      "tool": "verify-ip-headers.js",
+      "sha256": "0bb64c000fb59a996ef0f59dda204289aceaf4e1025864a37b754eec5ca10575"
+    },
+    {
       "tool": "xray-inspector.js",
       "sha256": "f9cef184fcada11b451002c37f4b858d6b0e82f13c202f1daad3ae0070a5f3a3"
     }
   ],
   "hashedEndpoints": [],
-  "rootMerkleHash": "49a919a46a1cbf2ba7f1a59f62b8b5fdb25dacf87386d6eb5e437a6f159a9bbf"
+  "rootMerkleHash": "898d3cfe699616c10f56045d934b9e55cef1f806f071caae52107300e4241ce0"
 }
