@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-9AD8E03FDBAD",
-  "merkle_root": "9ad8e03fdbadd7ff214a1973f2e1488f7659dc6df12aad245b27fb116d2134c6",
+  "production_id": "EUU-DP-20261010-1E37703A7134",
+  "merkle_root": "1e37703a71345f23e3d822f6772e93643c1373434dc0a458e1751463578f6dd8",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -64,8 +64,8 @@
     },
     {
       "path": ".github/workflows/clearance-check.yml",
-      "bytes": 1092,
-      "sha256": "db9ddb03a95625b76162cac3e6577cc42d0fedfc1fd082004ad8bf7e0cfaafb3"
+      "bytes": 1096,
+      "sha256": "ebbbe0cf59f35c7fab70eca174576225edb512207a603b60dc22e0088303b365"
     },
     {
       "path": ".github/workflows/codeowners-lint.yml",
@@ -154,8 +154,8 @@
     },
     {
       "path": ".husky/pre-commit",
-      "bytes": 773,
-      "sha256": "2b9ad97d25f3d08ebab4908ab61d089f12bcadd42e7bd3cc7b1ba94e6035572d"
+      "bytes": 1953,
+      "sha256": "bccb9bec8387dc4cbc175515b8ab160c7e52110c61a57acad274903a16bede64"
     },
     {
       "path": ".lintstagedrc.json",
@@ -46763,6 +46763,11 @@
       "sha256": "27b4115122628971beac1a9b232ff012b853d648d1ff5b6a7dffd679198aa682"
     },
     {
+      "path": "bin/verify-ip-headers.js",
+      "bytes": 2220,
+      "sha256": "00aca87edc2b49bab9f5541485e475ab55d5d9132de6a8e1ea245a730d397436"
+    },
+    {
       "path": "bin/xray-inspector.js",
       "bytes": 2129,
       "sha256": "f9cef184fcada11b451002c37f4b858d6b0e82f13c202f1daad3ae0070a5f3a3"
@@ -47589,8 +47594,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1677217,
-      "sha256": "eb12612fbead0ad9af40e38954f3e7f09b88be491f279150aee7bed6f8bf4158"
+      "bytes": 1677293,
+      "sha256": "bbfa507ad1166a50bb1facfc6670ae1d4e48a061e71037a8d795cce29b9e97c9"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47789,8 +47794,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74441360,
-      "sha256": "11ef2bb2fadcd365204f5d1b0f2c9270ddb223d715909b935a973f2c2b787540"
+      "bytes": 74444096,
+      "sha256": "aa0fdb65abb5f3dd80dc091c3f73b83484458777827b849d18bc2128eeb6859c"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48374,8 +48379,8 @@
     },
     {
       "path": "infrastructure/global-edge.tf",
-      "bytes": 989,
-      "sha256": "6dc35db1ce93de314e7ab8352922903ba55630b5ff1f623abdfc64e395b10aaf"
+      "bytes": 1386,
+      "sha256": "e4536b357344c83070d5ff1f5bf23ce650fcb5cd53b9c94a1f6c0000aa50df08"
     },
     {
       "path": "ip-manifest.json",
@@ -49219,8 +49224,8 @@
     },
     {
       "path": "src/components/LightningButton.tsx",
-      "bytes": 31204,
-      "sha256": "6d572a42b51c262e93795d8d1dbd2087a681f513d7be09a153792ab6b6c874b5"
+      "bytes": 29720,
+      "sha256": "ee6d8f2f2f18b42ae55ffa13f2fbf4f92baaab3f10e659f7916a3bd82459dc9e"
     },
     {
       "path": "src/datacenter/__init__.py",
