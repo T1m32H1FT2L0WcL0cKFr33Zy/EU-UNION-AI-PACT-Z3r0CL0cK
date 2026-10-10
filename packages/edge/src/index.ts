@@ -3,7 +3,7 @@
  * Licensed under the European Union Public Licence (EUPL-1.2).
  * PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
  * Global Edge Infrastructure Core
- * 
+ *
  * @author Daniel Pohl
  * @license EUPL-1.2
  */

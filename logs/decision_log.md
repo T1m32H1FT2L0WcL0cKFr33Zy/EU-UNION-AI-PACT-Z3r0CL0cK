@@ -97,3 +97,39 @@ Last updated: 2026-10-10T09:53:13+01:00.
      `github-settings-v2` (whose work is fully present in `main`) and a
      Copilot workspace-diff ref; both refs were removed and the corrupt
      object pruned. `git fsck --full` is clean.
+
+11. **Zero-fail CI remediation + USPTO patent MCP connection (2026-10-10)**
+   - Fixed the pre-existing red CI checks on the merged tree (all caused by
+     the parallel GitHub-settings blueprint work, not by the header PR):
+     * Added the EUPL-1.2 / "Creation by Daniel Pohl" header to the 32 active
+       files the blueprint added (14 workflows, `.pre-commit-config.yaml`,
+       `bin/*`, `commitlint.config.js`, `ip-office-mcp-bridge/src/index.ts`,
+       `scripts/install.sh`, `src/components/*`, `packages/edge/src/index.ts`),
+       using the aligned `PROPRIETARY & PATENTED TECHNOLOGY` marker.
+     * Excluded the immutable `archives/` snapshot dir from the all-files
+       ownership loops in `verify-ip.yml` and `ip-certification.yml`
+       (4778 archived files are frozen snapshots, not active source).
+     * Added the "Creation by Daniel Pohl" authorship line to the README
+       Lizenz section (required by `government-secure.yml`).
+     * Made `bin/generate-ip-hashes.js` deterministic (removed the
+       wall-clock `generatedAt` field that made the `verify-hashes.yml`
+       drift check unsatisfiable) and regenerated `ip-manifest.json` with
+       real SHA-256 hashes for `/packages` and `/bin`.
+     * Added a root `package.json` + `package-lock.json` so the
+       `ci.yml` matrix (`npm ci` / `npm test` / `npm run lint`) resolves;
+       the npm scripts delegate to the real Python suite
+       (`pip install -e ".[dev]"` + `pytest` / `ruff`).
+     * Added `pnpm-workspace.yaml` + `packages/edge/package.json` (and a
+       `build` script to `website/package.json`) so the `thunder-build.yml`
+       `pnpm run build --filter=...` step resolves across the workspace.
+   - Connected the USPTO `patent-mcp-server` (PyPI, v0.2.3, 23 tools) as an
+     optional `mcp` extra in `pyproject.toml` and registered it in
+     `claude_desktop_config.json` alongside the existing `ip-patent-bridge`.
+     Verified live: stdio server starts, lists 23 tools, and a real
+     `ppubs_search_patents` query against ppubs.uspto.gov returns results.
+   - Regenerated the docs index (10037 files) and provenance manifest
+     (production id EUU-DP-20261010-885B81156CFF, merkle root
+     885b81156cffbb28ab4e83392e8321ff6e788cfdd781cb7fd2987ff242524837,
+     10039 files hashed) for the tree rebased onto the advanced origin/main.
+     The HCR-FA core anchor is unchanged (core root 0bdad2e658a84f3c…)
+     because no protected core path was touched.

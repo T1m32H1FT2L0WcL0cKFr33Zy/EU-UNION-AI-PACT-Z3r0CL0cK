@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10033,
+  "files": 10037,
   "binary_files": 5542,
-  "lines": 1921622,
-  "code_lines": 1581276,
-  "blank_lines": 340346,
-  "blocks": 310576,
-  "words": 19073485,
-  "characters": 261820560,
-  "bytes": 972106059,
+  "lines": 1921790,
+  "code_lines": 1581442,
+  "blank_lines": 340348,
+  "blocks": 310582,
+  "words": 19074082,
+  "characters": 261828445,
+  "bytes": 972113980,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -19,11 +19,11 @@
       "bytes": 949541760
     },
     "root": {
-      "files": 316,
-      "lines": 155310,
-      "blocks": 11483,
-      "words": 685758,
-      "bytes": 8826225
+      "files": 320,
+      "lines": 155478,
+      "blocks": 11489,
+      "words": 686355,
+      "bytes": 8834146
     },
     "documentation": {
       "files": 85,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 537,
-      "lines": 441561,
-      "blocks": 652,
-      "words": 2649472,
-      "bytes": 31591648
+      "files": 540,
+      "lines": 441604,
+      "blocks": 655,
+      "words": 2649607,
+      "bytes": 31593048
     },
     ".txt": {
       "files": 152,
@@ -148,10 +148,10 @@
     },
     ".md": {
       "files": 911,
-      "lines": 311267,
-      "blocks": 85971,
-      "words": 1652276,
-      "bytes": 15900407
+      "lines": 311269,
+      "blocks": 85972,
+      "words": 1652291,
+      "bytes": 15900523
     },
     ".py": {
       "files": 1218,
@@ -168,18 +168,18 @@
       "bytes": 211561297
     },
     ".yaml": {
-      "files": 51,
-      "lines": 32255,
-      "blocks": 6028,
-      "words": 61333,
-      "bytes": 1147658
+      "files": 52,
+      "lines": 32272,
+      "blocks": 6029,
+      "words": 61388,
+      "bytes": 1148459
     },
     ".js": {
       "files": 203,
-      "lines": 21601,
+      "lines": 21600,
       "blocks": 2293,
-      "words": 59410,
-      "bytes": 710598
+      "words": 59406,
+      "bytes": 710557
     },
     ".css": {
       "files": 101,
@@ -197,17 +197,17 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4696,
-      "blocks": 558,
-      "words": 13216,
-      "bytes": 147664
+      "lines": 4800,
+      "blocks": 559,
+      "words": 13595,
+      "bytes": 153132
     },
     ".toml": {
       "files": 85,
-      "lines": 1594,
+      "lines": 1597,
       "blocks": 322,
-      "words": 4602,
-      "bytes": 47741
+      "words": 4619,
+      "bytes": 47919
     },
     ".jsonl": {
       "files": 14,
@@ -277,7 +277,7 @@
       "lines": 0,
       "blocks": 0,
       "words": 0,
-      "bytes": 4543172
+      "bytes": 4543171
     },
     ".lock": {
       "files": 31,
@@ -870,11 +870,11 @@
     ],
     [
       "true",
-      73510
+      73513
     ],
     [
       "version",
-      73401
+      73405
     ],
     [
       "com",
@@ -886,7 +886,7 @@
     ],
     [
       "name",
-      67252
+      67256
     ],
     [
       "tgz",
@@ -922,7 +922,7 @@
     ],
     [
       "node",
-      56627
+      56629
     ],
     [
       "sha256",
@@ -1890,53 +1890,53 @@
       "path": ".github/workflows/3-branch-pipeline.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1671,
-      "lines": 55,
-      "code_lines": 50,
+      "bytes": 2051,
+      "lines": 62,
+      "code_lines": 57,
       "blank_lines": 5,
       "blocks": 5,
-      "words": 151,
-      "unique_words": 79,
-      "characters": 1642,
-      "sha256": "ca29b48a776759d9e2a581ca23df734ab8a73d4956f151e539ebdbb348f7b866",
+      "words": 177,
+      "unique_words": 97,
+      "characters": 2020,
+      "sha256": "54670c982167bf6cc12c26f30f2649b97b8a9e60d11cd0f4a49b15569d4772ab",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 4,
-          "heading": "name: ⚡🌩️ 3-ABLEGER PIPELINE ROUTING"
+          "end_line": 8,
+          "lines": 8,
+          "words": 30,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 5,
+          "start_line": 10,
+          "end_line": 12,
           "lines": 3,
           "words": 6,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 7,
-          "end_line": 21,
+          "start_line": 14,
+          "end_line": 28,
           "lines": 15,
           "words": 43,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 23,
-          "end_line": 43,
+          "start_line": 30,
+          "end_line": 50,
           "lines": 21,
           "words": 61,
           "heading": "security-branch-job:"
         },
         {
           "index": 5,
-          "start_line": 45,
-          "end_line": 54,
+          "start_line": 52,
+          "end_line": 61,
           "lines": 10,
           "words": 37,
           "heading": "production-branch-job:"
@@ -1947,61 +1947,61 @@
       "path": ".github/workflows/ci.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 2432,
-      "lines": 71,
-      "code_lines": 66,
+      "bytes": 2812,
+      "lines": 78,
+      "code_lines": 73,
       "blank_lines": 5,
       "blocks": 6,
-      "words": 214,
-      "unique_words": 108,
-      "characters": 2431,
-      "sha256": "7bc67801033ac659cd470ca9d4e95944aaf2059d2b4b9e5e608373e6beaf4992",
+      "words": 240,
+      "unique_words": 128,
+      "characters": 2809,
+      "sha256": "ff8d3e4d110eea5168bc130ec2b9986dd43db58826b8a6cbb2c425ef1862893e",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 10,
-          "lines": 10,
-          "words": 54,
+          "end_line": 17,
+          "lines": 17,
+          "words": 80,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 12,
-          "end_line": 14,
+          "start_line": 19,
+          "end_line": 21,
           "lines": 3,
           "words": 5,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 16,
-          "end_line": 31,
+          "start_line": 23,
+          "end_line": 38,
           "lines": 16,
           "words": 40,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 33,
-          "end_line": 43,
+          "start_line": 40,
+          "end_line": 50,
           "lines": 11,
           "words": 29,
           "heading": "# --- KATEGORIE: UNIT & INTEGRATION TESTS ---"
         },
         {
           "index": 5,
-          "start_line": 45,
-          "end_line": 56,
+          "start_line": 52,
+          "end_line": 63,
           "lines": 12,
           "words": 35,
           "heading": "# --- KATEGORIE: SECURITY & LINTING ---"
         },
         {
           "index": 6,
-          "start_line": 58,
-          "end_line": 71,
+          "start_line": 65,
+          "end_line": 78,
           "lines": 14,
           "words": 51,
           "heading": "# --- THEMENBASIERTER SAMMEL-CHECK FÜR DIE BRANCH PROTECTION ---"
@@ -2012,77 +2012,77 @@
       "path": ".github/workflows/clearance-check.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1096,
-      "lines": 32,
-      "code_lines": 24,
+      "bytes": 1476,
+      "lines": 39,
+      "code_lines": 31,
       "blank_lines": 8,
       "blocks": 8,
-      "words": 98,
-      "unique_words": 68,
-      "characters": 1074,
-      "sha256": "ebbbe0cf59f35c7fab70eca174576225edb512207a603b60dc22e0088303b365",
+      "words": 124,
+      "unique_words": 87,
+      "characters": 1452,
+      "sha256": "c15d1d2c07c90888fe49fc062effc7ae32521ab640719d6263b71e4a3f060842",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 4,
-          "heading": "name: 🛡️ Verify Clearance & Mitwirkungsgrad"
+          "end_line": 8,
+          "lines": 8,
+          "words": 30,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 5,
+          "start_line": 10,
+          "end_line": 12,
           "lines": 3,
           "words": 4,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 7,
-          "end_line": 12,
+          "start_line": 14,
+          "end_line": 19,
           "lines": 6,
           "words": 12,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 14,
-          "end_line": 16,
+          "start_line": 21,
+          "end_line": 23,
           "lines": 3,
           "words": 13,
           "heading": "- name: Validate Contributor Clearance"
         },
         {
           "index": 5,
-          "start_line": 18,
-          "end_line": 19,
+          "start_line": 25,
+          "end_line": 26,
           "lines": 2,
           "words": 7,
           "heading": "PR_AUTHOR=\"${{ github.actor }}\""
         },
         {
           "index": 6,
-          "start_line": 21,
-          "end_line": 25,
+          "start_line": 28,
+          "end_line": 32,
           "lines": 5,
           "words": 20,
           "heading": "# 1. Auswertung: Ist es Daniel Pohl?"
         },
         {
           "index": 7,
-          "start_line": 27,
-          "end_line": 28,
+          "start_line": 34,
+          "end_line": 35,
           "lines": 2,
           "words": 14,
           "heading": "# 2. Auswertung: Externe Partner (EU / NATO / Pentagon)"
         },
         {
           "index": 8,
-          "start_line": 30,
-          "end_line": 31,
+          "start_line": 37,
+          "end_line": 38,
           "lines": 2,
           "words": 24,
           "heading": "# Erzwinge, dass PRs von Dritten niemals direkt ohne Approval gemerged werden können"
@@ -2093,61 +2093,69 @@
       "path": ".github/workflows/codeowners-lint.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 975,
-      "lines": 33,
-      "code_lines": 27,
-      "blank_lines": 6,
-      "blocks": 6,
-      "words": 83,
-      "unique_words": 56,
-      "characters": 969,
-      "sha256": "470cf95dcba53634b67009f294f6fd20ef71d42d9cdea867ea35df0cbe8639e3",
+      "bytes": 1503,
+      "lines": 46,
+      "code_lines": 39,
+      "blank_lines": 7,
+      "blocks": 7,
+      "words": 124,
+      "unique_words": 88,
+      "characters": 1494,
+      "sha256": "833cdbaeb6946bb889cddd90c1318d717a58c1d4c94cac00755a3dc9a12657f6",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 3,
-          "heading": "name: CODEOWNERS Linter"
+          "end_line": 8,
+          "lines": 8,
+          "words": 29,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 9,
+          "start_line": 10,
+          "end_line": 16,
           "lines": 7,
           "words": 12,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 11,
-          "end_line": 17,
+          "start_line": 18,
+          "end_line": 21,
+          "lines": 4,
+          "words": 7,
+          "heading": "permissions:"
+        },
+        {
+          "index": 4,
+          "start_line": 23,
+          "end_line": 29,
           "lines": 7,
           "words": 15,
           "heading": "jobs:"
         },
         {
-          "index": 4,
-          "start_line": 19,
-          "end_line": 23,
+          "index": 5,
+          "start_line": 31,
+          "end_line": 35,
           "lines": 5,
           "words": 20,
           "heading": "- name: Validate CODEOWNERS File"
         },
         {
-          "index": 5,
-          "start_line": 25,
-          "end_line": 29,
-          "lines": 5,
-          "words": 27,
+          "index": 6,
+          "start_line": 37,
+          "end_line": 42,
+          "lines": 6,
+          "words": 35,
           "heading": "# Auszuführende Prüfungen:"
         },
         {
-          "index": 6,
-          "start_line": 31,
-          "end_line": 32,
+          "index": 7,
+          "start_line": 44,
+          "end_line": 45,
           "lines": 2,
           "words": 6,
           "heading": "# Verhindert Fehlalarme bei Wildcards wie '*'"
@@ -2158,77 +2166,77 @@
       "path": ".github/workflows/deploy-global.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1440,
-      "lines": 47,
-      "code_lines": 39,
+      "bytes": 1820,
+      "lines": 54,
+      "code_lines": 46,
       "blank_lines": 8,
       "blocks": 8,
-      "words": 119,
-      "unique_words": 63,
-      "characters": 1405,
-      "sha256": "7d1e0fa27f53b7e6fd02d76f0e4b8fcd671819d4044aa5171ea0cc86655d4677",
+      "words": 145,
+      "unique_words": 81,
+      "characters": 1783,
+      "sha256": "93316a46b4663ad261fc853ccc47848af4cb6b563c55ade54a51da357a2ac6bd",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 6,
-          "heading": "name: 🌐⚡ DEPLOY GLOBAL WORLDWIDE EDGE INFRASTRUCTURE"
+          "end_line": 8,
+          "lines": 8,
+          "words": 32,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 5,
+          "start_line": 10,
+          "end_line": 12,
           "lines": 3,
           "words": 4,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 7,
-          "end_line": 13,
+          "start_line": 14,
+          "end_line": 20,
           "lines": 7,
           "words": 14,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 15,
-          "end_line": 17,
+          "start_line": 22,
+          "end_line": 24,
           "lines": 3,
           "words": 8,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 19,
-          "end_line": 22,
+          "start_line": 26,
+          "end_line": 29,
           "lines": 4,
           "words": 11,
           "heading": "- name: Setup Node.js & pnpm"
         },
         {
           "index": 6,
-          "start_line": 24,
-          "end_line": 25,
+          "start_line": 31,
+          "end_line": 32,
           "lines": 2,
           "words": 10,
           "heading": "- name: ⚡ Run X-Ray Layer Inspection"
         },
         {
           "index": 7,
-          "start_line": 27,
-          "end_line": 33,
+          "start_line": 34,
+          "end_line": 40,
           "lines": 7,
           "words": 26,
           "heading": "- name: 📦 Build Edge Distribution"
         },
         {
           "index": 8,
-          "start_line": 35,
-          "end_line": 46,
+          "start_line": 42,
+          "end_line": 53,
           "lines": 12,
           "words": 40,
           "heading": "- name: 🌐 Deploy to Global Edge Network"
@@ -2239,93 +2247,93 @@
       "path": ".github/workflows/government-secure.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1631,
-      "lines": 53,
-      "code_lines": 43,
+      "bytes": 2011,
+      "lines": 60,
+      "code_lines": 50,
       "blank_lines": 10,
       "blocks": 10,
-      "words": 131,
-      "unique_words": 84,
-      "characters": 1604,
-      "sha256": "992bad9437c3cffe3d859155dc19ad07a6f2dd985326853aa4c71e39f762563c",
+      "words": 157,
+      "unique_words": 100,
+      "characters": 1982,
+      "sha256": "57e513bb2057904f7554d0c5a3a85ebd7a011a32ca13c46ecc958bd1a4a713a4",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 5,
-          "heading": "name: 🏛️⚡ SOVEREIGN GOVERNMENT & PATENT ENFORCEMENT"
+          "end_line": 8,
+          "lines": 8,
+          "words": 31,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 8,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 16,
+          "start_line": 16,
+          "end_line": 23,
           "lines": 8,
           "words": 16,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 18,
-          "end_line": 22,
+          "start_line": 25,
+          "end_line": 29,
           "lines": 5,
           "words": 10,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 24,
-          "end_line": 27,
+          "start_line": 31,
+          "end_line": 34,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 6,
-          "start_line": 29,
-          "end_line": 33,
+          "start_line": 36,
+          "end_line": 40,
           "lines": 5,
           "words": 18,
           "heading": "- name: ⚡ Enforce Permanent First Mode & Ownership"
         },
         {
           "index": 7,
-          "start_line": 35,
-          "end_line": 38,
+          "start_line": 42,
+          "end_line": 45,
           "lines": 4,
           "words": 17,
           "heading": "if ! grep -q \"Creation by Daniel Pohl\" README.md; then"
         },
         {
           "index": 8,
-          "start_line": 40,
-          "end_line": 40,
+          "start_line": 47,
+          "end_line": 47,
           "lines": 1,
           "words": 7,
           "heading": "echo \"✅ Root Ownership und Government-Status erfolgreich verifiziert.\""
         },
         {
           "index": 9,
-          "start_line": 42,
-          "end_line": 44,
+          "start_line": 49,
+          "end_line": 51,
           "lines": 3,
           "words": 10,
           "heading": "- name: 🔐 Generate Functional & Patent Hashes"
         },
         {
           "index": 10,
-          "start_line": 46,
-          "end_line": 52,
+          "start_line": 53,
+          "end_line": 59,
           "lines": 7,
           "words": 30,
           "heading": "- name: 🏛️ Generate eIDAS Sovereign Timestamp & Build Attestation"
@@ -2336,125 +2344,125 @@
       "path": ".github/workflows/ip-certification.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 2784,
-      "lines": 74,
-      "code_lines": 60,
+      "bytes": 3164,
+      "lines": 81,
+      "code_lines": 67,
       "blank_lines": 14,
       "blocks": 14,
-      "words": 262,
-      "unique_words": 136,
-      "characters": 2754,
-      "sha256": "6f33da2e472e3fddd7ccd09bd0617c4b0ea8b22aa4a0f014f22240dc90d6594f",
+      "words": 288,
+      "unique_words": 152,
+      "characters": 3132,
+      "sha256": "77c721e75730904f30c3f4e36aa4a8786d935e7492e67543ccfd1a2f8c18ae1e",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 5,
-          "heading": "name: 🛡️ Geistiges Eigentum & eIDAS Zertifizierung"
+          "end_line": 8,
+          "lines": 8,
+          "words": 31,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 7,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 16,
+          "start_line": 16,
+          "end_line": 23,
           "lines": 8,
           "words": 16,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 18,
-          "end_line": 22,
+          "start_line": 25,
+          "end_line": 29,
           "lines": 5,
           "words": 10,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 24,
-          "end_line": 27,
+          "start_line": 31,
+          "end_line": 34,
           "lines": 4,
           "words": 22,
           "heading": "# 1. PRÜFUNG: Alle Dateien auf Urheberschaft \"Daniel Pohl\" und EUPL-1.2 abgleichen"
         },
         {
           "index": 6,
-          "start_line": 29,
-          "end_line": 31,
+          "start_line": 36,
+          "end_line": 38,
           "lines": 3,
           "words": 8,
           "heading": "REQUIRED_AUTHOR=\"Creation by Daniel Pohl\""
         },
         {
           "index": 7,
-          "start_line": 33,
-          "end_line": 42,
+          "start_line": 40,
+          "end_line": 49,
           "lines": 10,
           "words": 51,
           "heading": "for FILE in $(git ls-files | grep -E '\\.(ts|tsx|js|py|sh|go|rs|cpp|sql)$' | grep -vE '^(archives|node_modules|\\.venv)/')"
         },
         {
           "index": 8,
-          "start_line": 44,
-          "end_line": 47,
+          "start_line": 51,
+          "end_line": 54,
           "lines": 4,
           "words": 22,
           "heading": "if [ $FAILED -eq 1 ]; then"
         },
         {
           "index": 9,
-          "start_line": 49,
-          "end_line": 49,
+          "start_line": 56,
+          "end_line": 56,
           "lines": 1,
           "words": 10,
           "heading": "echo \"✅ Urheberschaft 'Creation by Daniel Pohl' und EUPL-1.2 erfolgreich validiert.\""
         },
         {
           "index": 10,
-          "start_line": 51,
-          "end_line": 58,
+          "start_line": 58,
+          "end_line": 65,
           "lines": 8,
           "words": 35,
           "heading": "# 2. PROVENANCE: Sigstore Build Attestation erzeugen"
         },
         {
           "index": 11,
-          "start_line": 60,
-          "end_line": 64,
+          "start_line": 67,
+          "end_line": 71,
           "lines": 5,
           "words": 27,
           "heading": "# 3. eIDAS RFC 3161 TIMESTAMPING: Erzeugt unveränderlichen Prior Art Zeitstempel"
         },
         {
           "index": 12,
-          "start_line": 66,
-          "end_line": 67,
+          "start_line": 73,
+          "end_line": 74,
           "lines": 2,
           "words": 8,
           "heading": "COMMIT_HASH=$(git rev-parse HEAD)"
         },
         {
           "index": 13,
-          "start_line": 69,
-          "end_line": 70,
+          "start_line": 76,
+          "end_line": 77,
           "lines": 2,
           "words": 24,
           "heading": "# Hash des Commits vorbereiten für RFC 3161 Time-Stamp Authority (TSA) Query"
         },
         {
           "index": 14,
-          "start_line": 72,
-          "end_line": 73,
+          "start_line": 79,
+          "end_line": 80,
           "lines": 2,
           "words": 17,
           "heading": "echo \"✅ eIDAS Timestamp Request (TSQ) für Geistiges Eigentum erstellt.\""
@@ -2658,53 +2666,53 @@
       "path": ".github/workflows/release-semantic.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1085,
-      "lines": 37,
-      "code_lines": 32,
+      "bytes": 1465,
+      "lines": 44,
+      "code_lines": 39,
       "blank_lines": 5,
       "blocks": 5,
-      "words": 89,
-      "unique_words": 52,
-      "characters": 1067,
-      "sha256": "0a90a9859cba35b19d107a8a193d94ca196a18e08a8bc5bc403637daa6c920bb",
+      "words": 115,
+      "unique_words": 73,
+      "characters": 1445,
+      "sha256": "0385cb5cf1ed2c97cfc476e87aaa62c6f7f37fd5b8b8ae36af950edc3eeb099b",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 3,
-          "heading": "name: Semantic Release"
+          "end_line": 8,
+          "lines": 8,
+          "words": 29,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 6,
+          "start_line": 10,
+          "end_line": 13,
           "lines": 4,
           "words": 4,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 8,
-          "end_line": 16,
+          "start_line": 15,
+          "end_line": 23,
           "lines": 9,
           "words": 17,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 18,
-          "end_line": 21,
+          "start_line": 25,
+          "end_line": 28,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 5,
-          "start_line": 23,
-          "end_line": 36,
+          "start_line": 30,
+          "end_line": 43,
           "lines": 14,
           "words": 55,
           "heading": "- name: Validate Semantic Versioning"
@@ -2715,61 +2723,61 @@
       "path": ".github/workflows/release.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 929,
-      "lines": 31,
-      "code_lines": 25,
+      "bytes": 1309,
+      "lines": 38,
+      "code_lines": 32,
       "blank_lines": 6,
       "blocks": 6,
-      "words": 81,
-      "unique_words": 50,
-      "characters": 911,
-      "sha256": "02e6f5ab2cc221af15c73b6059e794e8c70db1d9ee873ead59fb553834961b1e",
+      "words": 107,
+      "unique_words": 71,
+      "characters": 1289,
+      "sha256": "716ebd78fb05dc2326ceb639eb8dc94fda4945a24bf7c69986f96b71d631d68e",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 2,
-          "heading": "name: Release"
+          "end_line": 8,
+          "lines": 8,
+          "words": 28,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 6,
+          "start_line": 10,
+          "end_line": 13,
           "lines": 4,
           "words": 4,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 8,
-          "end_line": 8,
+          "start_line": 15,
+          "end_line": 15,
           "lines": 1,
           "words": 5,
           "heading": "concurrency: ${{ github.workflow }}-${{ github.ref }}"
         },
         {
           "index": 4,
-          "start_line": 10,
-          "end_line": 18,
+          "start_line": 17,
+          "end_line": 25,
           "lines": 9,
           "words": 17,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 20,
-          "end_line": 23,
+          "start_line": 27,
+          "end_line": 30,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 6,
-          "start_line": 25,
-          "end_line": 30,
+          "start_line": 32,
+          "end_line": 37,
           "lines": 6,
           "words": 43,
           "heading": "- name: Validate Release Metadata"
@@ -2780,61 +2788,61 @@
       "path": ".github/workflows/thunder-build.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 723,
-      "lines": 25,
-      "code_lines": 20,
+      "bytes": 1103,
+      "lines": 32,
+      "code_lines": 27,
       "blank_lines": 5,
       "blocks": 6,
-      "words": 70,
-      "unique_words": 49,
-      "characters": 695,
-      "sha256": "78f5b98a0c8e9f726bfb76714aac6eb09c6b8ae608518a5b5346b8a64ba00d9d",
+      "words": 96,
+      "unique_words": 63,
+      "characters": 1073,
+      "sha256": "8a7d9ad820127cf827405452554b25113e209ca2762212c1404c9dba9f84a6ff",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 6,
-          "heading": "name: ⚡🌩️ REPO THUNDER BUILD & LIGHTNING VALIDATION"
+          "end_line": 8,
+          "lines": 8,
+          "words": 32,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 7,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 14,
+          "start_line": 16,
+          "end_line": 21,
           "lines": 6,
           "words": 13,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 16,
-          "end_line": 19,
+          "start_line": 23,
+          "end_line": 26,
           "lines": 4,
           "words": 24,
           "heading": "- name: \"⚡ Thunder Log Header\""
         },
         {
           "index": 5,
-          "start_line": 21,
-          "end_line": 22,
+          "start_line": 28,
+          "end_line": 29,
           "lines": 2,
           "words": 9,
           "heading": "- name: \"⚡ High-Speed Thunder Execution\""
         },
         {
           "index": 6,
-          "start_line": 24,
-          "end_line": 25,
+          "start_line": 31,
+          "end_line": 32,
           "lines": 2,
           "words": 11,
           "heading": "- name: \"🌩️ Lightning Success Banner\""
@@ -2845,85 +2853,85 @@
       "path": ".github/workflows/thunder.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1868,
-      "lines": 56,
-      "code_lines": 47,
+      "bytes": 2248,
+      "lines": 63,
+      "code_lines": 54,
       "blank_lines": 9,
       "blocks": 9,
-      "words": 155,
-      "unique_words": 75,
-      "characters": 1848,
-      "sha256": "5f99451856e416cbea84f8c2d30b65b7596c3301a867ca6eb4247a064354fc29",
+      "words": 181,
+      "unique_words": 91,
+      "characters": 2226,
+      "sha256": "30203e7272e1d61bedc02c16b82a34268514d057aa35f6e51e5964b24abe6f6b",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 5,
-          "heading": "name: ⚡🌩️ REPO THUNDER & LIGHTNING ENGINE"
+          "end_line": 8,
+          "lines": 8,
+          "words": 31,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 7,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 16,
+          "start_line": 16,
+          "end_line": 23,
           "lines": 8,
           "words": 16,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 18,
-          "end_line": 20,
+          "start_line": 25,
+          "end_line": 27,
           "lines": 3,
           "words": 8,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 22,
-          "end_line": 25,
+          "start_line": 29,
+          "end_line": 32,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 6,
-          "start_line": 27,
-          "end_line": 31,
+          "start_line": 34,
+          "end_line": 38,
           "lines": 5,
           "words": 21,
           "heading": "- name: Read Thunder Settings"
         },
         {
           "index": 7,
-          "start_line": 33,
-          "end_line": 38,
+          "start_line": 40,
+          "end_line": 45,
           "lines": 6,
           "words": 21,
           "heading": "if [ \"$VERBLITZT\" = \"true\" ] && [ \"$VERTHUNDERT\" = \"true\" ]; then"
         },
         {
           "index": 8,
-          "start_line": 40,
-          "end_line": 47,
+          "start_line": 47,
+          "end_line": 54,
           "lines": 8,
           "words": 33,
           "heading": "- name: ⚡ Execute High-Voltage Build & Attestation"
         },
         {
           "index": 9,
-          "start_line": 49,
-          "end_line": 55,
+          "start_line": 56,
+          "end_line": 62,
           "lines": 7,
           "words": 34,
           "heading": "- name: Generate Build Attestation (IP Certificate)"
@@ -3031,69 +3039,69 @@
       "path": ".github/workflows/verify-hashes.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1076,
-      "lines": 36,
-      "code_lines": 29,
+      "bytes": 1456,
+      "lines": 43,
+      "code_lines": 36,
       "blank_lines": 7,
       "blocks": 7,
-      "words": 107,
-      "unique_words": 73,
-      "characters": 1061,
-      "sha256": "6461ba979a4fd0c338883bf5c0c9c23c2f0c0097d4ff2bf6f06413ed3ae8e8c6",
+      "words": 133,
+      "unique_words": 92,
+      "characters": 1439,
+      "sha256": "05eaf21d00d11ce0727088ac9f56facfbcffd1af4b433e3e0be4bb904f390033",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 5,
-          "heading": "name: 🔐 Verify Functional & Tool Hashes"
+          "end_line": 8,
+          "lines": 8,
+          "words": 31,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 9,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 12,
+          "start_line": 16,
+          "end_line": 19,
           "lines": 4,
           "words": 9,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 14,
-          "end_line": 16,
+          "start_line": 21,
+          "end_line": 23,
           "lines": 3,
           "words": 8,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 18,
-          "end_line": 21,
+          "start_line": 25,
+          "end_line": 28,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 6,
-          "start_line": 23,
-          "end_line": 25,
+          "start_line": 30,
+          "end_line": 32,
           "lines": 3,
           "words": 10,
           "heading": "- name: Re-calculate Module & Tool Hashes"
         },
         {
           "index": 7,
-          "start_line": 27,
-          "end_line": 35,
+          "start_line": 34,
+          "end_line": 42,
           "lines": 9,
           "words": 56,
           "heading": "- name: Check Hash Drift / Tamper Detection"
@@ -3201,61 +3209,61 @@
       "path": ".github/workflows/verify-patent-header.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 2617,
-      "lines": 74,
-      "code_lines": 69,
+      "bytes": 2997,
+      "lines": 81,
+      "code_lines": 76,
       "blank_lines": 5,
       "blocks": 6,
-      "words": 233,
-      "unique_words": 118,
-      "characters": 2602,
-      "sha256": "9c458264255dccbac0a87a6e9c79a2f1ab75c519fc8c13cb980fdc14afa193e9",
+      "words": 259,
+      "unique_words": 133,
+      "characters": 2980,
+      "sha256": "1d120a422bada67155192eb43edd3018645137d5005b2569b75fb9d9e57d18b7",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 14,
-          "lines": 14,
-          "words": 60,
+          "end_line": 21,
+          "lines": 21,
+          "words": 86,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 16,
-          "end_line": 20,
+          "start_line": 23,
+          "end_line": 27,
           "lines": 5,
           "words": 5,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 22,
-          "end_line": 24,
+          "start_line": 29,
+          "end_line": 31,
           "lines": 3,
           "words": 5,
           "heading": "permissions:"
         },
         {
           "index": 4,
-          "start_line": 26,
-          "end_line": 34,
+          "start_line": 33,
+          "end_line": 41,
           "lines": 9,
           "words": 20,
           "heading": "jobs:"
         },
         {
           "index": 5,
-          "start_line": 36,
-          "end_line": 46,
+          "start_line": 43,
+          "end_line": 53,
           "lines": 11,
           "words": 48,
           "heading": "- name: Get newly added files"
         },
         {
           "index": 6,
-          "start_line": 48,
-          "end_line": 74,
+          "start_line": 55,
+          "end_line": 81,
           "lines": 27,
           "words": 95,
           "heading": "- name: Verify header"
@@ -3266,77 +3274,77 @@
       "path": ".github/workflows/xray-first-mode.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1202,
-      "lines": 39,
-      "code_lines": 31,
+      "bytes": 1582,
+      "lines": 46,
+      "code_lines": 38,
       "blank_lines": 8,
       "blocks": 8,
-      "words": 103,
-      "unique_words": 61,
-      "characters": 1183,
-      "sha256": "0e61feb0cb64772746f44324aa4e3c0a40fd1020334e95f5f938ff66dffbddf3",
+      "words": 129,
+      "unique_words": 79,
+      "characters": 1561,
+      "sha256": "463cbad2eb41346ac22a9764cc504692100e461821b1f9f1382768bdfc1f78e4",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 1,
-          "lines": 1,
-          "words": 7,
-          "heading": "name: 🔍⚡ X-RAY LAYER SCAN & PERMANENT FIRST MODE"
+          "end_line": 8,
+          "lines": 8,
+          "words": 33,
+          "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 3,
-          "end_line": 7,
+          "start_line": 10,
+          "end_line": 14,
           "lines": 5,
           "words": 5,
           "heading": "on:"
         },
         {
           "index": 3,
-          "start_line": 9,
-          "end_line": 12,
+          "start_line": 16,
+          "end_line": 19,
           "lines": 4,
           "words": 10,
           "heading": "jobs:"
         },
         {
           "index": 4,
-          "start_line": 14,
-          "end_line": 16,
+          "start_line": 21,
+          "end_line": 23,
           "lines": 3,
           "words": 8,
           "heading": "steps:"
         },
         {
           "index": 5,
-          "start_line": 18,
-          "end_line": 21,
+          "start_line": 25,
+          "end_line": 28,
           "lines": 4,
           "words": 10,
           "heading": "- name: Setup Node.js"
         },
         {
           "index": 6,
-          "start_line": 23,
-          "end_line": 28,
+          "start_line": 30,
+          "end_line": 35,
           "lines": 6,
           "words": 24,
           "heading": "# 1. PERMANENT FIRST MODE: Sofortige Prüfung der obersten Eigentumsschicht"
         },
         {
           "index": 7,
-          "start_line": 30,
-          "end_line": 34,
+          "start_line": 37,
+          "end_line": 41,
           "lines": 5,
           "words": 25,
           "heading": "# Abbruch, falls Header verletzt sind"
         },
         {
           "index": 8,
-          "start_line": 36,
-          "end_line": 38,
+          "start_line": 43,
+          "end_line": 45,
           "lines": 3,
           "words": 14,
           "heading": "# 2. SCHICHTEN-DURCHLEUCHTUNG: X-Ray Scanner starten"
@@ -3536,29 +3544,29 @@
       "path": ".pre-commit-config.yaml",
       "category": "root",
       "suffix": ".yaml",
-      "bytes": 1008,
-      "lines": 30,
-      "code_lines": 29,
+      "bytes": 1388,
+      "lines": 37,
+      "code_lines": 36,
       "blank_lines": 1,
       "blocks": 2,
-      "words": 64,
-      "unique_words": 42,
-      "characters": 1004,
-      "sha256": "6f9aaae3c3f5bbcf2f3740f113e6f244eb01d2707a275afac76c1a18ccce55b7",
+      "words": 90,
+      "unique_words": 63,
+      "characters": 1382,
+      "sha256": "5a31722f143d00641b0b2c1eafb623311900e3594420befebcf5ac9f3b4a9ad4",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 20,
-          "lines": 20,
-          "words": 43,
+          "end_line": 27,
+          "lines": 27,
+          "words": 69,
           "heading": "# =============================================================================="
         },
         {
           "index": 2,
-          "start_line": 22,
-          "end_line": 30,
+          "start_line": 29,
+          "end_line": 37,
           "lines": 9,
           "words": 21,
           "heading": "# --- Allgemeine Hygiene-Hooks ---------------------------------------------"
@@ -5185,15 +5193,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 90483,
-      "lines": 1962,
-      "code_lines": 1592,
-      "blank_lines": 370,
-      "blocks": 371,
-      "words": 7559,
+      "bytes": 90599,
+      "lines": 1964,
+      "code_lines": 1593,
+      "blank_lines": 371,
+      "blocks": 372,
+      "words": 7574,
       "unique_words": 2448,
-      "characters": 84074,
-      "sha256": "7c740b1cf78a4ee7f592c2c64a2dd2cb69d18db0c16fae04ae7e1e32c96ed25a",
+      "characters": 84188,
+      "sha256": "81bc1bfd7c863479bfc33db576ca0c64e5e2d1cf17fd85aaad5fc76356093043",
       "binary": false,
       "block_index": [
         {
@@ -8129,37 +8137,45 @@
           "start_line": 1952,
           "end_line": 1952,
           "lines": 1,
-          "words": 26,
-          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
+          "words": 15,
+          "heading": "**Creation by Daniel Pohl.** All rights reserved. — Licensed under the European Union Public Licence (EUPL-1.2)."
         },
         {
           "index": 368,
           "start_line": 1954,
           "end_line": 1954,
           "lines": 1,
-          "words": 1,
-          "heading": "## Kontakt"
+          "words": 26,
+          "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
         },
         {
           "index": 369,
           "start_line": 1956,
-          "end_line": 1958,
+          "end_line": 1956,
+          "lines": 1,
+          "words": 1,
+          "heading": "## Kontakt"
+        },
+        {
+          "index": 370,
+          "start_line": 1958,
+          "end_line": 1960,
           "lines": 3,
           "words": 17,
           "heading": "- **Repository:** T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK"
         },
         {
-          "index": 370,
-          "start_line": 1960,
-          "end_line": 1960,
+          "index": 371,
+          "start_line": 1962,
+          "end_line": 1962,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 371,
-          "start_line": 1962,
-          "end_line": 1962,
+          "index": 372,
+          "start_line": 1964,
+          "end_line": 1964,
           "lines": 1,
           "words": 6,
           "heading": "*Letzte Aktualisierung: 2026-10-09 · Produktions-ID: siehe `PRODUCTION_ID.json`*"
@@ -2427099,15 +2427115,15 @@
       "path": "bin/generate-ip-hashes.js",
       "category": "root",
       "suffix": ".js",
-      "bytes": 3475,
-      "lines": 91,
-      "code_lines": 81,
+      "bytes": 3434,
+      "lines": 90,
+      "code_lines": 80,
       "blank_lines": 10,
       "blocks": 10,
-      "words": 361,
-      "unique_words": 152,
-      "characters": 3450,
-      "sha256": "fad1cf9fa53ed19b4a3b2cb0fa4711073fed9df1016e6a31f0fdbd86da40ae59",
+      "words": 357,
+      "unique_words": 149,
+      "characters": 3409,
+      "sha256": "941ace9319ed1bfc3eb1d16861ecd9da172c76bfe8f6fdff560a121d1cb43347",
       "binary": false,
       "block_index": [
         {
@@ -2427145,47 +2427161,47 @@
         {
           "index": 5,
           "start_line": 24,
-          "end_line": 34,
-          "lines": 11,
-          "words": 26,
+          "end_line": 33,
+          "lines": 10,
+          "words": 22,
           "heading": "const modulesDir = path.join(__dirname, '../packages');"
         },
         {
           "index": 6,
-          "start_line": 36,
-          "end_line": 53,
+          "start_line": 35,
+          "end_line": 52,
           "lines": 18,
           "words": 78,
           "heading": "// 1. Scanne und hashe alle spezialisierten Module"
         },
         {
           "index": 7,
-          "start_line": 55,
-          "end_line": 66,
+          "start_line": 54,
+          "end_line": 65,
           "lines": 12,
           "words": 60,
           "heading": "// 2. Hashe Tools und Skripte in /bin"
         },
         {
           "index": 8,
-          "start_line": 68,
-          "end_line": 70,
+          "start_line": 67,
+          "end_line": 69,
           "lines": 3,
           "words": 21,
           "heading": "// 3. Berechne den Gesamten Merkle-Root Hash aller Hashes"
         },
         {
           "index": 9,
-          "start_line": 72,
-          "end_line": 72,
+          "start_line": 71,
+          "end_line": 71,
           "lines": 1,
           "words": 9,
           "heading": "console.log(`\\n\\x1b[1;37;44m ⚡ ROOT MERKLE HASH: ${manifest.rootMerkleHash} \\x1b[0m\\n`);"
         },
         {
           "index": 10,
-          "start_line": 74,
-          "end_line": 90,
+          "start_line": 73,
+          "end_line": 89,
           "lines": 17,
           "words": 85,
           "heading": "// Manifest speichern (stabil: generatedAt bleibt unverändert, solange sich der"
@@ -2428378,23 +2428394,23 @@
       "path": "claude_desktop_config.json",
       "category": "root",
       "suffix": ".json",
-      "bytes": 361,
-      "lines": 15,
-      "code_lines": 14,
+      "bytes": 516,
+      "lines": 22,
+      "code_lines": 21,
       "blank_lines": 1,
       "blocks": 1,
-      "words": 20,
-      "unique_words": 18,
-      "characters": 361,
-      "sha256": "a3eaec4e6e91c77af35bb6682b4fc1de4a647bf30675180119d2ee06b2fc24e3",
+      "words": 27,
+      "unique_words": 19,
+      "characters": 516,
+      "sha256": "f00538c249d3767411d0f0125173d11953d8e685e306aef44114d9c82ab9461e",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 14,
-          "lines": 14,
-          "words": 20,
+          "end_line": 21,
+          "lines": 21,
+          "words": 27,
           "heading": "{"
         }
       ]
@@ -2490484,23 +2490500,23 @@
       "path": "ip-manifest.json",
       "category": "root",
       "suffix": ".json",
-      "bytes": 1918,
-      "lines": 61,
-      "code_lines": 61,
+      "bytes": 1873,
+      "lines": 60,
+      "code_lines": 60,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 77,
-      "unique_words": 45,
-      "characters": 1918,
-      "sha256": "34a351a6a7a464c82c62dd0986bdb0d0b726b98bb90d81385dd7f2b9005aca2f",
+      "words": 75,
+      "unique_words": 43,
+      "characters": 1873,
+      "sha256": "84aa4bb6e620f554d4b73fbaa472c7211faf6f811eb665633ad82e6e0edef583",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 61,
-          "lines": 61,
-          "words": 77,
+          "end_line": 60,
+          "lines": 60,
+          "words": 75,
           "heading": "{"
         }
       ]
@@ -2491177,10 +2491193,85 @@
       ]
     },
     {
+      "path": "package-lock.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 224,
+      "lines": 13,
+      "code_lines": 13,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 12,
+      "unique_words": 9,
+      "characters": 224,
+      "sha256": "4e3361d8a8110ea7d0b836819f14172d0c178be5756bb7fd72f1978bd7969bd8",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 13,
+          "lines": 13,
+          "words": 12,
+          "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "package.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 491,
+      "lines": 12,
+      "code_lines": 12,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 54,
+      "unique_words": 40,
+      "characters": 489,
+      "sha256": "88c46c680575cfda6c579eea57273bc13ed53201537eaed5f05a626c6bb6a157",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 12,
+          "lines": 12,
+          "words": 54,
+          "heading": "{"
+        }
+      ]
+    },
+    {
+      "path": "packages/edge/package.json",
+      "category": "root",
+      "suffix": ".json",
+      "bytes": 490,
+      "lines": 11,
+      "code_lines": 11,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 54,
+      "unique_words": 41,
+      "characters": 490,
+      "sha256": "9060ce83d9ac2c52597d7bbbcf3efbffc89f884f8546b2cbdd9ce9b2fcc6c5ef",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 11,
+          "lines": 11,
+          "words": 54,
+          "heading": "{"
+        }
+      ]
+    },
+    {
       "path": "packages/edge/src/index.ts",
       "category": "root",
       "suffix": ".ts",
-      "bytes": 1566,
+      "bytes": 1565,
       "lines": 0,
       "code_lines": 0,
       "blank_lines": 0,
@@ -2491188,9 +2491279,34 @@
       "words": 0,
       "unique_words": 0,
       "characters": 0,
-      "sha256": "b4f679e5ad49abe833755f15cf3dd67835ef924b34c6acff515398882cec0d98",
+      "sha256": "3eecd07065f6c7ad799b8e89d15d8d78d212275b35f157ae3a5d414d1b8f80e9",
       "binary": true,
       "block_index": []
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "category": "root",
+      "suffix": ".yaml",
+      "bytes": 421,
+      "lines": 10,
+      "code_lines": 10,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 29,
+      "unique_words": 23,
+      "characters": 419,
+      "sha256": "7d133e5df742d7c96fca0bcac5ed7db5e6c7ba6377f0570a1e0990b5babcbd16",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 10,
+          "lines": 10,
+          "words": 29,
+          "heading": "# =============================================================================="
+        }
+      ]
     },
     {
       "path": "proof_tool/README.md",
@@ -2540760,15 +2540876,15 @@
       "path": "pyproject.toml",
       "category": "root",
       "suffix": ".toml",
-      "bytes": 1673,
-      "lines": 71,
-      "code_lines": 63,
+      "bytes": 1851,
+      "lines": 74,
+      "code_lines": 66,
       "blank_lines": 8,
       "blocks": 9,
-      "words": 140,
-      "unique_words": 108,
-      "characters": 1673,
-      "sha256": "407b22036926cfcc436b4c787bdbb9967bbfe5baae567fbc0afbd1119e3764e7",
+      "words": 157,
+      "unique_words": 121,
+      "characters": 1851,
+      "sha256": "0fb667c8bd61e921fecfddbf45dd41d03a3c20652e1924f54536a1b082c270af",
       "binary": false,
       "block_index": [
         {
@@ -2540790,55 +2540906,55 @@
         {
           "index": 3,
           "start_line": 27,
-          "end_line": 28,
-          "lines": 2,
-          "words": 7,
+          "end_line": 31,
+          "lines": 5,
+          "words": 24,
           "heading": "[project.optional-dependencies]"
         },
         {
           "index": 4,
-          "start_line": 30,
-          "end_line": 34,
+          "start_line": 33,
+          "end_line": 37,
           "lines": 5,
           "words": 18,
           "heading": "[project.scripts]"
         },
         {
           "index": 5,
-          "start_line": 36,
-          "end_line": 37,
+          "start_line": 39,
+          "end_line": 40,
           "lines": 2,
           "words": 6,
           "heading": "[tool.setuptools.packages.find]"
         },
         {
           "index": 6,
-          "start_line": 39,
-          "end_line": 42,
+          "start_line": 42,
+          "end_line": 45,
           "lines": 4,
           "words": 14,
           "heading": "[tool.pytest.ini_options]"
         },
         {
           "index": 7,
-          "start_line": 44,
-          "end_line": 61,
+          "start_line": 47,
+          "end_line": 64,
           "lines": 18,
           "words": 40,
           "heading": "[tool.ruff]"
         },
         {
           "index": 8,
-          "start_line": 63,
-          "end_line": 65,
+          "start_line": 66,
+          "end_line": 68,
           "lines": 3,
           "words": 11,
           "heading": "[tool.ruff.lint]"
         },
         {
           "index": 9,
-          "start_line": 67,
-          "end_line": 71,
+          "start_line": 70,
+          "end_line": 74,
           "lines": 5,
           "words": 9,
           "heading": "[tool.mypy]"
@@ -2649155,23 +2649271,23 @@
       "path": "website/package.json",
       "category": "root",
       "suffix": ".json",
-      "bytes": 347,
-      "lines": 15,
-      "code_lines": 15,
+      "bytes": 432,
+      "lines": 16,
+      "code_lines": 16,
       "blank_lines": 0,
       "blocks": 1,
-      "words": 28,
-      "unique_words": 19,
-      "characters": 347,
-      "sha256": "89b0229ea489e8824c892a109c7de79d58bdf10935d4d867bf71f9d622c11ef3",
+      "words": 38,
+      "unique_words": 23,
+      "characters": 432,
+      "sha256": "54e1457878543612dcdbfa115fe5a2485be0154d64ba4459bc88a7cf1a5dc18c",
       "binary": false,
       "block_index": [
         {
           "index": 1,
           "start_line": 1,
-          "end_line": 15,
-          "lines": 15,
-          "words": 28,
+          "end_line": 16,
+          "lines": 16,
+          "words": 38,
           "heading": "{"
         }
       ]

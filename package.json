@@ -1,0 +1,12 @@
+{
+  "name": "eu-union-ai-pact",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EU Union AI Pact — Unified AI Skill Fabric & Finance Systems Compliance. Creation by Daniel Pohl. Licensed under the European Union Public Licence (EUPL-1.2).",
+  "license": "EUPL-1.2",
+  "author": "Daniel Pohl",
+  "scripts": {
+    "test": "python -m pip install --upgrade pip && python -m pip install -e \".[dev]\" && python -m pytest -q",
+    "lint": "python -m ruff check src tests tools"
+  }
+}

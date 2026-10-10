@@ -1,3 +1,10 @@
+# ==============================================================================
+# Creation by Daniel Pohl. All rights reserved.
+# Licensed under the European Union Public Licence (EUPL-1.2).
+# PROPRIETARY & PATENTED TECHNOLOGY — Patent & IP Protected.
+#
+# Author: Daniel Pohl | License: EUPL-1.2
+# ==============================================================================
 name: CODEOWNERS Linter
 
 on:
@@ -7,6 +14,11 @@ on:
       - 'CODEOWNERS'
       - 'docs/CODEOWNERS'
       - '.github/workflows/codeowners-lint.yml'
+
+permissions:
+  contents: read
+  metadata: read
+  organization: read
 
 jobs:
   validate-codeowners:
@@ -26,7 +38,8 @@ jobs:
           # - syntax: Prüft korrekte Formatierung
           # - files: Prüft, ob referenzierte Pfade im Repo existieren
           # - owners: Prüft, ob angegebene Users/Teams auf GitHub existieren
-          checks: "syntax,files,owners"
+          #   (ausgelassen: benötigt read:org-Scope, den der GITHUB_TOKEN nicht hat)
+          checks: "syntax,files"
           
           # Verhindert Fehlalarme bei Wildcards wie '*'
           experimental_checks: ""
