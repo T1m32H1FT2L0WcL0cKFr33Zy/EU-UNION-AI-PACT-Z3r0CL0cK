@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10061,
   "binary_files": 5546,
-  "lines": 1925089,
-  "code_lines": 1584242,
+  "lines": 1925092,
+  "code_lines": 1584245,
   "blank_lines": 340847,
   "blocks": 311072,
-  "words": 19097438,
-  "characters": 262077919,
-  "bytes": 972375582,
+  "words": 19097462,
+  "characters": 262078152,
+  "bytes": 972375818,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 337,
-      "lines": 156579,
+      "lines": 156582,
       "blocks": 11658,
-      "words": 690133,
-      "bytes": 8885954
+      "words": 690157,
+      "bytes": 8886190
     },
     "documentation": {
       "files": 89,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 92,
-      "lines": 5124,
+      "lines": 5127,
       "blocks": 605,
-      "words": 14645,
-      "bytes": 164151
+      "words": 14669,
+      "bytes": 164387
     },
     ".toml": {
       "files": 85,
@@ -994,7 +994,7 @@
     ],
     [
       "für",
-      47745
+      47746
     ],
     [
       "debug",
@@ -2239,15 +2239,15 @@
       "path": ".github/workflows/cross-pipeline.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 4735,
-      "lines": 130,
-      "code_lines": 113,
+      "bytes": 4971,
+      "lines": 133,
+      "code_lines": 116,
       "blank_lines": 17,
       "blocks": 18,
-      "words": 386,
-      "unique_words": 172,
-      "characters": 4693,
-      "sha256": "9c5ca2c8cd3327a9bbdb9bf6d560c341a469459cb088bae8efcc443a7c0c71ab",
+      "words": 410,
+      "unique_words": 188,
+      "characters": 4926,
+      "sha256": "33c1d48007ac264f812ef2c399d99db4e8c6147ea1823f615b0bb5cca9b1be3b",
       "binary": false,
       "block_index": [
         {
@@ -2293,103 +2293,103 @@
         {
           "index": 6,
           "start_line": 44,
-          "end_line": 47,
-          "lines": 4,
-          "words": 13,
-          "heading": "- name: Validate CODEOWNERS (syntax + files)"
+          "end_line": 49,
+          "lines": 6,
+          "words": 28,
+          "heading": "- name: Validate CODEOWNERS (syntax)"
         },
         {
           "index": 7,
-          "start_line": 49,
-          "end_line": 52,
-          "lines": 4,
-          "words": 18,
+          "start_line": 51,
+          "end_line": 55,
+          "lines": 5,
+          "words": 27,
           "heading": "- name: Validate LICENSE (EUPL-1.2)"
         },
         {
           "index": 8,
-          "start_line": 54,
-          "end_line": 60,
+          "start_line": 57,
+          "end_line": 63,
           "lines": 7,
           "words": 32,
           "heading": "- name: Validate required governance files"
         },
         {
           "index": 9,
-          "start_line": 62,
-          "end_line": 63,
+          "start_line": 65,
+          "end_line": 66,
           "lines": 2,
           "words": 15,
           "heading": "- name: Validate commitlint config (syntax)"
         },
         {
           "index": 10,
-          "start_line": 65,
-          "end_line": 76,
+          "start_line": 68,
+          "end_line": 79,
           "lines": 12,
           "words": 35,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 11,
-          "start_line": 78,
-          "end_line": 80,
+          "start_line": 81,
+          "end_line": 83,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 12,
-          "start_line": 82,
-          "end_line": 85,
+          "start_line": 85,
+          "end_line": 88,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 13,
-          "start_line": 87,
-          "end_line": 95,
+          "start_line": 90,
+          "end_line": 98,
           "lines": 9,
           "words": 35,
           "heading": "- name: 7 Quality Gates"
         },
         {
           "index": 14,
-          "start_line": 97,
-          "end_line": 108,
+          "start_line": 100,
+          "end_line": 111,
           "lines": 12,
           "words": 31,
           "heading": "# ---------------------------------------------------------------------------"
         },
         {
           "index": 15,
-          "start_line": 110,
-          "end_line": 112,
+          "start_line": 113,
+          "end_line": 115,
           "lines": 3,
           "words": 6,
           "heading": "- uses: actions/setup-python@v5"
         },
         {
           "index": 16,
-          "start_line": 114,
-          "end_line": 117,
+          "start_line": 117,
+          "end_line": 120,
           "lines": 4,
           "words": 11,
           "heading": "- name: Install"
         },
         {
           "index": 17,
-          "start_line": 119,
-          "end_line": 120,
+          "start_line": 122,
+          "end_line": 123,
           "lines": 2,
           "words": 11,
           "heading": "- name: Verify provenance integrity"
         },
         {
           "index": 18,
-          "start_line": 122,
-          "end_line": 130,
+          "start_line": 125,
+          "end_line": 133,
           "lines": 9,
           "words": 22,
           "heading": "- name: Upload persistent backup"
