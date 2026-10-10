@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-F371CFB738F4",
-  "merkle_root": "f371cfb738f42d049e2034f9537e00384edcf6447daf2f6e0b36fa581caaebda",
+  "production_id": "EUU-DP-20261010-98E611EA9C55",
+  "merkle_root": "98e611ea9c558de617770720eb3e02163800984c96ad9e757791c3c2a3cd117b",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -78,9 +78,14 @@
       "sha256": "6453bb3ade82703511fbdefd6872e18e3d48755b681ac6bba32b92675afb32cb"
     },
     {
+      "path": ".github/workflows/cross-pipeline-scheduled.yml",
+      "bytes": 2844,
+      "sha256": "df089e6207bf3940c8b1fd04b379af78520788ff0df617ada94f4d331a796b02"
+    },
+    {
       "path": ".github/workflows/cross-pipeline.yml",
-      "bytes": 2817,
-      "sha256": "55814b30a6dfa9ceb9e7a7cd04041129696429744e4fb120a4f5579a962eae87"
+      "bytes": 4735,
+      "sha256": "9c5ca2c8cd3327a9bbdb9bf6d560c341a469459cb088bae8efcc443a7c0c71ab"
     },
     {
       "path": ".github/workflows/deploy-global.yml",
@@ -159,8 +164,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 605,
-      "sha256": "fa78253ecf12f146a1b9411704e2c48c0343537295c1582fa96d8b82615aca2d"
+      "bytes": 696,
+      "sha256": "ac823f94d6c5c439a87c09b3f0543d86683ca44b98522e710e27ea36b1c761c5"
     },
     {
       "path": ".husky/commit-msg",
@@ -196,6 +201,11 @@
       "path": "CONSOLIDATION.md",
       "bytes": 5070,
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
+    },
+    {
+      "path": "CROSS_PIPELINE.md",
+      "bytes": 4478,
+      "sha256": "d2d9d51e37e8e56e4bd315780e93191d4de6ae4a2e15fe9559a8156dbf906a62"
     },
     {
       "path": "LICENSE",
@@ -47589,8 +47599,8 @@
     },
     {
       "path": "docs/CROSS_PIPELINE.md",
-      "bytes": 8307,
-      "sha256": "905dd3dab9de4e65040e84968373af7cba92728f5b652d5cfdb5d30208690161"
+      "bytes": 9086,
+      "sha256": "ef9dfea2f59a87a5ce382139daf0ef62b0cdec92370e3f3ac193ba3c978c9de6"
     },
     {
       "path": "docs/FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html",
@@ -47619,8 +47629,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1679578,
-      "sha256": "fe4e94ac148e1d340534cb230719a58f7abd9c0a5b35e798afa3c2f2bcbdad46"
+      "bytes": 1679822,
+      "sha256": "31ef715b73947ffa40215a3d65e89d5db48b2fbbc4698dc3c6bb2a982e9abb11"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47839,8 +47849,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74568684,
-      "sha256": "8898be3036aefc96ba03eca7fea8f12c4d1fa2930a1654d1fa0728d6ee3e0e87"
+      "bytes": 74582968,
+      "sha256": "3b885ffb98caeef08e5e24a5c14f21af8344ef61e97b584f11af6c7eea6df2e7"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -49021,6 +49031,11 @@
       "path": "sbom.json",
       "bytes": 106566,
       "sha256": "315448fc8162c4100ad0baf4d461294bfd9fc533a43d5ca2151a17e07c78699e"
+    },
+    {
+      "path": "scripts/cross_pipeline.sh",
+      "bytes": 6603,
+      "sha256": "de94579d0b37da4e5ed3bdc7b732af1af207298ec21cbb160fccacdda8880d03"
     },
     {
       "path": "scripts/install.sh",
