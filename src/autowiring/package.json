@@ -1,0 +1,23 @@
+{
+  "name": "@eu-union-ai-pact/autowiring",
+  "version": "1.0.0",
+  "description": "Auto-Discovery & Auto-Wiring Engine (Legal-as-Code Masterplan, Teil A.7)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  },
+  "license": "EUPL-1.2"
+}

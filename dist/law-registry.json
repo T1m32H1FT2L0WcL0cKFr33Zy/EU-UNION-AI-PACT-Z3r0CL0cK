@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-10-10T10:39:29Z",
+  "source_files": [
+    "legal/CODEX_LAW.md"
+  ],
+  "lines": [
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 31,
+      "article": "§1",
+      "status": "active",
+      "text": "Dieser CODEX gilt für alle Quelldateien, Dokumente, Konfigurationen und Artefakte in diesem Repository.",
+      "sha256": "5de9f25c8bf2df2bbbd9a41eb31222e8752810ab1090cdf374687ecc88a30386"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 34,
+      "article": "§2",
+      "status": "active",
+      "text": "Urheber und Inhaber der ausschließlichen Rechte an allen Werken dieses Repositories ist Daniel Pohl.",
+      "sha256": "1293ded5bf53ee7e6a85f6f2853d23c54c4e20f2c3dbfc9041ac913de5f6e2a8"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 37,
+      "article": "§3",
+      "status": "active",
+      "text": "Die Werke sind lizenziert unter EUPL-1.2 bzw. der Exclusive-Sole-Use-Klausel gemäß `LICENSE` und `PATENT.md`.",
+      "sha256": "08f3d4da16a207ee22178b0e5375e928f076a2a67abf6e5b48ff4b612b80e2d7"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 40,
+      "article": "§4",
+      "status": "active",
+      "text": "Jede Quelldatei trägt einen IP-Header mit der Kern-Klausel `Creation by Daniel Pohl` und dem Lizenzverweis `EUPL-1.2`.",
+      "sha256": "6dccb4021e9c2333f92c4e1124ab8f8d018cc31e69a27081080767f823d49831"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 43,
+      "article": "§5",
+      "status": "active",
+      "text": "Der Stand des Gesetzes wird zeilenweise per SHA-256 und als Merkle-Root in `dist/law-registry.json` verankert.",
+      "sha256": "831b7a2f85ea7e084b8c52648f1d60c0542e12f0940071d8905291dc406880ad"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 50,
+      "article": "§6",
+      "status": "active",
+      "text": "(1) Bei Verdacht auf eine Kollision mit fremden Rechten (Marke, Patent, Urheberrecht) ist ein Clearing-Fall zu eröffnen.",
+      "sha256": "effd6e61870a8e91816366dd810320a72dd03b048f41840c6b7a84537e3861dc"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 51,
+      "article": "§6",
+      "status": "active",
+      "text": "(2) Der betroffene Pfad wird in `dist/clearing_cases/<case-id>/` in Quarantäne genommen.",
+      "sha256": "29f2bceb3aedce0cb808859d4e56c7b146658c0f4ef908f719344c43fe9becbe"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 52,
+      "article": "§6",
+      "status": "active",
+      "text": "(3) Solange ein Fall den Status `OPEN` hat, ist das Mergen in `main` gesperrt.",
+      "sha256": "e2d6a1d41033534cf5e2c978fba96ced22cb508677fe651fd2a2c891607d2c12"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 53,
+      "article": "§6",
+      "status": "active",
+      "text": "(4) Die Prüfung erfolgt gegen die Register von EUIPO, WIPO oder EPO.",
+      "sha256": "b689a59b968a6060a56a4ea0822e11a3e19ee8c62ae6d002f2036d8fd396e60e"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 54,
+      "article": "§6",
+      "status": "active",
+      "text": "(5) Der Fall wird mit `cleared`, `removed` oder `licensed` abgeschlossen und begründet.",
+      "sha256": "ece997b529f26368ec8fbba819e38972760502ae90713215c97d26b338b33cf8"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 55,
+      "article": "§6",
+      "status": "active",
+      "text": "(6) Erst nach Abschluss aller offenen Fälle ist ein Merge wieder zulässig.",
+      "sha256": "ad35cd2890be7de900f43b0d2673764b9554500f8d1c6cc4eb18a473828db3a4"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 62,
+      "article": "§6a",
+      "status": "active",
+      "text": "(1) Aus dem Verhältnis der Parteien entstehende Streitigkeiten werden zunächst dem EUIPO Mediation Centre (alternativ UPC PMAC) zur Mediation unterbreitet.",
+      "sha256": "efd0ae425a667713b272896cce70afd7ea8b8cc676a84b953747f91e8a59dfb5"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 63,
+      "article": "§6a",
+      "status": "active",
+      "text": "(2) Die Mediationsfrist beträgt 60 Tage ab Einleitung.",
+      "sha256": "c8db720e994f526cb1e1dc7c2753f393b240bb847699c4b14221f170c9441261"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 64,
+      "article": "§6a",
+      "status": "active",
+      "text": "(3) Bleibt die Mediation ergebnislos, unterwerfen sich die Parteien dem WIPO Expedited Arbitration-Verfahren.",
+      "sha256": "8c9ebe0a5c83c499d55d414f65757d287d8ba3e168562c5b50056b71f8b89e4b"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 65,
+      "article": "§6a",
+      "status": "active",
+      "text": "(4) Schiedsort ist Frankfurt am Main (DE) oder Alicante (ES).",
+      "sha256": "310ebb0ad2963b27bc932f09d9beb2531bc4733e5893dca2cecf812cbbd57a31"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 66,
+      "article": "§6a",
+      "status": "active",
+      "text": "(5) Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts (CISG).",
+      "sha256": "d511d03126c49eecf55b5025eed522f571c85894fc978e0623ac0d49fe744818"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 67,
+      "article": "§6a",
+      "status": "active",
+      "text": "(6) Die Einleitung von Verfahren auf vorläufigen Rechtsschutz bei staatlichen Gerichten bleibt ausdrücklich vorbehalten.",
+      "sha256": "bca45dbe41e23f70db763a527f56899df1ecca55cc13391ad4a7d8668632375d"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 68,
+      "article": "§6a",
+      "status": "active",
+      "text": "(7) Die Schiedssprache ist Deutsch; für das WIPO-Verfahren ist eine englische Übersetzung zulässig.",
+      "sha256": "4cea1f3ee0a195120a81553a499ca24915cec09b6fd3bd10f13df2f358985b40"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 75,
+      "article": "§7",
+      "status": "active",
+      "text": "Der Merkle-Root der LAW-Registry ist Bestandteil der Produktions-Identität (`PRODUCTION_ID`).",
+      "sha256": "8237bdb05e3b0d95c37048027ade43a2f295b1eb38a131de9201904772dced75"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 78,
+      "article": "§8",
+      "status": "active",
+      "text": "Der Stand des Gesetzes wird als PDF/A-3b-Dossier mit eIDAS-Zeitstempel (RFC 3161) herausgegeben.",
+      "sha256": "95cb5e9def72a2f07bab4fdf4d8bfb118c842287650b2a0f03515108e014ab2d"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 81,
+      "article": "§9",
+      "status": "active",
+      "text": "Sollte eine Bestimmung unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.",
+      "sha256": "75f7cd4921c1fe8a70a7b56d5b61baa10ab61e15db45811fd19a3e53acc55d1c"
+    },
+    {
+      "file": "legal/CODEX_LAW.md",
+      "line_no": 84,
+      "article": "§10",
+      "status": "active",
+      "text": "Änderungen dieses CODEX erfolgen nur durch Änderung der `@law`-getaggten Zeilen und Neugenerierung der LAW-Registry.",
+      "sha256": "eab4e4dcf36e5d1c77f3435975c58df0e2b3ed83f4796a47f2c035df25bff44d"
+    }
+  ],
+  "merkle_root": "64188a661a4fcfa7a41a5d7b407ced7f61f46de1fd4e8f8d89cd019b0bf6dec5",
+  "law_hash": "LAW-64188a661a4f"
+}

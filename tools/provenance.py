@@ -51,6 +51,7 @@ EXCLUDED_DIRS = frozenset(
         "node_modules",
         ".venv",
         "work",
+        "dist",
     }
 )
 

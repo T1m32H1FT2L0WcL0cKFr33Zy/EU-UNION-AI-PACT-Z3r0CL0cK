@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-506EC0A36D1C",
-  "merkle_root": "506ec0a36d1cce40f9fa203fbd13c9a3c13a0059eb98f1fae5acd1c42b6a3590",
+  "production_id": "EUU-DP-20261010-147B71F73C6B",
+  "merkle_root": "147b71f73c6bf2b3d4068207959550b2e600c7f57d784606f29e24acb552baff",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -43,14 +43,29 @@
       "sha256": "946b3c6e7303695c1adc84ea74605062a40f3868aa7ef3a4c716f019af942554"
     },
     {
+      "path": ".github/workflows/clearing-gate.yml",
+      "bytes": 1326,
+      "sha256": "33f7ea9fbd3f26f1a0ae93d11ff2eff805588b2a9bc7d853e2991958be45aaf2"
+    },
+    {
+      "path": ".github/workflows/generate-dossier.yml",
+      "bytes": 2210,
+      "sha256": "b036fabb5ba4664e93efaec04673b5e1fd507d0ba38febd607a3d3019f6592df"
+    },
+    {
       "path": ".github/workflows/quality-gate.yml",
       "bytes": 5373,
       "sha256": "65543b29fd2074a1e9da19ef5f1a2d1a388063decf3c80c313e220d8831a5994"
     },
     {
+      "path": ".github/workflows/verify-laws.yml",
+      "bytes": 2817,
+      "sha256": "22d267a9016ee44ddc06944ad31fdbc91ddca0b255de2182dab69319ddedd700"
+    },
+    {
       "path": ".gitignore",
-      "bytes": 418,
-      "sha256": "1911d36112ba6c736333e44a0acb9223c57b558cea05fa74b91aedc073e3f07c"
+      "bytes": 605,
+      "sha256": "fa78253ecf12f146a1b9411704e2c48c0343537295c1582fa96d8b82615aca2d"
     },
     {
       "path": "<3LICENSE",
@@ -47414,13 +47429,18 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1674302,
-      "sha256": "d9fbcf2e30108bd9fadaa7bce20785ba27acca669dd862ea89ca775d5ef875b5"
+      "bytes": 1675719,
+      "sha256": "f29f85e04ce89da40979860fcdc3273cf670c5d2436c5e7fd4c94ac753ed7333"
     },
     {
       "path": "docs/MASTERPLAN.md",
       "bytes": 4795,
       "sha256": "918b6c833d0c93aa528883cab1d3da558abf8d637860bf160c70c14ae3689cbb"
+    },
+    {
+      "path": "docs/MASTERPLAN_GITHUB_SETUP.md",
+      "bytes": 29208,
+      "sha256": "4c9ac67fafdf6ce041aecf0765d476cfbff2e0d4b9a86c00373ed23ed11e4d0d"
     },
     {
       "path": "docs/PARTNER_DECOUPLING.md",
@@ -47614,8 +47634,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74129506,
-      "sha256": "7c18236312edaca3087bdca85718db65d34b727bbfdd35801fd5fa8a0d16aebb"
+      "bytes": 74204505,
+      "sha256": "7639c4dd46ca439e5dfb3c411d91c4bba1c958f07673318396cd93622bac7962"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48196,6 +48216,16 @@
       "path": "freezy-cloud/tests/test_freezy_cloud.py",
       "bytes": 5862,
       "sha256": "6713f5700db77f018b3df0fe09b71dd5320b49ea34649ef746fb0fb523be5d5e"
+    },
+    {
+      "path": "legal/CODEX_LAW.md",
+      "bytes": 4354,
+      "sha256": "f9520ec770a621800325ae807ccbbd933621928f3bb75eb79b190f35162a6d8f"
+    },
+    {
+      "path": "legal/ZPO_Beweisvorlagen.md",
+      "bytes": 4138,
+      "sha256": "fb750e25be16291a4c0fcf31280f27cba976a15edcd32bdf67af8ae2c83f074c"
     },
     {
       "path": "logs/decision_log.md",
@@ -48926,6 +48956,41 @@
       "path": "src/audit/rules_default.py",
       "bytes": 11532,
       "sha256": "abfd5a3c0f53113c33f78cc442fe44055c90307bc801a62ee3808e9748f63e20"
+    },
+    {
+      "path": "src/autowiring/package.json",
+      "bytes": 528,
+      "sha256": "a7236caef3a5a3d52f4f15f4ac5bb46575005e71154591ff8d00d4beade64757"
+    },
+    {
+      "path": "src/autowiring/pnpm-lock.yaml",
+      "bytes": 1152,
+      "sha256": "bbaa78e75bb85139409a05122a179295d0c0f7d12bfa4c69d66f7a17e5fb4f7f"
+    },
+    {
+      "path": "src/autowiring/src/engine.ts",
+      "bytes": 5647,
+      "sha256": "629474bc02f20c0585df57fb458aef951764dc19cb7531af3b0f717a0387ca57"
+    },
+    {
+      "path": "src/autowiring/src/fallbacks.ts",
+      "bytes": 2807,
+      "sha256": "3fd0f4beea02086ca51129298fe766ca5d7a2600cc9ecaaee7c41e6244f35e61"
+    },
+    {
+      "path": "src/autowiring/src/index.ts",
+      "bytes": 383,
+      "sha256": "a775e5368834b4a30c87ca7d35dc0a7632a36dbad207d07559af0ca59ef3660d"
+    },
+    {
+      "path": "src/autowiring/src/types.ts",
+      "bytes": 1385,
+      "sha256": "a0dac2c1aeeae01a0ab62f0ed7acebb33ebff094a49f359148abf1b3d43aaea7"
+    },
+    {
+      "path": "src/autowiring/tsconfig.json",
+      "bytes": 347,
+      "sha256": "b63c2613ceb296c1593e27a80058c4564a5b4b3393493649e6ecf6557abac1cc"
     },
     {
       "path": "src/chain_of_custody/__init__.py",
@@ -49863,6 +49928,11 @@
       "sha256": "4a5510ab79bb5a15764cba62c7eb097a374e0b6acc94d546beb55efb475fa1bc"
     },
     {
+      "path": "tools/generate_legal_pdf.py",
+      "bytes": 9674,
+      "sha256": "614275cb87f4703244c32da043448302831b8508860265f028078adc7d6ed500"
+    },
+    {
       "path": "tools/health_check.py",
       "bytes": 5020,
       "sha256": "b8fa635781d4cc9085bac807246c3dcee15f3299df588a415a7cb79959625df4"
@@ -49878,9 +49948,19 @@
       "sha256": "7c5535d43a4ec7db71b149903dea6c472b872d97d602c9792475126c310745a2"
     },
     {
+      "path": "tools/ip_clearing.py",
+      "bytes": 7531,
+      "sha256": "3dd6226b745411cfcf4437946708ea13c22dad3addc0b06044fb410b67fd59e1"
+    },
+    {
+      "path": "tools/law_tracer.py",
+      "bytes": 6960,
+      "sha256": "161809c7474886869f42b5caab0af8ba1428e5e59ed56e18c7516f13e37555b9"
+    },
+    {
       "path": "tools/provenance.py",
-      "bytes": 12043,
-      "sha256": "c00da19f3660248f333498ef0ea4c83c2a3673ce46102ef8ae0631919f8ab6bd"
+      "bytes": 12059,
+      "sha256": "2eb4300846f7829d2bcf1cd5fd16f677725dd9f8ee0d0ccefd2c0156b6b3b800"
     },
     {
       "path": "tools/redact_decoupled_partner.py",
