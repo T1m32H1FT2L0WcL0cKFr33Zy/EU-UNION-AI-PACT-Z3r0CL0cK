@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10037,
   "binary_files": 5542,
-  "lines": 1921784,
-  "code_lines": 1581437,
+  "lines": 1921785,
+  "code_lines": 1581438,
   "blank_lines": 340347,
   "blocks": 310581,
-  "words": 19074067,
-  "characters": 261828298,
-  "bytes": 972113832,
+  "words": 19074076,
+  "characters": 261828370,
+  "bytes": 972113904,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,10 +20,10 @@
     },
     "root": {
       "files": 320,
-      "lines": 155472,
+      "lines": 155473,
       "blocks": 11488,
-      "words": 686340,
-      "bytes": 8833998
+      "words": 686349,
+      "bytes": 8834070
     },
     "documentation": {
       "files": 85,
@@ -197,10 +197,10 @@
     },
     ".yml": {
       "files": 88,
-      "lines": 4794,
+      "lines": 4795,
       "blocks": 558,
-      "words": 13580,
-      "bytes": 152984
+      "words": 13589,
+      "bytes": 153056
     },
     ".toml": {
       "files": 85,
@@ -850,7 +850,7 @@
     ],
     [
       "org",
-      159912
+      159913
     ],
     [
       "null",
@@ -1034,7 +1034,7 @@
     ],
     [
       "github",
-      37616
+      37615
     ],
     [
       "ist",
@@ -2093,15 +2093,15 @@
       "path": ".github/workflows/codeowners-lint.yml",
       "category": "root",
       "suffix": ".yml",
-      "bytes": 1355,
-      "lines": 40,
-      "code_lines": 34,
+      "bytes": 1427,
+      "lines": 41,
+      "code_lines": 35,
       "blank_lines": 6,
       "blocks": 6,
-      "words": 109,
-      "unique_words": 77,
-      "characters": 1347,
-      "sha256": "669963456c8aedf32f2223d0bd30a0320a02c92d2c20ef9373f13398d6a115e8",
+      "words": 118,
+      "unique_words": 88,
+      "characters": 1419,
+      "sha256": "47e10a0c37d79174b40a553a03507493db6f2de74515c98bd3cd71e1b5cf65b2",
       "binary": false,
       "block_index": [
         {
@@ -2139,15 +2139,15 @@
         {
           "index": 5,
           "start_line": 32,
-          "end_line": 36,
-          "lines": 5,
-          "words": 27,
+          "end_line": 37,
+          "lines": 6,
+          "words": 36,
           "heading": "# Auszuführende Prüfungen:"
         },
         {
           "index": 6,
-          "start_line": 38,
-          "end_line": 39,
+          "start_line": 39,
+          "end_line": 40,
           "lines": 2,
           "words": 6,
           "heading": "# Verhindert Fehlalarme bei Wildcards wie '*'"
