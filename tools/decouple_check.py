@@ -44,6 +44,9 @@ ALLOWLISTED_DIRS = frozenset(
     {
         "proof_tool/input",  # Original source documents (proof tool input).
         "proof_tool/output",  # Generated proof tool reports.
+        "archives",  # Archived sibling-repo snapshots (historical records).
+        "website",  # Concept-portfolio website (historical record).
+        "src/compliance/open_compliance",  # ISO 20022 / T2S bridge references.
     }
 )
 QUARANTINE_DIR = ".decoupled_quarantine"
