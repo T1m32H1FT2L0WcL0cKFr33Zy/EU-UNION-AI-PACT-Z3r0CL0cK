@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-11AD260B9CB0",
-  "merkle_root": "11ad260b9cb0b9b6d6b5c67ff58c03c56210adf5f850719cb8e7872ae417a9c7",
+  "production_id": "EUU-DP-20261010-1C0D5A73DFBD",
+  "merkle_root": "1c0d5a73dfbd80a29211f84ccdd02f63353b1e2874908111e9282a08f9d2fc2d",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47630,7 +47630,7 @@
     {
       "path": "docs/INDEX.md",
       "bytes": 1679822,
-      "sha256": "5cf2bf755559de90820475685fa82ea213141c75eeafa3259da1e1bf1233a55d"
+      "sha256": "fa58040059bcd84126fab9864a04be5cf9c726f33a3dddee06ae31e7edff13f8"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47849,8 +47849,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74582961,
-      "sha256": "542e120805ba3e2d8793ac7fd0ff7dea5c7ea20c7e7de471d70f9108bf5757f1"
+      "bytes": 74583408,
+      "sha256": "7bfbc8cc09b9520984578551d7fa8c54f88f470cb85067806d24bcd37d258fea"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50244,8 +50244,8 @@
     },
     {
       "path": "tools/index_builder.py",
-      "bytes": 15879,
-      "sha256": "4fd7f8e6928551fb1e236b5416089b0f3002537227dbbf07ec47b0b794d4381d"
+      "bytes": 16755,
+      "sha256": "8668bae3b1bf667b9b81a15f347b87185ae7f03fc33bf137b21deafd8b8b5cb6"
     },
     {
       "path": "tools/ip_clearing.py",

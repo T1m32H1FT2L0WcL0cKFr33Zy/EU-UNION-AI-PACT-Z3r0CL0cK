@@ -271,11 +271,30 @@ def _blocks(lines: list[str]) -> list[BlockEntry]:
     return blocks
 
 
+def _stable_suffix(path: Path) -> str:
+    """Return a version-independent, lower-cased file suffix.
+
+    ``pathlib.Path.suffix`` changed behaviour between Python 3.12 (returns
+    ``''``) and 3.14 (returns ``'.'``) for filenames that end in a trailing
+    dot.  Because ``''`` is a text suffix while ``'.'`` is not, the same file
+    is classified as text on one interpreter and binary on the other, which
+    makes the repository index differ across Python versions and breaks
+    ``--check`` on CI (which pins a specific minor version).  We therefore
+    compute the suffix manually and normalise a trailing dot to ``'.'``,
+    matching the 3.14+ behaviour, so the index is byte-identical everywhere.
+    """
+    name = path.name
+    if "." not in name[1:]:
+        return ""
+    _head, _sep, tail = name.rpartition(".")
+    return ("." + tail).lower() if tail else "."
+
+
 def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:
     relative = path.relative_to(root).as_posix()
     raw = path.read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
-    suffix = path.suffix.lower()
+    suffix = _stable_suffix(path)
     is_text = suffix in TEXT_SUFFIXES
     if is_text:
         try:
