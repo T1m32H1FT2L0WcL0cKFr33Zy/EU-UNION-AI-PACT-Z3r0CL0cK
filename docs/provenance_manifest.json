@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261010-11AD260B9CB0",
-  "merkle_root": "11ad260b9cb0b9b6d6b5c67ff58c03c56210adf5f850719cb8e7872ae417a9c7",
+  "production_id": "EUU-DP-20261011-7C941D17813F",
+  "merkle_root": "7c941d17813f5a696a2b73ae79e987b4bc60b8ffe5d83a6bd3a3ad9782ebb452",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47629,8 +47629,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1679822,
-      "sha256": "5cf2bf755559de90820475685fa82ea213141c75eeafa3259da1e1bf1233a55d"
+      "bytes": 1679823,
+      "sha256": "9a25291706bb00d45c3ec7f7c42d4e5af7839b0687849d82b8eb67b6d1844d39"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47849,8 +47849,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74582961,
-      "sha256": "542e120805ba3e2d8793ac7fd0ff7dea5c7ea20c7e7de471d70f9108bf5757f1"
+      "bytes": 74584568,
+      "sha256": "d92429904b6c659482b7e40505676d13f5d25d93499cf2281ab7f80bb8c74e88"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50129,8 +50129,8 @@
     },
     {
       "path": "tests/test_restore.py",
-      "bytes": 3464,
-      "sha256": "347c1bb1edab3b842276735522a9e2b31f03b6e6f47e66a04d60b7af9c8e390e"
+      "bytes": 5437,
+      "sha256": "33de9f87ea362f1e51c5722cf51bd8a70a7f18c5fcf6c89c3051c147f202707b"
     },
     {
       "path": "tests/test_rotation_and_konzept.py",
@@ -50244,8 +50244,8 @@
     },
     {
       "path": "tools/index_builder.py",
-      "bytes": 15879,
-      "sha256": "4fd7f8e6928551fb1e236b5416089b0f3002537227dbbf07ec47b0b794d4381d"
+      "bytes": 16522,
+      "sha256": "6f1a7f7043cf7d4d037b462b83f07307416be3fb742996de79fd63f61f1a20f9"
     },
     {
       "path": "tools/ip_clearing.py",

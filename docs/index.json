@@ -3,13 +3,13 @@
   "generated_by": "tools/index_builder.py",
   "files": 10064,
   "binary_files": 5546,
-  "lines": 1925635,
-  "code_lines": 1584692,
-  "blank_lines": 340943,
-  "blocks": 311155,
-  "words": 19099686,
-  "characters": 262100428,
-  "bytes": 972399208,
+  "lines": 1925697,
+  "code_lines": 1584744,
+  "blank_lines": 340953,
+  "blocks": 311162,
+  "words": 19099984,
+  "characters": 262103044,
+  "bytes": 972401824,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -55,17 +55,17 @@
     },
     "tests": {
       "files": 29,
-      "lines": 4718,
-      "blocks": 629,
-      "words": 13967,
-      "bytes": 166351
+      "lines": 4763,
+      "blocks": 634,
+      "words": 14191,
+      "bytes": 168324
     },
     "tooling": {
       "files": 20,
-      "lines": 3589,
-      "blocks": 381,
-      "words": 13186,
-      "bytes": 127877
+      "lines": 3606,
+      "blocks": 383,
+      "words": 13260,
+      "bytes": 128520
     },
     "deploy-pages": {
       "files": 10,
@@ -155,10 +155,10 @@
     },
     ".py": {
       "files": 1222,
-      "lines": 194428,
-      "blocks": 21323,
-      "words": 842864,
-      "bytes": 8202862
+      "lines": 194490,
+      "blocks": 21330,
+      "words": 843162,
+      "bytes": 8205478
     },
     "<none>": {
       "files": 598,
@@ -870,11 +870,11 @@
     ],
     [
       "true",
-      73543
+      73545
     ],
     [
       "version",
-      73410
+      73411
     ],
     [
       "com",
@@ -882,11 +882,11 @@
     ],
     [
       "integrity",
-      71117
+      71118
     ],
     [
       "name",
-      67486
+      67491
     ],
     [
       "tgz",
@@ -1022,7 +1022,7 @@
     ],
     [
       "provenance",
-      41760
+      41761
     ],
     [
       "ein",
@@ -2647938,15 +2647938,15 @@
       "path": "tests/test_restore.py",
       "category": "tests",
       "suffix": ".py",
-      "bytes": 3464,
-      "lines": 88,
-      "code_lines": 68,
-      "blank_lines": 20,
-      "blocks": 17,
-      "words": 368,
-      "unique_words": 137,
-      "characters": 3460,
-      "sha256": "347c1bb1edab3b842276735522a9e2b31f03b6e6f47e66a04d60b7af9c8e390e",
+      "bytes": 5437,
+      "lines": 133,
+      "code_lines": 106,
+      "blank_lines": 27,
+      "blocks": 22,
+      "words": 592,
+      "unique_words": 218,
+      "characters": 5433,
+      "sha256": "33de9f87ea362f1e51c5722cf51bd8a70a7f18c5fcf6c89c3051c147f202707b",
       "binary": false,
       "block_index": [
         {
@@ -2648000,87 +2648000,127 @@
         {
           "index": 7,
           "start_line": 26,
-          "end_line": 29,
-          "lines": 4,
-          "words": 10,
-          "heading": "import subprocess"
+          "end_line": 31,
+          "lines": 6,
+          "words": 14,
+          "heading": "import os"
         },
         {
           "index": 8,
-          "start_line": 31,
-          "end_line": 31,
+          "start_line": 33,
+          "end_line": 33,
           "lines": 1,
           "words": 6,
           "heading": "REPO_ROOT = Path(__file__).resolve().parent.parent"
         },
         {
           "index": 9,
-          "start_line": 34,
-          "end_line": 35,
-          "lines": 2,
-          "words": 22,
+          "start_line": 36,
+          "end_line": 40,
+          "lines": 5,
+          "words": 47,
           "heading": "def _run(cmd: list[str], cwd: Path) -> subprocess.CompletedProcess[str]:"
         },
         {
           "index": 10,
-          "start_line": 38,
-          "end_line": 42,
+          "start_line": 43,
+          "end_line": 47,
           "lines": 5,
           "words": 26,
           "heading": "def _repo_root() -> Path:"
         },
         {
           "index": 11,
-          "start_line": 45,
-          "end_line": 50,
-          "lines": 6,
-          "words": 25,
-          "heading": "def test_restore_from_bundle() -> None:"
+          "start_line": 50,
+          "end_line": 57,
+          "lines": 8,
+          "words": 29,
+          "heading": "def _skip(reason: str) -> None:"
         },
         {
           "index": 12,
-          "start_line": 52,
-          "end_line": 55,
-          "lines": 4,
-          "words": 30,
-          "heading": "# 1. Create a bundle of all refs."
+          "start_line": 60,
+          "end_line": 61,
+          "lines": 2,
+          "words": 15,
+          "heading": "def _restore_and_verify(root: Path, tmp: Path, attempts: int = 5) -> None:"
         },
         {
           "index": 13,
-          "start_line": 57,
-          "end_line": 60,
-          "lines": 4,
-          "words": 28,
-          "heading": "# 2. Verify the bundle is complete."
+          "start_line": 63,
+          "end_line": 78,
+          "lines": 16,
+          "words": 105,
+          "heading": "``git bundle verify`` only validates the ref advertisement, not the"
         },
         {
           "index": 14,
-          "start_line": 62,
-          "end_line": 66,
+          "start_line": 80,
+          "end_line": 84,
           "lines": 5,
-          "words": 32,
-          "heading": "# 3. Clone the bundle into a fresh directory."
+          "words": 33,
+          "heading": "# 2. Verify the bundle advertises a complete history."
         },
         {
           "index": 15,
-          "start_line": 68,
-          "end_line": 73,
-          "lines": 6,
-          "words": 36,
-          "heading": "# 4. Core anchor must PASS on the restored tree."
+          "start_line": 86,
+          "end_line": 92,
+          "lines": 7,
+          "words": 34,
+          "heading": "# 3. Clone the bundle into a fresh directory."
         },
         {
           "index": 16,
-          "start_line": 75,
-          "end_line": 83,
-          "lines": 9,
-          "words": 38,
-          "heading": "# 5. Full-tree provenance must verify on the restored tree."
+          "start_line": 94,
+          "end_line": 99,
+          "lines": 6,
+          "words": 39,
+          "heading": "# 3b. A clone can report success yet leave the tree incomplete; a"
         },
         {
           "index": 17,
-          "start_line": 86,
-          "end_line": 88,
+          "start_line": 101,
+          "end_line": 105,
+          "lines": 5,
+          "words": 38,
+          "heading": "# 4. Core anchor must PASS on the restored tree."
+        },
+        {
+          "index": 18,
+          "start_line": 107,
+          "end_line": 114,
+          "lines": 8,
+          "words": 40,
+          "heading": "# 5. Full-tree provenance must verify on the restored tree."
+        },
+        {
+          "index": 19,
+          "start_line": 116,
+          "end_line": 116,
+          "lines": 1,
+          "words": 2,
+          "heading": "return  # success"
+        },
+        {
+          "index": 20,
+          "start_line": 118,
+          "end_line": 118,
+          "lines": 1,
+          "words": 8,
+          "heading": "raise AssertionError(f\"restore failed after {attempts} attempts: {last_err}\")"
+        },
+        {
+          "index": 21,
+          "start_line": 121,
+          "end_line": 128,
+          "lines": 8,
+          "words": 41,
+          "heading": "def test_restore_from_bundle() -> None:"
+        },
+        {
+          "index": 22,
+          "start_line": 131,
+          "end_line": 133,
           "lines": 3,
           "words": 13,
           "heading": "if __name__ == \"__main__\":"
@@ -2651569,15 +2651609,15 @@
       "path": "tools/index_builder.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 15879,
-      "lines": 521,
-      "code_lines": 467,
-      "blank_lines": 54,
-      "blocks": 40,
-      "words": 1577,
-      "unique_words": 434,
-      "characters": 15849,
-      "sha256": "4fd7f8e6928551fb1e236b5416089b0f3002537227dbbf07ec47b0b794d4381d",
+      "bytes": 16522,
+      "lines": 538,
+      "code_lines": 481,
+      "blank_lines": 57,
+      "blocks": 42,
+      "words": 1651,
+      "unique_words": 455,
+      "characters": 16492,
+      "sha256": "6f1a7f7043cf7d4d037b462b83f07307416be3fb742996de79fd63f61f1a20f9",
       "binary": false,
       "block_index": [
         {
@@ -2651791,111 +2651831,127 @@
         {
           "index": 27,
           "start_line": 274,
-          "end_line": 287,
-          "lines": 14,
-          "words": 45,
-          "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
+          "end_line": 275,
+          "lines": 2,
+          "words": 10,
+          "heading": "def _stable_suffix(path: Path) -> str:"
         },
         {
           "index": 28,
-          "start_line": 289,
+          "start_line": 277,
+          "end_line": 288,
+          "lines": 12,
+          "words": 65,
+          "heading": "``PurePath.suffix`` changed behaviour across CPython releases for names"
+        },
+        {
+          "index": 29,
+          "start_line": 291,
           "end_line": 304,
+          "lines": 14,
+          "words": 44,
+          "heading": "def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:"
+        },
+        {
+          "index": 30,
+          "start_line": 306,
+          "end_line": 321,
           "lines": 16,
           "words": 28,
           "heading": "if not is_text:"
         },
         {
-          "index": 29,
-          "start_line": 306,
-          "end_line": 327,
+          "index": 31,
+          "start_line": 323,
+          "end_line": 344,
           "lines": 22,
           "words": 84,
           "heading": "lines = text.splitlines()"
         },
         {
-          "index": 30,
-          "start_line": 330,
-          "end_line": 342,
+          "index": 32,
+          "start_line": 347,
+          "end_line": 359,
           "lines": 13,
           "words": 62,
           "heading": "def _rollup(entries: list[FileIndex], key: str) -> dict[str, dict[str, int]]:"
         },
         {
-          "index": 31,
-          "start_line": 345,
-          "end_line": 347,
+          "index": 33,
+          "start_line": 362,
+          "end_line": 364,
           "lines": 3,
           "words": 20,
           "heading": "# Stable repository identifier for the index ``root`` field, used as a"
         },
         {
-          "index": 32,
-          "start_line": 350,
-          "end_line": 351,
+          "index": 34,
+          "start_line": 367,
+          "end_line": 368,
           "lines": 2,
           "words": 14,
           "heading": "def _stable_root_name(root: Path) -> str:"
         },
         {
-          "index": 33,
-          "start_line": 353,
-          "end_line": 373,
+          "index": 35,
+          "start_line": 370,
+          "end_line": 390,
           "lines": 21,
           "words": 104,
           "heading": "The directory name (``root.name``) is not stable across worktrees and"
         },
         {
-          "index": 34,
-          "start_line": 376,
-          "end_line": 396,
+          "index": 36,
+          "start_line": 393,
+          "end_line": 413,
           "lines": 21,
           "words": 128,
           "heading": "def build_index(root: Path, top_words: int = 60) -> RepositoryIndex:"
         },
         {
-          "index": 35,
-          "start_line": 399,
-          "end_line": 475,
+          "index": 37,
+          "start_line": 416,
+          "end_line": 492,
           "lines": 77,
           "words": 239,
           "heading": "def _markdown(index: RepositoryIndex) -> str:"
         },
         {
-          "index": 36,
-          "start_line": 478,
-          "end_line": 488,
+          "index": 38,
+          "start_line": 495,
+          "end_line": 505,
           "lines": 11,
           "words": 52,
           "heading": "def main(argv: list[str] | None = None) -> int:"
         },
         {
-          "index": 37,
-          "start_line": 490,
-          "end_line": 493,
+          "index": 39,
+          "start_line": 507,
+          "end_line": 510,
           "lines": 4,
           "words": 22,
           "heading": "root = Path(args.root).resolve()"
         },
         {
-          "index": 38,
-          "start_line": 495,
-          "end_line": 507,
+          "index": 40,
+          "start_line": 512,
+          "end_line": 524,
           "lines": 13,
           "words": 51,
           "heading": "json_path = root / \"docs\" / \"index.json\""
         },
         {
-          "index": 39,
-          "start_line": 509,
-          "end_line": 517,
+          "index": 41,
+          "start_line": 526,
+          "end_line": 534,
           "lines": 9,
           "words": 33,
           "heading": "json_path.parent.mkdir(parents=True, exist_ok=True)"
         },
         {
-          "index": 40,
-          "start_line": 520,
-          "end_line": 521,
+          "index": 42,
+          "start_line": 537,
+          "end_line": 538,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

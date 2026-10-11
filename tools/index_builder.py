@@ -271,11 +271,28 @@ def _blocks(lines: list[str]) -> list[BlockEntry]:
     return blocks
 
 
+def _stable_suffix(path: Path) -> str:
+    """Return a version-independent, lower-cased file suffix.
+
+    ``PurePath.suffix`` changed behaviour across CPython releases for names
+    with a trailing dot (``"foo."`` yields ``""`` on 3.12 but ``"."`` on
+    3.14), which made the repository index non-reproducible across the Python
+    versions used by CI and local development.  Derive the suffix explicitly
+    so the index is byte-identical on every interpreter version.
+    """
+    name = path.name
+    start = 1 if name.startswith(".") else 0
+    dot = name.rfind(".")
+    if dot <= start:
+        return ""
+    return name[dot:].lower()
+
+
 def _index_file(path: Path, root: Path, counter: Counter[str]) -> FileIndex:
     relative = path.relative_to(root).as_posix()
     raw = path.read_bytes()
     digest = hashlib.sha256(raw).hexdigest()
-    suffix = path.suffix.lower()
+    suffix = _stable_suffix(path)
     is_text = suffix in TEXT_SUFFIXES
     if is_text:
         try:
