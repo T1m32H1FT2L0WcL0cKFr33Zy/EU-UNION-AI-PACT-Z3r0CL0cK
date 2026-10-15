@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10064,
+  "files": 10068,
   "binary_files": 5546,
-  "lines": 1925697,
-  "code_lines": 1584744,
-  "blank_lines": 340953,
-  "blocks": 311162,
-  "words": 19099984,
-  "characters": 262103044,
-  "bytes": 972401824,
+  "lines": 1933215,
+  "code_lines": 1592101,
+  "blank_lines": 341114,
+  "blocks": 311320,
+  "words": 19123219,
+  "characters": 262407646,
+  "bytes": 972707856,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,17 +20,17 @@
     },
     "root": {
       "files": 338,
-      "lines": 156661,
-      "blocks": 11671,
-      "words": 690396,
-      "bytes": 8889034
+      "lines": 156665,
+      "blocks": 11672,
+      "words": 690417,
+      "bytes": 8889213
     },
     "documentation": {
-      "files": 90,
-      "lines": 99174,
-      "blocks": 6018,
-      "words": 270992,
-      "bytes": 6961317
+      "files": 93,
+      "lines": 105820,
+      "blocks": 6140,
+      "words": 291831,
+      "bytes": 7235582
     },
     "concept-corpus": {
       "files": 51,
@@ -61,11 +61,11 @@
       "bytes": 168324
     },
     "tooling": {
-      "files": 20,
-      "lines": 3606,
-      "blocks": 383,
-      "words": 13260,
-      "bytes": 128520
+      "files": 21,
+      "lines": 4474,
+      "blocks": 418,
+      "words": 15635,
+      "bytes": 160108
     },
     "deploy-pages": {
       "files": 10,
@@ -126,11 +126,11 @@
   },
   "by_suffix": {
     ".json": {
-      "files": 543,
-      "lines": 441830,
-      "blocks": 658,
-      "words": 2650201,
-      "bytes": 31601200
+      "files": 544,
+      "lines": 447528,
+      "blocks": 659,
+      "words": 2663410,
+      "bytes": 31783345
     },
     ".txt": {
       "files": 152,
@@ -147,18 +147,18 @@
       "bytes": 29710244
     },
     ".md": {
-      "files": 919,
-      "lines": 313034,
-      "blocks": 86327,
-      "words": 1661694,
-      "bytes": 16004196
+      "files": 921,
+      "lines": 313986,
+      "blocks": 86449,
+      "words": 1669345,
+      "bytes": 16096495
     },
     ".py": {
-      "files": 1222,
-      "lines": 194490,
-      "blocks": 21330,
-      "words": 843162,
-      "bytes": 8205478
+      "files": 1223,
+      "lines": 195358,
+      "blocks": 21365,
+      "words": 845537,
+      "bytes": 8237066
     },
     "<none>": {
       "files": 598,
@@ -834,7 +834,7 @@
     ],
     [
       "canary",
-      236802
+      236804
     ],
     [
       "next",
@@ -850,15 +850,15 @@
     ],
     [
       "org",
-      159930
+      159934
     ],
     [
       "null",
-      99016
+      99319
     ],
     [
       "registry",
-      90271
+      90300
     ],
     [
       "npmjs",
@@ -870,7 +870,7 @@
     ],
     [
       "true",
-      73545
+      73690
     ],
     [
       "version",
@@ -882,11 +882,11 @@
     ],
     [
       "integrity",
-      71118
+      71122
     ],
     [
       "name",
-      67491
+      67493
     ],
     [
       "tgz",
@@ -894,7 +894,7 @@
     ],
     [
       "url",
-      66302
+      66306
     ],
     [
       "dist",
@@ -902,7 +902,7 @@
     ],
     [
       "typescript",
-      60329
+      60331
     ],
     [
       "dependencies",
@@ -914,7 +914,7 @@
     ],
     [
       "eslint",
-      57102
+      57124
     ],
     [
       "optional",
@@ -922,7 +922,7 @@
     ],
     [
       "node",
-      56638
+      56644
     ],
     [
       "sha256",
@@ -990,7 +990,7 @@
     ],
     [
       "mit",
-      48449
+      48455
     ],
     [
       "für",
@@ -998,7 +998,7 @@
     ],
     [
       "debug",
-      46797
+      46810
     ],
     [
       "jl3bwswu80pjjokcgh0o2w5c2u4lhqae57gj9cz1kza",
@@ -1014,15 +1014,15 @@
     ],
     [
       "code",
-      43873
+      43913
+    ],
+    [
+      "provenance",
+      42066
     ],
     [
       "attestations",
       41798
-    ],
-    [
-      "provenance",
-      41761
     ],
     [
       "ein",
@@ -1034,11 +1034,11 @@
     ],
     [
       "github",
-      37709
+      37731
     ],
     [
       "ist",
-      37418
+      37420
     ],
     [
       "taskr",
@@ -1046,7 +1046,7 @@
     ],
     [
       "type",
-      36469
+      36471
     ],
     [
       "react",
@@ -1054,7 +1054,7 @@
     ],
     [
       "var",
-      32456
+      32459
     ],
     [
       "peerdependenciesmeta",
@@ -4868,15 +4868,15 @@
       "path": "PATENT.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 600,
-      "lines": 15,
-      "code_lines": 10,
-      "blank_lines": 5,
-      "blocks": 6,
-      "words": 66,
-      "unique_words": 52,
-      "characters": 600,
-      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6",
+      "bytes": 779,
+      "lines": 19,
+      "code_lines": 13,
+      "blank_lines": 6,
+      "blocks": 7,
+      "words": 87,
+      "unique_words": 61,
+      "characters": 777,
+      "sha256": "2ca7d524f318b7f3bd843a9b9852d11cdbe13bf13b2d98d13978b354869d0852",
       "binary": false,
       "block_index": [
         {
@@ -4890,39 +4890,47 @@
         {
           "index": 2,
           "start_line": 3,
-          "end_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 21,
+          "heading": "> **Creation by Daniel Pohl.** All rights reserved."
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
           "lines": 1,
           "words": 2,
           "heading": "## Creation & Ownership"
         },
         {
-          "index": 3,
-          "start_line": 5,
-          "end_line": 7,
+          "index": 4,
+          "start_line": 9,
+          "end_line": 11,
           "lines": 3,
           "words": 24,
           "heading": "- **Creator / Original Author:** Daniel Pohl"
         },
         {
-          "index": 4,
-          "start_line": 9,
-          "end_line": 9,
+          "index": 5,
+          "start_line": 13,
+          "end_line": 13,
           "lines": 1,
           "words": 3,
           "heading": "## Protected Components & Repositories"
         },
         {
-          "index": 5,
-          "start_line": 11,
-          "end_line": 12,
+          "index": 6,
+          "start_line": 15,
+          "end_line": 16,
           "lines": 2,
           "words": 22,
           "heading": "All code modules, algorithms, build pipelines, and documentation in this repository"
         },
         {
-          "index": 6,
-          "start_line": 14,
-          "end_line": 15,
+          "index": 7,
+          "start_line": 18,
+          "end_line": 19,
           "lines": 2,
           "words": 12,
           "heading": "- **Patent Application Ref:** EX2025D1218310 / EP-PATENT-POHL"
@@ -2462501,6 +2462509,703 @@
       ]
     },
     {
+      "path": "docs/analyse/COMMIT_INDEX.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 83268,
+      "lines": 796,
+      "code_lines": 712,
+      "blank_lines": 84,
+      "blocks": 85,
+      "words": 6838,
+      "unique_words": 1333,
+      "characters": 82179,
+      "sha256": "bd82771b3541b4fdaefeb63ce5f578b45aec9f3acb1b42ff3b53b120018ac586",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# 📇 COMMIT INDEX — Vollständiger, themenbasierter Index"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 21,
+          "heading": "> **Creation by Daniel Pohl.** All rights reserved."
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 12,
+          "heading": "> Vollständiger Index aller **291 Commits**, **70 Pull Requests**, **78 Merges** und **61 direkten Pushes** nach main."
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 12,
+          "heading": "> Repository: `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK` · HEAD: `8d78b9888` · Zeitraum: 2025-07-26 → 2026-10"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 10,
+          "heading": "> **Maschinenlesbare Fassung:** [commit_index.json](commit_index.json) · Teil der Repository-Dokumentation · EU-UNION-AI"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 7,
+          "start_line": 15,
+          "end_line": 15,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Übersicht"
+        },
+        {
+          "index": 8,
+          "start_line": 17,
+          "end_line": 28,
+          "lines": 12,
+          "words": 27,
+          "heading": "| Kennzahl | Wert |"
+        },
+        {
+          "index": 9,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 1,
+          "heading": "**Autoren:**"
+        },
+        {
+          "index": 10,
+          "start_line": 32,
+          "end_line": 40,
+          "lines": 9,
+          "words": 13,
+          "heading": "| Autor | Commits |"
+        },
+        {
+          "index": 11,
+          "start_line": 42,
+          "end_line": 42,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Kategorien (Funktionsebenen L0–L6)"
+        },
+        {
+          "index": 12,
+          "start_line": 44,
+          "end_line": 53,
+          "lines": 10,
+          "words": 26,
+          "heading": "| Kategorie | Bedeutung | Commits | Anteil |"
+        },
+        {
+          "index": 13,
+          "start_line": 55,
+          "end_line": 55,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Thematische Gruppen (Gruppen)"
+        },
+        {
+          "index": 14,
+          "start_line": 57,
+          "end_line": 70,
+          "lines": 14,
+          "words": 40,
+          "heading": "| # | Gruppe | Kategorie | Commits | Anteil |"
+        },
+        {
+          "index": 15,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Aspekte (pro Gruppe)"
+        },
+        {
+          "index": 16,
+          "start_line": 74,
+          "end_line": 74,
+          "lines": 1,
+          "words": 4,
+          "heading": "### IP-Schutz & Provenance (L0) — 82 Commits"
+        },
+        {
+          "index": 17,
+          "start_line": 76,
+          "end_line": 85,
+          "lines": 10,
+          "words": 17,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 18,
+          "start_line": 87,
+          "end_line": 87,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Lizenz & Compliance (L0) — 4 Commits"
+        },
+        {
+          "index": 19,
+          "start_line": 89,
+          "end_line": 92,
+          "lines": 4,
+          "words": 8,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 20,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 6,
+          "heading": "### CI/CD & Quality Gates (L1) — 28 Commits"
+        },
+        {
+          "index": 21,
+          "start_line": 96,
+          "end_line": 104,
+          "lines": 9,
+          "words": 19,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 22,
+          "start_line": 106,
+          "end_line": 106,
+          "lines": 1,
+          "words": 5,
+          "heading": "### Code-Kern (src/ Python) (L2) — 41 Commits"
+        },
+        {
+          "index": 23,
+          "start_line": 108,
+          "end_line": 117,
+          "lines": 10,
+          "words": 21,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 24,
+          "start_line": 119,
+          "end_line": 119,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Infrastruktur & Tooling (L3) — 18 Commits"
+        },
+        {
+          "index": 25,
+          "start_line": 121,
+          "end_line": 124,
+          "lines": 4,
+          "words": 7,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 26,
+          "start_line": 126,
+          "end_line": 126,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Konzepte & Design (L4) — 15 Commits"
+        },
+        {
+          "index": 27,
+          "start_line": 128,
+          "end_line": 132,
+          "lines": 5,
+          "words": 6,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 28,
+          "start_line": 134,
+          "end_line": 134,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Dokumentation (interaktiv) (L4) — 8 Commits"
+        },
+        {
+          "index": 29,
+          "start_line": 136,
+          "end_line": 139,
+          "lines": 4,
+          "words": 6,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 30,
+          "start_line": 141,
+          "end_line": 141,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Website & Edge (L5) — 4 Commits"
+        },
+        {
+          "index": 31,
+          "start_line": 143,
+          "end_line": 147,
+          "lines": 5,
+          "words": 9,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 32,
+          "start_line": 149,
+          "end_line": 149,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Konsolidierung (16 Repos) (L6) — 19 Commits"
+        },
+        {
+          "index": 33,
+          "start_line": 151,
+          "end_line": 156,
+          "lines": 6,
+          "words": 9,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 34,
+          "start_line": 158,
+          "end_line": 158,
+          "lines": 1,
+          "words": 4,
+          "heading": "### Merges & Sync (L1) — 71 Commits"
+        },
+        {
+          "index": 35,
+          "start_line": 160,
+          "end_line": 164,
+          "lines": 5,
+          "words": 8,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 36,
+          "start_line": 166,
+          "end_line": 166,
+          "lines": 1,
+          "words": 3,
+          "heading": "### Sonstiges (L4) — 1 Commits"
+        },
+        {
+          "index": 37,
+          "start_line": 168,
+          "end_line": 170,
+          "lines": 3,
+          "words": 4,
+          "heading": "| Aspekt | Commits |"
+        },
+        {
+          "index": 38,
+          "start_line": 172,
+          "end_line": 172,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 5. Vollständige Commit-Liste (pro Gruppe)"
+        },
+        {
+          "index": 39,
+          "start_line": 174,
+          "end_line": 174,
+          "lines": 1,
+          "words": 15,
+          "heading": "Alle 291 Commits, gruppiert nach thematischer Gruppe. Legende: 🔀 = Merge-Commit · ⬆️ = direkter Push nach main · #NN = z"
+        },
+        {
+          "index": 40,
+          "start_line": 176,
+          "end_line": 177,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 41,
+          "start_line": 179,
+          "end_line": 262,
+          "lines": 84,
+          "words": 1010,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 42,
+          "start_line": 264,
+          "end_line": 264,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 43,
+          "start_line": 266,
+          "end_line": 267,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 44,
+          "start_line": 269,
+          "end_line": 274,
+          "lines": 6,
+          "words": 76,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 45,
+          "start_line": 276,
+          "end_line": 276,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 46,
+          "start_line": 278,
+          "end_line": 279,
+          "lines": 2,
+          "words": 9,
+          "heading": "<details>"
+        },
+        {
+          "index": 47,
+          "start_line": 281,
+          "end_line": 310,
+          "lines": 30,
+          "words": 415,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 48,
+          "start_line": 312,
+          "end_line": 312,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 49,
+          "start_line": 314,
+          "end_line": 315,
+          "lines": 2,
+          "words": 8,
+          "heading": "<details>"
+        },
+        {
+          "index": 50,
+          "start_line": 317,
+          "end_line": 359,
+          "lines": 43,
+          "words": 607,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 51,
+          "start_line": 361,
+          "end_line": 361,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 52,
+          "start_line": 363,
+          "end_line": 364,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 53,
+          "start_line": 366,
+          "end_line": 385,
+          "lines": 20,
+          "words": 293,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 54,
+          "start_line": 387,
+          "end_line": 387,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 55,
+          "start_line": 389,
+          "end_line": 390,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 56,
+          "start_line": 392,
+          "end_line": 408,
+          "lines": 17,
+          "words": 187,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 57,
+          "start_line": 410,
+          "end_line": 410,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 58,
+          "start_line": 412,
+          "end_line": 413,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 59,
+          "start_line": 415,
+          "end_line": 424,
+          "lines": 10,
+          "words": 141,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 60,
+          "start_line": 426,
+          "end_line": 426,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 61,
+          "start_line": 428,
+          "end_line": 429,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 62,
+          "start_line": 431,
+          "end_line": 436,
+          "lines": 6,
+          "words": 55,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 63,
+          "start_line": 438,
+          "end_line": 438,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 64,
+          "start_line": 440,
+          "end_line": 441,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 65,
+          "start_line": 443,
+          "end_line": 463,
+          "lines": 21,
+          "words": 276,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 66,
+          "start_line": 465,
+          "end_line": 465,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 67,
+          "start_line": 467,
+          "end_line": 468,
+          "lines": 2,
+          "words": 7,
+          "heading": "<details>"
+        },
+        {
+          "index": 68,
+          "start_line": 470,
+          "end_line": 542,
+          "lines": 73,
+          "words": 866,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 69,
+          "start_line": 544,
+          "end_line": 544,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 70,
+          "start_line": 546,
+          "end_line": 547,
+          "lines": 2,
+          "words": 6,
+          "heading": "<details>"
+        },
+        {
+          "index": 71,
+          "start_line": 549,
+          "end_line": 551,
+          "lines": 3,
+          "words": 10,
+          "heading": "| Hash | Datum | Autor | Aspekt | Commit |"
+        },
+        {
+          "index": 72,
+          "start_line": 553,
+          "end_line": 553,
+          "lines": 1,
+          "words": 1,
+          "heading": "</details>"
+        },
+        {
+          "index": 73,
+          "start_line": 555,
+          "end_line": 555,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 6. Pull-Request-Index (alle PRs)"
+        },
+        {
+          "index": 74,
+          "start_line": 557,
+          "end_line": 628,
+          "lines": 72,
+          "words": 806,
+          "heading": "| # | Titel | Status | Autor | Head → Base | Erstellt | Gemerged | Merge-Commit |"
+        },
+        {
+          "index": 75,
+          "start_line": 630,
+          "end_line": 630,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 7. Merge-Index (alle Merge-Commits)"
+        },
+        {
+          "index": 76,
+          "start_line": 632,
+          "end_line": 632,
+          "lines": 1,
+          "words": 4,
+          "heading": "Alle **78** Merge-Commits auf main:"
+        },
+        {
+          "index": 77,
+          "start_line": 634,
+          "end_line": 713,
+          "lines": 80,
+          "words": 796,
+          "heading": "| Hash | Datum | Autor | PR | Subject |"
+        },
+        {
+          "index": 78,
+          "start_line": 715,
+          "end_line": 715,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 8. Direkte Pushes nach main (first-parent, non-merge)"
+        },
+        {
+          "index": 79,
+          "start_line": 717,
+          "end_line": 717,
+          "lines": 1,
+          "words": 7,
+          "heading": "Alle **61** direkten Pushes (ohne Merge) nach main:"
+        },
+        {
+          "index": 80,
+          "start_line": 719,
+          "end_line": 781,
+          "lines": 63,
+          "words": 783,
+          "heading": "| Hash | Datum | Autor | Gruppe | Subject |"
+        },
+        {
+          "index": 81,
+          "start_line": 783,
+          "end_line": 783,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 9. Validierung (Complete)"
+        },
+        {
+          "index": 82,
+          "start_line": 785,
+          "end_line": 790,
+          "lines": 6,
+          "words": 21,
+          "heading": "| Check | Erwartet | Ist | Status |"
+        },
+        {
+          "index": 83,
+          "start_line": 792,
+          "end_line": 792,
+          "lines": 1,
+          "words": 5,
+          "heading": "**Gesamtstatus: ✅ COMPLETE — alle Checks bestanden**"
+        },
+        {
+          "index": 84,
+          "start_line": 794,
+          "end_line": 794,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 85,
+          "start_line": 796,
+          "end_line": 796,
+          "lines": 1,
+          "words": 19,
+          "heading": "*Generiert von `tools/build_commit_index.py` — deterministisch aus `git log main` + `gh pr list`. Neu generieren: `pytho"
+        }
+      ]
+    },
+    {
       "path": "docs/analyse/README.md",
       "category": "documentation",
       "suffix": ".md",
@@ -2462650,6 +2463355,336 @@
           "lines": 1,
           "words": 12,
           "heading": "> **Keine Daten gelöscht.** Alle Commits, PRs, Branches und Archives bleiben vollständig erhalten."
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/REPO_ANALYSIS.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 8852,
+      "lines": 152,
+      "code_lines": 117,
+      "blank_lines": 35,
+      "blocks": 36,
+      "words": 792,
+      "unique_words": 393,
+      "characters": 8681,
+      "sha256": "d910d63282c53011342310c20e34f343b95a29740f81c27b7cd9d06e18ea7802",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# 🔬 REPO ANALYSIS — Vollständige, schrittweise Analyse & Verifikation"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 21,
+          "heading": "> **Creation by Daniel Pohl.** All rights reserved."
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 8,
+          "lines": 2,
+          "words": 15,
+          "heading": "> Repository: `T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK` · Branch: `main` · Analyse-Datum: 2026-10-15"
+        },
+        {
+          "index": 4,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 5,
+          "start_line": 12,
+          "end_line": 12,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 0. Ergebnis (TL;DR)"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 21,
+          "lines": 8,
+          "words": 27,
+          "heading": "| Status | Wert |"
+        },
+        {
+          "index": 7,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 8,
+          "start_line": 25,
+          "end_line": 25,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 1. Schritt 1 — Repository-Struktur & Subsysteme"
+        },
+        {
+          "index": 9,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 2,
+          "heading": "Top-Level-Layout (30 Einträge):"
+        },
+        {
+          "index": 10,
+          "start_line": 29,
+          "end_line": 46,
+          "lines": 18,
+          "words": 127,
+          "heading": "| Bereich | Inhalt |"
+        },
+        {
+          "index": 11,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 26,
+          "heading": "**Anchor-geschützte Kernpfade (13, unveränderbar):** `SOP_DEEP_RESEARCH.md`, `SYSTEM_CONSTITUTION.md`, `src/compliance/{"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Schritt 2 — Inventar"
+        },
+        {
+          "index": 13,
+          "start_line": 52,
+          "end_line": 64,
+          "lines": 13,
+          "words": 48,
+          "heading": "| Kennzahl | Wert |"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 66,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 3. Schritt 3 — Verifikation (alle Gates)"
+        },
+        {
+          "index": 15,
+          "start_line": 68,
+          "end_line": 68,
+          "lines": 1,
+          "words": 7,
+          "heading": "Jedes Gate wurde lokal ausgeführt und verifiziert:"
+        },
+        {
+          "index": 16,
+          "start_line": 70,
+          "end_line": 87,
+          "lines": 18,
+          "words": 115,
+          "heading": "| # | Gate | Befehl | Ergebnis |"
+        },
+        {
+          "index": 17,
+          "start_line": 89,
+          "end_line": 89,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 4. Schritt 4 — Fehlerbehebung (transformiert, nicht übersprungen)"
+        },
+        {
+          "index": 18,
+          "start_line": 91,
+          "end_line": 92,
+          "lines": 2,
+          "words": 15,
+          "heading": "**Gefundener Fehler (einziger):** `bin/verify-ip-headers.js` meldete die nicht-fatale Warnung"
+        },
+        {
+          "index": 19,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 13,
+          "heading": "**Behandlung:** Der Standard-IP-Header wurde in `PATENT.md` direkt unter `# LEGAL & PATENT NOTICE` ergänzt:"
+        },
+        {
+          "index": 20,
+          "start_line": 96,
+          "end_line": 100,
+          "lines": 5,
+          "words": 22,
+          "heading": "```markdown"
+        },
+        {
+          "index": 21,
+          "start_line": 102,
+          "end_line": 103,
+          "lines": 2,
+          "words": 24,
+          "heading": "**Verifikation nach Fix:** `node bin/verify-ip-headers.js` → **0 Warnungen, 0 Fehler**."
+        },
+        {
+          "index": 22,
+          "start_line": 105,
+          "end_line": 105,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Schritt 5 — Linting & Code-Qualität"
+        },
+        {
+          "index": 23,
+          "start_line": 107,
+          "end_line": 110,
+          "lines": 4,
+          "words": 53,
+          "heading": "- **Python:** `ruff check` + `ruff format` über `src/`, `tests/`, `tools/` — fehlerfrei (inkl. des neuen Tools `tools/bu"
+        },
+        {
+          "index": 24,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 6. Schritt 6 — Commit-Index (Push / Pull / Merge, themenbasiert)"
+        },
+        {
+          "index": 25,
+          "start_line": 114,
+          "end_line": 114,
+          "lines": 1,
+          "words": 10,
+          "heading": "Vollständiger, validierter Index aller **291 Commits**, **70 PRs**, **78 Merges** und **61 direkten Pushes**:"
+        },
+        {
+          "index": 26,
+          "start_line": 116,
+          "end_line": 118,
+          "lines": 3,
+          "words": 24,
+          "heading": "- **Lesbare Fassung:** [COMMIT_INDEX.md](COMMIT_INDEX.md)"
+        },
+        {
+          "index": 27,
+          "start_line": 120,
+          "end_line": 124,
+          "lines": 5,
+          "words": 65,
+          "heading": "**Aufbau:**"
+        },
+        {
+          "index": 28,
+          "start_line": 126,
+          "end_line": 126,
+          "lines": 1,
+          "words": 14,
+          "heading": "**Validierung (automatisch, im Generator):** Summe aller Gruppen == 291 ✅ · 0 unklassifizierte Commits ✅ · Merge-/PR-Zäh"
+        },
+        {
+          "index": 29,
+          "start_line": 128,
+          "end_line": 128,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 7. Schritt 7 — Regeneration der Artefakte (Fixpunkt)"
+        },
+        {
+          "index": 30,
+          "start_line": 130,
+          "end_line": 130,
+          "lines": 1,
+          "words": 27,
+          "heading": "Nach Hinzufügen der neuen Dateien wurden die generierten Artefakte neu erzeugt, damit der Baum im Fixpunkt liegt (die Cr"
+        },
+        {
+          "index": 31,
+          "start_line": 132,
+          "end_line": 134,
+          "lines": 3,
+          "words": 29,
+          "heading": "1. `tools/index_builder.py` → `docs/INDEX.md` + `docs/index.json` (Datei-Index)"
+        },
+        {
+          "index": 32,
+          "start_line": 136,
+          "end_line": 136,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 8. Fazit"
+        },
+        {
+          "index": 33,
+          "start_line": 138,
+          "end_line": 146,
+          "lines": 9,
+          "words": 39,
+          "heading": "| Aspekt | Status |"
+        },
+        {
+          "index": 34,
+          "start_line": 148,
+          "end_line": 148,
+          "lines": 1,
+          "words": 12,
+          "heading": "**Gesamt: COMPLETE — alle Schritte verifiziert, alle Gates fehlerlos, Index vollständig und validiert.**"
+        },
+        {
+          "index": 35,
+          "start_line": 150,
+          "end_line": 150,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 36,
+          "start_line": 152,
+          "end_line": 152,
+          "lines": 1,
+          "words": 19,
+          "heading": "*Erstellt im Rahmen der schrittweisen Repository-Analyse (2026-10-15) · Begleitdateien: [COMMIT_INDEX.md](COMMIT_INDEX.m"
+        }
+      ]
+    },
+    {
+      "path": "docs/analyse/commit_index.json",
+      "category": "documentation",
+      "suffix": ".json",
+      "bytes": 182145,
+      "lines": 5698,
+      "code_lines": 5698,
+      "blank_lines": 0,
+      "blocks": 1,
+      "words": 13209,
+      "unique_words": 1590,
+      "characters": 182076,
+      "sha256": "cec0684b7c1f90328145bab6623c7bbee54553995a79009924daf23fae7e9c35",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 5698,
+          "lines": 5698,
+          "words": 13209,
+          "heading": "{"
         }
       ]
     },
@@ -2650023,6 +2651058,303 @@
           "end_line": 83,
           "lines": 2,
           "words": 4,
+          "heading": "if __name__ == \"__main__\":"
+        }
+      ]
+    },
+    {
+      "path": "tools/build_commit_index.py",
+      "category": "tooling",
+      "suffix": ".py",
+      "bytes": 31588,
+      "lines": 868,
+      "code_lines": 827,
+      "blank_lines": 41,
+      "blocks": 35,
+      "words": 2375,
+      "unique_words": 597,
+      "characters": 31489,
+      "sha256": "1ec45f1b789a950cac58745c3473d7f5bdcf3bee003fd2d56c31a5bd45b92296",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 9,
+          "lines": 9,
+          "words": 39,
+          "heading": "#!/usr/bin/env python3"
+        },
+        {
+          "index": 2,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 26,
+          "heading": "Generates:"
+        },
+        {
+          "index": 3,
+          "start_line": 17,
+          "end_line": 21,
+          "lines": 5,
+          "words": 44,
+          "heading": "The index covers ALL commits on main, ALL pull requests (merged + closed),"
+        },
+        {
+          "index": 4,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 4,
+          "heading": "from __future__ import annotations"
+        },
+        {
+          "index": 5,
+          "start_line": 25,
+          "end_line": 31,
+          "lines": 7,
+          "words": 22,
+          "heading": "import json"
+        },
+        {
+          "index": 6,
+          "start_line": 33,
+          "end_line": 35,
+          "lines": 3,
+          "words": 18,
+          "heading": "ROOT = Path(__file__).resolve().parent.parent"
+        },
+        {
+          "index": 7,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 3,
+          "heading": "REPO = \"T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK\""
+        },
+        {
+          "index": 8,
+          "start_line": 39,
+          "end_line": 52,
+          "lines": 14,
+          "words": 35,
+          "heading": "# ---------------------------------------------------------------------------"
+        },
+        {
+          "index": 9,
+          "start_line": 54,
+          "end_line": 210,
+          "lines": 157,
+          "words": 213,
+          "heading": "# ---------------------------------------------------------------------------"
+        },
+        {
+          "index": 10,
+          "start_line": 212,
+          "end_line": 442,
+          "lines": 231,
+          "words": 857,
+          "heading": "# ---------------------------------------------------------------------------"
+        },
+        {
+          "index": 11,
+          "start_line": 445,
+          "end_line": 446,
+          "lines": 2,
+          "words": 19,
+          "heading": "def run(cmd: \"list[str]\") -> str:"
+        },
+        {
+          "index": 12,
+          "start_line": 449,
+          "end_line": 473,
+          "lines": 25,
+          "words": 58,
+          "heading": "def fetch_commits() -> \"list[dict]\":"
+        },
+        {
+          "index": 13,
+          "start_line": 476,
+          "end_line": 496,
+          "lines": 21,
+          "words": 45,
+          "heading": "def fetch_prs() -> \"list[dict]\":"
+        },
+        {
+          "index": 14,
+          "start_line": 499,
+          "end_line": 503,
+          "lines": 5,
+          "words": 25,
+          "heading": "def classify(subject: str, is_merge: bool) -> \"tuple[str, str]\":"
+        },
+        {
+          "index": 15,
+          "start_line": 506,
+          "end_line": 508,
+          "lines": 3,
+          "words": 7,
+          "heading": "def main() -> int:"
+        },
+        {
+          "index": 16,
+          "start_line": 510,
+          "end_line": 511,
+          "lines": 2,
+          "words": 12,
+          "heading": "# Map PRs to merge commits"
+        },
+        {
+          "index": 17,
+          "start_line": 513,
+          "end_line": 515,
+          "lines": 3,
+          "words": 19,
+          "heading": "# Direct pushes to main: first-parent, non-merge commits"
+        },
+        {
+          "index": 18,
+          "start_line": 517,
+          "end_line": 528,
+          "lines": 12,
+          "words": 55,
+          "heading": "for c in commits:"
+        },
+        {
+          "index": 19,
+          "start_line": 530,
+          "end_line": 538,
+          "lines": 9,
+          "words": 56,
+          "heading": "# --- Completeness validation ---"
+        },
+        {
+          "index": 20,
+          "start_line": 540,
+          "end_line": 560,
+          "lines": 21,
+          "words": 74,
+          "heading": "validation = {"
+        },
+        {
+          "index": 21,
+          "start_line": 562,
+          "end_line": 626,
+          "lines": 65,
+          "words": 140,
+          "heading": "# --- JSON output ---"
+        },
+        {
+          "index": 22,
+          "start_line": 628,
+          "end_line": 630,
+          "lines": 3,
+          "words": 16,
+          "heading": "# --- Markdown output ---"
+        },
+        {
+          "index": 23,
+          "start_line": 632,
+          "end_line": 640,
+          "lines": 9,
+          "words": 49,
+          "heading": "print(f\"commits: {total} | merges: {merge_count} | direct pushes: {direct_push_count}\")"
+        },
+        {
+          "index": 24,
+          "start_line": 643,
+          "end_line": 654,
+          "lines": 12,
+          "words": 30,
+          "heading": "def build_markdown("
+        },
+        {
+          "index": 25,
+          "start_line": 656,
+          "end_line": 678,
+          "lines": 23,
+          "words": 72,
+          "heading": "a(\"# 📇 COMMIT INDEX — Vollständiger, themenbasierter Index\")"
+        },
+        {
+          "index": 26,
+          "start_line": 680,
+          "end_line": 706,
+          "lines": 27,
+          "words": 61,
+          "heading": "# --- 1. Overview ---"
+        },
+        {
+          "index": 27,
+          "start_line": 708,
+          "end_line": 717,
+          "lines": 10,
+          "words": 24,
+          "heading": "# --- 2. Categories (levels) ---"
+        },
+        {
+          "index": 28,
+          "start_line": 719,
+          "end_line": 728,
+          "lines": 10,
+          "words": 21,
+          "heading": "# --- 3. Groups ---"
+        },
+        {
+          "index": 29,
+          "start_line": 730,
+          "end_line": 746,
+          "lines": 17,
+          "words": 33,
+          "heading": "# --- 4. Aspects ---"
+        },
+        {
+          "index": 30,
+          "start_line": 748,
+          "end_line": 778,
+          "lines": 31,
+          "words": 81,
+          "heading": "# --- 5. Complete commit list per group ---"
+        },
+        {
+          "index": 31,
+          "start_line": 780,
+          "end_line": 793,
+          "lines": 14,
+          "words": 45,
+          "heading": "# --- 6. PR index ---"
+        },
+        {
+          "index": 32,
+          "start_line": 795,
+          "end_line": 806,
+          "lines": 12,
+          "words": 35,
+          "heading": "# --- 7. Merge index ---"
+        },
+        {
+          "index": 33,
+          "start_line": 808,
+          "end_line": 818,
+          "lines": 11,
+          "words": 36,
+          "heading": "# --- 8. Direct pushes ---"
+        },
+        {
+          "index": 34,
+          "start_line": 820,
+          "end_line": 864,
+          "lines": 45,
+          "words": 95,
+          "heading": "# --- 9. Validation ---"
+        },
+        {
+          "index": 35,
+          "start_line": 867,
+          "end_line": 868,
+          "lines": 2,
+          "words": 6,
           "heading": "if __name__ == \"__main__\":"
         }
       ]

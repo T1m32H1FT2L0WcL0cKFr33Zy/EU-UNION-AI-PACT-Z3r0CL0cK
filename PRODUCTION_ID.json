@@ -1,11 +1,11 @@
 {
-  "production_id": "EUU-DP-20261011-7C941D17813F",
-  "production_uuid": "34e4dbd1-5544-507a-b6f1-820ddbfba3a4",
-  "merkle_root": "7c941d17813f5a696a2b73ae79e987b4bc60b8ffe5d83a6bd3a3ad9782ebb452",
+  "production_id": "EUU-DP-20261015-68403A1083F2",
+  "production_uuid": "fb53d980-9972-5099-99e8-95f874fd113c",
+  "merkle_root": "68403a1083f245b3067dbaccc9ef740e847f6ece9164e5df491ae5d6c2dc721c",
   "merkle_algorithm": "sha256/domain-separated-binary-merkle",
-  "file_count": 10064,
-  "total_bytes": 1048658434,
-  "produced_on": "2026-10-11",
+  "file_count": 10068,
+  "total_bytes": 1048999508,
+  "produced_on": "2026-10-15",
   "origin": {
     "author": "Daniel Pohl",
     "role": "Author and originator, part of the EU-Union Commission context",

@@ -2,13 +2,13 @@
 
 | Feld | Wert |
 | --- | --- |
-| Produktions-ID | `EUU-DP-20261011-7C941D17813F` |
-| Produktions-UUID | `34e4dbd1-5544-507a-b6f1-820ddbfba3a4` |
-| Merkle-Root (SHA-256) | `7c941d17813f5a696a2b73ae79e987b4bc60b8ffe5d83a6bd3a3ad9782ebb452` |
+| Produktions-ID | `EUU-DP-20261015-68403A1083F2` |
+| Produktions-UUID | `fb53d980-9972-5099-99e8-95f874fd113c` |
+| Merkle-Root (SHA-256) | `68403a1083f245b3067dbaccc9ef740e847f6ece9164e5df491ae5d6c2dc721c` |
 | Verfahren | `sha256/domain-separated-binary-merkle` |
-| Dateien | 10064 |
-| Bytes | 1048658434 |
-| Erstellt am | 2026-10-11 |
+| Dateien | 10068 |
+| Bytes | 1048999508 |
+| Erstellt am | 2026-10-15 |
 | Autor | Daniel Pohl |
 | Rolle | Author and originator, part of the EU-Union Commission context |
 | Organisation | EU-UNION-AI-PACT |

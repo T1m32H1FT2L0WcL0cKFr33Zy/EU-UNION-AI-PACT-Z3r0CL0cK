@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261011-7C941D17813F",
-  "merkle_root": "7c941d17813f5a696a2b73ae79e987b4bc60b8ffe5d83a6bd3a3ad9782ebb452",
+  "production_id": "EUU-DP-20261015-68403A1083F2",
+  "merkle_root": "68403a1083f245b3067dbaccc9ef740e847f6ece9164e5df491ae5d6c2dc721c",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -224,8 +224,8 @@
     },
     {
       "path": "PATENT.md",
-      "bytes": 600,
-      "sha256": "997a3b60c6455528bb601d5397e87245cb530eba1338d8bec6a1bf7d8d7896b6"
+      "bytes": 779,
+      "sha256": "2ca7d524f318b7f3bd843a9b9852d11cdbe13bf13b2d98d13978b354869d0852"
     },
     {
       "path": "PATENTS.md",
@@ -47629,8 +47629,8 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 1679823,
-      "sha256": "9a25291706bb00d45c3ec7f7c42d4e5af7839b0687849d82b8eb67b6d1844d39"
+      "bytes": 1680180,
+      "sha256": "7714042e031a8c015331d0cd7215a937f0153e25d3e9800135cce7697f9fa5a2"
     },
     {
       "path": "docs/MASTERPLAN.md",
@@ -47698,9 +47698,24 @@
       "sha256": "dd405fc58063702c838c5464c99e9518988ba6e6156be314a82869c67a23cebc"
     },
     {
+      "path": "docs/analyse/COMMIT_INDEX.md",
+      "bytes": 83268,
+      "sha256": "bd82771b3541b4fdaefeb63ce5f578b45aec9f3acb1b42ff3b53b120018ac586"
+    },
+    {
       "path": "docs/analyse/README.md",
       "bytes": 1472,
       "sha256": "fb6a72c0c366705c1a405ce48c440fcec2f0d69608dfaa0b86d40638c5726cc9"
+    },
+    {
+      "path": "docs/analyse/REPO_ANALYSIS.md",
+      "bytes": 8852,
+      "sha256": "d910d63282c53011342310c20e34f343b95a29740f81c27b7cd9d06e18ea7802"
+    },
+    {
+      "path": "docs/analyse/commit_index.json",
+      "bytes": 182145,
+      "sha256": "cec0684b7c1f90328145bab6623c7bbee54553995a79009924daf23fae7e9c35"
     },
     {
       "path": "docs/analyse/dashboard.html",
@@ -47849,8 +47864,8 @@
     },
     {
       "path": "docs/index.json",
-      "bytes": 74584568,
-      "sha256": "d92429904b6c659482b7e40505676d13f5d25d93499cf2281ab7f80bb8c74e88"
+      "bytes": 74619253,
+      "sha256": "e2f7937147580aa7249e2e993774f0b3137c658327059f049c630fc9e0c4df1e"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -50191,6 +50206,11 @@
       "path": "tools/audit_report.py",
       "bytes": 2762,
       "sha256": "6cbbfdf0dd4b119696309c8e6032d719d41bd83fe2832d7af76ee30ea3bc61f1"
+    },
+    {
+      "path": "tools/build_commit_index.py",
+      "bytes": 31588,
+      "sha256": "1ec45f1b789a950cac58745c3473d7f5bdcf3bee003fd2d56c31a5bd45b92296"
     },
     {
       "path": "tools/build_complete.py",
