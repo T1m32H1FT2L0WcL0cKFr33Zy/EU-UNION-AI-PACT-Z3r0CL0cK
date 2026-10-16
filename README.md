@@ -1278,8 +1278,16 @@ vollständiger Bericht: [`docs/reference_sources/ANALYSIS_REPORT.md`](docs/refer
 
 ### Konzept-Dokumente
 
+> **📚 Konzept-Archiv (26 Konzepte, Tab für Tab):**
+> [`docs/konzepte/INDEX.md`](docs/konzepte/INDEX.md) — Master-Index über 163
+> Quelldateien (92 eindeutige nach MD5) mit 26 eigenen Konzept-Dokumenten:
+> PNIA/PNAI, Finance System, Krypto-Fiat, Kassen/POS, Blockchain, RWA Asset
+> Taxi, DTCC, IHoLyCLaK, PixelModul, EUIPO/EPA, Peace ReadBLeSsed, Eid und
+> Sechserstruktur u. v. m.
+
 | Dokument | Ort | Kern |
 |----------|-----|------|
+| **Konzept-Archiv (26 Konzepte)** | `docs/konzepte/INDEX.md` | Master-Index + 26 Einzel-Dokumente (Tab für Tab) |
 | Light City of Code of Conduct | `docs/reference_sources/concepts/light_city_of_code.md` | Stadt als Live-Asset, City-Wallet, Proof-of-Conduct-Mining |
 | Zukunftssicherungsrahmen 2040 | `docs/reference_sources/concepts/zukunftssicherungsrahmen_2040.md` | AHNEN/GEGENWART/KINDER, 4 Megatrends |
 | AstroLex DAO | `docs/reference_sources/concepts/astrolex_dao.md` | LEX AETHERIS, ASTRX-Governance, Orbit-Nodes |

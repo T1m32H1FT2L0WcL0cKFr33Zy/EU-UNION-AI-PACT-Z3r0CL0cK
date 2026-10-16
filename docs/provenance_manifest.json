@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261016-BFC7C917D548",
-  "merkle_root": "bfc7c917d5484553c9738296a22556aad727218a0f50f03b5f7f189b757b150b",
+  "production_id": "EUU-DP-20261016-BC2226212583",
+  "merkle_root": "bc2226212583ea0c9b66c3639be95821a85fb1fc7fda700680f992b4f7c3f3f7",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -239,8 +239,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 90599,
-      "sha256": "81bc1bfd7c863479bfc33db576ca0c64e5e2d1cf17fd85aaad5fc76356093043"
+      "bytes": 91104,
+      "sha256": "2f649bb59d38d2deddf816429f75585790b71322c847141ad26946164ac2bbf2"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
