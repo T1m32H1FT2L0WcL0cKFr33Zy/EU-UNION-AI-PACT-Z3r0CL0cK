@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261015-68403A1083F2",
-  "merkle_root": "68403a1083f245b3067dbaccc9ef740e847f6ece9164e5df491ae5d6c2dc721c",
+  "production_id": "EUU-DP-20261016-BFC7C917D548",
+  "merkle_root": "bfc7c917d5484553c9738296a22556aad727218a0f50f03b5f7f189b757b150b",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -47866,6 +47866,141 @@
       "path": "docs/index.json",
       "bytes": 74619253,
       "sha256": "e2f7937147580aa7249e2e993774f0b3137c658327059f049c630fc9e0c4df1e"
+    },
+    {
+      "path": "docs/konzepte/01-PNIA-PNAI-Souveraene-Digitale-Infrastruktur.md",
+      "bytes": 7693,
+      "sha256": "283a1849022603042c59fd1630b412b852dd08d578353aeb87ddd8c0aae37d63"
+    },
+    {
+      "path": "docs/konzepte/02-Finance-System-Gesamtkonzept.md",
+      "bytes": 4477,
+      "sha256": "ad6eccc6be06593be7c9c61d9fb9af2f8f47033b872926b7670f3d8d67004227"
+    },
+    {
+      "path": "docs/konzepte/03-Krypto-Fiat-Transformation.md",
+      "bytes": 6248,
+      "sha256": "e83f81dda956f4e868caf61bb7314d3dc35d3905232ba170a15c7de21979631c"
+    },
+    {
+      "path": "docs/konzepte/04-Kassen-Konzept-POS.md",
+      "bytes": 3449,
+      "sha256": "5b892e2b27cb260ac28124318fd5e96078377b785b71acee57b189e3a468debd"
+    },
+    {
+      "path": "docs/konzepte/05-Blockchain-Compliance-by-Design.md",
+      "bytes": 3692,
+      "sha256": "dafd9a6c80dd4311cd95e8c5addbd324694a9782f58b8257498da0f553301b76"
+    },
+    {
+      "path": "docs/konzepte/06-RWA-Asset-Taxi-Financestructur.md",
+      "bytes": 3744,
+      "sha256": "01e47a8ed5f39c9f56e61c5c40a193b964b19e752701f86221a46c0899653421"
+    },
+    {
+      "path": "docs/konzepte/07-Building-Concept-Coins-Booklets.md",
+      "bytes": 3221,
+      "sha256": "2501c610c2d0fd14516f8f861467205eba17a59551345e4281cc71ec849b5487"
+    },
+    {
+      "path": "docs/konzepte/08-FinanceDr-Strange-PaaS.md",
+      "bytes": 3291,
+      "sha256": "bdd1ecf91e5185d5bbbafb5c5f11bfec46c5c18cdd3d39dbf9b23352516dafb6"
+    },
+    {
+      "path": "docs/konzepte/09-DTCC-Open-Compliance-Stack.md",
+      "bytes": 5044,
+      "sha256": "ed35100f8f975d44728b6d63f168929deedb86b643fe0483874336bb63a8546d"
+    },
+    {
+      "path": "docs/konzepte/10-FEDER-DIAMANDUS-Prompts.md",
+      "bytes": 4159,
+      "sha256": "c82b2a4ddb8bea7246bcda9da9a23201dcf8806de5a8ad0fe178620b81a05ce2"
+    },
+    {
+      "path": "docs/konzepte/11-IHoLyCLaK-Pipeline.md",
+      "bytes": 2816,
+      "sha256": "32b282c1c0aa6f3abb6f6d5bd11f2412bd091f614f1fad3efc03caec69a3b419"
+    },
+    {
+      "path": "docs/konzepte/12-PixelModul-PMFA.md",
+      "bytes": 2714,
+      "sha256": "e75dfb527b7f06d0cbf714c77222c83804a7e0289904a7ec0c46755e4c0649a8"
+    },
+    {
+      "path": "docs/konzepte/13-System-Access-Points-Registry.md",
+      "bytes": 2713,
+      "sha256": "28562c35eb0a22c3bd0028ed90e57479dd7a250746a2c6136a46074f902b427b"
+    },
+    {
+      "path": "docs/konzepte/14-Patent-API-Integration.md",
+      "bytes": 4378,
+      "sha256": "6c7bf6f94f2cfdf6a663e28fa6112242476489080872eb244ee3668fa1e34b78"
+    },
+    {
+      "path": "docs/konzepte/15-EUIPO-EPA-Korrespondenz.md",
+      "bytes": 7492,
+      "sha256": "5f72580bca89f64273c0832a324b5971f763d4dc211b16173d4a94a78d390aab"
+    },
+    {
+      "path": "docs/konzepte/16-Peace-ReadBLeSsed-Licence.md",
+      "bytes": 4956,
+      "sha256": "926b6df86846b79c83faa2f6d76a3f99a72afe4f1141db6a66ccb407e0c95653"
+    },
+    {
+      "path": "docs/konzepte/17-Eid-und-Sechserstruktur.md",
+      "bytes": 5275,
+      "sha256": "ad9c71d33abc0ab5f3e22b314797fd796051bef4bdef73d0d9e80a714e771d34"
+    },
+    {
+      "path": "docs/konzepte/18-Global-Spatio-Temporal-Mosaic.md",
+      "bytes": 4178,
+      "sha256": "42c39f61e32f55c4a4a72e80ae15f5d415ba20eb2932612cb522a2ecb6b32a54"
+    },
+    {
+      "path": "docs/konzepte/19-EUPL-Cross-Matrix-Moneyfluss.md",
+      "bytes": 3690,
+      "sha256": "112c9045b2f3da336f8fa23f2433fd84f671fc568849f6c48e8a611841c0c503"
+    },
+    {
+      "path": "docs/konzepte/20-DP-Masterbook.md",
+      "bytes": 2990,
+      "sha256": "cbefce7f6c7a8fd6ed25573175fa4af3ad5d1ec8c03ff79426bcab05288c0f13"
+    },
+    {
+      "path": "docs/konzepte/21-Himmlische-Schmiede.md",
+      "bytes": 3615,
+      "sha256": "569c8cd71b33cb55426c10c7f19477422aa21404f2b6270413af32c75cdefa9e"
+    },
+    {
+      "path": "docs/konzepte/22-Omnia-Crystek.md",
+      "bytes": 2742,
+      "sha256": "70c258b9824bf17be019c78cb83c116c55741a0a82fd00b61426af2578bd35b3"
+    },
+    {
+      "path": "docs/konzepte/23-LilLIT.md",
+      "bytes": 3367,
+      "sha256": "e57df9286553e4b97c6355850ca48c30e32bd56ca1fb39cdaf92b38e6f52cc6d"
+    },
+    {
+      "path": "docs/konzepte/24-Chat-Exporte.md",
+      "bytes": 3559,
+      "sha256": "aaac07ee131b5ba7893e894eb09dd6969a189964e20d268ba563c2f37a472486"
+    },
+    {
+      "path": "docs/konzepte/25-Referenzdokumente.md",
+      "bytes": 3102,
+      "sha256": "59e125c5ddd49860b5380bb16ce3d3ed1ef8aa6870a1d4923fc1868cc75b7b1a"
+    },
+    {
+      "path": "docs/konzepte/26-Daten-Medien-Sonstiges.md",
+      "bytes": 5104,
+      "sha256": "c6836f383417a4f6f284ed8f3da4d9adac295b8f709e4494b85d29326e496421"
+    },
+    {
+      "path": "docs/konzepte/INDEX.md",
+      "bytes": 21130,
+      "sha256": "93bd91aefd187dd0e16a9c23e0a194da64d042018f21a885d8d51c157bbcb434"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
