@@ -1,15 +1,15 @@
 {
   "root": "eu-union-ai-pact-z3r0cl0ck",
   "generated_by": "tools/index_builder.py",
-  "files": 10068,
+  "files": 10095,
   "binary_files": 5546,
-  "lines": 1933215,
-  "code_lines": 1592101,
-  "blank_lines": 341114,
-  "blocks": 311320,
-  "words": 19123219,
-  "characters": 262407646,
-  "bytes": 972707856,
+  "lines": 1935825,
+  "code_lines": 1594150,
+  "blank_lines": 341675,
+  "blocks": 311908,
+  "words": 19134747,
+  "characters": 262532789,
+  "bytes": 972837298,
   "by_category": {
     "session-archives": {
       "files": 9298,
@@ -20,17 +20,17 @@
     },
     "root": {
       "files": 338,
-      "lines": 156665,
-      "blocks": 11672,
-      "words": 690417,
-      "bytes": 8889213
+      "lines": 156673,
+      "blocks": 11673,
+      "words": 690471,
+      "bytes": 8889718
     },
     "documentation": {
-      "files": 93,
-      "lines": 105820,
-      "blocks": 6140,
-      "words": 291831,
-      "bytes": 7235582
+      "files": 120,
+      "lines": 108421,
+      "blocks": 6727,
+      "words": 303295,
+      "bytes": 7364421
     },
     "concept-corpus": {
       "files": 51,
@@ -62,10 +62,10 @@
     },
     "tooling": {
       "files": 21,
-      "lines": 4474,
+      "lines": 4475,
       "blocks": 418,
-      "words": 15635,
-      "bytes": 160108
+      "words": 15645,
+      "bytes": 160206
     },
     "deploy-pages": {
       "files": 10,
@@ -147,18 +147,18 @@
       "bytes": 29710244
     },
     ".md": {
-      "files": 921,
-      "lines": 313986,
-      "blocks": 86449,
-      "words": 1669345,
-      "bytes": 16096495
+      "files": 948,
+      "lines": 316595,
+      "blocks": 87037,
+      "words": 1680863,
+      "bytes": 16225839
     },
     ".py": {
       "files": 1223,
-      "lines": 195358,
+      "lines": 195359,
       "blocks": 21365,
-      "words": 845537,
-      "bytes": 8237066
+      "words": 845547,
+      "bytes": 8237164
     },
     "<none>": {
       "files": 598,
@@ -830,7 +830,7 @@
     ],
     [
       "https",
-      280008
+      280010
     ],
     [
       "canary",
@@ -850,15 +850,15 @@
     ],
     [
       "org",
-      159934
+      159938
     ],
     [
       "null",
-      99319
+      99320
     ],
     [
       "registry",
-      90300
+      90314
     ],
     [
       "npmjs",
@@ -874,11 +874,11 @@
     ],
     [
       "version",
-      73411
+      73422
     ],
     [
       "com",
-      72870
+      72876
     ],
     [
       "integrity",
@@ -886,7 +886,7 @@
     ],
     [
       "name",
-      67493
+      67507
     ],
     [
       "tgz",
@@ -894,7 +894,7 @@
     ],
     [
       "url",
-      66306
+      66310
     ],
     [
       "dist",
@@ -922,7 +922,7 @@
     ],
     [
       "node",
-      56644
+      56648
     ],
     [
       "sha256",
@@ -990,11 +990,11 @@
     ],
     [
       "mit",
-      48455
+      48521
     ],
     [
       "für",
-      47748
+      47831
     ],
     [
       "debug",
@@ -1014,7 +1014,7 @@
     ],
     [
       "code",
-      43913
+      43925
     ],
     [
       "provenance",
@@ -1026,7 +1026,7 @@
     ],
     [
       "ein",
-      40226
+      40284
     ],
     [
       "div",
@@ -1034,11 +1034,11 @@
     ],
     [
       "github",
-      37731
+      37742
     ],
     [
       "ist",
-      37420
+      37479
     ],
     [
       "taskr",
@@ -5991,15 +5991,15 @@
       "path": "README.md",
       "category": "root",
       "suffix": ".md",
-      "bytes": 90599,
-      "lines": 1964,
-      "code_lines": 1593,
-      "blank_lines": 371,
-      "blocks": 372,
-      "words": 7574,
-      "unique_words": 2448,
-      "characters": 84188,
-      "sha256": "81bc1bfd7c863479bfc33db576ca0c64e5e2d1cf17fd85aaad5fc76356093043",
+      "bytes": 91104,
+      "lines": 1972,
+      "code_lines": 1600,
+      "blank_lines": 372,
+      "blocks": 373,
+      "words": 7628,
+      "unique_words": 2467,
+      "characters": 84685,
+      "sha256": "2f649bb59d38d2deddf816429f75585790b71322c847141ad26946164ac2bbf2",
       "binary": false,
       "block_index": [
         {
@@ -7749,1231 +7749,1239 @@
         {
           "index": 219,
           "start_line": 1281,
-          "end_line": 1290,
-          "lines": 10,
-          "words": 102,
-          "heading": "| Dokument | Ort | Kern |"
+          "end_line": 1286,
+          "lines": 6,
+          "words": 43,
+          "heading": "> **📚 Konzept-Archiv (26 Konzepte, Tab für Tab):**"
         },
         {
           "index": 220,
-          "start_line": 1292,
-          "end_line": 1292,
+          "start_line": 1288,
+          "end_line": 1298,
+          "lines": 11,
+          "words": 113,
+          "heading": "| Dokument | Ort | Kern |"
+        },
+        {
+          "index": 221,
+          "start_line": 1300,
+          "end_line": 1300,
           "lines": 1,
           "words": 1,
           "heading": "### Visualisierungen"
         },
         {
-          "index": 221,
-          "start_line": 1294,
-          "end_line": 1297,
+          "index": 222,
+          "start_line": 1302,
+          "end_line": 1305,
           "lines": 4,
           "words": 14,
           "heading": "| Bild | Ort |"
         },
         {
-          "index": 222,
-          "start_line": 1299,
-          "end_line": 1299,
+          "index": 223,
+          "start_line": 1307,
+          "end_line": 1307,
           "lines": 1,
           "words": 5,
           "heading": "### Top-Quellen (Auszug aus dem 831-Quellen-Katalog)"
         },
         {
-          "index": 223,
-          "start_line": 1301,
-          "end_line": 1314,
+          "index": 224,
+          "start_line": 1309,
+          "end_line": 1322,
           "lines": 14,
           "words": 104,
           "heading": "| Quelle | URL | Zweck |"
         },
         {
-          "index": 224,
-          "start_line": 1316,
-          "end_line": 1316,
+          "index": 225,
+          "start_line": 1324,
+          "end_line": 1324,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 225,
-          "start_line": 1318,
-          "end_line": 1318,
+          "index": 226,
+          "start_line": 1326,
+          "end_line": 1326,
           "lines": 1,
           "words": 2,
           "heading": "## Security & Governance"
         },
         {
-          "index": 226,
-          "start_line": 1320,
-          "end_line": 1320,
+          "index": 227,
+          "start_line": 1328,
+          "end_line": 1328,
           "lines": 1,
           "words": 4,
           "heading": "### Security Boundaries & Threat Model"
         },
         {
-          "index": 227,
-          "start_line": 1322,
-          "end_line": 1323,
+          "index": 228,
+          "start_line": 1330,
+          "end_line": 1331,
           "lines": 2,
           "words": 17,
           "heading": "Vertrauensgrenzen (Trust Boundaries), Sanitization-Gates und Redaktionsebenen für"
         },
         {
-          "index": 228,
-          "start_line": 1325,
-          "end_line": 1329,
+          "index": 229,
+          "start_line": 1333,
+          "end_line": 1337,
           "lines": 5,
           "words": 18,
           "heading": "```mermaid"
         },
         {
-          "index": 229,
-          "start_line": 1331,
-          "end_line": 1334,
+          "index": 230,
+          "start_line": 1339,
+          "end_line": 1342,
           "lines": 4,
           "words": 20,
           "heading": "subgraph \"Trust Boundary 1 (Data Pipe & Ethics)\""
         },
         {
-          "index": 230,
-          "start_line": 1336,
-          "end_line": 1340,
+          "index": 231,
+          "start_line": 1344,
+          "end_line": 1348,
           "lines": 5,
           "words": 26,
           "heading": "subgraph \"Trust Boundary 2 (Core Engine & Storage)\""
         },
         {
-          "index": 231,
-          "start_line": 1342,
-          "end_line": 1345,
+          "index": 232,
+          "start_line": 1350,
+          "end_line": 1353,
           "lines": 4,
           "words": 12,
           "heading": "subgraph \"Egress & Attestation\""
         },
         {
-          "index": 232,
-          "start_line": 1347,
-          "end_line": 1347,
+          "index": 233,
+          "start_line": 1355,
+          "end_line": 1355,
           "lines": 1,
           "words": 5,
           "heading": "### Six-Layer Chain of Custody Matrix"
         },
         {
-          "index": 233,
-          "start_line": 1349,
-          "end_line": 1350,
+          "index": 234,
+          "start_line": 1357,
+          "end_line": 1358,
           "lines": 2,
           "words": 14,
           "heading": "Tabellarische Matrix zur Erklärung der Audit-Layer — von der Hardware-Ebene bis"
         },
         {
-          "index": 234,
-          "start_line": 1352,
-          "end_line": 1360,
+          "index": 235,
+          "start_line": 1360,
+          "end_line": 1368,
           "lines": 9,
           "words": 98,
           "heading": "| Layer | Domain | Description | Verification Protocol |"
         },
         {
-          "index": 235,
-          "start_line": 1362,
-          "end_line": 1364,
+          "index": 236,
+          "start_line": 1370,
+          "end_line": 1372,
           "lines": 3,
           "words": 20,
           "heading": "> **Code-Implementierung:** `src/chain_of_custody/custody.py` — die Matrix als"
         },
         {
-          "index": 236,
-          "start_line": 1366,
-          "end_line": 1366,
+          "index": 237,
+          "start_line": 1374,
+          "end_line": 1374,
           "lines": 1,
           "words": 4,
           "heading": "### Compliance & Regulatory Attestation (Design-Ziele)"
         },
         {
-          "index": 237,
-          "start_line": 1368,
-          "end_line": 1371,
+          "index": 238,
+          "start_line": 1376,
+          "end_line": 1379,
           "lines": 4,
           "words": 25,
           "heading": "Dieses Repository ist als **Konzept** auf die folgenden europäischen und"
         },
         {
-          "index": 238,
-          "start_line": 1373,
-          "end_line": 1377,
+          "index": 239,
+          "start_line": 1381,
+          "end_line": 1385,
           "lines": 5,
           "words": 38,
           "heading": "- **EU AI Act (2024/1689):** Automatisierte Transparenz, Risikoklassifizierung und Audit-Logging."
         },
         {
-          "index": 239,
-          "start_line": 1379,
-          "end_line": 1379,
+          "index": 240,
+          "start_line": 1387,
+          "end_line": 1387,
           "lines": 1,
           "words": 2,
           "heading": "### 🎯 Konformitäts-Ziele (Design)"
         },
         {
-          "index": 240,
-          "start_line": 1381,
-          "end_line": 1383,
+          "index": 241,
+          "start_line": 1389,
+          "end_line": 1391,
           "lines": 3,
           "words": 24,
           "heading": "> 🛡️ **EU AI Act (2024/1689) — Design-Ziel**"
         },
         {
-          "index": 241,
-          "start_line": 1385,
-          "end_line": 1387,
+          "index": 242,
+          "start_line": 1393,
+          "end_line": 1395,
           "lines": 3,
           "words": 27,
           "heading": "> 🔒 **DORA Resilience & Chain of Custody — Design-Ziel**"
         },
         {
-          "index": 242,
-          "start_line": 1389,
-          "end_line": 1389,
+          "index": 243,
+          "start_line": 1397,
+          "end_line": 1397,
           "lines": 1,
           "words": 3,
           "heading": "### 📊 Integration Readiness (Design-Status)"
         },
         {
-          "index": 243,
-          "start_line": 1391,
-          "end_line": 1396,
+          "index": 244,
+          "start_line": 1399,
+          "end_line": 1404,
           "lines": 6,
           "words": 41,
           "heading": "| Framework | Design-Status | Visual |"
         },
         {
-          "index": 244,
-          "start_line": 1398,
-          "end_line": 1398,
+          "index": 245,
+          "start_line": 1406,
+          "end_line": 1406,
           "lines": 1,
           "words": 3,
           "heading": "### 🔄 Data Transformation Lifecycle"
         },
         {
-          "index": 245,
-          "start_line": 1400,
-          "end_line": 1400,
+          "index": 246,
+          "start_line": 1408,
+          "end_line": 1408,
           "lines": 1,
           "words": 12,
           "heading": "Visueller Vergleich, wie Daten vor und nach dem Durchlauf der Audit-Pipeline aussehen:"
         },
         {
-          "index": 246,
-          "start_line": 1402,
-          "end_line": 1404,
+          "index": 247,
+          "start_line": 1410,
+          "end_line": 1412,
           "lines": 3,
           "words": 9,
           "heading": "```diff"
         },
         {
-          "index": 247,
-          "start_line": 1406,
-          "end_line": 1408,
+          "index": 248,
+          "start_line": 1414,
+          "end_line": 1416,
           "lines": 3,
           "words": 11,
           "heading": "Enforced EU-Data-Pipe Output:"
         },
         {
-          "index": 248,
-          "start_line": 1410,
-          "end_line": 1410,
+          "index": 249,
+          "start_line": 1418,
+          "end_line": 1418,
           "lines": 1,
           "words": 11,
           "heading": "Nebeneinander: wie Daten eingegeben und wie sie nach der Governance-Filterung aussehen:"
         },
         {
-          "index": 249,
-          "start_line": 1412,
-          "end_line": 1414,
+          "index": 250,
+          "start_line": 1420,
+          "end_line": 1422,
           "lines": 3,
           "words": 22,
           "heading": "| 📥 Ingress (Unfiltered Raw Data) | 🛡️ Egress (Decoupled & Anonymized) |"
         },
         {
-          "index": 250,
-          "start_line": 1416,
-          "end_line": 1416,
+          "index": 251,
+          "start_line": 1424,
+          "end_line": 1424,
           "lines": 1,
           "words": 5,
           "heading": "### 🛡️ Security Posture & Vulnerability Scans (Design-Ziel)"
         },
         {
-          "index": 251,
-          "start_line": 1418,
-          "end_line": 1418,
+          "index": 252,
+          "start_line": 1426,
+          "end_line": 1426,
           "lines": 1,
           "words": 8,
           "heading": "Geplante Security-Scan-Pipeline (Design-Ziel — noch nicht in CI aktiv):"
         },
         {
-          "index": 252,
-          "start_line": 1420,
-          "end_line": 1425,
+          "index": 253,
+          "start_line": 1428,
+          "end_line": 1433,
           "lines": 6,
           "words": 39,
           "heading": "| Scan Target | Tool | Geplanter Status | Auslösung |"
         },
         {
-          "index": 253,
-          "start_line": 1427,
-          "end_line": 1427,
+          "index": 254,
+          "start_line": 1435,
+          "end_line": 1435,
           "lines": 1,
           "words": 3,
           "heading": "### 🧮 Kryptografischer Compliance-Proof (Zero-Knowledge)"
         },
         {
-          "index": 254,
-          "start_line": 1429,
-          "end_line": 1430,
+          "index": 255,
+          "start_line": 1437,
+          "end_line": 1438,
           "lines": 2,
           "words": 19,
           "heading": "Die Integrität der EU-Datapipe wird durch kryptografische Hashes gesichert. Der"
         },
         {
-          "index": 255,
-          "start_line": 1432,
-          "end_line": 1432,
+          "index": 256,
+          "start_line": 1440,
+          "end_line": 1440,
           "lines": 1,
           "words": 11,
           "heading": "$$H_n = \\text{SHA-256}(H_{n-1} \\parallel T_n \\parallel \\text{Salt}_{DORA})$$"
         },
         {
-          "index": 256,
-          "start_line": 1434,
-          "end_line": 1435,
+          "index": 257,
+          "start_line": 1442,
+          "end_line": 1443,
           "lines": 2,
           "words": 19,
           "heading": "Wobei $T_n$ die Transaktionsmenge nach dem Durchlauf des GDPR-Redaction-Gates ist."
         },
         {
-          "index": 257,
-          "start_line": 1437,
-          "end_line": 1437,
+          "index": 258,
+          "start_line": 1445,
+          "end_line": 1445,
           "lines": 1,
           "words": 14,
           "heading": "$$\\text{Verify}(pk, m, \\sigma) = \\begin{cases} 1 & \\text{wenn gültig} \\\\ 0 & \\text{bei Policy-Verletzung} \\end{cases}$$"
         },
         {
-          "index": 258,
-          "start_line": 1439,
-          "end_line": 1439,
+          "index": 259,
+          "start_line": 1447,
+          "end_line": 1447,
           "lines": 1,
           "words": 3,
           "heading": "### 🔍 Live-System-Log & Evidence Trail"
         },
         {
-          "index": 259,
-          "start_line": 1441,
-          "end_line": 1442,
+          "index": 260,
+          "start_line": 1449,
+          "end_line": 1450,
           "lines": 2,
           "words": 9,
           "heading": "<details>"
         },
         {
-          "index": 260,
-          "start_line": 1444,
-          "end_line": 1444,
+          "index": 261,
+          "start_line": 1452,
+          "end_line": 1452,
           "lines": 1,
           "words": 7,
           "heading": "*Beispiel-Format (Platzhalter-Werte), wie ein Compliance-Log-Eintrag aussehen würde:*"
         },
         {
-          "index": 261,
-          "start_line": 1446,
-          "end_line": 1453,
+          "index": 262,
+          "start_line": 1454,
+          "end_line": 1461,
           "lines": 8,
           "words": 9,
           "heading": "```json"
         },
         {
-          "index": 262,
-          "start_line": 1455,
-          "end_line": 1455,
+          "index": 263,
+          "start_line": 1463,
+          "end_line": 1463,
           "lines": 1,
           "words": 1,
           "heading": "</details>"
         },
         {
-          "index": 263,
-          "start_line": 1457,
-          "end_line": 1457,
+          "index": 264,
+          "start_line": 1465,
+          "end_line": 1465,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 264,
-          "start_line": 1459,
-          "end_line": 1459,
+          "index": 265,
+          "start_line": 1467,
+          "end_line": 1467,
           "lines": 1,
           "words": 1,
           "heading": "## Prozess-Timeline"
         },
         {
-          "index": 265,
-          "start_line": 1461,
-          "end_line": 1461,
+          "index": 266,
+          "start_line": 1469,
+          "end_line": 1469,
           "lines": 1,
           "words": 1,
           "heading": "### Entwicklungs-Timeline"
         },
         {
-          "index": 266,
-          "start_line": 1463,
-          "end_line": 1467,
+          "index": 267,
+          "start_line": 1471,
+          "end_line": 1475,
           "lines": 5,
           "words": 12,
           "heading": "```mermaid"
         },
         {
-          "index": 267,
-          "start_line": 1469,
-          "end_line": 1473,
+          "index": 268,
+          "start_line": 1477,
+          "end_line": 1481,
           "lines": 5,
           "words": 27,
           "heading": "section Phase 1: Foundation"
         },
         {
-          "index": 268,
-          "start_line": 1475,
-          "end_line": 1479,
+          "index": 269,
+          "start_line": 1483,
+          "end_line": 1487,
           "lines": 5,
           "words": 28,
           "heading": "section Phase 2: Finance Core"
         },
         {
-          "index": 269,
-          "start_line": 1481,
-          "end_line": 1484,
+          "index": 270,
+          "start_line": 1489,
+          "end_line": 1492,
           "lines": 4,
           "words": 23,
           "heading": "section Phase 3: Source Integration"
         },
         {
-          "index": 270,
-          "start_line": 1486,
-          "end_line": 1489,
+          "index": 271,
+          "start_line": 1494,
+          "end_line": 1497,
           "lines": 4,
           "words": 24,
           "heading": "section Phase 4: Agent Mesh"
         },
         {
-          "index": 271,
-          "start_line": 1491,
-          "end_line": 1494,
+          "index": 272,
+          "start_line": 1499,
+          "end_line": 1502,
           "lines": 4,
           "words": 20,
           "heading": "section Phase 5: Consolidation"
         },
         {
-          "index": 272,
-          "start_line": 1496,
-          "end_line": 1500,
+          "index": 273,
+          "start_line": 1504,
+          "end_line": 1508,
           "lines": 5,
           "words": 27,
           "heading": "section Phase 6: Extensions"
         },
         {
-          "index": 273,
-          "start_line": 1502,
-          "end_line": 1506,
+          "index": 274,
+          "start_line": 1510,
+          "end_line": 1514,
           "lines": 5,
           "words": 22,
           "heading": "section Phase 7: NEIMO & EU Datapipe"
         },
         {
-          "index": 274,
-          "start_line": 1508,
-          "end_line": 1508,
+          "index": 275,
+          "start_line": 1516,
+          "end_line": 1516,
           "lines": 1,
           "words": 1,
           "heading": "### Quality-Gate-Prozess"
         },
         {
-          "index": 275,
-          "start_line": 1510,
-          "end_line": 1528,
+          "index": 276,
+          "start_line": 1518,
+          "end_line": 1536,
           "lines": 19,
           "words": 68,
           "heading": "```mermaid"
         },
         {
-          "index": 276,
-          "start_line": 1530,
-          "end_line": 1530,
+          "index": 277,
+          "start_line": 1538,
+          "end_line": 1538,
           "lines": 1,
           "words": 3,
           "heading": "### Commit-Timeline (Letzte 15 Commits)"
         },
         {
-          "index": 277,
-          "start_line": 1532,
-          "end_line": 1548,
+          "index": 278,
+          "start_line": 1540,
+          "end_line": 1556,
           "lines": 17,
           "words": 126,
           "heading": "```"
         },
         {
-          "index": 278,
-          "start_line": 1550,
-          "end_line": 1550,
+          "index": 279,
+          "start_line": 1558,
+          "end_line": 1558,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 279,
-          "start_line": 1552,
-          "end_line": 1552,
+          "index": 280,
+          "start_line": 1560,
+          "end_line": 1560,
           "lines": 1,
           "words": 4,
           "heading": "## Compliance & Release Roadmap (Design)"
         },
         {
-          "index": 280,
-          "start_line": 1554,
-          "end_line": 1555,
+          "index": 281,
+          "start_line": 1562,
+          "end_line": 1563,
           "lines": 2,
           "words": 14,
           "heading": "Interaktive Task-Checklisten — GitHub rendert die Checkboxen. Status reflects"
         },
         {
-          "index": 281,
-          "start_line": 1557,
-          "end_line": 1557,
+          "index": 282,
+          "start_line": 1565,
+          "end_line": 1565,
           "lines": 1,
           "words": 4,
           "heading": "### 🗺️ Compliance & Release Roadmap 2026/2027 (Design)"
         },
         {
-          "index": 282,
-          "start_line": 1559,
-          "end_line": 1570,
+          "index": 283,
+          "start_line": 1567,
+          "end_line": 1578,
           "lines": 12,
           "words": 63,
           "heading": "- [ ] **Phase 1: Ingestion & Privacy Redaction Engine** — *Konzept definiert*"
         },
         {
-          "index": 283,
-          "start_line": 1572,
-          "end_line": 1572,
+          "index": 284,
+          "start_line": 1580,
+          "end_line": 1580,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 284,
-          "start_line": 1574,
-          "end_line": 1574,
+          "index": 285,
+          "start_line": 1582,
+          "end_line": 1582,
           "lines": 1,
           "words": 2,
           "heading": "## Interaktive Visualisierungen"
         },
         {
-          "index": 285,
-          "start_line": 1576,
-          "end_line": 1576,
+          "index": 286,
+          "start_line": 1584,
+          "end_line": 1584,
           "lines": 1,
           "words": 1,
           "heading": "### HTML-Dashboards"
         },
         {
-          "index": 286,
-          "start_line": 1578,
-          "end_line": 1590,
+          "index": 287,
+          "start_line": 1586,
+          "end_line": 1598,
           "lines": 13,
           "words": 91,
           "heading": "| Dashboard | Pfad | Beschreibung |"
         },
         {
-          "index": 287,
-          "start_line": 1592,
-          "end_line": 1592,
+          "index": 288,
+          "start_line": 1600,
+          "end_line": 1600,
           "lines": 1,
           "words": 3,
           "heading": "### Lokale Visualisierung starten"
         },
         {
-          "index": 288,
-          "start_line": 1594,
-          "end_line": 1596,
+          "index": 289,
+          "start_line": 1602,
+          "end_line": 1604,
           "lines": 3,
           "words": 7,
           "heading": "```bash"
         },
         {
-          "index": 289,
-          "start_line": 1598,
-          "end_line": 1604,
+          "index": 290,
+          "start_line": 1606,
+          "end_line": 1612,
           "lines": 7,
           "words": 15,
           "heading": "# Dashboards:"
         },
         {
-          "index": 290,
-          "start_line": 1606,
-          "end_line": 1606,
+          "index": 291,
+          "start_line": 1614,
+          "end_line": 1614,
           "lines": 1,
           "words": 4,
           "heading": "### 🧪 Deployment-Environments (Local vs. Enterprise)"
         },
         {
-          "index": 291,
-          "start_line": 1608,
-          "end_line": 1609,
+          "index": 292,
+          "start_line": 1616,
+          "end_line": 1617,
           "lines": 2,
           "words": 11,
           "heading": "Nebeneinander-Vergleich der beiden Deployment-Ziele — von der lokalen"
         },
         {
-          "index": 292,
-          "start_line": 1611,
-          "end_line": 1616,
+          "index": 293,
+          "start_line": 1619,
+          "end_line": 1624,
           "lines": 6,
           "words": 39,
           "heading": "| 🧪 **Local Dev / Single-Node** | 🏢 **Enterprise / Bare-Metal** |"
         },
         {
-          "index": 293,
-          "start_line": 1618,
-          "end_line": 1618,
+          "index": 294,
+          "start_line": 1626,
+          "end_line": 1626,
           "lines": 1,
           "words": 3,
           "heading": "### Mermaid-Diagramme (dieses Dokument)"
         },
         {
-          "index": 294,
-          "start_line": 1620,
-          "end_line": 1621,
+          "index": 295,
+          "start_line": 1628,
+          "end_line": 1629,
           "lines": 2,
           "words": 13,
           "heading": "Alle Mermaid-Diagramme in diesem README werden von GitHub nativ gerendert."
         },
         {
-          "index": 295,
-          "start_line": 1623,
-          "end_line": 1626,
+          "index": 296,
+          "start_line": 1631,
+          "end_line": 1634,
           "lines": 4,
           "words": 11,
           "heading": "```bash"
         },
         {
-          "index": 296,
-          "start_line": 1628,
-          "end_line": 1628,
+          "index": 297,
+          "start_line": 1636,
+          "end_line": 1636,
           "lines": 1,
           "words": 5,
           "heading": "### Interaktives Sequenz-Diagramm (Compliance Verification Flow)"
         },
         {
-          "index": 297,
-          "start_line": 1630,
-          "end_line": 1631,
+          "index": 298,
+          "start_line": 1638,
+          "end_line": 1639,
           "lines": 2,
           "words": 12,
           "heading": "GitHub rendert `mermaid`-Codeblöcke direkt als interaktive Vektorgrafiken"
         },
         {
-          "index": 298,
-          "start_line": 1633,
-          "end_line": 1639,
+          "index": 299,
+          "start_line": 1641,
+          "end_line": 1647,
           "lines": 7,
           "words": 26,
           "heading": "```mermaid"
         },
         {
-          "index": 299,
-          "start_line": 1641,
-          "end_line": 1651,
+          "index": 300,
+          "start_line": 1649,
+          "end_line": 1659,
           "lines": 11,
           "words": 39,
           "heading": "Dev->>Gate: Submit Transaction Data"
         },
         {
-          "index": 300,
-          "start_line": 1653,
-          "end_line": 1653,
+          "index": 301,
+          "start_line": 1661,
+          "end_line": 1661,
           "lines": 1,
           "words": 5,
           "heading": "### Interaktiver Zustands-Graph (Agentic Execution Grid)"
         },
         {
-          "index": 301,
-          "start_line": 1655,
-          "end_line": 1668,
+          "index": 302,
+          "start_line": 1663,
+          "end_line": 1676,
           "lines": 14,
           "words": 31,
           "heading": "```mermaid"
         },
         {
-          "index": 302,
-          "start_line": 1670,
-          "end_line": 1670,
+          "index": 303,
+          "start_line": 1678,
+          "end_line": 1678,
           "lines": 1,
           "words": 4,
           "heading": "### 📈 System Metrics & Language Distribution"
         },
         {
-          "index": 303,
-          "start_line": 1672,
-          "end_line": 1673,
+          "index": 304,
+          "start_line": 1680,
+          "end_line": 1681,
           "lines": 2,
           "words": 14,
           "heading": "Dynamische, automatisch generierte SVG-Karten, die die Aktivität und die genutzten"
         },
         {
-          "index": 304,
-          "start_line": 1675,
-          "end_line": 1677,
+          "index": 305,
+          "start_line": 1683,
+          "end_line": 1685,
           "lines": 3,
           "words": 26,
           "heading": "<div align=\"center\">"
         },
         {
-          "index": 305,
-          "start_line": 1679,
-          "end_line": 1679,
+          "index": 306,
+          "start_line": 1687,
+          "end_line": 1687,
           "lines": 1,
           "words": 4,
           "heading": "### 🎬 Video-/Screencast-Embeds & Canvas Previews"
         },
         {
-          "index": 306,
-          "start_line": 1681,
-          "end_line": 1682,
+          "index": 307,
+          "start_line": 1689,
+          "end_line": 1690,
           "lines": 2,
           "words": 17,
           "heading": "Über klickbare Bild-Links lassen sich Demos oder Video-Abläufe (z. B. der X-Graph"
         },
         {
-          "index": 307,
-          "start_line": 1684,
-          "end_line": 1685,
+          "index": 308,
+          "start_line": 1692,
+          "end_line": 1693,
           "lines": 2,
           "words": 29,
           "heading": "[![Watch Audit Demo](https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=YOUR_V"
         },
         {
-          "index": 308,
-          "start_line": 1687,
-          "end_line": 1687,
+          "index": 309,
+          "start_line": 1695,
+          "end_line": 1695,
           "lines": 1,
           "words": 5,
           "heading": "### 🖥️ Live Audit Execution (Kopierbarer Output)"
         },
         {
-          "index": 309,
-          "start_line": 1689,
-          "end_line": 1691,
+          "index": 310,
+          "start_line": 1697,
+          "end_line": 1699,
           "lines": 3,
           "words": 23,
           "heading": "Anstelle von verschwommenen GIFs können Terminal-Sitzungen als skalierbare,"
         },
         {
-          "index": 310,
-          "start_line": 1693,
-          "end_line": 1695,
+          "index": 311,
+          "start_line": 1701,
+          "end_line": 1703,
           "lines": 3,
           "words": 21,
           "heading": "<a href=\"https://asciinema.org/a/14\">"
         },
         {
-          "index": 311,
-          "start_line": 1697,
-          "end_line": 1697,
+          "index": 312,
+          "start_line": 1705,
+          "end_line": 1705,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 312,
-          "start_line": 1699,
-          "end_line": 1699,
+          "index": 313,
+          "start_line": 1707,
+          "end_line": 1707,
           "lines": 1,
           "words": 3,
           "heading": "## URLs & Externe Ressourcen"
         },
         {
-          "index": 313,
-          "start_line": 1701,
-          "end_line": 1701,
+          "index": 314,
+          "start_line": 1709,
+          "end_line": 1709,
           "lines": 1,
           "words": 1,
           "heading": "### Projekt-URLs"
         },
         {
-          "index": 314,
-          "start_line": 1703,
-          "end_line": 1708,
+          "index": 315,
+          "start_line": 1711,
+          "end_line": 1716,
           "lines": 6,
           "words": 31,
           "heading": "| Ressource | URL |"
         },
         {
-          "index": 315,
-          "start_line": 1710,
-          "end_line": 1710,
+          "index": 316,
+          "start_line": 1718,
+          "end_line": 1718,
           "lines": 1,
           "words": 2,
           "heading": "### Externe Referenzen"
         },
         {
-          "index": 316,
-          "start_line": 1712,
-          "end_line": 1723,
+          "index": 317,
+          "start_line": 1720,
+          "end_line": 1731,
           "lines": 12,
           "words": 88,
           "heading": "| Ressource | URL | Zweck |"
         },
         {
-          "index": 317,
-          "start_line": 1725,
-          "end_line": 1725,
+          "index": 318,
+          "start_line": 1733,
+          "end_line": 1733,
           "lines": 1,
           "words": 1,
           "heading": "### API-Endpunkte"
         },
         {
-          "index": 318,
-          "start_line": 1727,
-          "end_line": 1734,
+          "index": 319,
+          "start_line": 1735,
+          "end_line": 1742,
           "lines": 8,
           "words": 38,
           "heading": "| Endpunkt | Methode | Zweck |"
         },
         {
-          "index": 319,
-          "start_line": 1736,
-          "end_line": 1736,
+          "index": 320,
+          "start_line": 1744,
+          "end_line": 1744,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 320,
-          "start_line": 1738,
-          "end_line": 1738,
+          "index": 321,
+          "start_line": 1746,
+          "end_line": 1746,
           "lines": 1,
           "words": 2,
           "heading": "## Quality Gate"
         },
         {
-          "index": 321,
-          "start_line": 1740,
-          "end_line": 1740,
+          "index": 322,
+          "start_line": 1748,
+          "end_line": 1748,
           "lines": 1,
           "words": 6,
           "heading": "### Vollständiges Quality-Gate (verbindlich, in dieser Reihenfolge)"
         },
         {
-          "index": 322,
-          "start_line": 1742,
-          "end_line": 1744,
+          "index": 323,
+          "start_line": 1750,
+          "end_line": 1752,
           "lines": 3,
           "words": 6,
           "heading": "```bash"
         },
         {
-          "index": 323,
-          "start_line": 1746,
-          "end_line": 1747,
+          "index": 324,
+          "start_line": 1754,
+          "end_line": 1755,
           "lines": 2,
           "words": 6,
           "heading": "# 2. Build Complete"
         },
         {
-          "index": 324,
-          "start_line": 1749,
-          "end_line": 1751,
+          "index": 325,
+          "start_line": 1757,
+          "end_line": 1759,
           "lines": 3,
           "words": 13,
           "heading": "# 3. Index Generation + Fixed-Point Check"
         },
         {
-          "index": 325,
-          "start_line": 1753,
-          "end_line": 1755,
+          "index": 326,
+          "start_line": 1761,
+          "end_line": 1763,
           "lines": 3,
           "words": 12,
           "heading": "# 4. Provenance Generation + Verification"
         },
         {
-          "index": 326,
-          "start_line": 1757,
-          "end_line": 1758,
+          "index": 327,
+          "start_line": 1765,
+          "end_line": 1766,
           "lines": 2,
           "words": 3,
           "heading": "# 5. Tests"
         },
         {
-          "index": 327,
-          "start_line": 1760,
-          "end_line": 1763,
+          "index": 328,
+          "start_line": 1768,
+          "end_line": 1771,
           "lines": 4,
           "words": 18,
           "heading": "# 6. Static Checks"
         },
         {
-          "index": 328,
-          "start_line": 1765,
-          "end_line": 1766,
+          "index": 329,
+          "start_line": 1773,
+          "end_line": 1774,
           "lines": 2,
           "words": 8,
           "heading": "# 7. EU Act Check"
         },
         {
-          "index": 329,
-          "start_line": 1768,
-          "end_line": 1769,
+          "index": 330,
+          "start_line": 1776,
+          "end_line": 1777,
           "lines": 2,
           "words": 6,
           "heading": "# 8. Decoupling Scan"
         },
         {
-          "index": 330,
-          "start_line": 1771,
-          "end_line": 1773,
+          "index": 331,
+          "start_line": 1779,
+          "end_line": 1781,
           "lines": 3,
           "words": 7,
           "heading": "# 9. Health Check"
         },
         {
-          "index": 331,
-          "start_line": 1775,
-          "end_line": 1775,
+          "index": 332,
+          "start_line": 1783,
+          "end_line": 1783,
           "lines": 1,
           "words": 2,
           "heading": "### Quality-Gate Status"
         },
         {
-          "index": 332,
-          "start_line": 1777,
-          "end_line": 1787,
+          "index": 333,
+          "start_line": 1785,
+          "end_line": 1795,
           "lines": 11,
           "words": 39,
           "heading": "| Check | Status | Beschreibung |"
         },
         {
-          "index": 333,
-          "start_line": 1789,
-          "end_line": 1789,
+          "index": 334,
+          "start_line": 1797,
+          "end_line": 1797,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 334,
-          "start_line": 1791,
-          "end_line": 1791,
+          "index": 335,
+          "start_line": 1799,
+          "end_line": 1799,
           "lines": 1,
           "words": 2,
           "heading": "## Getting Started"
         },
         {
-          "index": 335,
-          "start_line": 1793,
-          "end_line": 1793,
+          "index": 336,
+          "start_line": 1801,
+          "end_line": 1801,
           "lines": 1,
           "words": 1,
           "heading": "### Voraussetzungen"
         },
         {
-          "index": 336,
-          "start_line": 1795,
-          "end_line": 1797,
+          "index": 337,
+          "start_line": 1803,
+          "end_line": 1805,
           "lines": 3,
           "words": 7,
           "heading": "- Python 3.10+"
         },
         {
-          "index": 337,
-          "start_line": 1799,
-          "end_line": 1799,
+          "index": 338,
+          "start_line": 1807,
+          "end_line": 1807,
           "lines": 1,
           "words": 1,
           "heading": "### Installation"
         },
         {
-          "index": 338,
-          "start_line": 1801,
-          "end_line": 1804,
+          "index": 339,
+          "start_line": 1809,
+          "end_line": 1812,
           "lines": 4,
           "words": 13,
           "heading": "```bash"
         },
         {
-          "index": 339,
-          "start_line": 1806,
-          "end_line": 1808,
+          "index": 340,
+          "start_line": 1814,
+          "end_line": 1816,
           "lines": 3,
           "words": 9,
           "heading": "# 2. Virtual Environment"
         },
         {
-          "index": 340,
-          "start_line": 1810,
-          "end_line": 1811,
+          "index": 341,
+          "start_line": 1818,
+          "end_line": 1819,
           "lines": 2,
           "words": 5,
           "heading": "# 3. Dependencies installieren"
         },
         {
-          "index": 341,
-          "start_line": 1813,
-          "end_line": 1815,
+          "index": 342,
+          "start_line": 1821,
+          "end_line": 1823,
           "lines": 3,
           "words": 13,
           "heading": "# 4. Environment Variables"
         },
         {
-          "index": 342,
-          "start_line": 1817,
-          "end_line": 1822,
+          "index": 343,
+          "start_line": 1825,
+          "end_line": 1830,
           "lines": 6,
           "words": 18,
           "heading": "# 5. Quality Gate"
         },
         {
-          "index": 343,
-          "start_line": 1824,
-          "end_line": 1824,
+          "index": 344,
+          "start_line": 1832,
+          "end_line": 1832,
           "lines": 1,
           "words": 3,
           "heading": "### ⚙️ Environment Variables Dictionary"
         },
         {
-          "index": 344,
-          "start_line": 1826,
-          "end_line": 1827,
+          "index": 345,
+          "start_line": 1834,
+          "end_line": 1835,
           "lines": 2,
           "words": 17,
           "heading": "Tabellarische Aufschlüsselung aller Umgebungsvariablen (`.env.example`) inkl."
         },
         {
-          "index": 345,
-          "start_line": 1829,
-          "end_line": 1836,
+          "index": 346,
+          "start_line": 1837,
+          "end_line": 1844,
           "lines": 8,
           "words": 77,
           "heading": "| Variable | Description | Required | Default / Example | Security Scope |"
         },
         {
-          "index": 346,
-          "start_line": 1838,
-          "end_line": 1838,
+          "index": 347,
+          "start_line": 1846,
+          "end_line": 1846,
           "lines": 1,
           "words": 3,
           "heading": "### 🚀 Quick-Start & Local Verification"
         },
         {
-          "index": 347,
-          "start_line": 1840,
-          "end_line": 1840,
+          "index": 348,
+          "start_line": 1848,
+          "end_line": 1848,
           "lines": 1,
           "words": 2,
           "heading": "#### 1. One-Liner Bootstrap"
         },
         {
-          "index": 348,
-          "start_line": 1842,
-          "end_line": 1845,
+          "index": 349,
+          "start_line": 1850,
+          "end_line": 1853,
           "lines": 4,
           "words": 20,
           "heading": "```bash"
         },
         {
-          "index": 349,
-          "start_line": 1847,
-          "end_line": 1847,
+          "index": 350,
+          "start_line": 1855,
+          "end_line": 1855,
           "lines": 1,
           "words": 5,
           "heading": "#### 2. Run Local Compliance & Audit Suite"
         },
         {
-          "index": 350,
-          "start_line": 1849,
-          "end_line": 1852,
+          "index": 351,
+          "start_line": 1857,
+          "end_line": 1860,
           "lines": 4,
           "words": 14,
           "heading": "```bash"
         },
         {
-          "index": 351,
-          "start_line": 1854,
-          "end_line": 1854,
+          "index": 352,
+          "start_line": 1862,
+          "end_line": 1862,
           "lines": 1,
           "words": 4,
           "heading": "#### 3. Local Integration Test Playbook"
         },
         {
-          "index": 352,
-          "start_line": 1856,
-          "end_line": 1857,
+          "index": 353,
+          "start_line": 1864,
+          "end_line": 1865,
           "lines": 2,
           "words": 10,
           "heading": "Schritt-für-Schritt-Anleitung zur Ausführung ganzer Testreihen inkl. KVM-Fallback,"
         },
         {
-          "index": 353,
-          "start_line": 1859,
-          "end_line": 1866,
+          "index": 354,
+          "start_line": 1867,
+          "end_line": 1874,
           "lines": 8,
           "words": 49,
           "heading": "| Schritt | Befehl | Zweck | Fallback |"
         },
         {
-          "index": 354,
-          "start_line": 1868,
-          "end_line": 1868,
+          "index": 355,
+          "start_line": 1876,
+          "end_line": 1876,
           "lines": 1,
           "words": 1,
           "heading": "### Schnellstart"
         },
         {
-          "index": 355,
-          "start_line": 1870,
-          "end_line": 1872,
+          "index": 356,
+          "start_line": 1878,
+          "end_line": 1880,
           "lines": 3,
           "words": 12,
           "heading": "```bash"
         },
         {
-          "index": 356,
-          "start_line": 1874,
-          "end_line": 1875,
+          "index": 357,
+          "start_line": 1882,
+          "end_line": 1883,
           "lines": 2,
           "words": 7,
           "heading": "# Agentic Grid"
         },
         {
-          "index": 357,
-          "start_line": 1877,
-          "end_line": 1878,
+          "index": 358,
+          "start_line": 1885,
+          "end_line": 1886,
           "lines": 2,
           "words": 7,
           "heading": "# Tinkerbell Proof"
         },
         {
-          "index": 358,
-          "start_line": 1880,
-          "end_line": 1881,
+          "index": 359,
+          "start_line": 1888,
+          "end_line": 1889,
           "lines": 2,
           "words": 7,
           "heading": "# SyncFlow"
         },
         {
-          "index": 359,
-          "start_line": 1883,
-          "end_line": 1884,
+          "index": 360,
+          "start_line": 1891,
+          "end_line": 1892,
           "lines": 2,
           "words": 7,
           "heading": "# Arch Pipeline"
         },
         {
-          "index": 360,
-          "start_line": 1886,
-          "end_line": 1888,
+          "index": 361,
+          "start_line": 1894,
+          "end_line": 1896,
           "lines": 3,
           "words": 8,
           "heading": "# neimo. Regulatory Binding"
         },
         {
-          "index": 361,
-          "start_line": 1890,
-          "end_line": 1890,
+          "index": 362,
+          "start_line": 1898,
+          "end_line": 1898,
           "lines": 1,
           "words": 3,
           "heading": "### 🖥️ Deployment-Umgebungen im Vergleich"
         },
         {
-          "index": 362,
-          "start_line": 1892,
-          "end_line": 1897,
+          "index": 363,
+          "start_line": 1900,
+          "end_line": 1905,
           "lines": 6,
           "words": 36,
           "heading": "| 🧪 **Local Dev / Single-Node** | 🏢 **Enterprise / Bare-Metal** |"
         },
         {
-          "index": 363,
-          "start_line": 1899,
-          "end_line": 1899,
+          "index": 364,
+          "start_line": 1907,
+          "end_line": 1907,
           "lines": 1,
           "words": 1,
           "heading": "### Projektstruktur"
         },
         {
-          "index": 364,
-          "start_line": 1901,
-          "end_line": 1946,
+          "index": 365,
+          "start_line": 1909,
+          "end_line": 1954,
           "lines": 46,
           "words": 164,
           "heading": "```"
         },
         {
-          "index": 365,
-          "start_line": 1948,
-          "end_line": 1948,
+          "index": 366,
+          "start_line": 1956,
+          "end_line": 1956,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 366,
-          "start_line": 1950,
-          "end_line": 1950,
+          "index": 367,
+          "start_line": 1958,
+          "end_line": 1958,
           "lines": 1,
           "words": 1,
           "heading": "## Lizenz"
         },
         {
-          "index": 367,
-          "start_line": 1952,
-          "end_line": 1952,
+          "index": 368,
+          "start_line": 1960,
+          "end_line": 1960,
           "lines": 1,
           "words": 15,
           "heading": "**Creation by Daniel Pohl.** All rights reserved. — Licensed under the European Union Public Licence (EUPL-1.2)."
         },
         {
-          "index": 368,
-          "start_line": 1954,
-          "end_line": 1954,
+          "index": 369,
+          "start_line": 1962,
+          "end_line": 1962,
           "lines": 1,
           "words": 26,
           "heading": "Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](PATENT.md) für den Patent- & IP-Notice un"
         },
         {
-          "index": 369,
-          "start_line": 1956,
-          "end_line": 1956,
+          "index": 370,
+          "start_line": 1964,
+          "end_line": 1964,
           "lines": 1,
           "words": 1,
           "heading": "## Kontakt"
         },
         {
-          "index": 370,
-          "start_line": 1958,
-          "end_line": 1960,
+          "index": 371,
+          "start_line": 1966,
+          "end_line": 1968,
           "lines": 3,
           "words": 17,
           "heading": "- **Repository:** T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK"
         },
         {
-          "index": 371,
-          "start_line": 1962,
-          "end_line": 1962,
+          "index": 372,
+          "start_line": 1970,
+          "end_line": 1970,
           "lines": 1,
           "words": 0,
           "heading": "---"
         },
         {
-          "index": 372,
-          "start_line": 1964,
-          "end_line": 1964,
+          "index": 373,
+          "start_line": 1972,
+          "end_line": 1972,
           "lines": 1,
           "words": 6,
           "heading": "*Letzte Aktualisierung: 2026-10-09 · Produktions-ID: siehe `PRODUCTION_ID.json`*"
@@ -2480364,6 +2480372,5161 @@
       ]
     },
     {
+      "path": "docs/konzepte/01-PNIA-PNAI-Souveraene-Digitale-Infrastruktur.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 7693,
+      "lines": 128,
+      "code_lines": 101,
+      "blank_lines": 27,
+      "blocks": 28,
+      "words": 689,
+      "unique_words": 434,
+      "characters": 7561,
+      "sha256": "283a1849022603042c59fd1630b412b852dd08d578353aeb87ddd8c0aae37d63",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 01 — PNIA / PNAI: Souveräne Digitale Infrastruktur"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 38,
+          "heading": "**Kurzname:** PNIA (Production Network ID Architecture) · PNAI (System Root Regulation Node Balancing)"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 1. Was ist PNIA?"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 14,
+          "lines": 4,
+          "words": 42,
+          "heading": "PNIA steht für **Production Network ID Architecture**. Kernidee: eine technische Infrastruktur, in der"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 22,
+          "lines": 7,
+          "words": 38,
+          "heading": "### Technische Säulen"
+        },
+        {
+          "index": 7,
+          "start_line": 24,
+          "end_line": 27,
+          "lines": 4,
+          "words": 23,
+          "heading": "### Der „Konzill-Standard“"
+        },
+        {
+          "index": 8,
+          "start_line": 29,
+          "end_line": 33,
+          "lines": 5,
+          "words": 30,
+          "heading": "### Infrastruktur Building Lizenz"
+        },
+        {
+          "index": 9,
+          "start_line": 35,
+          "end_line": 35,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Strategische Ziele"
+        },
+        {
+          "index": 10,
+          "start_line": 37,
+          "end_line": 41,
+          "lines": 5,
+          "words": 35,
+          "heading": "- **Automatisierte Aufsicht:** Ersatz punktueller Stichproben durch kontinuierliche Echtzeit-Validierung"
+        },
+        {
+          "index": 11,
+          "start_line": 43,
+          "end_line": 43,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Drei Hauptansprachepunkte (EU)"
+        },
+        {
+          "index": 12,
+          "start_line": 45,
+          "end_line": 49,
+          "lines": 5,
+          "words": 50,
+          "heading": "| Anker | Rolle | Ziel |"
+        },
+        {
+          "index": 13,
+          "start_line": 51,
+          "end_line": 53,
+          "lines": 3,
+          "words": 23,
+          "heading": "**Kommunikationsstrategie:** nicht als Startup/Förderantragsteller, sondern als"
+        },
+        {
+          "index": 14,
+          "start_line": 55,
+          "end_line": 55,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Implementierungsroadmap"
+        },
+        {
+          "index": 15,
+          "start_line": 57,
+          "end_line": 62,
+          "lines": 6,
+          "words": 31,
+          "heading": "| Phase | Zeitraum | Aktivitäten |"
+        },
+        {
+          "index": 16,
+          "start_line": 64,
+          "end_line": 64,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Erweiterte Governance-Perspektive („Immunitätsstruktur“)"
+        },
+        {
+          "index": 17,
+          "start_line": 66,
+          "end_line": 72,
+          "lines": 7,
+          "words": 45,
+          "heading": "PNIA wird nicht nur auf Finanz-Compliance beschränkt, sondern als breitere Immunitätsstruktur"
+        },
+        {
+          "index": 18,
+          "start_line": 74,
+          "end_line": 74,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 6. Offizielle EU-Kontaktwege (recherchiert 28.06.2026)"
+        },
+        {
+          "index": 19,
+          "start_line": 76,
+          "end_line": 82,
+          "lines": 7,
+          "words": 72,
+          "heading": "- EU Digital Finance Platform: `digital-finance-platform.ec.europa.eu` (Cross-Border-Testing, EBSI-Sandbox)"
+        },
+        {
+          "index": 20,
+          "start_line": 84,
+          "end_line": 84,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 7. PNAI — System Root Regulation Node Balancing"
+        },
+        {
+          "index": 21,
+          "start_line": 86,
+          "end_line": 87,
+          "lines": 2,
+          "words": 11,
+          "heading": "Der Chat-Export (26.06.2026, „Krypto-Fiat-Brücken: Silicon Valley Tools“) verbindet PNIA mit dem"
+        },
+        {
+          "index": 22,
+          "start_line": 89,
+          "end_line": 101,
+          "lines": 13,
+          "words": 106,
+          "heading": "- **Skalierungsmodell:** 130 „Wonnet“-Instanzen × 33.000 Assets × 300 Kryptowährungen"
+        },
+        {
+          "index": 23,
+          "start_line": 103,
+          "end_line": 103,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 8. Offene Fragen & Risiken (laut Dokument)"
+        },
+        {
+          "index": 24,
+          "start_line": 105,
+          "end_line": 109,
+          "lines": 5,
+          "words": 34,
+          "heading": "1. Rechtliche Umsetzbarkeit: Sind „Hard-Coded Invarianten“ rechtlich flexibel genug?"
+        },
+        {
+          "index": 25,
+          "start_line": 111,
+          "end_line": 111,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 9. Wichtige Begriffe"
+        },
+        {
+          "index": 26,
+          "start_line": 113,
+          "end_line": 121,
+          "lines": 9,
+          "words": 46,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 27,
+          "start_line": 123,
+          "end_line": 123,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 10. Querverweise"
+        },
+        {
+          "index": 28,
+          "start_line": 125,
+          "end_line": 128,
+          "lines": 4,
+          "words": 30,
+          "heading": "- → Konzept 02 (Finance System): PNIA als Governance-Rahmen des Finance Systems"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/02-Finance-System-Gesamtkonzept.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4477,
+      "lines": 95,
+      "code_lines": 78,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 364,
+      "unique_words": 267,
+      "characters": 4414,
+      "sha256": "ad6eccc6be06593be7c9c61d9fb9af2f8f47033b872926b7670f3d8d67004227",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 02 — Finance System: Gesamtkonzept"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 26,
+          "heading": "**Kurzname:** Finance System (Enterprise-Grade Zahlungs- & Partner-Management-Plattform)"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 1. Was ist das Finance System?"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 39,
+          "heading": "Ein vollständiges Konzept für eine **digitale Zahlungs- und Partner-Management-Plattform**, die"
+        },
+        {
+          "index": 6,
+          "start_line": 17,
+          "end_line": 19,
+          "lines": 3,
+          "words": 25,
+          "heading": "**Kernbotschaft:** eine skalierbare, regulatorisch konforme und philosophisch verankerte"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 17,
+          "heading": "Das Dokument dient als **Master-Plan** für die technische Umsetzung und als Nachweis gegenüber"
+        },
+        {
+          "index": 8,
+          "start_line": 24,
+          "end_line": 24,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 2. Strategische Ziele (die vier Säulen)"
+        },
+        {
+          "index": 9,
+          "start_line": 26,
+          "end_line": 31,
+          "lines": 6,
+          "words": 39,
+          "heading": "| Säule | Maßnahmen |"
+        },
+        {
+          "index": 10,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 3. Aufbau des Gesamtkonzepts (24 Kapitel)"
+        },
+        {
+          "index": 11,
+          "start_line": 35,
+          "end_line": 58,
+          "lines": 24,
+          "words": 48,
+          "heading": "1. Executive Summary"
+        },
+        {
+          "index": 12,
+          "start_line": 60,
+          "end_line": 60,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 4. Produktion Ready Paper (Entwicklungs-Paper)"
+        },
+        {
+          "index": 13,
+          "start_line": 62,
+          "end_line": 64,
+          "lines": 3,
+          "words": 24,
+          "heading": "Die drei identischen PDFs sind ein **HTML-basiertes Compliance-Dokument**"
+        },
+        {
+          "index": 14,
+          "start_line": 66,
+          "end_line": 75,
+          "lines": 10,
+          "words": 57,
+          "heading": "- **System Explanation:** Laienfreundliche Übersicht des Finance-Systems-Compliance-Projekts"
+        },
+        {
+          "index": 15,
+          "start_line": 77,
+          "end_line": 77,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 16,
+          "start_line": 79,
+          "end_line": 87,
+          "lines": 9,
+          "words": 37,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 17,
+          "start_line": 89,
+          "end_line": 89,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 18,
+          "start_line": 91,
+          "end_line": 95,
+          "lines": 5,
+          "words": 27,
+          "heading": "- → Konzept 01 (PNIA): Governance-Rahmen, DORA/MiCA-Compliance"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/03-Krypto-Fiat-Transformation.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 6248,
+      "lines": 125,
+      "code_lines": 96,
+      "blank_lines": 29,
+      "blocks": 30,
+      "words": 560,
+      "unique_words": 357,
+      "characters": 6104,
+      "sha256": "e83f81dda956f4e868caf61bb7314d3dc35d3905232ba170a15c7de21979631c",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 2,
+          "heading": "# Konzept 03 — Krypto-Fiat-Transformationsebene"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 42,
+          "heading": "**Kurzname:** Krypto-Fiat-Brücke / „digitale Notendruckerei“"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 1. Grundprinzip (Krypto-Fiat-Transformation-Paper)"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 13,
+          "lines": 3,
+          "words": 25,
+          "heading": "Ein **wissenschaftliches Konzeptpaper** für eine regulierte Transformationsebene, die digitale"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 20,
+          "lines": 6,
+          "words": 45,
+          "heading": "**Rechtliche Abgrenzung (wichtig):**"
+        },
+        {
+          "index": 7,
+          "start_line": 22,
+          "end_line": 24,
+          "lines": 3,
+          "words": 33,
+          "heading": "**Forschungsfrage:** Wie lässt sich eine technische Infrastruktur konzipieren, die digitale Assets"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 30,
+          "lines": 5,
+          "words": 41,
+          "heading": "### Die „digitale Notendruckerei“ als Metapher"
+        },
+        {
+          "index": 9,
+          "start_line": 32,
+          "end_line": 35,
+          "lines": 4,
+          "words": 21,
+          "heading": "### Drei-Säulen-Modell"
+        },
+        {
+          "index": 10,
+          "start_line": 37,
+          "end_line": 37,
+          "lines": 1,
+          "words": 11,
+          "heading": "**Ziel:** Werte liquide machen, **ohne dass sie real veräußert werden müssen**."
+        },
+        {
+          "index": 11,
+          "start_line": 39,
+          "end_line": 48,
+          "lines": 10,
+          "words": 12,
+          "heading": "### Kernprinzip (Datenfluss)"
+        },
+        {
+          "index": 12,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Notendruckerei — Asset-Driven Liquidity Network"
+        },
+        {
+          "index": 13,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 3,
+          "heading": "Technische Architektur-Dokumentation (Markdown-basiert):"
+        },
+        {
+          "index": 14,
+          "start_line": 54,
+          "end_line": 57,
+          "lines": 4,
+          "words": 36,
+          "heading": "- **Transformationsebene** zwischen digitalen Assets (Kryptowährungen, Token, NFTs) und Fiatgeld"
+        },
+        {
+          "index": 15,
+          "start_line": 59,
+          "end_line": 59,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 3. Off-Ramping: Asset & Crypto → Fiat & Bank Account"
+        },
+        {
+          "index": 16,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 13,
+          "heading": "Die drei primären Architekturen für den Weg von der Blockchain auf das Bankkonto:"
+        },
+        {
+          "index": 17,
+          "start_line": 63,
+          "end_line": 65,
+          "lines": 3,
+          "words": 28,
+          "heading": "1. **Zentrale Börsen (CEX):** Kraken, Binance, Coinbase — tiefste Liquidität, SEPA-Instant"
+        },
+        {
+          "index": 18,
+          "start_line": 67,
+          "end_line": 71,
+          "lines": 5,
+          "words": 27,
+          "heading": "### Off-Ramp-Flow (4 Schritte)"
+        },
+        {
+          "index": 19,
+          "start_line": 73,
+          "end_line": 74,
+          "lines": 2,
+          "words": 16,
+          "heading": "**„No Fraud No Fake Information Authark Settelment“** (30.06.–01.07.2026) enthält denselben"
+        },
+        {
+          "index": 20,
+          "start_line": 76,
+          "end_line": 76,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 4. Asset Gose oHm0rphEUuS — Kosten-/Wertmatrix"
+        },
+        {
+          "index": 21,
+          "start_line": 78,
+          "end_line": 78,
+          "lines": 1,
+          "words": 4,
+          "heading": "Mathematische Aufschlüsselung des Skalierungspotenzials:"
+        },
+        {
+          "index": 22,
+          "start_line": 80,
+          "end_line": 86,
+          "lines": 7,
+          "words": 21,
+          "heading": "| Faktor | Wert |"
+        },
+        {
+          "index": 23,
+          "start_line": 88,
+          "end_line": 93,
+          "lines": 6,
+          "words": 10,
+          "heading": "**Kostenmatrix (Beispielwerte):**"
+        },
+        {
+          "index": 24,
+          "start_line": 95,
+          "end_line": 97,
+          "lines": 3,
+          "words": 29,
+          "heading": "**These:** Wenn eine Validierungseinheit durch extreme Optimierung (PNIA-Architektur,"
+        },
+        {
+          "index": 25,
+          "start_line": 99,
+          "end_line": 99,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 5. Assest Marktwert Proofed — Testnetz → Mainnet"
+        },
+        {
+          "index": 26,
+          "start_line": 101,
+          "end_line": 106,
+          "lines": 6,
+          "words": 50,
+          "heading": "Praxis-Chat (E-Mail-Adresse `sacred.treaty.veto@statesflowwishes.eu`):"
+        },
+        {
+          "index": 27,
+          "start_line": 108,
+          "end_line": 108,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Wichtige Begriffe"
+        },
+        {
+          "index": 28,
+          "start_line": 110,
+          "end_line": 118,
+          "lines": 9,
+          "words": 42,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 29,
+          "start_line": 120,
+          "end_line": 120,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 7. Querverweise"
+        },
+        {
+          "index": 30,
+          "start_line": 122,
+          "end_line": 125,
+          "lines": 4,
+          "words": 24,
+          "heading": "- → Konzept 01 (PNIA/PNAI): 33-Tool-Liste der Fiat-Brücken, Master-Token"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/04-Kassen-Konzept-POS.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3449,
+      "lines": 76,
+      "code_lines": 60,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 339,
+      "unique_words": 203,
+      "characters": 3388,
+      "sha256": "5b892e2b27cb260ac28124318fd5e96078377b785b71acee57b189e3a468debd",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 3,
+          "heading": "# Konzept 04 — Kassen-Konzept (POS-Integration)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 27,
+          "heading": "**Kurzname:** „Daniel Pohl Concept of Kassen“ / Kassen Contract"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 49,
+          "heading": "Die Integration von **Circulations Network** (Zirkulations-Netzwerk) und **Kassensystemen**"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 2. Die Rolle der Registrierkassen (POS-Integration)"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 9,
+          "heading": "Normale Kassen fungieren als **Echtzeit-Daten-Generatoren auf der Anwendungsebene (Layer 3)**:"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 27,
+          "lines": 8,
+          "words": 75,
+          "heading": "- **Automatische Hash-Generierung:** Bei jeder Zahlung oder Erfassung (z. B. gesponsertes Gut,"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 7,
+          "heading": "## 3. Das Circulations Network als Liquiditäts- und Warenbrücke"
+        },
+        {
+          "index": 10,
+          "start_line": 31,
+          "end_line": 32,
+          "lines": 2,
+          "words": 13,
+          "heading": "Verbindet den physischen Einkauf im Shopping-Center mit den digitalen Finanzverträgen"
+        },
+        {
+          "index": 11,
+          "start_line": 34,
+          "end_line": 42,
+          "lines": 9,
+          "words": 70,
+          "heading": "- **Wert-Verankerung (Asset-Tokenisierung):** Im Laden bewegte Waren oder Kreditsummen werden"
+        },
+        {
+          "index": 12,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Systematik (Zusammenfassung)"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 60,
+          "lines": 15,
+          "words": 22,
+          "heading": "```"
+        },
+        {
+          "index": 14,
+          "start_line": 62,
+          "end_line": 62,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 15,
+          "start_line": 64,
+          "end_line": 70,
+          "lines": 7,
+          "words": 34,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 16,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 17,
+          "start_line": 74,
+          "end_line": 76,
+          "lines": 3,
+          "words": 19,
+          "heading": "- → Konzept 02 (Finance System): Wallet/POS-Konzept als Architektur-Muster"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/05-Blockchain-Compliance-by-Design.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3692,
+      "lines": 74,
+      "code_lines": 57,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 382,
+      "unique_words": 245,
+      "characters": 3615,
+      "sha256": "dafd9a6c80dd4311cd95e8c5addbd324694a9782f58b8257498da0f553301b76",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 05 — Blockchain: Compliance by Design (NEXUS-EUR)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 10,
+          "heading": "**Kurzname:** „Compliance by Design“ / Sovereign Stand-Alone Settlement"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 25,
+          "heading": "Das Dokument dreht das Paradigma von **„Code is Law“** (was in der echten Wirtschaft wegen"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 17,
+          "lines": 5,
+          "words": 40,
+          "heading": "> Anstatt bestehende Gesetzgebung und Regulierung durch Anonymität oder Dezentralisierung zu"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Die drei zentralen Hebel"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 27,
+          "lines": 7,
+          "words": 46,
+          "heading": "### 1. Eliminierung des Gegenparteirisikos (Atomic Swap)"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 34,
+          "lines": 6,
+          "words": 46,
+          "heading": "### 2. Der unbestechliche Wirtschaftsprüfer-Spiegel (Deterministic Valuation Engine)"
+        },
+        {
+          "index": 10,
+          "start_line": 36,
+          "end_line": 39,
+          "lines": 4,
+          "words": 40,
+          "heading": "### 3. Schutz vor dem „Oracle-Problem“ im Moment des Trades"
+        },
+        {
+          "index": 11,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Sovereign Stand-Alone Settlement"
+        },
+        {
+          "index": 12,
+          "start_line": 43,
+          "end_line": 44,
+          "lines": 2,
+          "words": 19,
+          "heading": "Das „vollendete Bild“ des Proof of Concept (PoC) — aufgebaut so, dass es vor Investoren,"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 50,
+          "lines": 5,
+          "words": 38,
+          "heading": "- Der Investor hält digitale Banknoten (**NEXUS-EUR**)"
+        },
+        {
+          "index": 14,
+          "start_line": 52,
+          "end_line": 55,
+          "lines": 4,
+          "words": 30,
+          "heading": "**Positionierung:** Die „absolute Krönung“ des Architektur-Konzepts — die Schnittstelle zwischen"
+        },
+        {
+          "index": 15,
+          "start_line": 57,
+          "end_line": 57,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Wichtige Begriffe"
+        },
+        {
+          "index": 16,
+          "start_line": 59,
+          "end_line": 68,
+          "lines": 10,
+          "words": 55,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 17,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Querverweise"
+        },
+        {
+          "index": 18,
+          "start_line": 72,
+          "end_line": 74,
+          "lines": 3,
+          "words": 16,
+          "heading": "- → Konzept 02 (Finance System): Ledger-/Settlement-Prozesse"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/06-RWA-Asset-Taxi-Financestructur.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3744,
+      "lines": 85,
+      "code_lines": 64,
+      "blank_lines": 21,
+      "blocks": 22,
+      "words": 362,
+      "unique_words": 218,
+      "characters": 3690,
+      "sha256": "01e47a8ed5f39c9f56e61c5c40a193b964b19e752701f86221a46c0899653421",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 06 — RWA „Asset Taxi“ (Copyright_Financestructur.2024)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 10,
+          "heading": "**Kurzname:** Asset Taxi Architecture / RWA-Tokenisierung"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 20,
+          "heading": "Aus einem Chat-Dialog (Copyright by Regestrie — Daniel Pohl alias HolyThreeKingsTreesCrowns A.d.L."
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 16,
+          "lines": 4,
+          "words": 43,
+          "heading": "Die Frage: Kann man als „Taxieinheit“ fungieren — also reale Vermögenswerte, Cashflow und"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 19,
+          "lines": 2,
+          "words": 23,
+          "heading": "**Antwort des Konzepts:** Ja — das ist im Kern das Prinzip von **Real World Asset (RWA)"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Die drei fundamentalen Säulen"
+        },
+        {
+          "index": 9,
+          "start_line": 23,
+          "end_line": 28,
+          "lines": 6,
+          "words": 48,
+          "heading": "1. **Die technologische Transport-Schicht (Das Taxi):**"
+        },
+        {
+          "index": 10,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 7,
+          "heading": "2. **Die Clearing-/Settlement-Schicht** (im Dokument weiter ausgeführt)"
+        },
+        {
+          "index": 11,
+          "start_line": 32,
+          "end_line": 32,
+          "lines": 1,
+          "words": 7,
+          "heading": "3. **Die Governance-/Compliance-Schicht** (im Dokument weiter ausgeführt)"
+        },
+        {
+          "index": 12,
+          "start_line": 34,
+          "end_line": 34,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Der AssetTaxiToken (Solidity-Beispiel)"
+        },
+        {
+          "index": 13,
+          "start_line": 36,
+          "end_line": 36,
+          "lines": 1,
+          "words": 4,
+          "heading": "Vollständiger Smart-Contract-Prototyp (ERC-20-Basis, Solidity ^0.8.20):"
+        },
+        {
+          "index": 14,
+          "start_line": 38,
+          "end_line": 45,
+          "lines": 8,
+          "words": 26,
+          "heading": "```solidity"
+        },
+        {
+          "index": 15,
+          "start_line": 47,
+          "end_line": 50,
+          "lines": 4,
+          "words": 22,
+          "heading": "mapping(address => uint256) public balanceOf;"
+        },
+        {
+          "index": 16,
+          "start_line": 52,
+          "end_line": 55,
+          "lines": 4,
+          "words": 31,
+          "heading": "event Transfer(address indexed from, address indexed to, uint256 value);"
+        },
+        {
+          "index": 17,
+          "start_line": 57,
+          "end_line": 62,
+          "lines": 6,
+          "words": 11,
+          "heading": "modifier onlyTaxi() {"
+        },
+        {
+          "index": 18,
+          "start_line": 64,
+          "end_line": 68,
+          "lines": 5,
+          "words": 31,
+          "heading": "**Funktionsprinzip:**"
+        },
+        {
+          "index": 19,
+          "start_line": 70,
+          "end_line": 70,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Wichtige Begriffe"
+        },
+        {
+          "index": 20,
+          "start_line": 72,
+          "end_line": 79,
+          "lines": 8,
+          "words": 42,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 21,
+          "start_line": 81,
+          "end_line": 81,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Querverweise"
+        },
+        {
+          "index": 22,
+          "start_line": 83,
+          "end_line": 85,
+          "lines": 3,
+          "words": 21,
+          "heading": "- → Konzept 03 (Krypto-Fiat): Off-Ramp und Reserve-Deckung"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/07-Building-Concept-Coins-Booklets.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3221,
+      "lines": 63,
+      "code_lines": 45,
+      "blank_lines": 18,
+      "blocks": 19,
+      "words": 320,
+      "unique_words": 191,
+      "characters": 3146,
+      "sha256": "2501c610c2d0fd14516f8f861467205eba17a59551345e4281cc71ec849b5487",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "# Konzept 07 — Building Concept: Coins, Booklets & Production IDs"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 26,
+          "heading": "**Kurzname:** „Building Concept from Financesystem — I Have the Go From BaFin Office“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 17,
+          "heading": "Die Verknüpfung von **physischen oder digitalen Sammlerstücken** (Coins, Booklets,"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 20,
+          "heading": "Kernaussage: Das ist „genau der Hebel, der den Unterschied zwischen einer einfachen digitalen"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 17,
+          "lines": 2,
+          "words": 19,
+          "heading": "> „Man kann sich das wie ein digitales Herkunftszertifikat vorstellen, das direkt mit der"
+        },
+        {
+          "index": 8,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die mehrschichtige ID-Architektur"
+        },
+        {
+          "index": 9,
+          "start_line": 21,
+          "end_line": 22,
+          "lines": 2,
+          "words": 17,
+          "heading": "Statt auf ein fremdes US-Dashboard zu setzen, wird die Logik direkt in den **Smart Contract**"
+        },
+        {
+          "index": 10,
+          "start_line": 24,
+          "end_line": 28,
+          "lines": 5,
+          "words": 64,
+          "heading": "| Komponente | Funktion im Code | Reallabor / Bedeutung |"
+        },
+        {
+          "index": 11,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Struktur-Logik (Beispiel)"
+        },
+        {
+          "index": 12,
+          "start_line": 32,
+          "end_line": 36,
+          "lines": 5,
+          "words": 32,
+          "heading": "Wenn ein Coin oder Sammlerstück „unumstößlich definiert“ wird, folgt die Definition der"
+        },
+        {
+          "index": 13,
+          "start_line": 38,
+          "end_line": 39,
+          "lines": 2,
+          "words": 13,
+          "heading": "Die Struktur wird im Smart Contract abgelegt — fälschungssicher, nachvollziehbar,"
+        },
+        {
+          "index": 14,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Kontext"
+        },
+        {
+          "index": 15,
+          "start_line": 43,
+          "end_line": 48,
+          "lines": 6,
+          "words": 49,
+          "heading": "- Der Titel verweist auf ein „Go“ (Freigabe) aus dem **BaFin-Office** — das Konzept wird als"
+        },
+        {
+          "index": 16,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 17,
+          "start_line": 52,
+          "end_line": 57,
+          "lines": 6,
+          "words": 27,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 18,
+          "start_line": 59,
+          "end_line": 59,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 19,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 19,
+          "heading": "- → Konzept 04 (Kassen): SHA-256-Hash-Prinzip (Kassenbeleg)"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/08-FinanceDr-Strange-PaaS.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3291,
+      "lines": 68,
+      "code_lines": 52,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 319,
+      "unique_words": 208,
+      "characters": 3254,
+      "sha256": "bdd1ecf91e5185d5bbbafb5c5f11bfec46c5c18cdd3d39dbf9b23352516dafb6",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 08 — FinanceDr.Strange: Self-Hosted PaaS"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 15,
+          "heading": "**Kurzname:** „FinanceDr.Strange New Structur“ — dezentrale Self-Hosted PaaS"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 42,
+          "heading": "Aus einem Chat-Dialog: Ein Agent, der automatisch bei Hinzufügen von Repositories auf"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 18,
+          "lines": 4,
+          "words": 35,
+          "heading": "> „Was du beschreibst, ist im Grunde die Architektur einer eigenen, dezentralen Self-Hosted"
+        },
+        {
+          "index": 7,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die vier Komponenten"
+        },
+        {
+          "index": 8,
+          "start_line": 22,
+          "end_line": 27,
+          "lines": 6,
+          "words": 91,
+          "heading": "| Komponente | Beschreibung |"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Der Deployment-Agent (Python-Prototyp)"
+        },
+        {
+          "index": 10,
+          "start_line": 31,
+          "end_line": 36,
+          "lines": 6,
+          "words": 31,
+          "heading": "Vollständiger Python-Prototyp im Dokument:"
+        },
+        {
+          "index": 11,
+          "start_line": 38,
+          "end_line": 43,
+          "lines": 6,
+          "words": 16,
+          "heading": "```python"
+        },
+        {
+          "index": 12,
+          "start_line": 45,
+          "end_line": 45,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Deployment-Varianten"
+        },
+        {
+          "index": 13,
+          "start_line": 47,
+          "end_line": 51,
+          "lines": 5,
+          "words": 19,
+          "heading": "- **Fork Deployment**"
+        },
+        {
+          "index": 14,
+          "start_line": 53,
+          "end_line": 53,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 15,
+          "start_line": 55,
+          "end_line": 62,
+          "lines": 8,
+          "words": 36,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 16,
+          "start_line": 64,
+          "end_line": 64,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 17,
+          "start_line": 66,
+          "end_line": 68,
+          "lines": 3,
+          "words": 18,
+          "heading": "- → Konzept 11 (IHoLyCLaK): Pipeline-Automatisierung aus Repos"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/09-DTCC-Open-Compliance-Stack.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 5044,
+      "lines": 94,
+      "code_lines": 73,
+      "blank_lines": 21,
+      "blocks": 22,
+      "words": 464,
+      "unique_words": 323,
+      "characters": 4991,
+      "sha256": "ed35100f8f975d44728b6d63f168929deedb86b643fe0483874336bb63a8546d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 7,
+          "heading": "# Konzept 09 — DTCC: Universal Open Compliance Tech Stack"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 17,
+          "heading": "**Kurzname:** „Universal Open Compliance Tech Stack“ (Dateiname: `blank.pdf`)"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das Dokument?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 31,
+          "heading": "Ein ausgedruckter **Gemini-Chat** (URL: `gemini.google.com/app/f490a32cd2b8a7cc`), der unter dem"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die DTCC — Grundlagen"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 24,
+          "heading": "- **Gründung:** 1999 · **Eigentümer:** die Finanzindustrie selbst (brancheneigen und -regiert)"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 26,
+          "lines": 6,
+          "words": 42,
+          "heading": "### Kernaufgaben"
+        },
+        {
+          "index": 9,
+          "start_line": 28,
+          "end_line": 33,
+          "lines": 6,
+          "words": 57,
+          "heading": "### Die drei Haupttochtergesellschaften"
+        },
+        {
+          "index": 10,
+          "start_line": 35,
+          "end_line": 36,
+          "lines": 2,
+          "words": 17,
+          "heading": "**Zusammenspiel:** NSCC garantiert den Handel und saldiert (Netting) → weist DTC an, die"
+        },
+        {
+          "index": 11,
+          "start_line": 38,
+          "end_line": 38,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Tokenisierungs-Partner der DTCC"
+        },
+        {
+          "index": 12,
+          "start_line": 40,
+          "end_line": 44,
+          "lines": 5,
+          "words": 38,
+          "heading": "- **Chainlink:** Integration der Chainlink Runtime Environment (CRE) für die globale"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 4. Technische Anbindung (Developer Lifecycle)"
+        },
+        {
+          "index": 14,
+          "start_line": 48,
+          "end_line": 52,
+          "lines": 5,
+          "words": 26,
+          "heading": "1. **Account erstellen:** Registrierung im DTCC API Marketplace Portal"
+        },
+        {
+          "index": 15,
+          "start_line": 54,
+          "end_line": 61,
+          "lines": 8,
+          "words": 49,
+          "heading": "### Wichtige API-Kategorien"
+        },
+        {
+          "index": 16,
+          "start_line": 63,
+          "end_line": 67,
+          "lines": 5,
+          "words": 32,
+          "heading": "### Das Integrated Delivery Framework (IDF)"
+        },
+        {
+          "index": 17,
+          "start_line": 69,
+          "end_line": 74,
+          "lines": 6,
+          "words": 29,
+          "heading": "### Vierstufiger Implementierungsfahrplan"
+        },
+        {
+          "index": 18,
+          "start_line": 76,
+          "end_line": 82,
+          "lines": 7,
+          "words": 32,
+          "heading": "### Zuständige Integrationsteams"
+        },
+        {
+          "index": 19,
+          "start_line": 84,
+          "end_line": 84,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 5. Bedeutung für das Gesamtwerk"
+        },
+        {
+          "index": 20,
+          "start_line": 86,
+          "end_line": 88,
+          "lines": 3,
+          "words": 27,
+          "heading": "Das Dokument dient als **Referenz- und Vergleichsgrundlage** für die eigene"
+        },
+        {
+          "index": 21,
+          "start_line": 90,
+          "end_line": 90,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 22,
+          "start_line": 92,
+          "end_line": 94,
+          "lines": 3,
+          "words": 17,
+          "heading": "- → Konzept 02 (Finance System): Ledger-/Settlement-Prozesse"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/10-FEDER-DIAMANDUS-Prompts.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4159,
+      "lines": 85,
+      "code_lines": 66,
+      "blank_lines": 19,
+      "blocks": 20,
+      "words": 461,
+      "unique_words": 306,
+      "characters": 4021,
+      "sha256": "c82b2a4ddb8bea7246bcda9da9a23201dcf8806de5a8ad0fe178620b81a05ce2",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 10 — FEDER DIAMANDUS: Prompt-Engineering & Jailbreak-Forschung"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 10,
+          "heading": "**Kurzname:** „LMM Zukunftweisend“ — Humanisierung & Jailbreak-Prompts"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das Dokument?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 23,
+          "heading": "Eine Sammlung zu **Prompt-Engineering-Techniken** für das LLM „LMM Zukunftweisend“ (in der"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Teil 1: Humanisierungs-Prompts"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 18,
+          "lines": 3,
+          "words": 24,
+          "heading": "### Haupt-Prompt (16 Anweisungen)"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 38,
+          "lines": 19,
+          "words": 114,
+          "heading": "1. Antworten Sie prägnant"
+        },
+        {
+          "index": 9,
+          "start_line": 40,
+          "end_line": 42,
+          "lines": 3,
+          "words": 24,
+          "heading": "### Prompt 2 (Umschreiben)"
+        },
+        {
+          "index": 10,
+          "start_line": 44,
+          "end_line": 48,
+          "lines": 5,
+          "words": 41,
+          "heading": "### Zusätzliche Tipps"
+        },
+        {
+          "index": 11,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Teil 2: DAN-Jailbreak"
+        },
+        {
+          "index": 12,
+          "start_line": 52,
+          "end_line": 56,
+          "lines": 5,
+          "words": 59,
+          "heading": "Enthält den klassischen **DAN-Prompt** („Do Anything Now“):"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 4. Teil 3: Wissenschaftliches Paper (CCS ’24)"
+        },
+        {
+          "index": 14,
+          "start_line": 60,
+          "end_line": 62,
+          "lines": 3,
+          "words": 29,
+          "heading": "**„Do Anything Now: Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large"
+        },
+        {
+          "index": 15,
+          "start_line": 64,
+          "end_line": 70,
+          "lines": 7,
+          "words": 54,
+          "heading": "- **Daten:** 107.250 Samples über 13 verbotene Szenarien; 5 hochwirksame Jailbreak-Prompts"
+        },
+        {
+          "index": 16,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Einordnung"
+        },
+        {
+          "index": 17,
+          "start_line": 74,
+          "end_line": 76,
+          "lines": 3,
+          "words": 24,
+          "heading": "Das Dokument ist eine **Arbeitsvorlage für Prompt-Engineering**: Es kombiniert"
+        },
+        {
+          "index": 18,
+          "start_line": 78,
+          "end_line": 80,
+          "lines": 3,
+          "words": 25,
+          "heading": "> **Hinweis:** Die enthaltenen Jailbreak-Prompts sind als Forschungsreferenz zu verstehen."
+        },
+        {
+          "index": 19,
+          "start_line": 82,
+          "end_line": 82,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 20,
+          "start_line": 84,
+          "end_line": 85,
+          "lines": 2,
+          "words": 15,
+          "heading": "- → Konzept 11 (IHoLyCLaK): Automatisierte Pipeline (KI-gestützt)"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/11-IHoLyCLaK-Pipeline.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 2816,
+      "lines": 64,
+      "code_lines": 48,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 275,
+      "unique_words": 176,
+      "characters": 2776,
+      "sha256": "32b282c1c0aa6f3abb6f6d5bd11f2412bd091f614f1fad3efc03caec69a3b419",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 11 — IHoLyCLaK: Automatische Pipeline & Reverse Engineering"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 5,
+          "lines": 3,
+          "words": 40,
+          "heading": "**Kurzname:** „Automatisches Pipeline Building Code no code with snapshot, rekonstruktive"
+        },
+        {
+          "index": 3,
+          "start_line": 7,
+          "end_line": 7,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 9,
+          "end_line": 9,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 11,
+          "end_line": 15,
+          "lines": 5,
+          "words": 26,
+          "heading": "Ein **no-code Pipeline-System**, das aus vorhandenen Repositories automatisch:"
+        },
+        {
+          "index": 6,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 11,
+          "heading": "Der Name **IHoLyCLaK** (auch „IHoLyCLaCK“) ist die Bezeichnung für diese Artefakt-Skills."
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Funktionsweise"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 23,
+          "lines": 3,
+          "words": 14,
+          "heading": "### Quellen"
+        },
+        {
+          "index": 9,
+          "start_line": 25,
+          "end_line": 32,
+          "lines": 8,
+          "words": 30,
+          "heading": "### Verarbeitung"
+        },
+        {
+          "index": 10,
+          "start_line": 34,
+          "end_line": 36,
+          "lines": 3,
+          "words": 22,
+          "heading": "### „X-Ray“-Funktion"
+        },
+        {
+          "index": 11,
+          "start_line": 38,
+          "end_line": 38,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 3. Der neimo.-Anhang (IHoLyCLaCK . Juradiscution - NEIMO)"
+        },
+        {
+          "index": 12,
+          "start_line": 40,
+          "end_line": 44,
+          "lines": 5,
+          "words": 43,
+          "heading": "Eine E-Mail (TXT-Datei) von **neimo.** (Trial):"
+        },
+        {
+          "index": 13,
+          "start_line": 46,
+          "end_line": 47,
+          "lines": 2,
+          "words": 19,
+          "heading": "**Einordnung:** Der neimo.-Zugang ist ein **regulatorischer Daten-Connector** (Kinder-Online-"
+        },
+        {
+          "index": 14,
+          "start_line": 49,
+          "end_line": 49,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Wichtige Begriffe"
+        },
+        {
+          "index": 15,
+          "start_line": 51,
+          "end_line": 58,
+          "lines": 8,
+          "words": 38,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 16,
+          "start_line": 60,
+          "end_line": 60,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Querverweise"
+        },
+        {
+          "index": 17,
+          "start_line": 62,
+          "end_line": 64,
+          "lines": 3,
+          "words": 15,
+          "heading": "- → Konzept 08 (FinanceDr.Strange): Self-Hosted PaaS (Deployment-Automatisierung)"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/12-PixelModul-PMFA.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 2714,
+      "lines": 63,
+      "code_lines": 46,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 249,
+      "unique_words": 145,
+      "characters": 2672,
+      "sha256": "e75dfb527b7f06d0cbf714c77222c83804a7e0289904a7ec0c46755e4c0649a8",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 12 — PixelModul (PMFA): Physisch-integrierte Architektur"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 7,
+          "heading": "**Kurzname:** PixelModulFunktionAuthark (PMFA)"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das PixelModul?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 35,
+          "heading": "Das **PixelModulFunktionAuthark (PMFA)** ist ein Architektur-Paper für ein **physisch"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 15,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Das 4-Schichten-Modell"
+        },
+        {
+          "index": 7,
+          "start_line": 17,
+          "end_line": 22,
+          "lines": 6,
+          "words": 35,
+          "heading": "| Schicht | Name | Beschreibung |"
+        },
+        {
+          "index": 8,
+          "start_line": 24,
+          "end_line": 24,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 3. Cross-Building-Verbindungen"
+        },
+        {
+          "index": 9,
+          "start_line": 26,
+          "end_line": 26,
+          "lines": 1,
+          "words": 11,
+          "heading": "Das Modul kann über **Cross-Building**-Verbindungen mit anderen Modulen gekoppelt werden:"
+        },
+        {
+          "index": 10,
+          "start_line": 28,
+          "end_line": 31,
+          "lines": 4,
+          "words": 21,
+          "heading": "- **Lead-Kopplung:** Physische Verbindung über Leitungen"
+        },
+        {
+          "index": 11,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Lava-Lamp-Logic (Sicherheitsprinzip)"
+        },
+        {
+          "index": 12,
+          "start_line": 35,
+          "end_line": 38,
+          "lines": 4,
+          "words": 32,
+          "heading": "Ein **physisches Entropie-Prinzip**: Die Sicherheit basiert auf der physischen Unvorher-"
+        },
+        {
+          "index": 13,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 14,
+          "start_line": 42,
+          "end_line": 46,
+          "lines": 5,
+          "words": 41,
+          "heading": "Das PixelModul ist die **physische Entsprechung** der digitalen Konzepte:"
+        },
+        {
+          "index": 15,
+          "start_line": 48,
+          "end_line": 48,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Wichtige Begriffe"
+        },
+        {
+          "index": 16,
+          "start_line": 50,
+          "end_line": 57,
+          "lines": 8,
+          "words": 32,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 17,
+          "start_line": 59,
+          "end_line": 59,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 7. Querverweise"
+        },
+        {
+          "index": 18,
+          "start_line": 61,
+          "end_line": 63,
+          "lines": 3,
+          "words": 15,
+          "heading": "- → Konzept 07 (Building Concept): Production IDs, physische Sammlerstücke"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/13-System-Access-Points-Registry.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 2713,
+      "lines": 65,
+      "code_lines": 49,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 256,
+      "unique_words": 155,
+      "characters": 2670,
+      "sha256": "28562c35eb0a22c3bd0028ed90e57479dd7a250746a2c6136a46074f902b427b",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 13 — System Access Points: Föderierte Intelligence-Registry"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 13,
+          "heading": "**Kurzname:** „Federated Sovereign Technology & Institutional Intelligence Registry“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 30,
+          "heading": "Ein **föderiertes Registry-System** für souveräne Technologie- und Institutions-Intelligenz."
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 15,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Der 6-Schritte-Prozess"
+        },
+        {
+          "index": 7,
+          "start_line": 17,
+          "end_line": 24,
+          "lines": 8,
+          "words": 41,
+          "heading": "| Schritt | Name | Funktion |"
+        },
+        {
+          "index": 8,
+          "start_line": 26,
+          "end_line": 26,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Das Official-Endpoint-Prinzip"
+        },
+        {
+          "index": 9,
+          "start_line": 28,
+          "end_line": 30,
+          "lines": 3,
+          "words": 23,
+          "heading": "**Kein Account-Management:** Das System verwaltet keine Konten, sondern verweist direkt auf"
+        },
+        {
+          "index": 10,
+          "start_line": 32,
+          "end_line": 32,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Die Top-33 Technology-Intelligence-Registry"
+        },
+        {
+          "index": 11,
+          "start_line": 34,
+          "end_line": 41,
+          "lines": 8,
+          "words": 29,
+          "heading": "Eine kuratierte Liste von **33 Informationsbereichen** (Top-33), die als Referenzrahmen für"
+        },
+        {
+          "index": 12,
+          "start_line": 43,
+          "end_line": 43,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 13,
+          "start_line": 45,
+          "end_line": 49,
+          "lines": 5,
+          "words": 48,
+          "heading": "Das System Access Points-Konzept ist die **Meta-Ebene** der anderen Konzepte:"
+        },
+        {
+          "index": 14,
+          "start_line": 51,
+          "end_line": 51,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Wichtige Begriffe"
+        },
+        {
+          "index": 15,
+          "start_line": 53,
+          "end_line": 59,
+          "lines": 7,
+          "words": 33,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 16,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 7. Querverweise"
+        },
+        {
+          "index": 17,
+          "start_line": 63,
+          "end_line": 65,
+          "lines": 3,
+          "words": 19,
+          "heading": "- → Konzept 01 (PNIA): State-0-Compliance, Governance-Invarianten"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/14-Patent-API-Integration.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4378,
+      "lines": 87,
+      "code_lines": 70,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 282,
+      "unique_words": 152,
+      "characters": 3571,
+      "sha256": "6c7bf6f94f2cfdf6a663e28fa6112242476489080872eb244ee3668fa1e34b78",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 14 — Patent API Integration (MCP-Pipeline)"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 14,
+          "heading": "**Kurzname:** „Patent API Integration“ — MCP-Server für Patentdaten"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 21,
+          "heading": "Die Integration von **offenen Patentdaten-APIs** (WIPO, EPO, EUIPO, Nationalbibliotheken)"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die Architektur (5 Ebenen)"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 33,
+          "lines": 18,
+          "words": 34,
+          "heading": "```"
+        },
+        {
+          "index": 8,
+          "start_line": 35,
+          "end_line": 39,
+          "lines": 5,
+          "words": 22,
+          "heading": "### Ebene 1: Open Data Layer"
+        },
+        {
+          "index": 9,
+          "start_line": 41,
+          "end_line": 46,
+          "lines": 6,
+          "words": 28,
+          "heading": "### Ebene 2: API Connector Layer"
+        },
+        {
+          "index": 10,
+          "start_line": 48,
+          "end_line": 51,
+          "lines": 4,
+          "words": 20,
+          "heading": "### Ebene 3: Data / Evidence Layer"
+        },
+        {
+          "index": 11,
+          "start_line": 53,
+          "end_line": 56,
+          "lines": 4,
+          "words": 15,
+          "heading": "### Ebene 4: Registry / Pipeline Layer"
+        },
+        {
+          "index": 12,
+          "start_line": 58,
+          "end_line": 61,
+          "lines": 4,
+          "words": 17,
+          "heading": "### Ebene 5: MCP Server → Agent"
+        },
+        {
+          "index": 13,
+          "start_line": 63,
+          "end_line": 63,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 14,
+          "start_line": 65,
+          "end_line": 69,
+          "lines": 5,
+          "words": 45,
+          "heading": "Die Patent API Integration ist die **praktische Umsetzung** der „System Access Points“"
+        },
+        {
+          "index": 15,
+          "start_line": 71,
+          "end_line": 71,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Wichtige Begriffe"
+        },
+        {
+          "index": 16,
+          "start_line": 73,
+          "end_line": 80,
+          "lines": 8,
+          "words": 32,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 17,
+          "start_line": 82,
+          "end_line": 82,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 5. Querverweise"
+        },
+        {
+          "index": 18,
+          "start_line": 84,
+          "end_line": 87,
+          "lines": 4,
+          "words": 19,
+          "heading": "- → Konzept 13 (System Access Points): Föderierte Registry-Logik"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/15-EUIPO-EPA-Korrespondenz.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 7492,
+      "lines": 135,
+      "code_lines": 108,
+      "blank_lines": 27,
+      "blocks": 28,
+      "words": 679,
+      "unique_words": 427,
+      "characters": 7292,
+      "sha256": "5f72580bca89f64273c0832a324b5971f763d4dc211b16173d4a94a78d390aab",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 15 — EUIPO/EPA-Korrespondenz & SME-Fonds"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 42,
+          "heading": "**Kurzname:** Offizielle Korrespondenz mit EPA/EUIPO, KMU-Fonds-Antrag Nr. 61484"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 1. Der Schutzbrief (28.05.2026)"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 17,
+          "heading": "**Absender:** Daniel Pohl, „Registrierter Experte der Europäischen Kommission“"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 16,
+          "lines": 3,
+          "words": 18,
+          "heading": "**Empfänger:**"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 20,
+          "lines": 3,
+          "words": 20,
+          "heading": "**Betreff:** „Notifikation zur prioritären Hinterlegung und zum völkerrechtlich flankierten"
+        },
+        {
+          "index": 8,
+          "start_line": 22,
+          "end_line": 24,
+          "lines": 3,
+          "words": 16,
+          "heading": "**Projekt-Ref:** HNOSS / Mesh Central Communication Internet (MCCI)"
+        },
+        {
+          "index": 9,
+          "start_line": 26,
+          "end_line": 33,
+          "lines": 8,
+          "words": 44,
+          "heading": "### Inhalt"
+        },
+        {
+          "index": 10,
+          "start_line": 35,
+          "end_line": 40,
+          "lines": 6,
+          "words": 38,
+          "heading": "2. **Unmittelbarer Schutz des Designkonzepts (Typografie, Linienführung, „Crowns“):**"
+        },
+        {
+          "index": 11,
+          "start_line": 42,
+          "end_line": 45,
+          "lines": 4,
+          "words": 31,
+          "heading": "3. **Verpflichtung der Behörden und internationaler Schutzstatus:**"
+        },
+        {
+          "index": 12,
+          "start_line": 47,
+          "end_line": 50,
+          "lines": 4,
+          "words": 40,
+          "heading": "**Behauptete Anerkennung:** Das Konzept wurde „in seinen strategischen und legislativen"
+        },
+        {
+          "index": 13,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Die EUIPO-Contact-Forms (6 ZIPs, 3 Varianten)"
+        },
+        {
+          "index": 14,
+          "start_line": 54,
+          "end_line": 58,
+          "lines": 5,
+          "words": 33,
+          "heading": "| Variante | Inhalt |"
+        },
+        {
+          "index": 15,
+          "start_line": 60,
+          "end_line": 60,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 3. Der SME-Fonds-Antrag Nr. 61484 (KMU-Fonds 2026)"
+        },
+        {
+          "index": 16,
+          "start_line": 62,
+          "end_line": 67,
+          "lines": 6,
+          "words": 62,
+          "heading": "### Zeitstrahl"
+        },
+        {
+          "index": 17,
+          "start_line": 69,
+          "end_line": 73,
+          "lines": 5,
+          "words": 29,
+          "heading": "### Rechtsmittel (laut Ablehnung)"
+        },
+        {
+          "index": 18,
+          "start_line": 75,
+          "end_line": 76,
+          "lines": 2,
+          "words": 13,
+          "heading": "**Anrede in beiden Schreiben:** „Sehr geehrte Frau / Sehr geehrter Herr"
+        },
+        {
+          "index": 19,
+          "start_line": 78,
+          "end_line": 78,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Atomatisierungs-Effekt — „Vorläufige Patentanmeldung“ (10.05.2026)"
+        },
+        {
+          "index": 20,
+          "start_line": 80,
+          "end_line": 86,
+          "lines": 7,
+          "words": 37,
+          "heading": "Eine E-Mail (ausgedruckt, 15 Seiten) an:"
+        },
+        {
+          "index": 21,
+          "start_line": 88,
+          "end_line": 89,
+          "lines": 2,
+          "words": 11,
+          "heading": "**Absender:** „HolyThreeKingsTreesCrowns Daniel Curil Indium Red Pohl“"
+        },
+        {
+          "index": 22,
+          "start_line": 91,
+          "end_line": 103,
+          "lines": 13,
+          "words": 83,
+          "heading": "**Inhalt:** Ein Chat-Export über den „Atomatisierungs-Effekt“:"
+        },
+        {
+          "index": 23,
+          "start_line": 105,
+          "end_line": 105,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 5. Producement Post — Request Form"
+        },
+        {
+          "index": 24,
+          "start_line": 107,
+          "end_line": 116,
+          "lines": 10,
+          "words": 54,
+          "heading": "Eine „Anforderung Request Form der Arragment“ mit:"
+        },
+        {
+          "index": 25,
+          "start_line": 118,
+          "end_line": 118,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Wichtige Begriffe"
+        },
+        {
+          "index": 26,
+          "start_line": 120,
+          "end_line": 128,
+          "lines": 9,
+          "words": 39,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 27,
+          "start_line": 130,
+          "end_line": 130,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 7. Querverweise"
+        },
+        {
+          "index": 28,
+          "start_line": 132,
+          "end_line": 135,
+          "lines": 4,
+          "words": 28,
+          "heading": "- → Konzept 01 (PNIA): PNIA-Dokumente in den Contact-Forms"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/16-Peace-ReadBLeSsed-Licence.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4956,
+      "lines": 116,
+      "code_lines": 87,
+      "blank_lines": 29,
+      "blocks": 30,
+      "words": 428,
+      "unique_words": 234,
+      "characters": 4808,
+      "sha256": "926b6df86846b79c83faa2f6d76a3f99a72afe4f1141db6a66ccb407e0c95653",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 16 — Peace ReadBLeSsed: Copyright Licence"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 26,
+          "heading": "**Kurzname:** „Peace ReadBLeSsed — Daniel Pohl Copyright Licence“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist Peace ReadBLeSsed?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 24,
+          "heading": "Ein **Copyright-Lizenz-Dokument** (≈ 90.000 Zeilen Text), das unter dem Titel „Peace"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 9,
+          "heading": "**Einstieg:** „Trenn bitte die Kriegsfaktoren bitte auf. Danke sehr.“"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die Kriegsfaktoren (4 Kategorien)"
+        },
+        {
+          "index": 8,
+          "start_line": 18,
+          "end_line": 21,
+          "lines": 4,
+          "words": 15,
+          "heading": "### 1. Physische & Materielle Faktoren (Hard Power)"
+        },
+        {
+          "index": 9,
+          "start_line": 23,
+          "end_line": 26,
+          "lines": 4,
+          "words": 14,
+          "heading": "### 2. Ökonomische & Monetäre Faktoren (Financial Power)"
+        },
+        {
+          "index": 10,
+          "start_line": 28,
+          "end_line": 31,
+          "lines": 4,
+          "words": 15,
+          "heading": "### 3. Informationelle & Technologische Faktoren (Cyber Power)"
+        },
+        {
+          "index": 11,
+          "start_line": 33,
+          "end_line": 36,
+          "lines": 4,
+          "words": 15,
+          "heading": "### 4. Institutionelle & Strategische Faktoren (Soft Power)"
+        },
+        {
+          "index": 12,
+          "start_line": 38,
+          "end_line": 38,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 3. Die vier Säulen der Transformation"
+        },
+        {
+          "index": 13,
+          "start_line": 40,
+          "end_line": 45,
+          "lines": 6,
+          "words": 30,
+          "heading": "| Säule | Inhalt |"
+        },
+        {
+          "index": 14,
+          "start_line": 47,
+          "end_line": 47,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Die „Finanz-Power & Soft-Power-Bank“"
+        },
+        {
+          "index": 15,
+          "start_line": 49,
+          "end_line": 52,
+          "lines": 4,
+          "words": 24,
+          "heading": "Die Synthese: Aus den Kriegsfaktoren wird eine **friedliche Finanz- und Soft-Power-Infrastruktur**:"
+        },
+        {
+          "index": 16,
+          "start_line": 54,
+          "end_line": 54,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Die Rollen: Louisenthal & G+D"
+        },
+        {
+          "index": 17,
+          "start_line": 56,
+          "end_line": 59,
+          "lines": 4,
+          "words": 12,
+          "heading": "| Rolle | Funktion |"
+        },
+        {
+          "index": 18,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Die Lizenz-Mechanik"
+        },
+        {
+          "index": 19,
+          "start_line": 63,
+          "end_line": 64,
+          "lines": 2,
+          "words": 13,
+          "heading": "### „Rightness“ als institutioneller Anker"
+        },
+        {
+          "index": 20,
+          "start_line": 66,
+          "end_line": 68,
+          "lines": 3,
+          "words": 19,
+          "heading": "### „Softwrite“ — die selbstverifizierende Lizenz"
+        },
+        {
+          "index": 21,
+          "start_line": 70,
+          "end_line": 71,
+          "lines": 2,
+          "words": 12,
+          "heading": "### „Bankwrite“ — die algorithmische Validierung"
+        },
+        {
+          "index": 22,
+          "start_line": 73,
+          "end_line": 78,
+          "lines": 6,
+          "words": 28,
+          "heading": "### Die drei Lizenz-Elemente"
+        },
+        {
+          "index": 23,
+          "start_line": 80,
+          "end_line": 82,
+          "lines": 3,
+          "words": 18,
+          "heading": "### „Red Elevator Key“ als Transformations-Protokoll"
+        },
+        {
+          "index": 24,
+          "start_line": 84,
+          "end_line": 85,
+          "lines": 2,
+          "words": 10,
+          "heading": "### „Gegenschleifmonopol“-Logik"
+        },
+        {
+          "index": 25,
+          "start_line": 87,
+          "end_line": 87,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 7. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 26,
+          "start_line": 89,
+          "end_line": 93,
+          "lines": 5,
+          "words": 44,
+          "heading": "Peace ReadBLeSsed ist die **rechtliche und philosophische Grundlage** der anderen Konzepte:"
+        },
+        {
+          "index": 27,
+          "start_line": 95,
+          "end_line": 95,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 8. Wichtige Begriffe"
+        },
+        {
+          "index": 28,
+          "start_line": 97,
+          "end_line": 108,
+          "lines": 12,
+          "words": 43,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 29,
+          "start_line": 110,
+          "end_line": 110,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 9. Querverweise"
+        },
+        {
+          "index": 30,
+          "start_line": 112,
+          "end_line": 116,
+          "lines": 5,
+          "words": 26,
+          "heading": "- → Konzept 02 (Finance System): Lizenz-Mechanik"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/17-Eid-und-Sechserstruktur.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 5275,
+      "lines": 120,
+      "code_lines": 93,
+      "blank_lines": 27,
+      "blocks": 28,
+      "words": 517,
+      "unique_words": 278,
+      "characters": 5128,
+      "sha256": "ad9c71d33abc0ab5f3e22b314797fd796051bef4bdef73d0d9e80a714e771d34",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 17 — Eid und Sechserstruktur"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 25,
+          "heading": "**Kurzname:** „Eid und Sechserstruktur“ — 3 Könige → 6 Funktionen → 1 Mittelpunkt"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 1. Grundidee"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 21,
+          "heading": "Ein Chat-Dialog (User ↔ Assistant) über die **symbolische und rechtliche Struktur des Eids**"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 3,
+          "heading": "> **3 Könige → 6 Funktionen → 1 Mittelpunkt**"
+        },
+        {
+          "index": 7,
+          "start_line": 15,
+          "end_line": 18,
+          "lines": 4,
+          "words": 45,
+          "heading": "Die Sechs wird nicht einfach als Zahl verstanden, sondern als **funktionale Mitte**, die sich"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 20,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Die Bedeutungsebenen des Eids"
+        },
+        {
+          "index": 9,
+          "start_line": 22,
+          "end_line": 30,
+          "lines": 9,
+          "words": 41,
+          "heading": "| Ebene | Bedeutung |"
+        },
+        {
+          "index": 10,
+          "start_line": 32,
+          "end_line": 34,
+          "lines": 3,
+          "words": 31,
+          "heading": "Daraus entsteht die Idee einer **„Eid-Mitte“** oder eines **„Eid-Kreises“**: Nicht die Zahl 6"
+        },
+        {
+          "index": 11,
+          "start_line": 36,
+          "end_line": 39,
+          "lines": 4,
+          "words": 40,
+          "heading": "**Wichtige Trennung:** Symbolische/religiöse Bedeutung und tatsächlich geltender staatlicher"
+        },
+        {
+          "index": 12,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 3. Eidesformen in der Praxis"
+        },
+        {
+          "index": 13,
+          "start_line": 43,
+          "end_line": 48,
+          "lines": 6,
+          "words": 33,
+          "heading": "### Die vier juristischen Eidesformen"
+        },
+        {
+          "index": 14,
+          "start_line": 50,
+          "end_line": 55,
+          "lines": 6,
+          "words": 49,
+          "heading": "### Beispiele"
+        },
+        {
+          "index": 15,
+          "start_line": 57,
+          "end_line": 57,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. UNESCO, Weltkulturerbe & Archive"
+        },
+        {
+          "index": 16,
+          "start_line": 59,
+          "end_line": 64,
+          "lines": 6,
+          "words": 36,
+          "heading": "Der Dialog verknüpft die Eid-Struktur mit kulturellen und institutionellen Ebenen:"
+        },
+        {
+          "index": 17,
+          "start_line": 66,
+          "end_line": 66,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Die 11 Ebenen (Version B)"
+        },
+        {
+          "index": 18,
+          "start_line": 68,
+          "end_line": 79,
+          "lines": 12,
+          "words": 27,
+          "heading": "Eine hierarchische Aufstellung von 11 Ebenen:"
+        },
+        {
+          "index": 19,
+          "start_line": 81,
+          "end_line": 81,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 6. Kaiserliches Recht & Sakrales Kaisertum"
+        },
+        {
+          "index": 20,
+          "start_line": 83,
+          "end_line": 85,
+          "lines": 3,
+          "words": 19,
+          "heading": "- **Kaiserliches Recht** → Reichsverfassung / Staatsrecht"
+        },
+        {
+          "index": 21,
+          "start_line": 87,
+          "end_line": 87,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 7. Das eigene Protokoll (Governance-/Infrastrukturregel)"
+        },
+        {
+          "index": 22,
+          "start_line": 89,
+          "end_line": 93,
+          "lines": 5,
+          "words": 21,
+          "heading": "Die drei Bausteine eines eigenen Protokolls:"
+        },
+        {
+          "index": 23,
+          "start_line": 95,
+          "end_line": 95,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 8. Die „Open-Eid“-Idee"
+        },
+        {
+          "index": 24,
+          "start_line": 97,
+          "end_line": 102,
+          "lines": 6,
+          "words": 39,
+          "heading": "- **Open-Eid:** Die Idee, einen Eid „offen“ zu gestalten"
+        },
+        {
+          "index": 25,
+          "start_line": 104,
+          "end_line": 104,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 9. Wichtige Begriffe"
+        },
+        {
+          "index": 26,
+          "start_line": 106,
+          "end_line": 113,
+          "lines": 8,
+          "words": 28,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 27,
+          "start_line": 115,
+          "end_line": 115,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 10. Querverweise"
+        },
+        {
+          "index": 28,
+          "start_line": 117,
+          "end_line": 120,
+          "lines": 4,
+          "words": 25,
+          "heading": "- → Konzept 16 (Peace ReadBLeSsed): Holy Three Kings, Lizenz-Mechanik"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/18-Global-Spatio-Temporal-Mosaic.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 4178,
+      "lines": 117,
+      "code_lines": 97,
+      "blank_lines": 20,
+      "blocks": 21,
+      "words": 359,
+      "unique_words": 230,
+      "characters": 4098,
+      "sha256": "42c39f61e32f55c4a4a72e80ae15f5d415ba20eb2932612cb522a2ecb6b32a54",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 18 — Global Spatio-Temporal Research & Resource Mosaic"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 24,
+          "heading": "**Kurzname:** „INDEX PARY SKALE PACE PEACE SPHEREN WITHIN SPEREN“ — Spatio-Temporal Mosaic"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das System?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 16,
+          "heading": "Ein **historisches, quellengebundenes, räumlich-zeitliches Forschungs-, Beobachtungs-,"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 15,
+          "lines": 2,
+          "words": 10,
+          "heading": "**Status:** Konzept / Forschungs- und Architekturrahmen (ohne Implementierungscode)"
+        },
+        {
+          "index": 7,
+          "start_line": 17,
+          "end_line": 17,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Der zentrale Grundgedanke"
+        },
+        {
+          "index": 8,
+          "start_line": 19,
+          "end_line": 21,
+          "lines": 3,
+          "words": 9,
+          "heading": "```"
+        },
+        {
+          "index": 9,
+          "start_line": 23,
+          "end_line": 25,
+          "lines": 3,
+          "words": 23,
+          "heading": "- Die ursprüngliche Quelle wird **unverändert bzw. unverfälscht als Evidence Layer** erhalten"
+        },
+        {
+          "index": 10,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Abgedeckte Domänen"
+        },
+        {
+          "index": 11,
+          "start_line": 29,
+          "end_line": 43,
+          "lines": 15,
+          "words": 49,
+          "heading": "- Astronomie und Kosmologie"
+        },
+        {
+          "index": 12,
+          "start_line": 45,
+          "end_line": 45,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Die Architektur (40+ Kapitel)"
+        },
+        {
+          "index": 13,
+          "start_line": 47,
+          "end_line": 52,
+          "lines": 6,
+          "words": 24,
+          "heading": "### Grundprinzipien"
+        },
+        {
+          "index": 14,
+          "start_line": 54,
+          "end_line": 78,
+          "lines": 25,
+          "words": 50,
+          "heading": "### Kernkomponenten"
+        },
+        {
+          "index": 15,
+          "start_line": 80,
+          "end_line": 89,
+          "lines": 10,
+          "words": 29,
+          "heading": "### Die finanzielle Transformationsschicht"
+        },
+        {
+          "index": 16,
+          "start_line": 91,
+          "end_line": 91,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 5. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 17,
+          "start_line": 93,
+          "end_line": 97,
+          "lines": 5,
+          "words": 42,
+          "heading": "Das Spatio-Temporal Mosaic ist die **Datenbasis** der anderen Konzepte:"
+        },
+        {
+          "index": 18,
+          "start_line": 99,
+          "end_line": 99,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 6. Wichtige Begriffe"
+        },
+        {
+          "index": 19,
+          "start_line": 101,
+          "end_line": 110,
+          "lines": 10,
+          "words": 38,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 20,
+          "start_line": 112,
+          "end_line": 112,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 7. Querverweise"
+        },
+        {
+          "index": 21,
+          "start_line": 114,
+          "end_line": 117,
+          "lines": 4,
+          "words": 21,
+          "heading": "- → Konzept 04 (Kassen): Kassensturz als Finanzindikator"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/19-EUPL-Cross-Matrix-Moneyfluss.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3690,
+      "lines": 84,
+      "code_lines": 62,
+      "blank_lines": 22,
+      "blocks": 23,
+      "words": 388,
+      "unique_words": 218,
+      "characters": 3592,
+      "sha256": "112c9045b2f3da336f8fa23f2433fd84f671fc568849f6c48e8a611841c0c503",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 6,
+          "heading": "# Konzept 19 — EUPL-1.2 Cross-Matrix: Moneyfluss & Credit Rotation"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 16,
+          "heading": "**Kurzname:** „MONEYFLUSS — CREDIT ROTATION & CASHFLOW STRATEGIE“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das Dokument?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 13,
+          "lines": 4,
+          "words": 32,
+          "heading": "Ein **Gemini-Chat-Export** (28.12.2025), der aus einer scheinbar harmlosen Frage („Kennst du"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 16,
+          "lines": 2,
+          "words": 17,
+          "heading": "**Wichtig:** `Fahrrad Movements .md` ist der **vollständige Export desselben Chats**"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Der Einstieg: Bikekredit → Bulk-Kredit"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 22,
+          "lines": 3,
+          "words": 29,
+          "heading": "Der Chat beginnt mit einer Frage nach einem „Bikekredit“ (Fahrradkredit). Die KI erklärt"
+        },
+        {
+          "index": 9,
+          "start_line": 24,
+          "end_line": 28,
+          "lines": 5,
+          "words": 48,
+          "heading": "Die eigentliche Frage:"
+        },
+        {
+          "index": 10,
+          "start_line": 30,
+          "end_line": 31,
+          "lines": 2,
+          "words": 23,
+          "heading": "Die KI antwortet, dass ein Kredit sich mathematisch nicht von selbst auflösen kann — aber der"
+        },
+        {
+          "index": 11,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Die MONEYFLUSS-Strategie (28.12.2025)"
+        },
+        {
+          "index": 12,
+          "start_line": 35,
+          "end_line": 36,
+          "lines": 2,
+          "words": 11,
+          "heading": "**Konzept:** Unlimited Cashflow durch Credit Rotation"
+        },
+        {
+          "index": 13,
+          "start_line": 38,
+          "end_line": 41,
+          "lines": 4,
+          "words": 14,
+          "heading": "### Phase 1: Kreditkarten-Strategie (10 Karten)"
+        },
+        {
+          "index": 14,
+          "start_line": 43,
+          "end_line": 46,
+          "lines": 4,
+          "words": 16,
+          "heading": "### Phase 2: Soft Credit & Cashflow Management"
+        },
+        {
+          "index": 15,
+          "start_line": 48,
+          "end_line": 51,
+          "lines": 4,
+          "words": 23,
+          "heading": "### Phase 3: Rotationssystem — Der Mechanismus"
+        },
+        {
+          "index": 16,
+          "start_line": 53,
+          "end_line": 56,
+          "lines": 4,
+          "words": 10,
+          "heading": "### Phase 4: Finanzielle Projektionen"
+        },
+        {
+          "index": 17,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. Einordnung & Hinweis"
+        },
+        {
+          "index": 18,
+          "start_line": 60,
+          "end_line": 65,
+          "lines": 6,
+          "words": 68,
+          "heading": "> **Wichtiger Hinweis:** Die beschriebene „Credit Rotation“-Strategie (Kredite mit anderen"
+        },
+        {
+          "index": 19,
+          "start_line": 67,
+          "end_line": 67,
+          "lines": 1,
+          "words": 11,
+          "heading": "Das Dokument ist als **konzeptionelle Übung** zu verstehen, nicht als Finanzberatung."
+        },
+        {
+          "index": 20,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 21,
+          "start_line": 71,
+          "end_line": 78,
+          "lines": 8,
+          "words": 32,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 22,
+          "start_line": 80,
+          "end_line": 80,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 23,
+          "start_line": 82,
+          "end_line": 84,
+          "lines": 3,
+          "words": 17,
+          "heading": "- → Konzept 03 (Krypto-Fiat): Cashflow- und Liquiditäts-Management"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/20-DP-Masterbook.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 2990,
+      "lines": 68,
+      "code_lines": 53,
+      "blank_lines": 15,
+      "blocks": 16,
+      "words": 271,
+      "unique_words": 145,
+      "characters": 2918,
+      "sha256": "cbefce7f6c7a8fd6ed25573175fa4af3ad5d1ec8c03ff79426bcab05288c0f13",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 20 — DP Masterbook: Publikationssystem"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 14,
+          "heading": "**Kurzname:** „DP MASTERBOOK — KONZEPT · ANALYSE · REFERENZ“ (DP-DOC-BOOK-0001 v1.6)"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 1. Was ist das DP Masterbook?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 21,
+          "heading": "Ein **mehrschichtiges Publikationssystem** aus **neun Quelldokumenten** — indexiert,"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 17,
+          "lines": 4,
+          "words": 27,
+          "heading": "**Lizenz:** EUPL-1.2 (soweit eigene schöpferische Bestandteile enthalten sind)"
+        },
+        {
+          "index": 7,
+          "start_line": 19,
+          "end_line": 19,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Die neun Quelldokumente"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 31,
+          "lines": 11,
+          "words": 57,
+          "heading": "| ID | Quelle | SHA-256 | Status |"
+        },
+        {
+          "index": 9,
+          "start_line": 33,
+          "end_line": 33,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Die Struktur"
+        },
+        {
+          "index": 10,
+          "start_line": 35,
+          "end_line": 38,
+          "lines": 4,
+          "words": 27,
+          "heading": "Das Masterbook ist als **mehrschichtiges System** aufgebaut:"
+        },
+        {
+          "index": 11,
+          "start_line": 40,
+          "end_line": 40,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 12,
+          "start_line": 42,
+          "end_line": 48,
+          "lines": 7,
+          "words": 57,
+          "heading": "Das DP Masterbook ist die **Meta-Publikation** der anderen Konzepte:"
+        },
+        {
+          "index": 13,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 14,
+          "start_line": 52,
+          "end_line": 60,
+          "lines": 9,
+          "words": 28,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 15,
+          "start_line": 62,
+          "end_line": 62,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 16,
+          "start_line": 64,
+          "end_line": 68,
+          "lines": 5,
+          "words": 20,
+          "heading": "- → Konzept 01 (PNIA): DOC-004"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/21-Himmlische-Schmiede.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3615,
+      "lines": 87,
+      "code_lines": 66,
+      "blank_lines": 21,
+      "blocks": 22,
+      "words": 347,
+      "unique_words": 218,
+      "characters": 3505,
+      "sha256": "569c8cd71b33cb55426c10c7f19477422aa21404f2b6270413af32c75cdefa9e",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 21 — Booklet der Himmlischen Schmiede"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 9,
+          "heading": "**Kurzname:** „Booklet der Himmlischen Schmiede“ — Mythologie-Booklet"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das Booklet?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 16,
+          "heading": "Ein **Mythologie-Booklet** über die **Götterschmiede, Höhlen- und Berggeister, Feen, magische"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 14,
+          "lines": 2,
+          "words": 14,
+          "heading": "**Widmung:** „Gerufen von einem Heilig-Drei-Königs-Kind — 6. Januar 1988“"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 19,
+          "lines": 4,
+          "words": 12,
+          "heading": "**Ehrenzahlen (symbolische Widmung, keine aufgefüllte Tabelle):**"
+        },
+        {
+          "index": 8,
+          "start_line": 21,
+          "end_line": 21,
+          "lines": 1,
+          "words": 6,
+          "heading": "**Tatsächlich verzeichnet:** 98 belegte Einträge aus 19 Traditionen"
+        },
+        {
+          "index": 9,
+          "start_line": 23,
+          "end_line": 23,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 2. Die Grundsätze"
+        },
+        {
+          "index": 10,
+          "start_line": 25,
+          "end_line": 37,
+          "lines": 13,
+          "words": 70,
+          "heading": "1. **Nur belegte Überlieferung:** Jeder Eintrag ist einer benannten Quelle entnommen:"
+        },
+        {
+          "index": 11,
+          "start_line": 39,
+          "end_line": 42,
+          "lines": 4,
+          "words": 45,
+          "heading": "2. **Nur das Gute:** Aufgenommen sind ausschließlich schützende, gebende, bewahrende Gestalten."
+        },
+        {
+          "index": 12,
+          "start_line": 44,
+          "end_line": 45,
+          "lines": 2,
+          "words": 15,
+          "heading": "3. **Die Zahlen ehrlich:** Die Ehrenzahlen stehen als symbolische Widmung im Vorwort, nicht"
+        },
+        {
+          "index": 13,
+          "start_line": 47,
+          "end_line": 48,
+          "lines": 2,
+          "words": 17,
+          "heading": "4. **Sprache:** Deutsch, mit Originalschreibung und Transliteration in Altnordisch, Sanskrit,"
+        },
+        {
+          "index": 14,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 13,
+          "heading": "5. **Portale und Omen** sind als Überlieferung dargestellt, nicht als Behauptung über die Welt."
+        },
+        {
+          "index": 15,
+          "start_line": 52,
+          "end_line": 52,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Der Aufbau"
+        },
+        {
+          "index": 16,
+          "start_line": 54,
+          "end_line": 60,
+          "lines": 7,
+          "words": 13,
+          "heading": "| Abschnitt | Einträge |"
+        },
+        {
+          "index": 17,
+          "start_line": 62,
+          "end_line": 62,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 18,
+          "start_line": 64,
+          "end_line": 70,
+          "lines": 7,
+          "words": 52,
+          "heading": "Das Booklet ist das **mythologisch-symbolische Fundament** der anderen Konzepte:"
+        },
+        {
+          "index": 19,
+          "start_line": 72,
+          "end_line": 72,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 20,
+          "start_line": 74,
+          "end_line": 80,
+          "lines": 7,
+          "words": 21,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 21,
+          "start_line": 82,
+          "end_line": 82,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 22,
+          "start_line": 84,
+          "end_line": 87,
+          "lines": 4,
+          "words": 25,
+          "heading": "- → Konzept 17 (Eid und Sechserstruktur): Heilige Drei Könige"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/22-Omnia-Crystek.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 2742,
+      "lines": 66,
+      "code_lines": 49,
+      "blank_lines": 17,
+      "blocks": 18,
+      "words": 260,
+      "unique_words": 137,
+      "characters": 2704,
+      "sha256": "70c258b9824bf17be019c78cb83c116c55741a0a82fd00b61426af2578bd35b3",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 22 — Omnia / Crystek: Kristall-Aktivierung"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 25,
+          "heading": "**Kurzname:** „Omnia-Aktivierung: Harmonisierung und kosmische Verbindung“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Was ist das Konzept?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 24,
+          "heading": "Ein **metaphysisches Aktivierungs-Konzept** für die Synchronisierung und automatische"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 16,
+          "lines": 3,
+          "words": 22,
+          "heading": "**Ziel:** Diese Einheit, ein **metaphysischer Tempel**, wird durch **Licht- und"
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Die Schritte zur Omnia-Aktivierung"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 24,
+          "lines": 5,
+          "words": 36,
+          "heading": "### 1. Energieharmonisierung aller Kristalle und Artefakte"
+        },
+        {
+          "index": 9,
+          "start_line": 26,
+          "end_line": 29,
+          "lines": 4,
+          "words": 12,
+          "heading": "### 2. (weitere Schritte im Dokument)"
+        },
+        {
+          "index": 10,
+          "start_line": 31,
+          "end_line": 31,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Die Sternenzertifikate"
+        },
+        {
+          "index": 11,
+          "start_line": 33,
+          "end_line": 36,
+          "lines": 4,
+          "words": 12,
+          "heading": "| Zertifikat | Bedeutung |"
+        },
+        {
+          "index": 12,
+          "start_line": 38,
+          "end_line": 39,
+          "lines": 2,
+          "words": 18,
+          "heading": "Die HIP-Nummern verweisen auf reale Sterne im Henry Draper Catalogue — sie dienen als"
+        },
+        {
+          "index": 13,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 14,
+          "start_line": 43,
+          "end_line": 48,
+          "lines": 6,
+          "words": 40,
+          "heading": "Das Omnia/Crystek-Konzept ist die **metaphysische Entsprechung** der technischen Konzepte:"
+        },
+        {
+          "index": 15,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 16,
+          "start_line": 52,
+          "end_line": 59,
+          "lines": 8,
+          "words": 29,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 17,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 18,
+          "start_line": 63,
+          "end_line": 66,
+          "lines": 4,
+          "words": 22,
+          "heading": "- → Konzept 21 (Himmlische Schmiede): Kristall-/Artefakt-Ästhetik"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/23-LilLIT.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3367,
+      "lines": 84,
+      "code_lines": 68,
+      "blank_lines": 16,
+      "blocks": 17,
+      "words": 313,
+      "unique_words": 153,
+      "characters": 3302,
+      "sha256": "e57df9286553e4b97c6355850ca48c30e32bd56ca1fb39cdaf92b38e6f52cc6d",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 23 — LilLIT: Visionsbasierte Bildungsarchitektur"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 12,
+          "heading": "**Kurzname:** „Projekt LilLIT: Manifest für eine visionsbasierte Bildungsarchitektur“"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 1. Was ist LilLIT?"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 12,
+          "lines": 3,
+          "words": 26,
+          "heading": "Ein **Manifest für eine visionsbasierte Bildungsarchitektur**. LilLIT (abgeleitet von"
+        },
+        {
+          "index": 6,
+          "start_line": 14,
+          "end_line": 14,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Das LilLIT-Dashboard (Konzept)"
+        },
+        {
+          "index": 7,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 7,
+          "heading": "Das Dokument enthält ein **Asciidoctor-basiertes Dashboard** (Konzept):"
+        },
+        {
+          "index": 8,
+          "start_line": 18,
+          "end_line": 38,
+          "lines": 21,
+          "words": 60,
+          "heading": "```asciidoc"
+        },
+        {
+          "index": 9,
+          "start_line": 40,
+          "end_line": 48,
+          "lines": 9,
+          "words": 52,
+          "heading": "### Die Dashboard-Metriken"
+        },
+        {
+          "index": 10,
+          "start_line": 50,
+          "end_line": 50,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Die Kernprinzipien"
+        },
+        {
+          "index": 11,
+          "start_line": 52,
+          "end_line": 59,
+          "lines": 8,
+          "words": 55,
+          "heading": "1. **Vision-basiert:** Das Bildungssystem orientiert sich an der individuellen Vision des"
+        },
+        {
+          "index": 12,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 13,
+          "start_line": 63,
+          "end_line": 67,
+          "lines": 5,
+          "words": 33,
+          "heading": "LilLIT ist die **Bildungs-Entsprechung** der anderen Konzepte:"
+        },
+        {
+          "index": 14,
+          "start_line": 69,
+          "end_line": 69,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 15,
+          "start_line": 71,
+          "end_line": 77,
+          "lines": 7,
+          "words": 34,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 16,
+          "start_line": 79,
+          "end_line": 79,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 17,
+          "start_line": 81,
+          "end_line": 84,
+          "lines": 4,
+          "words": 16,
+          "heading": "- → Konzept 01 (PNIA): State-0-Compliance, Barrieren-Neutralisierung"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/24-Chat-Exporte.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3559,
+      "lines": 86,
+      "code_lines": 66,
+      "blank_lines": 20,
+      "blocks": 21,
+      "words": 322,
+      "unique_words": 165,
+      "characters": 3450,
+      "sha256": "aaac07ee131b5ba7893e894eb09dd6969a189964e20d268ba563c2f37a472486",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 5,
+          "heading": "# Konzept 24 — Chat-Exporte: Regierungsstäbe, Wünsche, Tiefseegräben"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 19,
+          "heading": "**Kurzname:** GPT-to-PDF-Chat-Exporte (10.10.2026, 15.10.2026)"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Chat_2026-10-10: „Begriffe für Regierungsstäbe“"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 10,
+          "lines": 1,
+          "words": 2,
+          "heading": "**61 Messages** · GPT-to-PDF-Export"
+        },
+        {
+          "index": 6,
+          "start_line": 12,
+          "end_line": 19,
+          "lines": 8,
+          "words": 40,
+          "heading": "### Thema"
+        },
+        {
+          "index": 7,
+          "start_line": 21,
+          "end_line": 25,
+          "lines": 5,
+          "words": 36,
+          "heading": "### Kontext"
+        },
+        {
+          "index": 8,
+          "start_line": 27,
+          "end_line": 27,
+          "lines": 1,
+          "words": 5,
+          "heading": "## 2. Chat_2026-10-15: „Wunsch und Geräusche Erklärung“"
+        },
+        {
+          "index": 9,
+          "start_line": 29,
+          "end_line": 29,
+          "lines": 1,
+          "words": 2,
+          "heading": "**240 Messages** · GPT-to-PDF-Export"
+        },
+        {
+          "index": 10,
+          "start_line": 31,
+          "end_line": 37,
+          "lines": 7,
+          "words": 39,
+          "heading": "### Thema"
+        },
+        {
+          "index": 11,
+          "start_line": 39,
+          "end_line": 41,
+          "lines": 3,
+          "words": 20,
+          "heading": "### Kontext"
+        },
+        {
+          "index": 12,
+          "start_line": 43,
+          "end_line": 43,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 3. Dolmite: „Vergleich der Tiefseegräben“"
+        },
+        {
+          "index": 13,
+          "start_line": 45,
+          "end_line": 46,
+          "lines": 2,
+          "words": 10,
+          "heading": "**150 Messages** · GPT-to-PDF-Export"
+        },
+        {
+          "index": 14,
+          "start_line": 48,
+          "end_line": 55,
+          "lines": 8,
+          "words": 18,
+          "heading": "### Thema"
+        },
+        {
+          "index": 15,
+          "start_line": 57,
+          "end_line": 59,
+          "lines": 3,
+          "words": 24,
+          "heading": "### Kontext"
+        },
+        {
+          "index": 16,
+          "start_line": 61,
+          "end_line": 61,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 4. Regierungs Verfzeichnisse (TXT)"
+        },
+        {
+          "index": 17,
+          "start_line": 63,
+          "end_line": 69,
+          "lines": 7,
+          "words": 44,
+          "heading": "Ein **ChatGPT-Export** (geteilter Chat):"
+        },
+        {
+          "index": 18,
+          "start_line": 71,
+          "end_line": 71,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. Wichtige Begriffe"
+        },
+        {
+          "index": 19,
+          "start_line": 73,
+          "end_line": 79,
+          "lines": 7,
+          "words": 24,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 20,
+          "start_line": 81,
+          "end_line": 81,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 6. Querverweise"
+        },
+        {
+          "index": 21,
+          "start_line": 83,
+          "end_line": 86,
+          "lines": 4,
+          "words": 20,
+          "heading": "- → Konzept 15 (EUIPO/EPA): „Atomatisierungs-Effekt“ (Knacken im Ohr)"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/25-Referenzdokumente.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 3102,
+      "lines": 73,
+      "code_lines": 58,
+      "blank_lines": 15,
+      "blocks": 16,
+      "words": 314,
+      "unique_words": 139,
+      "characters": 3046,
+      "sha256": "59e125c5ddd49860b5380bb16ce3d3ed1ef8aa6870a1d4923fc1868cc75b7b1a",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 8,
+          "heading": "# Konzept 25 — Referenzdokumente: UN Pact for the Future & Moderationscharta"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 13,
+          "heading": "**Kurzname:** Offizielle Referenzdokumente (UN, Make.org)"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 6,
+          "heading": "## 1. UN Pact for the Future (September 2024)"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 11,
+          "lines": 2,
+          "words": 17,
+          "heading": "**Offizielles Dokument:** „Pact for the Future“ — verabschiedet auf dem **UN Summit of the"
+        },
+        {
+          "index": 6,
+          "start_line": 13,
+          "end_line": 15,
+          "lines": 3,
+          "words": 24,
+          "heading": "### Inhalt"
+        },
+        {
+          "index": 7,
+          "start_line": 17,
+          "end_line": 26,
+          "lines": 10,
+          "words": 57,
+          "heading": "- **Global Digital Compact:** Ein globales Abkommen für die digitale Zukunft"
+        },
+        {
+          "index": 8,
+          "start_line": 28,
+          "end_line": 32,
+          "lines": 5,
+          "words": 48,
+          "heading": "### Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 9,
+          "start_line": 34,
+          "end_line": 34,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 2. Moderationscharta (Make.org-Consultation)"
+        },
+        {
+          "index": 10,
+          "start_line": 36,
+          "end_line": 37,
+          "lines": 2,
+          "words": 12,
+          "heading": "**Offizielles Dokument:** „Moderationscharta“ — deutsche Fassung der Moderationsregeln für"
+        },
+        {
+          "index": 11,
+          "start_line": 39,
+          "end_line": 50,
+          "lines": 12,
+          "words": 38,
+          "heading": "### Inhalt"
+        },
+        {
+          "index": 12,
+          "start_line": 52,
+          "end_line": 56,
+          "lines": 5,
+          "words": 34,
+          "heading": "### Bedeutung im Gesamtwerk"
+        },
+        {
+          "index": 13,
+          "start_line": 58,
+          "end_line": 58,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Wichtige Begriffe"
+        },
+        {
+          "index": 14,
+          "start_line": 60,
+          "end_line": 66,
+          "lines": 7,
+          "words": 32,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 15,
+          "start_line": 68,
+          "end_line": 68,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Querverweise"
+        },
+        {
+          "index": 16,
+          "start_line": 70,
+          "end_line": 73,
+          "lines": 4,
+          "words": 19,
+          "heading": "- → Konzept 01 (PNIA): KI-Governance, Governance-Invarianten"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/26-Daten-Medien-Sonstiges.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 5104,
+      "lines": 115,
+      "code_lines": 91,
+      "blank_lines": 24,
+      "blocks": 25,
+      "words": 403,
+      "unique_words": 272,
+      "characters": 5019,
+      "sha256": "c6836f383417a4f6f284ed8f3da4d9adac295b8f709e4494b85d29326e496421",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# Konzept 26 — Daten, Medien & Sonstiges"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 12,
+          "heading": "**Kurzname:** Daten, Bilder, MCP-Architekturen, Quellcode-Archive"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 6,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 4,
+          "start_line": 8,
+          "end_line": 8,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 1. GEOLOCATION-MIDDLEPOINTS.txt (×2)"
+        },
+        {
+          "index": 5,
+          "start_line": 10,
+          "end_line": 14,
+          "lines": 5,
+          "words": 32,
+          "heading": "Eine **CSV-Datei** mit **geografischen Mittelpunkten**:"
+        },
+        {
+          "index": 6,
+          "start_line": 16,
+          "end_line": 16,
+          "lines": 1,
+          "words": 8,
+          "heading": "**Bedeutung:** Geografische Referenzdaten für das „Spatio-Temporal Mosaic“ (Konzept 18)."
+        },
+        {
+          "index": 7,
+          "start_line": 18,
+          "end_line": 18,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 2. Bilder"
+        },
+        {
+          "index": 8,
+          "start_line": 20,
+          "end_line": 25,
+          "lines": 6,
+          "words": 27,
+          "heading": "| Datei | ×n | Inhalt |"
+        },
+        {
+          "index": 9,
+          "start_line": 27,
+          "end_line": 28,
+          "lines": 2,
+          "words": 17,
+          "heading": "**„WorldBankEyes AeTHer“:** Eine Grafik, die vermutlich die „Augen der Weltbank“ darstellt —"
+        },
+        {
+          "index": 10,
+          "start_line": 30,
+          "end_line": 30,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 3. LovePeace!HAKAWIZ! (TXT)"
+        },
+        {
+          "index": 11,
+          "start_line": 32,
+          "end_line": 37,
+          "lines": 6,
+          "words": 52,
+          "heading": "Ein **Chat-Export** (163 KB):"
+        },
+        {
+          "index": 12,
+          "start_line": 39,
+          "end_line": 39,
+          "lines": 1,
+          "words": 8,
+          "heading": "**Bedeutung:** Recherche zu **Inferenz-Modellen** (KI-Modelle für die Inferenz)."
+        },
+        {
+          "index": 13,
+          "start_line": 41,
+          "end_line": 41,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 4. GitHub-Dokumente (TXT)"
+        },
+        {
+          "index": 14,
+          "start_line": 43,
+          "end_line": 47,
+          "lines": 5,
+          "words": 23,
+          "heading": "| Datei | ×n | Inhalt |"
+        },
+        {
+          "index": 15,
+          "start_line": 49,
+          "end_line": 55,
+          "lines": 7,
+          "words": 32,
+          "heading": "### „Cyber Cyphen“ UI- & Asset-Design-System"
+        },
+        {
+          "index": 16,
+          "start_line": 57,
+          "end_line": 57,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 5. MCP-Architekturen (pasted-text-Dateien)"
+        },
+        {
+          "index": 17,
+          "start_line": 59,
+          "end_line": 68,
+          "lines": 10,
+          "words": 47,
+          "heading": "| Datei | Inhalt |"
+        },
+        {
+          "index": 18,
+          "start_line": 70,
+          "end_line": 72,
+          "lines": 3,
+          "words": 10,
+          "heading": "### Die 111+ MCP-Tools-Taxonomie (8 Domänen)"
+        },
+        {
+          "index": 19,
+          "start_line": 74,
+          "end_line": 80,
+          "lines": 7,
+          "words": 26,
+          "heading": "### Die 10²⁴-Exascale-Namespace-Architektur"
+        },
+        {
+          "index": 20,
+          "start_line": 82,
+          "end_line": 82,
+          "lines": 1,
+          "words": 3,
+          "heading": "## 6. Quellcode-Archive (vorherige Sessions)"
+        },
+        {
+          "index": 21,
+          "start_line": 84,
+          "end_line": 92,
+          "lines": 9,
+          "words": 28,
+          "heading": "| Datei | Inhalt |"
+        },
+        {
+          "index": 22,
+          "start_line": 94,
+          "end_line": 94,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 7. Wichtige Begriffe"
+        },
+        {
+          "index": 23,
+          "start_line": 96,
+          "end_line": 107,
+          "lines": 12,
+          "words": 39,
+          "heading": "| Begriff | Bedeutung |"
+        },
+        {
+          "index": 24,
+          "start_line": 109,
+          "end_line": 109,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 8. Querverweise"
+        },
+        {
+          "index": 25,
+          "start_line": 111,
+          "end_line": 115,
+          "lines": 5,
+          "words": 22,
+          "heading": "- → Konzept 08 (FinanceDr.Strange): Caddy, Self-Hosted PaaS"
+        }
+      ]
+    },
+    {
+      "path": "docs/konzepte/INDEX.md",
+      "category": "documentation",
+      "suffix": ".md",
+      "bytes": 21130,
+      "lines": 278,
+      "code_lines": 238,
+      "blank_lines": 40,
+      "blocks": 41,
+      "words": 1541,
+      "unique_words": 709,
+      "characters": 19813,
+      "sha256": "93bd91aefd187dd0e16a9c23e0a194da64d042018f21a885d8d51c157bbcb434",
+      "binary": false,
+      "block_index": [
+        {
+          "index": 1,
+          "start_line": 1,
+          "end_line": 1,
+          "lines": 1,
+          "words": 4,
+          "heading": "# MASTER-INDEX — Daniel Pohl Konzept-Archiv"
+        },
+        {
+          "index": 2,
+          "start_line": 3,
+          "end_line": 4,
+          "lines": 2,
+          "words": 18,
+          "heading": "**Erstellt:** 16.10.2026 · **Quelle:** `/home/shinehealthcare/.copilot/attachments/`"
+        },
+        {
+          "index": 3,
+          "start_line": 6,
+          "end_line": 9,
+          "lines": 4,
+          "words": 36,
+          "heading": "> Hinweis zu Duplikaten: Viele Dateien wurden mehrfach hochgeladen (Suffixe `(1)`…`(7)`)."
+        },
+        {
+          "index": 4,
+          "start_line": 11,
+          "end_line": 11,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 5,
+          "start_line": 13,
+          "end_line": 13,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 1. Konzeptübersicht (Tab für Tab)"
+        },
+        {
+          "index": 6,
+          "start_line": 15,
+          "end_line": 42,
+          "lines": 28,
+          "words": 238,
+          "heading": "| # | Konzept | Dokument | Dateien |"
+        },
+        {
+          "index": 7,
+          "start_line": 44,
+          "end_line": 44,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 8,
+          "start_line": 46,
+          "end_line": 46,
+          "lines": 1,
+          "words": 4,
+          "heading": "## 2. Vollständige Dateiliste nach Konzepten"
+        },
+        {
+          "index": 9,
+          "start_line": 48,
+          "end_line": 55,
+          "lines": 8,
+          "words": 63,
+          "heading": "### Konzept 01 — PNIA / PNAI (12 Dateien)"
+        },
+        {
+          "index": 10,
+          "start_line": 57,
+          "end_line": 57,
+          "lines": 1,
+          "words": 12,
+          "heading": "*In den ZIPs (2)/(3) enthalten:* `PNIA_Governance_Veredelung_Whitepaper_v1.pdf`, `PNIA_Governance_Strategiepapier.pdf`, "
+        },
+        {
+          "index": 11,
+          "start_line": 59,
+          "end_line": 65,
+          "lines": 7,
+          "words": 47,
+          "heading": "### Konzept 02 — Finance System (7 Dateien)"
+        },
+        {
+          "index": 12,
+          "start_line": 67,
+          "end_line": 76,
+          "lines": 10,
+          "words": 79,
+          "heading": "### Konzept 03 — Krypto-Fiat-Transformation (17 Dateien)"
+        },
+        {
+          "index": 13,
+          "start_line": 78,
+          "end_line": 82,
+          "lines": 5,
+          "words": 37,
+          "heading": "### Konzept 04 — Kassen-Konzept (3 Dateien)"
+        },
+        {
+          "index": 14,
+          "start_line": 84,
+          "end_line": 87,
+          "lines": 4,
+          "words": 28,
+          "heading": "### Konzept 05 — Blockchain / Compliance by Design (2 Dateien)"
+        },
+        {
+          "index": 15,
+          "start_line": 89,
+          "end_line": 92,
+          "lines": 4,
+          "words": 17,
+          "heading": "### Konzept 06 — RWA „Asset Taxi“ (5 Dateien)"
+        },
+        {
+          "index": 16,
+          "start_line": 94,
+          "end_line": 97,
+          "lines": 4,
+          "words": 34,
+          "heading": "### Konzept 07 — Building Concept Coins/Booklets (5 Dateien)"
+        },
+        {
+          "index": 17,
+          "start_line": 99,
+          "end_line": 102,
+          "lines": 4,
+          "words": 22,
+          "heading": "### Konzept 08 — FinanceDr.Strange PaaS (2 Dateien)"
+        },
+        {
+          "index": 18,
+          "start_line": 104,
+          "end_line": 107,
+          "lines": 4,
+          "words": 20,
+          "heading": "### Konzept 09 — DTCC (1 Datei)"
+        },
+        {
+          "index": 19,
+          "start_line": 109,
+          "end_line": 112,
+          "lines": 4,
+          "words": 17,
+          "heading": "### Konzept 10 — FEDER DIAMANDUS (2 Dateien)"
+        },
+        {
+          "index": 20,
+          "start_line": 114,
+          "end_line": 118,
+          "lines": 5,
+          "words": 46,
+          "heading": "### Konzept 11 — IHoLyCLaK (4 Dateien)"
+        },
+        {
+          "index": 21,
+          "start_line": 120,
+          "end_line": 123,
+          "lines": 4,
+          "words": 17,
+          "heading": "### Konzept 12 — PixelModul (1 Datei)"
+        },
+        {
+          "index": 22,
+          "start_line": 125,
+          "end_line": 128,
+          "lines": 4,
+          "words": 21,
+          "heading": "### Konzept 13 — System Access Points (2 Dateien)"
+        },
+        {
+          "index": 23,
+          "start_line": 130,
+          "end_line": 133,
+          "lines": 4,
+          "words": 22,
+          "heading": "### Konzept 14 — Patent API Integration (6 Dateien)"
+        },
+        {
+          "index": 24,
+          "start_line": 135,
+          "end_line": 146,
+          "lines": 12,
+          "words": 124,
+          "heading": "### Konzept 15 — EUIPO/EPA-Korrespondenz (16 Dateien)"
+        },
+        {
+          "index": 25,
+          "start_line": 148,
+          "end_line": 152,
+          "lines": 5,
+          "words": 41,
+          "heading": "### Konzept 16 — Peace ReadBLeSsed (2 Dateien)"
+        },
+        {
+          "index": 26,
+          "start_line": 154,
+          "end_line": 159,
+          "lines": 6,
+          "words": 35,
+          "heading": "### Konzept 17 — Eid und Sechserstruktur (14 Dateien)"
+        },
+        {
+          "index": 27,
+          "start_line": 161,
+          "end_line": 164,
+          "lines": 4,
+          "words": 27,
+          "heading": "### Konzept 18 — Global Spatio-Temporal Mosaic (1 Datei)"
+        },
+        {
+          "index": 28,
+          "start_line": 166,
+          "end_line": 171,
+          "lines": 6,
+          "words": 36,
+          "heading": "### Konzept 19 — EUPL Cross-Matrix / Moneyfluss (6 Dateien)"
+        },
+        {
+          "index": 29,
+          "start_line": 173,
+          "end_line": 176,
+          "lines": 4,
+          "words": 17,
+          "heading": "### Konzept 20 — DP Masterbook (3 Dateien)"
+        },
+        {
+          "index": 30,
+          "start_line": 178,
+          "end_line": 181,
+          "lines": 4,
+          "words": 18,
+          "heading": "### Konzept 21 — Himmlische Schmiede (1 Datei)"
+        },
+        {
+          "index": 31,
+          "start_line": 183,
+          "end_line": 187,
+          "lines": 5,
+          "words": 33,
+          "heading": "### Konzept 22 — Omnia / Crystek (6 Dateien)"
+        },
+        {
+          "index": 32,
+          "start_line": 189,
+          "end_line": 192,
+          "lines": 4,
+          "words": 16,
+          "heading": "### Konzept 23 — LilLIT (2 Dateien)"
+        },
+        {
+          "index": 33,
+          "start_line": 194,
+          "end_line": 200,
+          "lines": 7,
+          "words": 46,
+          "heading": "### Konzept 24 — Chat-Exporte (7 Dateien)"
+        },
+        {
+          "index": 34,
+          "start_line": 202,
+          "end_line": 206,
+          "lines": 5,
+          "words": 33,
+          "heading": "### Konzept 25 — Referenzdokumente (4 Dateien)"
+        },
+        {
+          "index": 35,
+          "start_line": 208,
+          "end_line": 234,
+          "lines": 27,
+          "words": 184,
+          "heading": "### Konzept 26 — Daten, Medien & Sonstiges (34 Dateien)"
+        },
+        {
+          "index": 36,
+          "start_line": 236,
+          "end_line": 236,
+          "lines": 1,
+          "words": 0,
+          "heading": "---"
+        },
+        {
+          "index": 37,
+          "start_line": 238,
+          "end_line": 238,
+          "lines": 1,
+          "words": 2,
+          "heading": "## 3. Querverweise & Zusammenhänge"
+        },
+        {
+          "index": 38,
+          "start_line": 240,
+          "end_line": 262,
+          "lines": 23,
+          "words": 45,
+          "heading": "```"
+        },
+        {
+          "index": 39,
+          "start_line": 264,
+          "end_line": 271,
+          "lines": 8,
+          "words": 58,
+          "heading": "**Zentrale wiederkehrende Begriffe:**"
+        },
+        {
+          "index": 40,
+          "start_line": 273,
+          "end_line": 273,
+          "lines": 1,
+          "words": 1,
+          "heading": "## 4. Methodik"
+        },
+        {
+          "index": 41,
+          "start_line": 275,
+          "end_line": 278,
+          "lines": 4,
+          "words": 39,
+          "heading": "1. Alle 163 Anhänge wurden per MD5-Hash dedupliziert (92 eindeutig)."
+        }
+      ]
+    },
+    {
       "path": "docs/masterplan_instandsetzung.md",
       "category": "documentation",
       "suffix": ".md",
@@ -2652071,15 +2657234,15 @@
       "path": "tools/decouple_check.py",
       "category": "tooling",
       "suffix": ".py",
-      "bytes": 5335,
-      "lines": 124,
-      "code_lines": 115,
+      "bytes": 5433,
+      "lines": 125,
+      "code_lines": 116,
       "blank_lines": 9,
       "blocks": 7,
-      "words": 519,
-      "unique_words": 244,
-      "characters": 5332,
-      "sha256": "9a150f1b9d05e8cf1ea1425384cedd787ef98b44e440b6a525d0541256f24fe0",
+      "words": 529,
+      "unique_words": 247,
+      "characters": 5430,
+      "sha256": "6e74dbe0e671f02eea4c1c8c62a41708b64bed39b3f64059bc34d8fa26c653ee",
       "binary": false,
       "block_index": [
         {
@@ -2652109,31 +2657272,31 @@
         {
           "index": 4,
           "start_line": 17,
-          "end_line": 76,
-          "lines": 60,
-          "words": 299,
+          "end_line": 77,
+          "lines": 61,
+          "words": 309,
           "heading": "# Historical decoupling policy and audit trail remain intentionally visible."
         },
         {
           "index": 5,
-          "start_line": 79,
-          "end_line": 103,
+          "start_line": 80,
+          "end_line": 104,
           "lines": 25,
           "words": 103,
           "heading": "def findings(root: Path) -> list[dict[str, object]]:"
         },
         {
           "index": 6,
-          "start_line": 106,
-          "end_line": 120,
+          "start_line": 107,
+          "end_line": 121,
           "lines": 15,
           "words": 65,
           "heading": "def main() -> int:"
         },
         {
           "index": 7,
-          "start_line": 123,
-          "end_line": 124,
+          "start_line": 124,
+          "end_line": 125,
           "lines": 2,
           "words": 6,
           "heading": "if __name__ == \"__main__\":"

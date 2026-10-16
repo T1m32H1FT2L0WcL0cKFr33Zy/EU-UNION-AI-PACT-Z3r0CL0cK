@@ -49,6 +49,7 @@ ALLOWLISTED_DIRS = frozenset(
         "proof_tool/output",  # Generated proof tool reports.
         "archives",  # Archived sibling-repo snapshots (historical records).
         "website",  # Concept-portfolio website (historical record).
+        "docs/konzepte",  # Per-concept documentation of the source material (historical record).
         "src/compliance/open_compliance",  # ISO 20022 / T2S bridge references.
     }
 )
