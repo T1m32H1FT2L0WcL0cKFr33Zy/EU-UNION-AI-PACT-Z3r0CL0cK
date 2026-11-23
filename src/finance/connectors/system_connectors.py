@@ -78,8 +78,13 @@ class MockExchangeConnector(BaseConnector):
         return ConnectorResult(status=ConnectorStatus.OK, data={"version": "1.0.0"})
 
     def send(self, payload: dict[str, Any]) -> ConnectorResult:
-        order_id = payload.get("order_id", "")
-        self._orders[order_id] = payload
+        order_id = str(payload.get("order_id", "")).strip()
+        if not order_id:
+            return ConnectorResult(
+                status=ConnectorStatus.ERROR,
+                error="Missing or empty order_id",
+            )
+        self._orders[order_id] = {**payload, "order_id": order_id, "status": "PLACED"}
         return ConnectorResult(
             status=ConnectorStatus.OK,
             data={"order_id": order_id, "status": "PLACED"},
@@ -108,6 +113,7 @@ class MockExchangeConnector(BaseConnector):
                 status=ConnectorStatus.ERROR,
                 error=f"Order {order_id} not found",
             )
+        order["status"] = "SETTLED"
         return ConnectorResult(
             status=ConnectorStatus.OK,
             data={"order_id": order_id, "status": "SETTLED"},
@@ -145,6 +151,13 @@ class MockBankConnector(BaseConnector):
         return self.receive({"iban": iban})
 
     def transfer(self, source: str, target: str, amount: float) -> ConnectorResult:
+        import math
+
+        if not math.isfinite(amount) or amount <= 0:
+            return ConnectorResult(
+                status=ConnectorStatus.ERROR,
+                error="Transfer amount must be finite and positive",
+            )
         if self._accounts.get(source, 0.0) < amount:
             return ConnectorResult(
                 status=ConnectorStatus.ERROR,
@@ -183,7 +196,11 @@ class MockIdentityConnector(BaseConnector):
         return ConnectorResult(status=ConnectorStatus.OK)
 
     def verify(self, user: User) -> ConnectorResult:
-        return self.receive({"user_id": user.user_id})
+        verified = user.status == "ACTIVE"
+        return ConnectorResult(
+            status=ConnectorStatus.OK,
+            data={"user_id": user.user_id, "verified": verified},
+        )
 
     def authenticate(self, user: User, password_hash: str) -> ConnectorResult:
         from finance.identity_service import authenticate
@@ -259,7 +276,7 @@ class MockAuditConnector(BaseConnector):
     def export(self) -> ConnectorResult:
         return ConnectorResult(
             status=ConnectorStatus.OK,
-            data={"events": self._events},
+            data={"events": list(self._events)},
         )
 
 

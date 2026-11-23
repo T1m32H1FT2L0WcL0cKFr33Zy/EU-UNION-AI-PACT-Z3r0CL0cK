@@ -58,7 +58,7 @@ PARTNER_REGISTRY: tuple[Partner, ...] = (
         "Docker Hub",
         "container_registry",
         ("images",),
-        ("dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs",),
+        ("DOCKER_HUB_TOKEN",),
     ),
     Partner("anthropic", "Anthropic", "ai", ("reasoning",), ("ANTHROPIC_API_KEY",)),
     Partner(

@@ -13,6 +13,7 @@ transfer, generate POS QR, confirm POS payment, withdraw.
 
 from __future__ import annotations
 
+import math
 from collections.abc import Mapping
 
 from finance import payment_engine
@@ -81,7 +82,7 @@ def confirm_pos_payment(
         raise ValueError("Invalid POS QR payload")
     merchant_wallet_id, amount_str, currency = parts
     amount = float(amount_str)
-    if amount <= 0:
+    if not math.isfinite(amount) or amount <= 0:
         raise ValueError("QR amount must be positive")
 
     payment = payment_engine.create_payment(

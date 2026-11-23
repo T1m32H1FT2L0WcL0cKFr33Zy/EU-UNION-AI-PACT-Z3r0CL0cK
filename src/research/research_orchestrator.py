@@ -17,11 +17,13 @@ Orchestrates the Deep-Research-Workflow:
 The orchestrator never extracts browser cookies or session data.
 """
 
+import re
 import subprocess
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-from compliance.compliance_engine import ComplianceEngine, ComplianceResult
+from compliance.compliance_engine import ComplianceEngine, ComplianceResult, ComplianceStatus
 
 
 @dataclass
@@ -44,7 +46,8 @@ class ResearchOrchestrator:
         if not fetcher.exists():
             raise FileNotFoundError("transcript_fetcher.py nicht gefunden.")
         result = subprocess.run(
-            ["python3", str(fetcher), video_url, output_path],
+            [sys.executable, str(fetcher), video_url, output_path],
+            cwd=self.project_root,
             capture_output=True,
             text=True,
             check=True,
@@ -54,13 +57,22 @@ class ResearchOrchestrator:
             raise RuntimeError(result.stdout)
         return output_path
 
+    @staticmethod
+    def _semantic_harden(text: str) -> str:
+        """Strip ASCII control chars (except whitespace) and normalize line endings."""
+        cleaned = text.replace("\r\n", "\n").replace("\r", "\n")
+        return re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]", "", cleaned)
+
     def analyze(self, transcript_path: str, source_url: str) -> ResearchResult:
-        """Prüft Transkript auf Compliance und Sicherheit."""
-        text = Path(transcript_path).read_text(encoding="utf-8")
+        """Prüft Transkript nach semantischem Hardening auf Compliance und Sicherheit."""
+        target = Path(transcript_path)
+        if not target.is_file():
+            raise FileNotFoundError(f"Transkript-Datei nicht gefunden: {transcript_path}")
+        text = self._semantic_harden(target.read_text(encoding="utf-8"))
         engine = ComplianceEngine(source_url=source_url)
         compliance_result = engine.check(text)
 
-        integrated = compliance_result.status == "GREEN"
+        integrated = compliance_result.status == ComplianceStatus.GREEN
 
         return ResearchResult(
             source_url=source_url,

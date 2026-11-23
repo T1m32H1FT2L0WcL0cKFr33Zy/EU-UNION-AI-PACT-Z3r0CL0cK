@@ -54,9 +54,23 @@ class AuditTable:
         return row
 
     def audit_guard(self) -> dict[str, object]:
-        """Return an integrity summary of the audit chain."""
+        """Verify every hash and previous_hash link in the audit chain."""
+        expected_prev = ""
+        verified = True
+        for row in self.rows:
+            payload = row.get("payload")
+            prev = row.get("previous_hash")
+            recorded_hash = row.get("hash")
+            if not isinstance(payload, dict) or prev != expected_prev:
+                verified = False
+                break
+            expected_hash = self._hash(payload, expected_prev)
+            if recorded_hash != expected_hash:
+                verified = False
+                break
+            expected_prev = expected_hash
         return {
             "row_count": len(self.rows),
             "last_hash": self.rows[-1]["hash"] if self.rows else "",
-            "verified": True,
+            "verified": verified,
         }

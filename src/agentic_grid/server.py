@@ -14,9 +14,11 @@ python -m agentic_grid serve --port 8090    # FastAPI: POST /chat, GET /tools, G
 from __future__ import annotations
 
 import asyncio
+import hmac
+import os
 import sys
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel
 
 from agentic_grid.assistant import Assistant
@@ -58,16 +60,26 @@ def create_app(assistant: Assistant | None = None) -> FastAPI:
         except KeyError as exc:
             raise HTTPException(404, f"unknown tool {tool_id}") from exc
 
+    def _require_grid_auth(request: Request) -> None:
+        expected = os.getenv("AGENTIC_GRID_API_TOKEN", "").strip()
+        if not expected:
+            return
+        auth = request.headers.get("Authorization", "").strip()
+        if not auth.startswith("Bearer ") or not hmac.compare_digest(auth[7:].strip(), expected):
+            raise HTTPException(401, "Bearer token required")
+
     @app.post("/verify/{tool_id}")
-    async def verify(tool_id: str) -> dict[str, object]:
+    async def verify(tool_id: str, request: Request) -> dict[str, object]:
+        _require_grid_auth(request)
         try:
             return await bot.tools.call("verify_tool", {"tool_id": tool_id})
         except KeyError as exc:
             raise HTTPException(404, f"unknown tool {tool_id}") from exc
 
     @app.post("/chat", response_model=ChatResponse)
-    async def chat(req: ChatRequest) -> ChatResponse:
-        turn = await bot.ask(req.message)
+    async def chat(req: ChatRequest, request: Request) -> ChatResponse:
+        _require_grid_auth(request)
+        turn = await bot.router.reply([], req.message)
         return ChatResponse(mode=bot.mode, reply=turn.content, evidence=turn.evidence)
 
     return app

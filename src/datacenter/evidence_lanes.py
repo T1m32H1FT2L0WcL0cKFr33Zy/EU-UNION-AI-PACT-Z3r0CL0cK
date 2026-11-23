@@ -158,6 +158,8 @@ class EvidenceLanes:
             )
             return True
 
+        if assertion.assertion_id in self._true_lane:
+            del self._true_lane[assertion.assertion_id]
         self._trace(
             "evidence_only",
             assertion.assertion_id,

@@ -75,8 +75,14 @@ class SourcePolicy:
 
     def classify(self, url: str) -> SourceKind | None:
         """Classify a repository URL into a source kind or ``None``."""
-        host = url.split("/")[2].lower() if "://" in url else ""
-        host = host.split(":")[0]
+        from urllib.parse import urlparse
+
+        parsed = urlparse(url)
+        if parsed.username or parsed.password:
+            return None
+        host = (parsed.hostname or "").lower()
+        if not host:
+            return None
         for kind, hosts in self.allowed_hosts.items():
             if host in hosts:
                 return kind

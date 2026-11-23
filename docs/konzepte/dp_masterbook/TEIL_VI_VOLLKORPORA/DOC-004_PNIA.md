@@ -1,0 +1,127 @@
+# DOC-004 — PNIA-Korpus
+
+**Erwarteter Umfang:** 259 Dateien · **Verfügbar:** 115 Dateien
+**Umfang (verfügbar):** 49,113 Wörter · ~140.3 Seiten
+> **Hinweis:** Das Original-Konzept (DOC-004) nennt 259 Dateien. Im Repository-Archiv sind 115 Dateien verfügbar (pnia-governance-catalog, pnia-infra, pnia-papers). Das **vollständige PNIA-Korpus (259 Dateien)** liegt im Rota-Vatican-Korpus (DOC-005) im Bereich `01_PNIA_Concept` — siehe Teil VI.B.
+
+## Datei-Index
+
+| # | Datei | Typ | ~Seiten | Wörter |
+|---|-------|-----|---------|--------|
+| 1 | pnia-infra/docs/protocol.md | md | ~63.9 | 22,369 |
+| 2 | pnia-papers/pasted-1782533733412.md | md | ~4.9 | 1,698 |
+| 3 | pnia-governance-catalog/catalog.json | json | ~3.6 | 1,277 |
+| 4 | pnia-papers/01_Architektur_Paper.html | html | ~2.8 | 989 |
+| 5 | pnia-papers/PNIA_Paper_Set/01_Architektur_Paper.html | html | ~2.8 | 989 |
+| 6 | pnia-papers/PNIA_Paper_Set/02_One_Paper.html | html | ~2.4 | 835 |
+| 7 | pnia-papers/pnai-system/pnai/static/index.html | html | ~2.4 | 832 |
+| 8 | pnia-papers/PNIA_Paper_Set/09_Tools_URLs_Paper.html | html | ~2.1 | 739 |
+| 9 | pnia-papers/06_Technisches_Paper.html | html | ~2.1 | 722 |
+| 10 | pnia-papers/PNIA_Paper_Set/06_Technisches_Paper.html | html | ~2.1 | 722 |
+| 11 | pnia-papers/04_API_Connector_Paper.html | html | ~2.0 | 707 |
+| 12 | pnia-papers/PNIA_Paper_Set/04_API_Connector_Paper.html | html | ~2.0 | 707 |
+| 13 | pnia-papers/05_Install_Architektur_Paper.html | html | ~2.0 | 693 |
+| 14 | pnia-papers/PNIA_Paper_Set/05_Install_Architektur_Paper.html | html | ~2.0 | 693 |
+| 15 | pnia-infra/README.md | md | ~2.0 | 691 |
+| 16 | pnia-papers/08_Visions_Paper.html | html | ~2.0 | 689 |
+| 17 | pnia-papers/PNIA_Paper_Set/08_Visions_Paper.html | html | ~2.0 | 689 |
+| 18 | pnia-papers/PNIA_Paper_Set/03_Themen_Aspekte_Paper.html | html | ~1.9 | 669 |
+| 19 | pnia-papers/pnai-system/pnai/engine/pixel.py | py | ~1.8 | 638 |
+| 20 | pnia-papers/07_Charts_Graphen_Paper.html | html | ~1.7 | 592 |
+| 21 | pnia-papers/PNIA_Paper_Set/07_Charts_Graphen_Paper.html | html | ~1.7 | 592 |
+| 22 | pnia-papers/PNIA_Paper_Set/index.html | html | ~1.5 | 524 |
+| 23 | pnia-infra/docs/LOCAL_DEV.md | md | ~1.4 | 479 |
+| 24 | pnia-governance-catalog/catalog.csv | csv | ~1.3 | 465 |
+| 25 | pnia-papers/pnai-system/pnai/engine/valuation.py | py | ~1.1 | 389 |
+| 26 | pnia-infra/00-core/lib/validate_dag.py | py | ~1.1 | 371 |
+| 27 | pnia-papers/pnai-system/README.md | md | ~1.0 | 355 |
+| 28 | pnia-papers/pnai-system/pnai/integrations/chain.py | py | ~0.9 | 328 |
+| 29 | pnia-papers/pnai-system/pnai/integrations/settlement.py | py | ~0.8 | 269 |
+| 30 | pnia-papers/pnai-system/pnai/integrations/stream.py | py | ~0.8 | 268 |
+| 31 | pnia-infra/06-orchestrator/pnia_orchestrator.v2.py | py | ~0.8 | 263 |
+| 32 | pnia-infra/README.v2.md | md | ~0.7 | 247 |
+| 33 | pnia-governance-catalog/deploy_service.sh | sh | ~0.7 | 246 |
+| 34 | pnia-papers/pnai-system/pnai/api/app.py | py | ~0.7 | 238 |
+| 35 | pnia-papers/pnai-system/pnai/engine/orchestrator.py | py | ~0.7 | 238 |
+| 36 | pnia-governance-catalog/ETHOS_UPP.md | md | ~0.7 | 234 |
+| 37 | pnia-infra/00-core/lib/parallel.sh | sh | ~0.6 | 212 |
+| 38 | pnia-papers/pnai-system/pnai/integrations/multichain.py | py | ~0.6 | 207 |
+| 39 | pnia-papers/pnai-system/tests/test_engine.py | py | ~0.6 | 206 |
+| 40 | pnia-infra/tests/run_e2e.sh | sh | ~0.6 | 202 |
+| 41 | pnia-infra/06-orchestrator/pnia_orchestrator.py | py | ~0.6 | 193 |
+| 42 | pnia-infra/07-gpp-protocol/gpp-interface.yaml | yaml | ~0.5 | 186 |
+| 43 | pnia-governance-catalog/README.md | md | ~0.5 | 185 |
+| 44 | pnia-infra/01-registry/deploy_service.sh | sh | ~0.5 | 185 |
+| 45 | pnia-infra/api/openapi.yaml | yaml | ~0.5 | 172 |
+| 46 | pnia-papers/pnai-system/pnai/integrations/defi.py | py | ~0.5 | 162 |
+| 47 | pnia-governance-catalog/GOVERNANCE_MANIFEST.md | md | ~0.4 | 157 |
+| 48 | pnia-governance-catalog/RELIGIOUS_SOURCES.md | md | ~0.4 | 154 |
+| 49 | pnia-infra/02-scale-1000/gen_pnia_resources.sh | sh | ~0.4 | 153 |
+| 50 | pnia-papers/pnai-system/pnai/integrations/base.py | py | ~0.4 | 152 |
+| 51 | pnia-infra/01-registry/deploy_service.v2.sh | sh | ~0.4 | 146 |
+| 52 | pnia-infra/06-orchestrator/orchestrator.q | q | ~0.4 | 144 |
+| 53 | pnia-infra/10-genesis/deploy_genesis.sh | sh | ~0.4 | 142 |
+| 54 | pnia-infra/04-gateway/configure_gateway.sh | sh | ~0.4 | 134 |
+| 55 | pnia-infra/06-orchestrator/self_report.q | q | ~0.4 | 134 |
+| 56 | pnia-infra/07-gpp-protocol/doi_ingest_broker.py | py | ~0.4 | 131 |
+| 57 | pnia-papers/pnai-system/pnai/integrations/crypto.py | py | ~0.4 | 126 |
+| 58 | pnia-infra/00-core/contract.md | md | ~0.3 | 119 |
+| 59 | pnia-infra/ci/github/deploy.yml | yml | ~0.3 | 119 |
+| 60 | pnia-papers/pnai-system/pnai/integrations/cache.py | py | ~0.3 | 117 |
+| 61 | pnia-papers/pnai-system/pnai/integrations/fx.py | py | ~0.3 | 107 |
+| 62 | pnia-infra/05-cloudflare/worker.js | js | ~0.3 | 98 |
+| 63 | pnia-infra/04-gateway/generate_credentials.sh | sh | ~0.3 | 96 |
+| 64 | pnia-papers/pnai-system/pnai/integrations/market.py | py | ~0.3 | 94 |
+| 65 | pnia-infra/03-service-mesh/gen_virtual_services.sh | sh | ~0.3 | 88 |
+| 66 | pnia-infra/00-core/lib/log.sh | sh | ~0.2 | 87 |
+| 67 | pnia-infra/00-core/lib/validate.sh | sh | ~0.2 | 86 |
+| 68 | pnia-infra/ci/gitlab/gitlab-ci.yml | yml | ~0.2 | 77 |
+| 69 | pnia-infra/07-gpp-protocol/gpp-state-sync.yaml | yaml | ~0.2 | 74 |
+| 70 | pnia-infra/api/connectors/README.md | md | ~0.2 | 74 |
+| 71 | pnia-infra/03-service-mesh/pnia_service.yaml | yaml | ~0.2 | 69 |
+| 72 | pnia-papers/pnai-system/pnai/integrations/sentiment.py | py | ~0.2 | 69 |
+| 73 | pnia-infra/07-gpp-protocol/compute-audit-manifest.yaml | yaml | ~0.2 | 68 |
+| 74 | pnia-infra/docker-compose.yml | yml | ~0.2 | 64 |
+| 75 | pnia-infra/07-gpp-protocol/gpp-live-tick-manifest.yaml | yaml | ~0.2 | 62 |
+| 76 | pnia-infra/tests/mock_deploy.sh | sh | ~0.2 | 59 |
+| 77 | pnia-papers/pnai-system/pnai/cli.py | py | ~0.2 | 59 |
+| 78 | pnia-infra/06-orchestrator/lint_pnia.sh | sh | ~0.2 | 53 |
+| 79 | pnia-infra/07-gpp-protocol/gpp-manifest.yaml | yaml | ~0.2 | 53 |
+| 80 | pnia-infra/10-genesis/certbot.sh | sh | ~0.1 | 52 |
+| 81 | pnia-infra/04-gateway/kong_key_import_example.sh | sh | ~0.1 | 49 |
+| 82 | pnia-infra/01-registry/docker-compose.yml | yml | ~0.1 | 39 |
+| 83 | pnia-infra/01-registry/registry.csv | csv | ~0.1 | 34 |
+| 84 | pnia-infra/api/connectors/gitlab.sh | sh | ~0.1 | 33 |
+| 85 | pnia-infra/api/connectors/github.sh | sh | ~0.1 | 29 |
+| 86 | pnia-infra/api/connectors/gpp.sh | sh | ~0.1 | 29 |
+| 87 | pnia-infra/api/connectors/datacite.sh | sh | ~0.1 | 27 |
+| 88 | pnia-infra/api/connectors/cloudflare.sh | sh | ~0.1 | 25 |
+| 89 | pnia-infra/api/connectors/kong.sh | sh | ~0.0 | 16 |
+| 90 | pnia-papers/pnai-system/pnai/__init__.py | py | ~0.0 | 14 |
+| 91 | pnia-papers/pnai-system/pnai/integrations/__init__.py | py | ~0.0 | 11 |
+| 92 | pnia-papers/pnai-system/pnai/engine/__init__.py | py | ~0.0 | 8 |
+| 93 | pnia-infra/00-core/registry.csv | csv | ~0.0 | 6 |
+| 94 | pnia-papers/pnai-system/requirements.txt | txt | ~0.0 | 6 |
+| 95 | pnia-infra/tests/fixtures/registry.csv | csv | ~0.0 | 5 |
+| 96 | pnia-papers/pnai-system/pnai/api/__init__.py | py | ~0.0 | 5 |
+| 97 | pnia-governance-catalog/registry.csv | csv | ~0.0 | 4 |
+| 98 | pnia-governance-catalog/MANIFEST.sha256 | sha256 | ~0.0 | 0 |
+| 99 | pnia-infra/Makefile | — | ~0.0 | 0 |
+| 100 | pnia-infra/00-core/ids.env.template | template | ~0.0 | 0 |
+| 101 | pnia-infra/08-gpp-node/interceptor.go | go | ~0.0 | 0 |
+| 102 | pnia-infra/08-gpp-node/cmd/gpp-node/main.go | go | ~0.0 | 0 |
+| 103 | pnia-infra/08-gpp-node/pkg/shower/validator.go | go | ~0.0 | 0 |
+| 104 | pnia-infra/08-gpp-node/proto/gpp.proto | proto | ~0.0 | 0 |
+| 105 | pnia-infra/08-gpp-node/proto/gpp_bridge.proto | proto | ~0.0 | 0 |
+| 106 | pnia-infra/09-first-state/connect.go | go | ~0.0 | 0 |
+| 107 | pnia-infra/09-first-state/core_daemon.go | go | ~0.0 | 0 |
+| 108 | pnia-infra/09-first-state/protocol_handler.go | go | ~0.0 | 0 |
+| 109 | pnia-infra/10-genesis/nginx-final.conf | conf | ~0.0 | 0 |
+| 110 | pnia-infra/10-genesis/nginx-initial.conf | conf | ~0.0 | 0 |
+| 111 | pnia-papers/PNIA_Paper_Set.zip | zip | ~0.0 | 0 |
+| 112 | pnia-papers/pnai-system.zip | zip | ~0.0 | 0 |
+| 113 | pnia-papers/pnai-system/.env.example | example | ~0.0 | 0 |
+| 114 | pnia-papers/pnai-system/.gitignore | gitignore | ~0.0 | 0 |
+| 115 | pnia-papers/pnai-system/tests/__init__.py | py | ~0.0 | 0 |
+
+**Gesamt:** 115 Dateien · 49,113 Wörter · ~140.3 Seiten

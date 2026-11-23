@@ -33,9 +33,22 @@ class DiscoveryResult:
 
 
 async def verify_repo(url: str) -> DiscoveryResult:
+    from urllib.parse import urlparse
+
     started = time.monotonic()
+    parsed = urlparse(url.strip())
+    if parsed.scheme not in ("https", "http") or not parsed.netloc or url.strip().startswith("-"):
+        return DiscoveryResult(
+            url=url,
+            exists=False,
+            head_sha="",
+            default_branch="",
+            exit_code=2,
+            duration_s=0.0,
+            stderr="Invalid repository URL: only http(s) URLs are permitted",
+        )
     code, out, err, dur = await run_command(
-        ["git", "ls-remote", "--exit-code", "--symref", url, "HEAD"],
+        ["git", "ls-remote", "--exit-code", "--symref", "--", url.strip(), "HEAD"],
         timeout=90,
         env={"GIT_TERMINAL_PROMPT": "0"},
     )

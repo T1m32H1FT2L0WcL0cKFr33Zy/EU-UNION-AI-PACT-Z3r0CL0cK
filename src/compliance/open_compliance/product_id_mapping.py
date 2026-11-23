@@ -54,7 +54,7 @@ class IDStandard(str, Enum):
 
 _ISIN_RE = re.compile(r"^[A-Z]{2}[A-Z0-9]{9}[0-9]$")  # 12 Zeichen, Checkziffer
 _LEI_RE = re.compile(r"^[A-Z0-9]{18}[0-9]{2}$")  # 20 Zeichen
-_FIGI_RE = re.compile(r"^BBG[0-9A-Z]{15}$")  # BBG + 15 Zeichen
+_FIGI_RE = re.compile(r"^BBG[0-9A-Z]{9}$")  # Standard 12-char OpenFIGI (BBG + 9 chars)
 _ERC_ADDRESS_RE = re.compile(r"^0x[0-9a-fA-F]{40}$")
 _UETR_RE = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$")
 

@@ -12,12 +12,14 @@ from __future__ import annotations
 import hmac
 import html
 import os
+import time
+from collections import defaultdict, deque
 from dataclasses import asdict
 from functools import lru_cache
 from typing import Annotated, Any
 
 import httpx
-from fastapi import APIRouter, Depends, Header, HTTPException, Query, Response
+from fastapi import APIRouter, Depends, Header, HTTPException, Query, Request, Response
 from fastapi.responses import HTMLResponse
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, Field
@@ -26,6 +28,20 @@ from finance.open_banking_platform import OpenBankingPlatform, Principal, Role
 
 router = APIRouter(prefix="/open-banking", tags=["Open Banking"])
 security = HTTPBearer(auto_error=False)
+_AUTH_RATE_BUCKETS: dict[str, deque[float]] = defaultdict(deque)
+
+
+def _enforce_auth_rate_limit(req: Request) -> None:
+    limit = max(1, int(os.getenv("FINANCE_AUTH_RATE_LIMIT", "20")))
+    window = max(1, int(os.getenv("FINANCE_AUTH_RATE_WINDOW_SECONDS", "60")))
+    client = req.client.host if req.client else "unknown"
+    now = time.monotonic()
+    bucket = _AUTH_RATE_BUCKETS[client]
+    while bucket and now - bucket[0] > window:
+        bucket.popleft()
+    if len(bucket) >= limit:
+        raise HTTPException(status_code=429, detail="Zu viele Token-Anfragen")
+    bucket.append(now)
 
 
 class TokenRequest(BaseModel):
@@ -109,9 +125,11 @@ def metrics(platform: Annotated[OpenBankingPlatform, Depends(get_platform)]) -> 
 @router.post("/auth/token")
 def create_token(
     payload: TokenRequest,
+    req: Request,
     platform: Annotated[OpenBankingPlatform, Depends(get_platform)],
     bootstrap_token: Annotated[str | None, Header(alias="X-Bootstrap-Token")] = None,
 ) -> dict[str, Any]:
+    _enforce_auth_rate_limit(req)
     expected = os.getenv("FINANCE_RBAC_BOOTSTRAP_TOKEN")
     if not expected or not bootstrap_token or not hmac.compare_digest(expected, bootstrap_token):
         raise HTTPException(status_code=403, detail="Bootstrap-Token ungültig oder deaktiviert")

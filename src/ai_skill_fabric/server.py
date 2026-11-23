@@ -47,7 +47,7 @@ def database():
 
 
 def init_database() -> None:
-    ROOT.mkdir(parents=True, exist_ok=True)
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     con = database()
     con.executescript(
         """
@@ -226,13 +226,27 @@ class API(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    MAX_BODY_BYTES = 1_048_576
+
     def authorized(self) -> bool:
-        return bool(TOKEN) and self.headers.get("Authorization", "") == f"Bearer {TOKEN}"
+        import hmac
+
+        expected = f"Bearer {TOKEN}"
+        return bool(TOKEN) and hmac.compare_digest(self.headers.get("Authorization", ""), expected)
 
     def json_body(self) -> dict:
-        length = int(self.headers.get("Content-Length", "0"))
+        raw_len = self.headers.get("Content-Length", "0")
+        try:
+            length = int(raw_len)
+        except ValueError as exc:
+            raise ValueError("Invalid Content-Length header") from exc
+        if length < 0 or length > self.MAX_BODY_BYTES:
+            raise ValueError("Payload size out of allowed bounds")
         raw = self.rfile.read(length) if length else b"{}"
-        return json.loads(raw.decode("utf-8"))
+        parsed = json.loads(raw.decode("utf-8"))
+        if not isinstance(parsed, dict):
+            raise ValueError("JSON body must be an object")
+        return parsed
 
     def do_GET(self):
         if self.path == "/health":

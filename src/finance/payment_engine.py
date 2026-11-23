@@ -13,6 +13,7 @@ settle and reverse payments.
 
 from __future__ import annotations
 
+import math
 from dataclasses import replace
 from datetime import datetime
 from typing import TYPE_CHECKING
@@ -34,7 +35,7 @@ def create_payment(
     reference: str = "",
 ) -> Payment:
     """Create a new payment in CREATED status."""
-    if amount <= 0:
+    if not math.isfinite(amount) or amount <= 0:
         raise ValueError("amount must be positive")
     return Payment(
         payment_id=payment_id,
@@ -53,10 +54,14 @@ def route_payment(payment: Payment, wallets: Mapping[str, Wallet]) -> Payment:
     target_wallet = wallets.get(payment.target)
     if source_wallet is None or target_wallet is None:
         raise ValueError("Source or target wallet not found")
-    if payment.amount <= 0:
+    if not math.isfinite(payment.amount) or payment.amount <= 0:
         raise ValueError("amount must be positive")
     if source_wallet.status != WalletStatus.ACTIVE:
         raise ValueError("Source wallet is not active")
+    if target_wallet.status != WalletStatus.ACTIVE:
+        raise ValueError("Target wallet is not active")
+    if source_wallet.currency != payment.currency or target_wallet.currency != payment.currency:
+        raise ValueError("Wallet currency mismatch")
     if source_wallet.balance < payment.amount:
         raise ValueError("Insufficient balance in source wallet")
     return replace(payment, status=PaymentStatus.VALIDATED)
@@ -75,8 +80,12 @@ def settle_payment(payment: Payment, wallets: Mapping[str, Wallet]) -> Payment:
     target_wallet = wallets.get(payment.target)
     if source_wallet is None or target_wallet is None:
         raise ValueError("Source or target wallet not found")
-    if payment.amount <= 0:
+    if not math.isfinite(payment.amount) or payment.amount <= 0:
         raise ValueError("amount must be positive")
+    if source_wallet.status != WalletStatus.ACTIVE or target_wallet.status != WalletStatus.ACTIVE:
+        raise ValueError("Source or target wallet is not active")
+    if source_wallet.currency != payment.currency or target_wallet.currency != payment.currency:
+        raise ValueError("Wallet currency mismatch")
     if source_wallet.balance < payment.amount:
         raise ValueError("Insufficient balance in source wallet")
 

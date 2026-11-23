@@ -127,8 +127,8 @@ class UniversalComplianceTrustEngine:
                     "cross-border transaction. Route via Wholesale CBDC."
                 )
 
-        # Regel C: FINOS DRR / US Sanctions & Travel Rule Check
-        if ctx.target_jurisdiction.startswith("US"):
+        # Regel C: FINOS DRR / US Sanctions & Travel Rule Check (inbound & outbound US)
+        if ctx.target_jurisdiction.startswith("US") or ctx.source_jurisdiction.startswith("US"):
             applied_rules.append(JurisdictionRule.US_TRAVEL_RULE.value)
             if not self._verify_travel_rule_payload(ctx.receiver_vc_hash):
                 return _reject("FinCEN Travel Rule: Beneficiary information missing or invalid.")

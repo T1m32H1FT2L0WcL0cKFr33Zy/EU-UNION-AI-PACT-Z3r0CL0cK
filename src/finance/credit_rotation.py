@@ -147,18 +147,21 @@ class RotationSimulator:
             interest_total += sum(line.accrue() for line in self.lines)
             bills_unpaid += self.monthly_bills_eur
             cash = self.external_income_eur
+            if cash > 0 and bills_unpaid > 0:
+                paid_from_cash = min(bills_unpaid, cash)
+                bills_unpaid -= paid_from_cash
+                cash -= paid_from_cash
             # Rotating liquidity: draw the next available line to cover
-            # bills and settle the oldest outstanding line.
+            # remaining bills and settle the oldest outstanding line.
             for line in self.lines:
                 if bills_unpaid <= 0 and cash <= 0:
                     break
-                needed = bills_unpaid + max(0.0, -cash)
-                if needed <= 0:
-                    break
-                advanced = line.draw(needed)
-                fees_total += line.draw_fee_eur if advanced > 0 else 0.0
-                cash += advanced
-                paid = min(bills_unpaid, cash)
+                needed = max(0.0, bills_unpaid - max(0.0, cash))
+                if needed > 0:
+                    advanced = line.draw(needed)
+                    fees_total += line.draw_fee_eur if advanced > 0 else 0.0
+                    cash += advanced
+                paid = min(bills_unpaid, max(0.0, cash))
                 bills_unpaid -= paid
                 cash -= paid
                 # Settle the oldest still-balance line with leftovers.

@@ -650,13 +650,12 @@ class OAuthConnectionService:
             "state": state,
         }
 
-    def store_connection(
+    def _persist_connection(
         self,
-        state: str,
+        pending: dict[str, Any],
         access_token: str,
         account_reference: str,
     ) -> dict[str, str]:
-        pending = self.pending.pop(state)
         connection_id = secrets.token_hex(12)
         context = f"{pending['subject']}:{connection_id}"
         self.connections[connection_id] = {
@@ -672,12 +671,20 @@ class OAuthConnectionService:
             "status": "connected",
         }
 
+    def store_connection(
+        self,
+        state: str,
+        access_token: str,
+        account_reference: str,
+    ) -> dict[str, str]:
+        pending = self.pending.pop(state)
+        return self._persist_connection(pending, access_token, account_reference)
+
     async def complete(self, state: str, code: str) -> dict[str, str]:
-        pending = self.pending.get(state)
+        pending = self.pending.pop(state, None)
         if pending is None:
             raise KeyError(state)
         if int(time.time()) - int(pending["created_at"]) > 600:
-            self.pending.pop(state, None)
             raise ValueError("OAuth-Status ist abgelaufen")
         provider = self.providers[pending["provider_id"]]
         token_request = {
@@ -708,7 +715,7 @@ class OAuthConnectionService:
             or token_payload.get("resource_id")
             or f"{pending['provider_id']}:{pending['subject']}"
         )
-        return self.store_connection(state, access_token, account_reference)
+        return self._persist_connection(pending, access_token, account_reference)
 
 
 class RiskEngine:

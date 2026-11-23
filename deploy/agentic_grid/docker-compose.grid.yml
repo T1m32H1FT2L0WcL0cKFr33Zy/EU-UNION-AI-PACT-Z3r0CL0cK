@@ -18,7 +18,7 @@ services:
     image: dokploy/dokploy:latest
     restart: unless-stopped
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3000:3000"
     volumes:
       - dokploy:/etc/dokploy
       - /var/run/docker.sock:/var/run/docker.sock

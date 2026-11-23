@@ -33,16 +33,30 @@ def send(method: str, path: str, payload: dict | None = None) -> dict:
         headers["Content-Type"] = "application/json"
     request = urllib.request.Request(BASE + path, headers=headers, data=data, method=method)
     try:
-        with urllib.request.urlopen(request) as response:
+        with urllib.request.urlopen(request, timeout=30) as response:
             body = json.loads(response.read().decode())
             return {"status": response.status, "body": body}
     except HTTPError as exc:
-        return {"status": exc.code, "body": json.loads(exc.read().decode())}
+        raw = exc.read().decode(errors="replace")
+        try:
+            err_body = json.loads(raw)
+        except json.JSONDecodeError:
+            err_body = {"error": raw}
+        return {"status": exc.code, "body": err_body}
 
 
-def handle(req: dict) -> dict:
+def handle(req: dict) -> dict | None:
+    if not isinstance(req, dict):
+        return {
+            "jsonrpc": "2.0",
+            "id": None,
+            "error": {"code": -32600, "message": "Invalid Request"},
+        }
+    is_notification = "id" not in req
     method = req.get("method", "")
-    params = req.get("params", {})
+    params = req.get("params") or {}
+    if is_notification and str(method).startswith("notifications/"):
+        return None
     if method == "initialize":
         return {
             "jsonrpc": "2.0",
@@ -123,7 +137,8 @@ def main():
                 "id": None,
                 "error": {"code": -32700, "message": str(exc)},
             }
-        print(json.dumps(resp), flush=True)
+        if resp is not None:
+            print(json.dumps(resp), flush=True)
 
 
 if __name__ == "__main__":

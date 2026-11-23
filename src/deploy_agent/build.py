@@ -109,7 +109,7 @@ class BuildExecutor:
             "unless-stopped",
         ]
         if port:
-            argv += ["-p", f"{port}:8080"]
+            argv += ["-p", f"127.0.0.1:{port}:8080"]
         argv.append(image)
         run: Sequence[str] = argv
         proc = self.runner(run)

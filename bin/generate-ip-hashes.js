@@ -11,7 +11,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
 
 console.log('\n\x1b[1;36m🔐 FUNCTIONAL & TOOL INTEGRITY HASHING ENGINE\x1b[0m');
 console.log('⚡ Creation by Daniel Pohl | Exclusive Sole Use Enforced\n');
@@ -39,7 +39,10 @@ if (fs.existsSync(modulesDir)) {
   packages.forEach((pkg) => {
     const pkgPath = path.join(modulesDir, pkg);
     if (fs.statSync(pkgPath).isDirectory()) {
-      const files = execSync(`git ls-files ${pkgPath}`, { encoding: 'utf8' }).trim().split('\n');
+      const files = execFileSync('git', ['ls-files', pkgPath], { encoding: 'utf8' })
+        .trim()
+        .split('\n')
+        .filter(Boolean);
       let combinedContent = '';
       files.forEach((f) => {
         if (fs.existsSync(f)) combinedContent += fs.readFileSync(f, 'utf8');

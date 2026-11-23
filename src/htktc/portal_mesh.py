@@ -82,16 +82,17 @@ class PortalMesh:
                 portal.ledger_events.append(event)
 
     def deviation_of(self, portal: Portal) -> float:
-        """Share of master events missing or altered on this portal."""
-        if not self.master_events:
-            return 0.0
+        """Share of master events missing, altered, or extra on this portal."""
         master = list(self.master_events)
         local = list(portal.ledger_events)
+        if not master:
+            return 1.0 if local else 0.0
         matching = 0
         for index, event in enumerate(local):
             if index < len(master) and master[index] == event:
                 matching += 1
-        return 1.0 - (matching / len(master))
+        denom = max(len(master), len(local))
+        return 1.0 - (matching / denom)
 
     def check_and_isolate(self) -> list[Portal]:
         """Isolate portals whose deviation exceeds the threshold."""
