@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-7B996DCD11BD",
-  "merkle_root": "7b996dcd11bd05dd887eba65c9b3a114057f229798e7bd9f3bfe0ef83b3cf9f4",
+  "production_id": "EUU-DP-20261124-15A2F2C2D7A3",
+  "merkle_root": "15a2f2c2d7a3514ccab2752baf54da97461670574b28fb3e14bdea073512dd8b",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -254,8 +254,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 112003,
-      "sha256": "98956edb76d793576c610ddeabe5f63c6fe114e87a3f39bd6972b8f707530abd"
+      "bytes": 111986,
+      "sha256": "0112a916c0a38c0ad44d6628118a83ea0a09c69e578448c3065b4d610d6e4ff5"
     },
     {
       "path": "SECURITY.md",
@@ -47984,8 +47984,8 @@
     },
     {
       "path": "docs/images/architecture-layers.svg",
-      "bytes": 6359,
-      "sha256": "d48a3caeccea32f2cfd696985e60a36b3402a3b5debe264dc3f9a666f0a72f78"
+      "bytes": 6350,
+      "sha256": "4ee5d68126b8514f2131aea10a934f92905ea663c1646471069ae47bd13ddf69"
     },
     {
       "path": "docs/images/audit-seal.svg",
@@ -47994,8 +47994,8 @@
     },
     {
       "path": "docs/images/world-infrastructure-map.svg",
-      "bytes": 5297,
-      "sha256": "b546fb9ba0642551bfc4d77d52f158ac49102b5130371b2dc507a805aa08283b"
+      "bytes": 5298,
+      "sha256": "6edc8f08b6408548ff7c8aa3a0af91484a670a2587d8ca1989ae5605f0b38a7e"
     },
     {
       "path": "docs/index.json",
