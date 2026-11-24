@@ -57,6 +57,298 @@
 
 ---
 
+<div align="center">
+
+![Portal Light Start](docs/assets/portal-light-start.svg)
+
+![Finance System Rainbow Header](docs/assets/rainbow-header.svg)
+
+## <u>VISUAL ✦❄✦ TRUST ✦❄✦ ARCHITECTURE (`DENY` · `VERIFY` · `ISOLATE` · `PROVE`)</u>
+
+**☀ `DENY` ✦❄✦ `VERIFY` ✦❄✦ `ISOLATE` ✦❄✦ `PROVE` ☾**
+
+<p align="center">
+  <a href="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml">
+    <img src="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml/badge.svg" alt="Visual Trust Audit &amp; Seal" />
+  </a>
+  <img src="https://img.shields.io/badge/Security-DENY%20%7C%20VERIFY%20%7C%20ISOLATE%20%7C%20PROVE-2ea043?style=flat&logo=shield&logoColor=white" alt="Security Model" />
+  <img src="https://img.shields.io/badge/Fail--Safe-Fail--Closed-1f2328?style=flat" alt="Fail-Closed" />
+  <a href="SECURITY.md">
+    <img src="https://img.shields.io/badge/Security_Policy-SECURITY.md-1f6feb?style=flat" alt="SECURITY.md" />
+  </a>
+  <a href="docs/audit/VISUAL_TRUST_MASTER_FORM.md">
+    <img src="https://img.shields.io/badge/Master_Form-10_Phasen-8957e5?style=flat" alt="Visual Trust Master Form" />
+  </a>
+</p>
+
+![EU-UNION-AI-PACT Visual Trust & Audit Seal](docs/images/audit-seal.svg)
+
+![Global Open Finance & DP Masterbook World Infrastructure](docs/images/world-infrastructure-map.svg)
+
+![Finance System Security & Discovered Architecture Layers](docs/images/architecture-layers.svg)
+
+</div>
+
+> **Evidence-First-Prinzip:** Ein grünes Siegel oder `VERIFIED`-Status erscheint **ausschließlich**, wenn alle definierten Pflicht-Gates bestanden und ihre Nachweise vorhanden sind. Nicht ausgeführte externe CI-Scanner (`Gitleaks`, `Trivy`, `Syft`, `Sigstore Attestation`) erscheinen ehrlich als `PENDING`. Vollständiges 10-Phasen-Prüfprotokoll: [`docs/audit/VISUAL_TRUST_MASTER_FORM.md`](docs/audit/VISUAL_TRUST_MASTER_FORM.md).
+
+### 0. Welt-Infrastruktur & DP Masterbook (`docs/konzepte/dp_masterbook/`)
+
+Das vollständige **DP Masterbook** (Creation by Daniel Pohl — *27 kuratierte Konzepte, 133 Roh-Konzepte, 17 Rota-Vatican-Bereiche, 8 Architektur-Infografiken, ~5,28 Mio. Wörter*) ist unverändert im Originalwortlaut in das Repository integriert und über `src/finance/masterbook_registry.py` sowie `GET /masterbook` programmatisch indexiert & durchsuchbar:
+
+| Dokument / Korpus | Pfad | Inhalt |
+| :--- | :--- | :--- |
+| **DP Masterbook (Hauptbuch)** | [`docs/konzepte/dp_masterbook/DP_MASTERBOOK.md`](docs/konzepte/dp_masterbook/DP_MASTERBOOK.md) | Gesamtwerk (Frontmatter, TOC, Teil I–VII) |
+| **Kurzindex & Statistik** | [`docs/konzepte/dp_masterbook/INDEX.md`](docs/konzepte/dp_masterbook/INDEX.md) | Kapitelübersicht (Kapitel 01–27, Teil V–VII) |
+| **Masterplan (v2.6)** | [`docs/konzepte/dp_masterbook/MASTERPLAN.md`](docs/konzepte/dp_masterbook/MASTERPLAN.md) | Buch-Architektur, 9 Quelldokumente & Roadmap |
+| **Executive Summary (PDF)** | [`docs/konzepte/dp_masterbook/EXECUTIVE_SUMMARY.pdf`](docs/konzepte/dp_masterbook/EXECUTIVE_SUMMARY.pdf) | Kompakte Management-Übersicht |
+| **Souveräne Kommunikation (PDF)** | [`docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf`](docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf) | Souveränes Resonanz-Kommunikationsprotokoll |
+| **Masterbook Lettre (PDF)** | [`docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf`](docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf) | Vollständige Druck-/Lese-Ausgabe (komprimiert) |
+| **Konzept-zu-Code-Matrix (01–27)** | [`docs/architecture/concept-to-code-matrix.md`](docs/architecture/concept-to-code-matrix.md) | Vollständige Abdeckung aller 27 Konzepte inkl. POS (`pos_circulations`), NEXUS-EUR (`nexus_eur`), RWA Asset Taxi (`asset_taxi`) & System Access Points (`access_points`) |
+
+<details>
+<summary><strong>DP Masterbook — Architektur-Infografik-Galerie (8 Original-Tafeln)</strong></summary>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/01_Architektur_des_autonomen_Liquiditäts_Ökosystems.jpg" alt="Architektur des autonomen Liquiditäts-Ökosystems" /><br />
+      <sub><b>01</b> · Architektur des autonomen Liquiditäts-Ökosystems</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/03_Das_Moneyfluss_Konzept_im_Überblick.jpg" alt="Das Moneyfluss-Konzept im Überblick" /><br />
+      <sub><b>03</b> · Das Moneyfluss-Konzept im Überblick</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/05_Finanzmärkte_Theorie_und_Realität.jpg" alt="Finanzmärkte: Theorie und Realität" /><br />
+      <sub><b>05</b> · Finanzmärkte: Theorie und Realität</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/06_Konzept_Architektur_der_Finanzmechanismen.jpg" alt="Konzept-Architektur der Finanzmechanismen" /><br />
+      <sub><b>06</b> · Konzept-Architektur der Finanzmechanismen</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/07_Moneyfluss_Credit_Rotation_und_DAO_Liquidität.jpg" alt="Moneyfluss Credit Rotation und DAO Liquidität" /><br />
+      <sub><b>07</b> · Moneyfluss Credit Rotation &amp; DAO-Liquidität</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/08_Moneyfluss_Zweistufige_Web3_Finanzstrategie.jpg" alt="Moneyfluss Zweistufige Web3-Finanzstrategie" /><br />
+      <sub><b>08</b> · Zweistufige Web3-Finanzstrategie</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/02_ChatGPT_Image_10_Mai_2026_06_59_59.jpg" alt="Masterbook Visual 02" /><br />
+      <sub><b>02</b> · Architektur-Konzepttafel</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/konzepte/dp_masterbook/BILDER/04_EBABF8F2_B2EA_46A0_9B33_2DC6C3947060.jpg" alt="Masterbook Visual 04" /><br />
+      <sub><b>04</b> · System-Konzepttafel</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
+
+### 1. Architektur: Layer- & Connection-Ebenen
+
+- **Repository-Inventar (Phase 01):** [`docs/audit/repository-inventory.md`](docs/audit/repository-inventory.md)
+- **Layer-Mapping (L1–L9 & 7 `hcos-rac`-Ebenen):** [`docs/architecture/layer-mapping.md`](docs/architecture/layer-mapping.md)
+- **Connection-Matrix (12 belegte Verbindungen):** [`docs/architecture/connection-matrix.md`](docs/architecture/connection-matrix.md)
+- **Offene Lücken & Systemgrenzen:** [`docs/audit/implementation-gap-analysis.md`](docs/audit/implementation-gap-analysis.md)
+
+```mermaid
+flowchart TB
+  EXT(["Externer Request / Quelle / Partner-Payload"])
+
+  subgraph L1["1. DENY — Ingress, Secret- & EU-AI-Act-Abwehr"]
+    direction LR
+    P1["ComplianceEngine<br/>(Secrets · Eval · HTTP · Timeout)"]
+    P2["EUActSovereigntyCheck<br/>(Grundrechte · Pflicht-Docs)"]
+  end
+
+  subgraph L2["2. VERIFY — Identity, Policy Gate & Finance Risk"]
+    direction LR
+    V1["ControlPlane &amp; ToolRegistry<br/>(Agent-Freigabe · Least Privilege · Kill-Switch)"]
+    V2["PolicyEngine &amp; Finance Risk<br/>(RiskTier · KYC · AML Freeze)"]
+  end
+
+  subgraph L3["3. ISOLATE — Runtime Write Guard &amp; Core Integrity"]
+    direction LR
+    I1["compliance.guard<br/>(Read-Only Fail-Closed · Core-Block)"]
+    I2["anchor_check &amp; decouple_check<br/>(L0 Merkle-Anchor · Partnerneutralität)"]
+  end
+
+  subgraph L4["4. PROVE — Hash-Ledger, Custody &amp; Cryptographic Evidence"]
+    direction LR
+    A1["LedgerService &amp; CustodyChain<br/>(Double-Entry SHA-256 · L0–L6)"]
+    A2["evidence-manifest · SBOM · HCOS-RAC<br/>(SHA-256 · JUnit XML · Attestation)"]
+  end
+
+  EXT -->|"Untrusted Input"| P1 --> P2
+  P2 -->|"Geprüft"| V1 --> V2
+  V2 ==>|"Allow (Verified)"| I1 --> I2
+  V2 -.->|"Deny / HITL / Kill-Switch"| A2
+  I1 -->|"Guarded State"| A1
+  I1 -.->|"Write-Guard Audit JSONL"| A2
+  A1 -.->|"Hash-Chain &amp; Evidence"| A2
+```
+
+#### Connection-Matrix (Kernpfade)
+
+| Von → Nach | Layer-Sprung | Connection-Typ | Protokoll / Modul-Pfad | Zweck |
+| :--- | :--- | :--- | :--- | :--- |
+| Extern → `ComplianceEngine` | Extern → `L1 DENY` | Synchron (`-->`) | Statische Analyse / Ingress | Frühe Verwerfung von Secrets, unsicherem `eval`, unverschlüsseltem HTTP |
+| `EUActSovereigntyCheck` → `ControlPlane` | `L1` → `L2 VERIFY` | Synchron (`-->`) | In-Process Policy-Gate | Agenten-Identität, Tool-Allowlist & KYC-/AML-Prüfung |
+| `PolicyEngine` → `compliance.guard` | `L2` → `L3 ISOLATE` | Kritischer Pfad (`==>`) | `guarded_write()` | Ausführung nur bei Freigabe; sofortige Sperre bei Read-Only / Core-Pfad |
+| `ControlPlane` / `guard` → `audit/evidence/` | `L2/L3` → `L4 PROVE` | Append-only (`-.->`) | JSONL / JUnit XML / SHA-256 | Manipulationssichere Nachvollziehbarkeit & Selbst-Verifikation |
+
+### 2. Sicherheitsmodule & Security-Matrix (`security-modules.json`)
+
+| Stufe | Leitprinzip | Sicherheitsmodul (`src/` / `tools/`) | Erzwungener Pfad | Negativ-Test / Nachweis |
+| :--- | :---: | :--- | :--- | :--- |
+| **1. Ingress & Code** | `DENY` | `src/compliance/compliance_engine.py` · `eu_act_check.py` | Code-/Quellen-Ingestion & Repo-Gate | `NEG-004` + `eu_act_check.py` + Gitleaks/Trivy |
+| **2. Identity & Policy** | `VERIFY` | `src/mesh/control_plane.py` · `policy_engine.py` · `src/finance/identity_service.py` · `compliance_risk.py` | Agent-Dispatch, Tool-Registry & KYC/AML | `NEG-001`–`NEG-003`, `NEG-005`, `NEG-010` |
+| **3. Isolation & Core** | `ISOLATE` | `src/compliance/guard.py` · `tools/anchor_check.py` · `tools/decouple_check.py` | Write-Boundary, L0-Kern (13 Dateien) & Decoupling | `NEG-006`–`NEG-009` + `anchor_check.py` |
+| **4. Evidence & Ledger** | `PROVE` | `src/finance/ledger_service.py` · `src/chain_of_custody/custody.py` · `tools/generate_visual_trust.py` | Double-Entry Ledger, L0–L6 Custody & Siegel | `NEG-011`–`NEG-012`, `evidence-manifest.json` & Attestation |
+
+### 3. Negativ-, Bypass- & Safety-Tests (`tests/security/` & `tests/safety/`)
+
+Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfade (`NEG-001`..`NEG-012`) **real abgewiesen oder begrenzt** werden:
+
+| ID | Szenario / Angriffs- oder Fehlerpfad | Ebene | Erwartetes Verhalten | Testdatei |
+| :--- | :--- | :---: | :--- | :--- |
+| `NEG-001` | Fehlendes Credential / unapproved Agent | `VERIFY` | `False` / `PermissionError`, kein Handler-Aufruf | `tests/security/test_auth_bypass.py` |
+| `NEG-002` | Manipulierter / rotierter Passwort-Digest | `VERIFY` | Konstantzeit-Ablehnung (`False`) | `tests/security/test_auth_bypass.py` |
+| `NEG-003` | Fehlender Tool-Scope / unzureichendes KYC | `VERIFY` | `PermissionError` / `False` | `tests/security/test_auth_bypass.py` |
+| `NEG-004` | Ungültige Payload, QR, Betrag ≤ 0, Secrets/Eval/HTTP, EU-AI-Act | `DENY` | `ValueError` / Status `RED` | `tests/security/test_ingress_reject.py` |
+| `NEG-005` | Direkter Settlement-Bypass, `FROZEN`-Wallet, Core-Pfad | `VERIFY` / `ISOLATE` | `ValueError` / `WriteBlockedError` | `tests/security/test_path_bypass.py` |
+| `NEG-006` | Unverschlüsselter externer Egress / fehlender Timeout | `ISOLATE` | Status `RED`; Offline-Gateway bleibt unconfigured | `tests/safety/test_egress_control.py` |
+| `NEG-007` | Policy-Timeout (`TimeoutError`) | `ISOLATE` | **Fail-Closed:** Abbruch ohne Handler-Aufruf | `tests/safety/test_fail_closed.py` |
+| `NEG-008` | Policy-Service-Ausfall & `.read_only_mode` | `ISOLATE` | **Fail-Closed:** `ConnectionError` / `WriteBlockedError` | `tests/safety/test_fail_closed.py` |
+| `NEG-009` | Unzulässiger Dateizugriff (Core-Pfade / Read-Only) | `ISOLATE` | `WriteBlockedError`, keine Host-Datei angelegt | `tests/safety/test_egress_control.py` |
+| `NEG-010` | Balance-Overdraft & AML-Schwellenwertbruch | `VERIFY` | `ValueError` ohne Balance-Mutation / Wallet `FROZEN` | `tests/safety/test_resource_limits.py` |
+| `NEG-011` | Manipuliertes Ledger-Posting / Audit-Artefakt | `PROVE` | SHA-256-Mismatch / `verify_checksums()` → `FAIL` | `tests/security/test_evidence_integrity.py` |
+| `NEG-012` | Fehlende Evidence / Commit-Mismatch / fehlende Marker | `PROVE` | `UNVERIFIED` / `ValueError`, niemals Grün | `tests/security/test_evidence_integrity.py` |
+
+<!-- START:NEG_TESTS -->
+- **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
+- **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
+- **Commit / Stand:** `ce2c333` (`2026-11-23 17:55 UTC`)
+<!-- END:NEG_TESTS -->
+
+<div align="center">
+
+![Reflection Midpoint](docs/assets/reflection-midpoint.svg)
+
+`DENY ━━━ ✦❄✦ ━━━ VERIFY ━━━ ✦❄✦ ◆ REFLECT ◆ ✦❄✦ ━━━ ISOLATE ━━━ ✦❄✦ ━━━ PROVE`
+
+</div>
+
+### 4. Automatisierter Audit-, Evidence- & HCOS-RAC-Status
+
+- **Audit-Ergebnisse (Schema 3.1 B):** [`audit/evidence/audit-results.json`](audit/evidence/audit-results.json)
+- **Evidence-Manifest:** [`audit/evidence/evidence-manifest.json`](audit/evidence/evidence-manifest.json)
+- **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
+
+<!-- START:VISUAL_TRUST_AUDIT -->
+> **Gesamtstatus:** `PARTIAL` · **Commit:** `ce2c333` · **Stand:** `2026-11-23 17:55 UTC`  
+> *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
+
+| ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |
+| :---: | :--- | :---: | :--- | :---: | :--- |
+| `SEC-001` | **Security Modules Manifest** | `VERIFY` | `security-modules.json` | `PASS` | 8/8 declared modules present |
+| `ISO-001` | **Core Reference Anchor (L0)** | `ISOLATE` | `tools/anchor_check.py` | `PASS` | 13 protected files · root `396c288bd706c912...` |
+| `DEN-001` | **EU AI Act Sovereignty** | `DENY` | `src/compliance/eu_act_check.py` | `PASS` | status=GREEN, violations=0 |
+| `ISO-002` | **Partner Neutrality Scan** | `ISOLATE` | `tools/decouple_check.py` | `PASS` | findings=0 |
+| `SEC-002` | **Security Negative Tests** | `VERIFY` | `pytest tests/security` | `PASS` | 41 passed, 0 failed, 0 skipped (NEG-001..NEG-012) |
+| `SAF-001` | **Safety & Fail-Closed Tests** | `ISOLATE` | `pytest tests/safety` | `PASS` | 8 passed, 0 failed, 0 skipped (fail-closed & limits) |
+| `REG-001` | **Full Regression Suite** | `VERIFY` | `pytest -q` | `PENDING` | Run with --run-full-pytest or in GitHub Actions |
+| `AUD-001` | **Secrets & Keys Scan** | `DENY` | `Gitleaks` | `PENDING` | Pending GitHub Actions run |
+| `AUD-002` | **Vulnerabilities & IaC Scan** | `DENY` | `Trivy FS` | `PENDING` | Pending GitHub Actions run |
+| `AUD-003` | **SBOM & Supply Chain** | `PROVE` | `Syft (CycloneDX)` | `PENDING` | Pending CI CycloneDX generation (Syft) |
+| `PRV-001` | **Artifact Integrity Checksums** | `PROVE` | `AUDIT_SHA256SUMS.txt` | `PASS` | SHA-256 checksums written & locally verifiable |
+| `PRV-002` | **Cryptographic Build Attestation** | `PROVE` | `Sigstore / GitHub Attestations` | `PENDING` | Pending protected main CI workflow attestation |
+| `INV-04` | **HCOS-RAC Complete Scan** | `PROVE` | `11-hcos-rac` (passive) | `PASS` | 5561 Komponenten · 7 Ebenen · 1151 Merkle-Proofs (`519ddc5c86ff48b9...`) · Gates 3/7 · Autarkie 11.11% |
+<!-- END:VISUAL_TRUST_AUDIT -->
+
+### 5. Threat-, Control-, Limitations- & HCOS-RAC-Detailperspektiven
+
+<details>
+<summary><strong>Datenfluss-Sicherheit</strong> — Secrets, Masking &amp; Integrität</summary>
+
+- **Keine Secrets im Code oder Repo:** `ComplianceEngine` blockiert Hardcoded Keys/Passwörter/Private Keys lokal; Gitleaks prüft im CI-Workflow gegen Credential-Leaks.
+- **Konstantzeit-Vergleich & Entkopplung:** Passwort-Hashes werden über `secrets.compare_digest` geprüft (`src/finance/identity_service.py`); `tools/decouple_check.py` verhindert Altpartner-Referenzen im aktiven Code.
+- **Unveränderliche Beweiskette:** Ledger-Buchungen (`finance.ledger_service`), Explainability-Logs (`mesh.explainability_ledger`) und Custody-Ebenen (`chain_of_custody.custody`) sind SHA-256-verkettet.
+
+</details>
+
+<details>
+<summary><strong>Fail-Safe / Fail-Closed Verhalten &amp; Bekannte Grenzen (Known Limitations)</strong></summary>
+
+- **DENY &amp; VERIFY (Fail-Closed):** Bei Policy-Timeouts/-Ausfällen (`NEG-007`/`NEG-008`), nicht freigegebenen Agenten oder fehlenden Tool-Rechten (`NEG-001`/`NEG-003`) bricht die `ControlPlane` ab, ohne den Tool-Handler auszuführen.
+- **ISOLATE (Notfall-Read-Only):** Aktiviert `.read_only_mode` die Schreibsperre, blockiert `guarded_write()`/`guarded_write_bytes()` jede Dateimutierung, während `logs/write_guard_audit.jsonl` für den Beweispfad weiter protokolliert (`NEG-008`/`NEG-009`).
+- **Offene Architektur-Grenzen (`docs/audit/implementation-gap-analysis.md`):** `src/finance/api.py` und `server.py` enthalten noch keine HTTP-Auth-/Rate-Limit-Middleware (`GAP-01`), und OS-/Container-/Egress-Isolation muss durch die Ziel-Infrastruktur erzwungen werden (`GAP-02`).
+
+</details>
+
+<details>
+<summary><strong>Compliance- &amp; HCOS-RAC-7-Ebenen-Aufschlüsselung</strong> — Reale Offline-Scan-Inventur</summary>
+
+Aus dem passiven Complete-Scan mit `11-hcos-rac` (Snapshot `docs/hcos_rac_snapshot.json`, Commit `ce2c333`, Merkle-Root `519ddc5c86ff48b9...`, `1151/1151` verifizierte Evidence-Records, `0` Findings, Autarkie-Score `11.11%`):
+
+| Entdeckte Ebene (`hcos-rac`) | Komponenten | Primäre Trust-Zuordnung |
+| :--- | ---: | :--- |
+| `UI` | 3076 | `L1 DENY` · Präsentation &amp; Eingabegrenze |
+| `Service` | 2216 | `L2 VERIFY` · Fachlogik, Finance &amp; Mesh |
+| `Config` | 232 | `L1/L3` · Policies, Workflows &amp; Manifeste |
+| `CDC/Events` | 19 | `L4 PROVE` · Event-Streams &amp; Audit-Flows |
+| `EVM` | 8 | `L2/L4` · On-Chain-/RPC-Schnittstellen (`REQUIRES_EXTERNAL_SERVICE`) |
+| `MCP` | 8 | `L2 VERIFY` · Agent-Tool-Brücken (`REQUIRES_EXTERNAL_SERVICE`) |
+| `PostgreSQL` | 2 | `L3/L4` · Persistenz-Connector (`127` unverifizierte Offline-Kandidaten) |
+
+</details>
+
+### 6. Lokale Selbst-Verifikation & Release Assurance
+
+Jeder Stand lässt sich ohne Vertrauen auf externe Dashboards direkt lokal verifizieren:
+
+```bash
+# 1. Integrität der Audit-Dateien, Manifeste & SVG-Siegel prüfen
+sha256sum -c AUDIT_SHA256SUMS.txt
+python3 tools/generate_visual_trust.py --verify
+
+# 2. L0 Core Reference Anchor (13 geschützte Kern-Dateien) prüfen
+python3 tools/anchor_check.py
+
+# 3. Negativ- & Safety-Suiten selbst ausführen (inkl. JUnit XML & Evidence)
+PYTHONPATH=src python3 -m pytest -v tests/security tests/safety tests/test_security_negative_suite.py tests/test_visual_trust.py
+
+# 4. Kryptografische Herkunft (nach CI-Lauf auf main) über GitHub CLI prüfen
+gh attestation verify docs/images/audit-seal.svg --owner T1m32H1FT2L0WcL0cKFr33Zy
+```
+
+<div align="center">
+
+#### <u>☀ ✦❄✦ EARTH HAND — PORTAL OF FAITH ✦❄✦ ☾</u>
+
+![Erdhand, Lichtportale und Botschaft über Glauben und Selbstvertrauen](docs/assets/earth-hand-faith-portal.png)
+
+**☀ Verliert nie euren Glauben, auch so klein wie er ist. ☾ · ✦❄✦ Ein Nicht-Glaube ist auch ein Glaube an das Nichts. ✦❄✦ · ☀ Und wer an sich selbst glaubt, ist niemals allein. ☾**
+
+*Ein künstlerisches Symbol für Hoffnung und Selbstvertrauen — keine Aussage über den technischen Audit-Status.*
+
+![Portal Light Finish](docs/assets/portal-light-finish.svg)
+
+**☀ Begin with vision ✦❄✦ verify with evidence ✦❄✦ finish with truth ☾**
+
+</div>
+
+---
+
 ## Layout
 
 * `src/` — production Python packages (`finance`, `compliance`, and the

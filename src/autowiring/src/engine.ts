@@ -37,6 +37,9 @@ const ConnectorModuleSchema = z.object({
     (value) =>
       typeof value === "object" &&
       value !== null &&
+      typeof (value as IAutoDiscoveredConnector).id === "string" &&
+      (value as IAutoDiscoveredConnector).id.trim().length > 0 &&
+      Array.isArray((value as IAutoDiscoveredConnector).capabilities) &&
       typeof (value as IAutoDiscoveredConnector).invoke === "function" &&
       typeof (value as IAutoDiscoveredConnector).discover === "function" &&
       typeof (value as IAutoDiscoveredConnector).validate === "function",
@@ -47,33 +50,46 @@ const ConnectorModuleSchema = z.object({
 export class AutonomousWiringEngine {
   private readonly connectors: IAutoDiscoveredConnector[] = [];
   private readonly moduleSpecifiers: string[] = [];
+  private readonly importedSpecifiers = new Set<string>();
   private readonly cached = new CachedConnector();
   private readonly manualReview = new ManualReviewConnector();
   private readonly noop = new NoopConnector();
 
-  /** Register a connector instance directly. */
+  /** Register a connector instance directly (deduplicated by id). */
   register(connector: IAutoDiscoveredConnector): this {
-    this.connectors.push(connector);
+    if (!this.connectors.some((c) => c.id === connector.id)) {
+      this.connectors.push(connector);
+    }
     return this;
   }
 
-  /** Register a module specifier; imported dynamically in `discoverAll()`. */
+  /** Register a local/package module specifier; rejects remote URL schemes. */
   registerModule(specifier: string): this {
-    this.moduleSpecifiers.push(specifier);
+    const trimmed = specifier.trim();
+    if (!trimmed || /^(https?|data|javascript):/i.test(trimmed)) {
+      throw new Error(`[autowiring] disallowed module specifier: ${specifier}`);
+    }
+    if (!this.moduleSpecifiers.includes(trimmed)) {
+      this.moduleSpecifiers.push(trimmed);
+    }
     return this;
   }
 
   /**
-   * Import every registered module, validate and discover all connectors.
+   * Import every registered module once, validate and discover all connectors.
    * Returns the descriptors of the healthy connectors.
    */
   async discoverAll(): Promise<Map<string, ConnectorDescriptor>> {
     for (const specifier of [...this.moduleSpecifiers]) {
+      if (this.importedSpecifiers.has(specifier)) {
+        continue;
+      }
       try {
         const mod = await import(specifier);
         const parsed = ConnectorModuleSchema.safeParse(mod);
         if (parsed.success) {
-          this.connectors.push(parsed.data.connector);
+          this.register(parsed.data.connector);
+          this.importedSpecifiers.add(specifier);
         } else {
           console.warn(`[autowiring] module ${specifier} has no valid connector export`);
         }
@@ -130,7 +146,32 @@ export class AutonomousWiringEngine {
           console.warn(`[autowiring] ${connector.id} rejected input for task ${task.id}`);
           continue;
         }
-        const result = await connector.invoke(task.input);
+        const invokePromise = connector.invoke(task.input);
+        let result: unknown;
+        if (
+          typeof task.timeoutMs === "number" &&
+          Number.isFinite(task.timeoutMs) &&
+          task.timeoutMs > 0
+        ) {
+          let timer: ReturnType<typeof setTimeout> | undefined;
+          try {
+            result = await Promise.race([
+              invokePromise,
+              new Promise<never>((_, reject) => {
+                timer = setTimeout(
+                  () => reject(new Error(`connector ${connector.id} timed out after ${task.timeoutMs}ms`)),
+                  task.timeoutMs,
+                );
+              }),
+            ]);
+          } finally {
+            if (timer !== undefined) {
+              clearTimeout(timer);
+            }
+          }
+        } else {
+          result = await invokePromise;
+        }
         this.cached.remember(task.id, result);
         return {
           taskId: task.id,

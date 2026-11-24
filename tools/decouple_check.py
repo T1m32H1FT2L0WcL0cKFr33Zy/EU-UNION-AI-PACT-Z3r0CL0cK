@@ -82,14 +82,16 @@ def findings(root: Path) -> list[dict[str, object]]:
     for path in sorted(root.rglob("*")):
         if not path.is_file():
             continue
-        relative = path.relative_to(root).as_posix()
-        if relative in ALLOWLISTED_PATHS or ".git" in path.parts:
+        relative_path = path.relative_to(root)
+        relative = relative_path.as_posix()
+        rel_parts = relative_path.parts
+        if relative in ALLOWLISTED_PATHS or ".git" in rel_parts:
             continue
         if any(relative.startswith(d + "/") for d in ALLOWLISTED_DIRS):
             continue
-        if QUARANTINE_DIR in path.parts:
+        if QUARANTINE_DIR in rel_parts:
             continue
-        if set(path.parts) & EXCLUDED_DIRS:
+        if set(rel_parts) & EXCLUDED_DIRS:
             continue
         if path.suffix.lower() in BINARY_SUFFIXES:
             continue

@@ -58,8 +58,11 @@ class AgentOrchestrator:
                 step.result = result
                 if result["status"] == "pending_approval":
                     step.state = WorkflowState.APPROVAL_REQUIRED
-                else:
-                    step.state = WorkflowState.COMPLETED
+                    results.append(
+                        {"step": step.name, "status": step.state.value, "result": result}
+                    )
+                    return {"workflow": "awaiting_approval", "steps": results}
+                step.state = WorkflowState.COMPLETED
                 results.append({"step": step.name, "status": step.state.value, "result": result})
             except Exception as exc:
                 step.state = WorkflowState.FAILED

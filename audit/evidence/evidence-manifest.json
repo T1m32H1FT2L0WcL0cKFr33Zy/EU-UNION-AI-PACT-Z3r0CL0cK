@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "repository": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+  "branch": "feat/visual-trust-architecture",
+  "commit_sha": "ce2c333dd824bfa49b2c52ba29bed018a05bbbb5",
+  "workflow_run_id": "local",
+  "created_at_utc": "2026-11-23 17:55 UTC",
+  "overall_status": "PARTIAL",
+  "release_decision": "NOT APPROVED",
+  "audit_categories": [
+    "DENY",
+    "VERIFY",
+    "ISOLATE",
+    "PROVE"
+  ],
+  "layer_statuses": {
+    "DENY": "PARTIAL",
+    "VERIFY": "PARTIAL",
+    "ISOLATE": "PASS",
+    "PROVE": "PARTIAL"
+  },
+  "tool_versions": {
+    "python": "3.14.10",
+    "pytest": "pytest 9.1.1"
+  },
+  "artifacts": [
+    {
+      "path": "audit/evidence/audit-results.json",
+      "sha256": "7944e5338ace1529b3f518e38a2f7e1c90b355df942ecf4428a5e3baafe40dc6",
+      "bytes": 7149
+    },
+    {
+      "path": "audit/evidence/negative-tests.xml",
+      "sha256": "4c8ea94c41aa49babf05bf7b840f2e53f296c349f590cd99c22d7e4db4f30816",
+      "bytes": 6290
+    },
+    {
+      "path": "audit/evidence/safety-tests.xml",
+      "sha256": "1569f47edfb485564e82c54a38e52b57df5b8ba8d0364deff10525c26c1c7697",
+      "bytes": 1349
+    },
+    {
+      "path": "audit/reports/audit-summary.md",
+      "sha256": "bb77598533cd4324db124d86754c49f734b8158c5938e66db1c9815eef409b03",
+      "bytes": 1509
+    },
+    {
+      "path": "docs/hcos_rac_snapshot.json",
+      "sha256": "269df7cf4be4c5346989468dc837962bba0f3dfae2411e157915100afb073cf3",
+      "bytes": 1542
+    },
+    {
+      "path": "docs/images/architecture-layers.svg",
+      "sha256": "d48a3caeccea32f2cfd696985e60a36b3402a3b5debe264dc3f9a666f0a72f78",
+      "bytes": 6359
+    },
+    {
+      "path": "docs/images/audit-seal.svg",
+      "sha256": "fd598f087d07abc9fc8e6b0c579a75f5e268c39b52f1320250e6c1758bbd6362",
+      "bytes": 3602
+    },
+    {
+      "path": "docs/images/world-infrastructure-map.svg",
+      "sha256": "b546fb9ba0642551bfc4d77d52f158ac49102b5130371b2dc507a805aa08283b",
+      "bytes": 5297
+    },
+    {
+      "path": "docs/visual_trust_report.json",
+      "sha256": "da8b8843181b4ef52dc5ca9925c8bd73c7474fd850b8f733722be3d2c3b3d56e",
+      "bytes": 9555
+    },
+    {
+      "path": "security-modules.json",
+      "sha256": "8b6a411f39185935327dd2856ceea40d55189a239649a2dacaae451c4b07d67a",
+      "bytes": 3444
+    }
+  ],
+  "attestation_reference": "gh attestation verify docs/images/audit-seal.svg --owner T1m32H1FT2L0WcL0cKFr33Zy (status=PENDING)",
+  "missing_or_unverified_evidence": [
+    "REG-001:Full Regression Suite",
+    "AUD-001:Secrets & Keys Scan",
+    "AUD-002:Vulnerabilities & IaC Scan",
+    "AUD-003:SBOM & Supply Chain",
+    "PRV-002:Cryptographic Build Attestation"
+  ]
+}

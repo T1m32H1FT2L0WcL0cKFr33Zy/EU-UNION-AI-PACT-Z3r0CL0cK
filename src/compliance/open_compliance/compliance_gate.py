@@ -186,7 +186,16 @@ class ComplianceGate:
             )
 
         # 3. MiCA / DORA Cross-Border Threshold Check
+        import math
+
         applied.append("EU_MICA_DORA_CROSS_BORDER_LIMIT_CHECK")
+        if not math.isfinite(ctx.amount) or ctx.amount <= 0:
+            return GateResult(
+                decision=GateDecision.REJECTED,
+                applied_checks=applied,
+                failed_check=GateCheck.MICA_DORA,
+                rejection_reason="Transaktionsbetrag muss endlich und strikt positiv sein.",
+            )
         is_cross_border = ctx.source_jurisdiction != ctx.target_jurisdiction
         if (
             is_cross_border

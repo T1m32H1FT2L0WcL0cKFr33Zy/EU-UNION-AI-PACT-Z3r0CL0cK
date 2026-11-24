@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" role="img" aria-label="Global Open Finance and DP Masterbook World Infrastructure Architecture">
+  <defs>
+    <linearGradient id="worldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#101a2e"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#d2a8ff"/>
+      <stop offset="100%" stop-color="#3fb950"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="840" height="310" rx="14" fill="url(#worldBg)"/>
+  <rect x="8" y="8" width="824" height="294" rx="10" fill="none" stroke="url(#goldLine)" stroke-width="1.5"/>
+  <text x="28" y="42" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700">GLOBAL OPEN FINANCE &amp; WORLD INFRASTRUCTURE</text>
+  <text x="28" y="62" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Frictionless Finance · Sovereign Compliance · Cryptographic Transparency · DP Masterbook</text>
+  <rect x="670" y="22" width="142" height="30" rx="15" fill="#2d230d" stroke="#d29922" stroke-width="1.3"/>
+  <circle cx="689" cy="37" r="4.5" fill="#d29922"/>
+  <text x="703" y="41" fill="#d29922" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">PARTIAL</text>
+  <line x1="28" y1="78" x2="812" y2="78" stroke="#30363d" stroke-width="1"/>
+  <rect x="28" y="96" width="182" height="104" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1.2"/>
+  <text x="42" y="120" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">01 · SETTLEMENT</text>
+  <text x="42" y="142" fill="#c9d1d9" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="11">ISO 20022 &amp; wCBDC</text>
+  <text x="42" y="160" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">Double-Entry SHA-256</text>
+  <text x="42" y="178" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">Atomic Reversal &amp; Audit</text>
+  <rect x="226" y="96" width="182" height="104" rx="8" fill="#161b22" stroke="#d2a8ff" stroke-width="1.2"/>
+  <text x="240" y="120" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02 · COMPLIANCE</text>
+  <text x="240" y="142" fill="#c9d1d9" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="11">EU AI Act · DORA · MiCA</text>
+  <text x="240" y="160" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">Fail-Closed Policy Gate</text>
+  <text x="240" y="178" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">Zero-Trust Agent Mesh</text>
+  <rect x="424" y="96" width="182" height="104" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="438" y="120" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">03 · EVIDENCE</text>
+  <text x="438" y="142" fill="#c9d1d9" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="11">L0 Core Merkle Anchor</text>
+  <text x="438" y="160" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">HCOS-RAC: 5561 Comp.</text>
+  <text x="438" y="178" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">SHA-256 &amp; Attestation</text>
+  <rect x="622" y="96" width="190" height="104" rx="8" fill="#161b22" stroke="#f0883e" stroke-width="1.2"/>
+  <text x="636" y="120" fill="#f0883e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">04 · MASTERBOOK</text>
+  <text x="636" y="142" fill="#c9d1d9" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="11">DP Masterbook Corpus</text>
+  <text x="636" y="160" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">275 Files · 8 Infographics</text>
+  <text x="636" y="178" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="10.5">27 Concepts · 17 Domains</text>
+  <rect x="28" y="218" width="784" height="54" rx="8" fill="#121822" stroke="#30363d" stroke-width="1"/>
+  <text x="420" y="241" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">DENY  ──▶  VERIFY  ──▶  ISOLATE  ──▶  PROVE   ·   BUILT FOR AN OPEN, FRICTIONLESS WORLD</text>
+  <text x="420" y="260" text-anchor="middle" fill="#8b949e" font-family="-apple-system, Segoe UI, Arial, sans-serif" font-size="11">Creation by Daniel Pohl · Licensed under EUPL-1.2 · Evidence-First Open Architecture</text>
+  <text x="28" y="292" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">docs/konzepte/dp_masterbook/ · Verified via AUDIT_SHA256SUMS.txt &amp; tools/generate_visual_trust.py</text>
+</svg>

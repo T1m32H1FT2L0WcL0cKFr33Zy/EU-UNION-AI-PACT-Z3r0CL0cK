@@ -36,7 +36,7 @@ _KNOWN_SERVICES = (
     "IONOS_Trusted_Orbits_Codex_MaiL",
     "nextcloud_dav",
     "Nexcloud_HolyThreeKings",
-    "dckr_pat_8dBN7_I3dXSS2O276D2JR2P_zhs",
+    "DOCKER_HUB_TOKEN",
     "infisical_APIs",
     "SNAPSHOT_SCRIPT",
     "SNAPSHOT_SYNC_SCRIPT",
@@ -165,10 +165,18 @@ def decode_omway_bundle(
             if _is_decoupled(key):
                 result["skipped_count"] += 1
                 continue
-            target = output_dir / f"{key}.txt"
+            safe_key = re.sub(r"[^A-Za-z0-9._-]", "_", Path(key).name).strip(".")
+            if not safe_key:
+                result["errors"].append(f"invalid bundle key skipped: {key!r}")
+                continue
+            resolved_out = output_dir.resolve()
+            target = (resolved_out / f"{safe_key}.txt").resolve()
+            if resolved_out not in target.parents:
+                result["errors"].append(f"path traversal blocked for key: {key!r}")
+                continue
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(value, encoding="utf-8")
-            result["files"].append(str(target.relative_to(output_dir.parent)))
+            result["files"].append(str(target.relative_to(resolved_out.parent)))
         return result
     target = output_dir / "API_FINANCE_OMWAY.txt"
     target.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "project": "EU-UNION-AI-PACT-Z3r0CL0cK",
+  "model": "DENY -> VERIFY -> ISOLATE -> PROVE",
+  "fail_safe_default": "FAIL_CLOSED",
+  "modules": [
+    {
+      "id": "compliance-pattern-guard",
+      "layer": "DENY",
+      "module": "compliance.compliance_engine",
+      "path": "src/compliance/compliance_engine.py",
+      "enforced_path": "Ingress / Code & Source Ingestion Gate",
+      "purpose": "Rejects hardcoded secrets, private keys, unsafe eval, plaintext external HTTP URLs, and missing network timeouts.",
+      "negative_test_id": "NEG-02"
+    },
+    {
+      "id": "eu-ai-act-sovereignty-gate",
+      "layer": "DENY",
+      "module": "compliance.eu_act_check",
+      "path": "src/compliance/eu_act_check.py",
+      "enforced_path": "Repository & Governance Gate",
+      "purpose": "Enforces EU AI Act / fundamental-rights prohibited pattern screening and mandatory governance documentation.",
+      "negative_test_id": "NEG-02"
+    },
+    {
+      "id": "mesh-control-plane",
+      "layer": "VERIFY",
+      "module": "mesh.control_plane",
+      "path": "src/mesh/control_plane.py",
+      "enforced_path": "Agent Action Dispatch Gate",
+      "purpose": "Enforces agent approval, least-privilege tool allowlists, risk-tier policy evaluation, human-in-the-loop pause, and kill-switch revocation.",
+      "negative_test_id": "NEG-01"
+    },
+    {
+      "id": "mesh-policy-and-registry",
+      "layer": "VERIFY",
+      "module": "mesh.policy_engine",
+      "path": "src/mesh/policy_engine.py",
+      "enforced_path": "Policy & Tool Registration Boundary",
+      "purpose": "Evaluates escalating RiskTier rules (CRITICAL -> deny, HIGH -> human approval) and blocks unguarded critical tool registration.",
+      "negative_test_id": "NEG-05"
+    },
+    {
+      "id": "finance-identity-kyc-aml",
+      "layer": "VERIFY",
+      "module": "finance.identity_service",
+      "path": "src/finance/identity_service.py",
+      "enforced_path": "Finance Identity, KYC & AML Risk Gate",
+      "purpose": "Constant-time hash authentication, KYC level authorization, AML screening, threshold alerting, and wallet freeze enforcement.",
+      "negative_test_id": "NEG-03"
+    },
+    {
+      "id": "compliance-write-guard",
+      "layer": "ISOLATE",
+      "module": "compliance.guard",
+      "path": "src/compliance/guard.py",
+      "enforced_path": "Runtime Filesystem Write Boundary",
+      "purpose": "Fail-closed write blocker during emergency read-only mode and for protected core paths with always-appendable write-guard audit trail.",
+      "negative_test_id": "NEG-04"
+    },
+    {
+      "id": "core-anchor-and-decoupling",
+      "layer": "ISOLATE",
+      "module": "tools.anchor_check",
+      "path": "tools/anchor_check.py",
+      "enforced_path": "L0 Protected Core & Partner Neutrality Gate",
+      "purpose": "Domain-separated Merkle root verification of 13 protected core files and repository-wide decoupling hygiene enforcement.",
+      "negative_test_id": "NEG-06"
+    },
+    {
+      "id": "ledger-custody-provenance",
+      "layer": "PROVE",
+      "module": "finance.ledger_service",
+      "path": "src/finance/ledger_service.py",
+      "enforced_path": "Double-Entry Ledger, Custody Chain & Audit Trail",
+      "purpose": "SHA-256 hash-chained ledger postings, 7-layer Chain of Custody verification, JSONL explainability ledger, and release provenance checksums.",
+      "negative_test_id": "NEG-06"
+    }
+  ]
+}

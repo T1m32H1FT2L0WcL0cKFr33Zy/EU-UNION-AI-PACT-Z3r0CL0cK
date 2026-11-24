@@ -58,8 +58,14 @@ class ValidationReport:
 
 
 def _check_type(value: Any, type_name: str) -> bool:
+    if isinstance(value, bool):
+        return type_name == "boolean"
     if not isinstance(value, str):
-        return type_name in ("string", "number") and isinstance(value, (int, float, str))
+        if type_name == "number":
+            import math
+
+            return isinstance(value, (int, float)) and math.isfinite(float(value))
+        return False
     text = value.strip()
     if type_name == "string":
         return True

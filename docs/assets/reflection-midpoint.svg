@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="260" viewBox="0 0 1400 260" role="img" aria-label="Midpoint reflection with glowing crystals, sunshine and light fibers">
+  <defs>
+    <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4e88"/>
+      <stop offset="16%" stop-color="#ff9d34"/>
+      <stop offset="33%" stop-color="#ffe668"/>
+      <stop offset="50%" stop-color="#46efaa"/>
+      <stop offset="67%" stop-color="#4fc8ff"/>
+      <stop offset="84%" stop-color="#9173ff"/>
+      <stop offset="100%" stop-color="#f16cff"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060918"/>
+      <stop offset="48%" stop-color="#120f36"/>
+      <stop offset="100%" stop-color="#071423"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="46%" r="28%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="10%" stop-color="#fff7bf" stop-opacity="1"/>
+      <stop offset="22%" stop-color="#ffe56e" stop-opacity="0.98"/>
+      <stop offset="40%" stop-color="#ffb14a" stop-opacity="0.64"/>
+      <stop offset="58%" stop-color="#ff7fd7" stop-opacity="0.32"/>
+      <stop offset="76%" stop-color="#76dcff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#76dcff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crystalA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fefefe"/>
+      <stop offset="35%" stop-color="#9cefff"/>
+      <stop offset="70%" stop-color="#8b8cff"/>
+      <stop offset="100%" stop-color="#f982ff"/>
+    </linearGradient>
+    <linearGradient id="crystalB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6d7"/>
+      <stop offset="38%" stop-color="#a4ffc9"/>
+      <stop offset="75%" stop-color="#62d7ff"/>
+      <stop offset="100%" stop-color="#b68cff"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-60%" width="170%" height="220%">
+      <feGaussianBlur stdDeviation="6.5" result="blur1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.7" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="260" rx="26" fill="url(#bg)"/>
+  <rect x="14" y="14" width="1372" height="232" rx="18" fill="none" stroke="url(#rainbow)" stroke-width="2" opacity="0.78"/>
+
+  <!-- top and bottom separators -->
+  <path d="M52 68 H1348" stroke="url(#rainbow)" stroke-width="2" opacity="0.62"/>
+  <path d="M52 194 H1348" stroke="url(#rainbow)" stroke-width="2" opacity="0.62"/>
+
+  <!-- light fibers -->
+  <g opacity="0.62" fill="none" filter="url(#glow)">
+    <path d="M180 130 C340 115, 470 100, 615 124" stroke="#7fdbff" stroke-width="2.2"/>
+    <path d="M180 146 C340 156, 470 170, 615 140" stroke="#ff89db" stroke-width="1.9"/>
+    <path d="M180 160 C355 170, 490 168, 620 150" stroke="#ffe16f" stroke-width="1.6"/>
+    <path d="M1220 130 C1060 115, 930 100, 785 124" stroke="#7fdbff" stroke-width="2.2"/>
+    <path d="M1220 146 C1060 156, 930 170, 785 140" stroke="#ff89db" stroke-width="1.9"/>
+    <path d="M1220 160 C1045 170, 910 168, 780 150" stroke="#9cffb9" stroke-width="1.6"/>
+  </g>
+
+  <!-- sunshine center -->
+  <circle cx="700" cy="132" r="92" fill="url(#sunGlow)" filter="url(#softGlow)"/>
+  <g opacity="0.8" stroke-linecap="round">
+    <path d="M700 40 V72" stroke="#fff2b0" stroke-width="3" filter="url(#glow)"/>
+    <path d="M700 191 V222" stroke="#ffe48a" stroke-width="2.8" filter="url(#glow)"/>
+    <path d="M610 132 H646" stroke="#fff1a1" stroke-width="2.8" filter="url(#glow)"/>
+    <path d="M754 132 H790" stroke="#fff1a1" stroke-width="2.8" filter="url(#glow)"/>
+    <path d="M643 75 L665 95" stroke="#ffd86e" stroke-width="2.4" filter="url(#glow)"/>
+    <path d="M757 169 L779 189" stroke="#9ce9ff" stroke-width="2.2" filter="url(#glow)"/>
+    <path d="M758 75 L780 95" stroke="#ff98e8" stroke-width="2.2" filter="url(#glow)"/>
+    <path d="M621 169 L643 189" stroke="#9cffb8" stroke-width="2.2" filter="url(#glow)"/>
+  </g>
+
+  <!-- crystal cluster midpoint -->
+  <g transform="translate(700 133)" filter="url(#glow)">
+    <polygon points="0,-50 20,-12 0,50 -20,-12" fill="url(#crystalA)" opacity="0.98"/>
+    <polygon points="-44,-28 -24,0 -44,36 -60,4" fill="url(#crystalB)" opacity="0.92"/>
+    <polygon points="44,-28 60,4 44,36 24,0" fill="url(#crystalB)" opacity="0.92"/>
+    <polygon points="-16,-22 0,-6 -16,18 -30,2" fill="#e9fbff" opacity="0.82"/>
+    <polygon points="16,-22 30,2 16,18 0,-6" fill="#fbeaff" opacity="0.82"/>
+    <path d="M0,-50 L0,50 M-20,-12 L20,-12 M-44,36 L44,36" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.2" fill="none"/>
+  </g>
+
+  <!-- headline -->
+  <text x="700" y="104" font-family="DejaVu Sans,Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="url(#rainbow)" filter="url(#glow)">DENY  ✦  VERIFY  ✦  ISOLATE  ✦  PROVE</text>
+  <text x="700" y="222" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" letter-spacing="2" text-anchor="middle" fill="#dbe3ff">CRYSTAL REFLECTION POINT  |  SUNSHINE CORE  |  LIGHT FIBERS  |  VERIFIED EVIDENCE</text>
+
+  <!-- small rainbow ticks -->
+  <g opacity="0.45">
+    <path d="M70 180 v12" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M178 176 v18" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M286 171 v23" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M394 179 v15" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M502 173 v21" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M610 168 v26" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M790 168 v26" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M898 173 v21" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M1006 179 v15" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M1114 171 v23" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M1222 176 v18" stroke="url(#rainbow)" stroke-width="2"/>
+    <path d="M1330 180 v12" stroke="url(#rainbow)" stroke-width="2"/>
+  </g>
+
+  <!-- edge lights -->
+  <circle cx="72" cy="132" r="8" fill="#ff5e9f" filter="url(#softGlow)"/>
+  <circle cx="1328" cy="132" r="8" fill="#63cdff" filter="url(#softGlow)"/>
+</svg>

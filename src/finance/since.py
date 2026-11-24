@@ -130,7 +130,10 @@ def since(
 
     annualized_return = 0.0
     if annualize and holding_days > 0:
-        annualized_return = float((1 + cumulative_return) ** (365 / holding_days) - 1)
+        if 1.0 + cumulative_return <= 0.0:
+            annualized_return = -1.0
+        else:
+            annualized_return = float((1.0 + cumulative_return) ** (365 / holding_days) - 1.0)
 
     explanation = (
         f"Seit {reference_date} (Referenzwert={ref_value:.6f}) bis {current[0]} "

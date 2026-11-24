@@ -46,11 +46,15 @@ def verify_kyc(user: User, kyc_level: KycLevel) -> User:
 
 def authenticate(user: User, password_hash: str) -> bool:
     """Verify the user's password hash without any plaintext handling."""
+    if user.status != "ACTIVE" or not user.password_hash:
+        return False
     return secrets.compare_digest(user.password_hash, password_hash)
 
 
 def authorize(user: User, required_level: KycLevel) -> bool:
     """Check whether the user meets the required KYC level."""
+    if user.status != "ACTIVE":
+        return False
     user_level = int(user.kyc_level.name[-1])
     required = int(required_level.name[-1])
     return user_level >= required

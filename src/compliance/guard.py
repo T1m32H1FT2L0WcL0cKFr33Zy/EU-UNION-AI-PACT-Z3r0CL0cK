@@ -70,23 +70,32 @@ def _audit(action: str, path: str, identity: str, allowed: bool, reason: str = "
 
 
 def _normalize(path: str | Path) -> Path:
-    return Path(path)
+    return Path(path).resolve(strict=False)
 
 
 def _is_protected(path: Path, protected_paths: Iterable[str] | None) -> bool:
     """True if ``path`` is (or lives under) a protected core path.
 
-    Protected paths are repo-relative (e.g. ``src/compliance/guard.py``);
-    write targets are usually absolute. Suffix matching on path components
-    works for both.
+    Canonicalizes symlinks and ``..`` segments before checking exact or
+    parent-directory containment for both absolute and repo-relative paths.
     """
     if not protected_paths:
         return False
-    text = path.as_posix()
-    for protected in protected_paths:
-        protected = protected.rstrip("/")
-        if text == protected or text.endswith("/" + protected):
+    resolved = path.resolve(strict=False)
+    resolved_parts = resolved.parts
+    for raw_protected in protected_paths:
+        cleaned = raw_protected.rstrip("/")
+        if not cleaned:
+            continue
+        prot_path = Path(cleaned)
+        prot_resolved = prot_path.resolve(strict=False)
+        if resolved == prot_resolved or prot_resolved in resolved.parents:
             return True
+        prot_parts = prot_path.parts
+        if len(prot_parts) <= len(resolved_parts):
+            for idx in range(len(resolved_parts) - len(prot_parts) + 1):
+                if resolved_parts[idx : idx + len(prot_parts)] == prot_parts:
+                    return True
     return False
 
 

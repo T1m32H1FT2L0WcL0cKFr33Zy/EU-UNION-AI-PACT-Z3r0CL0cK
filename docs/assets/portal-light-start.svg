@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-label="Portal light start banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080818"/>
+      <stop offset="50%" stop-color="#130b2f"/>
+      <stop offset="100%" stop-color="#03030a"/>
+    </linearGradient>
+    <radialGradient id="portal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="8%" stop-color="#fff6c7" stop-opacity="1"/>
+      <stop offset="18%" stop-color="#ffd84a" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#ff8af2" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#7ae3ff" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#7eff95" stop-opacity="0.65"/>
+      <stop offset="76%" stop-color="#9a7bff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#9a7bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rainbowText" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5151"/>
+      <stop offset="18%" stop-color="#ffb84d"/>
+      <stop offset="34%" stop-color="#ffe96a"/>
+      <stop offset="50%" stop-color="#7cff8f"/>
+      <stop offset="68%" stop-color="#6ad9ff"/>
+      <stop offset="84%" stop-color="#8f7dff"/>
+      <stop offset="100%" stop-color="#ff75dd"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur1"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="480" fill="url(#bg)"/>
+  <g opacity="0.9">
+    <circle cx="800" cy="210" r="150" fill="url(#portal)" filter="url(#glow)"/>
+    <circle cx="800" cy="210" r="110" fill="none" stroke="#fff7c0" stroke-width="2.5" opacity="0.9"/>
+    <circle cx="800" cy="210" r="138" fill="none" stroke="#7ae3ff" stroke-width="1.5" opacity="0.65"/>
+    <circle cx="800" cy="210" r="166" fill="none" stroke="#ff8af2" stroke-width="1.5" opacity="0.45"/>
+  </g>
+  <g opacity="0.95" fill="#fff">
+    <circle cx="250" cy="80" r="2.5"/><circle cx="290" cy="120" r="1.9"/><circle cx="1330" cy="90" r="2.2"/><circle cx="1260" cy="130" r="1.8"/>
+    <text x="220" y="140" font-size="20" fill="#d7efff">✦ ❄ ✦ ❄ ✦</text>
+    <text x="1210" y="140" font-size="20" fill="#d7efff">❄ ✦ ❄ ✦ ❄</text>
+  </g>
+  <text x="800" y="380" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="46" font-weight="700" fill="url(#rainbowText)" filter="url(#glow)">
+    ☀ PORTAL ✦ LIGHT ✦ ENTRY ☾
+  </text>
+</svg>

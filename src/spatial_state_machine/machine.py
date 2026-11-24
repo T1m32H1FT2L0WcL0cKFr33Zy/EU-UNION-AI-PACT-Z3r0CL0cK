@@ -106,12 +106,14 @@ class PhysicalAsset:
         """
         failed = [c for c in self.checks if not c.passed]
         if failed:
+            self.seal = ""
             self._transition(AssetState.REJECTED, f"Check fehlgeschlagen: {failed[0].detail}")
             return self.state
 
         kinds = {c.kind for c in self.checks if c.passed}
         missing = {k.value for k in CheckKind} - kinds
         if missing:
+            self.seal = ""
             self._transition(AssetState.MAYBE, f"Checks unvollständig: {sorted(missing)}")
             return self.state
 

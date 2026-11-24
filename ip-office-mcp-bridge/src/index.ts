@@ -12,7 +12,17 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from "@modelcontextprotocol/sdk/types.js";
+import crypto from "crypto";
 import axios from "axios";
+
+function escapeXml(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
 
 // Instanziierung des MCP-Servers
 const server = new Server(
@@ -92,31 +102,45 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
   }
 
   if (name === "submit_patent_draft") {
-    const { targetOffice, title, author, patentRef, descriptionMarkdown } = args as any;
+    const { targetOffice, title, author, patentRef, descriptionMarkdown } = (args ?? {}) as Record<
+      string,
+      unknown
+    >;
+    const allowedOffices = new Set(["EPO", "EUIPO", "USPTO", "WIPO"]);
+    const office = String(targetOffice ?? "");
+    if (!allowedOffices.has(office) || !title || !author || !descriptionMarkdown) {
+      return {
+        content: [{ type: "text", text: "Ungültige Patentanmelde-Parameter." }],
+        isError: true,
+      };
+    }
 
-    // Erstellung des WIPO ST.96 / EPO XML Payloads
-    const xmlPayload = `
-      <?xml version="1.0" encoding="UTF-8"?>
-      <ip-application office="${targetOffice}">
-        <meta>
-          <creator>${author}</creator>
-          <reference>${patentRef || "PENDING"}</reference>
-          <timestamp>${new Date().toISOString()}</timestamp>
-        </meta>
-        <title>${title}</title>
-        <body>${descriptionMarkdown}</body>
-      </ip-application>
-    `;
+    // Erstellung des XML-escaped WIPO ST.96 / EPO XML Payloads (DRY-RUN / PREPARE ONLY)
+    const xmlPayload = [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      `<ip-application office="${escapeXml(office)}">`,
+      "  <meta>",
+      `    <creator>${escapeXml(author)}</creator>`,
+      `    <reference>${escapeXml(patentRef || "PENDING")}</reference>`,
+      `    <timestamp>${new Date().toISOString()}</timestamp>`,
+      "  </meta>",
+      `  <title>${escapeXml(title)}</title>`,
+      `  <body>${escapeXml(descriptionMarkdown)}</body>`,
+      "</ip-application>",
+    ].join("\n");
+    const payloadSha256 = crypto.createHash("sha256").update(xmlPayload, "utf8").digest("hex");
 
-    // Hier erfolgt die eIDAS/QES-Signatur und der API-Post zum Zielamt
+    // Keine direkte Einreichung ohne konfigurierte eIDAS/QES-Signatur & Amts-API-Credentials
     return {
       content: [
         {
           type: "text",
-          text: `✅ Patentanmeldung erfolgreich an ${targetOffice} übermittelt!\n` +
-                `Autor: ${author}\n` +
-                `Referenz: ${patentRef}\n` +
-                `Amtlicher Eingangsstempel erhalten. XML Payload erfolgreich verarbeitet.`,
+          text:
+            `STATUS: DRY_RUN_PREPARED (keine Live-Übermittlung an ${office})\n` +
+            `Autor: ${String(author)}\n` +
+            `Referenz: ${String(patentRef || "PENDING")}\n` +
+            `Payload SHA-256: ${payloadSha256}\n` +
+            `Hinweis: Für eine rechtsverbindliche Einreichung sind eIDAS/QES-Signatur und konfigurierter Amts-API-Endpoint erforderlich.`,
         },
       ],
     };

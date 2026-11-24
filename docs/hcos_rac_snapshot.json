@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "scanner": "hcos-rac (HCOS TITAN Universal Connector)",
+  "execution_mode": "PASSIVE",
+  "scanned_at_utc": "2026-11-23T03:32:52Z",
+  "scanned_commit": "ce2c333dd824bfa49b2c52ba29bed018a05bbbb5",
+  "snapshot_id": "sha256:49ec4926805536725feb411e954eb1b2e951cefbc9c319b5771214bf6ec20895",
+  "merkle_root": "519ddc5c86ff48b92f2183bdbcdd0b071c83753cd18b099ba8c8fa24d1e84abd",
+  "evidence_verified": true,
+  "verified_records": 1151,
+  "failed_records": 0,
+  "autarky_score": 11.11,
+  "license_status": "APPROVED",
+  "detected_license": "EUPL-1.2",
+  "arc_plan_sha256": "sha256:cae6ab9b009fb325012b10a4d1ca962506d400cafcc2be46c9f44e84d7b61794",
+  "counts": {
+    "components": 5561,
+    "interfaces": 717,
+    "connectors": 127,
+    "sync_flows": 0,
+    "findings": 0,
+    "evidences": 1151
+  },
+  "layers": {
+    "UI": 3076,
+    "Service": 2216,
+    "Config": 232,
+    "CDC/Events": 19,
+    "EVM": 8,
+    "MCP": 8,
+    "PostgreSQL": 2
+  },
+  "detected_interfaces": [
+    "evm-rpc",
+    "http",
+    "http-openapi",
+    "kdb-ipc",
+    "mcp",
+    "otel",
+    "postgres"
+  ],
+  "gates": {
+    "G0_scope_confirmed": true,
+    "G1_repo_license_documented": false,
+    "G2_contract_approved": false,
+    "G3_static_offline_complete": true,
+    "G4_active_endpoint_approved": false,
+    "G5_test_criteria_met": false,
+    "G6_evidence_verified": true
+  },
+  "note": "Offline passive snapshot captured by hcos-rac on ionos-vps; G1/G2/G4/G5 remain false until active contracts and license headers are explicitly verified."
+}

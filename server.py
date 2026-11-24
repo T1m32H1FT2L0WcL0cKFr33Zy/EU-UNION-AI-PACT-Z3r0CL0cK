@@ -37,7 +37,11 @@ class _RouterHandler(SimpleHTTPRequestHandler):
         return super().translate_path(path)
 
     def end_headers(self) -> None:
-        self.send_header("Access-Control-Allow-Origin", "*")
+        cors_origin = os.environ.get("FINANCE_CORS_ORIGIN", "http://127.0.0.1:8081")
+        self.send_header("Access-Control-Allow-Origin", cors_origin)
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "SAMEORIGIN")
+        self.send_header("Referrer-Policy", "no-referrer")
         super().end_headers()
 
 

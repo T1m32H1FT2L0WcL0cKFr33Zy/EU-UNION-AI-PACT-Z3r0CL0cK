@@ -110,6 +110,8 @@ class KillSwitch:
             raise RuntimeError("kill-switch is disarmed")
         if not self.multisig.is_approved(multisig_action):
             raise PermissionError("kill-switch requires 5/7 multi-sig approval")
+        # Consume approval so a past multisig grant cannot be replayed.
+        self.multisig.approvals.pop(multisig_action, None)
         started = time.perf_counter_ns()
         movable = [a for a in assets if not a.in_vault]
         self.vault.absorb(movable, reason)

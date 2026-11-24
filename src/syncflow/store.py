@@ -102,7 +102,8 @@ class Store:
             raise VersionConflict(task)
         allowed = {"title", "status", "description"}
         values = {key: value for key, value in patch.items() if key in allowed}
-        updated = task.model_copy(update={**values, "version": task.version + 1})
+        merged = {**task.model_dump(), **values, "version": task.version + 1}
+        updated = Task.model_validate(merged)
         self.add_task(updated)
         return updated
 

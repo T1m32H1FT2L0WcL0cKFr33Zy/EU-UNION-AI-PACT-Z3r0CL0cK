@@ -114,7 +114,12 @@ def bind_stream(stream: DataStream, workdir: Path, repo_root: Path) -> Connectio
         )
         return binding
 
-    source_path = (repo_root / src.location).resolve()
+    resolved_root = repo_root.resolve()
+    source_path = (resolved_root / src.location).resolve()
+    if source_path != resolved_root and resolved_root not in source_path.parents:
+        binding.status = "error"
+        binding.detail = f"Pfad ausserhalb des Repository-Roots blockiert: {src.location}"
+        return binding
     if not source_path.is_file():
         binding.status = "error"
         binding.detail = f"Quelldatei fehlt: {src.location}"

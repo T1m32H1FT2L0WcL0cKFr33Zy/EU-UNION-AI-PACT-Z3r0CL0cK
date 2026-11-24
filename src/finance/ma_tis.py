@@ -67,7 +67,17 @@ class RiskManagement:
     instruments_allowed: List[str] = field(default_factory=list)
 
     def validate_order(self, order: NautilusFixExecution, current_exposure: float) -> bool:
-        notional = (order.price or 0.0) * order.quantity
+        import math
+
+        if not math.isfinite(order.quantity) or order.quantity <= 0:
+            return False
+        if not math.isfinite(current_exposure) or current_exposure < 0:
+            return False
+        if self.instruments_allowed and order.symbol not in self.instruments_allowed:
+            return False
+        if order.price is None or not math.isfinite(order.price) or order.price <= 0:
+            return False
+        notional = order.price * order.quantity
         if notional > self.max_position_notional:
             return False
         if current_exposure + notional > self.max_position_notional:
