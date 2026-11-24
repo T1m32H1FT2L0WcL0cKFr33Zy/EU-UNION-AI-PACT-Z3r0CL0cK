@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "repository": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
   "branch": "feat/visual-trust-architecture",
-  "commit_sha": "ce2c333dd824bfa49b2c52ba29bed018a05bbbb5",
+  "commit_sha": "ba1c9b69fdb50ac24f05c5d03828f176fe7db891",
   "workflow_run_id": "local",
-  "created_at_utc": "2026-11-23 17:55 UTC",
+  "created_at_utc": "2026-11-24 04:27 UTC",
   "overall_status": "PARTIAL",
   "release_decision": "NOT APPROVED",
   "audit_categories": [
@@ -26,22 +26,22 @@
   "artifacts": [
     {
       "path": "audit/evidence/audit-results.json",
-      "sha256": "7944e5338ace1529b3f518e38a2f7e1c90b355df942ecf4428a5e3baafe40dc6",
+      "sha256": "e68d7444ea3f9d4aaf560b12ece4834797d06c01d0d10d7c56b58602a313b7b1",
       "bytes": 7149
     },
     {
       "path": "audit/evidence/negative-tests.xml",
-      "sha256": "4c8ea94c41aa49babf05bf7b840f2e53f296c349f590cd99c22d7e4db4f30816",
+      "sha256": "1c838b3d5b7803ca189b27c4ba4ba9a75e515f6f731e76aae1157391079fb798",
       "bytes": 6290
     },
     {
       "path": "audit/evidence/safety-tests.xml",
-      "sha256": "1569f47edfb485564e82c54a38e52b57df5b8ba8d0364deff10525c26c1c7697",
+      "sha256": "386615a9c52f596a3852706b069c3cd6a97710be9fd29ab5415fcb0b4d4e5561",
       "bytes": 1349
     },
     {
       "path": "audit/reports/audit-summary.md",
-      "sha256": "bb77598533cd4324db124d86754c49f734b8158c5938e66db1c9815eef409b03",
+      "sha256": "7fae0376899aac3b7f221b852606ad6fd29c967b007380c3db221ec47d00c8f5",
       "bytes": 1509
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "path": "docs/images/audit-seal.svg",
-      "sha256": "fd598f087d07abc9fc8e6b0c579a75f5e268c39b52f1320250e6c1758bbd6362",
+      "sha256": "06e9b2c9161b191ddcafe6e0e990cf0dd355863a56afd6612cf4f9052318f16a",
       "bytes": 3602
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs/visual_trust_report.json",
-      "sha256": "da8b8843181b4ef52dc5ca9925c8bd73c7474fd850b8f733722be3d2c3b3d56e",
+      "sha256": "1a0eadc09fc16b2f4c4ca4314a0963d3a4ab2cd7f8afd457276a63ba02438311",
       "bytes": 9555
     },
     {
