@@ -69,10 +69,13 @@ jobs:
           [extend]
           useDefault = true
           [allowlist]
-          description = "Exclude frozen historical archive snapshots and test fixtures"
+          description = "Exclude frozen historical archive snapshots, authored concept prose, generated search index, and negative test fixtures"
           paths = [
             '''^archives/''',
             '''^docs/konzepte/''',
+            '''^docs/index\.json$''',
+            '''^research/concepts/''',
+            '''^audit/evidence/negative-tests\.xml$''',
             '''^tests/'''
           ]
           TOML

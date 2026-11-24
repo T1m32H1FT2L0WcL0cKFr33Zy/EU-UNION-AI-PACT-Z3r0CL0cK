@@ -241,7 +241,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 <!-- START:NEG_TESTS -->
 - **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
 - **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
-- **Commit / Stand:** `e14ef82` (`2026-11-24 04:50 UTC`)
+- **Commit / Stand:** `9ebc7b5` (`2026-11-24 04:59 UTC`)
 <!-- END:NEG_TESTS -->
 
 <div align="center">
@@ -259,7 +259,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 - **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
 
 <!-- START:VISUAL_TRUST_AUDIT -->
-> **Gesamtstatus:** `PARTIAL` · **Commit:** `e14ef82` · **Stand:** `2026-11-24 04:50 UTC`  
+> **Gesamtstatus:** `PARTIAL` · **Commit:** `9ebc7b5` · **Stand:** `2026-11-24 04:59 UTC`  
 > *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
 
 | ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |
