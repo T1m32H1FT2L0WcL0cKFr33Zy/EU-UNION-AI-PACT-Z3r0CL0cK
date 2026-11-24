@@ -35,7 +35,7 @@ const manifest = {
 // 1. Scanne und hashe alle spezialisierten Module
 console.log('\x1b[1;33m[1/3] Hashe spezialisierte Module in /packages...\x1b[0m');
 if (fs.existsSync(modulesDir)) {
-  const packages = fs.readdirSync(modulesDir);
+  const packages = fs.readdirSync(modulesDir).sort();
   packages.forEach((pkg) => {
     const pkgPath = path.join(modulesDir, pkg);
     if (fs.statSync(pkgPath).isDirectory()) {
@@ -58,7 +58,7 @@ if (fs.existsSync(modulesDir)) {
 console.log('\n\x1b[1;33m[2/3] Hashe CLI- & MCP-Tools in /bin...\x1b[0m');
 const binDir = path.join(__dirname, '../bin');
 if (fs.existsSync(binDir)) {
-  const tools = fs.readdirSync(binDir);
+  const tools = fs.readdirSync(binDir).sort();
   tools.forEach((tool) => {
     const toolContent = fs.readFileSync(path.join(binDir, tool), 'utf8');
     const toolHash = hashContent(toolContent);

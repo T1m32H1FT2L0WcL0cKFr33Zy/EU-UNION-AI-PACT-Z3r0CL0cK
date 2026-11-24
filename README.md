@@ -104,6 +104,7 @@ Das vollständige **DP Masterbook** (Creation by Daniel Pohl — *27 kuratierte 
 | **Souveräne Kommunikation (PDF)** | [`docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf`](docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf) | Souveränes Resonanz-Kommunikationsprotokoll |
 | **Masterbook Lettre (PDF)** | [`docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf`](docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf) | Vollständige Druck-/Lese-Ausgabe (komprimiert) |
 | **Konzept-zu-Code-Matrix (01–27)** | [`docs/architecture/concept-to-code-matrix.md`](docs/architecture/concept-to-code-matrix.md) | Vollständige Abdeckung aller 27 Konzepte inkl. POS (`pos_circulations`), NEXUS-EUR (`nexus_eur`), RWA Asset Taxi (`asset_taxi`) & System Access Points (`access_points`) |
+| **PR-, Commit- & Merge-Audit** | [`docs/audit/pr-commit-history-audit.md`](docs/audit/pr-commit-history-audit.md) | Vollständige Historien-Auswertung aller 72 PRs, 298 Commits auf `main` & GitHub-Attestierungspfad |
 
 <details>
 <summary><strong>DP Masterbook — Architektur-Infografik-Galerie (8 Original-Tafeln)</strong></summary>
@@ -164,37 +165,40 @@ Das vollständige **DP Masterbook** (Creation by Daniel Pohl — *27 kuratierte 
 flowchart TB
   EXT(["Externer Request / Quelle / Partner-Payload"])
 
-  subgraph L1["1. DENY — Ingress, Secret- & EU-AI-Act-Abwehr"]
+  subgraph L1["1. DENY - Ingress, Secret- und EU-AI-Act-Abwehr"]
     direction LR
-    P1["ComplianceEngine<br/>(Secrets · Eval · HTTP · Timeout)"]
-    P2["EUActSovereigntyCheck<br/>(Grundrechte · Pflicht-Docs)"]
+    P1["ComplianceEngine<br/>Secrets · Eval · HTTP · Timeout"]
+    P2["EUActSovereigntyCheck<br/>Grundrechte · Pflicht-Docs"]
+    P1 --> P2
   end
 
-  subgraph L2["2. VERIFY — Identity, Policy Gate & Finance Risk"]
+  subgraph L2["2. VERIFY - Identity, Policy Gate und Finance Risk"]
     direction LR
-    V1["ControlPlane &amp; ToolRegistry<br/>(Agent-Freigabe · Least Privilege · Kill-Switch)"]
-    V2["PolicyEngine &amp; Finance Risk<br/>(RiskTier · KYC · AML Freeze)"]
+    V1["ControlPlane + ToolRegistry<br/>Agent-Freigabe · Least Privilege · Kill-Switch"]
+    V2["PolicyEngine + Finance Risk<br/>RiskTier · KYC · AML Freeze"]
+    V1 --> V2
   end
 
-  subgraph L3["3. ISOLATE — Runtime Write Guard &amp; Core Integrity"]
+  subgraph L3["3. ISOLATE - Runtime Write Guard und Core Integrity"]
     direction LR
-    I1["compliance.guard<br/>(Read-Only Fail-Closed · Core-Block)"]
-    I2["anchor_check &amp; decouple_check<br/>(L0 Merkle-Anchor · Partnerneutralität)"]
+    I1["compliance.guard<br/>Read-Only Fail-Closed · Core-Block"]
+    I2["anchor_check + decouple_check<br/>L0 Merkle-Anchor · Partnerneutralitaet"]
+    I1 --> I2
   end
 
-  subgraph L4["4. PROVE — Hash-Ledger, Custody &amp; Cryptographic Evidence"]
+  subgraph L4["4. PROVE - Hash-Ledger, Custody und Cryptographic Evidence"]
     direction LR
-    A1["LedgerService &amp; CustodyChain<br/>(Double-Entry SHA-256 · L0–L6)"]
-    A2["evidence-manifest · SBOM · HCOS-RAC<br/>(SHA-256 · JUnit XML · Attestation)"]
+    A1["LedgerService + CustodyChain<br/>Double-Entry SHA-256 · L0-L6"]
+    A2["evidence-manifest · SBOM · HCOS-RAC<br/>SHA-256 · JUnit XML · Attestation"]
   end
 
-  EXT -->|"Untrusted Input"| P1 --> P2
-  P2 -->|"Geprüft"| V1 --> V2
-  V2 ==>|"Allow (Verified)"| I1 --> I2
+  EXT -->|"Untrusted Input"| P1
+  P2 -->|"Geprueft"| V1
+  V2 ==>|"Allow (Verified)"| I1
   V2 -.->|"Deny / HITL / Kill-Switch"| A2
   I1 -->|"Guarded State"| A1
   I1 -.->|"Write-Guard Audit JSONL"| A2
-  A1 -.->|"Hash-Chain &amp; Evidence"| A2
+  A1 -.->|"Hash-Chain + Evidence"| A2
 ```
 
 #### Connection-Matrix (Kernpfade)
@@ -237,7 +241,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 <!-- START:NEG_TESTS -->
 - **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
 - **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
-- **Commit / Stand:** `ce2c333` (`2026-11-23 17:55 UTC`)
+- **Commit / Stand:** `9ebc7b5` (`2026-11-24 04:59 UTC`)
 <!-- END:NEG_TESTS -->
 
 <div align="center">
@@ -255,7 +259,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 - **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
 
 <!-- START:VISUAL_TRUST_AUDIT -->
-> **Gesamtstatus:** `PARTIAL` · **Commit:** `ce2c333` · **Stand:** `2026-11-23 17:55 UTC`  
+> **Gesamtstatus:** `PARTIAL` · **Commit:** `9ebc7b5` · **Stand:** `2026-11-24 04:59 UTC`  
 > *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
 
 | ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |

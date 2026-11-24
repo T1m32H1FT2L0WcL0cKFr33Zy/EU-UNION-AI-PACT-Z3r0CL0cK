@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261016-E1FE0E0C816C",
-  "merkle_root": "e1fe0e0c816c0d2a5e9093351b7f0966d8b1991caa38954b6da2e42095650a6c",
+  "production_id": "EUU-DP-20261124-70F2CBA29105",
+  "merkle_root": "70f2cba291055f84599498e055734717b46c518fdd59bf6d35097659949bd476",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -158,6 +158,11 @@
       "sha256": "1d120a422bada67155192eb43edd3018645137d5005b2569b75fb9d9e57d18b7"
     },
     {
+      "path": ".github/workflows/visual-trust-audit.yml",
+      "bytes": 8521,
+      "sha256": "8e4ac622c07e5718d23f27f3f53f2b1d4b198abee5af68e4aee31889b884ab2b"
+    },
+    {
       "path": ".github/workflows/xray-first-mode.yml",
       "bytes": 1582,
       "sha256": "463cbad2eb41346ac22a9764cc504692100e461821b1f9f1382768bdfc1f78e4"
@@ -198,9 +203,19 @@
       "sha256": "bbe8894d3c8ca4313624eee6a0d56f7cbbf477538cd913f46d41a5dccf0033bc"
     },
     {
+      "path": "AUDIT_SHA256SUMS.txt",
+      "bytes": 1079,
+      "sha256": "b13ee87c57100409f5b8a0346b7fec00b30ca4cb5a58030611936e06d1bd2bda"
+    },
+    {
       "path": "CONSOLIDATION.md",
       "bytes": 5070,
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 1700,
+      "sha256": "a49a35711fdcf4688b7b5ec6e4dffc45996eb69b2b73c9ae5eef6bf6dffcba8b"
     },
     {
       "path": "CROSS_PIPELINE.md",
@@ -239,8 +254,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 91104,
-      "sha256": "2f649bb59d38d2deddf816429f75585790b71322c847141ad26946164ac2bbf2"
+      "bytes": 111041,
+      "sha256": "136e984736eb28dd2b1b0d6c24ce32714a592ff3a5909eedd6c90b1c61465c8b"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 2979,
+      "sha256": "df179506fe0cf930f3137e4222c874bcdcd6d2c578b1f5f8bbf401db52c86044"
     },
     {
       "path": "SOP_DEEP_RESEARCH.md",
@@ -46748,14 +46768,44 @@
       "sha256": "44a244a3817413d9641b9d4fde8bfdd7d3293e26db5a39b5cee7aa946e51a163"
     },
     {
+      "path": "audit/evidence/audit-results.json",
+      "bytes": 7149,
+      "sha256": "b6002ecd6b2f7f40f18b8189b09e1abedd475f30e7de7597086166b75bddbc5d"
+    },
+    {
+      "path": "audit/evidence/checksums.sha256",
+      "bytes": 1079,
+      "sha256": "b13ee87c57100409f5b8a0346b7fec00b30ca4cb5a58030611936e06d1bd2bda"
+    },
+    {
+      "path": "audit/evidence/evidence-manifest.json",
+      "bytes": 2676,
+      "sha256": "cf9a97c33be25f0869e457ab663abf47c0a7f3227ecba70c9207979b3da8a387"
+    },
+    {
+      "path": "audit/evidence/negative-tests.xml",
+      "bytes": 6290,
+      "sha256": "6bd3b6eb2269e49c984a3d334e9b2abb8587740c1ab43489c1dc62df0c936194"
+    },
+    {
+      "path": "audit/evidence/safety-tests.xml",
+      "bytes": 1349,
+      "sha256": "6f0752afb5f2b0d0f23a586bc12e2cddb27bcf211364807bd2bf166a6c5b43ef"
+    },
+    {
+      "path": "audit/reports/audit-summary.md",
+      "bytes": 1509,
+      "sha256": "e9f23e640c3076ce3c56b33dbf9f5987b4f7c2e975a1470e8652b6ad0aacc3a4"
+    },
+    {
       "path": "bin/archive-persistent.js",
       "bytes": 1782,
       "sha256": "f783342abbcd2fd1d87223c40c622c4c76b3cde1042b96b7429e046243aa0253"
     },
     {
       "path": "bin/generate-ip-hashes.js",
-      "bytes": 3434,
-      "sha256": "941ace9319ed1bfc3eb1d16861ecd9da172c76bfe8f6fdff560a121d1cb43347"
+      "bytes": 3502,
+      "sha256": "27f1a38c63bae3e4868ba76b8eb610a03c0bc0ea555d1205ecda911a90db3b47"
     },
     {
       "path": "bin/layer-treemap.js",
@@ -46799,8 +46849,8 @@
     },
     {
       "path": "bin/xray-inspector.js",
-      "bytes": 2129,
-      "sha256": "f9cef184fcada11b451002c37f4b858d6b0e82f13c202f1daad3ae0070a5f3a3"
+      "bytes": 3394,
+      "sha256": "d70c1e4a4bf905bee781268bf49c444d4247a220b3a4ea0a8b1647eaf52d4880"
     },
     {
       "path": "catalog/architecture_catalog.yaml",
@@ -46884,8 +46934,8 @@
     },
     {
       "path": "deploy/agentic_grid/docker-compose.grid.yml",
-      "bytes": 1650,
-      "sha256": "ec4b5e567481eb9badb61bd2bef070e6a5d5f2024f4b77b7e542b7a8f385c969"
+      "bytes": 1660,
+      "sha256": "aaf0de40f7210728caf2523979403398a5fa9ac522da05da0e758ddf42f55081"
     },
     {
       "path": "deploy/agentic_grid/tools/agent-zero.sh",
@@ -47743,6 +47793,46 @@
       "sha256": "8653905e667e65e9124f44e282eca8e932ed4e8131420d718c3ea40286027311"
     },
     {
+      "path": "docs/architecture/concept-to-code-matrix.md",
+      "bytes": 6943,
+      "sha256": "4373a0eade76694638512d5c925c54726860e2ca95ea881c6db797193eb27930"
+    },
+    {
+      "path": "docs/architecture/connection-matrix.md",
+      "bytes": 4321,
+      "sha256": "dd8f8b11704aa6eb324c4df8fac5f95c5014da22c5edbcfcf5208cc92b5889bc"
+    },
+    {
+      "path": "docs/architecture/layer-mapping.md",
+      "bytes": 3913,
+      "sha256": "61ca8d8d999e1f8cbb981ee3ef4fdf8a18aa9fed166b63b38900c07e5f1eead2"
+    },
+    {
+      "path": "docs/assets/earth-hand-faith-portal.png",
+      "bytes": 3238402,
+      "sha256": "6e3dfaf04c1b48bf4ad185e92d2a08806be9e9c6d790764d7b0e73ee38882390"
+    },
+    {
+      "path": "docs/assets/portal-light-finish.svg",
+      "bytes": 2603,
+      "sha256": "9b792cb46cf93caa2e1439ddf0f3e41db3373b7b59d88f69549894e4f87b3a80"
+    },
+    {
+      "path": "docs/assets/portal-light-start.svg",
+      "bytes": 2816,
+      "sha256": "f0208de9ce92c820356704f70a17721fd181d8cd3112a9a7c664067bd4b8f3a3"
+    },
+    {
+      "path": "docs/assets/rainbow-header.svg",
+      "bytes": 2763,
+      "sha256": "0d81dba351eea2064190ff7a6a8b7941183ed82b083e14d342aef40e9d9af8e9"
+    },
+    {
+      "path": "docs/assets/reflection-midpoint.svg",
+      "bytes": 6480,
+      "sha256": "d35d370c257231ebcd160e100f4e0a4c28ef95b26aa0150fb333bcc66ac55463"
+    },
+    {
       "path": "docs/assets/worldbank-eyes-aether-1.png",
       "bytes": 2498997,
       "sha256": "b950f1bde22cdf82eb6dee04d59ecbeaaef0ef18c12f177cf13fe2373c4dceb3"
@@ -47751,6 +47841,26 @@
       "path": "docs/assets/worldbank-eyes-aether-2.png",
       "bytes": 749516,
       "sha256": "7e17c9ba34716583d903b102a78001e8b8c67a5a68e3ce9c7767704d64e8e6ca"
+    },
+    {
+      "path": "docs/audit/VISUAL_TRUST_MASTER_FORM.md",
+      "bytes": 12283,
+      "sha256": "28d664f0e3d36e55516a2c6be250f2e50c812c5d8a4701896f656daa4a21d734"
+    },
+    {
+      "path": "docs/audit/implementation-gap-analysis.md",
+      "bytes": 5166,
+      "sha256": "94c62a2b3742e76c5cc4a33f12080ae18342949e6b7060db0d8410243d0fbfe8"
+    },
+    {
+      "path": "docs/audit/pr-commit-history-audit.md",
+      "bytes": 18660,
+      "sha256": "417f8c33900c58a7e3ec1d2fbb444c268bd11224397c5e8c0d74c6a7352183b6"
+    },
+    {
+      "path": "docs/audit/repository-inventory.md",
+      "bytes": 5450,
+      "sha256": "497a5fd0253f0b4ddc39b68a7368393c544c189a08bff7082654a855a4b0cd21"
     },
     {
       "path": "docs/audit.html",
@@ -47861,6 +47971,26 @@
       "path": "docs/github/README.md",
       "bytes": 6077,
       "sha256": "75f45b5401d7a93f1172b5c80c46a35df37b329ea023a7e57a59331c0c72f64c"
+    },
+    {
+      "path": "docs/hcos_rac_snapshot.json",
+      "bytes": 1542,
+      "sha256": "269df7cf4be4c5346989468dc837962bba0f3dfae2411e157915100afb073cf3"
+    },
+    {
+      "path": "docs/images/architecture-layers.svg",
+      "bytes": 6359,
+      "sha256": "d48a3caeccea32f2cfd696985e60a36b3402a3b5debe264dc3f9a666f0a72f78"
+    },
+    {
+      "path": "docs/images/audit-seal.svg",
+      "bytes": 3602,
+      "sha256": "79cf13461c9fd1a64d00a153c5c00c4a4c64e43987a036dc781fcab0b7c71dfb"
+    },
+    {
+      "path": "docs/images/world-infrastructure-map.svg",
+      "bytes": 5297,
+      "sha256": "b546fb9ba0642551bfc4d77d52f158ac49102b5130371b2dc507a805aa08283b"
     },
     {
       "path": "docs/index.json",
@@ -48001,6 +48131,1381 @@
       "path": "docs/konzepte/INDEX.md",
       "bytes": 21130,
       "sha256": "93bd91aefd187dd0e16a9c23e0a194da64d042018f21a885d8d51c157bbcb434"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/01_Architektur_des_autonomen_Liquiditäts_Ökosystems.jpg",
+      "bytes": 307083,
+      "sha256": "1285fa2e5758b3e7a9c803bdf850d8d9838568d06cdf4345272675f747f31a0c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/02_ChatGPT_Image_10_Mai_2026_06_59_59.jpg",
+      "bytes": 285547,
+      "sha256": "4f64e732d4573f8f18ef2299497e15de59df4206cc66cb3ee441b8131436daae"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/03_Das_Moneyfluss_Konzept_im_Überblick.jpg",
+      "bytes": 267395,
+      "sha256": "f8f749ca40a5f84afd8a285a6726c7a1f959c93e11790492956c718489584b50"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/04_EBABF8F2_B2EA_46A0_9B33_2DC6C3947060.jpg",
+      "bytes": 222255,
+      "sha256": "80f8d7ffcfe2e01e44f09c8d7cc2f4a483c9b8b7eb4d9877c8f2366a53efbc1f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/05_Finanzmärkte_Theorie_und_Realität.jpg",
+      "bytes": 336667,
+      "sha256": "ac49f04f1b5955a70db2d7abfac349d0490cc1057015ec0af19b4f5f809b737c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/06_Konzept_Architektur_der_Finanzmechanismen.jpg",
+      "bytes": 265506,
+      "sha256": "b8f9d0aded33f8bf60355dbc40f70586eed763129a97e599f3656f6146e8c8d1"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/07_Moneyfluss_Credit_Rotation_und_DAO_Liquidität.jpg",
+      "bytes": 274429,
+      "sha256": "ad00a64868dcbe0704cd6444dc61c6cb30406fd835b3c7aa7a95e09eada1925c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/BILDER/08_Moneyfluss_Zweistufige_Web3_Finanzstrategie.jpg",
+      "bytes": 265284,
+      "sha256": "fd7155f430bb4cdc2cdf7f1c81d7d6e6051c5f62e5ac3e252716b6d126e0e36e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/DP_MASTERBOOK.md",
+      "bytes": 187521,
+      "sha256": "d71345d51597558560f15bf3ab40e55cde171a1d1694d0a976f5a9a8c66e1c83"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf",
+      "bytes": 27374161,
+      "sha256": "85adba3cf22a54da1488349e26abcfeb7bd9f57ea76592c9d272d2d717d61431"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/EXECUTIVE_SUMMARY.pdf",
+      "bytes": 55373,
+      "sha256": "756d8a23a67c2dbea2e75284fe6324ced548e8af86daa8d1539f15cc86fd66bf"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/INDEX.md",
+      "bytes": 3300,
+      "sha256": "0d7ab0f651a49c9e3918054509bf834a904c32b7345593f09219fcbfba369a5d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf",
+      "bytes": 276158,
+      "sha256": "fc8c866391b4065885783ada9ff312b7c1dd54d89b166ac7693005b04224444a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/MASTERPLAN.md",
+      "bytes": 11364,
+      "sha256": "e41a3ad1e0305597de613e9699b1b2a1dbea1786cf645f45d8909f474ec51ac6"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_01.md",
+      "bytes": 7757,
+      "sha256": "8f2d56b1790c3110dc38c2986cbc8b2c704f8dd3a84aa401e0b76cb48bcd389d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_02.md",
+      "bytes": 4541,
+      "sha256": "ecb8a3b6423b299705182a4bef78673bdc83700f2aaa081705c3e3ccae876d10"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_03.md",
+      "bytes": 6312,
+      "sha256": "5675d71e19723e0934d1af71c306e667afc4c836207d9dfe7fdf1ed1819e01b8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_04.md",
+      "bytes": 3513,
+      "sha256": "9cd72d940bfcc92d9b8e2a2bd903e67e6499a58a49c52e71c8900b55d0991e49"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_05.md",
+      "bytes": 3757,
+      "sha256": "ac69382e8ecdb7ae6d0b7bc88b67aff4b2fc93c9410afe8f5a1951915babd199"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_06.md",
+      "bytes": 3809,
+      "sha256": "562bf14f92c39a89e7076d5982b556aacf0277f46d421e4f2d8b7e1d5185914c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_07.md",
+      "bytes": 3286,
+      "sha256": "8cb9403a5be43b87ea9b709a5bf5dba11095eff7664399794d0188beff443c83"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_08.md",
+      "bytes": 3356,
+      "sha256": "a890dbdf0fac450e501f4397d499bb65bb4dd126de095e31168fbeef9a268508"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_09.md",
+      "bytes": 5109,
+      "sha256": "fc96dbfa3f4e13a9c4d739222238d0181b24c4c6b7dac71da8ca0c368f67f624"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_10.md",
+      "bytes": 4224,
+      "sha256": "697041fcefa94b1c5cd7890013ce9d05326e9cd1c085cdec2200cbf266683848"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_11.md",
+      "bytes": 2881,
+      "sha256": "a7647e3a8fccdb8b80ddc493a4ad72c098119ed46164c23e9d092d85955560d9"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_12.md",
+      "bytes": 2779,
+      "sha256": "98d2274d8c82a99a5da12ed43dd4a902ca06883ed7e85a4ca8e514048bc71776"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_13.md",
+      "bytes": 2778,
+      "sha256": "309240a31dfd106fe0d0141abd53cb2d80559d0a1ec9480a3b2f3e7840fe1513"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_14.md",
+      "bytes": 4443,
+      "sha256": "ce740aa2ad6351c1e831e5e4dc34387a0f34895ffc1954adacc6b162f290d850"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_15.md",
+      "bytes": 7557,
+      "sha256": "1ed9d326e4f282c1a2732a5de1708df68a422a6d712e6ddad271e7f8a0ca826d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_16.md",
+      "bytes": 5021,
+      "sha256": "fea9de626f483591a0b623df108b929be6274616275a85429f2f8e5ba06cd87f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_17.md",
+      "bytes": 5340,
+      "sha256": "e3e3eb6bf6612a1bfba8a6d774f4db8e78847d833d1d38d95349f6389572eb92"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_18.md",
+      "bytes": 4243,
+      "sha256": "4483b03ba7c5dc3a612b4db7a78e09cfb524509b39b01a14642176b1a2d52979"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_19.md",
+      "bytes": 3755,
+      "sha256": "8325f29a6db10503aaacc68462201903eb5181f60c7a07c9b0ea1a5bdc0d3b01"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_20.md",
+      "bytes": 3055,
+      "sha256": "0f8218f7c32ba0978c4025c50789de178fd4cf1652a0def35010758b8874ae88"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_21.md",
+      "bytes": 3680,
+      "sha256": "c9075309ce8b53046d1edccd86b557bee8a3f0c0102366589fa284363c0ce8fe"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_22.md",
+      "bytes": 2807,
+      "sha256": "f4e7ea20402f7b77eca3daf9d466402ed2f252af9e74cbf65740e3a3ce623a0d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_23.md",
+      "bytes": 3432,
+      "sha256": "d3dcccc0a2591d8180fed68988181964975e73d306ad0133d7defc292b271fea"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_24.md",
+      "bytes": 3624,
+      "sha256": "1b00f35558ae6421da753f4ae48c86bbdb203ff63fcfd7c781781942977817d7"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_25.md",
+      "bytes": 3167,
+      "sha256": "41e41331a358bbb29b52799459d0c984dccc3a7cfdbbb22bb161a95026766933"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_26.md",
+      "bytes": 5169,
+      "sha256": "d48b0aea7d366f1975ba715725d2dc3baf2474192e279527fba2bb62a43d477e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_I_KONZEPTE/Kapitel_27.md",
+      "bytes": 43444,
+      "sha256": "da2d47a00e0c6b25992104f10da87517968be573b3f3eca5d43b0c04326eccdd"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N01_2cce2978_7f58_4df3_9219_7001b17cd51e_RunPod_SDKs_U_bersicht.md",
+      "bytes": 43207,
+      "sha256": "203d268112ea293a4b7ad4fe792ccb21354600145d0523911066c53fe24665bc"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N02_Assest_Marktwert_Proofed.md",
+      "bytes": 121177,
+      "sha256": "a4d96e4fcfcdb19c9b6b4c0e0502ba161c48a028cbbe70e27583af065902141e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N03_Asset_Crypto_Transfer_to_Fiat_Bank_Account.md",
+      "bytes": 207840,
+      "sha256": "6f8d39c508a4d5d73f6f714544d90e572e027fc306552228984907785ee7dd04"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N04_Asset_Gose_oHm0rphEUuS.md",
+      "bytes": 440925,
+      "sha256": "4cdc1ab4d32a682d4849b648a3103b785a0bcbb408f8f089d58f91e528998d32"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N05_AstroLex_DAO_Die_HA_chste_Instanz_der_AuA_erplanetarischen_R.md",
+      "bytes": 6796,
+      "sha256": "a362d6e73979620bb43304f1c86ce97fd6c1a86f5d463949283bc20991d650b5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N06_Atomatisierungs_Effekt_EU_UNION_EU_KOMMISSION_VORLEUFIGE_PAT.md",
+      "bytes": 100693,
+      "sha256": "b80950dff953cf2e6c6896deceafcfa5354bc7a21182e86be00a89f366540c4d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N07_Automatisches_PipeLine_Building_Code_no_code_with_snapshot_r.md",
+      "bytes": 19034,
+      "sha256": "7ead9540c7487a3033ed8ff38f2262f1edae4623f3410d94ca0d5ec7a13aefdd"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N08_booklet_himmlische_schmiede.md",
+      "bytes": 87464,
+      "sha256": "c9ba13aa4a02ee1703c2007e6a83f5c2fd1de3e8d8e6924444e05e53d434e6e4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N09_Building_Concept_from_Financesystem_I_Have_the_Go_From_BaFin.md",
+      "bytes": 175849,
+      "sha256": "2db64cf9775812af7b37edd5a8948faad292e5fff00591958d6734b46029a0c0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N10_bulletin_de_jurisprudence_juillet_2026.md",
+      "bytes": 254779,
+      "sha256": "aa722011ee6eeafe469b562c33e8cc9a251ee133f3eb643bc5287f4ebeb9f032"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N11_bulletin_de_jurisprudence_juin_2026.md",
+      "bytes": 209375,
+      "sha256": "5f6b3b48a4fdd2b8ccfe57881cbf2e4cbf71d2afe6f59692014001f9824b542e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N12_Chat_2026_10_06_Creations_by_Daniel_Pohl.md",
+      "bytes": 106823,
+      "sha256": "fc2a8d1099f88dd4773da5de0848c250afba953308e140aa18cf52917d76971b"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N13_Chat_2026_10_06_Creations_by_Daniel_Pohl.md",
+      "bytes": 94822,
+      "sha256": "48b9c52fb612d33e8adefd04e67fa1d0c8a14972d01fd20eb2e62c5725d10e04"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N15_Chat_2026_10_10.md",
+      "bytes": 128750,
+      "sha256": "f41d44688b2ab4163cc4086841cffc9eb5a09ad7fa076d624c12c9566cdc190c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N16_Chat_2026_10_15.md",
+      "bytes": 447718,
+      "sha256": "8a4ed90a0958a1efbd4e2a26e4ec09cd881a7bf03ad5fc599b53011f953a7fa2"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N17_Chat_2026_10_20_by_Daniel_Pohl.md",
+      "bytes": 119347,
+      "sha256": "5ae49513e12be1c011efde44f3681ffbf78e9f01182f5c4d0483f13fe59542e4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N19_Concept_Paper_Spatial_State_Machine.md",
+      "bytes": 4040,
+      "sha256": "5fdb6c36a9649201bdd165e79fe76c0e1756454a67bed315c25ad165d6b6c547"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N20_Copyright_Registriert_by_EPO_WIPO_EUIPO_Registrierter_Daniel.md",
+      "bytes": 185368,
+      "sha256": "63252987fb33f14ce1641f9b15f0b02957d6abb0cb7979f16936d23781d6b085"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N21_Copyright_Financestructur_2024.md",
+      "bytes": 204752,
+      "sha256": "13c3e2e100a94e3888d6cd4a253a89f4b666a620a8119d4befec27bd085332d9"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N22_Crystek_if_Nague_vy_ST_Dabuek_Oihk.md",
+      "bytes": 82913,
+      "sha256": "60ad16dc5c76af0f5f4372fb11ba99956e2947984a3f86d7b7bb906e371692db"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N23_Daniel_Pohl_Concept_of_Kassen.md",
+      "bytes": 105366,
+      "sha256": "7ce1a4433c73c3e5409fa14b313fb355dac6d57d114b0ac3327d0029560b0c34"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N24_Decentralized_Humanitarian_Asset_Management_RedBook_BlackBoo.md",
+      "bytes": 7924,
+      "sha256": "62375844aa1ca7c18790fb37b8c9eb0047b7cfa6b55888e6cafdcf97e44fd192"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N25_Dolmite_by_Daniel_Curil_Indium_Red_Pohl_Chat_2026_10_15.md",
+      "bytes": 170422,
+      "sha256": "84984ee066d118ac1d57a33d9bf3efc86e05bdf0b690bf764b3c0d64ee05285f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N26_DP_Master_Complete_Book_DE_compressed_1.md",
+      "bytes": 175630,
+      "sha256": "ec7a5e90fcdc96915c84bb9bda7af0dd01a1f8ae5ecf203d2f81e9ba2c5cfd1a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N27_eec81298_7f1d_446d_b91f_1e0c06685ca4_Decentralized_Offline_C.md",
+      "bytes": 8821,
+      "sha256": "edf065a018591022491f61242324dc60b085c3fdbaa2166cc129a1d65fced673"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N28_Eid_und_Sechserstruktur.md",
+      "bytes": 575841,
+      "sha256": "a85a6c1c87f78c3e1208db0ef9f7eff521b245ae981550471e9f5a366329a2ad"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N29_EUIPO_Business_Ausdruck.md",
+      "bytes": 338149,
+      "sha256": "66d9f557df8bb79aa7fbdfd457a5b1cc25310bac98bb3d8e3201bc7d8989a792"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N30_EUPL_1_2_Cross_Matrix_full_v3.md",
+      "bytes": 402065,
+      "sha256": "a3e960ce28a04c0946c69d7ab9b3cba2aa60159bfdda07fbef54ed2d1a67b96c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N31_EXASCALE_10_24_NAMESPACE.md",
+      "bytes": 17852,
+      "sha256": "e28210f61df0988edd2d40e3d9517809ae65391e324a2d6483412ed8a3b19c98"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N32_Fahrrad_Movements.md",
+      "bytes": 473556,
+      "sha256": "32c840a78db33da164a884da8cad4eefabba00077deda2daf20d079067ab9970"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N33_FEDER_DIAMANDUS.md",
+      "bytes": 426627,
+      "sha256": "c34c5fcee75c7295a9758d9818c7306c712e847d218a3b3cb7e771226063e7e4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N34_Finance_System_Produktion_Ready_Paper_Entwicklungs_Paper.md",
+      "bytes": 290822,
+      "sha256": "e86b48f7837e7b5e2deb2c8151aba551b03c7821f423a6fce641b10373b1ac43"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N35_FINANCE_SYSTEM_GESAMTKONZEPT_26_06_2026.md",
+      "bytes": 75556,
+      "sha256": "4688c5ef544c35941ba6e07944fb195f92c899d095759360e7b6e10ef1a660a3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N36_FINANCE_SYSTEM_GESAMTKONZEPT_26_06_2026.md",
+      "bytes": 46405,
+      "sha256": "6d01160f0e05ed51a3a567487c90993826ebec60d43a42fce4dd0425260d1c3c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N37_Finance_System_Konzept_26_06_2026_by_Daniel_Pohl.md",
+      "bytes": 34102,
+      "sha256": "232506fd53ce6dba45b94e9424fd24f04a6e847659880fe8def855cd9ce3e641"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N38_FinanceDr_Strange_New_Structur_pdf.md",
+      "bytes": 35418,
+      "sha256": "9bfbafcbcd9f123d5b63e9e6de39ae850c8060de983637cd9a1a03cc91ce9142"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N39_Formular_Unterstuetzung_und_Mitteilung.md",
+      "bytes": 2339,
+      "sha256": "0adf16fc39013d3bd4a35235c4dfd1178d8e8c17d7533ce4a187404ab82a51b5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N40_GEOLOCATION_MIDDLEPOINTS.md",
+      "bytes": 31734,
+      "sha256": "b8ba4e999468de6d778c8260b64f20de8d960a7c3c80e0c907eee79fbb4023b8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N41_Handout.md",
+      "bytes": 2493,
+      "sha256": "fbb6b8e6ebc2f7c6b25d433e678c0e627376f00c779666064f50421a02c05780"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N42_HNOSS_Compliance_ConceptPaper.md",
+      "bytes": 19451,
+      "sha256": "1569f8a7d132ec0911409b999e6b1f499b6a9e1dcfe4f2c6c9bdf7cd6de06094"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N43_Hnoss_MOSTVALUE_Portfolio_Deck.md",
+      "bytes": 4324,
+      "sha256": "0aec74226cc80dd24bee53cbc14e72d82f7dc7b406fa73981c06b430f806ddd0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N44_HolyThreeKings_A_d_L_ST_Daniel_Curil_Indium_Pohl.md",
+      "bytes": 149756,
+      "sha256": "a6669c38f56b98dd95d90945360bbc99b00aa431497416e702a83413cffdcc2b"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N45_HTKTC_Global_Infrastructure_Asset_Resilience.md",
+      "bytes": 4160,
+      "sha256": "79c2745e6f02fbd8a8a4d25e5fa5c4eb7425eceddbd9b52fb7295c8b3c92b952"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N46_HTKTC_Global_Infrastructure_Asset_Resilience_International_I.md",
+      "bytes": 6163,
+      "sha256": "5c46e4aedfbc59e1148ae9ccd8e548a92435ec20507c53bc0c32ec74d9908899"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N47_INDEX_PARY_SKALE_PACE_PEACE_SPHEREN_WITHIN_SPEREN_by_Daniel.md",
+      "bytes": 177116,
+      "sha256": "35c672fc25e43da6580c4ca472800da3ad32de7744c098bc70cb1700303c0a61"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N48_Krypto_Fiat_Transformation_Paper.md",
+      "bytes": 15994,
+      "sha256": "319c673eaaeb6b6f1ca0a1abf059caf6e5b117c1476abf4cc6c4a77ee7524aab"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N49_Krypto_Fiat_Transformation_Pra_sentation.md",
+      "bytes": 5864,
+      "sha256": "319fdbdb5e34c5d5fae9a0fdb620363bb9f7b3ace6541c19c4b5fca8e0efa3bf"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N50_Leitprinzip_des_Context_Content_The_Papers.md",
+      "bytes": 18489,
+      "sha256": "f11a9ba45c71f181f5eeb65ed1eb96bfb8603a4bde9203ccb78b6963d0e7fac6"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N51_Leitprinzip_Complete_Access_to_Assessment_Tree.md",
+      "bytes": 18683,
+      "sha256": "ee4b34138d56007d28545bf04cf80217aa0aeed6c3975e464722dbcb8416a1b8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N52_Light_City_of_Code_of_Conduct_NRW_1790689387.md",
+      "bytes": 4417,
+      "sha256": "6664248bb588dc310da0f68b7bb4a7d1124a04c523e8d01c4312a63e2dfadc7f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N53_lillit_report_detailed.md",
+      "bytes": 770,
+      "sha256": "897cb5f3e1775d53d4dd01cd0792db0b9ae8567d3dfb0b5baced90889cdaed84"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N54_Liqiditaet_Wertaufbewahrung_im_Wirtschaftssystem.md",
+      "bytes": 8714,
+      "sha256": "41847443e52645509af0ecd65bb5ff10717f5759c6f53f2c7c05123438db744a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N55_Mail_Business_Contact_Form_General_Query_Ausdruck.md",
+      "bytes": 10473,
+      "sha256": "01f56678378d0a8cbf6e381da1039e829cd1b9eb1a92c19ec9a1ee342a554e24"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N56_Mail_Business_EUIPO_EPA_Its_REST_OF_PEACE_VIPStars_No_Train.md",
+      "bytes": 20536,
+      "sha256": "947138560c68d6ff74c8c1e70e0a470a8e11f5302ccd37f770a84deae275df1c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N57_Mail_Business_Re_EUIPO_EPA_Its_REST_OF_PEACE_VIPStars_No_Tra.md",
+      "bytes": 25431,
+      "sha256": "dc70a2f8abce8eef2c3df292bc72ba7109d72f6892d468f288e0c98ad0ae504c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N58_main.md",
+      "bytes": 24138,
+      "sha256": "6e9074451db6ed21238c204bdf01819e9ed62625dde9b86943a0d0e697a7eded"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N59_No_Fraud_No_Fake_Information_Authark_Settelment.md",
+      "bytes": 208122,
+      "sha256": "6509c76524571d8c752e5aa608f724227bc1bab953fed6ccc0685ecb6897b2cd"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N60_Notendruckerei.md",
+      "bytes": 70174,
+      "sha256": "0af48c1b7c792470491c0855d64e9b9af14d873513ed5ab76628b7d32c3a2884"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N61_pasted_text_ff9a0cc1_082b_46ec_91cd_f2f83055db21.md",
+      "bytes": 71164,
+      "sha256": "b91a7e28be5ccdc8eb24cbcb5434d56b9441b6db9f64c94621654ec7297a4463"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N62_Peace_ReadBLeSsed_Daniel_Pohl_Copyright_Licence_0.md",
+      "bytes": 480784,
+      "sha256": "eee3c0576046424478c91db50e51f5cd495caea6f9daee95645c71904e6bfb41"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N63_PNIA_Komplettpaket.md",
+      "bytes": 21504,
+      "sha256": "2ded61f9a4b15c998a9c479e80059da0aead768fc28e2c2f112f33431efe1354"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N64_Projekt_HTKTC_Regulatorische_KonformitA_t_und_Asset_Integrat.md",
+      "bytes": 5096,
+      "sha256": "f30a1fc4ee83f1f4d71aa20e8ade98b9d70a21d9abca9d03a673a94290be8876"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N65_Projekt_Komplett_26062026_Daniel_Pohl.md",
+      "bytes": 154702,
+      "sha256": "12224230edbbced6776bb89ba9de6befc2ba007d7869093a54a9070267377e53"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N66_Projektuebersicht.md",
+      "bytes": 43553,
+      "sha256": "c2da1aa325afeb2e6d5a405c254a021fe7ae126dacf1f82d142cf482d3d2780a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N67_StarlighTMoveMenTz_ohne_Wasserzeichen_unter_2MB.md",
+      "bytes": 175089,
+      "sha256": "3c737de1ea725a1b589578964dd715596434b79d46f6030d8c0a91086678ac2f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N68_sTarLighTsMoveMenTz_Stellar_Identity_Portal_Card_HTML_Datei.md",
+      "bytes": 25034,
+      "sha256": "8f3a81bac1c533584afc27983a17204ec558838d9310b3dff3be1dcbddd4d27a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N69_Sternen_Kristall_Bach_Fluss.md",
+      "bytes": 4939,
+      "sha256": "a0401ce7492556ec93e0845c9c52d578a3d7544e55dee96b8962a897cf95fed0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N70_Sternen_Kristall_Bach_Fluss_Handout_Präsentation.md",
+      "bytes": 3288,
+      "sha256": "06cfba29a4da10b7ca985c33ef3dcc4d8330cc7b171045f600ece39344789b09"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N71_Zukunftssicherungsrahmen_2040_Verwirklichungsarchitektur_2.md",
+      "bytes": 5438,
+      "sha256": "e4e44811b0b597756245a937105cd3c8fe64f1f0cccd28df86152a1df174c4c2"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N72_Zukunftssicherungsrahmen_2040_Die_Verwirklichungsarchitektur.md",
+      "bytes": 9201,
+      "sha256": "5358367d45715baacc63722983a36bff006d15eb16beea003e0be546fc39e13a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VIII_NEUE_KONZEPTE/N73_F1_DTM_Racing_Bench_Constellation_AI_ACT.md",
+      "bytes": 277297,
+      "sha256": "b16c236404714fb6c185c40aa650dab7224a708bf6ab1afcecd606963c042a39"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-00_Wurzelebene.md",
+      "bytes": 1865,
+      "sha256": "96f840f6610483a650874811c0390147348731265739698ffe48b5cb07517e67"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-01_01_PNIA_Concept.md",
+      "bytes": 1720581,
+      "sha256": "47789af4a70714acc780a84d74215254b60a34b630fe5743084c3c6f589bd947"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-02_02_Finance_Concept.md",
+      "bytes": 2487497,
+      "sha256": "98e6814cf66ddaac8791f1e1f51a478860e1bcec42a1b7638f5c38c419edf432"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-03_03_Kochen_Geschirr_3D_Druck_Essen.md",
+      "bytes": 275781,
+      "sha256": "b9fc9631f9a9db4035a9027ffa9a3a4c9b87e541b9e41eef05e94be1146f9ecb"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-04_04_Krankenhaus_Altersvorsorge_Rentenvers.md",
+      "bytes": 1653728,
+      "sha256": "fe191917bcf4232e2a938846a1a8118e801dfa318c1caaff7c0b24003a08df01"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-05_05_Life_PACT.md",
+      "bytes": 7476,
+      "sha256": "6f4e3988f2ec6600051d9721244e9af809d175d2d71484cf7dac3a54d26f2683"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-06_06_Schule_Notendruck_Ueberarbeitung.md",
+      "bytes": 7499,
+      "sha256": "e6a1be08f7242d115850694b6030eba1c03726fd3a12421ae3ab7707a366a3fc"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-07_07_Universum_Frequenz.md",
+      "bytes": 13908881,
+      "sha256": "85171a5fe9304fe3d5a72288c97eed54e760f57178359c68836fdc3781437a15"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-08_08_Muellentsorgung.md",
+      "bytes": 275766,
+      "sha256": "5d3fc0dd33fde62373e0ded45c2655d8557a307ca76bde7c9dbb0eb2c5a3a0c8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-09_09_JVA_2_Chance_Streetworker.md",
+      "bytes": 7492,
+      "sha256": "73b722aa2715f959893574ea8de813e3ab7bd206b1f03a52f9a2069fd344a7ac"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-10_10_LilLIT.md",
+      "bytes": 338371,
+      "sha256": "395146a93dbea8b802ddf43019e3902f25e58f880ce3052b16fa51ce3c2fb98d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-11_11_Satelliten.md",
+      "bytes": 710673,
+      "sha256": "024235da8c0abbc024ceb68181bcd977fd4dabbb95e5bf0de753413acadf037a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-12_12_Friedens_Militaer_Concepte.md",
+      "bytes": 1114187,
+      "sha256": "7fef4a4a94c0af828d1577504b6a0474006c180c995c8babde4bd80a2693a788"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-13_13_Vatican_Kathedrale_Glaubensgemeinscha.md",
+      "bytes": 480,
+      "sha256": "60aa86b8cc0072fb6d16e27a60c2702d6979517cc7e829bed76c4a2ecf391eb0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-14_14_Suchergebnisse_Conversation_Copy.md",
+      "bytes": 13450,
+      "sha256": "8293cf358c64fb78bb9f3ed0093aae3e539deb5aae4fd054dcd778d7f5877ba5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-15_15_International_Institutionen_Kontakte.md",
+      "bytes": 74287,
+      "sha256": "a0befe45cd163437d478544da0788ca728bbab68799482897f6203eacfb84d9a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-16_16_sYcSTarTs_Concept.md",
+      "bytes": 2224357,
+      "sha256": "105ab05778e28534500b911735c52a3cb5b77c141f7330d6b2ac64c9f472b741"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-17_17_SystemINFO_Profil.md",
+      "bytes": 540047,
+      "sha256": "c525c4182798829d5bb74cb7980b1fda7d4c79e03a604aca12f854f138b23bad"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VI_VOLLKORPORA/DOC-004_PNIA.md",
+      "bytes": 8538,
+      "sha256": "a3479e86fdc538f936e465e8d654e6125f046d716208be1b810ed0cab5507d55"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VI_VOLLKORPORA/DOC-005_ROTA_VATICAN.md",
+      "bytes": 11162,
+      "sha256": "f5487c0d40cc1ab47e0ee5d79114d48e91b4b069521fa711a05aadad1e0525d4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_VI_VOLLKORPORA/DOC-007_FINANCE.md",
+      "bytes": 12738,
+      "sha256": "25eba0b0e3ebb3360ce4012f568f4c3d75b37e73bd6a84a18f6ad601a742f909"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-001_Krypto-Fiat-Transformation-Pr_sentation.pdf.md",
+      "bytes": 349,
+      "sha256": "f0eb89735199b606ed06f13690f97e75efec26e7e59b59c8febbbc52fa7106b5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-002_Agentic_Assistent_-_Deployment_-_via_-_Chat_Assistent.txt.md",
+      "bytes": 359898,
+      "sha256": "2a1e0f860d45fddfac8ea981b004bce09d2b8622b96a43117148d8768bbd1d73"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-003_Crypto_Graphie_Inzstanz_-_Concept_Validation_Tokenizierung.txt.md",
+      "bytes": 309839,
+      "sha256": "62de92815adcf083b55f721f0be217481c6cb8d0ccc193330ba84e20c1a6a46d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-004_IPO_Guide_EN.pdf.md",
+      "bytes": 319,
+      "sha256": "63387495e81395d2eb1b71e835f4ea89d00570ad9a7429225dcb0ba95daf65cb"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-005_GITHUB_SETTINGS_PLAYBOOK.md.md",
+      "bytes": 248157,
+      "sha256": "20b9d363b1cff8ffae720d2789122e5b468fa3106b6d7320b75f73376d7ee57d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-006_Protokol_Infrastructur_Implementation.txt.md",
+      "bytes": 187639,
+      "sha256": "f28a2a867ff73103ab576c3d0852d5eace8efedcb092d8884493f5449625eb0a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-007_IPO_Mapping_Construction_Boersen-Gang.txt.md",
+      "bytes": 217496,
+      "sha256": "2b2b52c749fad50efeb2f6fab8212b38126c8b28b6d8c543898f0518400d30b9"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-008_GITHUB_SETUP.md.md",
+      "bytes": 135319,
+      "sha256": "9f5f4a9d0d58458cbb7b349034989f08bcf7e24ccf37e094379a34c6795dd862"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-009_Projekt_Komplett_26062026_Daniel_Pohl.html.md",
+      "bytes": 125974,
+      "sha256": "eb069e140d48cecb6f4f48922722ea9984a54ce56cac9448bb88757664b21d94"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-010_Concept_Traiding_Bot.txt.md",
+      "bytes": 155851,
+      "sha256": "12e48c6fa534217f75c6dd3727445f75381f009f8c794412237ee395271f665e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-011_COMMIT_INDEX.md.md",
+      "bytes": 83454,
+      "sha256": "a2f896d110481fcbd64f6e8175e1c4dd8079da75430841fbbc504b59899966a0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-012_audit_1.html.md",
+      "bytes": 92841,
+      "sha256": "8fe821082550a4e8e933b71f6f4fd767787194e1587cdf90a5d9d838a57e0417"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-013_audit_3.html.md",
+      "bytes": 81896,
+      "sha256": "a9d3cff3fdc57566acb1800ad41e24a252bf2a58038503de9c9bd8bca0c12db3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-014_kategorisierung.md.md",
+      "bytes": 50621,
+      "sha256": "4dc0aeed256f70e90e8c0f945a496e7a4aad95ee3df9b659e2a463c6bd526dfa"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-015_ReadyBLess.txt.md",
+      "bytes": 53179,
+      "sha256": "0a2624f8c031126f5f1b564e4d83748cf93544a0fee15e6b2bf0ca8613e62229"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-016_audit_2.html.md",
+      "bytes": 59893,
+      "sha256": "8d036b6397240c11c0263a74c0193dea138ea15b33e0f29ab35155998b925992"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-017_Concept_Structur.txt.md",
+      "bytes": 38069,
+      "sha256": "5437fc1b620e167a96d08d11ae7e2c266b6a6d2e7731ae868a0c7be4a78aaa39"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-018_audit.html.md",
+      "bytes": 57375,
+      "sha256": "f08ae9acc3378d32103f6fc95a171f805b2277614d07cdd1ebca43479ec73072"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-019_FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.pdf.md",
+      "bytes": 346,
+      "sha256": "abde05977b9c01630cfcf39cb6435605d823d8a3574183841a771f292cdd5bbb"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-020_05-ip-patent-schutz.md.md",
+      "bytes": 43995,
+      "sha256": "db27fcee5d889d41c3586b7994ad67ae6bab0f85b17ed072e66056b5b3edbe2d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-021_FINANCE_SYSTEM_GESAMTKONZEPT_26.06.2026.html.md",
+      "bytes": 45269,
+      "sha256": "ba94b14cc5d48740cf2305af2a58896ad315c15b252ef9386f305e28ef574a53"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-022_sibling_repos.md.md",
+      "bytes": 36450,
+      "sha256": "575251e88b78af2cb12ebb1a7987583d078d1ba612fb8c547e43a70e2e14a9e8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-023_14-archiv-audit-sovereign.md.md",
+      "bytes": 34069,
+      "sha256": "b4bb16e6a86a1388234a2c50ab6bc7f972df269e7dd12f5cbf3655c1d249c1be"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-024_MASTERPLAN_GITHUB_SETUP.md.md",
+      "bytes": 29404,
+      "sha256": "7be1e34c269e8ef87e4c2df5678491edb37ac89ae2f92798bc45b5b7fef6b435"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-025_Komplett-Concept-26-06-2026-Daniel-Pohl.html.md",
+      "bytes": 30816,
+      "sha256": "9b6e26b022839bb622940c5ac0fd326212eff8378d28cc1de82ee1453c74bb00"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-026_07-lightning-power-button.md.md",
+      "bytes": 32035,
+      "sha256": "d8690dd7a57cffffdaea51e1a87644acdc1315a00de06818f6afb5c873a98975"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-027_EVIDENCE.md.md",
+      "bytes": 19108,
+      "sha256": "eec399e7d304f759d5e9753ce45d92a389a434cea8336480744e94363f17a679"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-028_03-codeowners-monorepo-hooks.md.md",
+      "bytes": 22071,
+      "sha256": "d7fb4498cc0fc689fa58c4bb80ae343e0ee44e7eca1cefdfeebdd4f69fdaf685"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-029_13-infrastructure-edge-layers.md.md",
+      "bytes": 28636,
+      "sha256": "cedd6074e83d168157d9166003a492e7b3bd17618efe595de14398ba04ba4766"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-030_08-readme-design-module.md.md",
+      "bytes": 23001,
+      "sha256": "89d67cb39d62f82b399a45d39bd208ab7b8c39c09940c14566e9f43cf10f13c2"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-031_system_explained_2.html.md",
+      "bytes": 20919,
+      "sha256": "5ea99f5ccca64248491acced7d7b9da931ebac5f51d2bb7de56b0acde979a503"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-032_system_explained.html.md",
+      "bytes": 20066,
+      "sha256": "20ebbe19082a4269d0f72d4ed541a65117f148bf0720a1bad1c2cf13b94851bc"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-033_masterplan_instandsetzung.md.md",
+      "bytes": 18602,
+      "sha256": "9c49e0fa7e456c18601bacf5020852875c2f5e1b96913da6e831553651433451"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-034_TOOLS.md.md",
+      "bytes": 16572,
+      "sha256": "01655c413e90bfa7127a91acf3d152375203cefcc127ebe82cbb3afa4ed54fb0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-035_11-governance-proprietary-clearance.md.md",
+      "bytes": 20128,
+      "sha256": "5d8ee9727be82591cd286ca7701cb7fd551ef2ae2878f32316dc0fa0628a93a3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-036_system_explained_1.html.md",
+      "bytes": 16235,
+      "sha256": "4f88ba5b12c9a5b91da0ab23bdf3c055912b059a8e9f17e4dfe5e4e325233c0e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-037_TWIN_TAXI_ASSET_KOMPLETTES_KONZEPT_26062026.html.md",
+      "bytes": 19344,
+      "sha256": "c3db66f96c27fa165d3ccadb3fba25ec8ee1592cf025bb750705a53d6d99a6ed"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-038_01_BESTANDSBERICHT.md.md",
+      "bytes": 15556,
+      "sha256": "b5338bb70b2d706e941753d7295481c0815914a70921922c7566b89b5729f83c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-039_Finance_System__Komplettes_Projektkonzept___26.06.2026_by_Daniel_Pohl.html.md",
+      "bytes": 18540,
+      "sha256": "0e5a0382efea720d14aed5efe2fb3628c9cdf4c718cfe186235eebcb9fd6a0c2"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-040_finance_system_konzept.html.md",
+      "bytes": 18493,
+      "sha256": "2c8b937d399dc43e51fca1ec683b3e027e9d90748ae1df568b35f510b388a3a3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-041_04-releases-commitlint-changesets.md.md",
+      "bytes": 15839,
+      "sha256": "497a2974da6baf6d0297d34826f2ac7883d728c1e5b73cca3f69e83e15247586"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-042_pasted-1784836743941.md.md",
+      "bytes": 19729,
+      "sha256": "151a6761147b6e1b1c7b1e910b6f3632c98e92af84656351ee8fea993e72d8ee"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-043_CONCEPT.md.md",
+      "bytes": 14704,
+      "sha256": "124e7a513a8011d13d7773e53ff08254f4abd533815e291450405650bf581420"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-044_02-branch-protection-rules.md.md",
+      "bytes": 12899,
+      "sha256": "0602c41bb94c2fbdafab80534810f47b672f303fc5cd09a3a647b3fe2325e11a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-045_SOURCE_SECURITY_ARCHITECTURE.md.md",
+      "bytes": 15034,
+      "sha256": "b3f55f4287f178e0f2c96680ef712faecb6b50703620d2db13869f109fdd9539"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-046_HNOSS_WEBSITE.html.md",
+      "bytes": 16114,
+      "sha256": "8bcfbf3a08b8ac66f52830963206b60bdf6dabe715ec489a1fd73c4a5e689b38"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-047_CODE_INDEX.md.md",
+      "bytes": 14031,
+      "sha256": "d84136a0a516b62a2953a9eceb3d7752a337561ac20c9c259b5f7077d86ee72c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-048_10-tooling-thunder-spotlight.md.md",
+      "bytes": 14657,
+      "sha256": "2a597df51f454194ab07bf21fce32e9c045815f82bde22ba2d5790ea7978de9b"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-049_SUMMARY.md.md",
+      "bytes": 13821,
+      "sha256": "93381ab4660ab5e2b1471051311351289e9670b08eb8e6a51966bebef8edc77d"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-050_Projektuebersicht.html.md",
+      "bytes": 12276,
+      "sha256": "2fc05194bc7d1a0f1e22a97bd100fd97d6a41adc9d6d3b2f04faa857a8e6b7a5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-051_SUMMARY_1.md.md",
+      "bytes": 12820,
+      "sha256": "9096a02de4f7ce0d15aa50c82f082713c9a2d2aa3446057ae0cb1699c917364f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-052_PARTNER_DECOUPLING.md.md",
+      "bytes": 11356,
+      "sha256": "a4646c570aea1b956c40ce4a3ccc59286c7047e112c7eb904d0ebd060380a4ad"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-053_pasted-1784834717880.md.md",
+      "bytes": 14880,
+      "sha256": "8139f82ccfa49d67dc65a2a8c0120cafc7033a71f18d9adbc10c530b1bdaa1ba"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-054_REPO_ANALYSIS.md.md",
+      "bytes": 9038,
+      "sha256": "a6c3cd8e0634e2811201c21405176666dd7718f386efb18d38fe215ec41d646a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-055_nextcloud_finance_archive.md.md",
+      "bytes": 12001,
+      "sha256": "c0d816c29e06a44687bd6f634543183e4a7265930ddffc06e4cff1d3d4121519"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-056_open_banking_platform_de.md.md",
+      "bytes": 10954,
+      "sha256": "12de929788ee817c32d9e9a2b9d96c1f5601505a69b51e876d9dc8897444875c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-057_09-treemap-visualisierung.md.md",
+      "bytes": 9654,
+      "sha256": "1c8c29bb2bc82da082269daa56b97832b46946ba62bd4101bc9f8a180f02dcff"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-058_CROSS_PIPELINE.md.md",
+      "bytes": 9271,
+      "sha256": "25b5ca02b303302776fc11d96831970f49d3a6ba564ccc0176c5d519818fae52"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-059_SUMMARY_2.md.md",
+      "bytes": 9263,
+      "sha256": "099408aab8819c98aa46e9836008d48a9467756f9738b864eff30e334cf7c17a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-060_KONZEPTPAPIER.md.md",
+      "bytes": 8478,
+      "sha256": "47a745e8f698cedb8b44a8f0a6997338f4b69d65724e04e02ef1df4e65bdd451"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-061_pasted-1783785433385.md.md",
+      "bytes": 7944,
+      "sha256": "942e0851eae06af47171838fd2b0bc7265687fb995748020daddcd6be0aec70c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-062_ANALYSIS_REPORT.md.md",
+      "bytes": 7342,
+      "sha256": "b6e459db71988ee97ec593bba24195a8da4a7e7f8c78ea3cbbc35d96932357df"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-063_pasted-1784833402244.md.md",
+      "bytes": 10465,
+      "sha256": "192ca7c5cb57fabd42438229b7d5c9c9e8de07e2fccd35bbd9c21b1374972fee"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-064_06-supply-chain-security.md.md",
+      "bytes": 7415,
+      "sha256": "1fcb1cccf07c60b93de0c0983b5adc7ba149fe3215b08b8205a7b023a6cf9b52"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-065_10_RELEASE.md.md",
+      "bytes": 6199,
+      "sha256": "09aa8900fc310314bb16ac8041f7dc2d33e8a450cf2f476b932ceeaa8ae8e08a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-066_01-PNIA-PNAI-Souveraene-Digitale-Infrastruktur.md.md",
+      "bytes": 7910,
+      "sha256": "15dfbef87f7258a2266f386318b7d091f4d9e692e643877aa6c9cbfa74064c87"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-067_15-EUIPO-EPA-Korrespondenz.md.md",
+      "bytes": 7689,
+      "sha256": "b95a9b17728ab4c164a052f53ac74582d7af3200c0550f7dc3cb6600433379c7"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-068_REFERENCE_ANCHOR.md.md",
+      "bytes": 6629,
+      "sha256": "5ecc537891dacdab15e362f1fc25a25fbc9d4b5c63d0b0cd0719e5528da1f822"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-069_HANDOVER.md.md",
+      "bytes": 6794,
+      "sha256": "a0fb7e156d841d5458f21db72c4e2a2ee7f0c95bca2425b98610cc906b16f018"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-070_GITHUB_BRANCH_PROTECTION.md.md",
+      "bytes": 5473,
+      "sha256": "31f97431d345187d0805160e65429b0827204026be70cc7d3de89825e67d5f5a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-071_03-Krypto-Fiat-Transformation.md.md",
+      "bytes": 6448,
+      "sha256": "6cc2e2cf684b336b7e279455c71b0cebbff605bfc59b05d686281fa147ba0ff3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-072_12-xray-layer-inspector.md.md",
+      "bytes": 7053,
+      "sha256": "bb82e4e063562399606c1674c230cf1223c640baf44efbf95d395e1ada27a679"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-073_PROOF_REPORT.md.md",
+      "bytes": 7451,
+      "sha256": "05d5062c55db8303c1204a717d4100991cac36f0325083332fe8e5487daebf7a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-074_17-Eid-und-Sechserstruktur.md.md",
+      "bytes": 5472,
+      "sha256": "117f68caca9713bd9dd4aed3b44660b9803af3f7cd480fe909eb5f197c192fa4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-075_RESEARCH.md.md",
+      "bytes": 4634,
+      "sha256": "549f74a61f8ed4c9d712a99321eff8eb5cbb18049901570170530329940eac81"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-076_DISCOVERY.md.md",
+      "bytes": 5747,
+      "sha256": "8455eb04a6378c26ec3439a4ee7ce7f1d6d1c2ee3f290c4a5d747a822ff32029"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-077_16-Peace-ReadBLeSsed-Licence.md.md",
+      "bytes": 5155,
+      "sha256": "b9edf668d26180100a89b0275d6097dae9807b48a7dcf12cbefc45404bab9cc5"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-078_26-Daten-Medien-Sonstiges.md.md",
+      "bytes": 5300,
+      "sha256": "d8473f83cafc23626bebf4c3af4f76c5551cc097d33e68e8d2e016baf951b273"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-079_18-Global-Spatio-Temporal-Mosaic.md.md",
+      "bytes": 4381,
+      "sha256": "d0c1995f03f90866d74d9db5ef10bcfd30beb8071d683c3ca3ce8ad2c2042dab"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-080_CONVERGENCE_INDEX.md.md",
+      "bytes": 9933,
+      "sha256": "1beb22e9410a57080e4943a15144581a0c69359a2e93d85d0e4f289c277386a7"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-081_FUNCTIONAL_IDENTITIES.md.md",
+      "bytes": 5839,
+      "sha256": "9eb6284bd687bd2c5d310774a8f6f58eadc142679f8920a8494624bb115a2088"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-082_INSTALL_RESTORE.md.md",
+      "bytes": 4846,
+      "sha256": "c5f0238a3c145bc4e3eb7d5ef549389aa79fb42e812739f6554ef9281ec2dc79"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-083_09-DTCC-Open-Compliance-Stack.md.md",
+      "bytes": 5244,
+      "sha256": "cf8cb329eaa116e082bc87566b2724f9ccc6f622a7f2fbd3c1093da090944a42"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-084_AUDIT_REPORT_2026-09-24.md.md",
+      "bytes": 4699,
+      "sha256": "725f5954debf0707b075fd89593690ef80dc32fe3f95fedd82d1859f1481c016"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-085_MASTERPLAN.md.md",
+      "bytes": 4977,
+      "sha256": "9b74de9e7a0f620d1f4e7118ebd0ce80fb665daebcae09c26572c229b9f2c223"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-086_10-FEDER-DIAMANDUS-Prompts.md.md",
+      "bytes": 4356,
+      "sha256": "8da82efe075d8c8c14e623b00bb70c3ec0a140957f6e3da728888aaf503e3064"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-087_01-uebersicht-branchen-commits-prs-archives.md.md",
+      "bytes": 3987,
+      "sha256": "fcc10440d68397172ac5ad969f55ddf29ceccd9b38010bfb4f73eb582778d43e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-088_02-Finance-System-Gesamtkonzept.md.md",
+      "bytes": 4679,
+      "sha256": "5750076f2b319a47321e65d7d6695b52abb06e48c363817f78dc8e9afe41e4d6"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-089_AI_SKILL_FABRIC_MASTERPLAN.md.md",
+      "bytes": 4479,
+      "sha256": "da1dec236e7a12f4632874ef411f1c1cbd507a7e6edd77f90863b57c6eabd335"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-090_21-Himmlische-Schmiede.md.md",
+      "bytes": 3808,
+      "sha256": "2f5f06c40352263b4994cf2cb01ddeaee99f879c02bde6b6986b830e43110bd9"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-091_SKRIPTPAPIER.md.md",
+      "bytes": 4704,
+      "sha256": "2852acc8c7f508e9f0ec221b556adbdffb71bb05059a088a561432af8ecaecf6"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-092_19-EUPL-Cross-Matrix-Moneyfluss.md.md",
+      "bytes": 3892,
+      "sha256": "60669576c4a1552df9291edb3988cdbf62742673357d077cf5346b48a0daa6f4"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-093_SESSION_ANALYSIS.md.md",
+      "bytes": 3837,
+      "sha256": "c00bafaca75c467dfdc5ca9982437288bd91ff149db4997e69eafd227824f904"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-094_05-Blockchain-Compliance-by-Design.md.md",
+      "bytes": 3897,
+      "sha256": "5b8facd922f5e015fb125475806c0b3613997177fd9dda50ede471ceaf00a652"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-095_ARCHITECTURE.md.md",
+      "bytes": 4089,
+      "sha256": "00b3cdb8269038d32075c2bb298468067d3230e0237a9775c840ac2d82f4afd1"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-096_FRAMEWORK.md.md",
+      "bytes": 3539,
+      "sha256": "ce2709e71c9ee30764120ce3022b96d6d254ed0dff96f51685f85abd08c59958"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-097_06-RWA-Asset-Taxi-Financestructur.md.md",
+      "bytes": 3948,
+      "sha256": "eb94d4440f21996f3636582a316c2e0c9ae0fa215ccb7b90ac58896cb68c67a9"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-098_24-Chat-Exporte.md.md",
+      "bytes": 3745,
+      "sha256": "f5b39f8105f0d87a07ba81ad3aead2a1e41d856c0a1392c24bc9b0f4e201f676"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-099_14-Patent-API-Integration.md.md",
+      "bytes": 4574,
+      "sha256": "99f01c70a97a9eabb35fc56c0d06dbdb73350fb2e087b11dbd81503c29bf61ee"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-100_23-LilLIT.md.md",
+      "bytes": 3547,
+      "sha256": "19d59cd8424c1caf4d1f50ee64f2984cff4890b72078adacc8436193fc6f5928"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-101_20-DP-Masterbook.md.md",
+      "bytes": 3177,
+      "sha256": "18d96acf1b08c1911942852a30cb956f0ed21b60f976da1bb8cef93a5c5b3786"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-102_07-Building-Concept-Coins-Booklets.md.md",
+      "bytes": 3426,
+      "sha256": "cd116f9dc5dcb473b60a093ffe238ac08b47869204eada09c22d4ca97155b748"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-103_04-Kassen-Konzept-POS.md.md",
+      "bytes": 3641,
+      "sha256": "7e09611786c07babb78a9bf9549fd682518ed9536276887de3e8bc02c1ad5cbb"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-104_02_negative_tests.md.md",
+      "bytes": 4016,
+      "sha256": "88b594b2f8a75462ec41243200883d2b1a95cde70274ad4b5cf06a5d3c610654"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-105_25-Referenzdokumente.md.md",
+      "bytes": 3293,
+      "sha256": "91a3c52e6c8d1bde8e3da733f42423af30db93b6ed2104d42aa3702537859e86"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-106_08-FinanceDr-Strange-PaaS.md.md",
+      "bytes": 3487,
+      "sha256": "7622252c2f0e234f94e70abd02665b10c6ecf83f16e87d7b5060d0240a2e6e91"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-107_13-System-Access-Points-Registry.md.md",
+      "bytes": 2916,
+      "sha256": "a97100a9f169fc2ef07ca8b6bd50533125a96160e2ea0c27a22503686be9dd99"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-108_11-IHoLyCLaK-Pipeline.md.md",
+      "bytes": 3008,
+      "sha256": "5591068ec1865d6f8413db408ef3991c72513cb3821956e5e86439ef5a0f8048"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-109_22-Omnia-Crystek.md.md",
+      "bytes": 2929,
+      "sha256": "a001e298568b27d747cbd9d7f33aa9bff5bb6a47a61b858e1dd5dc51796217b3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-110_12-PixelModul-PMFA.md.md",
+      "bytes": 2903,
+      "sha256": "4309dafd974a2ae466b0c5297c918c85bf1ca4caf70e6b2c3615e146cdae2e56"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-111_03_anchor_verification.md.md",
+      "bytes": 3378,
+      "sha256": "834dbc3d18a3e814a7b2f46f6051b07fde256680d647d8640da602b137bd30a2"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-112_06_VEREDELUNGSREGEL.md.md",
+      "bytes": 3033,
+      "sha256": "6ee45265c4545e0206c5ad41375ff4f492a61ac8dfa140177be68101a64a86d0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-113_PROOF.md.md",
+      "bytes": 1925,
+      "sha256": "37c018e9d8ffcf1879e6219d1247ab8e621a811bb3f7868b83181e910fd89517"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-114_BUILD_ALL_CONCEPTS.md.md",
+      "bytes": 2126,
+      "sha256": "dc41c80a4a432feda962b7b964dc17ad673eeb43051490cda1dfb2f2c3e7d908"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-115_complete.html.md",
+      "bytes": 2620,
+      "sha256": "54fabe2400525b63ef2ddd13861a2d2b9d494d2ec4a2531ce26f31be9fddc774"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-116_01_gate_runs.md.md",
+      "bytes": 2407,
+      "sha256": "455365afd4912c299496c6e5e49237f24fbb7a454b5ffef3bd71bd322917aef1"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-117_dashboard.html.md",
+      "bytes": 1818,
+      "sha256": "08fc7fb9e459b43132da8b55c9523838790e40e92f15610e6181d073ffa52116"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-118_README.md.md",
+      "bytes": 1567,
+      "sha256": "1b93aa7165142ee44ebf49a9b8cb8d462413dd3fff991966cbad7043fd37db29"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-119_INDEX.md.md",
+      "bytes": 2011,
+      "sha256": "4df3cf69e54bf0ffb20ea4c7558647e2d451c1a6b0e8adc32bb476f48c2fad8e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-120_sTarLighTsMoveMenTz_-_Stellar___Identity_Portal_Card_HTML-Datei.html.md",
+      "bytes": 1692,
+      "sha256": "b611205229afe95ea4facb22971069541f42dc5114728772b9445f2206eebfcb"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-121_PROVENANCE.md.md",
+      "bytes": 1519,
+      "sha256": "1c155b755f8e8a3c9552e25b65030892632cda8069ccafcdeefd6d10433ffe6a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-122_AGENTS.md.md",
+      "bytes": 639,
+      "sha256": "38a99ef15c8489bb6a64c3dcf7dfc6f6d8772868b3ec81ac088191a70340a4bf"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-123_light_city_of_code.md.md",
+      "bytes": 1373,
+      "sha256": "eef19b97ec319bf55e6b433f4374f474bdda99a559424b3f538a3fe6f74ebc51"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-124_humanitarian_asset_management.md.md",
+      "bytes": 1251,
+      "sha256": "6add12048a21fd541cda484a36abfc6925b2825050ad5dbbaedb524b189fa83e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-125_zukunftssicherungsrahmen_2040.md.md",
+      "bytes": 1349,
+      "sha256": "8286ca5e4a8af9773f8295d891778dab7fec81f88e8dfb3289b94d3ecc6ea77c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-126_decision_log.md.md",
+      "bytes": 1261,
+      "sha256": "dc45bb96de82ae69d86dbe0a7833dfa2df27b424fef828605bae17db5d5af1ff"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-127_hnoss_portfolio.md.md",
+      "bytes": 928,
+      "sha256": "adf6e7ba1ee27540fd2dfcafb37411cfa375bf46f7c4986525a79e9565eed1c8"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-128_finance_dr_strange.md.md",
+      "bytes": 1071,
+      "sha256": "630bf807009d50916dc3bcc449b0cf9b387111e2cc8c609e2396100254a3a398"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-129_astrolex_dao.md.md",
+      "bytes": 1136,
+      "sha256": "952899c6fab3902caa46201058ba50444f066bf7c00e2d31ca8663ee6e358248"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-130_stellar_identity_portal.md.md",
+      "bytes": 949,
+      "sha256": "994079ae4128af68cf1ccca962751d2b175f743951da62c3690e488de26f1e8e"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-131_source_manifest.md.md",
+      "bytes": 893,
+      "sha256": "fd6b7580f849900fe938afa3384840327974eaf3ce48756e16d842c420e4c424"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-132_runpod_sdks.md.md",
+      "bytes": 831,
+      "sha256": "dfab205d8cc974885da25a501995335e400905fc6804bc44662eaed70af78702"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_V_ROH_KONZEPTE/RK-133_complete1.html.md",
+      "bytes": 668,
+      "sha256": "00facba0b423bfd0a6e725b66d0a9c6279376093ab625aa4dca7fa915d8e4208"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N01_MONEYFLUSS_Credit_Rotation_Cashflow_Strategie.md",
+      "bytes": 55170,
+      "sha256": "9a963383a6b7a1048eb030236eb24dd118b0ca2a07ab51f1d439dd4fdec5699c"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N02_Fahrradfinanzierung_Konzept.md",
+      "bytes": 189555,
+      "sha256": "e3957dc4dcdddfccda9c08d5e56f13cd0cad08df271bcecfd0931e541bc73b4f"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N03_CODEX_LAW_Legal_as_Code.md",
+      "bytes": 4014,
+      "sha256": "c94c8d0d91d070aa11e875a73d0923972191f2e809c2df4b96166dc30d6469c6"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N04_ZPO_Beweisvorlagen.md",
+      "bytes": 2660,
+      "sha256": "b7f04f9b32e70eeb8e52c5f6f25ce3c9963bdc0fff1c3ac798fd514f9b7324ff"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N05_Patent_IP_Notices.md",
+      "bytes": 1378,
+      "sha256": "b5f94a00e60bbbf40e64f92fc2a91fa176d7fe9286585612387e95ddf9999fb3"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N06_Projektuebersicht_README.md",
+      "bytes": 45188,
+      "sha256": "a55bd695c67a43122715b0fb54d7914931d6aae35caf7f72ad8ced4153c06b8a"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_XI_REPO_KONZEPTE/N07_neimo_Regulatory_Knowledge_Base.md",
+      "bytes": 31769,
+      "sha256": "e0175eeb65e2e5513529d066f1f80132ae5c6fce5bd52727052cfadfef4a3598"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/TEIL_X_ARTEFAKTE/Artefakte_und_Archive.md",
+      "bytes": 5836,
+      "sha256": "0091792ab165a60965b6aa67bc7688ac0697a370c421d0ca0d55041303b499b0"
+    },
+    {
+      "path": "docs/konzepte/dp_masterbook/sTarLighTsMoveMenTz - xYz - Protected by Copyrighted.com.pdf",
+      "bytes": 77107,
+      "sha256": "be3967208893154db387acaa0437e92fc8ec663a4d8d2c9ce9dfaa6bd5057807"
     },
     {
       "path": "docs/masterplan_instandsetzung.md",
@@ -48188,6 +49693,11 @@
       "sha256": "5d662c91b4a5f4e04b050751d70f5a5c18cb9dbad8cdb5c5d25b889ca905d0bd"
     },
     {
+      "path": "docs/visual_trust_report.json",
+      "bytes": 9555,
+      "sha256": "c46554e430f003bf888e965732ff438c32a2f674033aba0cf1682d2cbf9c5402"
+    },
+    {
       "path": "docs/zeptar_semantic_registry.json",
       "bytes": 93314,
       "sha256": "132f9f089dd9e32fdfc967fa031db43de5ebe7a0372fb9a94fc338dee0d79622"
@@ -48214,8 +49724,8 @@
     },
     {
       "path": "freezy-cloud/auth-portal/app.py",
-      "bytes": 7768,
-      "sha256": "cfd4886de9c6ac543a779bebec1fd6d81ad6a2611946580139da352cc614d4ce"
+      "bytes": 10667,
+      "sha256": "bdbff844ee72d01aea83a91a66c9f618e188ef4c20e3dcff56c9f679ba810053"
     },
     {
       "path": "freezy-cloud/auth-portal/requirements.txt",
@@ -48590,12 +50100,12 @@
     {
       "path": "ip-manifest.json",
       "bytes": 1873,
-      "sha256": "84aa4bb6e620f554d4b73fbaa472c7211faf6f811eb665633ad82e6e0edef583"
+      "sha256": "16baa18692a249b4621d2e0732cc42fdef38525ebc4484c0384ebd406a1f60b4"
     },
     {
       "path": "ip-office-mcp-bridge/src/index.ts",
-      "bytes": 3856,
-      "sha256": "f9cea0a3f318fdb619375237ff380e6267d635b3033c51c51cd9b2966d384f72"
+      "bytes": 4864,
+      "sha256": "d0e5c85603cd0efbbb47c537fcb362cdec0b55c51fc23bd66e182eeb9012b290"
     },
     {
       "path": "ip-treemap-constellation.json",
@@ -48634,8 +50144,8 @@
     },
     {
       "path": "mcp/mcp_server.py",
-      "bytes": 4628,
-      "sha256": "c01faa48cb833487f92b8a037e96f91e5008d73256e4b60e22c35acbec6e4e85"
+      "bytes": 5147,
+      "sha256": "f1fe369b343b9fd1f3b16f940cc62ae39138e0efc5e01f655dd7dd141d38bae6"
     },
     {
       "path": "mcp/neimo_client.py",
@@ -49198,9 +50708,14 @@
       "sha256": "68a2e051d903e123d2da9e75538e589f8c761232346f0f1865f6cc0700ccf478"
     },
     {
+      "path": "security-modules.json",
+      "bytes": 3444,
+      "sha256": "8b6a411f39185935327dd2856ceea40d55189a239649a2dacaae451c4b07d67a"
+    },
+    {
       "path": "server.py",
-      "bytes": 2264,
-      "sha256": "0eaaf1c2d77a011aacb1e0fd0362b2a034b24d733a9f5d786fcf3b68e4049408"
+      "bytes": 2536,
+      "sha256": "276edac57aad7d6ed96eb60e9617d56c512a673dbb730460ea3731549769a462"
     },
     {
       "path": "src/agentic_grid/__init__.py",
@@ -49234,8 +50749,8 @@
     },
     {
       "path": "src/agentic_grid/discovery.py",
-      "bytes": 1649,
-      "sha256": "d20c70e26ca7ba7dfb688b6e2595ec39d67343f0f4d23a48af9e4ddf93259312"
+      "bytes": 2112,
+      "sha256": "cfc7c72ea14102d5c5583c479aa4ff15ec1dd983669519d052f6da86eafda78f"
     },
     {
       "path": "src/agentic_grid/governance.py",
@@ -49264,8 +50779,8 @@
     },
     {
       "path": "src/agentic_grid/server.py",
-      "bytes": 3324,
-      "sha256": "815de0e35e2604d959c838deb757a92f8d06905a380eec1f50e7a7fa6d87d8d3"
+      "bytes": 3866,
+      "sha256": "17917263c7dd899b6d61702d725383ad440a757e8071f7355185eb451d4b9aef"
     },
     {
       "path": "src/agentic_grid/stubs.py",
@@ -49299,13 +50814,13 @@
     },
     {
       "path": "src/ai_skill_fabric/server.py",
-      "bytes": 10696,
-      "sha256": "12575a38e5faa7c6d5be90d8a5494a5f4d07c15fc69b00cf3d83232f687b30bd"
+      "bytes": 11201,
+      "sha256": "e166e8603fd4eedd19f1994255202b94553ea8cd54405735c862039b8d88b63a"
     },
     {
       "path": "src/ai_skill_fabric/storage.py",
-      "bytes": 1883,
-      "sha256": "85ab4499621e5b5f0db4b2910ba630e256695b5aa30aaf3b2522f9a340facb00"
+      "bytes": 2546,
+      "sha256": "0f49a6dd9ac75e439cdcf8e9986106595d512dd2d1ac6247b16090f44987375a"
     },
     {
       "path": "src/arch_pipeline/__init__.py",
@@ -49334,8 +50849,8 @@
     },
     {
       "path": "src/arch_pipeline/connection.py",
-      "bytes": 4978,
-      "sha256": "9b304315b2901b9ddb3897b8f22a5fb029575da8e46d7915c722d684b8521463"
+      "bytes": 5251,
+      "sha256": "ae9b17e3ecbd1bb310e15623e260948cb44c6645ca0c5beb35f0c05550f9f54f"
     },
     {
       "path": "src/arch_pipeline/connectivity.py",
@@ -49359,8 +50874,8 @@
     },
     {
       "path": "src/arch_pipeline/validation.py",
-      "bytes": 6031,
-      "sha256": "8600701ae48965b5d160ebf9c379014b051ddb203da9f78c8deffc4226ddf611"
+      "bytes": 6174,
+      "sha256": "125111167657096643d99beaca887c582881a65ed63cae9a546dfd23dcd30199"
     },
     {
       "path": "src/audit/__init__.py",
@@ -49394,8 +50909,8 @@
     },
     {
       "path": "src/autowiring/src/engine.ts",
-      "bytes": 5874,
-      "sha256": "0e6ef6708ec8c7ac25470b0af06856aae2c2e93ee06882a9edefc9798ee7de03"
+      "bytes": 7407,
+      "sha256": "03888ae3d3d8d8e3b0c37c11f50b6b9ae58470a2ca043d57c70a2afcbebe9ec7"
     },
     {
       "path": "src/autowiring/src/fallbacks.ts",
@@ -49449,8 +50964,8 @@
     },
     {
       "path": "src/compliance/guard.py",
-      "bytes": 5134,
-      "sha256": "9af742fe98ffc6139b4ae569e54be5d9c822d0752032d7dabae22f6e972518a0"
+      "bytes": 5609,
+      "sha256": "d98468920af90710d7e3a8b9e4b529f94b01e6d144a4efdad7330fbabd4caa71"
     },
     {
       "path": "src/compliance/open_compliance/__init__.py",
@@ -49464,8 +50979,8 @@
     },
     {
       "path": "src/compliance/open_compliance/compliance_gate.py",
-      "bytes": 9513,
-      "sha256": "717b085009962407fb3db497111c3af93839f3e3f4a2cab172ec1f098b526613"
+      "bytes": 9871,
+      "sha256": "f20a1356894d79f4dff6ab099cdf0eca5eacf592418171b20f159f1a82736a8c"
     },
     {
       "path": "src/compliance/open_compliance/iso20022_bridge.py",
@@ -49474,13 +50989,13 @@
     },
     {
       "path": "src/compliance/open_compliance/jurisdiction_pipeline.py",
-      "bytes": 9073,
-      "sha256": "2383884330160ba8d355c35d10649fe9c82b081989846df1cc6c448dcf027a18"
+      "bytes": 9141,
+      "sha256": "0f2545b01bce7be04a4d6edd72f89822cea5b508a9b9d1832a7c3aa2dca99ef5"
     },
     {
       "path": "src/compliance/open_compliance/product_id_mapping.py",
-      "bytes": 8288,
-      "sha256": "71810f3e6a4f20243da9d0d1af5fb327745d2c9f8af9405da4dab12a4ca73db7"
+      "bytes": 8312,
+      "sha256": "63c2cf691a89af7457c735eab61d38cfe012273d9279106dbb418ac195092117"
     },
     {
       "path": "src/compliance/open_compliance/tech_stack.py",
@@ -49519,8 +51034,8 @@
     },
     {
       "path": "src/datacenter/evidence_lanes.py",
-      "bytes": 8155,
-      "sha256": "73a4e421687cb3ca5ce686d9a2b1820594623f0262137071af60db10a59b6813"
+      "bytes": 8265,
+      "sha256": "def4273f05cc031833c2bf5e04b30f563102ab8e707148751e8835e5f1359f37"
     },
     {
       "path": "src/datacenter/pipelines.py",
@@ -49539,8 +51054,8 @@
     },
     {
       "path": "src/deploy_agent/build.py",
-      "bytes": 4723,
-      "sha256": "882320b07fab8cc0d29ff7f88342ca2438476ac20debc8f4499d1b5014f70667"
+      "bytes": 4733,
+      "sha256": "24e5e748992032d0c1470c45e55e34541398d8301672066c8169e48f54503e98"
     },
     {
       "path": "src/deploy_agent/manifest.py",
@@ -49578,19 +51093,24 @@
       "sha256": "d0f0b445281e9ac3eebb9b926c3b6e1b0fc7bf0b591db3fe25fb62224b88a83c"
     },
     {
+      "path": "src/finance/access_points.py",
+      "bytes": 7936,
+      "sha256": "ae2488df6ed541533d9e56f09808dbcc02aff2f0b714abff068003a5cbbc4072"
+    },
+    {
       "path": "src/finance/ai_fraternity_network.py",
       "bytes": 16756,
       "sha256": "e4de3245f4619257588e6c44756d214b6745b5bc54d619398915584e66950fc8"
     },
     {
       "path": "src/finance/api.py",
-      "bytes": 6405,
-      "sha256": "bca7193719e14868f420e095bd446a6452a5ac22197249d3fbde926d18adcea0"
+      "bytes": 14683,
+      "sha256": "ff72b5e36ff99e8cce755717c19085ae9e3a9d0b9cc92bc81dbe91d108e11232"
     },
     {
       "path": "src/finance/api_credentials.py",
-      "bytes": 5905,
-      "sha256": "690a20fddcbf28f39019abc2adb71208921a86b2fd1b3cf7cc043123571b1857"
+      "bytes": 6330,
+      "sha256": "d094513d9414a7a7ff8bd8c161d428234dc4f3092ed43796865d414746fd0b2b"
     },
     {
       "path": "src/finance/api_gateway.py",
@@ -49601,6 +51121,11 @@
       "path": "src/finance/archive.py",
       "bytes": 2826,
       "sha256": "86b49e23c343dbf47dd1af6dcb9e7dcf0743f9678bc56a9e13ba15585772076f"
+    },
+    {
+      "path": "src/finance/asset_taxi.py",
+      "bytes": 7336,
+      "sha256": "b1250b208839f644deb6a7c4487274dbd3dcb192f9bfbd18e1642d287c45ccc7"
     },
     {
       "path": "src/finance/asset_token_universe.py",
@@ -49649,8 +51174,8 @@
     },
     {
       "path": "src/finance/connectors/system_connectors.py",
-      "bytes": 10200,
-      "sha256": "c3aa7b1b74089b1a17a54cf5d3d63e6dfecf794df77f4875df23a330ab50cffc"
+      "bytes": 10847,
+      "sha256": "102775a0c4cec90b35ca8d997a1340bc8def99501aad28f971baa950cf67576b"
     },
     {
       "path": "src/finance/contract.py",
@@ -49659,8 +51184,8 @@
     },
     {
       "path": "src/finance/credit_rotation.py",
-      "bytes": 6811,
-      "sha256": "d693d0f527c52dec09a42f2d949df7deff377fd1ee1080a14df4a703e315435d"
+      "bytes": 7014,
+      "sha256": "af6805865433ead09db90539c43d0984b77dcd6c067c641a3e808021b44d7a60"
     },
     {
       "path": "src/finance/crypto_fiat.py",
@@ -49694,8 +51219,8 @@
     },
     {
       "path": "src/finance/datapipe/registry.py",
-      "bytes": 6774,
-      "sha256": "cfd44a6e5c970537881b498f608d18fb8bd0d348b639965a5dc10bd041489c1b"
+      "bytes": 6912,
+      "sha256": "44c6597f2f72cb4b4ee9dcaa1c66c9fb572da7bfda8ad710fe2ad38664021401"
     },
     {
       "path": "src/finance/datapipe/resonance.py",
@@ -49724,8 +51249,8 @@
     },
     {
       "path": "src/finance/identity_service.py",
-      "bytes": 1877,
-      "sha256": "f511e2d062b3e93f140226edd3105977eba579bb4bc837a6e7af5c3386f71c47"
+      "bytes": 2009,
+      "sha256": "272db950f4dea61775e3baf9d71fec858b45b9802474319a0f4cfd9a2443f6d0"
     },
     {
       "path": "src/finance/infrastructure.py",
@@ -49734,8 +51259,8 @@
     },
     {
       "path": "src/finance/kdb.py",
-      "bytes": 2130,
-      "sha256": "bff8aa06a2c8e2c8ea5f3ccbef258c9ea8a104de4f260991517205f352801f7f"
+      "bytes": 2690,
+      "sha256": "d64bf39e04db08b26b2b0648ad7f04272bed634381eb006f8c4d828093a0bdbe"
     },
     {
       "path": "src/finance/ledger_service.py",
@@ -49744,13 +51269,18 @@
     },
     {
       "path": "src/finance/ma_tis.py",
-      "bytes": 4656,
-      "sha256": "985687cbdf0e70dcaa9744271042fea652edd192cd772972597caa3760e13df1"
+      "bytes": 5081,
+      "sha256": "08778268851b3d72928d5f6e9bfed4cecf38777cb7b8c66d25010c7a3bc99bbf"
     },
     {
       "path": "src/finance/mappings.py",
       "bytes": 1816,
       "sha256": "cec7a2a82fd2f6dedfc28db3564c217b7016cc8c2d2a25633c2b1b3e58abb8b9"
+    },
+    {
+      "path": "src/finance/masterbook_registry.py",
+      "bytes": 4397,
+      "sha256": "461a11d4f85081602316753a683d51f30636ef70e51d7df63c413af4cf02c3e6"
     },
     {
       "path": "src/finance/matis.py",
@@ -49773,14 +51303,19 @@
       "sha256": "4fa0ea7b59188b05a126ab59e1a02c8802466ae389d6707a9a370eefb477cc5d"
     },
     {
+      "path": "src/finance/nexus_eur.py",
+      "bytes": 9913,
+      "sha256": "2ac26f4dc0e722777236a4658fbc06b4834ef4c42b5da583beb9ff7d76490ea2"
+    },
+    {
       "path": "src/finance/open_banking_api.py",
-      "bytes": 13839,
-      "sha256": "ed864f74e3c940143ae0d0854967138cc51c39f3faaa84bb4421a43337f68006"
+      "bytes": 14548,
+      "sha256": "727375d853de42af170334a56a3bd4d00aa084891edfc81c27240420869f82a0"
     },
     {
       "path": "src/finance/open_banking_platform.py",
-      "bytes": 32253,
-      "sha256": "a7baa1115c27163357c73459f152ca64bed166e68a7e56a18bb278d46dc2e98b"
+      "bytes": 32465,
+      "sha256": "ce5f91c5fbe1ee23d6d370f3e84c7599d43d4c7e20f693ee1632d65dd14e2bc9"
     },
     {
       "path": "src/finance/partner_service.py",
@@ -49789,18 +51324,23 @@
     },
     {
       "path": "src/finance/partners.py",
-      "bytes": 2988,
-      "sha256": "3a16c5b4bab52eb4fc609bf035a3bfc367ce20bbd1f926f4106ed5f27a227625"
+      "bytes": 2968,
+      "sha256": "ccee75d41b113088d31bfe2a07fb6ef1be2c634600067309645e472619be2272"
     },
     {
       "path": "src/finance/payment_engine.py",
-      "bytes": 4123,
-      "sha256": "77571389e95bc2f20fcb2f512c40203a23e213a2ff089cf194f9e5e343bb1163"
+      "bytes": 4811,
+      "sha256": "fa9c42b1116cac8a77786480eb19084bc90ce15362dac7c98b8947fbe4c30b55"
     },
     {
       "path": "src/finance/portal.py",
       "bytes": 3597,
       "sha256": "3fd1bce1f104cd6e1e56f5d0253712b9486264497d115495bb36f2586b4fcec7"
+    },
+    {
+      "path": "src/finance/pos_circulations.py",
+      "bytes": 10140,
+      "sha256": "f4c0c3ac156cccdff71719353241427f7eacc6efe5d3946725b0560f961df0d8"
     },
     {
       "path": "src/finance/premium_glob.py",
@@ -49819,13 +51359,13 @@
     },
     {
       "path": "src/finance/settlement.py",
-      "bytes": 2757,
-      "sha256": "9ef815eb7b254fb5dc6eca93306162c53787b5ecec0cfeec341227acb7502a4f"
+      "bytes": 4459,
+      "sha256": "b018a3fda677c11ca9b8713e00823282116a5da95154834ea3aba049f288acd8"
     },
     {
       "path": "src/finance/since.py",
-      "bytes": 6261,
-      "sha256": "3719af5a7bf0e253f596b3fef614d089c7b58158f00bd4bfa4bc43ba9aaa2e8e"
+      "bytes": 6363,
+      "sha256": "d3bd99e4f1660c8d5492ebd55d66847330235df493e6a5f9a103e16980130db5"
     },
     {
       "path": "src/finance/twin_taxi.py",
@@ -49849,8 +51389,8 @@
     },
     {
       "path": "src/finance/wallet_service.py",
-      "bytes": 3596,
-      "sha256": "7d2cd5869e1d49fa0cd5ebcfcb02c860186e34501a22b185e2eb32625054fb7c"
+      "bytes": 3637,
+      "sha256": "08a597fdb30617ec5449f7ed607281c6bfef4bbe4b23f185bda215fe7cec4f1f"
     },
     {
       "path": "src/finance/webhooks.py",
@@ -49869,8 +51409,8 @@
     },
     {
       "path": "src/htktc/asset_resilience.py",
-      "bytes": 6335,
-      "sha256": "edf83165db1036be2fed03ea69e082e17543db45ab72df880c308608f0ff16f7"
+      "bytes": 6466,
+      "sha256": "33ee2d28a274b542258c19061b29e074aced982bf618168f0657cac613c976e5"
     },
     {
       "path": "src/htktc/compliance_map.py",
@@ -49879,8 +51419,8 @@
     },
     {
       "path": "src/htktc/portal_mesh.py",
-      "bytes": 5046,
-      "sha256": "01f1af305bb812ca99df1830dad6ed98c7ea329f43bbf22531ab82b15e157111"
+      "bytes": 5099,
+      "sha256": "cb0142c1e93aef2b1bb097e2b93af0d99593279de030a903340924faf23e2a7d"
     },
     {
       "path": "src/htktc/wonnet.py",
@@ -49919,8 +51459,8 @@
     },
     {
       "path": "src/mesh/orchestrator.py",
-      "bytes": 2722,
-      "sha256": "7ce70a0485ac727f4fc5279820ed1ff26efdc53fa0b56c0a40c54759fb867caf"
+      "bytes": 2923,
+      "sha256": "4c35e6d88671560da4da72389b4752fd0d839a22d31f8e53613e1b4b2373e632"
     },
     {
       "path": "src/mesh/policy_engine.py",
@@ -49939,8 +51479,8 @@
     },
     {
       "path": "src/research/research_orchestrator.py",
-      "bytes": 2630,
-      "sha256": "c465aab6c516ea81a0c7e2550f176df8cad9c87426369bcb090f75c9e466d617"
+      "bytes": 3211,
+      "sha256": "790e6f50e1043a984bca3ed4605b4a59b952c74e4b4691e9e9bb17cc1388e8f2"
     },
     {
       "path": "src/spatial_state_machine/__init__.py",
@@ -49949,8 +51489,8 @@
     },
     {
       "path": "src/spatial_state_machine/machine.py",
-      "bytes": 8263,
-      "sha256": "4017d35dfd3df3af40b0e0745c0858de60a5bec129391482e84d0973221ed33e"
+      "bytes": 8317,
+      "sha256": "c22129196c19588cda63cbfcee6cb49bb28fba0b7481d45b0c5406093f8e2c99"
     },
     {
       "path": "src/syncflow/__init__.py",
@@ -50014,8 +51554,8 @@
     },
     {
       "path": "src/syncflow/store.py",
-      "bytes": 5557,
-      "sha256": "687da66c36292f3b29c5bd43beb651bead0b50b3cccfef05ffb6d6d04ef77451"
+      "bytes": 5599,
+      "sha256": "301b24180b20fac22fdcf83b2014964a69c26e35649fd6e852ff38ee6df36c8e"
     },
     {
       "path": "src/syncflow/web/index.html",
@@ -50188,6 +51728,61 @@
       "sha256": "1cc54b48811039e32be569d0e6e2ac05f772c5e8c356012d1256bbac8f868ce7"
     },
     {
+      "path": "tests/safety/__init__.py",
+      "bytes": 438,
+      "sha256": "2b1ee71901b69f4a306e2c680f0aba997f3454a3582dc14a137838cbd309010f"
+    },
+    {
+      "path": "tests/safety/test_egress_control.py",
+      "bytes": 2701,
+      "sha256": "efe69708d95ad78936a2bec566d53633325d1a1f3469a81aa510613e20e928f1"
+    },
+    {
+      "path": "tests/safety/test_fail_closed.py",
+      "bytes": 3125,
+      "sha256": "4926924c752b2ba049c01d7b80500fd971fe587697792f2a0e4465e34813282f"
+    },
+    {
+      "path": "tests/safety/test_fault_recovery.py",
+      "bytes": 3329,
+      "sha256": "e67fbb06a62fd6ddfaebf570c67c82b302d2ba2484b87c8ed4b530c663abc7e0"
+    },
+    {
+      "path": "tests/safety/test_resource_limits.py",
+      "bytes": 2348,
+      "sha256": "19566572f20fd702e229aed06f4f77789146e6b0d02ea49a41588842a0b6d2fa"
+    },
+    {
+      "path": "tests/security/__init__.py",
+      "bytes": 427,
+      "sha256": "0e22f5bf755e375c2644460b881ea600b288f95d8259ccf4c43d8cef27e72f84"
+    },
+    {
+      "path": "tests/security/test_auth_bypass.py",
+      "bytes": 4259,
+      "sha256": "13e926be4ef8a332346a90cf602a7d5718e05449c1f2d3428c8e68ce65302475"
+    },
+    {
+      "path": "tests/security/test_evidence_integrity.py",
+      "bytes": 4333,
+      "sha256": "9e39e900d3e80122fce9c4f5da3af2ed5b298bb9bdcda860bc3b92757d2f6416"
+    },
+    {
+      "path": "tests/security/test_ingress_reject.py",
+      "bytes": 3181,
+      "sha256": "d32d72c56e4dd82fd7f1f17befc6d87e2c6c14b321ad6546de1e4c7c469d8df3"
+    },
+    {
+      "path": "tests/security/test_path_bypass.py",
+      "bytes": 3695,
+      "sha256": "31670fa0642dd470a9f9ffd30b51f0a0f6a898a488ea645002d54ad079d2d714"
+    },
+    {
+      "path": "tests/security/test_policy_enforcement.py",
+      "bytes": 3296,
+      "sha256": "9635b0ce24bf265c51a400b326bbe0842267ab81c0d3c409b221dd4d851ce2c5"
+    },
+    {
       "path": "tests/test_agentic_grid.py",
       "bytes": 7916,
       "sha256": "32b266643d73e20ac2ed5bc2427cba74b936a4ab50b53ce74cea89e9bb079ce2"
@@ -50211,6 +51806,11 @@
       "path": "tests/test_compliance.py",
       "bytes": 1625,
       "sha256": "a6b5150aebd6a7c4019cf31df584939477c4efa2104ad113df18d159927e56e8"
+    },
+    {
+      "path": "tests/test_concept_modules.py",
+      "bytes": 7837,
+      "sha256": "961fef33ae5c20e392ce71f4190a9f63f4d90000cc5f95a38c5aa1b964586ca5"
     },
     {
       "path": "tests/test_connectors.py",
@@ -50258,6 +51858,11 @@
       "sha256": "09dc9767c558881d8dd28a46c63b581be4e1fc398453100832132c41dc0aec70"
     },
     {
+      "path": "tests/test_masterbook_registry.py",
+      "bytes": 1229,
+      "sha256": "8af049afb2a7840db5bcced1870a9d837cfc289a32deb5ce8576cfbbba514c02"
+    },
+    {
       "path": "tests/test_mesh.py",
       "bytes": 4094,
       "sha256": "19589ea2e6a036b03621163f260fa289c9d3f498080a74bc58b93b16f57e5807"
@@ -50288,6 +51893,11 @@
       "sha256": "3c51b7441058a4af2654a55bf2be8597f7c1bf4ab27f48c69903bd59f8769e42"
     },
     {
+      "path": "tests/test_security_negative_suite.py",
+      "bytes": 15793,
+      "sha256": "e9f71ab599cd746ad6d20aa1c544fde54e80cee0786eea19e14662f87b8608e8"
+    },
+    {
       "path": "tests/test_since.py",
       "bytes": 2390,
       "sha256": "a9ed61ea471903501712cffb54ad233719e53ed19b11c021c8e87edfc0b1fd32"
@@ -50311,6 +51921,16 @@
       "path": "tests/test_veredelung.py",
       "bytes": 4290,
       "sha256": "5a0a76f2747a802cd2da691906b93a41b9eeee35614c15103a8cb9b532f8c01c"
+    },
+    {
+      "path": "tests/test_visual_trust.py",
+      "bytes": 5518,
+      "sha256": "59743d3ffd768187a64359c4cb813365903edbaccf78645c910d63e260af3610"
+    },
+    {
+      "path": "tests/test_wave1_fixes.py",
+      "bytes": 10520,
+      "sha256": "3b1c31038a06e125d0a5165212f666dbbd44dfbfef22bc26dc1f54a5e045870c"
     },
     {
       "path": "tests/test_xgraph_video.py",
@@ -50369,8 +51989,8 @@
     },
     {
       "path": "tools/decouple_check.py",
-      "bytes": 5433,
-      "sha256": "6e74dbe0e671f02eea4c1c8c62a41708b64bed39b3f64059bc34d8fa26c653ee"
+      "bytes": 5508,
+      "sha256": "259e7e7b59abb6bd2a39f5bfafc0e1f86312ee6cdf6f1df5c71237bd653fb4ee"
     },
     {
       "path": "tools/deploy_agent.py",
@@ -50386,6 +52006,11 @@
       "path": "tools/generate_legal_pdf.py",
       "bytes": 10032,
       "sha256": "7f4b616f8b215e09826a58ede908f17ec76c3da9ddbc4081bba418332b99f29a"
+    },
+    {
+      "path": "tools/generate_visual_trust.py",
+      "bytes": 57874,
+      "sha256": "d40ff1e4aeb67f8584b4eb81ff4988367d723c03e73707f5c7b01bc09c428bdd"
     },
     {
       "path": "tools/health_check.py",
@@ -50424,8 +52049,8 @@
     },
     {
       "path": "tools/run_scan.py",
-      "bytes": 1595,
-      "sha256": "83fa16224956efd616f801bfb7289058704e52724079112c4f01e57ad918d7fb"
+      "bytes": 1603,
+      "sha256": "84570c2b54044183f1112fbb223c53b6dc5ac48eb51f24f3535a097da5bc2e2c"
     },
     {
       "path": "tools/transcript_fetcher.py",
