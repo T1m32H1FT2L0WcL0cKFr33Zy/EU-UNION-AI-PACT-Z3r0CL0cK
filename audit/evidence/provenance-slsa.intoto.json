@@ -1,0 +1,71 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "docs/images/audit-seal.svg",
+      "digest": {
+        "sha256": "5daf33c99d3fd6de1ca44c3f2c19dc11b24e9fba61ed0ef208fd5abf132a3a76"
+      }
+    },
+    {
+      "name": "docs/images/architecture-layers.svg",
+      "digest": {
+        "sha256": "d5ec747e6b40f77956d6fc23e1758a140a5a5cbe515757c5362b211310879512"
+      }
+    },
+    {
+      "name": "docs/images/world-infrastructure-map.svg",
+      "digest": {
+        "sha256": "b546fb9ba0642551bfc4d77d52f158ac49102b5130371b2dc507a805aa08283b"
+      }
+    },
+    {
+      "name": "audit/evidence/evidence-manifest.json",
+      "digest": {
+        "sha256": "087f30f89c89c373c6f330da295e90d10fd8e34804c3fb01a18aa37206f3deed"
+      }
+    },
+    {
+      "name": "audit/evidence/sbom.cdx.json",
+      "digest": {
+        "sha256": "69c70b9519772f7899c9e3ccc163ec11de7e5efcd0331aadd053f706e789836f"
+      }
+    },
+    {
+      "name": "AUDIT_SHA256SUMS.txt",
+      "digest": {
+        "sha256": "cea96f9dda088ad276b5457cfdda909a4a3081440a8dc0b9f348f42fc3705057"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://actions.github.io/buildtypes/workflow/v1",
+      "externalParameters": {
+        "workflow": {
+          "ref": "refs/heads/main",
+          "repository": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+          "path": ".github/workflows/visual-trust-audit.yml"
+        }
+      },
+      "resolvedDependencies": [
+        {
+          "uri": "git+https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK@refs/heads/main",
+          "digest": {
+            "gitCommit": "9553e578d4991e8a8b8cd60ed6c7780dd36251eb"
+          }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": {
+        "id": "https://github.com/actions/runner/github-hosted"
+      },
+      "metadata": {
+        "invocationId": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/runs/45333971950",
+        "finishedOn": "2026-11-24T05:38:31.707116+00:00"
+      }
+    }
+  }
+}
