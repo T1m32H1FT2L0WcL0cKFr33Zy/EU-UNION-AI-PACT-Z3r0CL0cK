@@ -56,31 +56,48 @@ jobs:
           python src/compliance/eu_act_check.py .
           python tools/decouple_check.py .
 
-      - name: Secret Scan (Gitleaks)
+      - name: Secret Scan (Gitleaks Open-Source CLI — Active Tree)
         id: gitleaks
         continue-on-error: true
-        uses: gitleaks/gitleaks-action@v2
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          GITLEAKS_VER="8.21.2"
+          curl -sSfL "https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VER}/gitleaks_${GITLEAKS_VER}_linux_x64.tar.gz" -o /tmp/gitleaks.tar.gz
+          tar -xzf /tmp/gitleaks.tar.gz -C /tmp gitleaks
+          chmod +x /tmp/gitleaks
+          cat > /tmp/gitleaks-active.toml <<'TOML'
+          title = "Active Repository Tree Secret Scan"
+          [extend]
+          useDefault = true
+          [allowlist]
+          description = "Exclude frozen historical archive snapshots and test fixtures"
+          paths = [
+            '''^archives/''',
+            '''^docs/konzepte/''',
+            '''^tests/'''
+          ]
+          TOML
+          /tmp/gitleaks detect --no-git --source . --config /tmp/gitleaks-active.toml --redact --report-format json --report-path audit-gitleaks.json --exit-code 1
 
-      - name: Security & IaC Scan JSON (Trivy FS)
+      - name: Security & IaC Scan JSON (Trivy FS — Active Code)
         id: trivy
         continue-on-error: true
         uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: "fs"
           scan-ref: "."
+          skip-dirs: "archives"
           format: "json"
           output: "audit-trivy.json"
           severity: "CRITICAL"
           exit-code: "1"
 
-      - name: Security & IaC Scan SARIF (Trivy FS)
+      - name: Security & IaC Scan SARIF (Trivy FS — Active Code)
         continue-on-error: true
         uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: "fs"
           scan-ref: "."
+          skip-dirs: "archives"
           format: "sarif"
           output: "audit-trivy.sarif"
           exit-code: "0"

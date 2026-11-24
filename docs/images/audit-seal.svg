@@ -20,7 +20,7 @@
   <text x="576" y="120" fill="#d29922" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">PARTIAL</text>
   <line x1="24" y1="148" x2="736" y2="148" stroke="#30363d" stroke-width="1"/>
   <text x="24" y="168" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Security Negative: 41 passed / 0 fail   |   Safety: 8 passed / 0 fail</text>
-  <text x="24" y="186" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Core Anchor: 396c288bd706c9...   |   Commit: f311a08   |   Attestation: PENDING/CI</text>
+  <text x="24" y="186" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Core Anchor: 396c288bd706c9...   |   Commit: e14ef82   |   Attestation: PENDING/CI</text>
   <text x="24" y="204" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">HCOS-RAC Passive Scan: 5561 components · 7 layers · 1151 Merkle proofs · Autarky 11.11%</text>
-  <text x="24" y="220" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">Generated UTC: 2026-11-24 04:36 UTC · Scope-bound evidence (unrun checks marked PENDING, never forged)</text>
+  <text x="24" y="220" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2">Generated UTC: 2026-11-24 04:50 UTC · Scope-bound evidence (unrun checks marked PENDING, never forged)</text>
 </svg>

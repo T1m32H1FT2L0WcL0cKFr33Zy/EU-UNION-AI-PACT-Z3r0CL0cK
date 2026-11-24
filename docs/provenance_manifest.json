@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-EFAC91E4DC5C",
-  "merkle_root": "efac91e4dc5ca79dd9b3722d29707fb4697ae56f50ee10e6f899efbf03b204a0",
+  "production_id": "EUU-DP-20261124-A1B947A8208D",
+  "merkle_root": "a1b947a8208d13cbe103728a183dbf52217297f588ae236c338e37f07de25d0a",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -159,8 +159,8 @@
     },
     {
       "path": ".github/workflows/visual-trust-audit.yml",
-      "bytes": 7446,
-      "sha256": "69f33240fb8cdcdf469af96e9f7895e2d6c9f51750c9ffed86e1d91c0114a9b6"
+      "bytes": 8330,
+      "sha256": "2882c7778fbbbfb1917c6fcb5668c1f987480229f78740566fb558625b164eb7"
     },
     {
       "path": ".github/workflows/xray-first-mode.yml",
@@ -205,7 +205,7 @@
     {
       "path": "AUDIT_SHA256SUMS.txt",
       "bytes": 1079,
-      "sha256": "cb0a321a0c2ee360c8464c56b13097c34b0a4264e383271028738b5e724a91c7"
+      "sha256": "c40f4e2c4f3a42e5d5a91bab9a3498972f071a10d9d0c8080bff4fa79bbbbc25"
     },
     {
       "path": "CONSOLIDATION.md",
@@ -255,7 +255,7 @@
     {
       "path": "README.md",
       "bytes": 111041,
-      "sha256": "a7cf8523cbdce884e8296d51ec9688ec66aea06d7b1bf1c2780ce7bc446fae7e"
+      "sha256": "293be034d8d87e4e419eab251f184673d27a4cfa020c247cb7780bc57dd5d4b4"
     },
     {
       "path": "SECURITY.md",
@@ -46770,32 +46770,32 @@
     {
       "path": "audit/evidence/audit-results.json",
       "bytes": 7149,
-      "sha256": "ba3886c685b9e2d6a884ee267d0968bd790be8f14d54dbd9400a005f2f8435f2"
+      "sha256": "d68d230e3507d2598b3eff39bba3d20eb3f32a10bddf06e4d4c5c4f95cfb6d95"
     },
     {
       "path": "audit/evidence/checksums.sha256",
       "bytes": 1079,
-      "sha256": "cb0a321a0c2ee360c8464c56b13097c34b0a4264e383271028738b5e724a91c7"
+      "sha256": "c40f4e2c4f3a42e5d5a91bab9a3498972f071a10d9d0c8080bff4fa79bbbbc25"
     },
     {
       "path": "audit/evidence/evidence-manifest.json",
       "bytes": 2676,
-      "sha256": "575265e0280849d3d84613dbed609af1819c02b8ed8a17c3b5e5d9185cb9aaf4"
+      "sha256": "8d94c26f09223851d8a22470d4269a169d18e5e81e02a293e6cc4156aee82417"
     },
     {
       "path": "audit/evidence/negative-tests.xml",
       "bytes": 6290,
-      "sha256": "b708e152e7dece921f723c3bed7ba6c655295b4fca241eb1786971cd26ac02bd"
+      "sha256": "735cbe321eae497df76817d86e02ea086a3f34fcd2fb2f7ccfcdf96e6d4cd5e8"
     },
     {
       "path": "audit/evidence/safety-tests.xml",
       "bytes": 1349,
-      "sha256": "277f655c0cb1ad5c2aa3577322567890b5281d7abc68083a7503cc8e1131d8c6"
+      "sha256": "aafa94bf40bb960a578aaed3cd2b96ea157e07342858f4fcc8aa234abb45a723"
     },
     {
       "path": "audit/reports/audit-summary.md",
       "bytes": 1509,
-      "sha256": "d37ef3cc4d871c711419e6784d960d4a545fe68b886d03f7ea162f57a1b3d4fe"
+      "sha256": "dfeb38715f997215986294e27f52639d894f7256cd452da0670a302cc664ed06"
     },
     {
       "path": "bin/archive-persistent.js",
@@ -47849,8 +47849,8 @@
     },
     {
       "path": "docs/audit/implementation-gap-analysis.md",
-      "bytes": 4455,
-      "sha256": "3c6802b7404d54916169c9c2bdf36df556669ee71bf2f6dd4eb9657e3af67621"
+      "bytes": 5088,
+      "sha256": "4ef1df99e714fcfd36fcce510d528ea57bcd769cedc59205546e39f4b144adee"
     },
     {
       "path": "docs/audit/pr-commit-history-audit.md",
@@ -47985,7 +47985,7 @@
     {
       "path": "docs/images/audit-seal.svg",
       "bytes": 3602,
-      "sha256": "9fd2229720ef66ab11387d7e140ce4cfdf3b05b3868544efccfae094c5c34d43"
+      "sha256": "988082e9cc23de5fba111c9a8c0586d77939e3b890b85bcc1fe2775f3ecf83a0"
     },
     {
       "path": "docs/images/world-infrastructure-map.svg",
@@ -49695,7 +49695,7 @@
     {
       "path": "docs/visual_trust_report.json",
       "bytes": 9555,
-      "sha256": "8e472628ed982d51b00339f46f60b7540bf17e75cb7fda946cfefdc7d91f5b17"
+      "sha256": "215899c6083a25afe9fb0c08b3270e7a39ee35169cf955827331789dfbb5882f"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
