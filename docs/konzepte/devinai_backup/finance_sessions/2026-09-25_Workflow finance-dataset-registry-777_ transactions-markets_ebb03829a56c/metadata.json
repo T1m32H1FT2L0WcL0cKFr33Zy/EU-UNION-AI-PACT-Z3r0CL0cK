@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: transactions-markets",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:38:03.510Z",
+    "Created at": "2026-09-25T03:05:32.535Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-ebb03829a56c4a40a74de39ef6982918",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "Yes",
+    "Playbook ID": "",
+    "Initial Message": "\nResearch public, legally accessible datasets and repositories for this domain:\nbanking transactions, account views, market data, high-frequency trading, order books, FX and financial reporting datasets.\n\nFind up to 150 distinct sources so the combined result can yield at least 777\nrecords after deduplication. Prefer authoritative government, regulator,\nstandards-body, university, established open-data and maintained GitHub sources.\nDo not collect credentials, private data, leaked data, or instructions for\nbypassing access controls.\n\nCreate a UTF-8 JSON file containing a top-level array. Every record must have:\nid, name, url, repository_url, domain, jurisdiction, provider_type, data_types,\nlicense, access_mode, api_standard, update_frequency, last_verified_at,\nquality_score (0-100), risk_tier (low|medium|high), tags, and evidence.\nUse null when a field cannot be verified. URLs must be real, not invented.\nThe id must be a stable lowercase slug. Set domain to \"transactions-markets\".\nUpload the JSON file as an attachment and return its URL, record count, and\nbrief notes. Do not modify any repository and do not open a pull request.\n",
+    "Category": "Research & exploration",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "ebb03829a56c4a40a74de39ef6982918",
+    "title": "Workflow finance-dataset-registry-777: transactions-markets",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-25 03:05:32 UTC",
+    "updated_at": "2026-09-25 03:38:03 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "lite (at creation, not live)",
+    "selected_devin_mode": "lite (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "research_and_exploration",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/ebb03829a56c4a40a74de39ef6982918",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow"
+    ],
+    "structured_output": "{\"domain\": \"transactions-markets\", \"artifact_url\": \"https://app.devin.ai/attachments/a14c4520-60b6-464a-9074-c42d28907d5e/transactions-markets-sources.json\", \"count\": 78, \"notes\": \"UTF-8 JSON validated: 78 unique source records, all required fields present, stable lowercase IDs, and domain set to transactions-markets. Sources include government/regulator, central-bank, standards-body, university, open-data, and maintained repository endpoints; combined underlying datasets/APIs provide substantially more than 777 rows/records.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-ebb03829a56c4a40a74de39ef6982918"
+}

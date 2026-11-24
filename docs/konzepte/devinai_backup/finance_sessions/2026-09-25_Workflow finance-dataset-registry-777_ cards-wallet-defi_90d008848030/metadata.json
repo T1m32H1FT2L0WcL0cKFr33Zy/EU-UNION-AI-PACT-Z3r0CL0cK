@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: cards-wallet-defi",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:39:35.340Z",
+    "Created at": "2026-09-25T03:05:32.540Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-90d0088480304e74bfca9ee971326005",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "Yes",
+    "Playbook ID": "",
+    "Initial Message": "\nResearch public, legally accessible datasets and repositories for this domain:\ncard payments, merchant transactions, wallets, digital assets, DeFi, DAO treasury and blockchain analytics datasets.\n\nFind up to 150 distinct sources so the combined result can yield at least 777\nrecords after deduplication. Prefer authoritative government, regulator,\nstandards-body, university, established open-data and maintained GitHub sources.\nDo not collect credentials, private data, leaked data, or instructions for\nbypassing access controls.\n\nCreate a UTF-8 JSON file containing a top-level array. Every record must have:\nid, name, url, repository_url, domain, jurisdiction, provider_type, data_types,\nlicense, access_mode, api_standard, update_frequency, last_verified_at,\nquality_score (0-100), risk_tier (low|medium|high), tags, and evidence.\nUse null when a field cannot be verified. URLs must be real, not invented.\nThe id must be a stable lowercase slug. Set domain to \"cards-wallet-defi\".\nUpload the JSON file as an attachment and return its URL, record count, and\nbrief notes. Do not modify any repository and do not open a pull request.\n",
+    "Category": "Data & automation",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "90d0088480304e74bfca9ee971326005",
+    "title": "Workflow finance-dataset-registry-777: cards-wallet-defi",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-25 03:05:32 UTC",
+    "updated_at": "2026-09-25 03:39:35 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "lite (at creation, not live)",
+    "selected_devin_mode": "lite (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "data_and_automation",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/90d0088480304e74bfca9ee971326005",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow"
+    ],
+    "structured_output": "{\"domain\": \"cards-wallet-defi\", \"artifact_url\": \"https://app.devin.ai/attachments/1ce38337-425a-4512-a8dc-93986633d19d/cards-wallet-defi-datasets.json\", \"count\": 95, \"notes\": \"UTF-8 JSON catalog completed and uploaded. It contains 95 distinct public sources spanning card payments, wallets, digital assets, DeFi, DAO treasury, and blockchain analytics, with the requested fields and evidence. No repository or pull request was modified.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-90d0088480304e74bfca9ee971326005"
+}

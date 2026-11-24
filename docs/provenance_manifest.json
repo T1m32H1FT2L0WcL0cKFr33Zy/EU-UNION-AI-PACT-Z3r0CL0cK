@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-96951D08B17E",
-  "merkle_root": "96951d08b17edd24bf267d290173e3ca7602537467054ad79fcfc91637a5643e",
+  "production_id": "EUU-DP-20261124-E7E4278F7883",
+  "merkle_root": "e7e4278f7883ac4169483c1e122407d1bd9c83dcc466a5cd9dad3bd8e78d950c",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -208,11 +208,6 @@
       "sha256": "87ad4a2167d73670c84050f203784968710d599a27173964cb14feed9ac3a346"
     },
     {
-      "path": "CI_ARTIFACTS_SHA256SUMS.txt",
-      "bytes": 178,
-      "sha256": "14c2833a09fbc94876faae5e03e68009efbeb1975f4bf635ae6112199a4f68de"
-    },
-    {
       "path": "CONSOLIDATION.md",
       "bytes": 5070,
       "sha256": "11d218b55c667cf01f0c5f5af1374b177271c45f030ae543759a27d4ed445f6b"
@@ -259,8 +254,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 111986,
-      "sha256": "94ae68c618f73e0d1660e5c9c5005153c0d1d4b54b4825d2f13d6157df1aa4fd"
+      "bytes": 114064,
+      "sha256": "fd961af31d29643c525574c083032582a2c0e601ff0b3fe1ac334705de6cc42e"
     },
     {
       "path": "SECURITY.md",
@@ -46803,19 +46798,9 @@
       "sha256": "d921bb3d5cc814070d74a7db82659d5061df840d8fd3b3ad0fe9f99f614dce74"
     },
     {
-      "path": "audit/evidence/sbom.cdx.json",
-      "bytes": 27813380,
-      "sha256": "4806e19191d6f7f69248c988a65f1da0829ff7c5b24053730bbe9cbe34ca0fa7"
-    },
-    {
       "path": "audit/reports/audit-summary.md",
       "bytes": 1320,
       "sha256": "ef0ca069091d22ebfc5c17efb70ce550955e6c93742f1ffd7cbd86c24b09a71c"
-    },
-    {
-      "path": "audit-trivy.json",
-      "bytes": 3284,
-      "sha256": "02de1b30f27ee83d8a4ba6457654c446918208f03f04b2977165c2217678e842"
     },
     {
       "path": "bin/archive-persistent.js",
@@ -48151,6 +48136,436 @@
       "path": "docs/konzepte/INDEX.md",
       "bytes": 21130,
       "sha256": "93bd91aefd187dd0e16a9c23e0a194da64d042018f21a885d8d51c157bbcb434"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/00_INDEX/INDEX.csv",
+      "bytes": 32579,
+      "sha256": "fc2506078bdc7f7afa4e1dfa13567e6e06d4e544c5ed7798246395fd2d1e1f01"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/00_INDEX/INDEX.md",
+      "bytes": 23534,
+      "sha256": "ab7a290a179da644f1102a683a17b70b3ef983c06715147eb231305cc4b568c3"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/00_INDEX/README.md",
+      "bytes": 4297,
+      "sha256": "f8fbae3ecc381775edbeb1f4465d5aa59a00aee832e467b09cc0bd23434ab9b7"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/03_Pull-Requests/PULL-REQUESTS.md",
+      "bytes": 6494,
+      "sha256": "3dfbbe52e5cc01b69306fd35ad9f956a91900564a10a5a6316a46178b5ae5819"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/FINANCE_PROJECTS_ANALYSIS.md",
+      "bytes": 11027,
+      "sha256": "4fb68d4be0837b38422cc4d185e18b435e48f18b4d7ccb20e79ae7dcc2d914f8"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/ORIGINAL-BADGE.md",
+      "bytes": 285,
+      "sha256": "a365ed672d577ce7feed5392004af7259a38b63d9038b0a73513c5bc430c9297"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/SHA256SUMS.txt",
+      "bytes": 196432,
+      "sha256": "870964c3be7f95611051bbf216670dd122a676aa99056adb5882606266e6d49e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/devinai_finance_manifest.json",
+      "bytes": 10669,
+      "sha256": "5de5a286f5e1f3d5418e194c86619c9b9da61aec28a8a128d56dbe8fe86fa3be"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-20_EU-Compliance Masterplan_b0898128fbe0/BADGE.md",
+      "bytes": 5676,
+      "sha256": "fce3070ad86377444b4c02068714450cdbeff9d045bed8457ea07a0bcc1c12ad"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-20_EU-Compliance Masterplan_b0898128fbe0/metadata.json",
+      "bytes": 4000,
+      "sha256": "fb050fd8e6b22bb98f014f456dc8bb2a3ff6cbf07c31ed82e4e9903d3e869326"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-20_EU-Compliance Masterplan_b0898128fbe0/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_3Build eu_trading_dashboard_5e275c0569a2/BADGE.md",
+      "bytes": 569,
+      "sha256": "5da97d1068474dc9727d6ef82d5dfb735fe5332a8a6f488cf09f0ebb1fcb569a"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_3Build eu_trading_dashboard_5e275c0569a2/metadata.json",
+      "bytes": 3139,
+      "sha256": "ff540eb92f0f5093df3326efce814fd99a7a622db858b3bbab07d02c30fa6efc"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_3Build eu_trading_dashboard_5e275c0569a2/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Combine Finance_Systems_Compliance ZIPs_1072b2d4cef1/BADGE.md",
+      "bytes": 337,
+      "sha256": "47bc08bf9616b33b13de34a00072bf0338ae5f8ac4228906c737fdc4e3ead74e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Combine Finance_Systems_Compliance ZIPs_1072b2d4cef1/metadata.json",
+      "bytes": 3969,
+      "sha256": "2f88528d04fe19eb8560ad98efe9e3d0ed61682336c7f8938832e900cb2eb066"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Combine Finance_Systems_Compliance ZIPs_1072b2d4cef1/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Finance_Systems_Compliance masterplan_instandsetzung.md_711ab3edaa83/BADGE.md",
+      "bytes": 337,
+      "sha256": "c32c08e69ab1294cfe6469454d381019b2b689c74d11faf7ee34116010b5b462"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Finance_Systems_Compliance masterplan_instandsetzung.md_711ab3edaa83/metadata.json",
+      "bytes": 4590,
+      "sha256": "39f20ba48db6bced23601ff93d9b7a73b5ec6372a9656393a25ddafc5c8938ab"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Finance_Systems_Compliance masterplan_instandsetzung.md_711ab3edaa83/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Integrate API_FINANCE_OMWAY buildcomplete_77d9e2ced25c/BADGE.md",
+      "bytes": 337,
+      "sha256": "4d48643a93e05dafdf0ae73f52d3adfb83fc307e64e255cedef35a740ba5ae7e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Integrate API_FINANCE_OMWAY buildcomplete_77d9e2ced25c/metadata.json",
+      "bytes": 4275,
+      "sha256": "1a15f5dcaa524b094e85a402e152a9f63937d7353cb0559ae006595a5aafaa0e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-24_Integrate API_FINANCE_OMWAY buildcomplete_77d9e2ced25c/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-25_Master Builder Finance Systems Compliance_7a82221bbc4c/BADGE.md",
+      "bytes": 337,
+      "sha256": "ea9fee759771c8df030d3413ae544a71690ec0eb32f2ae8ef3a4aa700226e805"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-25_Master Builder Finance Systems Compliance_7a82221bbc4c/metadata.json",
+      "bytes": 5422,
+      "sha256": "5b987281fb0804f3497a5e13fbe402e4e226d1055d870256ab51cc1d8853d3ac"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-25_Master Builder Finance Systems Compliance_7a82221bbc4c/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-28_Integrate Nextcloud Finance Sync_e787fa675805/BADGE.md",
+      "bytes": 337,
+      "sha256": "4bc0cf5036f036bc2b2c8fdc06e44ac5f18dec6b48906bc6db9b3831fff76288"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-28_Integrate Nextcloud Finance Sync_e787fa675805/metadata.json",
+      "bytes": 4071,
+      "sha256": "df33c3b46778cb210f32eac503653e8627cb8a170e447e86b23c1d07242b19ea"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-28_Integrate Nextcloud Finance Sync_e787fa675805/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-31_Push Finance_Systems_Compliance to GitHub_52a143840e69/BADGE.md",
+      "bytes": 337,
+      "sha256": "a0475c1eb01577029f1d5656c3dcb1a25fbf05f632773a2682b1f0ea74cc6875"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-31_Push Finance_Systems_Compliance to GitHub_52a143840e69/metadata.json",
+      "bytes": 3584,
+      "sha256": "95aba6b8be0342980b4681b3c1afad82dbfbbed0e43ae12fb15029552fd56b67"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-07-31_Push Finance_Systems_Compliance to GitHub_52a143840e69/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-01_3D Hologram Finance Paper_10aa83295ce3/BADGE.md",
+      "bytes": 11828,
+      "sha256": "d0d49de21c63dc2fda42f3d44aaa201f49eb10bd749e8f08fba517abee7effe9"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-01_3D Hologram Finance Paper_10aa83295ce3/metadata.json",
+      "bytes": 3727,
+      "sha256": "d3de6b9f68082532b0ffd04109026385444331cdf32bc2edadb8e819dcb8f24a"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-01_3D Hologram Finance Paper_10aa83295ce3/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Review Finance System Concepts_0f05341650fc/BADGE.md",
+      "bytes": 4680,
+      "sha256": "b07932d875b41cb57aa34dbee830ac75c8ae8b1a82e238cc3f54157291bc0c3b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Review Finance System Concepts_0f05341650fc/metadata.json",
+      "bytes": 4393,
+      "sha256": "7eeea277d4562d2ec7b16eaada9ed80ce34af1bac09d9df9ae5aeeabb89407d9"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Review Finance System Concepts_0f05341650fc/summary.md",
+      "bytes": 845,
+      "sha256": "7a04f8f896d3c37ce83d5f81453b2fb7d61751fe695c08d78d73bb93f5a27749"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Universelles Compliance-Orchestrierungsskript_d651584a5c5d/BADGE.md",
+      "bytes": 4350,
+      "sha256": "fde8b4406e9579f0d8648e1449daa3ccecbc52bb44e7c4cc4b096ab8d9f87e28"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Universelles Compliance-Orchestrierungsskript_d651584a5c5d/metadata.json",
+      "bytes": 12465,
+      "sha256": "af09c1f62de3b5761c25ccc70ad9bf1d6aafa3f2644f9e1d6e3cbfbd9aa5306e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-23_Universelles Compliance-Orchestrierungsskript_d651584a5c5d/summary.md",
+      "bytes": 651,
+      "sha256": "dd16917587c3d01b03bb12390bc6dcd31552d2221d288cf40d7370f27ef1b036"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Build Finance Datapipe EU_0cea980d9a16/BADGE.md",
+      "bytes": 1907,
+      "sha256": "1ab0bf0e29ab5f9c01a4abcbc57c504fc6aac54ff7db52242487661dc400db98"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Build Finance Datapipe EU_0cea980d9a16/metadata.json",
+      "bytes": 2871,
+      "sha256": "15834a136568db8bc6578ef01a0cd7c8f3291a2ec8d7e98f48de249b1eed392b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Build Finance Datapipe EU_0cea980d9a16/summary.md",
+      "bytes": 982,
+      "sha256": "ddab6aa43b28fc0f5835f118f3d6574f3af8832c3ef8080e30020055a914648b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_EU Finance Datapipe implementation_d532a98816ac/BADGE.md",
+      "bytes": 337,
+      "sha256": "9bfd393a66009b6289eb72bf1efbfc056911d1d1f1e6bf97e43796555a0ef209"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_EU Finance Datapipe implementation_d532a98816ac/metadata.json",
+      "bytes": 5575,
+      "sha256": "a96780869cf3f35aaa0dfb320ace995784a67af45c697a8f6ce73d61f5458c8c"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_EU Finance Datapipe implementation_d532a98816ac/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_PDF-Analyse Finanzkonzepte_3fc68917fb72/BADGE.md",
+      "bytes": 3053,
+      "sha256": "d62552958d8478310afb32d06acc5e69ceef2c3bdbd018a0c099e89b33f8c52b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_PDF-Analyse Finanzkonzepte_3fc68917fb72/metadata.json",
+      "bytes": 19631,
+      "sha256": "94f6e66eed6e41f08a380d35225f42fbe31586cf4015c2200c70f0fd7c11ecbe"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_PDF-Analyse Finanzkonzepte_3fc68917fb72/summary.md",
+      "bytes": 886,
+      "sha256": "0fa6b1ea3ce540b0713afdae2eb023b3f3d0d21704f1d0acefb01757d5ec7735"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Review Infrastructure Finance Documents_1febf0e63438/BADGE.md",
+      "bytes": 2906,
+      "sha256": "cff56283125ff4deef1428256141aa881d709a31cf8b75d9992ef670e6d16070"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Review Infrastructure Finance Documents_1febf0e63438/metadata.json",
+      "bytes": 3663,
+      "sha256": "6e83a49b944f78e8e7350a32d192a2e9163333afe680bb6920338dc372c9ca94"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-24_Review Infrastructure Finance Documents_1febf0e63438/summary.md",
+      "bytes": 760,
+      "sha256": "9b8d17e727cecb60fd8da5bef0d711a3278e075cb2a4e8bdea7a689c9a1cd60e"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_777 Open-Banking-Datasets integrieren_ab645bda9ec8/BADGE.md",
+      "bytes": 337,
+      "sha256": "c429c7a278224a065299331ed43c59cbfa0a74ddee8e26af63bc2b44ac322c4b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_777 Open-Banking-Datasets integrieren_ab645bda9ec8/metadata.json",
+      "bytes": 4382,
+      "sha256": "ade8e2b1dbdcd11c29310e6989bbcd787cbdeb9310840fb72ec894f2276be4eb"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_777 Open-Banking-Datasets integrieren_ab645bda9ec8/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ cards-wallet-defi_90d008848030/BADGE.md",
+      "bytes": 590,
+      "sha256": "9f83fea0e5636f9960e3c37e254fddc4cec006275484a498a6f35d61416c636d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ cards-wallet-defi_90d008848030/metadata.json",
+      "bytes": 3202,
+      "sha256": "dcfba6f098afe80d7d4eb0f579994b72bae96100d980d94948cd07b0dd707410"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ cards-wallet-defi_90d008848030/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ credit-risk_a47cde15a1ad/BADGE.md",
+      "bytes": 337,
+      "sha256": "027a3c0864dc692aa3fd9490b6d1f3ad985f07603f337959f3fe833f48f96344"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ credit-risk_a47cde15a1ad/metadata.json",
+      "bytes": 3025,
+      "sha256": "51f5bec2e7231a28a866f4e4d376ffc035d8de50db2daca1f08fc0a4a8c58923"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ credit-risk_a47cde15a1ad/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ government-compliance_fb4f8da16277/BADGE.md",
+      "bytes": 600,
+      "sha256": "47566ea3f03ea0dd69d8942d14046124b34c7cfa2c65d5024c370758acd5fa97"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ government-compliance_fb4f8da16277/metadata.json",
+      "bytes": 3253,
+      "sha256": "f90dc2fa583139701a060fbf70d05b737cad67569a9ebe959281dbaf9857f2e7"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ government-compliance_fb4f8da16277/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ open-banking_958ec044becd/BADGE.md",
+      "bytes": 337,
+      "sha256": "4922329dd95b6bffa95926a1a4e809ede5ed6684d963b57247e36516d3245613"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ open-banking_958ec044becd/metadata.json",
+      "bytes": 3007,
+      "sha256": "8916e41d17edb6f0914673567d2a0596235c3ea00366d395fbc824e85af83fb7"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ open-banking_958ec044becd/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-synthesis_e04ee2498eed/BADGE.md",
+      "bytes": 1387,
+      "sha256": "69b4669ea6012b3944070d6ce67e04a8e33e51c07b0c63eb64b3325c2c007921"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-synthesis_e04ee2498eed/metadata.json",
+      "bytes": 3438,
+      "sha256": "98ed1ad113025f3c04e2eba33e63ab881a127258d67d7b1a7dcefd442e213765"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-synthesis_e04ee2498eed/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-verification_084df6d52b30/BADGE.md",
+      "bytes": 612,
+      "sha256": "2ebbc4167b2f567321e941465b0c3c0641c03f088afb81cacb51a01f35f6e69f"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-verification_084df6d52b30/metadata.json",
+      "bytes": 2653,
+      "sha256": "ac99b490b31acec0fc774542d70ff3c69b5a27756c09b5eb1883f5a09caa488d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ registry-verification_084df6d52b30/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ settlement-liquidity_5888dd77aff5/BADGE.md",
+      "bytes": 337,
+      "sha256": "840a3be8bd34c39e3318cf50a47acd8728e64c8eefb4a21231d7a6409b43a372"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ settlement-liquidity_5888dd77aff5/metadata.json",
+      "bytes": 3014,
+      "sha256": "4ded968780cbaccb513e184d390804fdfe181ed19e3ecabaac5a3f98d6d4ab0b"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ settlement-liquidity_5888dd77aff5/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ transactions-markets_ebb03829a56c/BADGE.md",
+      "bytes": 596,
+      "sha256": "004cc5eae07ab09cfc3c738bf30f04713e37247c5ada1cd67fb58449f46973b4"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ transactions-markets_ebb03829a56c/metadata.json",
+      "bytes": 3323,
+      "sha256": "179bc1c82135d33be3b24e994473d259300393c3b3df7767d7015cb3d5632e1d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-09-25_Workflow finance-dataset-registry-777_ transactions-markets_ebb03829a56c/summary.md",
+      "bytes": 77,
+      "sha256": "7c32b662d7fa149562c7028a3cccb279cae934aca694b9ebbc8747d33702869d"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-10-30_Sichere Entwicklung eines lokalen Finance-Projektarchivierun_valiant-diploma/BADGE.md",
+      "bytes": 296,
+      "sha256": "13ab2d049e14f5c23a0a864192f55b4eaf5b748b77b8bb287a93b50c98a8bcac"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-10-30_Sichere Entwicklung eines lokalen Finance-Projektarchivierun_valiant-diploma/metadata.json",
+      "bytes": 735,
+      "sha256": "20be7dc4389ef93cc04b9737795200702e1a9b16dd8b0501aafcb7c2920ae299"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-10-30_Sichere Entwicklung eines lokalen Finance-Projektarchivierun_valiant-diploma/summary.md",
+      "bytes": 97,
+      "sha256": "3fd714bf2a9db578d60577a2dfc6eebeca80e9f7756c6585ac413a9be3860ab8"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-11-06_Finance-Portal-Index mit kategorisierten Links_ Führungskr_rose-gastonia/BADGE.md",
+      "bytes": 294,
+      "sha256": "c54fa910661b6e6f23b11adfc0ad5a641d82ffc77a09a0b5c7427f4cce794ec0"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-11-06_Finance-Portal-Index mit kategorisierten Links_ Führungskr_rose-gastonia/metadata.json",
+      "bytes": 764,
+      "sha256": "40e8a95199d6df67f56633a5943ce5d2d4e3f88c26b6dce6cb6399ae50a0c4db"
+    },
+    {
+      "path": "docs/konzepte/devinai_backup/finance_sessions/2026-11-06_Finance-Portal-Index mit kategorisierten Links_ Führungskr_rose-gastonia/summary.md",
+      "bytes": 97,
+      "sha256": "3fd714bf2a9db578d60577a2dfc6eebeca80e9f7756c6585ac413a9be3860ab8"
     },
     {
       "path": "docs/konzepte/dp_masterbook/BILDER/01_Architektur_des_autonomen_Liquiditäts_Ökosystems.jpg",

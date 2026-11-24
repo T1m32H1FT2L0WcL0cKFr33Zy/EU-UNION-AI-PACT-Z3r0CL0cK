@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: open-banking",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:41:05.311Z",
+    "Created at": "2026-09-25T03:05:32.481Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-958ec044becd4f459f72606879a79104",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "Yes",
+    "Playbook ID": "",
+    "Initial Message": "\nResearch public, legally accessible datasets and repositories for this domain:\nOpen Banking, PSD2/PSD3, Berlin Group, UK Open Banking, FDX, bank-provider directories and API capability datasets.\n\nFind up to 150 distinct sources so the combined result can yield at least 777\nrecords after deduplication. Prefer authoritative government, regulator,\nstandards-body, university, established open-data and maintained GitHub sources.\nDo not collect credentials, private data, leaked data, or instructions for\nbypassing access controls.\n\nCreate a UTF-8 JSON file containing a top-level array. Every record must have:\nid, name, url, repository_url, domain, jurisdiction, provider_type, data_types,\nlicense, access_mode, api_standard, update_frequency, last_verified_at,\nquality_score (0-100), risk_tier (low|medium|high), tags, and evidence.\nUse null when a field cannot be verified. URLs must be real, not invented.\nThe id must be a stable lowercase slug. Set domain to \"open-banking\".\nUpload the JSON file as an attachment and return its URL, record count, and\nbrief notes. Do not modify any repository and do not open a pull request.\n",
+    "Category": "Research & exploration",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "958ec044becd4f459f72606879a79104",
+    "title": "Workflow finance-dataset-registry-777: open-banking",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-25 03:05:32 UTC",
+    "updated_at": "2026-09-25 03:41:05 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "lite (at creation, not live)",
+    "selected_devin_mode": "lite (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "research_and_exploration",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/958ec044becd4f459f72606879a79104",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow"
+    ],
+    "structured_output": "{\"domain\": \"open-banking\", \"artifact_url\": \"\", \"count\": 0, \"notes\": \"Research and catalog drafting completed, but the VM shell became unresponsive before the JSON generator could run, validate, or upload the attachment. No repository was modified.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-958ec044becd4f459f72606879a79104"
+}

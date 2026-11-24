@@ -1,0 +1,291 @@
+{
+  "backup_name": "DevinAI-Complete-Backup-2026-11-24",
+  "backup_timestamp_utc": "2026-11-24T04:20:58Z",
+  "integrated_at_utc": "2026-11-24T14:09:34Z",
+  "total_storage_size_gb": 20.0,
+  "storage_tier": "10 TB VPS / External Storage (SHA-256 anchored)",
+  "sha256sums_txt_sha256": "870964c3be7f95611051bbf216670dd122a676aa99056adb5882606266e6d49e",
+  "total_sessions_in_backup": 123,
+  "finance_cloud_session_count": 26,
+  "finance_cli_session_count": 5,
+  "git_bundles": [
+    {
+      "repo_bundle": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK.bundle",
+      "size_mb": 334.22,
+      "sha256": "cd211bf09dc7b663d4946993dcfd5dc88caf9c84b858903bae8c8e5e78d30964"
+    },
+    {
+      "repo_bundle": "T1m32H1FT2L0WcL0cKFr33Zy/R0cK3dR0cK3z-Infrastructure-auroriatodaviareorgalaxylights.premiumlights.statesflowwishes.eu.bundle",
+      "size_mb": 325.95,
+      "sha256": "324218ff2ea474a344a583f0aaedb133d416db746b3f0a3526798ee99093bcc9"
+    },
+    {
+      "repo_bundle": "Z3r0CL0cK-R0cK2/Z3r0CL0cK.R0cK2.bundle",
+      "size_mb": 2.67,
+      "sha256": "45e13ab883ec2e4b61470ac8ba4d3a1dabebd1fbfebdf4b9b9f330eb333b341e"
+    }
+  ],
+  "finance_cloud_sessions": [
+    {
+      "folder": "2026-07-20_EU-Compliance Masterplan_b0898128fbe0",
+      "date": "2026-07-20",
+      "title": "EU-Compliance Masterplan_b0898128fbe0",
+      "session_id": "b0898128fbe0",
+      "attachment_count": 23,
+      "attachments_mb": 889.57,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-24_3Build eu_trading_dashboard_5e275c0569a2",
+      "date": "2026-07-24",
+      "title": "3Build eu_trading_dashboard_5e275c0569a2",
+      "session_id": "5e275c0569a2",
+      "attachment_count": 1,
+      "attachments_mb": 0.01,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-24_Combine Finance_Systems_Compliance ZIPs_1072b2d4cef1",
+      "date": "2026-07-24",
+      "title": "Combine Finance_Systems_Compliance ZIPs_1072b2d4cef1",
+      "session_id": "1072b2d4cef1",
+      "attachment_count": 4,
+      "attachments_mb": 0.58,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-24_Finance_Systems_Compliance masterplan_instandsetzung.md_711ab3edaa83",
+      "date": "2026-07-24",
+      "title": "Finance_Systems_Compliance masterplan_instandsetzung.md_711ab3edaa83",
+      "session_id": "711ab3edaa83",
+      "attachment_count": 4,
+      "attachments_mb": 0.58,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-24_Integrate API_FINANCE_OMWAY buildcomplete_77d9e2ced25c",
+      "date": "2026-07-24",
+      "title": "Integrate API_FINANCE_OMWAY buildcomplete_77d9e2ced25c",
+      "session_id": "77d9e2ced25c",
+      "attachment_count": 1,
+      "attachments_mb": 0.06,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-25_Master Builder Finance Systems Compliance_7a82221bbc4c",
+      "date": "2026-07-25",
+      "title": "Master Builder Finance Systems Compliance_7a82221bbc4c",
+      "session_id": "7a82221bbc4c",
+      "attachment_count": 4,
+      "attachments_mb": 0.58,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-28_Integrate Nextcloud Finance Sync_e787fa675805",
+      "date": "2026-07-28",
+      "title": "Integrate Nextcloud Finance Sync_e787fa675805",
+      "session_id": "e787fa675805",
+      "attachment_count": 1,
+      "attachments_mb": 0.14,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-07-31_Push Finance_Systems_Compliance to GitHub_52a143840e69",
+      "date": "2026-07-31",
+      "title": "Push Finance_Systems_Compliance to GitHub_52a143840e69",
+      "session_id": "52a143840e69",
+      "attachment_count": 4,
+      "attachments_mb": 0.58,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-01_3D Hologram Finance Paper_10aa83295ce3",
+      "date": "2026-09-01",
+      "title": "3D Hologram Finance Paper_10aa83295ce3",
+      "session_id": "10aa83295ce3",
+      "attachment_count": 36,
+      "attachments_mb": 133.75,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-23_Review Finance System Concepts_0f05341650fc",
+      "date": "2026-09-23",
+      "title": "Review Finance System Concepts_0f05341650fc",
+      "session_id": "0f05341650fc",
+      "attachment_count": 14,
+      "attachments_mb": 12.84,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-23_Universelles Compliance-Orchestrierungsskript_d651584a5c5d",
+      "date": "2026-09-23",
+      "title": "Universelles Compliance-Orchestrierungsskript_d651584a5c5d",
+      "session_id": "d651584a5c5d",
+      "attachment_count": 14,
+      "attachments_mb": 30.23,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-24_Build Finance Datapipe EU_0cea980d9a16",
+      "date": "2026-09-24",
+      "title": "Build Finance Datapipe EU_0cea980d9a16",
+      "session_id": "0cea980d9a16",
+      "attachment_count": 6,
+      "attachments_mb": 7.19,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-24_EU Finance Datapipe implementation_d532a98816ac",
+      "date": "2026-09-24",
+      "title": "EU Finance Datapipe implementation_d532a98816ac",
+      "session_id": "d532a98816ac",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-24_PDF-Analyse Finanzkonzepte_3fc68917fb72",
+      "date": "2026-09-24",
+      "title": "PDF-Analyse Finanzkonzepte_3fc68917fb72",
+      "session_id": "3fc68917fb72",
+      "attachment_count": 9,
+      "attachments_mb": 11.76,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-24_Review Infrastructure Finance Documents_1febf0e63438",
+      "date": "2026-09-24",
+      "title": "Review Infrastructure Finance Documents_1febf0e63438",
+      "session_id": "1febf0e63438",
+      "attachment_count": 8,
+      "attachments_mb": 14.79,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_777 Open-Banking-Datasets integrieren_ab645bda9ec8",
+      "date": "2026-09-25",
+      "title": "777 Open-Banking-Datasets integrieren_ab645bda9ec8",
+      "session_id": "ab645bda9ec8",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ cards-wallet-defi_90d008848030",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ cards-wallet-defi_90d008848030",
+      "session_id": "90d008848030",
+      "attachment_count": 1,
+      "attachments_mb": 0.07,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ credit-risk_a47cde15a1ad",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ credit-risk_a47cde15a1ad",
+      "session_id": "a47cde15a1ad",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ government-compliance_fb4f8da16277",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ government-compliance_fb4f8da16277",
+      "session_id": "fb4f8da16277",
+      "attachment_count": 1,
+      "attachments_mb": 0.52,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ open-banking_958ec044becd",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ open-banking_958ec044becd",
+      "session_id": "958ec044becd",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ registry-synthesis_e04ee2498eed",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ registry-synthesis_e04ee2498eed",
+      "session_id": "e04ee2498eed",
+      "attachment_count": 4,
+      "attachments_mb": 1.46,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ registry-verification_084df6d52b30",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ registry-verification_084df6d52b30",
+      "session_id": "084df6d52b30",
+      "attachment_count": 1,
+      "attachments_mb": 0.82,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ settlement-liquidity_5888dd77aff5",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ settlement-liquidity_5888dd77aff5",
+      "session_id": "5888dd77aff5",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-09-25_Workflow finance-dataset-registry-777_ transactions-markets_ebb03829a56c",
+      "date": "2026-09-25",
+      "title": "Workflow finance-dataset-registry-777_ transactions-markets_ebb03829a56c",
+      "session_id": "ebb03829a56c",
+      "attachment_count": 1,
+      "attachments_mb": 0.05,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-10-30_Sichere Entwicklung eines lokalen Finance-Projektarchivierun_valiant-diploma",
+      "date": "2026-10-30",
+      "title": "Sichere Entwicklung eines lokalen Finance-Projektarchivierun_valiant-diploma",
+      "session_id": "valiant-diploma",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    },
+    {
+      "folder": "2026-11-06_Finance-Portal-Index mit kategorisierten Links_ Führungskr_rose-gastonia",
+      "date": "2026-11-06",
+      "title": "Finance-Portal-Index mit kategorisierten Links_ Führungskr_rose-gastonia",
+      "session_id": "rose-gastonia",
+      "attachment_count": 0,
+      "attachments_mb": 0.0,
+      "has_summary": true
+    }
+  ],
+  "finance_cli_sessions": [
+    {
+      "folder": "2026-10-30_Sichere-Entwicklung-eines-lokalen-Finance-Projektarchivierun_valiant-diploma",
+      "session_json_bytes": 551,
+      "chat_md_kb": 843.6
+    },
+    {
+      "folder": "Finance-Platforms/2026-11-03_Plattform-URLs-systematisch-erfassen-kategorisieren-und-als-_shell-cocoa",
+      "session_json_bytes": 29340,
+      "chat_md_kb": 3486.0
+    },
+    {
+      "folder": "Finance-Platforms/2026-11-06_Finance-Portal-Index-mit-kategorisierten-Links-Führungskräft_rose-gastonia",
+      "session_json_bytes": 27721,
+      "chat_md_kb": 1800.2
+    },
+    {
+      "folder": "Web-Portale---Zur-Registrirung---Finance-Tools/2026-11-03_Masterplan-zum-Archivieren-von-URLs-und-Webportalen-erstelle_whip-basement",
+      "session_json_bytes": 28795,
+      "chat_md_kb": 1627.9
+    },
+    {
+      "folder": "Web-Portale---Zur-Registrirung---Finance-Tools/2026-11-05_AppImage-auf-den-Desktop-legen_rain-caraway",
+      "session_json_bytes": 28785,
+      "chat_md_kb": 112.7
+    }
+  ]
+}

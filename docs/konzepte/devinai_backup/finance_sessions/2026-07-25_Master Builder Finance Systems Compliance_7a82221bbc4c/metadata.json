@@ -1,0 +1,41 @@
+{
+  "csv": {
+    "Title": "Master Builder Finance Systems Compliance",
+    "Status": "suspended",
+    "Updated at": "2026-07-28T13:50:12.815Z",
+    "Created at": "2026-07-25T03:54:34.250Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-7a82221bbc4c4a239485f8173f84b3b2",
+    "Is Archived": "Yes",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "<3 Master Builder - full Finance Systems Compliance with all secrets and Nextcloud data\n\nThis is a top-priority build. Use the Devin secrets listed below to download missing data, integrate all APIs/tokens/webhooks, and run `buildcomplete`.\n\nRequired secrets (access via exec env binding, e.g. {\"SECRET\": \"[REDACTED]\"}):\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n- secret:[REDACTED]\n\nAlso reference these sibling sessions/attachments for existing project state:\n- Complete Finance ZIP: https://app.devin.ai/attachments/9d08ba0f-d54b-4eb9-b66f-0fff578ef88b/Finance_Systems_Compliance.zip\n- Premium Glob ZIP: https://app.devin.ai/attachments/e8139f23-b787-4d48-8528-6e3c2e2fc955/premium_glob_concept.zip\n- Trading Dashboard ZIP: https://app.devin.ai/attachments/1e595820-6eba-413d-8e0b-18ad2a343f11/eu_trading_dashboard.zip\n- MA-TIS Zeptar ZIP: https://app.devin.ai/attachments/9da93ff8-60c5-4455-beb0-b725a2fdf5c4/ma_tis_zeptar.zip\n- Merged ZIP: https://app.devin.ai/attachments/cfab3408-1726-4413-a92b-c76a6b8260d7/Finance_Systems_Compliance_merged.zip\n- Masterplan: https://app.devin.ai/attachments/9b521edb-3a96-494b-9406-5073a8807e7d/masterplan_instandsetzung.md\n- Analysis: https://app.devin.ai/attachments/bb3b92a1-3b50-4061-aa3c-73256213d25f/analysis_report.json\n\nTasks:\n1. Create or reuse `~/Finance_Systems_Compliance`.\n2. Download all sibling ZIPs and extract them. Merge additive.\n3. Read `masterplan_instandsetzung.md` and `analysis_report.json`.\n4. Write each secret to a temporary file in `/tmp` with permissions 600 using exec env binding (do not echo or log values). Inspect to decide integration points:\n   - API_FINANCE_OMWAY: parse and create `src/finance/api_gateway.py`, `src/finance/connectors/deutsche_boerse.py` with T2S/T7/D7 token configs, `src/finance/webhooks.py`.\n   - HolySacredSeeNextcloud / Nextcloud_URL / nextcloud_dav: use for WebDAV sync or file download if values present.\n   - infisical_APIs, IONOS_Trusted_Orbits_Codex_MaiL, API_HUB: connectors/config.\n   - SNAPSHOT_SCRIPT / SNAPSHOT_SYNC_SCRIPT: base64-decode and place in `tools/`.\n5. If network allows, connect to Nextcloud via WebDAV (`rclone` or `curl`) and sync any `Finance*` / `Deutsche-Boerse*` / `API*` folders.\n6. Add/update `src/finance/__init__.py`, `src/finance/complete_universe.py`, `src/finance/build_complete.py`, `tools/build_complete.py` to wire new modules.\n7. Regenerate `docs/complete.html`, `docs/audit.html`, `docs/build_complete_report.json`, `deploy_complete/index.html`.\n8. Run `buildcomplete` quality gate:\n   - `pytest -q`\n   - `ruff check src tests tools`\n   - `ruff format --check src tests tools`\n   - `mypy src`\n   - `python src/compliance/eu_act_check.py .`\n   - `python tools/health_check.py --json`\n9. Fix errors until GREEN. If packages missing due to network, run compileall/ast import checks and document.\n10. Zip the final `~/Finance_Systems_Compliance` as `Finance_Systems_Compliance_master.zip` and upload as attachment.\n11. Report validation status, final file count, list of integrated APIs/connectors, and attachment URL.\n12. Do NOT commit/push to GitHub. Keep secrets out of logs and HTML.",
+    "Category": "Feature development",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "7a82221bbc4c4a239485f8173f84b3b2",
+    "title": "Master Builder Finance Systems Compliance",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "is_archived": "true",
+    "created_at": "2026-07-25 03:54:34 UTC",
+    "updated_at": "2026-07-28 13:50:12 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "origin": "api",
+    "category": "feature_development",
+    "subcategory": "Other",
+    "parent_session_id": "c5a704acc79542fc841b63acef9797aa",
+    "url": "https://app.devin.ai/sessions/7a82221bbc4c4a239485f8173f84b3b2",
+    "acus_consumed": "0.0",
+    "structured_output": "{\"status\": \"completed\", \"pr_urls\": [], \"summary\": \"Ran ZeptarSemanticScanner over ~/Finance_Systems_Compliance, generated zeptar_semantic_registry.json and zeptar_scan_summary.md, and uploaded both. Scanned 69 Python files, found 229 semantic components, skipped 0 files. Breakdown: general_system_utility 213, security_and_compliance 7, financial_trading_execution 6, market_data_stream 3.\", \"blockers\": \"Network allowlist still only git-manager.devin.ai; exec shell still broken (cannot install pytest/ruff/mypy or live-decode secrets).\", \"current_step\": \"Zeptar scan complete, awaiting further instructions\", \"progress_pct\": 98}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-7a82221bbc4c4a239485f8173f84b3b2"
+}

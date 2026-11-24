@@ -1,0 +1,41 @@
+{
+  "csv": {
+    "Title": "Integrate API_FINANCE_OMWAY buildcomplete",
+    "Status": "suspended",
+    "Updated at": "2026-07-25T03:28:19.850Z",
+    "Created at": "2026-07-24T21:50:11.269Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-77d9e2ced25c4257bc8230fa19a42e72",
+    "Is Archived": "Yes",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "<3 API-Finance-OMWAY Integration & buildcomplete\n\nBuild the complete Finance Systems Compliance project in your sandbox and integrate the API tokens/webhooks/scripts stored in the Devin secret `API_FINANCE_OMWAY`.\n\n1. Request the secret `API_FINANCE_OMWAY` from the user via the Devin secret UI. Once provided, write it to a local file `.api_finance_omway.env` in your project root. Do not log or expose the secret value.\n\n2. Clone or recreate `~/Finance_Systems_Compliance` structure. You can download the merged project ZIP from https://app.devin.ai/attachments/cfab3408-1726-4413-a92b-c76a6b8260d7/Finance_Systems_Compliance_merged.zip and other child deliverables if helpful.\n\n3. Parse `.api_finance_omway.env` (it may be base64-encoded entries or plain key=value pairs). For each entry create a corresponding configuration in the project:\n   - Deutsche Börse / T2S / T7 / D7 tokens → `src/finance/connectors/deutsche_boerse.py` or appropriate module with typed dataclasses and a `load_tokens_from_env()` helper.\n   - Generic API keys → `src/finance/api_gateway.py` or `src/finance/connectors/`.\n   - Webhook URLs → `src/finance/webhooks.py` with typed dataclasses.\n   - Scripts → store in `tools/` or `scripts/` and wire into `CompleteBuild`.\n   - Mark sensitive values with `SecretStr`-like handling and do NOT write them to logs or HTML.\n\n4. Integrate the new modules into `src/finance/__init__.py` and `src/finance/complete_universe.py` so `CompleteBuild` lists them in `summary()`.\n\n5. Regenerate docs and deploy HTML:\n   - `tools/audit_report.py --output docs/audit.html`\n   - `tools/complete_html_report.py` and copy `docs/complete.html` to `deploy_complete/index.html`\n   - `python src/finance/build_complete.py` or `python tools/build_complete.py` to produce `docs/build_complete_report.json`.\n\n6. Run validation:\n   - `pytest -q` (or standard-library compileall if pytest unavailable)\n   - `ruff check src tests tools` and `ruff format --check src tests tools`\n   - `mypy src`\n   - `python src/compliance/eu_act_check.py .`\n   - `python tools/health_check.py --json`\n\n7. If network is restricted and packages are missing, document that and perform standard-library validation.\n\n8. Upload the final project as a ZIP attachment and report the key file list, validation status, and any unresolved blockers.\n\n9. Do NOT commit or push to GitHub. Keep all sensitive values out of generated HTML/docs.",
+    "Category": "Feature development",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "77d9e2ced25c4257bc8230fa19a42e72",
+    "title": "Integrate API_FINANCE_OMWAY buildcomplete",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "is_archived": "true",
+    "created_at": "2026-07-24 21:50:11 UTC",
+    "updated_at": "2026-07-25 03:28:19 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "origin": "api",
+    "category": "feature_development",
+    "subcategory": "Other",
+    "parent_session_id": "c5a704acc79542fc841b63acef9797aa",
+    "url": "https://app.devin.ai/sessions/77d9e2ced25c4257bc8230fa19a42e72",
+    "acus_consumed": "0.0",
+    "structured_output": "{\"status\": \"blocked\", \"pr_urls\": [], \"summary\": \"Cannot begin build because the workspace shell is not responding.\", \"blockers\": \"The exec/shell tool fails with \\\"This shell may not be functional\\\" for all commands, preventing secret file creation, project setup, and validation. A blocker has been reported.\", \"current_step\": \"Waiting for infrastructure to recover\", \"progress_pct\": 0}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-77d9e2ced25c4257bc8230fa19a42e72"
+}

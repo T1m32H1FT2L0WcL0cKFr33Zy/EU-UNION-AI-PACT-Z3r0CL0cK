@@ -1,0 +1,41 @@
+{
+  "csv": {
+    "Title": "Combine Finance_Systems_Compliance ZIPs",
+    "Status": "suspended",
+    "Updated at": "2026-07-24T14:19:59.783Z",
+    "Created at": "2026-07-24T10:21:02.126Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-1072b2d4cef143b6bc9913d279253210",
+    "Is Archived": "Yes",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "<3 Combined Finance Project\n\nCombine the four existing child-session ZIP projects into one unified Finance_Systems_Compliance project and produce a final ZIP.\n\n1. Download these four ZIPs into your sandbox:\n   - https://app.devin.ai/attachments/9d08ba0f-d54b-4eb9-b66f-0fff578ef88b/Finance_Systems_Compliance.zip\n   - https://app.devin.ai/attachments/e8139f23-b787-4d48-8528-6e3c2e2fc955/premium_glob_concept.zip\n   - https://app.devin.ai/attachments/1e595820-6eba-413d-8e0b-18ad2a343f11/eu_trading_dashboard.zip\n   - https://app.devin.ai/attachments/9da93ff8-60c5-4455-beb0-b725a2fdf5c4/ma_tis_zeptar.zip\n\n2. Unzip the first one (`Finance_Systems_Compliance.zip`) to `~/Finance_Systems_Combined` as the base.\n3. Extract the other three and merge their contents into the base project: put `premium_glob` Python/HTML files into `src/finance/` and `deploy_complete/`, `eu_trading_dashboard` Python/HTML into `src/finance/` and `deploy_complete/`, `ma_tis_zeptar` Python/HTML/tests into `src/finance/` and `tests/` and `tools/`. Avoid overwriting existing files unless the incoming file is a newer/supplemental version for the same module. Use sensible file names (e.g. `eu_premium_glob.py`, `eu_trading_ui.py`, `zeptar_semantic_scanner.py`, `ma_tis_integration.py`).\n4. Update `src/finance/__init__.py` and `src/finance/complete_universe.py` so `CompleteBuild` includes the new modules and `summary()` lists them.\n5. Regenerate `docs/complete.html`, `docs/audit.html`, `docs/build_complete_report.json`, `docs/source_manifest.md` and `logs/decision_log.md` using the available tools or scripts in the project. If no script exists, create a minimal `tools/build_complete.py` that runs `pytest -q`, `ruff check src tests tools`, `ruff format --check src tests tools`, `mypy src`, `python src/compliance/eu_act_check.py .`, `python tools/health_check.py --json`, then writes `docs/build_complete_report.json`.\n6. Run the validation suite and fix issues until all checks pass. If external `research/external` directories are missing, create empty placeholders so the tests can pass without real data.\n7. Create a final ZIP of `~/Finance_Systems_Combined` and upload it as an attachment.\n8. Do NOT commit or push to GitHub. Report the final validation result and the attachment URL.",
+    "Category": "Feature development",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "1072b2d4cef143b6bc9913d279253210",
+    "title": "Combine Finance_Systems_Compliance ZIPs",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "is_archived": "true",
+    "created_at": "2026-07-24 10:21:02 UTC",
+    "updated_at": "2026-07-24 14:19:59 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "origin": "api",
+    "category": "feature_development",
+    "subcategory": "Other",
+    "parent_session_id": "c5a704acc79542fc841b63acef9797aa",
+    "url": "https://app.devin.ai/sessions/1072b2d4cef143b6bc9913d279253210",
+    "acus_consumed": "0.0",
+    "structured_output": "{\"status\": \"working\", \"summary\": \"Downloaded four ZIPs, flattened base project, inspected base and child structures. Planning merge of new modules and validation.\", \"current_step\": \"Merging child project files into the base project\", \"progress_pct\": 15}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-1072b2d4cef143b6bc9913d279253210"
+}
