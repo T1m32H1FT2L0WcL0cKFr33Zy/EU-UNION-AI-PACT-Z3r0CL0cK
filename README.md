@@ -104,6 +104,7 @@ Das vollständige **DP Masterbook** (Creation by Daniel Pohl — *27 kuratierte 
 | **Souveräne Kommunikation (PDF)** | [`docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf`](docs/konzepte/dp_masterbook/KONZEPT_Souveraene_Kommunikation.pdf) | Souveränes Resonanz-Kommunikationsprotokoll |
 | **Masterbook Lettre (PDF)** | [`docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf`](docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf) | Vollständige Druck-/Lese-Ausgabe (komprimiert) |
 | **Konzept-zu-Code-Matrix (01–27)** | [`docs/architecture/concept-to-code-matrix.md`](docs/architecture/concept-to-code-matrix.md) | Vollständige Abdeckung aller 27 Konzepte inkl. POS (`pos_circulations`), NEXUS-EUR (`nexus_eur`), RWA Asset Taxi (`asset_taxi`) & System Access Points (`access_points`) |
+| **PR-, Commit- & Merge-Audit** | [`docs/audit/pr-commit-history-audit.md`](docs/audit/pr-commit-history-audit.md) | Vollständige Historien-Auswertung aller 72 PRs, 298 Commits auf `main` & GitHub-Attestierungspfad |
 
 <details>
 <summary><strong>DP Masterbook — Architektur-Infografik-Galerie (8 Original-Tafeln)</strong></summary>
@@ -240,7 +241,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 <!-- START:NEG_TESTS -->
 - **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
 - **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
-- **Commit / Stand:** `ba1c9b6` (`2026-11-24 04:27 UTC`)
+- **Commit / Stand:** `f311a08` (`2026-11-24 04:36 UTC`)
 <!-- END:NEG_TESTS -->
 
 <div align="center">
@@ -258,7 +259,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 - **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
 
 <!-- START:VISUAL_TRUST_AUDIT -->
-> **Gesamtstatus:** `PARTIAL` · **Commit:** `ba1c9b6` · **Stand:** `2026-11-24 04:27 UTC`  
+> **Gesamtstatus:** `PARTIAL` · **Commit:** `f311a08` · **Stand:** `2026-11-24 04:36 UTC`  
 > *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
 
 | ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |

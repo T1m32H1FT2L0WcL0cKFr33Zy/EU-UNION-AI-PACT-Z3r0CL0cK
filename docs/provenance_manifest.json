@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-8768C7AFFFAB",
-  "merkle_root": "8768c7afffabb5c9654311f2df7c2887a01a194c0ea8466b2f12920b053de5e9",
+  "production_id": "EUU-DP-20261124-EFAC91E4DC5C",
+  "merkle_root": "efac91e4dc5ca79dd9b3722d29707fb4697ae56f50ee10e6f899efbf03b204a0",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -205,7 +205,7 @@
     {
       "path": "AUDIT_SHA256SUMS.txt",
       "bytes": 1079,
-      "sha256": "7714ae614115736c71d33d1c136a51d3188a30d21d55cb2f3945c0dd3aa69ce5"
+      "sha256": "cb0a321a0c2ee360c8464c56b13097c34b0a4264e383271028738b5e724a91c7"
     },
     {
       "path": "CONSOLIDATION.md",
@@ -254,8 +254,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 110822,
-      "sha256": "1484c49ff43839e571a9f84e7c4ffeff2a4a97a19d1633043f67e605f1226db7"
+      "bytes": 111041,
+      "sha256": "a7cf8523cbdce884e8296d51ec9688ec66aea06d7b1bf1c2780ce7bc446fae7e"
     },
     {
       "path": "SECURITY.md",
@@ -46770,32 +46770,32 @@
     {
       "path": "audit/evidence/audit-results.json",
       "bytes": 7149,
-      "sha256": "e68d7444ea3f9d4aaf560b12ece4834797d06c01d0d10d7c56b58602a313b7b1"
+      "sha256": "ba3886c685b9e2d6a884ee267d0968bd790be8f14d54dbd9400a005f2f8435f2"
     },
     {
       "path": "audit/evidence/checksums.sha256",
       "bytes": 1079,
-      "sha256": "7714ae614115736c71d33d1c136a51d3188a30d21d55cb2f3945c0dd3aa69ce5"
+      "sha256": "cb0a321a0c2ee360c8464c56b13097c34b0a4264e383271028738b5e724a91c7"
     },
     {
       "path": "audit/evidence/evidence-manifest.json",
       "bytes": 2676,
-      "sha256": "7d8ccb14ac32424aac9bafe6ad5f6ddef0e129e6131b6dd425c80e0b1a163f4d"
+      "sha256": "575265e0280849d3d84613dbed609af1819c02b8ed8a17c3b5e5d9185cb9aaf4"
     },
     {
       "path": "audit/evidence/negative-tests.xml",
       "bytes": 6290,
-      "sha256": "1c838b3d5b7803ca189b27c4ba4ba9a75e515f6f731e76aae1157391079fb798"
+      "sha256": "b708e152e7dece921f723c3bed7ba6c655295b4fca241eb1786971cd26ac02bd"
     },
     {
       "path": "audit/evidence/safety-tests.xml",
       "bytes": 1349,
-      "sha256": "386615a9c52f596a3852706b069c3cd6a97710be9fd29ab5415fcb0b4d4e5561"
+      "sha256": "277f655c0cb1ad5c2aa3577322567890b5281d7abc68083a7503cc8e1131d8c6"
     },
     {
       "path": "audit/reports/audit-summary.md",
       "bytes": 1509,
-      "sha256": "7fae0376899aac3b7f221b852606ad6fd29c967b007380c3db221ec47d00c8f5"
+      "sha256": "d37ef3cc4d871c711419e6784d960d4a545fe68b886d03f7ea162f57a1b3d4fe"
     },
     {
       "path": "bin/archive-persistent.js",
@@ -47853,6 +47853,11 @@
       "sha256": "3c6802b7404d54916169c9c2bdf36df556669ee71bf2f6dd4eb9657e3af67621"
     },
     {
+      "path": "docs/audit/pr-commit-history-audit.md",
+      "bytes": 18660,
+      "sha256": "417f8c33900c58a7e3ec1d2fbb444c268bd11224397c5e8c0d74c6a7352183b6"
+    },
+    {
       "path": "docs/audit/repository-inventory.md",
       "bytes": 5450,
       "sha256": "497a5fd0253f0b4ddc39b68a7368393c544c189a08bff7082654a855a4b0cd21"
@@ -47980,7 +47985,7 @@
     {
       "path": "docs/images/audit-seal.svg",
       "bytes": 3602,
-      "sha256": "06e9b2c9161b191ddcafe6e0e990cf0dd355863a56afd6612cf4f9052318f16a"
+      "sha256": "9fd2229720ef66ab11387d7e140ce4cfdf3b05b3868544efccfae094c5c34d43"
     },
     {
       "path": "docs/images/world-infrastructure-map.svg",
@@ -48725,7 +48730,7 @@
     {
       "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-07_07_Universum_Frequenz.md",
       "bytes": 13908881,
-      "sha256": "b3b50be0645cc09145b8f3c85222d646a7875665f8c03374f4a4db9edbe598fc"
+      "sha256": "85171a5fe9304fe3d5a72288c97eed54e760f57178359c68836fdc3781437a15"
     },
     {
       "path": "docs/konzepte/dp_masterbook/TEIL_VII_ROTA_VATICAN/RV-08_08_Muellentsorgung.md",
@@ -49690,7 +49695,7 @@
     {
       "path": "docs/visual_trust_report.json",
       "bytes": 9555,
-      "sha256": "1a0eadc09fc16b2f4c4ca4314a0963d3a4ab2cd7f8afd457276a63ba02438311"
+      "sha256": "8e472628ed982d51b00339f46f60b7540bf17e75cb7fda946cfefdc7d91f5b17"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",
