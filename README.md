@@ -1,3 +1,41 @@
+<div align="center">
+
+![Portal Light Start](docs/assets/portal-light-start.svg)
+
+![Finance System Rainbow Header](docs/assets/rainbow-header.svg)
+
+# <u>FINANCE ✦❄✦ SYSTEM — VISUAL ✦❄✦ TRUST ✦❄✦ ARCHITECTURE</u>
+
+**☀ 🌈 ✦❄✦ Architecture ✦❄✦ 🔐 Security ✦❄✦ 🛡️ Safety ✦❄✦ ⚡ Lightning Glow ✦❄✦ 🧾 Evidence ✦❄✦ ☾**
+
+**☀ `DENY` ✦❄✦ `VERIFY` ✦❄✦ `ISOLATE` ✦❄✦ `PROVE` ☾**
+
+<p align="center">
+  <a href="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml">
+    <img src="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml/badge.svg" alt="Visual Trust Audit &amp; Seal" />
+  </a>
+  <img src="https://img.shields.io/badge/Security-DENY%20%7C%20VERIFY%20%7C%20ISOLATE%20%7C%20PROVE-2ea043?style=flat&logo=shield&logoColor=white" alt="Security Model" />
+  <img src="https://img.shields.io/badge/Fail--Safe-Fail--Closed-1f2328?style=flat" alt="Fail-Closed" />
+  <a href="SECURITY.md">
+    <img src="https://img.shields.io/badge/Security_Policy-SECURITY.md-1f6feb?style=flat" alt="SECURITY.md" />
+  </a>
+  <a href="docs/audit/VISUAL_TRUST_MASTER_FORM.md">
+    <img src="https://img.shields.io/badge/Master_Form-10_Phasen-8957e5?style=flat" alt="Visual Trust Master Form" />
+  </a>
+</p>
+
+![EU-UNION-AI-PACT Visual Trust & Audit Seal](docs/images/audit-seal.svg)
+
+![Global Open Finance & DP Masterbook World Infrastructure](docs/images/world-infrastructure-map.svg)
+
+![Finance System Security & Discovered Architecture Layers](docs/images/architecture-layers.svg)
+
+☀ ━━━ ✦ ❄ ✦ ━━━ ☾ ━━━ ✦ ❄ ✦ ━━━ ☀
+
+</div>
+
+---
+
 # EU Union AI Pact — Unified AI Skill Fabric & Finance Systems Compliance
 
 > **Creation by Daniel Pohl.** All rights reserved.
@@ -57,39 +95,7 @@
 
 ---
 
-<div align="center">
-
-![Portal Light Start](docs/assets/portal-light-start.svg)
-
-![Finance System Rainbow Header](docs/assets/rainbow-header.svg)
-
-## <u>VISUAL ✦❄✦ TRUST ✦❄✦ ARCHITECTURE (`DENY` · `VERIFY` · `ISOLATE` · `PROVE`)</u>
-
-**☀ `DENY` ✦❄✦ `VERIFY` ✦❄✦ `ISOLATE` ✦❄✦ `PROVE` ☾**
-
-<p align="center">
-  <a href="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml">
-    <img src="https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/workflows/visual-trust-audit.yml/badge.svg" alt="Visual Trust Audit &amp; Seal" />
-  </a>
-  <img src="https://img.shields.io/badge/Security-DENY%20%7C%20VERIFY%20%7C%20ISOLATE%20%7C%20PROVE-2ea043?style=flat&logo=shield&logoColor=white" alt="Security Model" />
-  <img src="https://img.shields.io/badge/Fail--Safe-Fail--Closed-1f2328?style=flat" alt="Fail-Closed" />
-  <a href="SECURITY.md">
-    <img src="https://img.shields.io/badge/Security_Policy-SECURITY.md-1f6feb?style=flat" alt="SECURITY.md" />
-  </a>
-  <a href="docs/audit/VISUAL_TRUST_MASTER_FORM.md">
-    <img src="https://img.shields.io/badge/Master_Form-10_Phasen-8957e5?style=flat" alt="Visual Trust Master Form" />
-  </a>
-</p>
-
-![EU-UNION-AI-PACT Visual Trust & Audit Seal](docs/images/audit-seal.svg)
-
-![Global Open Finance & DP Masterbook World Infrastructure](docs/images/world-infrastructure-map.svg)
-
-![Finance System Security & Discovered Architecture Layers](docs/images/architecture-layers.svg)
-
-</div>
-
-> **Evidence-First-Prinzip:** Ein grünes Siegel oder `VERIFIED`-Status erscheint **ausschließlich**, wenn alle definierten Pflicht-Gates bestanden und ihre Nachweise vorhanden sind. Nicht ausgeführte externe CI-Scanner (`Gitleaks`, `Trivy`, `Syft`, `Sigstore Attestation`) erscheinen ehrlich als `PENDING`. Vollständiges 10-Phasen-Prüfprotokoll: [`docs/audit/VISUAL_TRUST_MASTER_FORM.md`](docs/audit/VISUAL_TRUST_MASTER_FORM.md).
+> **Evidence-First-Prinzip:** Ein grünes Siegel oder `VERIFIED`-Status erscheint **ausschließlich**, wenn alle definierten Pflicht-Gates bestanden und ihre Nachweise vorhanden sind. Nicht ausgeführte externe CI-Scanner (`Gitleaks`, `Trivy`, `Syft`, `SLSA Provenance`) erscheinen ehrlich als `PENDING`. Vollständiges 10-Phasen-Prüfprotokoll: [`docs/audit/VISUAL_TRUST_MASTER_FORM.md`](docs/audit/VISUAL_TRUST_MASTER_FORM.md).
 
 ### 0. Welt-Infrastruktur & DP Masterbook (`docs/konzepte/dp_masterbook/`)
 
@@ -248,6 +254,10 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 
 ![Reflection Midpoint](docs/assets/reflection-midpoint.svg)
 
+### <u>☀ ◆ MIDPOINT ✦❄✦ REFLECTION ◆ ☾</u>
+
+**☀ Was wurde verifiziert? ☾ ✦❄✦ ☀ Welche Kristalle leuchten? ☾ ✦❄✦ ☀ Welche Light-Fasern tragen die Evidence? ☾**
+
 `DENY ━━━ ✦❄✦ ━━━ VERIFY ━━━ ✦❄✦ ◆ REFLECT ◆ ✦❄✦ ━━━ ISOLATE ━━━ ✦❄✦ ━━━ PROVE`
 
 </div>
@@ -295,7 +305,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 
 - **DENY &amp; VERIFY (Fail-Closed):** Bei Policy-Timeouts/-Ausfällen (`NEG-007`/`NEG-008`), nicht freigegebenen Agenten oder fehlenden Tool-Rechten (`NEG-001`/`NEG-003`) bricht die `ControlPlane` ab, ohne den Tool-Handler auszuführen.
 - **ISOLATE (Notfall-Read-Only):** Aktiviert `.read_only_mode` die Schreibsperre, blockiert `guarded_write()`/`guarded_write_bytes()` jede Dateimutierung, während `logs/write_guard_audit.jsonl` für den Beweispfad weiter protokolliert (`NEG-008`/`NEG-009`).
-- **Offene Architektur-Grenzen (`docs/audit/implementation-gap-analysis.md`):** `src/finance/api.py` und `server.py` enthalten noch keine HTTP-Auth-/Rate-Limit-Middleware (`GAP-01`), und OS-/Container-/Egress-Isolation muss durch die Ziel-Infrastruktur erzwungen werden (`GAP-02`).
+- **Offene Architektur-Grenzen (`docs/audit/implementation-gap-analysis.md`):** Bearer-Auth & Sliding-Window-Rate-Limiting sind in `src/finance/api.py` und `server.py` aktiv (`FINANCE_API_TOKEN`); OS-/Container-/Egress-Isolation wird durch die Ziel-Infrastruktur erzwungen (`GAP-02`).
 
 </details>
 
@@ -334,22 +344,6 @@ PYTHONPATH=src python3 -m pytest -v tests/security tests/safety tests/test_secur
 # 4. Kryptografische Herkunft (nach CI-Lauf auf main) über GitHub CLI prüfen
 gh attestation verify docs/images/audit-seal.svg --owner T1m32H1FT2L0WcL0cKFr33Zy
 ```
-
-<div align="center">
-
-#### <u>☀ ✦❄✦ EARTH HAND — PORTAL OF FAITH ✦❄✦ ☾</u>
-
-![Erdhand, Lichtportale und Botschaft über Glauben und Selbstvertrauen](docs/assets/earth-hand-faith-portal.png)
-
-**☀ Verliert nie euren Glauben, auch so klein wie er ist. ☾ · ✦❄✦ Ein Nicht-Glaube ist auch ein Glaube an das Nichts. ✦❄✦ · ☀ Und wer an sich selbst glaubt, ist niemals allein. ☾**
-
-*Ein künstlerisches Symbol für Hoffnung und Selbstvertrauen — keine Aussage über den technischen Audit-Status.*
-
-![Portal Light Finish](docs/assets/portal-light-finish.svg)
-
-**☀ Begin with vision ✦❄✦ verify with evidence ✦❄✦ finish with truth ☾**
-
-</div>
 
 ---
 
@@ -2266,3 +2260,37 @@ Siehe [`LICENSE`](LICENSE) für die Lizenzbedingungen (EUPL-1.2), [`PATENT.md`](
 ---
 
 *Letzte Aktualisierung: 2026-10-09 · Produktions-ID: siehe `PRODUCTION_ID.json`*
+
+---
+
+<div align="center">
+
+![Finance System Reflection](docs/assets/reflection-midpoint.svg)
+
+<u>**SECURITY CLAIM ≠ SECURITY EVIDENCE**</u>
+
+*Unterstrichene Titel und Trennstriche werden in Markdown dargestellt. Der Regenbogen-Lightning-Glow sowie die leuchtenden Kristalle, Sonnenstrahlen und Light-Fasern liegen in den SVG-Grafiken; GitHub erlaubt keine beliebigen Skripte oder CSS-Text-Effekte direkt in README-Markdown.*
+
+---
+
+## <u>☀ ✦❄✦ EARTH HAND — PORTAL OF FAITH ✦❄✦ ☾</u>
+
+![Erdhand, Lichtportale und Botschaft über Glauben und Selbstvertrauen](docs/assets/earth-hand-faith-portal.png)
+
+**☀ Verliert nie euren Glauben, auch so klein wie er ist. ☾**
+
+**✦❄✦ Ein Nicht-Glaube ist auch ein Glaube an das Nichts. ✦❄✦**
+
+**☀ Und wer an sich selbst glaubt, ist niemals allein. ☾**
+
+*Ein künstlerisches Symbol für Hoffnung und Selbstvertrauen — keine Aussage über den technischen Audit-Status.*
+
+☀ ━━━ ✦ ❄ ✦ ━━━ ☾ ━━━ ✦ ❄ ✦ ━━━ ☀
+
+### <u>☀ FINAL ✦❄✦ PORTAL ✦❄✦ EXIT ☾</u>
+
+![Portal Light Finish](docs/assets/portal-light-finish.svg)
+
+**☀ Begin with vision ✦❄✦ verify with evidence ✦❄✦ finish with truth ☾**
+
+</div>
