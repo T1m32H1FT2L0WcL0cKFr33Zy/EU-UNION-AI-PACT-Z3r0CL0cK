@@ -4,7 +4,7 @@
     {
       "name": "docs/images/audit-seal.svg",
       "digest": {
-        "sha256": "39e5a7a930fd0924c15bc93e6ab9fa374b8f1c2550d003904edb48f2a7cac3ed"
+        "sha256": "2d89fb7766dab42a40cffc5ab1116e8ba99ffa1f4fc6248adfb135b213d91aa7"
       }
     },
     {
@@ -22,19 +22,19 @@
     {
       "name": "audit/evidence/evidence-manifest.json",
       "digest": {
-        "sha256": "84c8cf66ab0f4d9297a68362bbbd585da42f3a56a6bd6c2e998229f20bb03477"
+        "sha256": "975a43fac62c332633ff8c1cb0605a32cf382734a7a8ad3190fcb934e2909163"
       }
     },
     {
       "name": "audit/evidence/sbom.cdx.json",
       "digest": {
-        "sha256": "32f577102541f4a27ff9e0dd7078ddc48ec5f00bbf6833d0c990e4f560326870"
+        "sha256": "a4bd9ca683c0886a8746fb6b7658ee0c56890850612912483753385afdf44ad2"
       }
     },
     {
       "name": "AUDIT_SHA256SUMS.txt",
       "digest": {
-        "sha256": "236d3700ee53abb6631ff879c7ffb75092c9a91340026d2212116d6809b0c65e"
+        "sha256": "d70415bbfd38498bad04708fa6f749f0075f20fe784fb31d5bc8ae70c7f5f409"
       }
     }
   ],
@@ -53,7 +53,7 @@
         {
           "uri": "git+https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK@refs/heads/main",
           "digest": {
-            "gitCommit": "9dddc40e6cb5e0d18185837fa2ec771a718e1996"
+            "gitCommit": "cc4f12b93254e7a31be80c5455a0365165a610e0"
           }
         }
       ]
@@ -63,8 +63,8 @@
         "id": "https://github.com/actions/runner/github-hosted"
       },
       "metadata": {
-        "invocationId": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/runs/45431788149",
-        "finishedOn": "2026-11-24T16:05:24.614693+00:00"
+        "invocationId": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/actions/runs/45437205197",
+        "finishedOn": "2026-11-24T16:32:54.367885+00:00"
       }
     }
   }

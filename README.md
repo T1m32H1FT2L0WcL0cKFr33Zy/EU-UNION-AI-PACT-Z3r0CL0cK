@@ -261,7 +261,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 <!-- START:NEG_TESTS -->
 - **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
 - **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
-- **Commit / Stand:** `9dddc40` (`2026-11-24 16:05 UTC`)
+- **Commit / Stand:** `cc4f12b` (`2026-11-24 16:33 UTC`)
 <!-- END:NEG_TESTS -->
 
 <div align="center">
@@ -283,7 +283,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 - **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
 
 <!-- START:VISUAL_TRUST_AUDIT -->
-> **Gesamtstatus:** `VERIFIED` · **Commit:** `9dddc40` · **Stand:** `2026-11-24 16:05 UTC`  
+> **Gesamtstatus:** `VERIFIED` · **Commit:** `cc4f12b` · **Stand:** `2026-11-24 16:33 UTC`  
 > *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
 
 | ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |
@@ -297,7 +297,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 | `REG-001` | **Full Regression Suite** | `VERIFY` | `pytest -q` | `PASS` | 381 passed, 0 failed, 0 skipped |
 | `AUD-001` | **Secrets & Keys Scan** | `DENY` | `Gitleaks` | `PASS` | Executed in GitHub Actions |
 | `AUD-002` | **Vulnerabilities & IaC Scan** | `DENY` | `Trivy FS` | `PASS` | Report `audit-trivy.json` |
-| `AUD-003` | **SBOM & Supply Chain** | `PROVE` | `Syft (CycloneDX)` | `PASS` | `audit/evidence/sbom.cdx.json` (sha256 `32f577102541...`) |
+| `AUD-003` | **SBOM & Supply Chain** | `PROVE` | `Syft (CycloneDX)` | `PASS` | `audit/evidence/sbom.cdx.json` (sha256 `a4bd9ca683c0...`) |
 | `PRV-001` | **Artifact Integrity Checksums** | `PROVE` | `AUDIT_SHA256SUMS.txt` | `PASS` | SHA-256 checksums written & locally verifiable |
 | `PRV-002` | **Cryptographic Build Attestation** | `PROVE` | `Sigstore / GitHub Attestations` | `PASS` | Verified via GitHub Artifact Attestations |
 | `INV-04` | **HCOS-RAC Complete Scan** | `PROVE` | `11-hcos-rac` (passive) | `PASS` | 5561 Komponenten · 7 Ebenen · 1151 Merkle-Proofs (`519ddc5c86ff48b9...`) · Gates 3/7 · Autarkie 11.11% |
