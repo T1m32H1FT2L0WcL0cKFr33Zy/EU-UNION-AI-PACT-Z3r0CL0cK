@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "repository": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
   "branch": "main",
-  "commit_sha": "9553e578d4991e8a8b8cd60ed6c7780dd36251eb",
-  "workflow_run_id": "45333971950",
-  "created_at_utc": "2026-11-24 05:38 UTC",
+  "commit_sha": "970a6222a36954e915adbd8e764498e2ca836d12",
+  "workflow_run_id": "45335736717",
+  "created_at_utc": "2026-11-24 05:53 UTC",
   "overall_status": "VERIFIED",
   "release_decision": "NOT APPROVED",
   "audit_categories": [
@@ -26,22 +26,22 @@
   "artifacts": [
     {
       "path": "audit/evidence/audit-results.json",
-      "sha256": "25cf7fe2d0a574e4e038007c3a8a98e080c0d3e7579fb51bbd295afd90e73d5f",
+      "sha256": "55fcf80041ec543dcfa1fc64144b8b32937566614153ce36fb7bc3ec9907992e",
       "bytes": 7484
     },
     {
       "path": "audit/evidence/negative-tests.xml",
-      "sha256": "402e26191cfe4c082fd0bc42ad746633e6c0f519b52c0faf5d461630e8fae65b",
+      "sha256": "35540418bf288982d5830749e8a4ad96ad1e217a5e6bbc018201fd0c2dc9ce6c",
       "bytes": 6289
     },
     {
       "path": "audit/evidence/safety-tests.xml",
-      "sha256": "1a3ff9c0c29fbedd6f361cc782692e73e713649f31b101a40d83515e0f7a935a",
+      "sha256": "d921bb3d5cc814070d74a7db82659d5061df840d8fd3b3ad0fe9f99f614dce74",
       "bytes": 1348
     },
     {
       "path": "audit/reports/audit-summary.md",
-      "sha256": "b5d1fde651e645c0b535a904cf42aab27f30d515e19fc31ea1d63498a2a2a94d",
+      "sha256": "ef0ca069091d22ebfc5c17efb70ce550955e6c93742f1ffd7cbd86c24b09a71c",
       "bytes": 1320
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "path": "docs/images/audit-seal.svg",
-      "sha256": "1ad1aaaa49322c21bf8999e7d17c12e7e6928e85ce60848361743e5912a55f49",
+      "sha256": "788acf0dcbe7bae071302d1975f6eda6b787bd7f8e0dccb4e9455e922fb8d218",
       "bytes": 3591
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "path": "docs/visual_trust_report.json",
-      "sha256": "2cd6b5d229e0b17b1fa9c68b1825cb6c3a20951af0b55081608ae1f95ac59dac",
+      "sha256": "22758987439dea10308e1d0d8adae0f92f1b414666e3571917cb6b6ac13be4a1",
       "bytes": 9694
     },
     {
