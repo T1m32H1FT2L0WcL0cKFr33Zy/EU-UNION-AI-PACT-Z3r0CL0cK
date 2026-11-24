@@ -458,21 +458,21 @@ graph TB
     subgraph "L7 — Governance & Compliance"
         GC[SYSTEM_CONSTITUTION.md]
         SOP[SOP_DEEP_RESEARCH.md]
-        EUACT[EU AI Act / DSA / DORA]
+        EUACT["EU AI Act / DSA / DORA"]
         HNOSS[HNOSS-Sicherheitskonstitution]
     end
 
     subgraph "L6 — Audit & Provenance"
-        AUDIT[tools/audit.py]
-        PROV[tools/provenance.py]
-        INDEX[tools/index_builder.py]
-        DEC[tools/decouple_check.py]
+        AUDIT["tools/audit.py"]
+        PROV["tools/provenance.py"]
+        INDEX["tools/index_builder.py"]
+        DEC["tools/decouple_check.py"]
     end
 
     subgraph "L5 — Research & Knowledge"
         RES[Deep-Research-Orchestrierung]
         NEIMO[neimo. Regulatory Knowledge Binding]
-        CONCEPTS[research/concepts/]
+        CONCEPTS["research/concepts/"]
     end
 
     subgraph "L4 — Agent Mesh & Orchestration"
@@ -489,13 +489,13 @@ graph TB
 
     subgraph "L2 — Skill Fabric & Tools"
         SKILL[AI Skill Fabric]
-        TOOLS[Quality Gates & Reports]
+        TOOLS["Quality Gates & Reports"]
         TINK[Tinkerbell Function-Proof]
         SYNC[SyncFlow Proof-of-Function]
     end
 
     subgraph "L1 — Deployment & Infrastructure"
-        DEPLOY[deploy/]
+        DEPLOY["deploy/"]
         HELM[Helm Charts]
         DASH[EU Trading Dashboard]
         PWA[Mobile PWA]
@@ -557,12 +557,12 @@ sequenceDiagram
 
 ```mermaid
 graph LR
-    L7[L7: Governance] --> L6[L6: Audit]
-    L6 --> L5[L5: Research]
-    L5 --> L4[L4: Agent Mesh]
-    L4 --> L3[L3: Finance Core]
-    L3 --> L2[L2: Skill Fabric]
-    L2 --> L1[L1: Deployment]
+    L7["L7: Governance"] --> L6["L6: Audit"]
+    L6 --> L5["L5: Research"]
+    L5 --> L4["L4: Agent Mesh"]
+    L4 --> L3["L3: Finance Core"]
+    L3 --> L2["L2: Skill Fabric"]
+    L2 --> L1["L1: Deployment"]
 ```
 
 ---
@@ -894,42 +894,42 @@ Visuelle Aufschlüsselung der Zuständigkeiten innerhalb des 6×111 Agenten-Orch
 ```mermaid
 graph TB
     subgraph "Sprache & Runtime"
-        PY[Python 3.10+]
+        PY["Python 3.10+"]
     end
 
     subgraph "Web-Frameworks"
-        FASTAPI[FastAPI 0.100+]
+        FASTAPI["FastAPI 0.100+"]
         UVICORN[Uvicorn ASGI Server]
-        FLASK[Flask 2.3+]
+        FLASK["Flask 2.3+"]
     end
 
     subgraph "Daten & Validierung"
-        PYDANTIC[Pydantic 2.0+]
-        PANDAS[Pandas 2.0+]
-        PYARROW[PyArrow 15.0+]
-        NUMPY[NumPy 1.26+]
+        PYDANTIC["Pydantic 2.0+"]
+        PANDAS["Pandas 2.0+"]
+        PYARROW["PyArrow 15.0+"]
+        NUMPY["NumPy 1.26+"]
     end
 
     subgraph "Kommunikation"
-        HTTPX[HTTPX 0.24+]
-        REQUESTS[Requests 2.31+]
+        HTTPX["HTTPX 0.24+"]
+        REQUESTS["Requests 2.31+"]
     end
 
     subgraph "Sicherheit"
-        CRYPTO[Cryptography 43.0+]
-        DOTENV[Python-Dotenv 1.0+]
+        CRYPTO["Cryptography 43.0+"]
+        DOTENV["Python-Dotenv 1.0+"]
     end
 
     subgraph "Konfiguration"
-        YAML[PyYAML 6.0+]
+        YAML["PyYAML 6.0+"]
     end
 
     subgraph "Bildverarbeitung"
-        PILLOW[Pillow 10.0+]
+        PILLOW["Pillow 10.0+"]
     end
 
     subgraph "Encoding"
-        BASE91[Base91 1.0+]
+        BASE91["Base91 1.0+"]
     end
 
     PY --> FASTAPI
@@ -979,18 +979,18 @@ graph TB
 ```mermaid
 graph LR
     subgraph "Performance-Metriken"
-        A[Module Count: 26]
-        B[Test Coverage: 52+ Tests]
-        C[Quality Gate: 10 Steps]
-        D[Provenance: Merkle-Root]
-        E[Index: 4.8MB JSON]
+        A["Module Count: 26"]
+        B["Test Coverage: 52+ Tests"]
+        C["Quality Gate: 10 Steps"]
+        D["Provenance: Merkle-Root"]
+        E["Index: 4.8MB JSON"]
     end
 
     subgraph "Compliance"
-        F[EU AI Act: GREEN]
-        G[DSA: Compliant]
-        H[DORA: Compliant]
-        I[HNOSS: Hardened]
+        F["EU AI Act: GREEN"]
+        G["DSA: Compliant"]
+        H["DORA: Compliant"]
+        I["HNOSS: Hardened"]
     end
 
     A --> F
@@ -1034,9 +1034,9 @@ graph TB
         NEIMO[neimo. MCP Server]
         YOUTUBE[YouTube Transcripts]
         NEXTCLOUD[Nextcloud Finance]
-        KUBERNETES[Kubernetes / Helm]
+        KUBERNETES["Kubernetes / Helm"]
         DOCKER[Docker]
-        TINKERBELL[Tinkerbell / Rufio]
+        TINKERBELL["Tinkerbell / Rufio"]
         OPENBANKING[Open Banking APIs]
     end
 
@@ -1387,15 +1387,15 @@ HPC-Cluster — als adressierbare Objekte mit Live-Synchronisation.
 graph TB
     subgraph "Schicht 0 — Bare-Metal-Fundament"
         TINK[Tinkerbell-Provisionierung]
-        HW[Hardware-Inventarisierung<br/>BMC, Seriennummern, MAC,<br/>PCIe/Netzwerk-Steckplätze]
+        HW["Hardware-Inventarisierung<br/>BMC, Seriennummern, MAC,<br/>PCIe/Netzwerk-Steckplätze"]
         TINK --> HW
     end
 
     subgraph "Schicht 1 — Connector-Layer"
         DC[Data Center]
-        IBX[IBX / Equinix]
-        IXP[IXP / DE-CIX]
-        TOWER[Cell Tower / Mast]
+        IBX["IBX / Equinix"]
+        IXP["IXP / DE-CIX"]
+        TOWER["Cell Tower / Mast"]
         SAT[Satellite Ground Station]
         HPC[HPC Cluster]
         DC <-->|Cross-Connect| IBX
@@ -1406,9 +1406,9 @@ graph TB
     end
 
     subgraph "Schicht 2 — Evidence-Lanes & Orchestrierung"
-        TRUE[True-Lane<br/>Monopol-Wahrheit]
-        EVID[Evidence-Lane<br/>Provenance + Nachweise]
-        TRACE[Trace-Lane<br/>Audit-Trail]
+        TRUE["True-Lane<br/>Monopol-Wahrheit"]
+        EVID["Evidence-Lane<br/>Provenance + Nachweise"]
+        TRACE["Trace-Lane<br/>Audit-Trail"]
         VDB[(Virtuelle DB +<br/>Orchestrierungs-Pipeline)]
         TRUE --> VDB
         EVID --> VDB
@@ -1498,13 +1498,13 @@ EU-UNION-AI-PACT). Vollständig in `src/exascale/namespace_tiers.py`.
 
 ```mermaid
 graph LR
-    L1[L1 Addressing & DHT<br/>IPFS, Libp2p, Ethereum Trie] --> L2[L2 Content-Addressed<br/>IPFS Cluster, Filecoin, Arweave]
-    L2 --> L3[L3 Logical-to-Physical<br/>Ceph CRUSH, Alluxio, RocksDB]
-    L3 --> L4[L4 Query & Access<br/>Cassandra, HBase, Kafka]
-    L4 --> L5[L5 Verification & Consensus<br/>Ethereum, Bitcoin, Merkle]
-    L5 --> L6[L6 Analytics & Search<br/>OpenSearch, Milvus, InfluxDB]
-    L6 --> L7[L7 Compute<br/>Spark, Ray, Flink]
-    L7 --> L8[L8 Networking<br/>Libp2p, Swarm]
+    L1["L1 Addressing & DHT<br/>IPFS, Libp2p, Ethereum Trie"] --> L2["L2 Content-Addressed<br/>IPFS Cluster, Filecoin, Arweave"]
+    L2 --> L3["L3 Logical-to-Physical<br/>Ceph CRUSH, Alluxio, RocksDB"]
+    L3 --> L4["L4 Query & Access<br/>Cassandra, HBase, Kafka"]
+    L4 --> L5["L5 Verification & Consensus<br/>Ethereum, Bitcoin, Merkle"]
+    L5 --> L6["L6 Analytics & Search<br/>OpenSearch, Milvus, InfluxDB"]
+    L6 --> L7["L7 Compute<br/>Spark, Ray, Flink"]
+    L7 --> L8["L8 Networking<br/>Libp2p, Swarm"]
 ```
 
 ---
@@ -1545,16 +1545,16 @@ Impact Analysis und Digital Thread. Implementierung:
 
 ```mermaid
 graph TB
-    L0[Layer 0 — Intent & Idee<br/>NL, Ziele, Visionen, kreative Variablen] --> L1[Layer 1 — Semantisches Projektmodell<br/>Begriffe, Beziehungen, Regeln, Abhängigkeiten,<br/>Einschränkungen, offene Fragen]
-    L1 --> L2A[Layer 2A — Dokumentation<br/>Technical Paper, MVP-Spezifikation,<br/>ADRs, API-Verträge]
-    L1 --> L2B[Layer 2B — Assurance<br/>Audit, Compliance, Risiken,<br/>Nachweise, Freigaben]
-    L1 --> L2C[Layer 2C — Engineering<br/>Quellcode, Tests, Datenmodelle,<br/>APIs, Infrastruktur]
-    L1 --> L2D[Layer 2D — Creative Design<br/>UI, Visualisierung, Varianten]
-    L2A --> L3[Layer 3 — Orchestrierung & Integration<br/>MCP-Tools, Agenten, Build-Pipelines, Freigaben]
+    L0["Layer 0 — Intent & Idee<br/>NL, Ziele, Visionen, kreative Variablen"] --> L1["Layer 1 — Semantisches Projektmodell<br/>Begriffe, Beziehungen, Regeln, Abhängigkeiten,<br/>Einschränkungen, offene Fragen"]
+    L1 --> L2A["Layer 2A — Dokumentation<br/>Technical Paper, MVP-Spezifikation,<br/>ADRs, API-Verträge"]
+    L1 --> L2B["Layer 2B — Assurance<br/>Audit, Compliance, Risiken,<br/>Nachweise, Freigaben"]
+    L1 --> L2C["Layer 2C — Engineering<br/>Quellcode, Tests, Datenmodelle,<br/>APIs, Infrastruktur"]
+    L1 --> L2D["Layer 2D — Creative Design<br/>UI, Visualisierung, Varianten"]
+    L2A --> L3["Layer 3 — Orchestrierung & Integration<br/>MCP-Tools, Agenten, Build-Pipelines, Freigaben"]
     L2B --> L3
     L2C --> L3
     L2D --> L3
-    L3 --> L4[Layer 4 — Production & Operations<br/>Validierung, Deployment, Monitoring,<br/>Audit-Trail, Rückkopplung]
+    L3 --> L4["Layer 4 — Production & Operations<br/>Validierung, Deployment, Monitoring,<br/>Audit-Trail, Rückkopplung"]
     L4 -.->|bidirektionale Rückkopplung| L0
 ```
 
@@ -1637,22 +1637,22 @@ sensible Daten — von der externen Ingestion bis zur signierten Egress-Attestat
 ```mermaid
 graph TD
     subgraph "External System / Ingress"
-        EXT[External API / Partner Data] -->|Unfiltered Ingestion| REDACT[Redaction Gate]
+        EXT["External API / Partner Data"] -->|Unfiltered Ingestion| REDACT[Redaction Gate]
     end
 
     subgraph "Trust Boundary 1 (Data Pipe & Ethics)"
-        REDACT -->|PII Scrubbed| ETHICS[GDPR & Ethics Validator]
+        REDACT -->|PII Scrubbed| ETHICS["GDPR & Ethics Validator"]
         ETHICS -->|Policy Enforced| DORA[DORA Gatekeeper]
     end
 
     subgraph "Trust Boundary 2 (Core Engine & Storage)"
         DORA -->|Verified Envelope| CORE[Universal Compliance Orchestrator]
-        CORE -->|Time-series| TS[Parquet / BasE91 Store]
+        CORE -->|Time-series| TS["Parquet / BasE91 Store"]
         CORE -->|Audit Log| TS_LEDGER[Hash-Chained Ledger]
     end
 
     subgraph "Egress & Attestation"
-        CORE -->|Signed Evidence| AUDIT[Audit Report / EU-Pact Proof]
+        CORE -->|Signed Evidence| AUDIT["Audit Report / EU-Pact Proof"]
     end
 ```
 
@@ -1741,12 +1741,16 @@ Geplante Security-Scan-Pipeline (Design-Ziel — noch nicht in CI aktiv):
 Die Integrität der EU-Datapipe wird durch kryptografische Hashes gesichert. Der
 Block-Hash $H_n$ wird iterativ über die bereinigten Transaktionsdaten berechnet:
 
-$$H_n = \text{SHA-256}(H_{n-1} \parallel T_n \parallel \text{Salt}_{DORA})$$
+$$
+H_n = \text{SHA-256}(H_{n-1} \parallel T_n \parallel \text{Salt}_{DORA})
+$$
 
 Wobei $T_n$ die Transaktionsmenge nach dem Durchlauf des GDPR-Redaction-Gates ist.
 Die Verifikation des eIDAS 2.0 Wallets erfolgt über die Signaturprüfung:
 
-$$\text{Verify}(pk, m, \sigma) = \begin{cases} 1 & \text{wenn gültig} \\ 0 & \text{bei Policy-Verletzung} \end{cases}$$
+$$
+\text{Verify}(pk, m, \sigma) = \begin{cases} 1 & \text{wenn gültig} \\ 0 & \text{bei Policy-Verletzung} \end{cases}
+$$
 
 ### 🔍 Live-System-Log & Evidence Trail
 
@@ -1821,21 +1825,21 @@ gantt
 
 ```mermaid
 flowchart TD
-    START[Start: Code Change] --> REDACT[1. Redaction]
+    START["Start: Code Change"] --> REDACT[1. Redaction]
     REDACT --> BUILD[2. Build Complete]
     BUILD --> INDEX[3. Index Generation]
     INDEX --> CHECK[4. Fixed-Point Check]
     CHECK --> PROV[5. Provenance Generation]
     PROV --> VERIFY[6. Provenance Verification]
     VERIFY --> TEST[7. Pytest]
-    TEST --> LINT[8. Ruff Check + Format]
+    TEST --> LINT["8. Ruff Check + Format"]
     LINT --> TYPE[9. Mypy]
     TYPE --> EUACT[10. EU Act Check]
     EUACT --> DECOUPLE[11. Decoupling Scan]
     DECOUPLE --> HEALTH[12. Health Check]
     HEALTH --> GREEN{All Green?}
     GREEN -->|Yes| DONE[✅ Complete]
-    GREEN -->|No| FAIL[❌ Red — Abbruch]
+    GREEN -->|No| FAIL["❌ Red — Abbruch"]
     FAIL --> START
 ```
 
