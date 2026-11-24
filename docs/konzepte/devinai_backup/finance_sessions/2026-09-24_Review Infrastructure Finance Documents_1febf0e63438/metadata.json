@@ -1,0 +1,57 @@
+{
+  "csv": {
+    "Title": "Review Infrastructure Finance Documents",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T11:08:01.160Z",
+    "Created at": "2026-09-24T01:18:00.050Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "3",
+    "PR Status": "",
+    "Devin ID": "devin-1febf0e6343849e7ae5b02885b4f7b09",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "\nATTACHMENT:\"https://app.devin.ai/attachments/f18e4819-4acf-4448-b6f7-0c71ab0ae834/Asset%20Gose%20oHm0rphEUuS.pdf\"\nATTACHMENT:\"https://app.devin.ai/attachments/dace6051-fb35-41b1-b52d-5e0de7c52433/HTKTC_-_Global_Infrastructure_%26_Asset_Resilience.pdf\"\nATTACHMENT:\"https://app.devin.ai/attachments/f9103d18-a55e-448e-beec-54f42fff01a0/Fahrrad%20Movements%20.md\"\nATTACHMENT:\"https://app.devin.ai/attachments/1d4f8128-4dfe-4ebe-9029-8b713a4ddbb0/HTKTC_Global_Infrastructure%2C_Asset_Resilience_%26_International_Integration.pdf\"\nATTACHMENT:\"https://app.devin.ai/attachments/11b44815-d912-4e4a-947a-47ab317033c3/FinanceDr.Strange%20New%20Structur.pdf.pdf\"\nATTACHMENT:\"https://app.devin.ai/attachments/ef3a12df-7eb6-4478-bcc1-b91aa58cb864/Finance_System_Konzept_26.06.2026_by_Daniel_Pohl.html\"",
+    "Category": "Feature development",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "1febf0e6343849e7ae5b02885b4f7b09",
+    "title": "Review Infrastructure Finance Documents",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-24 01:18:00 UTC",
+    "updated_at": "2026-09-25 11:08:01 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "swe-2-high (at creation, not live)",
+    "selected_devin_mode": "swe-2-high (picker selection, not runtime confirmation)",
+    "origin": "webapp",
+    "category": "feature_development",
+    "subcategory": "Other",
+    "url": "https://app.devin.ai/sessions/1febf0e6343849e7ae5b02885b4f7b09",
+    "acus_consumed": "0.0",
+    "pull_requests": [
+      {
+        "url": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/16",
+        "repo": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+        "status": "closed"
+      },
+      {
+        "url": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/17",
+        "repo": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+        "status": "merged"
+      },
+      {
+        "url": "https://github.com/T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK/pull/18",
+        "repo": "T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK",
+        "status": "closed"
+      }
+    ],
+    "summary_generated_at": "2026-10-16 03:57:22 UTC",
+    "summary": "Summary generated: 2026-10-16 03:57 UTC\n\nRepository `EU-UNION-AI-PACT-Z3r0CL0cK` received six infrastructure/finance documents. Work covered the HTKTC 31-portal mesh, Wonnet 130-instance scaling model, Finance System (MiCA/PSD2/DORA/GDPR/AML5/GoBD), PaaS deploy agent (`src/deploy_agent`, Caddy/`sslip.io`), HTKTC models and credit rotation. The user requested separate audits: document-only `docs/audit_system/` and coded `src/audit/` + `tools/audit.py`/tests. PR #16 contained Build-All, #17 document audit, #18 code audit. A 445-file ZIP was uploaded. PR #17 merged 2026-09-25; VM failure blocked conflict resolution for #16/#18. Both were later closed 2026-10-09, with no merge recorded. Archive delivered; only #17 is confirmed merged."
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-1febf0e6343849e7ae5b02885b4f7b09"
+}

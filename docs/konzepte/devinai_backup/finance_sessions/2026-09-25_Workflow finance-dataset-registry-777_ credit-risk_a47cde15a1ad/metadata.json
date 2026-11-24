@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: credit-risk",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:37:59.222Z",
+    "Created at": "2026-09-25T03:05:32.504Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-a47cde15a1ad4853b005c10cafaef482",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "\nResearch public, legally accessible datasets and repositories for this domain:\ncredit risk, loan performance, defaults, fraud, AML, KYC, financial inclusion and public macro-risk datasets.\n\nFind up to 150 distinct sources so the combined result can yield at least 777\nrecords after deduplication. Prefer authoritative government, regulator,\nstandards-body, university, established open-data and maintained GitHub sources.\nDo not collect credentials, private data, leaked data, or instructions for\nbypassing access controls.\n\nCreate a UTF-8 JSON file containing a top-level array. Every record must have:\nid, name, url, repository_url, domain, jurisdiction, provider_type, data_types,\nlicense, access_mode, api_standard, update_frequency, last_verified_at,\nquality_score (0-100), risk_tier (low|medium|high), tags, and evidence.\nUse null when a field cannot be verified. URLs must be real, not invented.\nThe id must be a stable lowercase slug. Set domain to \"credit-risk\".\nUpload the JSON file as an attachment and return its URL, record count, and\nbrief notes. Do not modify any repository and do not open a pull request.\n",
+    "Category": "Research & exploration",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "a47cde15a1ad4853b005c10cafaef482",
+    "title": "Workflow finance-dataset-registry-777: credit-risk",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-25 03:05:32 UTC",
+    "updated_at": "2026-09-25 03:37:59 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "lite (at creation, not live)",
+    "selected_devin_mode": "lite (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "research_and_exploration",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/a47cde15a1ad4853b005c10cafaef482",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow"
+    ],
+    "structured_output": "{\"domain\": \"credit-risk\", \"artifact_url\": \"\", \"count\": 0, \"notes\": \"Research was completed and a generation script was created, but the VM shell failed before the JSON file could be generated, validated, or uploaded. No repository was modified and no pull request was opened.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-a47cde15a1ad4853b005c10cafaef482"
+}

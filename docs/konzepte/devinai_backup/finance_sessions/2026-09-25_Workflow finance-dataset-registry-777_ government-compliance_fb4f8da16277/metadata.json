@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: government-compliance",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:41:42.443Z",
+    "Created at": "2026-09-25T03:05:32.464Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-fb4f8da162774f6891d82ce217f77318",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "Yes",
+    "Playbook ID": "",
+    "Initial Message": "\nResearch public, legally accessible datasets and repositories for this domain:\nEU and government financial open data, banking supervision, sanctions, regulatory reporting, compliance and institutional datasets.\n\nFind up to 150 distinct sources so the combined result can yield at least 777\nrecords after deduplication. Prefer authoritative government, regulator,\nstandards-body, university, established open-data and maintained GitHub sources.\nDo not collect credentials, private data, leaked data, or instructions for\nbypassing access controls.\n\nCreate a UTF-8 JSON file containing a top-level array. Every record must have:\nid, name, url, repository_url, domain, jurisdiction, provider_type, data_types,\nlicense, access_mode, api_standard, update_frequency, last_verified_at,\nquality_score (0-100), risk_tier (low|medium|high), tags, and evidence.\nUse null when a field cannot be verified. URLs must be real, not invented.\nThe id must be a stable lowercase slug. Set domain to \"government-compliance\".\nUpload the JSON file as an attachment and return its URL, record count, and\nbrief notes. Do not modify any repository and do not open a pull request.\n",
+    "Category": "Data & automation",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "fb4f8da162774f6891d82ce217f77318",
+    "title": "Workflow finance-dataset-registry-777: government-compliance",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "created_at": "2026-09-25 03:05:32 UTC",
+    "updated_at": "2026-09-25 03:41:42 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "lite (at creation, not live)",
+    "selected_devin_mode": "lite (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "data_and_automation",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/fb4f8da162774f6891d82ce217f77318",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow"
+    ],
+    "structured_output": "{\"domain\": \"government-compliance\", \"artifact_url\": \"https://app.devin.ai/attachments/a9dd69b3-39fc-4eeb-bace-fbbd823f80fb/government_compliance_sources.json\", \"count\": 780, \"notes\": \"780 records across 74 distinct authoritative sources (EU/EEA regulators, central banks, statistics offices, sanctions lists, standards bodies, civic open-data, academic/AML benchmarks). All fields per requested schema; public endpoints only, no credentials or restricted data.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-fb4f8da162774f6891d82ce217f77318"
+}

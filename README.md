@@ -111,6 +111,20 @@ Das vollständige **DP Masterbook** (Creation by Daniel Pohl — *27 kuratierte 
 | **Masterbook Lettre (PDF)** | [`docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf`](docs/konzepte/dp_masterbook/DP_MASTERBOOK_LETTRE_komprimiert.pdf) | Vollständige Druck-/Lese-Ausgabe (komprimiert) |
 | **Konzept-zu-Code-Matrix (01–27)** | [`docs/architecture/concept-to-code-matrix.md`](docs/architecture/concept-to-code-matrix.md) | Vollständige Abdeckung aller 27 Konzepte inkl. POS (`pos_circulations`), NEXUS-EUR (`nexus_eur`), RWA Asset Taxi (`asset_taxi`) & System Access Points (`access_points`) |
 | **PR-, Commit- & Merge-Audit** | [`docs/audit/pr-commit-history-audit.md`](docs/audit/pr-commit-history-audit.md) | Vollständige Historien-Auswertung aller 72 PRs, 298 Commits auf `main` & GitHub-Attestierungspfad |
+| **DevinAI Complete Backup (20 GB · 26 Finance-Projekte)** | [`docs/konzepte/devinai_backup/FINANCE_PROJECTS_ANALYSIS.md`](docs/konzepte/devinai_backup/FINANCE_PROJECTS_ANALYSIS.md) | Analyse aller 26 Finance Cloud-Sessions, 5 CLI-Sessions, 3 Git-Bundles & SHA-256-Verknüpfung (`870964c3be7f9561…`) zum 10-TB-Storage |
+
+<details>
+<summary><strong>DevinAI Complete Backup (2026-11-24 · 20 GB auf 10-TB-Storage) — Finance-Projektübersicht &amp; SHA-256-Nachweis</strong></summary>
+
+- **Original-Badge &amp; Gesamt-Prüfsumme:** [`ORIGINAL-BADGE.md`](docs/konzepte/devinai_backup/ORIGINAL-BADGE.md) · `SHA256SUMS.txt` SHA-256: `870964c3be7f95611051bbf216670dd122a676aa99056adb5882606266e6d49e`
+- **Gesamtumfang (10-TB-Storage):** 123 Sessions (`90` Cloud · `33` CLI) · `1.592` Chat-Nachrichten · `531` Anhänge · `3` verifizierte Git-Bundles (`663 MB`) · `26` Pull-Request-Zuordnungen ([`00_INDEX/INDEX.md`](docs/konzepte/devinai_backup/00_INDEX/INDEX.md) · [`PULL-REQUESTS.md`](docs/konzepte/devinai_backup/03_Pull-Requests/PULL-REQUESTS.md))
+- **Kuratierte Finance-Projekte (26 Cloud-Sessions + 5 CLI-Sessions):**
+  - **Open-Banking &amp; Datapipes:** `777 Open-Banking-Datasets` (9 Workflow-Module: `cards-wallet-defi`, `credit-risk`, `government-compliance`, `open-banking`, `registry-synthesis`, `registry-verification`, `settlement-liquidity`, `transactions-markets`), `Finance Datapipe EU`, `API_FINANCE_OMWAY`
+  - **Compliance &amp; Plattformen:** `EU-Compliance Masterplan`, `Master Builder Finance Systems Compliance`, `Universelles Compliance-Orchestrierungsskript`, `Nextcloud Finance Sync`, `eu_trading_dashboard`, `3D Hologram Finance Paper`
+  - **Portale &amp; Archivierung:** `Finance-Portal-Index`, `Finance-Platforms`, `Web-Portale Finance-Tools`, `Lokale Finance-Projektarchivierung`
+- **Maschinenlesbares Manifest:** [`devinai_finance_manifest.json`](docs/konzepte/devinai_backup/devinai_finance_manifest.json) · **Vollständige Analyse:** [`FINANCE_PROJECTS_ANALYSIS.md`](docs/konzepte/devinai_backup/FINANCE_PROJECTS_ANALYSIS.md)
+
+</details>
 
 <details>
 <summary><strong>DP Masterbook — Architektur-Infografik-Galerie (8 Original-Tafeln)</strong></summary>

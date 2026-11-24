@@ -1,0 +1,45 @@
+{
+  "csv": {
+    "Title": "Workflow finance-dataset-registry-777: registry-synthesis",
+    "Status": "suspended",
+    "Updated at": "2026-09-25T03:42:09.026Z",
+    "Created at": "2026-09-25T03:12:26.935Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "workflow, agent-preview:devin-gpt-5-6, agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-e04ee2498eed499c894ec14cd462a888",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "Yes",
+    "Playbook ID": "",
+    "Initial Message": "\nCombine the attached financial dataset inventories into a single normalized\nregistry.\n\nATTACHMENT:\"https://app.devin.ai/attachments/1ce38337-425a-4512-a8dc-93986633d19d/cards-wallet-defi-datasets.json\"\nATTACHMENT:\"https://app.devin.ai/attachments/a9dd69b3-39fc-4eeb-bace-fbbd823f80fb/government_compliance_sources.json\"\nATTACHMENT:\"https://app.devin.ai/attachments/a14c4520-60b6-464a-9074-c42d28907d5e/transactions-markets-sources.json\"\n\nRequirements:\n- Validate the JSON structure before processing.\n- Deduplicate by canonical URL, repository URL, provider/name and dataset identity.\n- Preserve source provenance and merge complementary metadata.\n- Produce exactly 777 records if at least 777 real unique sources are present;\n  otherwise keep every verified unique record and state the shortfall.\n- Sort by domain, jurisdiction, then name.\n- Assign stable ids and a deterministic overall quality_score.\n- Add catalog_version=\"1.0.0\" and generated_at at the top level.\n- Output one JSON object with keys metadata and datasets.\n- Never invent sources or URLs.\n\nUpload the resulting JSON registry and return its URL, final record count,\nduplicate count, and a concise summary.\n",
+    "Category": "Data & automation",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "e04ee2498eed499c894ec14cd462a888",
+    "title": "Workflow finance-dataset-registry-777: registry-synthesis",
+    "status": "suspended",
+    "status_detail": "out_of_quota",
+    "created_at": "2026-09-25 03:12:26 UTC",
+    "updated_at": "2026-09-25 03:42:09 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "selected_devin_mode": "gpt-5-6 (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "data_and_automation",
+    "subcategory": "Other",
+    "parent_session_id": "ab645bda9ec84cfd9ab1a6b99ff797df",
+    "url": "https://app.devin.ai/sessions/e04ee2498eed499c894ec14cd462a888",
+    "acus_consumed": "0.0",
+    "tags": [
+      "workflow",
+      "agent-preview:devin-gpt-5-6"
+    ],
+    "structured_output": "{\"artifact_url\": \"https://app.devin.ai/attachments/228ac176-c1ed-49b1-96c2-bccffebe2bf1/financial-dataset-registry-v1.0.0.json\", \"count\": 367, \"duplicate_count\": 586, \"summary\": \"Combined 953 valid input records into 367 normalized unique datasets. Preserved and merged provenance and complementary metadata, assigned stable SHA-256-derived IDs and deterministic quality scores, and sorted by domain, jurisdiction, then name. Because only 367 real unique canonical sources remained after deduplication, all were retained, resulting in a 410-record shortfall from 777; no sources or URLs were invented.\"}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-e04ee2498eed499c894ec14cd462a888"
+}

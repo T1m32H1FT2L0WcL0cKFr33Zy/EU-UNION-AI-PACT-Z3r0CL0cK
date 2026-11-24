@@ -1,0 +1,41 @@
+{
+  "csv": {
+    "Title": "Push Finance_Systems_Compliance to GitHub",
+    "Status": "suspended",
+    "Updated at": "2026-08-28T19:32:30.314Z",
+    "Created at": "2026-07-31T11:42:34.230Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-52a143840e694b0ba3c7d0b52763b68e",
+    "Is Archived": "Yes",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "<3 Push Finance Systems Compliance to GitHub (fresh session)\n\nPush the consolidated Finance Systems Compliance project to `https://github.com/EU-UNION-AI-PACT/-3-Z3r0CL0cK.R0cK2.git`.\n\n1. Immediately request network access for `github.com`, `*.github.com`, `api.github.com` via `request_network_access`.\n\n2. Download the latest master ZIP:\n   https://app.devin.ai/attachments/ed6f3ba2-0776-4b22-a38e-3ea2784ba99d/Finance_Systems_Compliance_master.zip\n\n3. Also download reference backups into `child_deliverables/`:\n   - https://app.devin.ai/attachments/cfab3408-1726-4413-a92b-c76a6b8260d7/Finance_Systems_Compliance_merged.zip\n   - https://app.devin.ai/attachments/9d08ba0f-d54b-4eb9-b66f-0fff578ef88b/Finance_Systems_Compliance.zip\n   - https://app.devin.ai/attachments/e8139f23-b787-4d48-8528-6e3c2e2fc955/premium_glob_concept.zip\n   - https://app.devin.ai/attachments/1e595820-6eba-413d-8e0b-18ad2a343f11/eu_trading_dashboard.zip\n   - https://app.devin.ai/attachments/9da93ff8-60c5-4455-beb0-b725a2fdf5c4/ma_tis_zeptar.zip\n   - https://app.devin.ai/attachments/9b521edb-3a96-494b-9406-5073a8807e7d/masterplan_instandsetzung.md\n   - https://app.devin.ai/attachments/bb3b92a1-3b50-4061-aa3c-73256213d25f/analysis_report.json\n   - https://app.devin.ai/attachments/fc85874b-c123-4295-8900-43c52b8e6562/zeptar_semantic_registry.json\n\n4. Clone the target repo or init with that remote. Extract the master ZIP contents into repo root.\n\n5. Do NOT commit `.env`, secret files, API tokens, or large raw data. Ensure `.gitignore` excludes them.\n\n6. Commit and push. Report commit hash and push status.",
+    "Category": "CI/CD & DevOps",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "52a143840e694b0ba3c7d0b52763b68e",
+    "title": "Push Finance_Systems_Compliance to GitHub",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "is_archived": "true",
+    "created_at": "2026-07-31 11:42:34 UTC",
+    "updated_at": "2026-08-28 19:32:30 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "origin": "api",
+    "category": "ci_cd_and_devops",
+    "subcategory": "Other",
+    "parent_session_id": "c5a704acc79542fc841b63acef9797aa",
+    "url": "https://app.devin.ai/sessions/52a143840e694b0ba3c7d0b52763b68e",
+    "acus_consumed": "0.0",
+    "structured_output": "{\"status\": \"blocked\", \"pr_urls\": [], \"summary\": \"GitHub network access was granted, but the session VM is unreachable after restart. All remote tooling (exec, read, download_attachment, scripted_tools) fails with connection errors, preventing download of the Finance Systems Compliance archives and the push to GitHub.\", \"blockers\": \"Remote VM unreachable; all remote operations fail with 'connection unavailable' after session restart.\", \"current_step\": \"Waiting for the platform to restore the session VM connection.\", \"progress_pct\": 10}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-52a143840e694b0ba3c7d0b52763b68e"
+}

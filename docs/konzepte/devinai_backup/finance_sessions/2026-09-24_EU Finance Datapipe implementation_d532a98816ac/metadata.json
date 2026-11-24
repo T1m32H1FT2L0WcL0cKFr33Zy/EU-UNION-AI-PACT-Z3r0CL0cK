@@ -1,0 +1,41 @@
+{
+  "csv": {
+    "Title": "EU Finance Datapipe implementation",
+    "Status": "suspended",
+    "Updated at": "2026-09-24T00:39:19.710Z",
+    "Created at": "2026-09-24T00:36:39.096Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-d532a98816ac47e890db0bcaa903d2f9",
+    "Is Archived": "No",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "Implement the EU Finance Datapipe in @T1m32H1FT2L0WcL0cKFr33Zy/EU-UNION-AI-PACT-Z3r0CL0cK and open a PR.\n\nContext: the parent session's VM is unreachable, so you are doing this work. The repo already contains `src/finance/` (financial logic, ledgers), `src/compliance/` (EU act checkers, `eu_act_check.py`), `tools/build_complete.py`, `tools/health_check.py`, `docs/`, and tests. Read the existing code and follow its conventions before writing anything.\n\nGoal: a `Finance Datapipe` — an ingestion -> normalization -> compliance-gating -> compact-storage pipeline that is auditable under the EU AI Act, the EU Digital Acts (DSA/DMA/Data Act) and GDPR.\n\nRequirements:\n1. New package `src/finance/datapipe/` with:\n   - `ingest.py`: source adapters (local files CSV/JSON/Parquet, plus a pluggable adapter interface so WebDAV/API sources can be added). No network calls at import time.\n   - `normalize.py`: schema normalization into a canonical pyarrow schema (instrument id, timestamp UTC, source, value, currency, category), with explicit dtype coercion and rejection of malformed rows into a quarantine list.\n   - `codec.py`: columnar Parquet + Zstandard(level 9) encoding and BasE91 text encoding/decoding, exactly matching the user's documented pipeline: `compress_parquet_to_base91(df, zstd_level=9)` writing via `pyarrow.parquet.write_table(..., compression='ZSTD', compression_level=9, use_dictionary=True)` into an in-memory `io.BytesIO`, then `base91.encode`; and `read_base91_to_dataframe(encoded_text)` doing the inverse without touching disk. If the `base91` package is not installable offline, vendor a small pure-Python BasE91 implementation in `codec.py` behind the same function names and document it.\n   - `compliance_gate.py`: runs each batch through the existing EU act checker(s) in `src/compliance/`, adds GDPR handling (detect and pseudonymize/redact personal-data columns, configurable deny-list), and blocks a batch that fails, returning a structured verdict.\n   - `pipeline.py`: `FinanceDatapipe` orchestrator wiring ingest -> normalize -> compliance gate -> codec -> manifest, with an explainability/audit record per run appended to `logs/` in the style the repo already uses (`logs/decision_log.md`, `logs/explainability_ledger.jsonl`).\n   - `manifest.py`: per-run manifest JSON (row counts, bytes in/out, compression ratio, sha256 of the encoded payload, compliance verdict, timestamps) written to `docs/datapipe_report.json`.\n2. CLI entrypoint `tools/run_datapipe.py` (argparse: --input, --output, --config, --dry-run, --json).\n3. Wire it into the existing aggregator (`src/finance/complete_universe.py` / `SourceCorpus`) so the datapipe is part of `tools/build_complete.py` output, following the existing patterns.\n4. Tests under `tests/` mirroring existing test style: round-trip codec test (DataFrame -> BasE91 -> DataFrame equality), normalization/quarantine test, compliance-gate pass and block tests, end-to-end pipeline test on a small fixture. No network in tests.\n5. Documentation: `docs/datapipe.md` describing the architecture, the EU AI Act / Digital Act / GDPR control mapping (which control is enforced where in the code), and how to run it.\n6. Run the repo quality gate and make it green: `python tools/build_complete.py`, `python -m pytest -q`, `python -m ruff check src tests tools`, `python -m ruff format --check src tests tools`, `python -m mypy src`, `python src/compliance/eu_act_check.py .`, `python tools/health_check.py --json`. If a tool cannot be installed offline, document the skip in the PR description rather than silently ignoring it.\n7. Do NOT commit secrets, `.env`, or anything under `research/external/`.\n\nDeliverable: one PR against the default branch with a clear description (what was added, the EU-Act control mapping, quality-gate results). Also zip the resulting working tree as `Finance_Datapipe.zip`, upload it with `upload_attachment`, and include the attachment URL in your final message so the parent can hand the user a direct download link. Report the PR URL, the attachment URL, and any blockers.",
+    "Category": "Feature development",
+    "Subcategory": "Other"
+  },
+  "cloud": {
+    "session_id": "d532a98816ac47e890db0bcaa903d2f9",
+    "title": "EU Finance Datapipe implementation",
+    "status": "suspended",
+    "status_detail": "out_of_quota",
+    "created_at": "2026-09-24 00:36:39 UTC",
+    "updated_at": "2026-09-24 00:39:19 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "devin_mode": "fusion (at creation, not live)",
+    "selected_devin_mode": "fusion (picker selection, not runtime confirmation)",
+    "origin": "api",
+    "category": "feature_development",
+    "subcategory": "Other",
+    "parent_session_id": "5fdc5bb4a0854b78801c895ef3c99a43",
+    "url": "https://app.devin.ai/sessions/d532a98816ac47e890db0bcaa903d2f9",
+    "acus_consumed": "0.0",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-d532a98816ac47e890db0bcaa903d2f9"
+}

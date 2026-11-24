@@ -1,0 +1,39 @@
+{
+  "csv": {
+    "Title": "Finance_Systems_Compliance masterplan_instandsetzung.md",
+    "Status": "suspended",
+    "Updated at": "2026-07-25T03:28:27.818Z",
+    "Created at": "2026-07-24T21:13:31.580Z",
+    "User email": "trustedorbitscodex@corporationpartner.governmententerprise.org",
+    "ACUs": "",
+    "Tags": "agent:devin-rs",
+    "PRs Count": "0",
+    "PR Status": "",
+    "Devin ID": "devin-711ab3edaa83434a98ec23da2b237765",
+    "Is Archived": "Yes",
+    "Is Starred": "No",
+    "Is Unread": "No",
+    "Playbook ID": "",
+    "Initial Message": "<3 Child Fork - Masterplan Instandsetzung\n\nCreate a comprehensive analysis and masterplan for restoring and consolidating the Finance Systems Compliance project.\n\n1. Download the combined project ZIP from https://app.devin.ai/attachments/9d08ba0f-d54b-4eb9-b66f-0fff578ef88b/Finance_Systems_Compliance.zip (or the latest available combined ZIP from session 1072b2d4cef143b6bc9913d279253210 if different) and any other relevant attachments from sibling sessions:\n   - premium_glob_concept.zip: https://app.devin.ai/attachments/e8139f23-b787-4d48-8528-6e3c2e2fc955/premium_glob_concept.zip\n   - eu_trading_dashboard.zip: https://app.devin.ai/attachments/1e595820-6eba-413d-8e0b-18ad2a343f11/eu_trading_dashboard.zip\n   - ma_tis_zeptar.zip: https://app.devin.ai/attachments/9da93ff8-60c5-4455-beb0-b725a2fdf5c4/ma_tis_zeptar.zip\n\n2. Extract all ZIPs and compare the directory trees. Identify overlaps, missing files, and module references that are not satisfied.\n\n3. Write a detailed Markdown masterplan `masterplan_instandsetzung.md` that covers:\n   - Inventory of all modules, HTML pages, tools, tests, docs.\n   - Categorization of components: archives/corpus, compliance, finance modules, UI/HTML, deployment, connectors, build/audit tooling.\n   - List of unresolved imports or missing modules.\n   - Step-by-step consolidation plan to merge the four child deliverables into one canonical `Finance_Systems_Compliance` project.\n   - Validation checklist (pytest -q, ruff check/format --check, mypy src, eu_act_check.py, health_check.py --json).\n   - Deployment plan for the protected static site (server.py, credentials, routes, `deploy expose` caveats).\n   - EU AI Act / DSA / HNOSS alignment notes.\n\n4. Create `analysis_report.json` summarizing file counts, module list, test expectations, and a risk register (what could break during merge).\n\n5. If network allows, install pytest/ruff/mypy in a venv and run the validation suite on the extracted combined project. If network is restricted, perform standard-library validation (compileall, ast, importlib) and document limitations.\n\n6. Upload `masterplan_instandsetzung.md`, `analysis_report.json`, and a ZIP of the analyzed/merged project (if any merging was done) as attachments.\n\n7. Do not commit or push. Report key findings, blockers, and the attachment URLs.",
+    "Category": "",
+    "Subcategory": ""
+  },
+  "cloud": {
+    "session_id": "711ab3edaa83434a98ec23da2b237765",
+    "title": "Finance_Systems_Compliance masterplan_instandsetzung.md",
+    "status": "suspended",
+    "status_detail": "inactivity",
+    "is_archived": "true",
+    "created_at": "2026-07-24 21:13:31 UTC",
+    "updated_at": "2026-07-25 03:28:27 UTC",
+    "user_id": "user-042e0a7bbfc447b6bd732eeb5292e7e0",
+    "origin": "api",
+    "parent_session_id": "c5a704acc79542fc841b63acef9797aa",
+    "url": "https://app.devin.ai/sessions/711ab3edaa83434a98ec23da2b237765",
+    "acus_consumed": "0.0",
+    "structured_output": "{\"status\": \"completed\", \"pr_urls\": [], \"summary\": \"Downloaded four child deliverables, extracted and compared directory trees, created a consolidated Finance_Systems_Compliance_merged project via additive merge, generated masterplan_instandsetzung.md and analysis_report.json, and validated with compileall/importlib/manual assertions (pytest/ruff/mypy skipped due to network restrictions). Uploaded all three deliverables.\", \"blockers\": \"Shell sessions were unresponsive; used scripted Python tools as a workaround. Full pytest/ruff/mypy suite could not run because this is a network-restricted session. Three integration blockers remain (EuPremiumGlob/EuTradingUi stub vs detailed child implementations, MaTisIntegration duplicate, CompleteBuild not yet wiring child modules) and are documented in the masterplan.\", \"current_step\": \"Final report to user\", \"progress_pct\": 100}",
+    "summary": "(not generated yet)",
+    "pull_requests": []
+  },
+  "session_url": "https://app.devin.ai/sessions/devin-711ab3edaa83434a98ec23da2b237765"
+}
