@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-45198E3D0734",
-  "merkle_root": "45198e3d073444103635514c354663f70eb0a619e59d6bdee1c149037b7a47f6",
+  "production_id": "EUU-DP-20261124-CFB4BB321256",
+  "merkle_root": "cfb4bb3212568cb69a16f64bbb76d8ed7de0ae9346964cc239f4525328ebf6c4",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -205,7 +205,12 @@
     {
       "path": "AUDIT_SHA256SUMS.txt",
       "bytes": 1079,
-      "sha256": "b13ee87c57100409f5b8a0346b7fec00b30ca4cb5a58030611936e06d1bd2bda"
+      "sha256": "545faafba393583916e5fff040a2d84955b89c536e8826b8526d432a943c8ec0"
+    },
+    {
+      "path": "CI_ARTIFACTS_SHA256SUMS.txt",
+      "bytes": 178,
+      "sha256": "05fc47f1373c98148768f02763b9e63d73dba0166518a6f11bf5b81d9ee904b8"
     },
     {
       "path": "CONSOLIDATION.md",
@@ -254,8 +259,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 111041,
-      "sha256": "136e984736eb28dd2b1b0d6c24ce32714a592ff3a5909eedd6c90b1c61465c8b"
+      "bytes": 111024,
+      "sha256": "72716c8f0bd5acbe412dd6a5cf16e22583c0e2597643f95165b26d76d76dcefb"
     },
     {
       "path": "SECURITY.md",
@@ -46769,33 +46774,48 @@
     },
     {
       "path": "audit/evidence/audit-results.json",
-      "bytes": 7149,
-      "sha256": "b6002ecd6b2f7f40f18b8189b09e1abedd475f30e7de7597086166b75bddbc5d"
+      "bytes": 7484,
+      "sha256": "25cf7fe2d0a574e4e038007c3a8a98e080c0d3e7579fb51bbd295afd90e73d5f"
     },
     {
       "path": "audit/evidence/checksums.sha256",
       "bytes": 1079,
-      "sha256": "b13ee87c57100409f5b8a0346b7fec00b30ca4cb5a58030611936e06d1bd2bda"
+      "sha256": "545faafba393583916e5fff040a2d84955b89c536e8826b8526d432a943c8ec0"
     },
     {
       "path": "audit/evidence/evidence-manifest.json",
-      "bytes": 2676,
-      "sha256": "cf9a97c33be25f0869e457ab663abf47c0a7f3227ecba70c9207979b3da8a387"
+      "bytes": 2447,
+      "sha256": "0e765e66b8e185595ead2aad6ea2643ca160595bc5993e2c4e481a5eb27ab01b"
     },
     {
       "path": "audit/evidence/negative-tests.xml",
-      "bytes": 6290,
-      "sha256": "6bd3b6eb2269e49c984a3d334e9b2abb8587740c1ab43489c1dc62df0c936194"
+      "bytes": 6289,
+      "sha256": "402e26191cfe4c082fd0bc42ad746633e6c0f519b52c0faf5d461630e8fae65b"
+    },
+    {
+      "path": "audit/evidence/provenance-slsa.intoto.json",
+      "bytes": 2149,
+      "sha256": "43aa5323450cc5b922bcbf057f08b47c4eb56b65220c0811448449b8dee3512c"
     },
     {
       "path": "audit/evidence/safety-tests.xml",
-      "bytes": 1349,
-      "sha256": "6f0752afb5f2b0d0f23a586bc12e2cddb27bcf211364807bd2bf166a6c5b43ef"
+      "bytes": 1348,
+      "sha256": "1a3ff9c0c29fbedd6f361cc782692e73e713649f31b101a40d83515e0f7a935a"
+    },
+    {
+      "path": "audit/evidence/sbom.cdx.json",
+      "bytes": 27813380,
+      "sha256": "69c70b9519772f7899c9e3ccc163ec11de7e5efcd0331aadd053f706e789836f"
     },
     {
       "path": "audit/reports/audit-summary.md",
-      "bytes": 1509,
-      "sha256": "e9f23e640c3076ce3c56b33dbf9f5987b4f7c2e975a1470e8652b6ad0aacc3a4"
+      "bytes": 1320,
+      "sha256": "b5d1fde651e645c0b535a904cf42aab27f30d515e19fc31ea1d63498a2a2a94d"
+    },
+    {
+      "path": "audit-trivy.json",
+      "bytes": 3282,
+      "sha256": "6560584d0c89db9bca67fee5095e6a4e03b2baf791842534cbdf6a6309dd41b6"
     },
     {
       "path": "bin/archive-persistent.js",
@@ -47979,18 +47999,18 @@
     },
     {
       "path": "docs/images/architecture-layers.svg",
-      "bytes": 6359,
-      "sha256": "d48a3caeccea32f2cfd696985e60a36b3402a3b5debe264dc3f9a666f0a72f78"
+      "bytes": 6350,
+      "sha256": "4ee5d68126b8514f2131aea10a934f92905ea663c1646471069ae47bd13ddf69"
     },
     {
       "path": "docs/images/audit-seal.svg",
-      "bytes": 3602,
-      "sha256": "79cf13461c9fd1a64d00a153c5c00c4a4c64e43987a036dc781fcab0b7c71dfb"
+      "bytes": 3591,
+      "sha256": "1ad1aaaa49322c21bf8999e7d17c12e7e6928e85ce60848361743e5912a55f49"
     },
     {
       "path": "docs/images/world-infrastructure-map.svg",
-      "bytes": 5297,
-      "sha256": "b546fb9ba0642551bfc4d77d52f158ac49102b5130371b2dc507a805aa08283b"
+      "bytes": 5298,
+      "sha256": "6edc8f08b6408548ff7c8aa3a0af91484a670a2587d8ca1989ae5605f0b38a7e"
     },
     {
       "path": "docs/index.json",
@@ -49694,8 +49714,8 @@
     },
     {
       "path": "docs/visual_trust_report.json",
-      "bytes": 9555,
-      "sha256": "c46554e430f003bf888e965732ff438c32a2f674033aba0cf1682d2cbf9c5402"
+      "bytes": 9694,
+      "sha256": "2cd6b5d229e0b17b1fa9c68b1825cb6c3a20951af0b55081608ae1f95ac59dac"
     },
     {
       "path": "docs/zeptar_semantic_registry.json",

@@ -241,7 +241,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 <!-- START:NEG_TESTS -->
 - **Security Negative Suite (`NEG-001`..`NEG-012`):** `PASS` — `41` passed, `0` failed (`audit/evidence/negative-tests.xml`)
 - **Safety & Fail-Closed Suite:** `PASS` — `8` passed, `0` failed (`audit/evidence/safety-tests.xml`)
-- **Commit / Stand:** `9ebc7b5` (`2026-11-24 04:59 UTC`)
+- **Commit / Stand:** `9553e57` (`2026-11-24 05:38 UTC`)
 <!-- END:NEG_TESTS -->
 
 <div align="center">
@@ -259,7 +259,7 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 - **Audit-Zusammenfassung (Phase 8.2):** [`audit/reports/audit-summary.md`](audit/reports/audit-summary.md)
 
 <!-- START:VISUAL_TRUST_AUDIT -->
-> **Gesamtstatus:** `PARTIAL` · **Commit:** `9ebc7b5` · **Stand:** `2026-11-24 04:59 UTC`  
+> **Gesamtstatus:** `VERIFIED` · **Commit:** `9553e57` · **Stand:** `2026-11-24 05:38 UTC`  
 > *(Ehrliche Statusableitung: nicht ausgeführte externe Scanner erscheinen als `PENDING` oder `SKIPPED`, niemals pauschal als `PASS`.)*
 
 | ID | Prüfbereich | Ebene | Tool / Quelle | Status | Detail |
@@ -270,12 +270,12 @@ Ein Lauf gilt nur als bestanden, wenn alle 12 Angriffs-, Zugriffs- und Fehlerpfa
 | `ISO-002` | **Partner Neutrality Scan** | `ISOLATE` | `tools/decouple_check.py` | `PASS` | findings=0 |
 | `SEC-002` | **Security Negative Tests** | `VERIFY` | `pytest tests/security` | `PASS` | 41 passed, 0 failed, 0 skipped (NEG-001..NEG-012) |
 | `SAF-001` | **Safety & Fail-Closed Tests** | `ISOLATE` | `pytest tests/safety` | `PASS` | 8 passed, 0 failed, 0 skipped (fail-closed & limits) |
-| `REG-001` | **Full Regression Suite** | `VERIFY` | `pytest -q` | `PENDING` | Run with --run-full-pytest or in GitHub Actions |
-| `AUD-001` | **Secrets & Keys Scan** | `DENY` | `Gitleaks` | `PENDING` | Pending GitHub Actions run |
-| `AUD-002` | **Vulnerabilities & IaC Scan** | `DENY` | `Trivy FS` | `PENDING` | Pending GitHub Actions run |
-| `AUD-003` | **SBOM & Supply Chain** | `PROVE` | `Syft (CycloneDX)` | `PENDING` | Pending CI CycloneDX generation (Syft) |
+| `REG-001` | **Full Regression Suite** | `VERIFY` | `pytest -q` | `PASS` | 381 passed, 0 failed, 0 skipped |
+| `AUD-001` | **Secrets & Keys Scan** | `DENY` | `Gitleaks` | `PASS` | Executed in GitHub Actions |
+| `AUD-002` | **Vulnerabilities & IaC Scan** | `DENY` | `Trivy FS` | `PASS` | Report `audit-trivy.json` |
+| `AUD-003` | **SBOM & Supply Chain** | `PROVE` | `Syft (CycloneDX)` | `PASS` | `audit/evidence/sbom.cdx.json` (sha256 `69c70b951977...`) |
 | `PRV-001` | **Artifact Integrity Checksums** | `PROVE` | `AUDIT_SHA256SUMS.txt` | `PASS` | SHA-256 checksums written & locally verifiable |
-| `PRV-002` | **Cryptographic Build Attestation** | `PROVE` | `Sigstore / GitHub Attestations` | `PENDING` | Pending protected main CI workflow attestation |
+| `PRV-002` | **Cryptographic Build Attestation** | `PROVE` | `Sigstore / GitHub Attestations` | `PASS` | Verified via GitHub Artifact Attestations |
 | `INV-04` | **HCOS-RAC Complete Scan** | `PROVE` | `11-hcos-rac` (passive) | `PASS` | 5561 Komponenten · 7 Ebenen · 1151 Merkle-Proofs (`519ddc5c86ff48b9...`) · Gates 3/7 · Autarkie 11.11% |
 <!-- END:VISUAL_TRUST_AUDIT -->
 
