@@ -1,6 +1,6 @@
 {
-  "production_id": "EUU-DP-20261124-70F2CBA29105",
-  "merkle_root": "70f2cba291055f84599498e055734717b46c518fdd59bf6d35097659949bd476",
+  "production_id": "EUU-DP-20261124-45198E3D0734",
+  "merkle_root": "45198e3d073444103635514c354663f70eb0a619e59d6bdee1c149037b7a47f6",
   "files": [
     {
       "path": ".agents/skills/agentic-grid-deploy/SKILL.md",
@@ -159,8 +159,8 @@
     },
     {
       "path": ".github/workflows/visual-trust-audit.yml",
-      "bytes": 8521,
-      "sha256": "8e4ac622c07e5718d23f27f3f53f2b1d4b198abee5af68e4aee31889b884ab2b"
+      "bytes": 13154,
+      "sha256": "ebbb79f0c43e84fafe02f757441f5267e454976012f76ce48c9d54ab51d71bf1"
     },
     {
       "path": ".github/workflows/xray-first-mode.yml",
